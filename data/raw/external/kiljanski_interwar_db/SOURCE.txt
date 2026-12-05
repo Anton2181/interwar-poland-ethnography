@@ -1,0 +1,3 @@
+faf226daf64fea23c7ce57b36981ece2ab3ed73e 2025-12-01
+https://github.com/jjkiljanski/interwar_poland_database_website
+Copied from https://github.com/jjkiljanski/interwar_poland_database_website (MIT). public/data/*. Boundaries: 265 powiats, administrative state 1934-10-01. Census tables harmonised to that state proportionally to territory.

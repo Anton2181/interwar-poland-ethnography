@@ -1,0 +1,781 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,total,143161.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,rc,89020.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,gc,41.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,orth,29672.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,ev_aug,79.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,ev_ref,16.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,ev_unsp,84.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,ochr,16183.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,jew,7703.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,onchr,292.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,undet,11.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,r,notgiven,60.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,total,70055.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,rc,43561.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,gc,23.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,orth,14501.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,ev_aug,52.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,ev_ref,10.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,ev_unsp,69.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,ochr,7918.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,jew,3755.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,onchr,136.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,undet,8.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,m,notgiven,22.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,total,73106.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,rc,45459.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,gc,18.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,orth,15171.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,ev_aug,27.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,ev_ref,6.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,ev_unsp,15.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,ochr,8265.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,jew,3948.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,onchr,156.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,undet,3.0,ocr,s021L.json
+Woj_wileńskie,11,BRASŁAWSKI,Brasław (Wieś) . . . JE,pop_exact,total,k,notgiven,38.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,total,159886.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,rc,56895.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,gc,132.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,orth,87986.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,ev_aug,166.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,ev_ref,49.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,ev_uni,9.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,ev_unsp,132.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,ochr,2174.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,jew,11948.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,onchr,304.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,r,notgiven,89.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,total,77725.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,rc,28046.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,gc,84.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,orth,42340.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,ev_aug,123.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,ev_ref,36.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,ev_uni,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,ev_unsp,122.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,ochr,1079.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,jew,5696.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,onchr,150.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,m,notgiven,43.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,total,82161.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,rc,28849.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,gc,48.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,orth,45646.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,ev_aug,43.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,ev_ref,13.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,ev_uni,3.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,ev_unsp,10.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,ochr,1095.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,jew,6252.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,onchr,154.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,total,k,notgiven,46.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,total,15438.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,rc,4019.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,gc,8.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,orth,2730.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,ev_aug,7.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,ev_ref,13.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,ev_unsp,8.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,ochr,60.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,jew,8423.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,onchr,159.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,r,notgiven,11.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,total,7222.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,rc,1923.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,gc,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,orth,1209.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,ev_aug,3.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,ev_ref,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,ev_unsp,4.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,ochr,26.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,jew,3965.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,onchr,75.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,m,notgiven,5.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,total,8216.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,rc,2096.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,gc,2.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,orth,1521.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,ev_aug,4.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,ev_ref,7.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,ev_unsp,4.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,ochr,34.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,jew,4458.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,onchr,84.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,urban,k,notgiven,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,total,144448.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,rc,52876.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,gc,124.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,orth,85256.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,ev_aug,159.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,ev_ref,36.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,ev_uni,9.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,ev_unsp,124.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,ochr,2114.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,jew,3525.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,onchr,145.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,r,notgiven,78.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,total,70503.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,rc,26123.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,gc,78.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,orth,41131.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,ev_aug,120.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,ev_ref,30.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,ev_uni,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,ev_unsp,118.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,ochr,1053.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,jew,1731.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,onchr,75.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,m,notgiven,38.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,total,73945.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,rc,26753.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,gc,46.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,orth,44125.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,ev_aug,39.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,ev_ref,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,ev_uni,3.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,ev_unsp,6.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,ochr,1061.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,jew,1794.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,onchr,70.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,DZIŚNIEŃSKI,Dzisna,pop_exact,rural,k,notgiven,40.0,ocr,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,total,91285.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,rc,21704.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,gc,222.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,orth,62852.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,ev_aug,97.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,ev_ref,33.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,ev_uni,0.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,ev_unsp,63.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,ochr,215.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,jew,5910.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,onchr,168.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,undet,11.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,r,notgiven,10.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,total,91277.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,rc,10056.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,gc,98.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,orth,30295.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,ev_aug,82.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,ev_ref,21.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,ev_uni,47630.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,ev_unsp,24.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,ochr,108.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,jew,2810.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,onchr,138.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,undet,8.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,m,notgiven,7.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,total,8.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,rc,11648.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,gc,124.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,orth,32557.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,ev_aug,15.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,ev_ref,12.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,ev_uni,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,ev_unsp,39.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,ochr,107.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,jew,3100.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,onchr,30.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,undet,3.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,total,k,notgiven,3.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,total,11791.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,rc,5183.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,gc,18.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,orth,3375.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,ev_aug,9.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,ev_ref,9.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,ev_uni,0.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,ev_unsp,12.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,ochr,10.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,jew,3155.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,onchr,18.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,undet,1.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,r,notgiven,1.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,total,5588.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,rc,2512.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,gc,15.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,orth,1570.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,ev_aug,5.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,ev_ref,5.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,ev_uni,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,ev_unsp,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,ochr,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,jew,1476.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,onchr,2.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,undet,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,m,notgiven,0.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,total,6203.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,rc,2671.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,gc,3.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,orth,1805.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,ev_aug,4.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,ev_ref,4.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,ev_uni,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,ev_unsp,16.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,ochr,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,jew,1679.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,onchr,16.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,undet,4.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,urban,k,notgiven,1.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,total,79494.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,rc,16521.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,gc,204.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,orth,59477.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,ev_aug,88.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,ev_ref,24.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,ev_uni,0.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,ev_unsp,51.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,ochr,205.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,jew,2755.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,onchr,150.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,undet,10.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,r,notgiven,9.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,total,79106.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,rc,16144.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,gc,92.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,orth,28725.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,ev_aug,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,ev_ref,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,ev_uni,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,ev_unsp,26.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,ochr,20.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,jew,2741.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,onchr,150.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,undet,7.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,m,notgiven,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,total,388.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,rc,377.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,gc,112.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,orth,30752.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,ev_aug,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,ev_ref,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,ev_uni,,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,ev_unsp,25.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,ochr,185.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,jew,14.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,onchr,0.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,undet,3.0,ocr_unverified,s021L.json
+Woj_wileńskie,11,MOŁODECZAŃSKI,Mołodeczno,pop_exact,rural,k,notgiven,,ocr_unverified,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,total,104612.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,rc,81369.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,gc,29.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,orth,15096.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,ev_aug,38.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,ev_ref,18.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,ev_unsp,10.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,ochr,757.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,jew,7056.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,onchr,146.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,r,notgiven,93.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,total,50585.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,rc,39305.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,gc,12.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,orth,7400.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,ev_aug,19.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,ev_ref,10.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,ev_unsp,5.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,ochr,381.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,jew,3344.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,onchr,68.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,m,notgiven,41.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,total,54027.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,rc,42064.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,gc,17.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,orth,7696.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,ev_aug,19.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,ev_ref,8.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,ev_unsp,5.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,ochr,376.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,jew,3712.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,onchr,78.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,total,k,notgiven,52.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,total,11414.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,rc,6167.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,gc,3.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,orth,897.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,ev_aug,10.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,ev_ref,5.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,ev_unsp,8.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,ochr,16.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,jew,4269.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,onchr,38.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,r,notgiven,1.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,total,5300.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,rc,2843.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,gc,3.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,orth,393.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,ev_aug,5.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,ev_ref,2.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,ev_unsp,4.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,ochr,10.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,jew,2019.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,onchr,21.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,m,notgiven,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,total,6114.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,rc,3324.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,gc,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,orth,504.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,ev_aug,5.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,ev_ref,3.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,ev_unsp,4.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,ochr,6.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,jew,2250.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,onchr,17.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,urban,k,notgiven,1.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,total,93198.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,rc,75202.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,gc,26.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,orth,14199.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,ev_aug,28.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,ev_ref,13.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,ev_unsp,2.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,ochr,741.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,jew,2787.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,onchr,108.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,r,notgiven,92.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,total,45285.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,rc,36462.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,gc,9.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,orth,7007.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,ev_aug,14.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,ev_ref,8.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,ev_unsp,1.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,ochr,371.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,jew,1325.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,onchr,47.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,m,notgiven,41.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,total,47913.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,rc,38740.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,gc,17.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,orth,7192.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,ev_aug,14.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,ev_ref,5.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,ev_unsp,1.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,ochr,370.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,jew,1462.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,onchr,61.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,OSZMIAŃSKI,Oszmiana,pop_1pct,rural,k,notgiven,51.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,total,99907.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,rc,50751.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,gc,18.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,orth,44459.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,ev_aug,13.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,ev_ref,21.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,ev_unsp,10.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,ochr,1568.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,jew,2769.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,onchr,273.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,undet,4.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,r,notgiven,21.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,total,48103.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,rc,24279.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,gc,9.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,orth,21521.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,ev_aug,10.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,ev_ref,12.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,ev_unsp,4.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,ochr,769.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,jew,1345.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,onchr,140.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,undet,3.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,m,notgiven,11.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,total,51804.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,rc,26472.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,gc,9.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,orth,22938.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,ev_aug,3.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,ev_ref,9.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,ev_unsp,6.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,ochr,799.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,jew,1424.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,onchr,133.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,undet,1.0,ocr,s021L.json
+Woj_wileńskie,11,POSTAWSKI,Postawy (Wieś) o,pop_exact,total,k,notgiven,10.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,total,136475.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,rc,117524.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,gc,45.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,orth,1933.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,ev_aug,70.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,ev_ref,58.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,ev_uni,21.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,ev_unsp,39.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,ochr,8687.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,jew,7678.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,onchr,328.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,undet,3.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,r,notgiven,89.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,total,65618.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,rc,56580.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,gc,31.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,orth,943.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,ev_aug,56.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,ev_ref,37.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,ev_uni,19.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,ev_unsp,28.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,ochr,4104.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,jew,3623.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,onchr,147.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,m,notgiven,48.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,total,70857.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,rc,60944.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,gc,14.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,orth,990.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,ev_aug,14.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,ev_ref,21.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,ev_uni,2.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,ev_unsp,11.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,ochr,4583.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,jew,4055.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,onchr,181.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,undet,1.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,total,k,notgiven,41.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,total,12296.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,rc,7757.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,gc,13.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,orth,329.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,ev_aug,24.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,ev_ref,14.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,ev_unsp,4.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,ochr,678.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,jew,3412.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,onchr,59.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,undet,3.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,r,notgiven,3.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,total,5848.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,rc,3707.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,gc,9.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,orth,174.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,ev_aug,16.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,ev_ref,7.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,ev_unsp,2.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,ochr,308.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,jew,1594.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,onchr,26.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,m,notgiven,3.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,total,6448.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,rc,4050.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,gc,4.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,orth,155.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,ev_aug,8.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,ev_ref,7.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,ev_unsp,2.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,ochr,370.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,jew,1818.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,onchr,33.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,undet,1.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,urban,k,notgiven,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,total,124179.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,rc,109767.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,gc,32.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,orth,1604.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,ev_aug,46.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,ev_ref,44.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,ev_uni,21.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,ev_unsp,35.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,ochr,8009.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,jew,4266.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,onchr,269.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,r,notgiven,86.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,total,59770.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,rc,52873.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,gc,22.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,orth,769.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,ev_aug,40.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,ev_ref,30.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,ev_uni,19.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,ev_unsp,26.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,ochr,3796.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,jew,2029.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,onchr,121.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,m,notgiven,45.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,total,64409.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,rc,56894.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,gc,10.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,orth,835.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,ev_aug,6.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,ev_ref,14.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,ev_uni,2.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,ev_unsp,9.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,ochr,4213.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,jew,2237.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,onchr,148.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,ŚWIĘCIAŃSKI,Święciany,pop_exact,rural,k,notgiven,41.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,total,131070.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,rc,53168.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,gc,110.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,orth,70554.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,ev_aug,110.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,ev_ref,21.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,ev_uni,3.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,ev_unsp,159.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,ochr,611.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,jew,6113.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,onchr,158.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,r,notgiven,63.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,total,63998.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,rc,25899.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,gc,61.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,orth,34489.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,ev_aug,88.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,ev_ref,11.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,ev_uni,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,ev_unsp,109.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,ochr,306.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,jew,2925.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,onchr,79.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,m,notgiven,30.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,total,67072.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,rc,27269.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,gc,49.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,orth,36065.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,ev_aug,22.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,ev_ref,10.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,ev_uni,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,ev_unsp,50.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,ochr,305.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,jew,3188.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,onchr,79.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,total,k,notgiven,33.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,total,5720.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,rc,1963.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,gc,9.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,orth,2621.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,ev_aug,21.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,ev_ref,4.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,ev_uni,3.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,ev_unsp,10.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,ochr,6.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,jew,1082.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,onchr,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,r,notgiven,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,total,2994.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,rc,1115.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,gc,8.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,orth,1287.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,ev_aug,18.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,ev_ref,3.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,ev_uni,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,ev_unsp,8.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,ochr,4.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,jew,550.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,onchr,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,m,notgiven,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,total,2726.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,rc,848.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,gc,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,orth,1334.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,ev_aug,3.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,ev_ref,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,ev_uni,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,ev_unsp,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,ochr,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,jew,532.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,onchr,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,urban,k,notgiven,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,total,125350.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,rc,51205.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,gc,101.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,orth,67933.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,ev_aug,89.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,ev_ref,17.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,ev_unsp,149.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,ochr,605.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,jew,5031.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,onchr,158.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,r,notgiven,62.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,total,61004.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,rc,24784.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,gc,53.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,orth,33202.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,ev_aug,70.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,ev_ref,8.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,ev_unsp,101.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,ochr,302.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,jew,2375.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,onchr,79.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,m,notgiven,30.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,total,64346.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,rc,26421.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,gc,48.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,orth,34731.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,ev_aug,19.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,ev_ref,9.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,ev_unsp,48.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,ochr,303.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,jew,2656.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,onchr,79.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,undet,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEJSKI,Wilejka . . . . . . . .F,pop_exact,rural,k,notgiven,32.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,total,214472.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,rc,201053.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,gc,123.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,orth,2865.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,ev_aug,262.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,ev_ref,92.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,ev_uni,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,ev_unsp,101.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,ochr,2390.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,jew,6613.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,onchr,598.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,undet,9.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,r,notgiven,365.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,total,105594.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,rc,99005.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,gc,79.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,orth,1373.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,ev_aug,208.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,ev_ref,53.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,ev_uni,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,ev_unsp,69.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,ochr,1213.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,jew,3145.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,onchr,262.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,undet,6.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,m,notgiven,180.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,total,108878.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,rc,102048.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,gc,44.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,orth,1492.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,ev_aug,54.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,ev_ref,39.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,ev_unsp,32.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,ochr,1177.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,jew,3468.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,onchr,336.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,undet,3.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,total,k,notgiven,185.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,total,9542.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,rc,7862.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,gc,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,orth,369.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,ev_aug,41.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,ev_ref,18.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,ev_uni,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,ev_unsp,17.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,ochr,86.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,jew,871.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,onchr,271.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,undet,3.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,r,notgiven,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,total,4318.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,rc,3580.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,gc,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,orth,155.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,ev_aug,19.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,ev_ref,6.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,ev_uni,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,ev_unsp,10.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,ochr,42.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,jew,392.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,onchr,109.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,undet,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,m,notgiven,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,total,5224.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,rc,4282.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,gc,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,orth,214.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,ev_aug,22.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,ev_ref,12.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,ev_unsp,7.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,ochr,44.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,jew,479.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,onchr,162.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,undet,2.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,urban,k,notgiven,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,total,204930.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,rc,193191.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,gc,121.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,orth,2496.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,ev_aug,221.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,ev_ref,74.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,ev_unsp,84.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,ochr,2304.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,jew,5742.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,onchr,327.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,undet,6.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,r,notgiven,364.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,total,101276.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,rc,95425.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,gc,77.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,orth,1218.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,ev_aug,189.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,ev_ref,47.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,ev_unsp,59.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,ochr,1171.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,jew,2753.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,onchr,153.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,undet,5.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,m,notgiven,179.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,total,103654.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,rc,97766.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,gc,44.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,orth,1278.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,ev_aug,32.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,ev_ref,27.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,ev_uni,0.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,ev_unsp,25.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,ochr,1133.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,jew,2989.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,onchr,174.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,undet,1.0,ocr,s021L.json
+Woj_wileńskie,11,WILEŃSKO-TROCKI,Wilno-Troki,pop_1pct,rural,k,notgiven,185.0,ocr,s021L.json

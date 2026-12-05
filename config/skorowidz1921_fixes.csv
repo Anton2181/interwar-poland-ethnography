@@ -1,0 +1,13 @@
+volume,page,row,action,value,evidence
+kieleckie,p-014,3,name,Będzin,"scan: figures 27 855 are those of 1. Będzin; the name column was read one row low on this page (labels sheared against the number bands)"
+kieleckie,p-014,4,name,Czeladź,scan: 17 202 = 2. Czeladź (labels one row low)
+kieleckie,p-014,5,name,Dąbrowa Górnicza,scan: 39 860 = 3. Dąbrowa Górnicza (OCR 'Gnenawian o ZA')
+kieleckie,p-014,6,name,Sosnowiec,scan: 86 497 = 4. Sosnowiec (OCR 'OK Zawiarnia')
+kieleckie,p-014,7,name,Zawiercie,scan: 29 480 = 5. Zawiercie (OCR 'DJ. ŁAWIEICIE')
+kieleckie,p-015,14,name,Grodziec,"scan: total of 3. Gm. Grodziec, a gmina of one locality (1. Grodziec, os. fab., 8 192), whose own row did not verify"
+kieleckie,p-110,48,total,,"scan: 1. Gm. Bejsce, total row (5 131) read as a town of Pińczów; its localities follow"
+bialostockie,p-086,66,name,Sokółka,scan: 1. Sokółka m-to 6 086 (name not read)
+lwowskie,p-024,55,name,Gródek Jagielloński,"scan: 1. Gródek Jagielloński, m-to 10 491"
+lwowskie,p-048,47,name,Kamionka Wołoska,OCR 'Ia K amionka Wołoska'
+krakowskie,p-045,19,name,Oświęcim,OCR 'Ylswiacim m_tn'
+krakowskie,p-044,23,name,Nowy Targ,OCR 'Nowv Tarz. m-to'

@@ -1,0 +1,219 @@
+reg,unit,unit_type,check_ok,language,group,males,females,both
+87,Vilnius governorate - total population,governorate,True,TOTAL,,790880,800327,1591207
+87,Vilnius governorate - total population,governorate,True,Great Russian,Russian,46286,32337,78623
+87,Vilnius governorate - total population,governorate,True,Ukrainian,Russian,783,136,919
+87,Vilnius governorate - total population,governorate,True,Belarusian,Russian,443028,448875,891903
+87,Vilnius governorate - total population,governorate,True,Russian subtotal,Russian,490097,481348,971445
+87,Vilnius governorate - total population,governorate,True,Polish,Russian,61576,68478,130054
+87,Vilnius governorate - total population,governorate,True,Czech,Other Slavic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,"Serbian, Croatian, Slovenian",Other Slavic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Bulgarian,Other Slavic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Lithuanian,Lithuanian-Latvian dialects,137862,141858,279720
+87,Vilnius governorate - total population,governorate,True,Samogitian,Lithuanian-Latvian dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Latvian,Lithuanian-Latvian dialects,339,132,471
+87,Vilnius governorate - total population,governorate,True,Moldavian and Romanian,Romance languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,French,Romance languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Italian,Romance languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Spanish and Portuguese,Romance languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,German,Romance languages,1799,2074,3873
+87,Vilnius governorate - total population,governorate,True,Swedish,Other Germanic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Norwegian and Danish,Other Germanic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Dutch,Other Germanic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,English,Other Germanic languages,0,0,0
+87,Vilnius governorate - total population,governorate,True,Greek,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Albanian,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Armenian,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Persian,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Tajik,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Talysh,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Tat,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kurdish,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Ossetic,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Hindu,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Gipsy,Other Indo-European dialects,91,91,182
+87,Vilnius governorate - total population,governorate,True,Pashto,Other Indo-European dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Jewish,Other Indo-European dialects,97034,105340,202374
+87,Vilnius governorate - total population,governorate,True,Georgian,Kartvelian dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Imereti,Kartvelian dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Mingrelian,Kartvelian dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Svan,Kartvelian dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kabardian,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Circassian,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Abkhaz,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Chechen,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Ingush,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kistin,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Avar-Andi,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Dargin,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kyurin,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Udi,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kasi-Kumuk and other Lezgian dialects,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Lezgian with no breakdown,Dialects of Caucasian hill-peoples,0,0,0
+87,Vilnius governorate - total population,governorate,True,Finnish,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Votyak,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Karelian,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Izhorian,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Chud,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Estonian,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Lappish,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Zyrian,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Permyak,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Mordovian,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Cheremis,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Vogul,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Ostyak,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Hungarian,Finnish dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Tatar,Turkish-Tatar dialects,1359,610,1969
+87,Vilnius governorate - total population,governorate,True,Bashkir,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Misher,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Teptyar,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Chuvash,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Karachay,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kumyk,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Nogai,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Turkish,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Karapapak,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Turkmen,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kyrgyz-Kaissak,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kara-Kirghiz,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kipchak,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kara-Kalpak,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Sart,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Uzbek,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Taranchi,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kashgar,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Turkic dialects with no breakdown,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Yakut,Turkish-Tatar dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kalmyck,Mongolian-Buryat dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Buryat,Mongolian-Buryat dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Mongolian,Mongolian-Buryat dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Samoyed,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Tungus,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Manchu,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Chukchi,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Koryak,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Kamchadal,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Yukaghir,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Chuvanian,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Eskimo,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Gilyak,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Ainu,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Aleut,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Yenisei Ostyak,Dialects of the other Nothern nations,0,0,0
+87,Vilnius governorate - total population,governorate,True,Chinese,Languages of civilized peoples of the Far East,0,0,0
+87,Vilnius governorate - total population,governorate,True,Korean,Languages of civilized peoples of the Far East,0,0,0
+87,Vilnius governorate - total population,governorate,True,Japanese,Languages of civilized peoples of the Far East,0,0,0
+87,Vilnius governorate - total population,governorate,True,Arabic,Other languages and dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Aisor (Syro-Chaldean),Other languages and dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Other languages,Other languages and dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Persons not specified mother tongue,Other languages and dialects,0,0,0
+87,Vilnius governorate - total population,governorate,True,Remainder (****),Other languages and dialects,723,396,1119
+350,Brest-Litovsk district - total population,district,True,TOTAL,,113920,104512,218432
+350,Brest-Litovsk district - total population,district,True,Great Russian,Russian,12997,4762,17759
+350,Brest-Litovsk district - total population,district,True,Ukrainian,Russian,70838,69723,140561
+350,Brest-Litovsk district - total population,district,True,Belarusian,Russian,2348,1649,3997
+350,Brest-Litovsk district - total population,district,True,Russian subtotal,Russian,86183,76134,162317
+350,Brest-Litovsk district - total population,district,True,Polish,Russian,4010,4505,8515
+350,Brest-Litovsk district - total population,district,True,Czech,Other Slavic languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,"Serbian, Croatian, Slovenian",Other Slavic languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,Bulgarian,Other Slavic languages,12,2,14
+350,Brest-Litovsk district - total population,district,True,Lithuanian,Lithuanian-Latvian dialects,8,8,16
+350,Brest-Litovsk district - total population,district,True,Samogitian,Lithuanian-Latvian dialects,3,1,4
+350,Brest-Litovsk district - total population,district,True,Latvian,Lithuanian-Latvian dialects,262,3,265
+350,Brest-Litovsk district - total population,district,True,Moldavian and Romanian,Romance languages,45,0,45
+350,Brest-Litovsk district - total population,district,True,French,Romance languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,Italian,Romance languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,Spanish and Portuguese,Romance languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,German,Romance languages,288,244,532
+350,Brest-Litovsk district - total population,district,True,Swedish,Other Germanic languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,Norwegian and Danish,Other Germanic languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,Dutch,Other Germanic languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,English,Other Germanic languages,0,0,0
+350,Brest-Litovsk district - total population,district,True,Greek,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Albanian,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Armenian,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Persian,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Tajik,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Talysh,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Tat,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kurdish,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Ossetic,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Hindu,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Gipsy,Other Indo-European dialects,9,6,15
+350,Brest-Litovsk district - total population,district,True,Pashto,Other Indo-European dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Jewish,Other Indo-European dialects,21876,23521,45397
+350,Brest-Litovsk district - total population,district,True,Georgian,Kartvelian dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Imereti,Kartvelian dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Mingrelian,Kartvelian dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Svan,Kartvelian dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kabardian,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Circassian,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Abkhaz,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Chechen,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Ingush,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kistin,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Avar-Andi,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Dargin,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kyurin,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Udi,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kasi-Kumuk and other Lezgian dialects,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Lezgian with no breakdown,Dialects of Caucasian hill-peoples,0,0,0
+350,Brest-Litovsk district - total population,district,True,Finnish,Finnish dialects,12,0,12
+350,Brest-Litovsk district - total population,district,True,Votyak,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Karelian,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Izhorian,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Chud,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Estonian,Finnish dialects,78,6,84
+350,Brest-Litovsk district - total population,district,True,Lappish,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Zyrian,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Permyak,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Mordovian,Finnish dialects,453,0,453
+350,Brest-Litovsk district - total population,district,True,Cheremis,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Vogul,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Ostyak,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Hungarian,Finnish dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Tatar,Turkish-Tatar dialects,465,15,480
+350,Brest-Litovsk district - total population,district,True,Bashkir,Turkish-Tatar dialects,10,0,10
+350,Brest-Litovsk district - total population,district,True,Misher,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Teptyar,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Chuvash,Turkish-Tatar dialects,26,0,26
+350,Brest-Litovsk district - total population,district,True,Karachay,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kumyk,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Nogai,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Turkish,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Karapapak,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Turkmen,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kyrgyz-Kaissak,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kara-Kirghiz,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kipchak,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kara-Kalpak,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Sart,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Uzbek,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Taranchi,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kashgar,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Turkic dialects with no breakdown,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Yakut,Turkish-Tatar dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kalmyck,Mongolian-Buryat dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Buryat,Mongolian-Buryat dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Mongolian,Mongolian-Buryat dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Samoyed,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Tungus,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Manchu,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Chukchi,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Koryak,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Kamchadal,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Yukaghir,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Chuvanian,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Eskimo,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Gilyak,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Ainu,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Aleut,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Yenisei Ostyak,Dialects of the other Nothern nations,0,0,0
+350,Brest-Litovsk district - total population,district,True,Chinese,Languages of civilized peoples of the Far East,0,0,0
+350,Brest-Litovsk district - total population,district,True,Korean,Languages of civilized peoples of the Far East,0,0,0
+350,Brest-Litovsk district - total population,district,True,Japanese,Languages of civilized peoples of the Far East,0,0,0
+350,Brest-Litovsk district - total population,district,True,Arabic,Other languages and dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Aisor (Syro-Chaldean),Other languages and dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Other languages,Other languages and dialects,0,0,0
+350,Brest-Litovsk district - total population,district,True,Persons not specified mother tongue,Other languages and dialects,31,29,60
+350,Brest-Litovsk district - total population,district,True,Remainder (****),Other languages and dialects,149,38,187

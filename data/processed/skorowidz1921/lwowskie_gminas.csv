@@ -1,0 +1,82 @@
+powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
+Bóbrka,I. Miasta,p-016,True,2,0,0,8597.0,8597,False,False,0,"{""bld"": 4513, ""rel_rc"": -1, ""rel_gc"": 1, ""rel_ochr"": -1, ""rel_jew"": 1, ""nat_de"": -1, ""nat_oth"": 1}"
+Bóbrka,II. Gminy,p-016,True,93,5,0,71277.0,69365,False,False,0,"{""bld"": 2020, ""pop"": -1912, ""m"": -1448, ""k"": -1308, ""rel_rc"": -446, ""rel_gc"": -2780, ""rel_ev"": -1, ""rel_ochr"": -1, ""rel_jew"": -179, ""nat_pl"": 509, ""nat_rus"": -4396, ""nat_de"": -7, ""nat_jew"": 494, ""nat_oth"": -2}"
+Bóbrka,III. Obszary dworskie,p-017,True,57,0,0,3407.0,3386,False,False,0,"{""bld"": 343, ""bld_oth"": -2, ""pop"": -21, ""m"": -100, ""k"": 79, ""rel_rc"": 77, ""rel_gc"": -91, ""rel_jew"": -7, ""nat_pl"": -10, ""nat_rus"": -10, ""nat_oth"": -1}"
+Brzozów,I. Miasta,p-018,True,1,0,0,4160.0,4160,True,True,0,{}
+Brzozów,II. Gminy,p-018,True,65,3,0,74765.0,76894,False,False,0,"{""bld"": 23501, ""bld_oth"": -2, ""pop"": 2129, ""m"": 1495, ""k"": 612, ""rel_rc"": 1795, ""rel_gc"": 161, ""rel_ochr"": 1, ""rel_jew"": 177, ""nat_pl"": 1766, ""nat_rus"": 741, ""nat_jew"": 35}"
+Brzozów,III. Obszary dworskie,p-019,True,5,0,0,182.0,182,False,True,0,"{""bld"": 30, ""bld_oth"": -1}"
+Cieszanów,I. Miasta,p-019,True,2,0,0,7551.0,7551,False,True,0,"{""bld"": -930}"
+Cieszanów,II. Gminy,p-019,True,76,8,0,71689.0,71528,False,False,0,"{""bld"": -2698, ""bld_oth"": -4, ""pop"": -161, ""m"": -245, ""k"": -643, ""rel_rc"": -289, ""rel_gc"": -3787, ""rel_ev"": 47, ""rel_ochr"": 1, ""rel_jew"": 3593, ""nat_pl"": 1291, ""nat_rus"": -1392, ""nat_de"": -1, ""nat_jew"": -75}"
+Cieszanów,III. Obszary dworskie,p-020,True,49,2,0,2128.0,2053,False,False,0,"{""bld"": 18, ""bld_oth"": 24, ""pop"": -75, ""m"": -40, ""k"": -15, ""rel_rc"": -32, ""rel_gc"": -33, ""rel_ochr"": -7, ""rel_jew"": -4, ""nat_pl"": -27, ""nat_rus"": -68, ""nat_de"": -1, ""nat_jew"": 28, ""nat_oth"": 13}"
+Dobromiil,I. Miasta,p-021,True,1,0,0,3431.0,3431,True,True,0,{}
+Dobromiil,II. Gminy,p-021,True,95,0,0,65812.0,67042,False,False,0,"{""bld"": 1315, ""pop"": 1230, ""m"": 603, ""k"": 627, ""rel_rc"": 112, ""rel_gc"": 1059, ""rel_ev"": 1, ""rel_ochr"": 1, ""rel_jew"": 58, ""rel_onchr"": -1, ""nat_pl"": 136, ""nat_rus"": 1044, ""nat_jew"": 51, ""nat_oth"": -1}"
+Dobromiil,III. Obszary dworskie,p-022,True,20,1,0,681.0,681,False,False,0,"{""bld"": -1, ""nat_pl"": 11, ""nat_rus"": -11}"
+Drohobycz,I. Miasta,p-023,True,3,0,0,56075.0,56075,False,True,1,"{""bld"": 23941}"
+Drohobycz,II. Gminy,p-023,True,76,1,0,106085.0,105385,False,False,0,"{""bld"": -7362, ""bld_oth"": -57, ""pop"": -700, ""m"": -110, ""k"": 450, ""rel_rc"": -828, ""rel_gc"": 110, ""rel_ev"": 798, ""rel_ochr"": -1, ""rel_jew"": -50, ""nat_pl"": 2, ""nat_de"": -2, ""nat_jew"": -1, ""nat_oth"": 1}"
+Drohobycz,III. Obszary dworskie,p-024,True,34,0,0,1103.0,1103,False,False,0,"{""bld"": 171, ""bld_oth"": -1, ""rel_rc"": 11, ""rel_gc"": -10, ""rel_jew"": -1, ""nat_pl"": 1, ""nat_rus"": -1}"
+Gródek Jagielloński,I. Miasta,p-024,True,2,0,1,12299.0,12299,True,True,0,{}
+Gródek Jagielloński,II. Gminy,p-025,True,68,0,0,58280.0,58280,False,False,0,"{""bld"": 257, ""bld_oth"": -23, ""rel_ev"": 10, ""rel_ochr"": -2, ""rel_jew"": -7, ""rel_onchr"": -1, ""nat_pl"": 61, ""nat_rus"": -60, ""nat_de"": -1}"
+Gródek Jagielloński,III. Obszary dworskie,p-026,True,45,0,0,1679.0,1679,False,False,0,"{""bld"": 224, ""rel_rc"": 3, ""rel_gc"": -3, ""nat_rus"": -1, ""nat_oth"": 1}"
+Jarosław,I. Miasta,p-026,True,3,0,0,23704.0,23704,False,True,0,"{""bld_oth"": -1}"
+Jarosław,II. Gminy,p-026,True,113,2,0,110482.0,113282,False,False,0,"{""bld"": 5289, ""bld_oth"": -13, ""pop"": 2800, ""m"": 1276, ""k"": 1479, ""rel_rc"": 1901, ""rel_gc"": 875, ""rel_ochr"": -1, ""rel_jew"": -14, ""rel_onchr"": -1, ""nat_pl"": 3617, ""nat_rus"": -898, ""nat_jew"": 35}"
+Jarosław,III. Obszary dworskie,p-028,True,76,3,0,3541.0,3592,False,False,0,"{""bld"": 21, ""bld_oth"": -2, ""pop"": 51, ""m"": 2, ""k"": 43, ""rel_rc"": 47, ""rel_gc"": 1, ""nat_pl"": 48, ""nat_rus"": 1, ""nat_de"": -1}"
+Jaworów,I. Miasta,p-029,True,2,0,0,10299.0,10299,False,True,0,"{""bld"": 14393}"
+Jaworów,II. Gminy,p-029,True,71,1,0,69463.0,69636,False,False,0,"{""bld"": 4967, ""bld_oth"": -1, ""pop"": 173, ""m"": 95, ""k"": 78, ""rel_rc"": 107, ""rel_gc"": 31, ""rel_ev"": 1, ""rel_ochr"": 3, ""rel_jew"": 31, ""nat_pl"": 114, ""nat_rus"": 47, ""nat_de"": 12}"
+Jaworów,III. Obszary dworskie,p-030,True,38,1,0,1069.0,1069,False,False,0,"{""bld"": 172, ""rel_rc"": -11, ""rel_ev"": 11, ""nat_pl"": 2, ""nat_rus"": -1, ""nat_oth"": -1}"
+Kolbuszowa,I. Miasta,p-031,True,2,0,0,6415.0,6415,True,True,0,{}
+Kolbuszowa,II. Gminy,p-031,True,63,4,0,60667.0,60667,False,False,0,"{""bld"": 7030, ""m"": -580, ""k"": -1301, ""rel_rc"": -1665, ""rel_gc"": 20, ""rel_ev"": -11, ""rel_jew"": -44, ""nat_pl"": 1, ""nat_rus"": -2, ""nat_de"": -9, ""nat_jew"": -25, ""nat_oth"": 1}"
+Kolbuszowa,III. Obszary dworskie,p-032,False,0,0,0,,0,,,0,{}
+Krosno,I. Miasta,p-032,True,2,0,0,8369.0,8369,False,True,0,"{""bld_oth"": -1}"
+Krosno,II. Gminy,p-032,True,86,6,0,72579.0,71378,False,False,0,"{""bld"": 3139, ""bld_oth"": -5, ""pop"": -1201, ""m"": -595, ""k"": -479, ""rel_rc"": -394, ""rel_gc"": -890, ""rel_ev"": -1, ""rel_jew"": 12, ""nat_pl"": 400, ""nat_rus"": -968, ""nat_de"": -8, ""nat_jew"": -31, ""nat_oth"": 97, ""nat_unk"": 1}"
+Krosno,III. Obszary dworskie,p-033,False,0,0,0,,0,,,0,{}
+Lisko,I. Miasta,p-033,True,2,0,0,7040.0,7040,False,False,0,"{""bld"": -80, ""bld_oth"": -1, ""rel_rc"": 1, ""rel_gc"": 1, ""rel_ochr"": -2}"
+Lisko,II. Gminy,p-033,True,158,4,0,83704.0,83891,False,False,0,"{""bld"": -64, ""bld_oth"": -3, ""pop"": 187, ""m"": -133, ""k"": -17, ""rel_rc"": 289, ""rel_gc"": 26, ""rel_ev"": -1, ""rel_ochr"": -2, ""rel_jew"": 710, ""nat_pl"": 362, ""nat_rus"": 829, ""nat_de"": -1, ""nat_jew"": -1, ""nat_oth"": -2, ""nat_unk"": 1}"
+Lisko,III. Obszary dworskie,p-036,True,72,1,0,1832.0,1830,False,False,0,"{""bld"": 82, ""pop"": -2, ""k"": -2, ""rel_rc"": 18, ""rel_gc"": -20, ""nat_pl"": 9, ""nat_rus"": -10, ""nat_oth"": -1}"
+Lwów,I. Miasta,p-037,True,2,0,0,3075.0,3075,True,True,0,{}
+Lwów,II. Gminy,p-037,True,135,3,0,143279.0,143501,False,False,0,"{""bld"": 9336, ""bld_oth"": -4, ""pop"": 222, ""m"": -7, ""k"": -425, ""rel_rc"": -673, ""rel_gc"": -1127, ""rel_ev"": 702, ""rel_ochr"": 2, ""rel_jew"": 172, ""rel_onchr"": -1, ""nat_pl"": 412, ""nat_rus"": -1524, ""nat_de"": 153, ""nat_jew"": 28, ""nat_oth"": 85}"
+Lwów,III. Obszary dworskie,p-039,True,91,1,0,3197.0,3176,False,False,0,"{""bld"": -3, ""pop"": -21, ""m"": -4, ""k"": -17, ""rel_rc"": 1, ""rel_gc"": -10, ""rel_ev"": 1, ""rel_ochr"": 1, ""rel_jew"": -10, ""rel_onchr"": -4, ""nat_pl"": -22, ""nat_jew"": 1}"
+Łańcut,I. Miasta,p-040,True,2,0,0,9581.0,9581,False,False,0,"{""rel_ev"": 1, ""rel_ochr"": -3, ""rel_jew"": 2}"
+Łańcut,II. Gminy,p-040,True,66,0,0,79561.0,79561,False,False,0,"{""bld"": -347, ""bld_oth"": -12, ""rel_rc"": 1, ""rel_gc"": 2, ""rel_ochr"": -3, ""rel_jew"": 1, ""rel_onchr"": -1, ""nat_rus"": 1, ""nat_oth"": -1}"
+Łańcut,III. Obszary dworskie,p-041,False,0,0,0,,0,,,0,{}
+Mościska,I. Miasta,p-041,True,2,0,0,8958.0,8958,True,True,0,{}
+Mościska,II. Gminy,p-041,True,76,1,0,73611.0,73611,False,False,0,"{""bld"": -516, ""bld_oth"": -53, ""rel_gc"": 1, ""rel_ochr"": -1, ""rel_jew"": -8, ""nat_rus"": 1, ""nat_jew"": 1, ""nat_oth"": -3}"
+Mościska,III. Obszary dworskie,p-042,True,50,0,0,1507.0,1507,False,False,0,"{""bld"": -5, ""bld_oth"": -1, ""rel_rc"": 1, ""rel_gc"": -1, ""nat_rus"": 1, ""nat_de"": -1}"
+Nisko,I. Miasta,p-043,True,3,0,0,9900.0,9900,True,True,0,{}
+Nisko,II. Gminy,p-043,True,58,0,0,49923.0,49923,False,False,0,"{""bld"": 234, ""bld_oth"": -56, ""nat_pl"": 1, ""nat_rus"": -1}"
+Nisko,III. Obszary dworskie,p-044,True,11,0,1,1102.0,1102,False,True,0,"{""bld_oth"": 4}"
+Przemyśl,I. Miasta,p-044,True,2,0,0,49823.0,49823,False,False,0,"{""bld_oth"": 10, ""rel_ochr"": 1, ""rel_unk"": -1, ""nat_de"": 1, ""nat_unk"": -1}"
+Przemyśl,II. Gminy,p-044,True,132,1,0,94359.0,99859,False,False,0,"{""bld"": 2285, ""bld_oth"": -23, ""pop"": 5500, ""m"": 2280, ""k"": 2562, ""rel_rc"": 2108, ""rel_gc"": 2516, ""rel_ev"": 86, ""rel_jew"": 203, ""rel_onchr"": 1, ""nat_pl"": 3370, ""nat_rus"": 1559, ""nat_jew"": 25, ""nat_oth"": -5}"
+Przemyśl,III. Obszary dworskie,p-046,True,65,2,0,2414.0,2403,False,False,0,"{""bld"": -18, ""bld_oth"": -3, ""pop"": -11, ""k"": -11, ""rel_rc"": -5, ""rel_gc"": -11, ""rel_ev"": 1, ""rel_ochr"": -1, ""rel_jew"": -3, ""nat_pl"": -4, ""nat_rus"": -13, ""nat_jew"": -1, ""nat_oth"": -1}"
+Przeworsk,I. Miasta,p-047,True,2,0,0,5767.0,5767,False,False,0,"{""rel_ochr"": 1, ""rel_unk"": -1}"
+Przeworsk,II. Gminy,p-047,True,47,1,0,51861.0,53176,False,False,0,"{""bld"": 5530, ""pop"": 1315, ""m"": 1265, ""k"": 544, ""rel_rc"": 1100, ""rel_ochr"": -2, ""rel_jew"": 8, ""nat_pl"": 1119, ""nat_rus"": 1, ""nat_de"": -1, ""nat_oth"": -3, ""nat_unk"": 1}"
+Przeworsk,III. Obszary dworskie,p-048,False,0,0,0,,0,,,0,{}
+Rawa Ruska,I. Miasta,p-048,True,3,0,0,15008.0,15008,False,False,0,"{""bld_oth"": -14, ""rel_ochr"": 2, ""rel_onchr"": -2}"
+Rawa Ruska,II. Gminy,p-048,True,82,6,0,88490.0,92297,False,False,0,"{""bld"": 3919, ""bld_oth"": -14, ""pop"": 3807, ""m"": 1765, ""k"": 2466, ""rel_rc"": -20, ""rel_gc"": 4409, ""rel_ochr"": 3, ""rel_jew"": -574, ""nat_pl"": 891, ""nat_rus"": 4869, ""nat_jew"": -567, ""nat_oth"": -2}"
+Rawa Ruska,III. Obszary dworskie,p-049,True,48,0,0,3109.0,3109,False,False,0,"{""bld"": -55, ""bld_oth"": -2, ""rel_rc"": 3, ""rel_gc"": 1, ""rel_ev"": -4, ""rel_ochr"": -1, ""rel_jew"": 1, ""nat_pl"": 1, ""nat_rus"": 1, ""nat_de"": -1, ""nat_oth"": -1}"
+Rudki,I. Miasta,p-050,True,2,0,0,8461.0,8461,True,True,0,{}
+Rudki,II. Gminy,p-050,True,74,3,0,64006.0,64602,False,False,0,"{""bld"": 4414, ""bld_oth"": -2, ""pop"": 596, ""m"": 188, ""k"": 777, ""rel_rc"": 327, ""rel_gc"": 153, ""rel_ev"": -1, ""rel_ochr"": -3, ""rel_jew"": 14, ""nat_pl"": 269, ""nat_rus"": 319, ""nat_jew"": -5, ""nat_oth"": -1, ""nat_unk"": -1}"
+Rudki,III. Obszary dworskie,p-051,True,41,1,0,996.0,985,False,False,0,"{""bld"": 13, ""bld_oth"": -3, ""pop"": -11, ""m"": -10, ""k"": -10, ""rel_rc"": 7, ""rel_gc"": -8, ""rel_ev"": -8, ""rel_ochr"": -2, ""nat_pl"": -6, ""nat_rus"": 200, ""nat_de"": -206, ""nat_oth"": -1, ""nat_unk"": 2}"
+Rzeszów,I. Miasta,p-052,True,4,0,0,35451.0,35451,False,False,0,"{""bld"": 8111, ""nat_jew"": 1, ""nat_oth"": -1}"
+Rzeszów,II. Gminy,p-052,True,87,3,0,106607.0,104617,False,False,0,"{""bld"": 13909, ""bld_oth"": 17, ""pop"": -1990, ""m"": -500, ""k"": -2267, ""rel_rc"": -2260, ""rel_gc"": 55, ""rel_ev"": -2, ""rel_ochr"": 2, ""rel_jew"": -80, ""rel_unk"": -6, ""nat_pl"": -2799, ""nat_de"": 7, ""nat_jew"": 804, ""nat_oth"": -2}"
+Rzeszów,III. Obszary dworskie,p-053,False,0,0,0,,0,,,0,{}
+Sambor,I. Miasta,p-053,True,1,0,0,19417.0,19417,True,True,0,{}
+Sambor,II. Gminy,p-053,True,88,0,0,84380.0,84380,False,False,0,"{""bld"": 51786, ""bld_oth"": -4, ""rel_ochr"": -1, ""rel_jew"": 1, ""nat_pl"": -10, ""nat_rus"": 3, ""nat_jew"": 7}"
+Sambor,III. Obszary dworskie,p-054,True,39,3,0,1223.0,1190,False,False,0,"{""bld"": -47, ""pop"": -33, ""k"": -23, ""rel_rc"": 8, ""rel_gc"": -50, ""rel_ochr"": 4, ""rel_jew"": 5, ""nat_pl"": 3, ""nat_rus"": -30, ""nat_jew"": -7}"
+Sanok,I. Miasta,p-055,True,2,0,0,13184.0,13184,False,False,0,"{""bld"": -900, ""rel_jew"": 1, ""rel_onchr"": -1}"
+Sanok,II. Gminy,p-055,True,137,5,0,88676.0,88329,False,False,0,"{""bld"": 4110, ""bld_oth"": -11, ""pop"": -347, ""m"": 14, ""k"": -650, ""rel_rc"": -2895, ""rel_gc"": 414, ""rel_ochr"": -2, ""rel_jew"": 503, ""rel_unk"": -1, ""nat_pl"": -1515, ""nat_rus"": 978, ""nat_de"": -3, ""nat_jew"": -34, ""nat_oth"": 75}"
+Sanok,III. Obszary dworskie,p-057,True,9,0,0,307.0,307,False,True,0,"{""bld_oth"": -1}"
+Sokai,I. Miasta,p-057,True,2,0,0,14331.0,14331,False,False,0,"{""bld_oth"": -1, ""rel_ev"": -1, ""rel_ochr"": 1}"
+Sokai,II. Gminy,p-057,True,102,2,0,79820.0,80679,False,False,0,"{""bld"": 4497, ""bld_oth"": -53, ""pop"": 859, ""rel_rc"": 6, ""rel_gc"": -27, ""rel_ochr"": -4, ""rel_jew"": 46, ""nat_pl"": 13, ""nat_rus"": 48, ""nat_jew"": 6, ""nat_oth"": -6}"
+Sokai,III. Obszary dworskie,p-059,True,78,4,0,5221.0,5237,False,False,0,"{""bld"": 482, ""pop"": 16, ""m"": 8, ""k"": 4, ""rel_rc"": -54, ""rel_gc"": 78, ""rel_ev"": -2, ""rel_ochr"": 3, ""rel_jew"": -7, ""rel_unk"": 1, ""nat_pl"": 14, ""nat_rus"": 31, ""nat_unk"": 4}"
+Stary Sambor,I. Miasta,p-060,True,3,0,0,8138.0,8138,False,True,0,"{""bld_oth"": -1}"
+Stary Sambor,II. Gminy,p-060,True,56,0,0,45630.0,45175,False,False,0,"{""bld"": 603, ""bld_oth"": -1, ""pop"": -455, ""m"": -213, ""k"": -242, ""rel_rc"": 1, ""rel_gc"": -430, ""rel_jew"": -26, ""nat_pl"": -24, ""nat_rus"": -429, ""nat_oth"": -2}"
+Stary Sambor,III. Obszary dworskie,p-061,True,23,0,0,1002.0,1002,False,True,1,"{""bld"": -16, ""bld_oth"": -1}"
+Strzyżów,I. Miasta,p-061,True,1,0,0,2188.0,2188,False,False,0,"{""bld"": -181, ""rel_gc"": 1, ""rel_ochr"": -1}"
+Strzyżów,II. Gminy,p-061,True,63,1,0,54645.0,54645,False,False,0,"{""bld"": 11965, ""bld_oth"": -3, ""rel_rc"": 4, ""rel_gc"": -2, ""rel_ochr"": -2, ""rel_jew"": -11, ""nat_rus"": 3, ""nat_de"": -1, ""nat_jew"": -10, ""nat_oth"": -2}"
+Strzyżów,III. Obszary dworskie,p-062,False,0,0,0,,0,,,0,{}
+Tarnobrzeg,I. Miasta,p-062,True,3,0,0,7663.0,7663,False,False,0,"{""bld"": 2746, ""nat_rus"": 1, ""nat_oth"": -1}"
+Tarnobrzeg,II. Gminy,p-062,True,88,8,0,63829.0,66922,False,False,0,"{""bld"": 373978, ""bld_oth"": 3, ""pop"": 3093, ""m"": 1634, ""k"": 1223, ""rel_rc"": 2950, ""rel_gc"": 34, ""rel_ochr"": 3, ""rel_jew"": 56, ""nat_pl"": 3067, ""nat_rus"": -5, ""nat_jew"": 3, ""nat_oth"": 1, ""nat_unk"": 1}"
+Tarnobrzeg,III. Obszary dworskie,p-064,False,0,0,0,,0,,,0,{}
+Żółkiew,I. Miasta,p-064,True,3,0,0,14548.0,14548,False,False,0,"{""rel_rc"": -1, ""rel_jew"": 1}"
+Żółkiew,II. Gminy,p-064,True,84,7,0,74433.0,75276,False,False,0,"{""bld"": 3395, ""pop"": 843, ""m"": 358, ""k"": 465, ""rel_rc"": 126, ""rel_gc"": 638, ""rel_ev"": 1, ""rel_ochr"": -3, ""rel_jew"": 65, ""nat_pl"": 573, ""nat_rus"": 238, ""nat_jew"": 13}"
+Żółkiew,III. Obszary dworskie,p-065,True,45,0,0,1580.0,1579,False,False,0,"{""bld"": 39, ""pop"": -1, ""k"": -1, ""rel_rc"": -11, ""rel_ochr"": 10, ""nat_pl"": -2, ""nat_rus"": -1, ""nat_de"": 1, ""nat_oth"": 1}"

@@ -1,0 +1,49 @@
+powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
+Bohorodczany,I. Miasta,p-015,True,1,0,0,2615,2615,True,True,0,{}
+Bohorodczany,II. Gminy,p-015,True,36,0,0,53925,53925,False,True,1,"{""bld"": 3019, ""bld_oth"": -2}"
+Bohorodczany,III. Obszary dworskie,p-015,True,7,0,0,305,305,True,True,1,{}
+Dolina,I. Miasta,p-015,True,3,0,0,15182,15182,False,False,0,"{""rel_ochr"": -1, ""rel_onchr"": 1}"
+Dolina,II. Gminy,p-016,True,87,0,0,85649,87763,False,False,0,"{""bld"": 21723, ""bld_oth"": -1, ""pop"": 2114, ""m"": 1013, ""k"": 1101, ""rel_rc"": 38, ""rel_gc"": 1923, ""rel_ev"": -2, ""rel_jew"": 155, ""nat_pl"": 163, ""nat_rus"": 1954, ""nat_de"": -6, ""nat_jew"": -7, ""nat_oth"": 10}"
+Dolina,III. Obszary dworskie,p-017,True,14,1,0,596,577,False,False,1,"{""pop"": -19, ""m"": -12, ""k"": -7, ""rel_rc"": -4, ""rel_gc"": -15, ""rel_ochr"": -1, ""rel_jew"": 1, ""nat_pl"": 2, ""nat_rus"": -23, ""nat_oth"": -1, ""nat_unk"": 3}"
+Horodenka,I. Miasta,p-017,True,1,0,0,9907,9907,False,False,0,"{""rel_ev"": -1, ""rel_ochr"": 1, ""nat_de"": 2, ""nat_oth"": -2}"
+Horodenka,II. Gminy,p-017,True,50,1,0,72078,72367,False,False,0,"{""bld"": 4267, ""bld_oth"": -5, ""pop"": 289, ""m"": 144, ""k"": 655, ""rel_rc"": -46, ""rel_gc"": 355, ""rel_ochr"": -3, ""rel_jew"": 3, ""nat_pl"": 1005, ""nat_rus"": -577, ""nat_de"": -1}"
+Horodenka,III. Obszary dworskie,p-018,True,45,1,0,1685,1684,False,False,0,"{""bld"": -27, ""bld_oth"": -1, ""pop"": -1, ""m"": -1, ""rel_rc"": 23, ""rel_ev"": -11, ""rel_jew"": -13, ""nat_pl"": -1}"
+Kałusz,I. Miasta,p-019,True,1,0,0,6619,6619,True,True,0,{}
+Kałusz,II. Gminy,p-019,True,69,0,0,80622,80622,False,False,0,"{""bld"": 7226, ""bld_oth"": -5, ""rel_rc"": -2, ""rel_gc"": 1, ""rel_ev"": 11, ""rel_jew"": -10, ""nat_pl"": 4, ""nat_rus"": 7, ""nat_de"": 1, ""nat_jew"": -11, ""nat_oth"": -1}"
+Kałusz,III. Obszary dworskie,p-020,True,49,0,0,627,623,False,False,0,"{""bld"": -11, ""bld_oth"": -1, ""pop"": -4, ""k"": -4, ""rel_rc"": -4, ""nat_pl"": -4}"
+Kołomyja,I. Miasta,p-020,True,1,0,0,41097,41097,False,True,0,"{""bld"": -3706}"
+Kołomyja,II. Gminy,p-020,True,60,1,0,76957,78756,False,False,0,"{""bld"": 19180, ""bld_oth"": -1, ""pop"": 1799, ""m"": 71, ""k"": 898, ""rel_rc"": 1070, ""rel_gc"": 699, ""rel_jew"": 30, ""nat_pl"": 131, ""nat_rus"": 1668}"
+Kołomyja,III. Obszary dworskie,p-021,True,37,1,0,1226,1198,False,False,0,"{""bld"": -25, ""pop"": -28, ""m"": -13, ""k"": -15, ""rel_rc"": -12, ""rel_gc"": -9, ""rel_ochr"": -1, ""rel_jew"": -6, ""nat_pl"": -24, ""nat_rus"": -5, ""nat_oth"": 1}"
+Kosów,I. Miasta,p-022,True,2,0,0,9738,8738,False,False,0,"{""bld"": -638, ""pop"": -1000, ""m"": -1000, ""rel_rc"": 1, ""rel_gc"": -1000, ""rel_ochr"": -1, ""nat_rus"": -1000}"
+Kosów,II. Gminy,p-022,True,40,0,0,67483,67483,False,False,0,"{""bld"": 16349, ""bld_oth"": -7, ""rel_gc"": 2, ""rel_ev"": -1, ""rel_ochr"": -2, ""rel_jew"": 1}"
+Kosów,III. Obszary dworskie,p-023,True,0,0,0,0,0,True,True,0,{}
+Nadwórna,I. Miasta,p-023,True,2,0,0,12035,12035,True,True,0,{}
+Nadwórna,II. Gminy,p-023,True,38,1,0,66216,71346,False,False,0,"{""bld"": -217, ""bld_oth"": -1, ""pop"": 5130, ""m"": 2404, ""k"": 2726, ""rel_rc"": 602, ""rel_gc"": 3971, ""rel_ev"": 8, ""rel_ochr"": -2, ""rel_jew"": 552, ""rel_onchr"": -1, ""nat_pl"": 914, ""nat_rus"": 3763, ""nat_de"": 11, ""nat_jew"": 441, ""nat_oth"": 1}"
+Nadwórna,III. Obszary dworskie,p-023,True,14,0,0,153,153,False,True,0,"{""bld"": -19}"
+Peczeniżyn,I. Miasta,p-024,True,1,0,0,5984,5984,False,False,0,"{""nat_pl"": 1, ""nat_de"": -1}"
+Peczeniżyn,II. Gminy,p-024,True,21,0,0,37101,37101,False,False,0,"{""bld"": 21937, ""bld_oth"": -10, ""rel_rc"": -1, ""rel_ev"": -2, ""rel_ochr"": 2, ""rel_jew"": 1, ""nat_pl"": 1000, ""nat_rus"": -1000}"
+Peczeniżyn,III. Obszary dworskie,p-024,True,0,0,0,0,0,True,True,0,{}
+Rohatyn,I. Miasta,p-024,True,3,0,0,11503,11503,False,False,0,"{""nat_pl"": 1, ""nat_de"": -1}"
+Rohatyn,II. Gminy,p-024,True,99,0,0,95289,95289,False,False,0,"{""bld"": 4096, ""bld_oth"": -11, ""rel_rc"": -1, ""rel_jew"": 1}"
+Rohatyn,III. Obszary dworskie,p-026,True,69,2,0,2742,2742,False,True,1,"{""bld"": 221, ""bld_oth"": -1}"
+Skole,I. Miasta,p-027,True,1,0,0,5989,5989,True,True,0,{}
+Skole,II. Gminy,p-027,True,49,0,0,41604,41604,False,False,0,"{""bld"": 826, ""bld_oth"": -5, ""rel_ev"": -1, ""rel_ochr"": 1, ""nat_pl"": 1, ""nat_rus"": 1, ""nat_oth"": -2}"
+Skole,III. Obszary dworskie,p-028,True,45,1,0,457,457,False,False,0,"{""bld"": 117, ""rel_rc"": 1, ""rel_gc"": -1}"
+Stanisławów,I. Miasta,p-028,True,3,0,0,48200,48200,True,True,0,{}
+Stanisławów,II. Gminy,p-028,True,76,1,0,84885,85693,False,False,0,"{""bld"": 2022, ""bld_oth"": -21, ""pop"": 808, ""m"": 311, ""k"": 839, ""rel_rc"": 17, ""rel_gc"": 586, ""rel_ev"": 1, ""rel_ochr"": -2, ""rel_jew"": 55, ""rel_onchr"": 9, ""nat_pl"": 62, ""nat_rus"": 1973, ""nat_jew"": 13, ""nat_oth"": -1}"
+Stanisławów,III. Obszary dworskie,p-029,True,0,0,0,0,0,True,True,0,{}
+Stryj,I. Miasta,p-030,True,1,0,0,27358,27358,True,True,0,{}
+Stryj,II. Gminy,p-030,True,51,0,0,43902,43902,False,False,0,"{""bld"": -324, ""bld_oth"": 72, ""rel_gc"": 5, ""rel_ev"": -5}"
+Stryj,III. Obszary dworskie,p-030,True,36,1,0,1283,1283,False,False,0,"{""bld"": 96, ""rel_rc"": 1, ""rel_gc"": -11, ""rel_ev"": 1, ""rel_ochr"": -1, ""rel_jew"": 10, ""nat_de"": -1, ""nat_oth"": 1}"
+Śniatyn,I. Miasta,p-031,True,2,0,0,14180,14180,False,False,0,"{""bld"": 17788, ""bld_oth"": -1, ""rel_ochr"": 1, ""rel_onchr"": -1}"
+Śniatyn,II. Gminy,p-031,True,40,0,0,64018,64018,False,False,0,"{""bld"": 8806, ""bld_oth"": -2, ""rel_gc"": 1, ""rel_ev"": -1, ""rel_ochr"": -1, ""rel_jew"": 1}"
+Śniatyn,III. Obszary dworskie,p-032,True,29,0,0,1026,1026,False,False,0,"{""bld"": 107, ""rel_ev"": 1, ""rel_ochr"": -1}"
+Tłumacz,I. Miasta,p-032,True,2,0,0,12815,12815,True,True,0,{}
+Tłumacz,II. Gminy,p-032,True,67,1,0,90715,90812,False,False,0,"{""bld"": 5878, ""bld_oth"": 14, ""pop"": 97, ""m"": 569, ""k"": -584, ""rel_rc"": 233, ""rel_gc"": -714, ""rel_ev"": -1, ""rel_ochr"": 2, ""rel_jew"": 484, ""nat_pl"": 539, ""nat_rus"": -316, ""nat_jew"": 5, ""nat_oth"": 1}"
+Tłumacz,III. Obszary dworskie,p-033,True,47,0,1,1145,1145,False,True,0,"{""bld"": 193}"
+Turka,I. Miasta,p-034,True,1,0,0,10030,10030,False,False,0,"{""nat_de"": 1, ""nat_oth"": -1}"
+Turka,II. Gminy,p-034,True,73,1,0,65960,65960,False,False,0,"{""bld"": -250, ""bld_oth"": -11, ""rel_rc"": 2, ""rel_gc"": 1, ""rel_ev"": -13, ""rel_ochr"": -3, ""rel_jew"": 9, ""nat_pl"": 9, ""nat_de"": 1, ""nat_jew"": -9, ""nat_oth"": -1}"
+Turka,III. Obszary dworskie,p-035,True,41,2,0,655,655,False,False,0,"{""bld"": 42, ""rel_rc"": -3, ""rel_gc"": 2, ""rel_jew"": -5, ""nat_rus"": 1}"
+Żydaczów,I. Miasta,p-036,True,4,0,0,12707,12707,False,False,0,"{""rel_gc"": 1, ""rel_ev"": -1}"
+Żydaczów,II. Gminy,p-036,True,74,2,0,62913,62915,False,False,0,"{""bld"": 29023, ""bld_oth"": -1, ""pop"": 2, ""m"": 9, ""k"": 3, ""rel_rc"": 11, ""rel_gc"": 1, ""rel_ev"": -11, ""rel_ochr"": -1, ""rel_jew"": -7, ""nat_pl"": -48, ""nat_rus"": -199, ""nat_oth"": -1}"
+Żydaczów,III. Obszary dworskie,p-037,True,25,3,0,1404,1404,False,False,0,"{""bld"": 62, ""nat_pl"": 27, ""nat_rus"": -8, ""nat_de"": -7, ""nat_jew"": -12}"

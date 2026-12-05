@@ -1,0 +1,1912 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,total,56287.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,pl,50990.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,ukr,6.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,rus,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,ru,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,lit,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,de,5100.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,yi,96.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,other,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,r,notgiven,75.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,total,27654.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,pl,25166.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,ukr,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,ru,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,de,2382.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,yi,54.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,other,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,m,notgiven,34.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,total,28633.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,pl,25824.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,ukr,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,ru,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,lit,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,de,2718.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,yi,42.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,total,k,notgiven,41.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,total,11218.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,pl,10667.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,ru,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,de,447.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,yi,82.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,r,notgiven,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,total,5483.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,pl,5234.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,de,193.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,yi,44.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,m,notgiven,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,total,5735.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,pl,5433.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,ukr,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,ru,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,de,254.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,yi,38.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,urban,k,notgiven,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,total,45069.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,pl,40323.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,ukr,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,ru,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,lit,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,de,4653.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,yi,14.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,other,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,r,notgiven,64.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,total,22171.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,pl,19932.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,ukr,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,ru,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,de,2189.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,yi,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,m,notgiven,30.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,total,22898.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,pl,20391.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,ukr,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,lit,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,de,2464.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,yi,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,BRODNICKI,Brodnica,pop_exact,rural,k,notgiven,34.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,total,52765.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,pl,44700.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,ukr,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,ru,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,lit,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,de,7930.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,yi,23.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,other,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,r,notgiven,90.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,total,25521.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,pl,21754.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,ukr,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,ru,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,de,3692.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,yi,12.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,other,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,m,notgiven,49.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,total,27244.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,pl,22946.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,lit,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,de,4238.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,yi,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,total,k,notgiven,41.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,total,12455.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,pl,11768.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,ru,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,de,655.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,yi,21.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,r,notgiven,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,total,5781.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,pl,5454.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,ru,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,de,310.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,yi,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,m,notgiven,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,total,6674.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,pl,6314.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,ukr,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,de,345.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,yi,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,urban,k,notgiven,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,total,40310.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,pl,32932.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,ukr,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,ru,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,lit,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,de,7275.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,yi,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,other,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,r,notgiven,86.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,total,19740.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,pl,16300.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,ukr,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,ru,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,de,3382.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,yi,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,other,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,m,notgiven,47.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,total,20570.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,pl,16632.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,lit,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,de,3893.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,yi,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHEŁMIŃSKI,Chełmno,pop_exact,rural,k,notgiven,39.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,total,76935.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,pl,68999.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,ukr,18.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,rus,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,lit,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,de,7631.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,yi,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,other,24.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,r,notgiven,235.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,total,37723.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,pl,34168.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,ukr,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,rus,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,bel,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,lit,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,de,3410.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,yi,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,other,14.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,m,notgiven,103.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,total,39212.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,pl,34831.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,ukr,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,de,4221.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,yi,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,other,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,total,k,notgiven,132.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,total,21859.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,pl,19755.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,ukr,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,ru,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,de,2035.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,yi,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,other,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,r,notgiven,47.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,total,10637.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,pl,9796.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,ukr,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,bel,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,ru,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,de,809.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,yi,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,other,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,m,notgiven,20.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,total,11222.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,pl,9959.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,ukr,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,de,1226.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,yi,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,urban,k,notgiven,27.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,total,55076.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,pl,49244.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,ukr,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,rus,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,ru,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,lit,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,de,5596.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,other,21.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,r,notgiven,188.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,total,27086.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,pl,24372.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,ukr,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,rus,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,ru,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,lit,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,de,2601.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,other,12.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,m,notgiven,83.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,total,27990.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,pl,24872.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,ukr,6.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,de,2995.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,other,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,CHOJNICKI,Chojnice,pop_exact,rural,k,notgiven,105.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,total,42716.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,pl,39645.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,ukr,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,rus,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,bel,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,ru,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,de,2862.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,yi,108.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,he,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,r,notgiven,65.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,total,21004.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,pl,19554.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,ukr,6.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,ru,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,de,1351.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,yi,49.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,he,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,m,notgiven,29.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,total,21712.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,pl,20091.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,ukr,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,rus,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,de,1511.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,yi,59.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,he,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,total,k,notgiven,36.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,total,9140.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,pl,8424.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,ukr,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,ru,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,de,609.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,yi,74.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,he,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,r,notgiven,18.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,total,4449.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,pl,4142.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,ukr,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,ru,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,de,255.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,yi,34.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,he,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,m,notgiven,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,total,4691.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,pl,4282.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,ukr,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,de,354.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,yi,40.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,he,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,urban,k,notgiven,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,total,33576.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,pl,31221.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,ukr,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,rus,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,bel,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,ru,6.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,de,2253.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,yi,34.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,he,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,r,notgiven,47.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,total,16555.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,pl,15412.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,ukr,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,bel,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,de,1096.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,yi,15.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,he,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,m,notgiven,20.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,total,17021.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,pl,15809.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,ukr,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,ru,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,de,1157.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,yi,19.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,he,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,other,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,DZIAŁDOWSKI,Działdowo,pop_exact,rural,k,notgiven,27.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,total,33217.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,pl,32554.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,ukr,32.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,rus,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,bel,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,ru,80.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,de,329.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,yi,23.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,he,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,other,123.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,r,notgiven,58.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,total,19163.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,pl,18811.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,ukr,23.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,rus,6.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,bel,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,ru,41.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,de,152.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,yi,13.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,he,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,other,74.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,m,notgiven,36.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,total,14054.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,pl,13743.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,ukr,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,rus,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,bel,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,ru,39.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,de,177.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,yi,10.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,other,49.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GDYNIA (MIASTO),Gdynia,pop_exact,total,k,notgiven,22.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,total,54014.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,pl,49636.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,ukr,59.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,rus,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,bel,142.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,ru,54.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,lit,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,de,3608.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,yi,412.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,he,42.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,other,24.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,r,notgiven,22.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,total,26382.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,pl,24442.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,ukr,46.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,rus,4.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,bel,141.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,ru,35.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,lit,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,de,1410.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,yi,255.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,he,19.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,other,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,m,notgiven,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,total,27632.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,pl,25194.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,ukr,13.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,rus,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,bel,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,ru,19.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,de,2198.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,yi,157.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,he,23.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,other,13.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZ (MIASTO),Grudziądz,pop_exact,total,k,notgiven,11.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,total,42801.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,pl,34902.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,ukr,7.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,rus,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,bel,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,ru,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,de,7760.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,other,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,r,notgiven,109.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,total,21049.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,pl,17307.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,ukr,6.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,bel,2.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,ru,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,de,3673.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,other,3.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,m,notgiven,49.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,total,21752.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,pl,17595.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,ukr,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,rus,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,ru,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,cz,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,de,4087.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,other,5.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,total,k,notgiven,60.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,total,4455.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,pl,3849.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,ukr,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,de,596.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,r,notgiven,9.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,total,2119.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,pl,1828.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,ukr,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,de,283.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,m,notgiven,8.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,total,2336.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,pl,2021.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,ukr,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,rus,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,ru,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,lit,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,de,313.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,yi,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,other,0.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,urban,k,notgiven,1.0,ocr,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,total,38346.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,pl,31053.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,ukr,7.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,rus,2.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,bel,2.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,ru,9.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,cz,1.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,lit,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,de,7164.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,yi,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,he,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,other,8.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,r,notgiven,100.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,total,18930.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,pl,15479.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,ukr,6.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,rus,1.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,bel,2.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,ru,8.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,cz,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,lit,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,de,3390.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,yi,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,he,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,other,3.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,m,notgiven,41.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,total,19416.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,pl,15574.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,ukr,1.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,rus,1.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,bel,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,ru,1.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,cz,1.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,lit,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,de,3774.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,yi,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,he,0.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,other,5.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,GRUDZIĄDZKI,dziadz,pop_exact,rural,k,notgiven,59.0,derived_t-u,drugi_woj.pom00065_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,total,68674.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,pl,64103.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,ukr,8.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,bel,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,ru,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,cz,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,lit,3.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,de,4445.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,yi,19.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,other,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,r,notgiven,89.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,total,34364.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,pl,32193.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,ukr,6.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,bel,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,ru,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,cz,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,lit,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,de,2101.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,yi,8.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,other,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,m,notgiven,51.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,total,34310.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,pl,31910.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,ukr,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,bel,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,ru,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,cz,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,lit,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,de,2344.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,yi,11.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,other,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,total,k,notgiven,38.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,total,4917.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,pl,4641.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,ukr,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,bel,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,ru,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,lit,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,de,256.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,yi,19.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,other,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,r,notgiven,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,total,2391.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,pl,2280.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,ukr,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,bel,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,ru,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,de,102.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,yi,8.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,other,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,m,notgiven,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,total,2526.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,pl,2361.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,ukr,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,ru,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,lit,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,de,154.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,yi,11.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,other,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,urban,k,notgiven,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,total,63757.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,pl,59462.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,ukr,8.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,bel,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,ru,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,cz,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,lit,3.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,de,4189.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,yi,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,other,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,r,notgiven,88.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,total,31973.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,pl,29913.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,ukr,6.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,bel,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,ru,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,cz,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,lit,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,de,1999.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,yi,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,other,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,m,notgiven,50.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,total,31784.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,pl,29549.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,ukr,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,bel,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,ru,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,cz,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,lit,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,de,2190.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,yi,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,other,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KARTUSKI,Kartuzy . . . . . [,pop_exact,rural,k,notgiven,38.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,total,51716.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,pl,45658.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,ukr,7.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,rus,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,bel,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,ru,4.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,cz,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,lit,4.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,de,5978.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,yi,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,other,3.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,r,notgiven,59.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,total,25338.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,pl,22479.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,ukr,4.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,rus,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,bel,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,ru,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,lit,3.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,de,2822.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,yi,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,other,3.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,m,notgiven,22.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,total,26378.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,pl,23179.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,ukr,3.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,rus,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,ru,2.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,lit,1.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,de,3156.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,yi,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,other,0.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,total,k,notgiven,37.0,ocr,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,total,10710.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,pl,860.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,ukr,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,bel,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,ru,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,cz,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,lit,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,de,828.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,yi,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,other,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,r,notgiven,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,total,7155.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,pl,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,ukr,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,ru,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,de,821.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,m,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,total,3555.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,pl,5205.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,ukr,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,ru,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,de,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,urban,k,notgiven,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,total,41006.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,pl,35798.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,ukr,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,rus,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,bel,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,ru,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,cz,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,lit,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,de,5150.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,yi,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,other,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,r,notgiven,48.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,total,20183.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,pl,17712.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,de,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,other,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,m,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,total,20823.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,pl,18086.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,rus,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,bel,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,de,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,other,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,KOŚCIERSKI,Kościerzyna,pop_exact,rural,k,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,total,53621.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,pl,51812.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,ukr,6.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,rus,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,bel,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,ru,8.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,cz,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,lit,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,de,1612.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,yi,62.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,he,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,other,13.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,r,notgiven,102.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,total,32373.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,pl,15554.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,ru,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,de,730.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,yi,60.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,other,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,m,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,total,21248.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,pl,36258.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,rus,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,ru,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,cz,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,lit,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,de,882.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,yi,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,he,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,other,8.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,total,k,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,total,9887.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,pl,9872.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,ukr,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,bel,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,ru,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,cz,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,lit,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,de,237.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,yi,61.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,he,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,other,10.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,r,notgiven,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,total,9861.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,pl,9833.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,de,107.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,yi,32.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,other,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,m,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,total,26.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,pl,39.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,de,130.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,yi,29.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,he,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,other,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,urban,k,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,total,43734.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,pl,42240.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,ukr,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,rus,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,bel,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,cz,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,lit,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,de,1375.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,other,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,r,notgiven,100.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,total,43611.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,pl,20921.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,ukr,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,de,1372.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,m,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,total,123.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,pl,21319.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,ukr,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,lit,71.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,de,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,yi,71.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,LUBAWSKI,Lubawa,pop_exact,rural,k,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,total,85295.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,pl,79658.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,ukr,10.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,bel,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,ru,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,cz,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,lit,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,de,5213.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,yi,104.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,other,9.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,r,notgiven,987.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,total,43033.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,pl,40407.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,ukr,9.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,bel,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,ru,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,de,2383.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,other,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,m,notgiven,827.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,total,42262.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,pl,39251.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,ukr,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,bel,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,ru,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,cz,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,de,2830.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,other,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,total,k,notgiven,160.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,total,16354.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,pl,14815.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,ukr,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,bel,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,ru,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,cz,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,lit,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,de,1419.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,yi,104.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,other,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,r,notgiven,6.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,total,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,pl,14685.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,ru,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,lit,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,de,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,m,notgiven,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,total,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,pl,130.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,ukr,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,ru,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,lit,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,de,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,urban,k,notgiven,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,total,68941.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,pl,64843.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,ukr,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,bel,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,ru,6.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,cz,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,lit,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,de,37904.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,yi,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,he,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,r,notgiven,281.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,total,68933.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,pl,32982.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,ukr,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,de,37833.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,m,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,total,8.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,pl,31861.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,ukr,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,ru,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,de,71.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,MORSKI,Morski,pop_exact,rural,k,notgiven,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,total,15389.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,pl,8887.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,ukr,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,rus,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,ru,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,lit,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,de,6466.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,yi,11.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,he,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,other,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,r,notgiven,16.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,total,4268.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,pl,5844.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,ukr,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,ru,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,cz,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,lit,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,de,3284.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,yi,24.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,he,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,other,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,m,notgiven,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,total,4916.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,pl,3043.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,ukr,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,ru,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,cz,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,lit,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,de,1852.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,yi,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,he,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,other,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,ŚWIECKI,k,name(100),total,k,notgiven,13.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,total,10473.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,pl,5844.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,ukr,6.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,rus,9.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,ru,9.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,cz,6.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,de,3614.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,yi,400.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,other,8.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,r,notgiven,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,total,35072.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,pl,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,ukr,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,rus,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,bel,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,ru,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,cz,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,lit,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,de,8433.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,yi,257.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,other,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,m,notgiven,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,total,36757.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,pl,34634.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,ukr,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,rus,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,bel,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,ru,8.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,cz,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,lit,4.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,de,1881.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,yi,143.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,he,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,other,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,WĄBRZESKI,k,name(100),total,k,notgiven,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,total,8594.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,pl,7967.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,ukr,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,bel,7.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,ru,8.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,cz,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,lit,71.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,de,37.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,yi,28.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,r,notgiven,119.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,total,27136.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,pl,25857.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,ukr,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,rus,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,bel,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,ru,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,cz,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,lit,0.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,de,2428.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,yi,197.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,other,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,m,notgiven,110.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,total,28163.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,pl,26667.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,ukr,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,rus,1.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,bel,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,ru,5.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,cz,2.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,lit,71.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,de,131.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,yi,3.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,he,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,other,,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,TUCHOLSKI,- k,name(100),total,k,notgiven,9.0,ocr_unverified,drugi_woj.pom00066_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,total,87998.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,pl,74171.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,ukr,14.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,rus,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,bel,10.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,ru,30.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,lit,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,de,13422.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,yi,127.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,he,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,other,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,r,notgiven,197.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,total,43218.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,pl,36731.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,rus,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,bel,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,ru,21.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,lit,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,de,6298.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,yi,53.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,he,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,other,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,m,notgiven,89.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,total,44780.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,pl,37440.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,ukr,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,rus,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,bel,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,ru,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,lit,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,de,7124.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,yi,74.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,he,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,total,k,notgiven,108.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,total,13267.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,pl,11728.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,rus,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,bel,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,ru,22.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,de,1353.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,yi,121.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,he,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,r,notgiven,23.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,total,6397.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,pl,5711.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,ukr,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,rus,7.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,bel,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,ru,16.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,de,601.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,yi,49.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,he,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,m,notgiven,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,total,6870.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,pl,6017.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,ukr,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,ru,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,de,752.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,yi,72.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,he,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,urban,k,notgiven,14.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,total,74731.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,pl,62443.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,ukr,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,rus,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,bel,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,ru,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,lit,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,de,12069.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,yi,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,other,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,r,notgiven,174.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,total,36821.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,pl,31020.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,ukr,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,bel,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,ru,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,lit,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,de,5697.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,yi,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,other,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,m,notgiven,80.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,total,37910.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,pl,31423.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,rus,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,ru,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,lit,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,de,6372.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,yi,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?swiecie   rt,Świecie . .... rt,,rural,k,notgiven,94.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,total,67399.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,pl,62832.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,ukr,19.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,rus,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,ru,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,lit,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,de,4359.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,yi,64.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,r,notgiven,105.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,total,33448.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,pl,31385.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,ukr,14.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,rus,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,ru,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,de,1959.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,yi,33.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,m,notgiven,44.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,total,33951.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,pl,31447.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,ru,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,lit,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,de,2400.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,yi,31.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,total,k,notgiven,61.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,total,30292.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,pl,27753.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,ukr,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,ru,7.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,lit,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,de,2449.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,yi,64.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,r,notgiven,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,total,14998.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,pl,13894.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,ru,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,de,1056.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,yi,33.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,m,notgiven,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,total,15294.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,pl,13859.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,ukr,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,ru,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,lit,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,de,1393.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,yi,31.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban,k,notgiven,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,total,22542.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,pl,20340.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,ru,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,lit,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,de,2121.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,yi,61.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,r,notgiven,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,total,11078.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,pl,10128.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,ukr,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,ru,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,de,906.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,yi,31.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,m,notgiven,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,total,11464.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,pl,10212.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,ukr,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,ru,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,lit,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,de,1215.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,yi,30.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,urban20k,k,notgiven,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,total,37107.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,pl,35079.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,ukr,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,bel,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,ru,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,de,1910.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,yi,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,r,notgiven,100.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,total,18450.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,pl,17491.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,ukr,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,bel,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,ru,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,de,903.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,yi,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,m,notgiven,41.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,total,18657.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,pl,17588.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,ukr,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,ru,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,de,1007.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,yi,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,other,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TCZEWSKI,Tczew,pop_exact,rural,k,notgiven,59.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,total,53993.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,pl,51006.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,ukr,35.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,rus,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,ru,113.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,cz,10.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,de,2450.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,yi,245.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,he,27.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,other,39.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,r,notgiven,56.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,total,25594.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,pl,24333.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,ukr,22.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,rus,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,ru,55.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,cz,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,de,1003.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,yi,112.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,he,15.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,other,17.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,m,notgiven,27.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,total,28399.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,pl,26673.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,ukr,13.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,rus,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,ru,58.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,cz,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,de,1447.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,yi,133.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,he,12.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,other,22.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃ (MIASTO),M. Toruń 2,pop_exact,total,k,notgiven,29.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,total,60214.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,pl,52909.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,ukr,35.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,rus,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,bel,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,ru,39.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,lit,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,de,7124.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,yi,39.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,r,notgiven,41.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,total,29461.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,pl,26017.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,ukr,21.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,rus,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,bel,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,ru,29.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,lit,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,de,3334.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,yi,18.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,m,notgiven,23.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,total,30753.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,pl,26892.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,ukr,14.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,ru,10.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,lit,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,de,3790.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,yi,21.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,total,k,notgiven,18.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,total,16183.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,pl,15623.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,ukr,17.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,ru,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,de,491.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,yi,37.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,r,notgiven,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,total,7898.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,pl,7648.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,ukr,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,ru,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,de,214.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,yi,17.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,m,notgiven,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,total,8285.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,pl,7975.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,ukr,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,ru,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,de,277.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,yi,20.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,urban,k,notgiven,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,total,44031.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,pl,37286.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,ukr,18.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,rus,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,bel,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,ru,38.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,lit,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,de,6633.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,yi,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,r,notgiven,30.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,total,21563.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,pl,18369.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,ukr,12.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,rus,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,bel,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,ru,28.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,lit,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,de,3120.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,yi,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,m,notgiven,17.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,total,22468.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,pl,18917.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,ukr,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,ru,10.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,lit,6.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,de,3513.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,yi,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,other,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,TORUŃSKI,Toruń,pop_exact,rural,k,notgiven,13.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,total,41249.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,pl,37990.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,ukr,13.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,ru,7.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,cz,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,de,3151.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,yi,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,r,notgiven,80.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,total,20106.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,pl,18604.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,ukr,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,ru,7.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,de,1448.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,yi,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,m,notgiven,37.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,total,21143.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,pl,19386.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,ukr,8.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,ru,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,cz,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,de,1703.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,yi,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,total,k,notgiven,43.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,total,5427.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,pl,5138.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,ukr,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,ru,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,de,280.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,yi,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,r,notgiven,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,total,2596.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,pl,2469.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,ukr,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,ru,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,de,121.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,yi,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,m,notgiven,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,total,2831.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,pl,2669.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,ukr,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,ru,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,de,159.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,yi,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,urban,k,notgiven,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,total,35822.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,pl,32852.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,ukr,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,ru,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,cz,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,de,2871.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,yi,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,r,notgiven,79.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,total,17510.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,pl,16135.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,ukr,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,rus,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,bel,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,ru,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,de,1327.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,yi,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,m,notgiven,37.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,total,18312.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,pl,16717.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,ukr,7.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,rus,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,ru,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,cz,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,lit,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,de,1544.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,yi,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,he,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,other,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?tuchola,Tuchola,,rural,k,notgiven,42.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,total,49852.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,pl,42346.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,ukr,26.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,rus,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,ru,18.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,lit,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,de,7051.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,yi,208.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,he,51.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,other,18.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,r,notgiven,121.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,total,24434.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,pl,20889.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,ukr,17.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,rus,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,bel,3.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,ru,11.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,lit,4.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,de,3316.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,yi,100.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,he,27.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,other,5.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,m,notgiven,59.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,total,25418.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,pl,21457.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,ukr,9.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,rus,2.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,bel,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,ru,7.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,cz,0.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,lit,1.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,de,3735.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,yi,108.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,he,24.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,other,13.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,total,k,notgiven,62.0,ocr,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,total,15261.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,pl,13802.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,ukr,12.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,rus,2.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,bel,700.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,ru,6.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,cz,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,lit,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,de,417.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,yi,202.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,he,51.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,other,16.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,r,notgiven,53.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,total,7339.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,pl,6698.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,ukr,6.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,rus,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,bel,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,ru,4.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,cz,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,lit,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,de,474.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,yi,97.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,he,27.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,other,4.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,m,notgiven,28.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,total,7922.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,pl,7104.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,ukr,6.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,rus,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,bel,700.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,ru,2.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,cz,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,lit,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,de,643.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,yi,105.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,he,24.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,other,12.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,urban,k,notgiven,25.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,total,34591.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,pl,28544.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,ukr,14.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,rus,3.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,bel,3.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,ru,12.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,cz,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,lit,5.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,de,5934.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,yi,6.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,he,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,other,2.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,r,notgiven,68.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,total,17095.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,pl,1419.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,ukr,2.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,rus,4.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,bel,3.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,ru,7.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,cz,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,lit,4.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,de,2842.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,yi,3.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,he,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,other,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,m,notgiven,31.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,total,17496.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,pl,14353.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,ukr,3.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,rus,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,bel,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,ru,5.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,cz,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,lit,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,de,3092.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,yi,3.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,he,0.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,other,1.0,ocr_unverified,drugi_woj.pom00067_0001.json
+Woj_pomorskie,12,?wabrzezno,Wąbrzeźno,,rural,k,notgiven,37.0,ocr_unverified,drugi_woj.pom00067_0001.json

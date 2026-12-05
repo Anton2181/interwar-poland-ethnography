@@ -1,0 +1,10 @@
+1897 Russian census, mother tongue, "district without urban population" rows,
+from Demoscope Weekly (https://www.demoscope.ru/weekly/ssp/rus_lan_97_uezd_eng.php?reg=<reg>).
+The site refuses connections from this container, so the figures were read by
+a web-fetch agent; the agent reports that part of each table came from a
+model-made summary of the page, not verbatim text.  Checks done here:
+  * for all 27 districts the listed languages sum to within 1.0 % of TOTAL
+    (the rest = languages not listed);
+  * reg 352 (Brest rural) agrees with reg 350 (Brest total, fetched and parsed
+    directly): 218,432 - city 46,568 = 171,864.
+Status: provisional; verify a sample against the live pages before publishing.

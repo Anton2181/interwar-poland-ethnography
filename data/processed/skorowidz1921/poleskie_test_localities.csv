@@ -1,0 +1,69 @@
+powiat,gmina,page,row,name,label_ocr,kind,destroyed,bld,bld_oth,pop,m,k,rel_rc,rel_orth,rel_ev,rel_ochr,rel_jew,rel_onchr,rel_unk,nat_pl,nat_bel,nat_rus,nat_tut,nat_de,nat_jew,nat_oth,nat_unk,verified,method
+,,p-020,0,Cerkowniki,6. Cerkowniki,wies,False,6.0,0.0,46.0,22.0,24.0,0.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,46.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,1,Chotynow 0,7. Chotynow 0,wies,False,63.0,0.0,310.0,143.0,167.0,1.0,309.0,0.0,0.0,0.0,0.0,0.0,1.0,309.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,2,Cupryki,-8.Cupryki,wies,False,14.0,0.0,69.0,45.0,24.0,0.0,69.0,0.0,0.0,0.0,0.0,0.0,69.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,3,Górki,9. Górki,kolonja,False,2.0,0.0,10.0,4.0,6.0,0.0,10.0,0.0,0.0,0.0,0.0,0.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,4,Krulicl,10. Krulicl,folwark,False,1.0,0.0,27.0,11.0,16.0,21.0,6.0,0.0,0.0,0.0,0.0,0.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,5,Kruhel,11. Kruhel,kolonja,False,0.0,0.0,53.0,27.0,26.0,51.0,2.0,0.0,0.0,0.0,0.0,0.0,51.0,2.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,6,Kruhel,19. Kruhel,wies,False,7.0,0.0,95.0,52.0,43.0,0.0,95.0,0.0,0.0,0.0,0.0,0.0,6.0,89.0,0.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_orth; computed nat_pl
+,,p-020,7,Kustycze,13. Kustycze,wies,False,43.0,0.0,222.0,104.0,118.0,0.0,222.0,0.0,0.0,0.0,0.0,0.0,222.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,8,Minkowicze,14. Minkowicze,folwark,False,13.0,0.0,70.0,37.0,33.0,40.0,30.0,0.0,0.0,0.0,0.0,0.0,51.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,9,Minkowicze,15. Minkowicze,wies,False,4.0,6.0,53.0,27.0,26.0,0.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,53.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,10,Młyny,16. Młyny,wies,False,8.0,0.0,41.0,21.0,20.0,0.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,41.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,11,Murawczyce,17. Murawczyce,wies,False,10.0,0.0,63.0,32.0,31.0,0.0,63.0,0.0,0.0,0.0,0.0,0.0,63.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,12,Oleszkowski Borek *,18. Oleszkowski Borek *,kolonja,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,13,Ratajczyce,419. Ratajczyce,wies,False,61.0,0.0,261.0,125.0,136.0,7.0,254.0,0.0,0.0,0.0,0.0,0.0,7.0,0.0,254.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,14,Rudawiec,20. Rudawiec,wies,False,28.0,0.0,169.0,80.0,89.0,0.0,169.0,0.0,0.0,0.0,0.0,0.0,169.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,15,Sołowiec ie,"21. Sołowiec ie,",?koła,False,3.0,0.0,34.0,18.0,16.0,1.0,33.0,0.0,0.0,0.0,0.0,0.0,1.0,33.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,16,Szostakowo,"22, Szostakowo ©",folwark,False,0.0,0.0,83.0,39.0,44.0,3.0,73.0,2.0,0.0,5.0,0.0,0.0,7.0,69.0,0.0,0.0,0.0,0.0,7.0,0.0,True,computed nat_bel
+,,p-020,17,Szostakowo,23. Szostakowo,wies,False,36.0,0.0,200.0,89.0,111.0,0.0,193.0,0.0,0.0,7.0,0.0,0.0,51.0,149.0,0.0,0.0,0.0,0.0,0.0,0.0,True,computed k
+,,p-020,18,Świszczewo,24. Świszczewo,folwark,False,0.0,0.0,16.0,0.0,16.0,2.0,0.0,0.0,0.0,14.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,14.0,0.0,0.0,True,computed nat_bel
+,,p-020,19,Świszczewo,25. Świszczewo,wies,False,26.0,0.0,129.0,56.0,73.0,0.0,129.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,129.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,20,JIrościanica,26. JIrościanica,wies,False,39.0,0.0,219.0,105.0,114.0,0.0,219.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,21,Wieliczkowo * _,27. Wieliczkowo * _,folwark,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,22,"Wielkie Pole ty"" *","28. Wielkie Pole ty"" *",osada,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,23,Władyczyce,29. Władyczyce,wies,False,18.0,0.0,75.0,38.0,37.0,0.0,75.0,0.0,0.0,0.0,0.0,0.0,75.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,24,Wolczki *,80. Wolczki *,folwark,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,25,Wygnanka,31. Wygnanka,wies,False,4.0,3.0,51.0,28.0,23.0,0.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,51.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,,p-020,26,Wyżary,32. Wyżary,osada,False,1.0,1.0,42.0,18.0,24.0,0.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,42.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,,p-020,27,Zieńki,33. Zieńki,wies,False,12.0,0.0,70.0,31.0,39.0,0.0,70.0,0.0,0.0,0.0,0.0,0.0,62.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,29,Bildejki,- 1. Bildejki,wies,False,62.0,0.0,274.0,133.0,141.0,126.0,141.0,0.0,0.0,7.0,0.0,0.0,274.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,30,Bluwenicze,- 2. Bluwenicze,folwark,False,,,,,,,,,,,,,,,,,,,,,False,no_numbers
+,Turna,p-020,31,Bluwenicze,3. Bluwenicze,wies,False,65.0,0.0,389.0,176.0,213.0,7.0,382.0,0.0,0.0,0.0,0.0,0.0,7.0,382.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,32,Chmielewo,4. Chmielewo,wies,False,65.0,2.0,395.0,175.0,220.0,0.0,395.0,0.0,0.0,0.0,0.0,0.0,0.0,17.0,378.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,33,Chmielówka,5. Chmielówka,kolonja,False,6.0,0.0,18.0,12.0,6.0,0.0,18.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,16.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,34,Czarinawczyce,"6. Czarinawczyce ,",wies,False,101.0,0.0,749.0,356.0,393.0,138.0,182.0,1.0,0.0,428.0,0.0,0.0,149.0,143.0,21.0,0.0,0.0,428.0,8.0,0.0,True,candidates
+,Turna,p-020,35,Demianicze,7. Demianicze,kolonja,False,10.0,0.0,68.0,31.0,37.0,0.0,68.0,0.0,0.0,0.0,0.0,0.0,0.0,68.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,36,Demianicze,8. Demianicze,wies,False,48.0,0.0,368.0,178.0,190.0,0.0,368.0,0.0,0.0,0.0,0.0,0.0,359.0,9.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,37,Demiańczyce,9. Demiańczyce,wies,False,15.0,18.0,164.0,88.0,76.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,38,Iwachnowicze,10. Iwachnowicze,wies,False,32.0,5.0,219.0,106.0,113.0,39.0,180.0,0.0,0.0,0.0,0.0,0.0,219.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,39,Korostycze,11. Korostycze,wies,False,30.0,25.0,245.0,125.0,120.0,1.0,244.0,0.0,0.0,0.0,0.0,0.0,0.0,245.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,40,Lasoty,12. Lasoty,okolica,False,22.0,0.0,120.0,53.0,67.0,113.0,7.0,0.0,0.0,0.0,0.0,0.0,119.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_bel
+,Turna,p-020,41,Laszewicze,18. Laszewicze,przysiolek,False,5.0,0.0,30.0,12.0,18.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,42,Leszanka,14. Leszanka,wies,False,38.0,0.0,195.0,94.0,101.0,163.0,32.0,0.0,0.0,0.0,0.0,0.0,185.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,43,Leszna,15. Leszna,wies,False,46.0,0.0,242.0,119.0,123.0,162.0,67.0,0.0,0.0,13.0,0.0,0.0,173.0,56.0,0.0,0.0,0.0,13.0,0.0,0.0,True,computed nat_pl
+,Turna,p-020,44,Nianiewicze _,16. Nianiewicze _,kolonja,False,4.0,1.0,21.0,13.0,8.0,0.0,21.0,0.0,0.0,0.0,0.0,0.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,45,Nianiewicze,17. Nianiewicze ”),przysiolek,False,,,,,,,,,,,,,,,,,,,,,False,no_numbers
+,Turna,p-020,46,Oleszkowicze,18. Oleszkowicze,wies,False,44.0,0.0,192.0,84.0,108.0,0.0,192.0,0.0,0.0,0.0,0.0,0.0,0.0,192.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,47,Omelinka,19. Omelinka,wies,False,52.0,0.0,218.0,100.0,118.0,6.0,212.0,0.0,0.0,0.0,0.0,0.0,218.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc
+,Turna,p-020,48,Podlesie,20. Podlesie,wies,False,60.0,4.0,345.0,151.0,194.0,188.0,157.0,0.0,0.0,0.0,0.0,0.0,345.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl
+,Turna,p-020,49,Pokry,! 21. Pokry,wies,False,7.0,0.0,30.0,13.0,17.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,30.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,50,Skołdycze,lż2. Skołdycze -,folwark,False,,,,,,,,,,,,,,,,,,,,,False,no_numbers
+,Turna,p-020,51,Skołdycze,23. Skołdycze,okolica,False,14.0,0.0,79.0,31.0,48.0,65.0,0.0,0.0,0.0,14.0,0.0,0.0,68.0,8.0,0.0,0.0,0.0,3.0,0.0,0.0,True,computed rel_jew
+,Turna,p-020,52,Styborowszczyzna,24 Styborowszczyzna,wies,False,3.0,0.0,12.0,6.0,6.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,12.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Turna,p-020,53,Terpiłowicze Małe,[25. Terpiłowicze Małe,okolica,False,13.0,0.0,67.0,32.0,35.0,62.0,5.0,0.0,0.0,0.0,0.0,0.0,62.0,5.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,54,Terpiłowicze Wielkie,26. 'Terpiłowicze Wielkie,okolica,False,30.0,2.0,193.0,93.0,100.0,159.0,34.0,0.0,0.0,0.0,0.0,0.0,166.0,27.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,55,Turna,27. Turna,wies,False,80.0,1.0,420.0,218.0,202.0,329.0,77.0,0.0,0.0,14.0,0.0,0.0,399.0,7.0,0.0,0.0,0.0,14.0,0.0,0.0,True,candidates
+,Turna,p-020,56,Widomla,28. Widomla,wies,False,40.0,0.0,198.0,86.0,112.0,97.0,96.0,0.0,0.0,5.0,0.0,0.0,177.0,21.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,57,Zadworze,20. Zadworze,wies,False,35.0,0.0,169.0,81.0,88.0,100.0,69.0,0.0,0.0,0.0,0.0,0.0,153.0,16.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Turna,p-020,58,Żawierszany,30. Żawierszany,wies,False,44.0,0.0,207.0,95.0,112.0,49.0,158.0,0.0,0.0,0.0,0.0,0.0,61.0,146.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Wielkoryta,p-020,60,Berestowo *,1. Berestowo *),osada,True,,,,,,,,,,,,,,,,,,,,,False,no_numbers
+,Wielkoryta,p-020,61,Chmielniki,2. Chmielniki >,osada,False,0.0,0.0,19.0,9.0,10.0,0.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,19.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Wielkoryta,p-020,62,Czerniany,3.Czerniany,kolonja,False,22.0,0.0,122.0,57.0,65.0,1.0,121.0,0.0,0.0,0.0,0.0,0.0,1.0,121.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Wielkoryta,p-020,63,Czerniany,4. Czerniany,wies,False,105.0,0.0,704.0,357.0,347.0,15.0,583.0,1.0,0.0,105.0,0.0,0.0,14.0,543.0,1.0,0.0,0.0,98.0,48.0,0.0,True,candidates
+,Wielkoryta,p-020,64,Dubieczno,5. Dubieczno,wies,False,60.0,0.0,384.0,197.0,187.0,0.0,384.0,0.0,0.0,0.0,0.0,0.0,0.0,384.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Wielkoryta,p-020,65,Dwór Nowy,6. Dwór Nowy,kolonja,False,15.0,0.0,105.0,54.0,51.0,0.0,105.0,0.0,0.0,0.0,0.0,0.0,0.0,105.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates
+,Wielkoryta,p-020,66,Dwór Stary,7. Dwór Stary,kolonja,False,14.0,0.0,100.0,50.0,50.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,True,direct
+,Wielkoryta,p-020,67,Husaki,8.Husaki,wies,False,38.0,0.0,244.0,112.0,132.0,45.0,180.0,0.0,0.0,19.0,0.0,0.0,51.0,192.0,1.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc
+,Wielkoryta,p-020,68,Huta Szklana,9. Huta Szklana,wies,False,12.0,0.0,92.0,38.0,54.0,1.0,58.0,0.0,0.0,33.0,0.0,0.0,0.0,59.0,0.0,0.0,0.0,33.0,0.0,0.0,True,candidates
+,Wielkoryta,p-020,69,Jasienik*,10. Jasienik*),kolonja,True,,,,,,,,,,,,,,,,,,,,,False,no_numbers

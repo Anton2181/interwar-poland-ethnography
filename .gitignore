@@ -1,0 +1,15 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded sources (scans, PDFs, GeoNames dumps: ~3 GB). Each download
+# keeps its SOURCE.txt (where it came from, licence); the fetch scripts in
+# scripts/ download them again.
+data/raw/**
+!data/raw/**/
+!data/raw/**/SOURCE.txt
+
+# run logs
+*.log
+nohup.out

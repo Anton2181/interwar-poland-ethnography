@@ -1,0 +1,297 @@
+"""Locality-level identity estimates for 1931: the powiat model (model_v0.py
+--v2) downscaled to the 1921 gazetteer's localities.
+
+For each locality with verified figures (pop = men + women = sum of
+religions = sum of nationalities) and a geocoded point:
+
+1. Its religion x language table is fitted by IPF to its two 1921 margins
+   (religion; nationality, mapped onto the model's 1931 language categories),
+   starting from its 1934 powiat's 1931 religion x language cells
+   (model_v2_cells.csv).  A volume's nationality columns partition the
+   language categories (Kielce prints Polish, German, Jewish and "other";
+   Polesie also Ruthenian, Belarusian and "tutejszy"); "not stated" is spread
+   like the stated ones.
+2. Each cell is mapped to identity groups with the model's own rules
+   (model_v0.assign) for every scenario.
+3. Per 1934 powiat and scenario, the localities x groups table is fitted
+   (IPF, `rake`) to the model's 1931 group totals times the share of the
+   powiat's 1921 people the located localities hold (coverage), with each
+   locality's 1931 total grown by its groups' factors (clipped to 0.5-3).
+   The model's corrections and group-specific growth thus reach every
+   locality, while the pattern within the powiat is that of the 1921
+   villages: religion first, then the 1921 nationality within a religion.
+   Where coverage is 5-50 %, the voivodeship's factors are applied instead;
+   under 5 %, the located points are taken for geocoding spill and left out.
+   A powiat without a 1921 figure in the base table (Silesia; the Wilno land
+   outside the 1921 census) gets one from 1931 at the national growth rate.
+
+Assumes the unlocated or unverified localities of a powiat have the same
+composition as the located ones.
+
+Usage: python downscale_localities.py
+Output: data/processed/localities_1931_downscaled.csv (one row per locality,
+        columns <scenario>_<group>), localities_1931_powiats.csv (coverage,
+        scaling factors).
+"""
+import glob, os, sys
+import numpy as np, pandas as pd, geopandas as gpd, yaml
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+import model_v0 as M
+
+REL1921 = {'rel_rc': 'rc', 'rel_gc': 'gc', 'rel_orth': 'orth', 'rel_ev': 'ev', 'rel_jew': 'jew',
+           'rel_ochr': 'ochr', 'rel_onchr': 'oth', 'rel_unk': 'oth'}
+NAT1921 = {'nat_pl': ['pl'], 'nat_rus': ['ukr', 'rus'], 'nat_bel': ['bel'], 'nat_tut': ['tut'],
+           'nat_de': ['de'], 'nat_jew': ['yi', 'he'], 'nat_lit': ['lit'], 'nat_cz': ['cz'], 'nat_ru': ['ru']}
+GOODQ = ('exact', 'good', 'fuzzy', 'core_name')
+MIN_COVER = 0.5      # below: the voivodeship's factors
+DROP_COVER = 0.05    # below: located points taken for geocoding spill
+CLIP = (0.5, 3.0)    # bounds of a group's growth factor in a locality's 1931 total
+ESLAV = [M.GROUPS.index(g) for g in ('ukr', 'bel', 'polesian', 'ru')]
+
+
+def rake(G, tgt, iters=300):
+    """Localities x groups (1921 fit) -> fitted to the powiat's 1931 group
+    totals tgt.  Row totals: each group grown by its powiat factor (clipped
+    to CLIP), rescaled to the target total.  Seed: the 1921 fit, plus the
+    powiat's East Slav split over each locality's East Slavs (the labels
+    Ukrainian / Belarusian / Polesian / Russian moved between 1921 and 1931:
+    Polesie's 1931 "tutejszy" had few 1921 declarants), plus 1 % of every
+    group (so that a group can grow where 1921 had none of it)."""
+    have = G.sum(0)
+    if tgt.sum() <= 0 or G.sum() <= 0:
+        return G
+    f = np.divide(tgt, have, out=np.ones_like(tgt), where=have > 0)
+    rows = (G * np.clip(f, *CLIP)).sum(1)
+    rows *= tgt.sum() / rows.sum()
+    seed = G.copy()
+    E, tE = G[:, ESLAV].sum(1), tgt[ESLAV]
+    if tE.sum() > 0:
+        seed[:, ESLAV] += 0.5 * E[:, None] * tE / tE.sum()
+    seed += 0.01 * G.sum(1)[:, None] * tgt / tgt.sum()
+    return M.ipf(seed, rows, tgt, iters)
+
+
+def load_localities():
+    """Rows whose population is consistent (pop = men + women), with at least
+    one of the two margins adding up to it (verified rows have both; Łuck's
+    "other nationality" 16 224 for 1 022 leaves religion only).  Returns the
+    rows per volume and the consistent population per (volume, 1921 powiat)."""
+    out, tot = [], {}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'processed', 'skorowidz1921', '*_geocoded.csv'))):
+        vol = os.path.basename(f)[:-len('_geocoded.csv')]
+        d = pd.read_csv(f, low_memory=False)
+        d = d[d.part_of.isna() & (d['pop'] > 0) & (d['pop'] == d.m + d.k)].copy()
+        d['vol'] = vol
+        relc = [c for c in REL1921 if c in d]
+        natc = [c for c in d.columns if c.startswith('nat_')]
+        d['rel_ok'] = (d[relc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5
+        d['nat_ok'] = ((d[natc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5) & \
+                      (d[[c for c in natc if c != 'nat_unk']].fillna(0).sum(axis=1) > 0)
+        for p, v in d.groupby('powiat')['pop'].sum().items():
+            tot[(vol, p)] = v
+        out.append(d[d.rel_ok | d.nat_ok])
+    return out, tot
+
+
+def partition(cols):
+    """Nationality columns of a volume -> list of (column, language indices);
+    'nat_oth' takes every language no other column covers."""
+    groups, used = [], set()
+    for c in cols:
+        if c in ('nat_oth', 'nat_unk'):
+            continue
+        if c not in NAT1921:
+            raise SystemExit(f'unknown nationality column {c}')
+        idx = [M.LANG.index(l) for l in NAT1921[c]]
+        groups.append((c, idx))
+        used.update(idx)
+    rest = [i for i in range(len(M.LANG)) if i not in used]
+    groups.append(('nat_oth', rest))
+    return groups
+
+
+def fit(seed, pop, R, N, member, rel_ok, nat_ok, iters=80):
+    """seed (n,7,12); pop (n,); R (n,7) religion; N (n,G) nationality;
+    member (G,12) 0/1; a margin is fitted only where it adds up (rel_ok,
+    nat_ok); where neither does the row is not used."""
+    m = seed / seed.sum((1, 2), keepdims=True) * pop[:, None, None]
+    for _ in range(iters):
+        rs = m.sum(2)
+        f = np.divide(R, rs, out=np.zeros_like(R), where=rs > 0)
+        f[~rel_ok] = 1
+        m *= f[:, :, None]
+        cs = m.sum(1) @ member.T                                  # (n,G)
+        f = np.divide(N, cs, out=np.zeros_like(N), where=cs > 0)
+        f[~nat_ok] = 1
+        m *= (f @ member)[:, None, :]
+    return m
+
+
+def main():
+    cfg = yaml.safe_load(open(os.path.join(ROOT, 'config', 'scenarios.yaml')))
+    split = M.load_split()
+    base = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'powiat_base_1931.csv')).set_index('powiat')
+    cells = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'model_v2_cells.csv'))
+    ident = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'model_v2_identity.csv'))
+    scen = list(cfg['scenarios']) + ['best_split_low', 'best_split_high']
+    pw = gpd.read_file(os.path.join(ROOT, 'data', 'processed', 'powiats_1934.gpkg')).to_crs(3035)
+    pw = pw.rename(columns={'powiat': 'powiat34', 'voiv': 'voiv34'})[['powiat34', 'voiv34', 'geometry']]
+
+    # seeds: the powiat's 1931 cells, with a small plausibility floor so that
+    # a locality's margins can always be met
+    floor = M.SEED / M.SEED.sum()
+    seeds = {}
+    for p, g in cells.groupby('powiat'):
+        s = np.zeros((len(M.REL), len(M.LANG)))
+        for r in g.itertuples():
+            s[M.REL.index(r.rel), M.LANG.index(r.lang)] += r.est
+        seeds[p] = s / s.sum() + 1e-3 * floor
+
+    # group allocation tensors per powiat and scenario: (7,12,G)
+    def tensor(row, sc):
+        which = {'best_split_low': 'low', 'best_split_high': 'high'}.get(sc, 'best')
+        psc = 'best' if sc.startswith('best') else sc
+        ctx = M.context(row, cfg, split, which)
+        p = {k: v[psc] for k, v in cfg['params'].items()}
+        A = np.zeros((len(M.REL), len(M.LANG), len(M.GROUPS)))
+        for i, r in enumerate(M.REL):
+            for j, l in enumerate(M.LANG):
+                for k, s in M.assign(r, l, p, ctx).items():
+                    A[i, j, M.GROUPS.index(k)] += s
+        return A
+
+    recs = []
+    vols, tot1921 = load_localities()
+    for d in vols:
+        vol = d.vol.iloc[0]
+        d = d[d.quality.isin(GOODQ) & d.x.notna()].copy()
+        pts = gpd.GeoDataFrame(d, geometry=gpd.points_from_xy(d.x, d.y), crs=3035)
+        j = gpd.sjoin(pts, pw, how='left', predicate='within')
+        j = j[~j.index.duplicated()]
+        miss = j.powiat34.isna()
+        if miss.any():          # on a border line or just outside: nearest powiat within 5 km
+            nn = gpd.sjoin_nearest(pts[miss.values], pw, max_distance=5000)
+            nn = nn[~nn.index.duplicated()]
+            j.loc[nn.index, ['powiat34', 'voiv34']] = nn[['powiat34', 'voiv34']]
+        d['powiat34'] = j['powiat34'].values
+        d['voiv34'] = j['voiv34'].values
+        lost = d.powiat34.isna() | ~d.powiat34.isin(list(seeds))
+        if lost.any():
+            print(f'{vol}: {lost.sum()} localities ({int(d[lost]["pop"].sum()):,} people) outside the modelled powiats: left out')
+        d = d[~lost].copy()
+        relc = [c for c in REL1921 if c in d]
+        natc = [c for c in d.columns if c.startswith('nat_')]
+        parts = partition(natc)
+        member = np.zeros((len(parts), len(M.LANG)))
+        for gi, (_, idx) in enumerate(parts):
+            member[gi, idx] = 1
+        R = np.zeros((len(d), len(M.REL)))
+        for c in relc:
+            R[:, M.REL.index(REL1921[c])] += d[c].fillna(0).to_numpy(float)
+        N = np.stack([d[c].fillna(0).to_numpy(float) for c, _ in parts], axis=1)
+        pop = d['pop'].to_numpy(float)
+        # "not stated" spread like the stated nationalities
+        N *= np.divide(pop, N.sum(1), out=np.zeros_like(pop), where=N.sum(1) > 0)[:, None]
+        S = np.stack([seeds[p] for p in d.powiat34])
+        m = fit(S, pop, R, N, member, d.rel_ok.to_numpy(), d.nat_ok.to_numpy())
+        d = d.reset_index(drop=True)
+        # people each located row stands for: its 1921 powiat's consistent
+        # population over the part of it located and used here
+        used = d.groupby('powiat')['pop'].sum()
+        d['weight'] = [tot1921[(vol, p)] / used[p] for p in d.powiat]
+        for p, idx in d.groupby('powiat34').indices.items():
+            row = base.loc[p].copy() if p in base.index else None
+            if row is None:
+                continue
+            row['powiat'] = p
+            for sc in scen:
+                A = tensor(row, sc)
+                g = np.einsum('nrl,rlg->ng', m[idx], A)
+                for k, gname in enumerate(M.GROUPS):
+                    d.loc[idx, f'{sc}_{gname}'] = g[:, k]
+        recs.append(d)
+    loc = pd.concat(recs, ignore_index=True)
+
+    # fitting to the model's 1931 totals per powiat
+    cols = {sc: [f'{sc}_{g}' for g in M.GROUPS] for sc in scen}
+    T = ident.set_index(['powiat', 'group'])
+    # coverage: located people over the powiat's 1921 people, estimated from
+    # the gazetteer (each located row standing for its 1921 powiat's unlocated
+    # and unread rows too), not from the base table's 1921 figures, which are
+    # areal where powiats were split (Sosnowiec 8 083 for ~85 000).  Where
+    # that estimate is under 80 % of the powiat's 1931 people over its
+    # voivodeship's growth, the 1921 census covered only part of the powiat
+    # (Wilno land, Silesia): the latter is used.
+    both = base[(base.pop21 > 0) & (base.pop31 > 0)]
+    growth_v = both.groupby('voiv').pop31.sum() / both.groupby('voiv').pop21.sum()
+    growth = both.pop31.sum() / both.pop21.sum()
+    from1931 = base.pop31 / base.voiv.map(growth_v).fillna(growth)
+    located = loc.groupby('powiat34')['pop'].sum()
+    est = (loc['pop'] * loc['weight']).groupby(loc.powiat34).sum()
+    d31 = from1931.reindex(located.index)
+    pop21 = est.where(est >= 0.8 * d31, d31)
+    cover = located / pop21
+    diag = pd.DataFrame({'powiat': located.index, 'voiv': loc.groupby('powiat34').voiv34.first().values,
+                         'n_localities': loc.groupby('powiat34').size().values,
+                         'pop21_located': located.values, 'pop21_gazetteer': est.reindex(located.index).values,
+                         'pop21_from_1931': d31.values, 'pop21_base_areal': base.pop21.reindex(located.index).values,
+                         'coverage': cover.values})
+    diag['method'] = np.where(diag.coverage >= MIN_COVER, 'powiat',
+                              np.where(diag.coverage >= DROP_COVER, 'voivodeship', 'left out'))
+    drop = set(diag[diag.method == 'left out'].powiat)
+    if drop:
+        dd = loc[loc.powiat34.isin(drop)]
+        print(f'left out as geocoding spill (located people < {DROP_COVER:.0%} of the powiat): '
+              f'{len(dd)} localities, {int(dd["pop"].sum()):,} people in {", ".join(sorted(drop))}')
+        loc = loc[~loc.powiat34.isin(drop)].reset_index(drop=True)
+    def target(p, sc):
+        return np.array([T.at[(p, k), sc] if (p, k) in T.index else 0 for k in M.GROUPS], float)
+    good = diag[diag.method == 'powiat']
+    pooled = {}
+    for v, gv in good.groupby('voiv'):
+        for sc in scen:
+            have = loc[loc.powiat34.isin(gv.powiat)][cols[sc]].sum().to_numpy()
+            want = sum(min(c, 1.0) * target(p, sc) for p, c in zip(gv.powiat, gv.coverage))
+            pooled[(v, sc)] = np.divide(want, have, out=np.ones_like(have), where=have > 0)
+    for p, idx in loc.groupby('powiat34').indices.items():
+        meth = diag.loc[diag.powiat == p, 'method'].iloc[0]
+        c = min(cover[p], 1.0)
+        for sc in scen:
+            G = loc.loc[idx, cols[sc]].to_numpy()
+            if meth == 'powiat':
+                out = rake(G, c * target(p, sc))
+            else:
+                v = loc.voiv34.iloc[idx[0]]
+                out = G * np.clip(pooled.get((v, sc), np.ones(len(M.GROUPS))), *CLIP)
+            loc.loc[idx, cols[sc]] = out
+            if sc == 'best':
+                have = G.sum(0)
+                f = np.divide(out.sum(0), have, out=np.full_like(have, np.nan), where=have > 0)
+                for k, gname in enumerate(M.GROUPS):
+                    diag.loc[diag.powiat == p, f'f_{gname}'] = f[k]
+    for g in M.GROUPS:
+        allsc = loc[[f'{sc}_{g}' for sc in scen]]
+        loc[f'low_{g}'] = allsc.min(axis=1)
+        loc[f'high_{g}'] = allsc.max(axis=1)
+    keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'pop', 'powiat34', 'voiv34'] + \
+           [c for c in loc.columns if c.startswith('nat_') or c.startswith('rel_')] + \
+           [c for sc in scen + ['low', 'high'] for c in [f'{sc}_{g}' for g in M.GROUPS]]
+    out = loc[keep].rename(columns={'powiat': 'powiat_1921', 'pop': 'pop21', 'powiat34': 'powiat', 'voiv34': 'voiv'})
+    od = os.path.join(ROOT, 'data', 'processed')
+    out.round(1).to_csv(os.path.join(od, 'localities_1931_downscaled.csv'), index=False)
+    diag.round(3).to_csv(os.path.join(od, 'localities_1931_powiats.csv'), index=False)
+    print(f'{len(out):,} localities in {out.powiat.nunique()} powiats; 1921 people {out.pop21.sum():,.0f}; '
+          f'1931 best {out[cols["best"]].sum().sum():,.0f}')
+    print(f'powiats fitted on voivodeship factors (coverage {DROP_COVER:.0%}-{MIN_COVER:.0%}): '
+          f'{", ".join(diag[diag.method == "voivodeship"].powiat)}')
+    fb = diag[[f'f_{g}' for g in M.GROUPS]]
+    print('best scenario, 1931 group total / 1921 locality fit, quantiles over powiats:')
+    print(fb.quantile([0.05, 0.5, 0.95]).round(2).to_string())
+    gr = out[cols['best']].sum(axis=1) / out.pop21
+    print('locality 1931/1921 ratio, best scenario, quantiles:',
+          gr.quantile([0.01, 0.05, 0.5, 0.95, 0.99]).round(2).to_dict())
+
+if __name__ == '__main__':
+    main()

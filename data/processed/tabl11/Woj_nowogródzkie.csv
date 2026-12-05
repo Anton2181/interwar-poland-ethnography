@@ -1,0 +1,1171 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,total,161038.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,rc,45126.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,gc,154.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,orth,98964.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,ev_aug,43.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,ev_ref,33.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,ev_uni,4.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,ev_unsp,74.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,ochr,212.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,jew,1607.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,onchr,248.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,undet,10.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,r,notgiven,100.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,total,78235.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,rc,22213.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,gc,73.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,orth,47809.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,ev_aug,26.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,ev_ref,18.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,ev_uni,3.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,ev_unsp,36.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,ochr,104.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,jew,11.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,onchr,125.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,undet,5.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,m,notgiven,48.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,total,82803.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,rc,22913.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,gc,81.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,orth,51155.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,ev_aug,17.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,ev_ref,15.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,ev_uni,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,ev_unsp,38.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,ochr,10.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,jew,830.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,onchr,118.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,undet,5.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,total,k,notgiven,52.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,total,27390.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,rc,9358.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,gc,18.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,orth,5712.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,ev_aug,26.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,ev_ref,22.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,ev_uni,10978.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,ev_unsp,53.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,ochr,2.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,jew,1205.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,onchr,6.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,undet,3.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,r,notgiven,7.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,total,13331.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,rc,4630.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,gc,7.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,orth,2692.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,ev_aug,117.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,ev_ref,21.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,ev_uni,10978.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,ev_unsp,26.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,ochr,,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,jew,587.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,onchr,60.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,undet,3.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,m,notgiven,2.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,total,14059.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,rc,4728.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,gc,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,orth,3020.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,ev_aug,9.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,ev_ref,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,ev_uni,0.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,ev_unsp,27.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,ochr,5594.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,jew,618.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,onchr,56.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,undet,0.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban,k,notgiven,5.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,total,22818.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,rc,7792.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,gc,18.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,orth,5182.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,ev_aug,26.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,ev_ref,18.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,ev_uni,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,ev_unsp,53.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,ochr,2.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,jew,968.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,onchr,19.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,undet,3.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,r,notgiven,6.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,total,1171.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,rc,3893.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,gc,7.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,orth,2450.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,ev_aug,17.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,ev_ref,9.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,ev_uni,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,ev_unsp,26.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,ochr,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,jew,4746.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,onchr,12.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,undet,3.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,m,notgiven,2.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,total,11647.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,rc,3899.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,gc,11.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,orth,2732.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,ev_aug,9.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,ev_ref,9.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,ev_uni,0.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,ev_unsp,27.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,ochr,9.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,jew,494.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,onchr,7.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,undet,4446.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,urban20k,k,notgiven,4.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,total,133648.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,rc,35768.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,gc,136.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,orth,93252.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,ev_aug,17.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,ev_ref,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,ev_uni,3.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,ev_unsp,21.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,ochr,193.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,jew,402.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,onchr,127.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,undet,7.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,r,notgiven,93.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,total,64904.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,rc,17583.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,gc,66.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,orth,45117.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,ev_aug,9.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,ev_ref,7.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,ev_uni,2.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,ev_unsp,10.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,ochr,96.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,jew,1901.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,onchr,65.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,undet,2.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,m,notgiven,46.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,total,67744.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,rc,18185.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,gc,792.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,orth,48135.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,ev_aug,8.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,ev_ref,4.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,ev_uni,1.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,ev_unsp,11.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,ochr,97.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,jew,2119.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,onchr,62.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,undet,5.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,BARANOWICKI,Baranowicze 2,pop_exact,rural,k,notgiven,47.0,ocr_unverified,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,total,183485.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,rc,144627.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,gc,44.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,orth,22981.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,ev_aug,47.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,ev_ref,32.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,ev_unsp,129.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,ochr,46.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,jew,14913.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,onchr,557.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,undet,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,r,notgiven,105.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,total,89190.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,rc,70337.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,gc,19.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,orth,11239.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,ev_aug,21.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,ev_ref,18.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,ev_unsp,71.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,ochr,21.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,jew,7152.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,onchr,272.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,undet,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,m,notgiven,36.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,total,94295.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,rc,74290.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,gc,25.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,orth,11742.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,ev_aug,26.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,ev_ref,14.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,ev_unsp,58.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,ochr,25.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,jew,7761.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,onchr,285.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,total,k,notgiven,69.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,total,19326.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,rc,11322.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,gc,15.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,orth,1579.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,ev_aug,15.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,ev_ref,16.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,ev_unsp,17.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,ochr,20.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,jew,6335.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,onchr,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,undet,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,r,notgiven,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,total,9245.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,rc,5508.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,gc,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,orth,726.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,ev_aug,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,ev_ref,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,ev_unsp,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,ochr,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,jew,2970.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,onchr,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,undet,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,m,notgiven,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,total,10081.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,rc,5814.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,gc,9.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,orth,853.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,ev_aug,9.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,ev_ref,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,ev_unsp,9.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,ochr,12.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,jew,3365.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,onchr,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,urban,k,notgiven,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,total,164159.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,rc,133305.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,gc,29.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,orth,21402.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,ev_aug,32.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,ev_ref,16.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,ev_unsp,112.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,ochr,26.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,jew,8578.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,onchr,553.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,undet,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,r,notgiven,104.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,total,79945.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,rc,64829.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,gc,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,orth,10513.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,ev_aug,15.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,ev_ref,10.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,ev_unsp,63.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,ochr,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,jew,4182.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,onchr,269.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,undet,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,m,notgiven,36.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,total,84214.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,rc,68476.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,gc,16.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,orth,10889.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,ev_aug,17.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,ev_ref,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,ev_unsp,49.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,ochr,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,jew,4396.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,onchr,284.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,LIDZKI,Lida,pop_exact,rural,k,notgiven,68.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,total,114464.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,rc,22378.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,gc,25.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,orth,82220.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,ev_aug,62.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,ev_ref,62.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,ev_uni,27.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,ev_unsp,107.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,ochr,241.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,jew,8880.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,onchr,380.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,undet,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,r,notgiven,81.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,total,56205.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,rc,11388.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,gc,19.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,orth,39981.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,ev_aug,44.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,ev_ref,32.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,ev_uni,23.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,ev_unsp,78.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,ochr,116.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,jew,4308.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,onchr,185.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,m,notgiven,31.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,total,58259.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,rc,10990.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,gc,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,orth,42239.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,ev_aug,18.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,ev_ref,30.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,ev_uni,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,ev_unsp,29.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,ochr,125.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,jew,4572.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,onchr,195.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,undet,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,total,k,notgiven,50.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,total,13505.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,rc,3947.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,gc,10.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,orth,2583.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,ev_aug,19.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,ev_ref,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,ev_unsp,33.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,ochr,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,jew,6695.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,onchr,211.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,undet,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,r,notgiven,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,total,6492.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,rc,1931.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,gc,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,orth,1168.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,ev_aug,12.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,ev_ref,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,ev_unsp,23.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,ochr,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,jew,3247.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,onchr,101.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,m,notgiven,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,total,7013.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,rc,2016.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,gc,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,orth,1415.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,ev_aug,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,ev_ref,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,ev_unsp,10.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,ochr,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,jew,3448.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,onchr,110.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,undet,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,urban,k,notgiven,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,total,100959.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,rc,18431.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,gc,15.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,orth,79637.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,ev_aug,43.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,ev_ref,61.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,ev_uni,27.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,ev_unsp,74.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,ochr,238.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,jew,2185.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,onchr,169.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,r,notgiven,79.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,total,49713.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,rc,9457.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,gc,11.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,orth,38813.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,ev_aug,32.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,ev_ref,31.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,ev_uni,23.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,ev_unsp,55.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,ochr,115.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,jew,1061.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,onchr,84.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,m,notgiven,31.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,total,51246.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,rc,8974.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,gc,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,orth,40824.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,ev_aug,11.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,ev_ref,30.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,ev_uni,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,ev_unsp,19.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,ochr,123.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,jew,1124.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,onchr,85.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NIEŚWIESKI,Nieśwież,pop_exact,rural,k,notgiven,48.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,total,149536.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,rc,28796.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,gc,588.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,orth,108574.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,ev_aug,47.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,ev_ref,38.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,ev_unsp,82.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,ochr,257.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,jew,10462.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,onchr,612.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,undet,11.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,r,notgiven,69.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,total,71793.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,rc,13755.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,gc,290.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,orth,52129.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,ev_aug,20.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,ev_ref,17.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,ev_unsp,42.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,ochr,129.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,jew,5061.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,onchr,309.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,undet,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,m,notgiven,34.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,total,77743.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,rc,15041.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,gc,298.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,orth,56445.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,ev_aug,27.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,ev_ref,21.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,ev_unsp,40.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,ochr,128.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,jew,5401.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,onchr,303.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,undet,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),total,k,notgiven,35.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,total,13252.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,rc,4026.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,gc,25.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,orth,2383.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,ev_aug,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,ev_ref,18.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,ev_unsp,9.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,ochr,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,jew,6309.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,onchr,465.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,r,notgiven,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,total,6237.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,rc,1835.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,gc,11.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,orth,1112.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,ev_aug,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,ev_ref,10.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,ev_unsp,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,ochr,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,jew,3021.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,onchr,233.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,m,notgiven,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,total,7015.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,rc,2191.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,gc,14.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,orth,1271.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,ev_aug,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,ev_ref,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,ev_unsp,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,ochr,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,jew,3288.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,onchr,232.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),urban,k,notgiven,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,total,136284.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,rc,24770.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,gc,563.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,orth,106191.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,ev_aug,34.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,ev_ref,20.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,ev_unsp,73.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,ochr,254.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,jew,4153.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,onchr,147.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,undet,11.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,r,notgiven,68.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,total,65556.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,rc,11920.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,gc,279.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,orth,51017.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,ev_aug,14.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,ev_ref,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,ev_unsp,36.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,ochr,127.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,jew,2040.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,onchr,76.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,undet,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,m,notgiven,33.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,total,70728.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,rc,12850.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,gc,284.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,orth,55174.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,ev_aug,20.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,ev_ref,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,ev_unsp,37.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,ochr,127.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,jew,2113.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,onchr,71.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,undet,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,NOWOGRÓDZKI,Nowogródek,name(105),rural,k,notgiven,35.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,total,126510.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,rc,23817.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,gc,877.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,orth,88847.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,ev_aug,38.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,ev_ref,21.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,ev_uni,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,ev_unsp,38.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,ochr,142.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,jew,12344.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,onchr,308.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,undet,21.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,r,notgiven,56.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,total,60874.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,rc,11576.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,gc,424.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,orth,42613.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,ev_aug,16.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,ev_ref,14.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,ev_uni,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,ev_unsp,24.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,ochr,70.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,jew,5952.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,onchr,140.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,undet,19.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,m,notgiven,25.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,total,65636.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,rc,12241.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,gc,453.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,orth,46234.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,ev_aug,22.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,ev_ref,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,ev_unsp,14.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,ochr,72.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,jew,6392.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,onchr,168.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,undet,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,total,k,notgiven,31.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,total,16251.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,rc,4899.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,gc,17.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,orth,2397.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,ev_aug,26.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,ev_ref,8.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,ev_unsp,10.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,ochr,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,jew,8605.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,onchr,276.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,undet,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,r,notgiven,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,total,7724.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,rc,2371.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,gc,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,orth,1049.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,ev_aug,10.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,ev_ref,5.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,ev_unsp,7.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,ochr,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,jew,4146.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,onchr,122.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,undet,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,m,notgiven,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,total,8527.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,rc,2528.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,gc,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,orth,1348.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,ev_aug,16.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,ev_ref,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,ev_unsp,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,ochr,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,jew,4459.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,onchr,154.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,undet,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,urban,k,notgiven,3.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,total,110259.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,rc,18918.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,gc,860.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,orth,86450.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,ev_aug,12.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,ev_ref,13.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,ev_uni,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,ev_unsp,28.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,ochr,139.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,jew,3739.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,onchr,32.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,undet,17.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,r,notgiven,50.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,total,53150.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,rc,9205.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,gc,420.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,orth,41564.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,ev_aug,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,ev_ref,9.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,ev_uni,1.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,ev_unsp,17.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,ochr,67.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,jew,1806.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,onchr,18.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,undet,15.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,m,notgiven,22.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,total,57109.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,rc,9713.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,gc,440.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,orth,44886.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,ev_aug,6.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,ev_ref,4.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,ev_uni,0.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,ev_unsp,11.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,ochr,72.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,jew,1933.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,onchr,14.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,undet,2.0,ocr,s026R.json
+Woj_nowogródzkie,11,SŁONIMSKI,łonim,pop_exact,rural,k,notgiven,28.0,ocr,s026R.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,total,99389.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,rc,37856.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,gc,55.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,orth,54021.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,ev_aug,74.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,ev_ref,18.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,ev_uni,30.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,ev_unsp,64.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,ochr,106.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,jew,6975.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,onchr,88.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,r,notgiven,99.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,total,48870.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,rc,18928.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,gc,33.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,orth,26229.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,ev_aug,55.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,ev_ref,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,ev_uni,30.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,ev_unsp,44.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,ochr,58.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,jew,3393.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,onchr,40.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,m,notgiven,47.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,total,50519.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,rc,18928.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,gc,22.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,orth,27792.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,ev_aug,19.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,ev_ref,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,ev_unsp,20.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,ochr,48.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,jew,3582.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,onchr,48.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),total,k,notgiven,52.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,total,6557.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,rc,2702.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,gc,17.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,orth,1723.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,ev_aug,15.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,ev_ref,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,ev_uni,30.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,ev_unsp,29.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,ochr,20.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,jew,2014.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,onchr,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,r,notgiven,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,total,3288.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,rc,1493.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,gc,11.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,orth,769.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,ev_aug,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,ev_ref,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,ev_uni,30.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,ev_unsp,20.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,ochr,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,jew,942.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,onchr,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,m,notgiven,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,total,3269.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,rc,1209.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,gc,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,orth,954.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,ev_aug,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,ev_ref,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,ev_unsp,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,ochr,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,jew,1072.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,onchr,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),urban,k,notgiven,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,total,92832.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,rc,35154.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,gc,38.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,orth,52298.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,ev_aug,59.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,ev_ref,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,ev_unsp,35.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,ochr,86.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,jew,4961.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,onchr,87.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,r,notgiven,98.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,total,45582.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,rc,17435.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,gc,22.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,orth,25460.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,ev_aug,45.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,ev_ref,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,ev_unsp,24.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,ochr,48.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,jew,2451.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,onchr,39.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,m,notgiven,46.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,total,47250.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,rc,17719.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,gc,16.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,orth,26838.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,ev_aug,14.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,ev_ref,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,ev_unsp,11.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,ochr,38.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,jew,2510.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,onchr,48.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,STOŁPECKI,Stołpce,name(96),rural,k,notgiven,52.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,total,107203.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,rc,60097.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,gc,60.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,orth,38840.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,ev_aug,19.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,ev_ref,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,ev_unsp,23.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,ochr,64.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,jew,7883.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,onchr,133.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,undet,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,r,notgiven,72.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,total,52427.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,rc,29366.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,gc,31.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,orth,18979.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,ev_aug,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,ev_ref,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,ev_unsp,15.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,ochr,35.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,jew,3883.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,onchr,69.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,m,notgiven,31.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,total,54776.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,rc,30731.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,gc,29.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,orth,19861.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,ev_aug,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,ev_ref,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,ev_unsp,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,ochr,29.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,jew,4000.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,onchr,64.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,undet,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),Szczuczyn (Wieś),pop_exact,total,k,notgiven,41.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,total,115522.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,rc,61852.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,gc,37.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,orth,47886.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,ev_aug,60.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,ev_ref,73.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,ev_uni,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,ev_unsp,33.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,ochr,134.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,jew,5341.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,onchr,75.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,undet,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,r,notgiven,22.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,total,56350.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,rc,30409.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,gc,24.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,orth,23080.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,ev_aug,49.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,ev_ref,71.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,ev_uni,7.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,ev_unsp,25.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,ochr,69.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,jew,2568.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,onchr,39.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,undet,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,m,notgiven,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,total,59172.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,rc,31443.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,gc,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,orth,24806.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,ev_aug,11.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,ev_ref,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,ev_unsp,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,ochr,65.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,jew,2773.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,onchr,36.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,total,k,notgiven,14.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,total,6361.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,rc,1870.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,gc,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,orth,2705.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,ev_aug,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,ev_ref,64.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,ev_unsp,16.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,ochr,22.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,jew,1663.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,onchr,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,undet,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,r,notgiven,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,total,3404.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,rc,1221.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,gc,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,orth,1277.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,ev_aug,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,ev_ref,64.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,ev_unsp,14.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,ochr,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,jew,804.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,onchr,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,undet,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,m,notgiven,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,total,2957.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,rc,649.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,gc,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,orth,1428.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,ev_aug,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,ev_ref,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,ev_unsp,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,ochr,14.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,jew,859.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,onchr,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,urban,k,notgiven,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,total,109161.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,rc,59982.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,gc,31.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,orth,45181.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,ev_aug,51.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,ev_ref,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,ev_uni,7.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,ev_unsp,17.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,ochr,112.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,jew,3678.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,onchr,72.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,r,notgiven,21.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,total,52946.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,rc,29188.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,gc,19.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,orth,21803.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,ev_aug,41.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,ev_ref,7.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,ev_uni,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,ev_unsp,11.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,ochr,61.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,jew,1764.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,onchr,38.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,m,notgiven,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,total,56215.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,rc,30794.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,gc,12.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,orth,23378.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,ev_aug,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,ev_ref,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,ev_unsp,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,ochr,51.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,jew,1914.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,onchr,34.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,undet,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,WOŁOŻYŃSKI,Wołożyn,pop_exact,rural,k,notgiven,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,total,161038.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,rc,74916.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,gc,145.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,orth,43.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,ev_aug,68630.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,ev_ref,1997.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,ev_uni,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,ev_unsp,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,ochr,30.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,jew,14026.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,onchr,1008.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,undet,54.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,r,notgiven,179.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,total,78235.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,rc,36880.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,gc,73.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,orth,14.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,ev_aug,32919.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,ev_ref,925.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,ev_uni,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,ev_unsp,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,ochr,18.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,jew,6765.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,onchr,523.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,undet,31.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,m,notgiven,83.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,total,82803.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,rc,38036.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,gc,72.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,orth,29.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,ev_aug,35711.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,ev_ref,1072.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,ev_unsp,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,ochr,12.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,jew,7261.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,onchr,485.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,undet,23.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,total,k,notgiven,96.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,total,27390.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,rc,11283.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,gc,33.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,orth,19.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,ev_aug,3162.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,ev_ref,1039.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,ev_uni,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,ev_unsp,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,ochr,25.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,jew,11020.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,onchr,766.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,undet,25.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,r,notgiven,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,total,13331.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,rc,5632.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,gc,16.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,orth,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,ev_aug,1445.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,ev_ref,460.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,ev_uni,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,ev_unsp,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,ochr,15.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,jew,5327.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,onchr,408.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,undet,12.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,m,notgiven,7.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,total,14059.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,rc,5651.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,gc,17.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,orth,14.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,ev_aug,1717.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,ev_ref,579.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,ev_unsp,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,ochr,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,jew,5693.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,onchr,358.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,undet,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban,k,notgiven,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,total,22818.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,rc,9758.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,gc,32.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,orth,18.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,ev_aug,2537.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,ev_ref,1006.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,ev_uni,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,ev_unsp,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,ochr,25.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,jew,8754.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,onchr,669.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,undet,7.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,r,notgiven,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,total,11171.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,rc,4909.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,gc,15.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,orth,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,ev_aug,1165.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,ev_ref,443.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,ev_uni,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,ev_unsp,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,ochr,15.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,jew,4251.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,onchr,358.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,m,notgiven,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,total,11647.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,rc,4849.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,gc,17.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,orth,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,ev_aug,1372.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,ev_ref,563.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,ev_unsp,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,ochr,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,jew,4503.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,onchr,311.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,undet,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,urban20k,k,notgiven,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,total,133648.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,rc,63633.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,gc,112.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,orth,24.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,ev_aug,65468.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,ev_ref,958.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,ev_unsp,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,ochr,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,jew,3006.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,onchr,242.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,undet,29.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,r,notgiven,166.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,total,64904.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,rc,31248.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,gc,57.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,orth,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,ev_aug,31474.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,ev_ref,465.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,ev_unsp,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,ochr,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,jew,1438.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,onchr,115.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,undet,19.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,m,notgiven,76.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,total,68744.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,rc,32385.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,gc,55.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,orth,15.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,ev_aug,33994.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,ev_ref,493.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,ev_unsp,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,ochr,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,jew,1568.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,onchr,127.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,undet,10.0,ocr,s027L.json
+Woj_nowogródzkie,11,?baranowicze,Baranowicze 200.1,,rural,k,notgiven,90.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,total,183485.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,rc,145609.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,gc,37.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,orth,58.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,ev_aug,19821.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,ev_ref,717.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,ev_uni,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,ev_unsp,2391.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,ochr,13.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,jew,12544.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,onchr,2002.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,undet,54.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,r,notgiven,234.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,total,89190.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,rc,70735.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,gc,18.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,orth,32.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,ev_aug,9737.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,ev_ref,318.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,ev_uni,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,ev_unsp,1229.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,ochr,7.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,jew,5998.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,onchr,980.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,undet,23.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,m,notgiven,109.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,total,94295.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,rc,74874.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,gc,19.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,orth,26.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,ev_aug,10084.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,ev_ref,399.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,ev_unsp,1162.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,ochr,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,jew,6546.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,onchr,1022.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,undet,31.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,total,k,notgiven,125.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,total,19326.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,rc,12239.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,gc,17.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,orth,11.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,ev_aug,414.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,ev_ref,328.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,ev_unsp,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,ochr,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,jew,4760.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,onchr,1540.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,undet,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,r,notgiven,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,total,9245.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,rc,5950.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,gc,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,orth,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,ev_aug,182.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,ev_ref,138.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,ev_unsp,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,ochr,2.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,jew,2204.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,onchr,750.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,undet,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,m,notgiven,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,total,10081.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,rc,6289.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,gc,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,orth,6.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,ev_aug,232.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,ev_ref,190.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,ev_uni,0.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,ev_unsp,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,ochr,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,jew,2556.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,onchr,790.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,undet,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,urban,k,notgiven,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,total,164159.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,rc,133370.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,gc,20.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,orth,47.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,ev_aug,19407.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,ev_ref,389.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,ev_uni,4.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,ev_unsp,2389.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,ochr,8.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,jew,7784.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,onchr,462.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,undet,46.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,r,notgiven,233.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,total,79945.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,rc,64785.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,gc,9.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,orth,27.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,ev_aug,9555.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,ev_ref,180.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,ev_uni,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,ev_unsp,1228.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,ochr,5.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,jew,3794.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,onchr,230.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,undet,20.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,m,notgiven,109.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,total,84214.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,rc,68585.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,gc,11.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,orth,20.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,ev_aug,9852.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,ev_ref,209.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,ev_uni,1.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,ev_unsp,1161.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,ochr,3.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,jew,3990.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,onchr,232.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,undet,26.0,ocr,s027L.json
+Woj_nowogródzkie,11,?lida,Lida,,rural,k,notgiven,124.0,ocr,s027L.json

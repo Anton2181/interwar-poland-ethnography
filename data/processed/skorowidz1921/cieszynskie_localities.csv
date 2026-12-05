@@ -1,0 +1,141 @@
+powiat,gmina,page,row,name,label_ocr,kind,destroyed,bld,bld_oth,pop,m,k,rel_rc,rel_ev,rel_ochr,rel_jew,rel_onchr,rel_unk,nat_pl,nat_de,nat_jew,nat_oth,nat_unk,verified,method,fix,part_of
+Bielsko (miasto),(towns),p-079,0,M-to Bielsko,1. M-to Bielsko,town,False,1063.0,23.0,19785.0,9023.0,10762.0,10694.0,5010.0,158.0,982.0,18.0,0.0,4621.0,19247.0,2779.0,198.0,0.0,False,unverified,,
+Bielsko,II. Gminy,p-079,6,Aleksandrowice,4. Aleksandrowice,gmina,False,205.0,4.0,2475.0,1168.0,1307.0,1147.0,1238.0,9.0,81.0,0.0,0.0,647.0,1156.0,672.0,0.0,0.0,True,computed rel_ochr; computed nat_jew,,
+Bielsko,II. Gminy,p-079,7,Bielowicko,2. Bielowicko,gmina,False,34.0,1.0,276.0,131.0,145.0,275.0,1.0,0.0,0.0,0.0,0.0,276.0,0.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,8,Bronów,- 3. Bronów,gmina,False,106.0,0.0,797.0,381.0,416.0,743.0,46.0,0.0,8.0,0.0,0.0,794.0,3.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,9,Bystra,4. Bystra,gmina,False,60.0,0.0,582.0,283.0,299.0,476.0,78.0,6.0,22.0,0.0,0.0,300.0,264.0,17.0,1.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,10,Czechowice,5. Czechowice . .,gmina,False,626.0,8.0,8916.0,4819.0,4097.0,8459.0,246.0,15.0,196.0,0.0,0.0,8564.0,293.0,43.0,16.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,11,"Gzechowice, wieś.","Gzechowice, wieś.",gmina,False,668.0,8.0,8436.0,4577.0,3859.0,8008.0,246.0,10.0,172.0,0.0,0.0,8086.0,291.0,43.0,16.0,0.0,True,computed rel_ochr; computed nat_jew,,5.0
+Bielsko,II. Gminy,p-079,12,"Komorowice, wieś","Komorowice, wieś",gmina,False,30.0,0.0,259.0,130.0,129.0,245.0,0.0,0.0,14.0,0.0,0.0,257.0,2.0,0.0,0.0,0.0,True,candidates,,5.0
+Bielsko,II. Gminy,p-079,13,"Renardowice, wieć","Renardowice, wieć",gmina,False,0.0,0.0,221.0,112.0,109.0,211.0,0.0,0.0,10.0,0.0,0.0,221.0,0.0,0.0,0.0,0.0,True,candidates,,5.0
+Bielsko,II. Gminy,p-079,14,Dziedzice,6. Dziedzice,gmina,False,213.0,7.0,2906.0,1435.0,1471.0,2605.0,62.0,5.0,234.0,0.0,0.0,2831.0,58.0,15.0,2.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,15,Grodziec,7. Grodziec,gmina,False,70.0,2.0,625.0,284.0,341.0,567.0,58.0,0.0,0.0,0.0,0.0,599.0,26.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,16,Jasienica,8. Jasienica,gmina,False,278.0,1.0,2190.0,1023.0,1167.0,1074.0,1094.0,0.0,8.0,14.0,0.0,2119.0,66.0,0.0,5.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,17,Jaworze,9. Jaworze,gmina,False,270.0,4.0,2291.0,1101.0,1190.0,1128.0,1058.0,5.0,76.0,24.0,0.0,2240.0,46.0,2.0,3.0,0.0,True,computed rel_ochr,,
+Bielsko,II. Gminy,p-079,18,"Blatnia, wieś","0 Blatnia, wieś",gmina,False,42.0,0.0,75.0,39.0,36.0,75.0,0.0,0.0,0.0,0.0,0.0,75.0,0.0,0.0,0.0,0.0,True,candidates,,12.0
+Bielsko,II. Gminy,p-079,19,"Jaworze Dolne, wieś","Jaworze Dolne, wieś",gmina,False,106.0,1.0,983.0,469.0,514.0,481.0,427.0,0.0,75.0,0.0,0.0,975.0,0.0,0.0,8.0,0.0,True,computed nat_pl,,12.0
+Bielsko,II. Gminy,p-079,20,"Jaworze Górne, wieś","Jaworze Górne, wieś",gmina,False,2.0,0.0,348.0,164.0,184.0,137.0,187.0,0.0,1.0,23.0,0.0,347.0,1.0,0.0,0.0,0.0,True,computed nat_pl,,12.0
+Bielsko,II. Gminy,p-079,21,"Jaworze Średnie, wieś","Jaworze Średnie, wieś",gmina,False,74.0,1.0,645.0,308.0,337.0,226.0,413.0,5.0,0.0,1.0,0.0,633.0,12.0,0.0,0.0,0.0,True,direct,,12.0
+Bielsko,II. Gminy,p-079,22,,,gmina,False,28.0,1.0,211.0,107.0,104.0,199.0,12.0,0.0,0.0,0.0,0.0,211.0,0.0,0.0,0.0,0.0,True,candidates,,12.0
+Bielsko,II. Gminy,p-079,23,"Piełgczy m,  przyz.","Piełgczy m,  przyz.",gmina,False,4.0,0.0,29.0,14.0,15.0,10.0,19.0,0.0,0.0,0.0,0.0,29.0,0.0,0.0,0.0,0.0,True,candidates,,12.0
+Bielsko,II. Gminy,p-079,24,Kamienica,10. Kamienica,gmina,False,298.0,2.0,3258.0,1525.0,1733.0,1776.0,1346.0,8.0,128.0,0.0,0.0,676.0,2489.0,90.0,3.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,25,"Kamienica, wieś","Kamienica, wieś",gmina,False,2784.0,2.0,3025.0,1417.0,1608.0,1618.0,1286.0,3.0,118.0,0.0,0.0,6.0,2931.0,80.0,8.0,0.0,True,computed rel_ochr,,19.0
+Bielsko,II. Gminy,p-079,26,"Olszówka « Górna, wieś","Olszówka « Górna, wieś",gmina,False,357.0,0.0,233.0,108.0,125.0,163.0,0.0,0.0,70.0,0.0,0.0,65.0,158.0,10.0,0.0,0.0,True,computed rel_jew,,19.0
+Bielsko,II. Gminy,p-079,27,Komorowice,11. Komorowice,gmina,False,61.0,3.0,721.0,345.0,376.0,495.0,216.0,1.0,9.0,0.0,0.0,597.0,112.0,9.0,3.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,28,Ligota,12. Ligota,gmina,False,234.0,0.0,1917.0,922.0,995.0,1777.0,128.0,1.0,11.0,0.0,0.0,1881.0,36.0,0.0,0.0,0.0,True,computed nat_de,,
+Bielsko,II. Gminy,p-079,30,Łazy,13. Łazy,gmina,False,40.0,1.0,284.0,130.0,154.0,246.0,38.0,0.0,0.0,0.0,0.0,284.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,
+Bielsko,II. Gminy,p-079,31,Mazańcowice,14. Mazańcowice,gmina,False,1942.0,2.0,1460.0,691.0,769.0,1007.0,451.0,2.0,0.0,0.0,0.0,1242.0,217.0,0.0,1.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,32,Międzyrzecze Dolne,15. Międzyrzecze Dolne,gmina,False,118.0,1.0,946.0,438.0,508.0,633.0,307.0,0.0,6.0,0.0,0.0,750.0,196.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,33,"Fraaciszkowice, wieś","Fraaciszkowice, wieś",gmina,False,48.0,0.0,310.0,137.0,173.0,226.0,78.0,0.0,6.0,0.0,0.0,302.0,8.0,0.0,0.0,0.0,True,candidates,,26.0
+Bielsko,II. Gminy,p-079,34,"Międzyrzecze Bolne, wioś","Międzyrzecze Bolne, wioś",gmina,False,6.0,1.0,636.0,301.0,335.0,407.0,229.0,0.0,0.0,0.0,0.0,448.0,188.0,0.0,0.0,0.0,True,computed nat_pl,,26.0
+Bielsko,II. Gminy,p-079,35,Międzyrzecze Górne,16. Międzyrzecze Górne,gmina,False,211.0,2.0,1576.0,730.0,846.0,487.0,1070.0,5.0,14.0,0.0,0.0,484.0,1083.0,9.0,0.0,0.0,True,computed nat_jew,,
+Bielsko,II. Gminy,p-079,36,Mikuszowice,"17. Mikuszowice ,",gmina,False,183.0,0.0,1625.0,727.0,898.0,955.0,509.0,2.0,159.0,0.0,0.0,342.0,1198.0,82.0,3.0,0.0,True,computed rel_ev,,
+Bielsko,II. Gminy,p-079,37,"Mikuszowice, wieś","Mikuszowice, wieś",gmina,False,71249.0,0.0,989.0,446.0,543.0,708.0,251.0,2.0,28.0,0.0,0.0,261.0,716.0,11.0,1.0,0.0,True,candidates,,30.0
+Bielsko,II. Gminy,p-079,38,"Olszówka Dolna, wieś","Olszówka Dolna, wieś",gmina,False,5.0,0.0,636.0,281.0,355.0,247.0,252.0,0.0,137.0,0.0,0.0,81.0,482.0,71.0,2.0,0.0,True,computed rel_jew,,30.0
+Bielsko,II. Gminy,p-079,39,Roztropice,18. Roztropice,gmina,False,38.0,1.0,468.0,234.0,234.0,351.0,117.0,0.0,0.0,0.0,0.0,468.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,40,Stare Bielsko,19. Stare Bielsko,gmina,False,284.0,3.0,2627.0,1293.0,1334.0,868.0,1708.0,3.0,39.0,8.0,1.0,469.0,2137.0,20.0,0.0,1.0,True,computed nat_pl,,
+Bielsko,II. Gminy,p-079,41,Świętoszówka,20. Świętoszówka,gmina,False,70.0,2.0,589.0,265.0,324.0,509.0,72.0,0.0,8.0,0.0,0.0,581.0,0.0,8.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,42,"AJ ""Biery, wieś vvY zuwe","dh AJ ""Biery, wieś vvY zuwe .",gmina,False,4.0,0.0,374.0,159.0,215.0,328.0,38.0,0.0,8.0,0.0,0.0,366.0,0.0,8.0,0.0,0.0,True,computed rel_rc,,35.0
+Bielsko,II. Gminy,p-079,43,"Świętoszówka, wieś","Świętoszówka, wieś",gmina,False,0.0,2.0,215.0,106.0,109.0,181.0,34.0,0.0,0.0,0.0,0.0,215.0,0.0,0.0,0.0,0.0,True,direct,,35.0
+Bielsko,II. Gminy,p-079,44,Wapicnica,21. Wapicnica,gmina,False,98.0,1.0,837.0,410.0,427.0,269.0,57.0,0.0,511.0,0.0,0.0,136.0,689.0,10.0,2.0,0.0,True,computed rel_jew,,
+Bielsko,II. Gminy,p-079,45,Wieszczeta,22. Wieszczeta,gmina,False,19.0,0.0,155.0,71.0,84.0,76.0,79.0,0.0,0.0,0.0,0.0,155.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,46,Zabrzeg,28. Zabrzeg,gmina,False,159.0,3.0,1606.0,774.0,832.0,1590.0,1.0,0.0,15.0,0.0,0.0,1587.0,5.0,10.0,4.0,0.0,True,candidates,,
+Bielsko,I. Miasta,p-079,50,"Strumień, m-ło","1. Strumień, m-ło",town,False,194.0,1.0,1566.0,648.0,918.0,1474.0,78.0,14.0,0.0,0.0,0.0,1472.0,59.0,31.0,4.0,0.0,True,computed rel_ev; computed nat_de,,
+Bielsko,II. Gminy,p-079,52,Raków,1. Raków,gmina,False,48.0,0.0,430.0,204.0,226.0,180.0,243.0,0.0,7.0,0.0,0.0,429.0,1.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,53,FBaków. wieś,* FBaków. wieś,gmina,False,0.0,0.0,261.0,118.0,143.0,117.0,144.0,0.0,0.0,0.0,0.0,261.0,0.0,0.0,0.0,0.0,True,candidates,,42.0
+Bielsko,II. Gminy,p-079,54,Nvchuld. wieś,Nvchuld. wieś,gmina,False,2.0,0.0,169.0,86.0,83.0,63.0,99.0,0.0,7.0,0.0,0.0,168.0,1.0,0.0,0.0,0.0,True,computed rel_rc,,42.0
+Bielsko,II. Gminy,p-079,55,Ghvhie,2 Ghvhie,gmina,False,142.0,3.0,1376.0,684.0,692.0,1266.0,55.0,2.0,53.0,0.0,0.0,1351.0,17.0,0.0,8.0,0.0,True,computed rel_ev,,
+Bielsko,II. Gminy,p-079,56,Ńracamvcl,2 Ńracamvcl,gmina,False,152.0,1.0,1283.0,574.0,709.0,537.0,731.0,0.0,15.0,0.0,0.0,1274.0,5.0,0.0,4.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,57,Uzasomytl. wieć,3% Uzasomytl. wieć,gmina,False,198.0,1.0,1104.0,490.0,614.0,469.0,623.0,0.0,12.0,0.0,0.0,1095.0,5.0,0.0,4.0,0.0,True,computed nat_pl,,
+Bielsko,II. Gminy,p-079,58,,knał wież,gmina,False,0.0,0.0,170.0,0.0,0.0,0.0,108.0,0.0,3.0,0.0,0.0,179.0,0.0,0.0,0.0,0.0,False,unverified,,
+Bielsko,II. Gminy,p-079,59,Frelihów,a Frelihów,gmina,False,0.0,0.0,346.0,162.0,184.0,316.0,15.0,0.0,15.0,0.0,0.0,333.0,5.0,8.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,60,R Trawmica,R Trawmica,gmina,False,106.0,2.0,708.0,340.0,368.0,693.0,15.0,0.0,0.0,0.0,0.0,708.0,0.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,61,Z r owdak,Z r owdak,gmina,False,39.0,0.0,299.0,128.0,171.0,293.0,6.0,0.0,0.0,0.0,0.0,299.0,0.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-079,63,Mnich.,7. Mnich.,gmina,False,126.0,0.0,1050.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
+Bielsko,II. Gminy,p-079,64,Ochahv,8 Ochahv,gmina,False,44.0,1.0,1103.0,496.0,0.0,23.0,53.0,0.0,0.0,0.0,0.0,1.0,4.0,0.0,0.0,0.0,False,zero_pop_unread,,
+Bielsko,II. Gminy,p-079,65,"Ochaby Mate, wieś","© Ochaby Mate, wieś, ,",gmina,False,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
+Bielsko,II. Gminy,p-079,66,"Ochaby Wielkie, wieś","Ochaby Wielkie, wieś",gmina,False,0.0,0.0,588.0,0.0,0.0,0.0,0.0,3.0,4.0,0.0,0.0,140.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
+Bielsko,II. Gminy,p-079,67,Pruchna,o Pruchna,gmina,False,163.0,4.0,1520.0,704.0,816.0,8.0,0.0,2.0,16.0,0.0,0.0,1.0,2.0,0.0,0.0,0.0,False,unverified,,
+Bielsko,II. Gminy,p-079,68,Dudsica,10 Dudsica,gmina,False,179.0,0.0,1355.0,636.0,719.0,1228.0,125.0,0.0,2.0,0.0,0.0,1346.0,9.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-079,69,"Laryszówka, osada","Laryszówka, osada",gmina,False,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
+Bielsko,II. Gminy,p-079,70,"Rudzica, wieś","Rudzica, wieś",gmina,False,1.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
+Bielsko,II. Gminy,p-080,0,EEEEEEEMA,EEEEEEEMA,gmina,False,129.0,2.0,965.0,470.0,495.0,947.0,11.0,0.0,7.0,0.0,0.0,965.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,1,EEEEEEKENMA,EEEEEEKENMA,gmina,False,48.0,0.0,432.0,200.0,232.0,282.0,150.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,2,KEEESEKZENNNA,KEEESEKZENNNA,gmina,False,0.0,0.0,73.0,35.0,38.0,52.0,21.0,0.0,0.0,0.0,0.0,73.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,3,KEEEEEEENENA,KEEEEEEENENA,gmina,False,37.0,0.0,359.0,165.0,194.0,230.0,129.0,0.0,0.0,0.0,0.0,359.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,4,Zarzecze,13. Zarzecze,gmina,False,301.0,2.0,2517.0,1182.0,1335.0,2504.0,5.0,1.0,7.0,0.0,0.0,2517.0,0.0,0.0,0.0,0.0,True,direct,,
+Bielsko,II. Gminy,p-080,5,Zbytków,14. Zbytków,gmina,False,60.0,0.0,359.0,166.0,193.0,326.0,29.0,0.0,4.0,0.0,0.0,359.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,I. Miasta,p-080,10,"Cieszyn, m-to","1. Cieszyn, m-to",town,False,9251.0,26.0,15268.0,7419.0,7849.0,9875.0,3721.0,64.0,1591.0,17.0,0.0,9241.0,4777.0,1014.0,236.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,12,Bażanowice,1. Bażanowice,gmina,False,65.0,1.0,533.0,237.0,296.0,149.0,378.0,0.0,6.0,0.0,0.0,516.0,11.0,5.0,1.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,13,Biogocice,2. Biogocice,gmina,False,23.0,0.0,288.0,152.0,136.0,139.0,149.0,0.0,0.0,0.0,0.0,288.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,
+Cieszyn,II. Gminy,p-080,14,Bobrek,3. Bobrek,gmina,False,232.0,2.0,2969.0,1458.0,1511.0,1739.0,1200.0,2.0,28.0,0.0,0.0,2788.0,153.0,3.0,25.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,15,Brzezówka,4. Brzezówka,gmina,False,60.0,0.0,385.0,201.0,184.0,287.0,97.0,1.0,0.0,0.0,0.0,385.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,16,Dzięgielów,5. Dzięgielów,gmina,False,66.0,1.0,573.0,261.0,312.0,194.0,379.0,0.0,0.0,0.0,0.0,573.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,17,Gumna,6. Gumna ©,gmina,False,4.0,1.0,330.0,165.0,165.0,139.0,184.0,0.0,7.0,0.0,0.0,322.0,0.0,7.0,1.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,18,Hażlach,7. Hażlach,gmina,False,191.0,0.0,1395.0,675.0,720.0,917.0,471.0,1.0,6.0,0.0,0.0,1388.0,7.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,19,Istebna,8. Istebna |.,gmina,False,598.0,1.0,2340.0,1176.0,1164.0,2194.0,125.0,0.0,18.0,3.0,0.0,2326.0,8.0,5.0,1.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,20,Jaworzynka,9. Jaworzynka,gmina,False,310.0,1.0,1590.0,756.0,834.0,1563.0,27.0,0.0,0.0,0.0,0.0,1587.0,0.0,0.0,3.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,21,Kaczyce_,"10. Kaczyce_,  ,,",gmina,False,158.0,1.0,1316.0,637.0,679.0,1291.0,23.0,2.0,0.0,0.0,0.0,1313.0,1.0,0.0,2.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,22,"Knezyce Dolne, wieś","7 ""Knezyce Dolne, wieś",gmina,False,61.0,0.0,502.0,241.0,261.0,502.0,0.0,0.0,0.0,0.0,0.0,501.0,1.0,0.0,0.0,0.0,True,candidates,,76.0
+Cieszyn,II. Gminy,p-080,23,"Kaczyce Górne, wieś","Kaczyce Górne, wieś",gmina,False,61.0,0.0,464.0,226.0,238.0,454.0,8.0,2.0,0.0,0.0,0.0,462.0,0.0,0.0,2.0,0.0,True,computed k,,76.0
+Cieszyn,II. Gminy,p-080,24,"Otrębów, wieś","Otrębów, wieś",gmina,False,38.0,1.0,350.0,170.0,180.0,335.0,15.0,0.0,0.0,0.0,0.0,350.0,0.0,0.0,0.0,0.0,True,candidates,,76.0
+Cieszyn,II. Gminy,p-080,25,Koniaków,11. Koniaków,gmina,False,230.0,2.0,1155.0,539.0,616.0,1014.0,141.0,0.0,0.0,0.0,0.0,1155.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,26,Kończyce. Małe,12. Kończyce. Małe,gmina,False,2347.0,3.0,1689.0,804.0,885.0,1662.0,21.0,0.0,5.0,1.0,0.0,1681.0,7.0,0.0,1.0,0.0,True,computed rel_jew,,
+Cieszyn,II. Gminy,p-080,27,"Kończyce, Wielkie","13. Kończyce, Wielkie,",gmina,False,247.0,3.0,1704.0,826.0,878.0,1696.0,5.0,1.0,0.0,2.0,0.0,1684.0,14.0,0.0,6.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,28,"Kończyce Wielkie, wieś","© Kończyce Wielkie, wieś",gmina,False,188.0,3.0,1260.0,601.0,659.0,1252.0,5.0,1.0,0.0,2.0,0.0,1242.0,14.0,0.0,4.0,0.0,True,candidates,,82.0
+Cieszyn,II. Gminy,p-080,29,"Rudnik, wieś","Rudnik, wieś",gmina,False,68.0,0.0,444.0,225.0,219.0,444.0,0.0,0.0,0.0,0.0,0.0,442.0,0.0,0.0,2.0,0.0,True,direct,,82.0
+Cieszyn,II. Gminy,p-080,30,Krasna,14. Krasna,gmina,False,64.0,1.0,535.0,255.0,280.0,333.0,202.0,0.0,0.0,0.0,0.0,531.0,0.0,0.0,4.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,31,,krema wieść,gmina,False,46.0,4.0,203.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,4.0,0.0,False,zero_pop_unread,,
+Cieszyn,II. Gminy,p-080,32,Leszna Górna,15. Leszna Górna i,gmina,False,97.0,1.0,872.0,441.0,431.0,334.0,538.0,0.0,0.0,0.0,0.0,865.0,1.0,0.0,6.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,33,Marklowice Górne,16. Marklowice Górne,gmina,False,84.0,0.0,573.0,283.0,290.0,563.0,9.0,0.0,0.0,1.0,0.0,570.0,3.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,34,Mnisztwo,17. Mnisztwo,gmina,False,56.0,0.0,392.0,185.0,207.0,257.0,135.0,0.0,0.0,0.0,0.0,377.0,10.0,0.0,5.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,35,Ogrodzona,18. Ogrodzona,gmina,False,59.0,2.0,461.0,226.0,235.0,262.0,189.0,0.0,10.0,0.0,0.0,455.0,3.0,0.0,3.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,36,Pastwiska. _,"15. Pastwiska. _,",gmina,False,168.0,0.0,1509.0,741.0,768.0,1133.0,351.0,2.0,23.0,0.0,0.0,1491.0,17.0,0.0,1.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,37,"Boguszowice, wieś","7 Boguszowice, wieś",gmina,False,43.0,0.0,385.0,186.0,199.0,294.0,76.0,1.0,14.0,0.0,0.0,380.0,5.0,0.0,0.0,0.0,True,computed m; computed rel_rc; computed nat_de,,91.0
+Cieszyn,II. Gminy,p-080,38,"Kalembice, wieś","Kalembice, wieś",gmina,False,39.0,0.0,311.0,164.0,147.0,243.0,68.0,0.0,0.0,0.0,0.0,311.0,0.0,0.0,0.0,0.0,True,candidates,,91.0
+Cieszyn,II. Gminy,p-080,39,"Pastwiska, wieś","Pastwiska, wieś",gmina,False,86.0,0.0,813.0,391.0,422.0,596.0,217.0,0.0,0.0,0.0,0.0,800.0,12.0,0.0,1.0,0.0,True,computed rel_ev,,91.0
+Cieszyn,II. Gminy,p-080,40,Pogwizdów,"20. Pogwizdów ,,",gmina,False,100.0,1.0,834.0,396.0,438.0,596.0,238.0,0.0,0.0,0.0,0.0,822.0,12.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,41,"Marklowice, wieś","na ""Marklowice, wieś",gmina,False,24.0,0.0,222.0,107.0,115.0,64.0,158.0,0.0,0.0,0.0,0.0,214.0,8.0,0.0,0.0,0.0,True,candidates,,95.0
+Cieszyn,II. Gminy,p-080,42,"Pogwizdów, wieś","Pogwizdów, wieś -",gmina,False,76.0,1.0,612.0,289.0,323.0,532.0,80.0,0.0,0.0,0.0,0.0,608.0,4.0,0.0,0.0,0.0,True,candidates,,95.0
+Cieszyn,II. Gminy,p-080,43,Puńców,21. Puńców,gmina,False,128.0,3.0,1062.0,510.0,552.0,497.0,564.0,1.0,0.0,0.0,0.0,1053.0,7.0,0.0,2.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,44,Zamarski,22. Zamarski,gmina,False,134.0,0.0,960.0,482.0,478.0,529.0,427.0,0.0,3.0,1.0,0.0,957.0,3.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,45,Zebrzydowice,23. Zebrzydowice m,gmina,False,302.0,2.0,2418.0,1173.0,1245.0,2384.0,30.0,3.0,0.0,1.0,0.0,2393.0,22.0,0.0,3.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,46,"Zebrzydowice Dolne, wieś","Zebrzydowice Dolne, wieś",gmina,False,237.0,0.0,1984.0,966.0,1018.0,1958.0,23.0,3.0,0.0,0.0,0.0,1971.0,11.0,0.0,2.0,0.0,True,computed rel_ev,,100.0
+Cieszyn,II. Gminy,p-080,47,"Zebrzydowice Górne, wieś","Zebrzydowice Górne, wieś",gmina,False,6.0,1.0,434.0,207.0,227.0,426.0,8.0,0.0,0.0,0.0,0.0,422.0,0.0,0.0,12.0,0.0,True,computed rel_rc; computed nat_oth,,100.0
+Cieszyn,I. Miasta,p-080,51,"Skoczów, m-to","1. Skoczów, m-to",town,False,349.0,9.0,3494.0,1617.0,1877.0,2313.0,956.0,4.0,207.0,14.0,0.0,2802.0,569.0,116.0,7.0,0.0,True,computed rel_rc,,
+Cieszyn,I. Miasta,p-080,52,"Ustroń, m-ko","2. Ustroń, m-ko",town,False,4977.0,11.0,3998.0,1932.0,2066.0,1648.0,2217.0,0.0,125.0,8.0,0.0,3816.0,139.0,30.0,13.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,54,Bładnice Dolne,1. Bładnice Dolne,gmina,False,22.0,1.0,205.0,97.0,108.0,42.0,154.0,0.0,0.0,9.0,0.0,205.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,55,Brenna.,2. Brenna.,gmina,False,384.0,2.0,2833.0,1421.0,1412.0,2359.0,443.0,0.0,12.0,19.0,0.0,2815.0,14.0,0.0,4.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,56,Cisownica,3. Cisownica,gmina,False,125.0,1.0,967.0,475.0,492.0,103.0,862.0,0.0,0.0,2.0,0.0,967.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,57,"Cisownica Mała, wieś","Cisownica Mała, wieś",gmina,False,4.0,0.0,90.0,36.0,54.0,6.0,84.0,0.0,0.0,0.0,0.0,90.0,0.0,0.0,0.0,0.0,True,candidates,,107.0
+Cieszyn,II. Gminy,p-080,58,"Cisownica Wielka, wieś","Cisownica Wielka, wieś",gmina,False,11.0,1.0,877.0,439.0,438.0,97.0,778.0,0.0,0.0,2.0,0.0,877.0,0.0,0.0,0.0,0.0,True,candidates,,107.0
+Cieszyn,II. Gminy,p-080,59,Dębowiec,4. Dębowiec,gmina,False,126.0,2.0,1007.0,471.0,536.0,619.0,388.0,0.0,0.0,0.0,0.0,1004.0,3.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,60,Godziszów,5. Godziszów,gmina,False,89.0,1.0,549.0,268.0,281.0,80.0,468.0,1.0,0.0,0.0,0.0,549.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,61,Goleszów,6. Goleszów,gmina,False,263.0,3.0,2542.0,1217.0,1325.0,857.0,1633.0,1.0,44.0,7.0,0.0,2422.0,79.0,20.0,21.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-080,62,Górki Małe.,7.1Górki Małe.,gmina,False,53.0,0.0,342.0,163.0,179.0,311.0,31.0,0.0,0.0,0.0,0.0,342.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-080,63,Górki Wielkie,8. Górki Wielkie,gmina,False,123.0,3.0,966.0,444.0,522.0,795.0,165.0,0.0,6.0,0.0,0.0,953.0,0.0,6.0,7.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,0,Harbutowice,9. Harbutowice,gmina,False,42.0,2.0,366.0,174.0,192.0,195.0,154.0,0.0,17.0,0.0,0.0,345.0,16.0,5.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,1,Hermanice,10. Hermanice,gmina,False,75.0,3.0,854.0,428.0,426.0,353.0,492.0,5.0,4.0,0.0,0.0,832.0,18.0,0.0,4.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,2,Iskrzyczyn,11. Iskrzyczyn,gmina,False,55.0,1.0,418.0,186.0,232.0,275.0,138.0,0.0,5.0,0.0,0.0,412.0,0.0,5.0,1.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,3,Kiczyce,12. Kiczyce,gmina,False,80.0,1.0,561.0,274.0,287.0,429.0,132.0,0.0,0.0,0.0,0.0,561.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,4,Kisielów,13. Kisielów,gmina,False,42.0,1.0,337.0,177.0,160.0,236.0,101.0,0.0,0.0,0.0,0.0,337.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,5,Kostkowice,14. Kostkowice o.,gmina,False,50.0,1.0,414.0,175.0,239.0,246.0,168.0,0.0,0.0,0.0,0.0,409.0,3.0,0.0,2.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,6,"Kostkowice, wieś","za ""Kostkowice, wieś",gmina,False,87.0,1.0,344.0,144.0,200.0,202.0,142.0,0.0,0.0,0.0,0.0,339.0,3.0,0.0,2.0,0.0,True,computed nat_pl,,120.0
+Cieszyn,II. Gminy,p-081,7,"Samłowice, wieś","Samłowice, wieś",gmina,False,18.0,0.0,70.0,68.0,2.0,64.0,6.0,0.0,0.0,0.0,0.0,70.0,0.0,0.0,0.0,0.0,True,computed m; computed rel_rc,,120.0
+Cieszyn,II. Gminy,p-081,8,Kowale,15. Kowale,gmina,False,59.0,0.0,399.0,199.0,200.0,277.0,118.0,0.0,4.0,0.0,0.0,399.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,9,Kozakowice Dolne,16. Kozakowice Dolne,gmina,False,32.0,1.0,218.0,102.0,116.0,33.0,185.0,0.0,0.0,0.0,0.0,218.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,11,Kozakowice Górne,17. Kozakowice Górne”,gmina,False,4.0,0.0,295.0,146.0,149.0,57.0,237.0,1.0,0.0,0.0,0.0,293.0,0.0,0.0,2.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,12,Lipowiec,18. Lipowiec,gmina,False,189.0,4.0,894.0,429.0,465.0,776.0,116.0,0.0,2.0,0.0,0.0,894.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,13,Lączka,19. Lączka,gmina,False,18.0,0.0,129.0,63.0,66.0,56.0,73.0,0.0,0.0,0.0,0.0,129.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,14,Międzyświeć,_ 26. Międzyświeć,gmina,False,36.0,0.0,292.0,137.0,155.0,117.0,170.0,0.0,5.0,0.0,0.0,285.0,7.0,0.0,0.0,0.0,True,computed rel_jew,,
+Cieszyn,II. Gminy,p-081,15,Nierodzim. -.,21. Nierodzim. -.,gmina,False,73.0,1.0,579.0,256.0,323.0,271.0,308.0,0.0,0.0,0.0,0.0,577.0,2.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,16,"Bładnice Górne, wieć","(7 Bładnice Górne, wieć",gmina,False,14.0,0.0,97.0,42.0,55.0,33.0,64.0,0.0,0.0,0.0,0.0,97.0,0.0,0.0,0.0,0.0,True,candidates,,129.0
+Cieszyn,II. Gminy,p-081,17,"Nierodzim, wieś","Nierodzim, wieś",gmina,False,59.0,1.0,482.0,214.0,268.0,238.0,244.0,0.0,0.0,0.0,0.0,480.0,2.0,0.0,0.0,0.0,True,candidates,,129.0
+Cieszyn,II. Gminy,p-081,18,Pierściec,22. Pierściec,gmina,False,7.0,0.0,566.0,240.0,326.0,391.0,175.0,0.0,0.0,0.0,0.0,566.0,0.0,0.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,19,Pogórz,23. Pogórz,gmina,False,106.0,1.0,800.0,377.0,423.0,593.0,200.0,0.0,5.0,0.0,2.0,785.0,10.0,5.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,20,Simoradz,24. Simoradz,gmina,False,68.0,1.0,490.0,238.0,252.0,204.0,286.0,0.0,0.0,0.0,0.0,490.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,21,Wilamowice,26. Wilamowice,gmina,False,20.0,0.0,170.0,85.0,85.0,48.0,119.0,0.0,3.0,0.0,0.0,152.0,15.0,3.0,0.0,0.0,True,candidates,,
+Cieszyn,II. Gminy,p-081,22,Wisła.,26. Wisła. ..,gmina,False,6362.0,1.0,4225.0,1998.0,2227.0,238.0,3938.0,9.0,5.0,35.0,0.0,4195.0,22.0,5.0,3.0,0.0,True,computed nat_jew,,
+Cieszyn,II. Gminy,p-081,23,,"—7_ <pokarnia, wieś",gmina,False,17.0,0.0,94.0,45.0,49.0,37.0,57.0,0.0,0.0,0.0,0.0,94.0,0.0,0.0,0.0,0.0,True,direct,,
+Cieszyn,II. Gminy,p-081,24,"Wieła, wieć","Wieła, wieć",gmina,False,639.0,1.0,2131.0,1953.0,178.0,2001.0,88.0,9.0,0.0,33.0,0.0,2101.0,22.0,0.0,8.0,0.0,True,computed rel_rc; computed nat_pl,,
+Cieszyn,II. Gminy,p-081,25,Wiślica,27. Wiślica,gmina,False,68.0,1.0,384.0,185.0,199.0,383.0,1.0,0.0,0.0,0.0,0.0,384.0,0.0,0.0,0.0,0.0,True,direct,,

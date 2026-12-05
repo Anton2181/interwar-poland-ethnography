@@ -1,0 +1,1171 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,total,215927.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,rc,43020.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,gc,201.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,orth,135710.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,ev_aug,1866.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,ev_ref,111.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,ev_uni,7.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,ev_unsp,898.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,ochr,1727.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,jew,32280.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,onchr,12.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,undet,49.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,r,notgiven,46.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,total,104105.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,rc,21171.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,gc,99.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,orth,65307.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,ev_aug,916.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,ev_ref,55.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,ev_uni,5.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,ev_unsp,440.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,ochr,792.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,jew,15256.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,onchr,5.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,undet,40.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,m,notgiven,19.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,total,111822.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,rc,21849.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,gc,102.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,orth,70403.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,ev_aug,950.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,ev_ref,56.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,ev_uni,2.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,ev_unsp,458.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,ochr,935.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,jew,17024.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,onchr,7.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,undet,9.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,total,k,notgiven,27.0,derived_u+r,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,total,54100.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,rc,18169.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,gc,61.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,orth,9016.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,ev_aug,89.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,ev_ref,46.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,ev_uni,3.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,ev_unsp,74.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,ochr,89.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,jew,26523.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,onchr,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,undet,15.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,r,notgiven,11.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,total,25763.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,rc,8887.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,gc,27.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,orth,4188.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,ev_aug,45.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,ev_ref,22.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,ev_uni,2.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,ev_unsp,30.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,ochr,40.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,jew,12501.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,onchr,1.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,undet,13.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,m,notgiven,7.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,total,28337.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,rc,9282.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,gc,34.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,orth,4828.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,ev_aug,44.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,ev_ref,24.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,ev_uni,1.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,ev_unsp,44.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,ochr,49.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,jew,14022.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,onchr,3.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,undet,2.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban,k,notgiven,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,total,48385.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,rc,17797.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,gc,59.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,orth,8769.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,ev_aug,85.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,ev_ref,46.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,ev_uni,3.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,ev_unsp,73.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,ochr,84.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,jew,21440.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,onchr,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,undet,14.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,r,notgiven,11.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,total,22969.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,rc,8700.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,gc,26.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,orth,4097.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,ev_aug,44.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,ev_ref,22.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,ev_uni,2.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,ev_unsp,29.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,ochr,38.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,jew,9991.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,onchr,1.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,undet,12.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,m,notgiven,7.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,total,25416.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,rc,9097.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,gc,33.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,orth,4672.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,ev_aug,41.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,ev_ref,24.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,ev_uni,1.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,ev_unsp,44.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,ochr,46.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,jew,11449.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,onchr,3.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,undet,2.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,urban20k,k,notgiven,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,total,161827.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,rc,24851.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,gc,140.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,orth,126694.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,ev_aug,1777.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,ev_ref,65.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,ev_uni,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,ev_unsp,824.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,ochr,1638.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,jew,5757.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,onchr,8.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,undet,34.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,r,notgiven,35.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,total,78342.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,rc,12284.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,gc,72.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,orth,61119.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,ev_aug,871.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,ev_ref,33.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,ev_uni,3.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,ev_unsp,410.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,ochr,752.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,jew,2755.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,onchr,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,undet,27.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,m,notgiven,12.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,total,83485.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,rc,12567.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,gc,68.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,orth,65575.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,ev_aug,906.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,ev_ref,32.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,ev_uni,1.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,ev_unsp,414.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,ochr,886.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,jew,3002.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,onchr,4.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,undet,7.0,ocr,p056.json
+Woj_poleskie,11,BRZESKI (BRZEŚĆ N.BUG.),Brześć .......tr,pop_1pct,rural,k,notgiven,23.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,total,97040.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,rc,5699.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,gc,66.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,orth,83081.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,ev_aug,31.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,ev_ref,27.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,ev_unsp,43.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,ochr,990.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,jew,6981.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,onchr,7.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,undet,28.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,r,notgiven,87.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,total,46296.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,rc,2843.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,gc,31.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,orth,39466.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,ev_aug,18.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,ev_ref,15.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,ev_unsp,19.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,ochr,465.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,jew,3375.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,onchr,5.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,undet,21.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,m,notgiven,38.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,total,50744.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,rc,2856.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,gc,35.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,orth,43615.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,ev_aug,13.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,ev_ref,12.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,ev_unsp,24.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,ochr,525.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,jew,3606.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,undet,7.0,ocr,p056.json
+Woj_poleskie,11,DROHICKI,Drohiczyn (Wiec),pop_exact,total,k,notgiven,49.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,total,94988.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,rc,6026.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,gc,92.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,orth,83021.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,ev_aug,233.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,ev_ref,5.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,ev_uni,1.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,ev_unsp,224.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,ochr,1303.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,jew,4037.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,undet,7.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,r,notgiven,37.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,total,46140.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,rc,3059.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,gc,42.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,orth,40168.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,ev_aug,109.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,ev_ref,3.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,ev_unsp,111.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,ochr,679.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,jew,1946.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,onchr,1.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,undet,5.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,m,notgiven,17.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,total,48848.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,rc,2967.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,gc,50.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,orth,42853.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,ev_aug,124.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,ev_ref,2.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,ev_uni,1.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,ev_unsp,113.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,ochr,624.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,jew,2091.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,onchr,1.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,undet,2.0,ocr,p056.json
+Woj_poleskie,11,KOSZYRSKI,Kamień Koszyrski,pop_exact,total,k,notgiven,20.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,total,113972.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,rc,8973.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,gc,67.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,orth,93359.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,ev_aug,42.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,ev_ref,43.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,ev_uni,7.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,ev_unsp,140.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,ochr,749.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,jew,10527.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,onchr,4.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,undet,51.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,r,notgiven,10.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,total,54259.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,rc,4398.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,gc,32.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,orth,44401.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,ev_aug,20.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,ev_ref,21.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,ev_uni,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,ev_unsp,66.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,ochr,353.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,jew,4920.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,undet,36.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,m,notgiven,7.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,total,59713.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,rc,4575.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,gc,35.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,orth,48958.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,ev_aug,22.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,ev_ref,22.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,ev_uni,4.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,ev_unsp,74.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,ochr,396.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,jew,5607.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,undet,15.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,total,k,notgiven,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,total,10006.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,rc,1917.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,gc,6.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,orth,2365.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,ev_aug,18.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,ev_ref,18.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,ev_uni,7.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,ev_unsp,12.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,ochr,39.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,jew,5617.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,onchr,4.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,undet,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,r,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,total,4626.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,rc,888.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,gc,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,orth,1063.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,ev_aug,11.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,ev_ref,10.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,ev_uni,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,ev_unsp,5.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,ochr,15.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,jew,2623.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,undet,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,m,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,total,5380.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,rc,1029.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,gc,3.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,orth,1302.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,ev_aug,7.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,ev_ref,8.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,ev_uni,4.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,ev_unsp,7.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,ochr,24.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,jew,2994.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,undet,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,urban,k,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,total,103966.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,rc,7056.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,gc,61.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,orth,90994.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,ev_aug,24.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,ev_ref,25.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,ev_unsp,128.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,ochr,710.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,jew,4910.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,onchr,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,undet,48.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,r,notgiven,10.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,total,49633.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,rc,3510.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,gc,29.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,orth,43338.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,ev_aug,9.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,ev_ref,11.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,ev_unsp,61.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,ochr,338.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,jew,2297.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,onchr,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,undet,33.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,m,notgiven,7.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,total,54333.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,rc,3546.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,gc,32.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,orth,47656.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,ev_aug,15.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,ev_ref,14.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,ev_unsp,67.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,ochr,372.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,jew,2613.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,onchr,0.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,undet,15.0,ocr,p056.json
+Woj_poleskie,11,KOBRYŃSKI,Kobryń,pop_exact,rural,k,notgiven,3.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,total,83696.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,rc,7810.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,gc,186.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,orth,68755.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,ev_aug,14.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,ev_ref,13.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,ev_unsp,119.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,ochr,443.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,jew,6333.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,onchr,12.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,undet,8.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,r,notgiven,3.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,total,40330.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,rc,3945.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,gc,99.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,orth,32954.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,ev_aug,6.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,ev_ref,3.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,ev_unsp,59.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,ochr,227.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,jew,3022.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,onchr,7.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,undet,6.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,m,notgiven,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,total,43366.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,rc,3865.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,gc,87.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,orth,35801.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,ev_aug,8.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,ev_ref,10.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,ev_unsp,60.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,ochr,216.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,jew,3311.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,onchr,5.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,undet,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,total,k,notgiven,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,total,7273.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,rc,1614.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,gc,3.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,orth,1626.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,ev_aug,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,ev_ref,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,ev_unsp,5.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,ochr,10.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,jew,3999.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,onchr,12.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,undet,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,r,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,total,3441.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,rc,772.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,gc,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,orth,766.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,ev_aug,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,ev_ref,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,ev_unsp,4.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,ochr,5.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,jew,1885.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,onchr,7.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,undet,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,m,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,total,3832.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,rc,842.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,gc,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,orth,860.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,ev_aug,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,ev_ref,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,ev_unsp,1.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,ochr,5.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,jew,2114.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,onchr,5.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,undet,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,urban,k,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,total,76423.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,rc,6196.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,gc,183.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,orth,67129.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,ev_aug,12.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,ev_ref,12.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,ev_unsp,114.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,ochr,433.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,jew,2334.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,onchr,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,undet,7.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,r,notgiven,3.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,total,36889.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,rc,3173.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,gc,98.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,orth,32188.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,ev_aug,6.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,ev_ref,3.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,ev_unsp,55.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,ochr,222.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,jew,1137.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,onchr,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,undet,5.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,m,notgiven,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,total,39534.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,rc,3023.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,gc,85.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,orth,34941.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,ev_aug,6.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,ev_ref,9.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,ev_unsp,59.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,ochr,211.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,jew,1197.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,onchr,0.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,undet,2.0,ocr,p056.json
+Woj_poleskie,11,IWACEWICKI,Kosów,pop_exact,rural,k,notgiven,1.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,total,108663.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,rc,13754.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,gc,85.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,orth,85643.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,ev_aug,222.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,ev_ref,79.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,ev_uni,23.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,ev_unsp,169.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,ochr,536.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,jew,8072.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,onchr,44.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,undet,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,r,notgiven,34.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,total,54495.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,rc,7519.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,gc,55.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,orth,42416.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,ev_aug,147.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,ev_ref,68.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,ev_uni,23.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,ev_unsp,97.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,ochr,287.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,jew,3841.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,onchr,26.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,undet,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,m,notgiven,14.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,total,54168.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,rc,6235.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,gc,30.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,orth,43227.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,ev_aug,75.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,ev_ref,11.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,ev_unsp,72.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,ochr,249.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,jew,4231.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,onchr,18.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,undet,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,total,k,notgiven,20.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,total,8698.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,rc,2142.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,gc,3.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,orth,4250.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,ev_aug,10.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,ev_ref,3.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,ev_unsp,29.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,ochr,24.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,jew,2232.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,onchr,5.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,undet,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,r,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,total,4194.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,rc,1052.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,gc,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,orth,2032.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,ev_aug,6.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,ev_ref,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,ev_unsp,12.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,ochr,13.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,jew,1073.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,onchr,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,undet,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,m,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,total,4504.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,rc,1090.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,gc,1.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,orth,2218.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,ev_aug,4.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,ev_ref,1.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,ev_unsp,17.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,ochr,11.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,jew,1159.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,onchr,3.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,undet,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,urban,k,notgiven,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,total,99965.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,rc,11612.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,gc,82.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,orth,81393.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,ev_aug,212.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,ev_ref,76.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,ev_uni,23.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,ev_unsp,140.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,ochr,512.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,jew,5840.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,onchr,39.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,undet,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,r,notgiven,34.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,total,50301.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,rc,6467.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,gc,53.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,orth,40384.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,ev_aug,141.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,ev_ref,66.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,ev_uni,23.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,ev_unsp,85.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,ochr,274.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,jew,2768.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,onchr,24.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,undet,2.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,m,notgiven,14.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,total,49664.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,rc,5145.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,gc,29.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,orth,41009.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,ev_aug,71.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,ev_ref,10.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,ev_uni,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,ev_unsp,55.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,ochr,238.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,jew,3072.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,onchr,15.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,undet,0.0,ocr,p056.json
+Woj_poleskie,11,ŁUNINIECKI,"łuniniećc ,..... »",pop_exact,rural,k,notgiven,20.0,ocr,p056.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,total,184305.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,rc,16465.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,gc,146.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,orth,139876.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,ev_aug,128.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,ev_ref,87.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,ev_uni,20.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,ev_unsp,124.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,ochr,1999.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,jew,25385.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,onchr,16.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,undet,30.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,r,notgiven,29.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,total,89918.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,rc,8227.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,gc,62.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,orth,68402.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,ev_aug,59.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,ev_ref,43.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,ev_uni,9.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,ev_unsp,65.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,ochr,939.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,jew,12067.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,onchr,10.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,undet,20.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,m,notgiven,15.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,total,94387.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,rc,8238.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,gc,84.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,orth,71474.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,ev_aug,69.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,ev_ref,44.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,ev_uni,11.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,ev_unsp,59.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,ochr,1060.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,jew,13318.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,onchr,6.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,undet,10.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,total,k,notgiven,14.0,ocr,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,total,34560.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,rc,8446.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,gc,37.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,orth,5234.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,ev_aug,80.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,ev_ref,4.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,ev_uni,1.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,ev_unsp,43.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,ochr,36.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,jew,120654.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,onchr,2.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,undet,2.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,r,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,total,16444.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,rc,4191.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,gc,17.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,orth,2398.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,ev_aug,33.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,ev_ref,5.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,ev_uni,1.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,ev_unsp,20.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,ochr,7.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,jew,9752.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,onchr,2.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,undet,8.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,m,notgiven,0.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,total,18116.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,rc,4255.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,gc,20.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,orth,2836.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,ev_aug,47.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,ev_ref,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,ev_uni,0.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,ev_unsp,23.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,ochr,19.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,jew,10902.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,onchr,0.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,undet,4.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban,k,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,total,312.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,rc,6324.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,gc,37.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,orth,5158.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,ev_aug,80.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,ev_ref,14.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,ev_uni,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,ev_unsp,43.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,ochr,20.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,jew,26220.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,onchr,2.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,undet,12.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,r,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,total,15153.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,rc,4160.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,gc,17.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,orth,2358.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,ev_aug,33.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,ev_ref,5.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,ev_uni,1.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,ev_unsp,20.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,ochr,7.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,jew,9542.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,onchr,2.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,undet,8.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,m,notgiven,0.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,total,16759.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,rc,3164.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,gc,20.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,orth,2800.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,ev_aug,47.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,ev_ref,9.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,ev_uni,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,ev_unsp,23.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,ochr,13.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,jew,10678.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,onchr,0.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,undet,4.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,urban20k,k,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,total,149745.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,rc,8019.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,gc,109.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,orth,134642.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,ev_aug,48.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,ev_ref,73.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,ev_uni,9.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,ev_unsp,81.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,ochr,1963.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,jew,4731.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,onchr,14.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,undet,18.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,r,notgiven,28.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,total,73474.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,rc,4036.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,gc,45.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,orth,66004.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,ev_aug,26.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,ev_ref,38.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,ev_uni,8.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,ev_unsp,45.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,ochr,922.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,jew,2355.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,onchr,8.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,undet,12.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,m,notgiven,1.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,total,76271.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,rc,3983.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,gc,64.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,orth,68638.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,ev_aug,22.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,ev_ref,35.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,ev_uni,948.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,ev_unsp,36.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,ochr,104.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,jew,2416.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,onchr,6.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,undet,6.0,ocr_unverified,p057.json
+Woj_poleskie,11,PIŃSKI,"(Pińsk ,,...... r»",pop_exact,rural,k,notgiven,13.0,ocr_unverified,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,total,108583.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,rc,16311.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,gc,40.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,orth,81975.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,ev_aug,17.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,ev_ref,23.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,ev_unsp,60.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,ochr,660.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,jew,9463.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,onchr,16.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,undet,3.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,r,notgiven,15.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,total,51806.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,rc,8018.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,gc,25.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,orth,38962.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,ev_aug,8.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,ev_ref,13.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,ev_unsp,35.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,ochr,275.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,jew,4453.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,onchr,7.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,undet,3.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,m,notgiven,7.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,total,56777.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,rc,8293.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,gc,15.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,orth,43013.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,ev_aug,9.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,ev_ref,10.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,ev_unsp,25.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,ochr,385.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,jew,5010.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,onchr,9.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,undet,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,total,k,notgiven,8.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,total,16092.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,rc,3884.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,gc,4.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,orth,4233.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,ev_aug,5.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,ev_ref,13.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,ev_unsp,22.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,ochr,56.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,jew,7874.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,onchr,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,undet,1.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,r,notgiven,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,total,7756.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,rc,1950.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,gc,4.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,orth,2038.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,ev_aug,1.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,ev_ref,7.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,ev_unsp,11.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,ochr,28.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,jew,3716.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,onchr,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,undet,1.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,m,notgiven,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,total,8336.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,rc,1934.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,gc,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,orth,2195.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,ev_aug,4.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,ev_ref,6.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,ev_unsp,11.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,ochr,28.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,jew,4158.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,onchr,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,undet,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,urban,k,notgiven,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,total,92491.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,rc,12427.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,gc,36.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,orth,77742.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,ev_aug,12.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,ev_ref,10.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,ev_unsp,38.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,ochr,604.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,jew,1589.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,onchr,16.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,undet,2.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,r,notgiven,15.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,total,44050.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,rc,6068.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,gc,21.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,orth,36924.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,ev_aug,7.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,ev_ref,6.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,ev_unsp,24.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,ochr,247.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,jew,737.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,onchr,7.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,undet,2.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,m,notgiven,7.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,total,48441.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,rc,6359.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,gc,15.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,orth,40818.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,ev_aug,5.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,ev_ref,4.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,ev_unsp,14.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,ochr,357.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,jew,852.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,onchr,9.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,undet,0.0,ocr,p057.json
+Woj_poleskie,11,PRUŻAŃSKI,Prużana ...... . P,pop_exact,rural,k,notgiven,8.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,total,124765.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,rc,6893.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,gc,897.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,orth,104383.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,ev_aug,512.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,ev_ref,27.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,ev_uni,21.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,ev_unsp,162.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,ochr,922.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,jew,10910.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,onchr,7.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,undet,13.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,r,notgiven,18.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,total,62205.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,rc,3790.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,gc,428.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,orth,51951.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,ev_aug,300.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,ev_ref,16.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,ev_uni,21.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,ev_unsp,97.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,ochr,439.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,jew,5141.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,onchr,5.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,undet,12.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,m,notgiven,5.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,total,62560.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,rc,3103.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,gc,469.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,orth,52432.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,ev_aug,212.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,ev_ref,11.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,ev_unsp,65.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,ochr,483.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,jew,5769.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,onchr,2.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,undet,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,total,k,notgiven,13.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,total,18080.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,rc,1368.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,gc,369.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,orth,10023.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,ev_aug,52.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,ev_ref,10.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,ev_uni,3.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,ev_unsp,5.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,ochr,14.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,jew,6233.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,onchr,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,undet,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,r,notgiven,2.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,total,8948.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,rc,844.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,gc,172.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,orth,4933.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,ev_aug,48.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,ev_ref,6.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,ev_uni,3.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,ev_unsp,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,ochr,5.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,jew,2934.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,onchr,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,undet,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,m,notgiven,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,total,9132.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,rc,524.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,gc,197.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,orth,5090.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,ev_aug,4.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,ev_ref,4.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,ev_unsp,4.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,ochr,9.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,jew,3299.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,onchr,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,undet,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,urban,k,notgiven,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,total,106685.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,rc,5525.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,gc,528.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,orth,94360.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,ev_aug,460.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,ev_ref,17.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,ev_uni,18.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,ev_unsp,157.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,ochr,908.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,jew,4677.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,onchr,7.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,undet,12.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,r,notgiven,16.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,total,53257.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,rc,2946.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,gc,256.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,orth,47018.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,ev_aug,252.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,ev_ref,10.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,ev_uni,18.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,ev_unsp,96.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,ochr,434.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,jew,2207.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,onchr,5.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,undet,11.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,m,notgiven,4.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,total,53428.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,rc,2579.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,gc,272.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,orth,47342.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,ev_aug,208.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,ev_ref,7.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,ev_unsp,61.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,ochr,474.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,jew,2470.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,onchr,2.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,undet,1.0,ocr,p057.json
+Woj_poleskie,11,STOLIŃSKI,"Stolin ....,.. PF",pop_exact,rural,k,notgiven,12.0,ocr,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,total,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,rc,0.0,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,gc,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,orth,200.0,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,ev_aug,6.0,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,ev_ref,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,ev_uni,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,ev_unsp,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,ochr,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,jew,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,onchr,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,undet,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,r,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,total,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,rc,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,gc,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,orth,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,ev_aug,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,ev_ref,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,ev_uni,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,ev_unsp,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,ochr,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,jew,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,onchr,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,undet,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,m,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,total,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,rc,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,gc,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,orth,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,ev_aug,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,ev_ref,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,ev_uni,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,ev_unsp,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,ochr,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,jew,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,onchr,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,undet,,ocr_unverified,p057.json
+Woj_poleskie,11,?powiaty miasta i wie,Powiaty (Miasta I wieś. Miasta raz,,total,k,notgiven,,ocr_unverified,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,total,215927.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,rc,50248.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,gc,17926.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,orth,17022.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,ev_aug,3075.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,ev_ref,19.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,ev_uni,6.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,ev_unsp,59.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,ochr,28457.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,jew,3632.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,onchr,95226.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,undet,86.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,r,notgiven,171.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,total,104105.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,rc,24730.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,gc,8708.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,orth,8237.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,ev_aug,1472.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,ev_ref,10.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,ev_uni,4.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,ev_unsp,25.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,ochr,13331.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,jew,1834.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,onchr,45625.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,undet,46.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,m,notgiven,83.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,total,111822.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,rc,25518.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,gc,9218.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,orth,8785.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,ev_aug,1603.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,ev_ref,9.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,ev_uni,2.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,ev_unsp,34.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,ochr,15126.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,jew,1798.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,onchr,49601.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,undet,40.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,total,k,notgiven,88.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,total,54100.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,rc,21016.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,gc,393.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,orth,1341.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,ev_aug,2585.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,ev_ref,13.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,ev_uni,1.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,ev_unsp,24.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,ochr,23056.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,jew,3336.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,onchr,2300.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,undet,22.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,r,notgiven,13.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,total,25763.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,rc,10243.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,gc,207.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,orth,679.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,ev_aug,1224.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,ev_ref,7.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,ev_unsp,8.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,ochr,10754.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,jew,1689.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,onchr,936.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,undet,12.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,m,notgiven,4.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,total,28337.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,rc,10773.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,gc,186.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,orth,662.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,ev_aug,1361.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,ev_ref,6.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,ev_uni,1.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,ev_unsp,16.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,ochr,12302.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,jew,1647.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,onchr,1364.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,undet,10.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban,k,notgiven,9.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,total,48385.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,rc,20595.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,gc,393.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,orth,1327.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,ev_aug,2575.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,ev_ref,13.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,ev_uni,1.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,ev_unsp,24.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,ochr,19032.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,jew,2283.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,onchr,2107.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,undet,22.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,r,notgiven,13.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,total,22969.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,rc,10031.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,gc,207.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,orth,674.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,ev_aug,1221.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,ev_ref,7.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,ev_uni,0.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,ev_unsp,8.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,ochr,8801.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,jew,1134.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,onchr,870.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,undet,12.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,m,notgiven,4.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,total,25416.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,rc,10564.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,gc,186.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,orth,653.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,ev_aug,1354.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,ev_ref,6.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,ev_uni,1.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,ev_unsp,16.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,ochr,10231.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,jew,1149.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,onchr,1237.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,undet,10.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,urban20k,k,notgiven,9.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,total,161827.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,rc,29232.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,gc,17533.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,orth,15681.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,ev_aug,490.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,ev_ref,6.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,ev_uni,5.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,ev_unsp,35.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,ochr,5401.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,jew,296.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,onchr,92926.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,undet,64.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,r,notgiven,158.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,total,78342.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,rc,14487.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,gc,8501.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,orth,7558.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,ev_aug,248.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,ev_ref,3.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,ev_uni,4.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,ev_unsp,17.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,ochr,2577.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,jew,145.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,onchr,44689.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,undet,34.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,m,notgiven,79.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,total,83485.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,rc,14745.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,gc,9032.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,orth,8123.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,ev_aug,242.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,ev_ref,3.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,ev_uni,1.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,ev_unsp,18.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,ochr,2824.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,jew,151.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,onchr,48237.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,undet,30.0,ocr,p057.json
+Woj_poleskie,11,?brzesc  ft,Brześć ....... FT,,rural,k,notgiven,79.0,ocr,p057.json

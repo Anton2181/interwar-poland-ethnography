@@ -1,0 +1,455 @@
+# The 1921 locality gazetteer (*Skorowidz miejscowości*)
+
+GUS published the 1921 census by locality in the *Skorowidz miejscowości
+Rzeczypospolitej Polskiej* (16 volumes, 1923–26). It is the only interwar
+source that gives religion **and** nationality for every village, estate,
+colony and hamlet. It is the backbone of the locality-level map. Pilot
+volume: **t. VIII, Polesie** (Podlaska Biblioteka Cyfrowa, edition 3106;
+`data/raw/skorowidz1921/pbc_3106_poleskie/`).
+
+## Table layout
+
+One row per locality, grouped by powiat (towns first, "I. Miasta"), then by
+gmina ("16. Gm. Turna"). The gmina row gives the gmina totals and is
+followed by its localities. 22 columns:
+
+| # | Column | # | Column |
+|---|---|---|---|
+| 1 | name | 12–14 | Jewish (Mosaic), other non-Christian, not stated |
+| 2 | kind (wieś, folwark, kolonja, m-ko, …) | 15 | nationality: Polish |
+| 3–4 | inhabited buildings: residential, other | 16 | Belarusian |
+| 5 | population | 17 | "ruska" (Ruthenian = Ukrainian) |
+| 6–7 | men, women | 18 | "tutejsza" (local) |
+| 8–11 | religion: Roman Catholic, Orthodox, Protestant, other Christian | 19–22 | German, Jewish, other, not stated |
+
+`*` after a name marks a place destroyed in the war and uninhabited. A row
+of dots means "counted with another locality" (a footnote says which).
+Footnote letters in a cell (a, b, c, d) refer to notes and are dropped.
+
+### Galician volumes (t. XIII Lwów, t. XIV Stanisławów, t. XV Tarnopol)
+
+The former Austrian partition had different units and a different table:
+no kind column; 19 columns (name, two building columns, population, men,
+women, seven religions with **Greek Catholic** in place of Orthodox, six
+nationalities: Polish, **Ruthenian** ("rusińska"), German, Jewish, other, not
+stated). Each powiat ("1. Pow. Bohorodczany", no numbers) has three sections
+with printed totals: **I. Miasta** (towns), **II. Gminy** (rural communes,
+each a single village) and **III. Obszary dworskie** (manor estates). An
+estate marked `*)` or shown as a row of dots was counted with the commune
+of the same name. The sections take the place of gminas in the checks.
+
+`scripts/skorowidz_ocr.py` picks the layout from the volume tag
+(`LAYOUTS`, `set_layout`, `VOLUME_LAYOUT`).
+
+### Volumes and layouts
+
+| Tag | Volume | Copy | Table pages | Layout (nationality columns) |
+|---|---|---|---|---|
+| poleskie | t. VIII Polesie | PBC 3106 | p-013–075 (p-076 on: alphabetical index) | polesie: Polish, Belarusian, Ruthenian, "tutejsza", German, Jewish, other, n/s |
+| wolynskie | t. IX Wołyń | MBC 14636 | p-015–081 | wolyn: Polish, Ruthenian, German, Jewish, other, n/s |
+| nowogrodzkie | t. VII pt 1 Nowogródek | MBC 14625 | p-015–110 | nowogrodek: Polish, Belarusian, German, Jewish, other, n/s |
+| wilenskie | t. VII pt 2 Ziemia Wileńska (Brasław, Duniłowicze, Dzisna, Wilejka) | MBC 14630 | p-011–104 | nowogrodek |
+| bialostockie | t. V Białystok | MBC 14619 | p-016–130 | bialystok (Nowogródek columns, other widths) |
+| lubelskie | t. IV Lublin | MBC 14618 | p-020–147 | lublin (Wołyń columns) |
+| lwowskie, stanislawowskie, tarnopolskie | t. XIII–XV | PBC 3113–3115 | see below | galicia: Greek Catholic; Polish, Ruthenian, German, Jewish, other, n/s |
+| krakowskie | t. XII Kraków | MBC 14644 | p-019–057 | krakow (Galician columns) |
+| warszawskie, lodzkie, kieleckie | t. I–III | MBC 14615–14617 | p-019–217, p-015–148, p-014–154 | Polish, German, Jewish, other, n/s; no Orthodox/Greek Catholic split needed |
+| poznanskie, pomorskie | t. X–XI | MBC 14639, 14643 | p-022–151, p-016–083 | 15 numbers, no kind column |
+
+Not yet processed: Warsaw city (t. I, p-014–016), Cieszyn Silesia (in
+t. XII, p-079–081: 17 columns with sub-rows), t. XVI Silesia (not found
+online).
+
+### Page geometry on uneven scans
+
+The MBC scans are greyer, often darker, and their column rules faint;
+column widths also change from page to page (the printer sized columns to
+their numbers: the same column can be 0.65 or 1.2 times its usual width).
+
+* **Rule candidates** (`rule_candidates`): peaks of the share of rows in
+  which a vertical stroke 50 px tall passes through each x. A pixel is ink
+  if it is 10 grey levels darker than the paper within ±15 px (local
+  contrast), and on light paper (median ≥ 215) also if it is darker than
+  215. A fixed threshold alone takes dark paper for ink; contrast alone
+  misses the faintest rules on light paper. Runs of 3+ peaks a few px
+  apart (scan edges, gutter shadows) are dropped.
+* **Alignment** (`align_template`): a dynamic programme assigns
+  candidates to the layout's column boundaries over a grid of overall
+  scales: +1 + strength per matched rule; 2.5 × |log| of each span's width
+  ratio to the template (refused outside 0.55–1.5 for one column, 0.65–1.35
+  for several); 0.5 for each boundary without a rule and each strong rule
+  left between matched ones. Missing boundaries are snapped to a weaker
+  candidate near their interpolated position, or interpolated. A last
+  column cut by the page edge ends at the edge. The older global fit
+  (`fit_template`) remains as a fallback.
+* **Header bottom** (`header_bottom`): the lowest long horizontal rule in
+  the upper 45 % of the page, by grey threshold and by local contrast
+  (the lower of the two; on dark paper the contrast one only). A strip of
+  the neighbouring page with its own rules no longer passes for the
+  header. When the grey threshold finds no rule at all, its fallback guess
+  (a quarter of the page height) is not an answer: it used to win the
+  comparison and cut off the first ten rows of 16 pages (Lwów 9,
+  Tarnopol 3, Stanisławów 2, Lublin 2), e.g. Przeworsk's villages O–S.
+* **Short tables** (`table_end`): the band searched for column rules ends
+  where rows crossed by at least 0.4 × the layout's rule count of vertical
+  strokes end, if that is well above the page bottom. The last page of a
+  volume (Lwów p-066, 11 rows in the top quarter) gave 0 rules before; on
+  full pages the band and the rules found are unchanged.
+* **Rows under the table bottom** (`rows_below_bottom`): the bottom is where
+  most column rules end (75th percentile), which is often a row or several
+  above the last row; everything under it was read as footnotes. 190
+  numbered entries in 9 volumes were dropped this way, from 0 to over 300 px
+  below the bottom (Tarnopol p-023: "2. Busk", 6,148 people, so Kamionka
+  Strumiłowa's towns summed to 6,518 against 12,666 printed). Going down from
+  the bottom, a row is now kept while it is numbered or its population equals
+  men + women (≥ 20); the second row that is neither ends the table. Footnotes
+  ("1) W tem 7 budynków …", "Gm. Bargłów: a — …") are neither. Pages read
+  before this are re-read at their stored skew (`--below-retry`; 63 pages in
+  the five finished volumes, none in Polesie or Białystok).
+* **Skew fallback**: when no rule set fits at the deskew angle, the other
+  skew estimates (`skew_candidates`) are tried before the page is given
+  up (Lwów p-038, a pale page: 5 rules at 0.2°, template fit at 0.07°,
+  75 of 78 rows verified).
+* **Text lines**: segments taller than 1.6 line heights are split. The
+  line height is the median of single-line segments (15–50 px), or 31 px
+  when fewer than half the segments are single lines (on some pages
+  brackets and speckle join most lines); of the two nearest numbers of
+  lines, the split with the emptiest cuts and most even heights is used.
+
+A page whose stored result is an error is tried again on the next run.
+
+## OCR and checks (`scripts/skorowidz_ocr.py`)
+
+1. Page geometry: deskew, deshear, 23 vertical rules. A page with one rule
+   too many or too few is repaired against the column widths of a clean
+   page (`fit_rules`). On warped pages the long horizontal rules break up
+   and the skew estimate can be badly off (Lublin p-055 pinned at the
+   −1.5° search limit: 11 of 69 rows verified). `--skew-retry` re-reads every
+   stored page that verified under 80 % of its rows at the other skew
+   estimates (`table_ocr.skew_candidates`: shorter rule pieces, the row
+   profile of the table body) and keeps the reading with the most verified
+   rows, if it still covers the table's height and its numbered rows (on
+   Lublin p-021, +0.25° verified 53 of 59 rows by dropping entries 3–12 at
+   the top, and −1.0° split rows into unnumbered fragments: 77 rows for 64
+   localities and 3 gminas); the angles tried are stored in `skew_tried`.
+2. Every cell is read with tesseract. A row is accepted at once if it
+   satisfies all four identities:
+   **population = men + women = Σ religion = Σ nationality.**
+3. Failing rows: every cell is re-read from several image variants and two
+   engines (tesseract, RapidOCR). Mostly unread cells (small one- and two-
+   digit numbers) also get tight crops around the ink. Each candidate value
+   gets support from its share of the readings. The best-supported
+   combination satisfying all four identities wins. At most one cell per
+   identity may be computed from the others, and only if it is close to a
+   reading.
+4. A zero population is accepted only where a dash was printed. An
+   "all-zero" solution of unread cells is rejected (`zero_ok`).
+5. Names: a second reading with other scalings and segmentation modes when
+   the first is empty or the entry number was read as a letter
+   (`name_label`). Footnote marks are stripped from names (`clean_name`).
+
+### Speed
+
+* tesseract runs in-process through the system libtesseract's C API
+  (`scripts/tess_capi.py`, used by `table_ocr.safe_ocr`): it gives the same
+  text as the command line (byte-identical on 428 real cell images,
+  `scripts/check_tess_capi.py`) and is about 25 times faster, since the
+  model is not reloaded for every cell. `OCR_INPROCESS=0` switches back.
+* RapidOCR's text detector by default enlarges each cell until its short
+  side is 736 px, which made it 90 % of the time. A row is now first read
+  with a 480 px detector, and only rows that do not verify are read again
+  at 736 px (`SKOROWIDZ_FAST_DET`; `CENSUS_FAST_DET` does the same for the
+  1931 tables, by block).
+* Tested against the 736 px detector alone on 394 rows (6 pages, 4
+  volumes): 365 rows verified against 362. Five rows differ: three are
+  verified only with the hybrid, and two are verified both ways with
+  different values (checked on the scan: each way is right once). On 2
+  census pages: 17 of 28 blocks verified against 15, none changed.
+* A page now takes 30–60 s alone (about 15 minutes before).
+
+## Assembly (`scripts/skorowidz_assemble.py`)
+
+* Running heads give the powiat. OCR variants of the same name
+  ("IBrześć"/"Brześć") are compared fuzzily, so a gmina continuing on the
+  next page keeps its localities.
+* **Gmina check:** the localities of each gmina must add up to its printed
+  total, column by column. This catches what the row identities cannot: a
+  "3" read as "8" in population, women, one religion and one nationality
+  column keeps the row consistent but breaks the gmina sums.
+  - *One-row repair:* if exactly one locality explains the whole difference
+    with single-digit OCR confusions (3/8, 5/6, 1/7, …), it is corrected and
+    marked in `fix`.
+  - *Exact derivation:* if exactly one locality of a complete gmina is
+    unread, its numbers are the printed gmina total minus the others
+    (`method = derived_gmina_total`).
+* **Powiat check:** towns + printed gmina totals = printed powiat total.
+* **Gmina rows:** a gmina total row is recognised by "Gm." before the name,
+  also as OCR misreads it ("Gim.", "Grm.", "Głm.", "G m.", "GGm.", "rm.",
+  "Cm."; `classify_row`). A missed gmina row was counted as a locality,
+  doubling its gmina (Wołyń summed to 1.65 million instead of about
+  1.44 million); `--relabel` now reclassifies stored pages.
+  A gmina row's type column is empty, but OCR sometimes reads a settlement
+  type into it, mostly "miasto". 13 gmina rows were then counted as towns
+  ("5. Gm. Łuczaj", 6,559 people, Wilno; others in Lublin, Łódź,
+  Nowogródek, Polesie and Wołyń). They doubled their gminas, and the next
+  gmina's villages were folded into the previous one. A plain "Gm."
+  ("Gm.", "Gim.", "Głm.", "GGm.") now makes a gmina row whatever the type
+  column says, unless the population is between 1 and 999 ("ES Gm. Aun",
+  a folwark of 104, stays a locality).
+* **Repeated scans:** the Wilno scan repeats the spread p-042/043 as
+  p-044/045 (the numbering runs on from p-045 to p-046, so nothing is
+  missing). Postawy gmina was counted with those villages twice. The
+  assembler now leaves out a page that shares at least 5 rows of 20+
+  people, with the same numbers in every column, and at least 40 % of its
+  rows, with an earlier page (`repeated_pages`; all page pairs of every
+  volume checked: no other repeats).
+* Gmina rows whose "Gm." OCR mangled beyond recognition ("fiam flawazna",
+  "(im, Chomsk", "Gan. Czerwin") are found by their sums
+  (`infer_gmina_rows`): a row without a settlement type whose population
+  equals the sum of the rows after it, up to the next gmina row, that is at
+  least twice the largest of them, and after which the numbering starts
+  again at 1. Without the numbering test two real villages matched by chance
+  (Krasne Sioło, Rejowiec). A gmina name printed on two lines ("4. Gm.
+  Kamienica" / "Żyrowicka", the numbers on the second line) is merged into
+  one gmina; before, the second line was counted as a village of 2,955.
+* Galician section headings ("I. Miasta:", "II. Gminy:", "III. Obszary
+  dworskie") come out of OCR as "Ii Gminy:", "NI. Obszary", "jj Miasta:" or
+  ". Miasta:"; the pattern (`SECTION`) now goes by the plural word after up to
+  four stray letters. A missed heading's section total was counted as a
+  town: Stanisławów summed to 1.70 million (1921 census: about 1.34
+  million), Tarnopol to 1.52 (about 1.43).
+  OCR also reads "Miasta" as "Miasla" / "Miasła" (Przemyśl: the section
+  total of 49,823 was counted as a town).
+* A page's running head names the powiat that *starts* on it; when the page
+  also prints that powiat's own heading ("18. Pow. Przeworsk"), the switch
+  happens at the heading, and the rows above it stay with the previous
+  powiat and section (Lwów p-047: 36 manor estates of Przemyśl had been
+  counted as Przeworsk towns; Białystok p-104: 29 rows of Suwałki's last
+  gmina, which also corrected that gmina's derived row by 1,874 people).
+* A city county printed between two powiats ("M-to Lwów", 219,388, after
+  Lisko's manor estates and before "13. Pow. Lwów") becomes its own unit,
+  and the unnumbered rows after it that sum to no more than it (its five
+  districts, two of them misread) are marked `part_of` it
+  (`mark_city_districts`, Galician layouts only: in Wołyń the towns ahead
+  of a powiat's gminas are separate towns). Lwów had been counted twice
+  over, as 395,000.
+* Parts of a locality printed under it without an entry number (Poznań,
+  Cieszyn, Galicia: "Jaworze Dolne, wieś" under "9. Jaworze") are marked
+  `part_of` it and kept out of every sum when the numbers show it: a part
+  equal to the parent (listed jointly), or the first two or more parts adding
+  up to the parent's population (`mark_parts`). A label ending in a
+  settlement type (", wieś", ", osada", ", przys.") or starting with a stray
+  "0" counts as a part even if OCR put a number in front of it: "0 Blatnia,
+  wieś" had cut Jaworze's six parts off, and Bielsko's gminas summed to
+  41,418 against 39,127 printed (now equal). A city county ahead of the first
+  powiat heading (Bielsko, "1. M-to Bielsko") becomes its own unit, as Lwów.
+* **Poznań and Pomorze (t. X, XI):** every rural commune and estate is a
+  numbered row in large type, with its parts ("Białebłota, wieś", "Czajki,
+  osada", "Młynek, os. mł.") indented under it in small type. The sum test
+  above caught few of them: the parts' figures rarely add up to within
+  0.5 % once read, and two communes whose numbers OCR garbled ("pp
+  Dąbrówczyn", "7% Dobrcz") were taken for parts of the commune above. The
+  sections summed to 106–150 % of their printed totals. The type size
+  settles it: `scripts/skorowidz_digits.py` measures the height of the
+  digits in each row's number cells (on t. X p-022 22–26 px for communes,
+  17–21 px for parts, including the garbled rows), and caches it per page
+  (`<tag>/digits/`). The name column is no use for this: on a tilted scan it
+  can lie half a line off the row bands, which are cut from the number
+  columns. The assembler splits each page's heights into two sizes
+  (threshold halfway between the two centres if they differ by 12 % or
+  more, otherwise the volume's) and marks every small-type row `part_of`
+  the large-type row above it in the same section (`mark_parts_by_size`).
+  Where the commune row fails the population checks and all its parts with
+  numbers pass them, the parts are counted instead (`part_of` = −1 on the
+  commune row). After this, the sections of the 13 Poznań powiats read so
+  far and the 7 of Pomorze add up to 0.91–1.05 of their printed totals
+  (mostly 0.95–1.01; the rest is in unread rows).
+* County cities printed as "6. Miasto Grudziądz" (t. XI) or "1. Miasto
+  Bydgoszcz" (t. X) become their own unit as "M-to Lwów" does; Grudziądz
+  (33,516) had been counted as an estate of Gniew (estates 6.5× their
+  printed total).
+* A section total row whose heading OCR lost (t. XI p-033: an empty label
+  with 27,270, the Grudziądz "II. Gminy" total) left the communes in the
+  towns section (15× its total). In Poznań and Pomorze an unlabelled row of
+  1,000 or more people in the towns or communes section is taken as the next
+  section's heading if the large-type rows after it, up to the next
+  heading, add up to 85–102 % of it (`infer_section_rows`).
+* **Column headings read as rows:** where the header rule is found too high,
+  the column headings ("Miasta, Gminy, Obszary dworskie, Miejscowości") and
+  the row of column numbers (2, 3, 4, 5 …) are read as table rows, and the
+  heading words open sections: Wilno p-030 got a towns section in the middle
+  of Duniłowicze gmina, and Gostyń's estates in Poznań were split at p-037.
+  (Duniłowicze's rows sum to 5,251 against 3,291 printed; that gap is
+  probably a misread printed total, 5,291 with 3 for 5, not this.) The assembler sets aside the rows at the top of
+  a page up to the column-number row or the last heading word without
+  numbers, never past a numbered row with verified numbers (`head_block`;
+  14 pages). Footnotes typed as rows ("Gminy: a — przypada …", "Gm. Holoby:
+  d-") are set aside too (8 rows in all volumes): they had split Grodzisk's
+  communes into two sections.
+* **Misread powiat headings:** a powiat heading OCR garbled named that
+  powiat's first rows until the next page's running head gave the right
+  name: Polesie had powiats "iśamiezi" (11,312 people, p-028: Kamień
+  Koszyrski) and "Suify" (29,252, p-068: Sarny), Wołyń "iat" (43,441, p-039:
+  Krzemieniec, opening with its towns) and "Wiodzi" (20,557, p-075:
+  Włodzimierz), Kielce "Rodzin" (32,244, p-015, between two runs of Będzin
+  rows). A run of rows under a powiat name that matches neither a running
+  head on another page of the volume nor a powiat of the volume's
+  voivodeship in the base table, on one page only, is renamed after the run
+  that follows it, if that starts on the same or the next page
+  (`misread_powiats`; city units are left alone). A first version without
+  the last conditions renamed real powiats whose running heads OCR had
+  missed (Rzeszów, 140,068 people, into Sambor; Tarnów in Kraków); with the
+  base table's powiats of all voivodeships, "Rodzin" was taken for Grodzień
+  and kept; and p-015's own running head reads "Rodzin" too, so a running
+  head vouches for a name only from another page.
+* The Kraków volume divides powiats into court districts, each with a total
+  row ahead of its two sections (I. Miasta, II. Gminy; no manor-estate
+  section). When "1. Okrąg sądowy" and the district's name fall on separate
+  lines, the numbers stand on a row reading just "Bochnia" (45,976), which
+  counted as a town. `infer_court_rows` takes such a row as the district
+  total if it follows an "Okrąg sądowy" row without a population, or if its
+  population equals the printed totals of two or more consecutive sections
+  after it (one section is not enough: in Stanisławów the village Żywaczów,
+  1,690, matched the estate section after it, 1,685). In the Kraków pages
+  read so far it finds 16 such rows, after which every row but Kraków city
+  (183,706) falls inside a section; in the three eastern volumes it finds
+  none.
+* Only each volume's table pages are assembled (`TABLE_PAGES`): the
+  alphabetical index at the end of a volume OCRs as phantom rows (Polesie
+  p-076–094 added about 75,000 people).
+
+Outputs: `data/processed/skorowidz1921/<tag>_localities.csv` (one row per
+locality, all 20 numeric columns, verification method) and
+`<tag>_gminas.csv` (printed vs summed totals and differences).
+
+## Geocoding (`scripts/geocode_localities.py`)
+
+GeoNames populated places (BY, UA, PL, LT dumps, CC BY 4.0) inside the 1934
+powiats that the 1921 powiat overlaps (+12 km), matched by a phonetic key
+shared by Polish spelling, Cyrillic and Latin transliterations of
+Belarusian, Russian and Ukrainian:
+
+* sz/ш/sh → s, cz/ч/ch → c, ch/х/kh → h, w/в → v, y/ы/и/і → i, g/г → h,
+  o → a (Belarusian akanye: Domaczów ~ Damachava);
+* endings -ów/-ava/-ovo/-ev/-iv merged;
+* modifiers (Wielkie / Bol'shie / Vyalikiya, Małe / Malyye, Nowy / Novyy,
+  Górny / Verkhniy …) reduced to one token, so "Motykały Wielkie" matches
+  "Bol'shie Motykaly";
+* if nothing matches, the name without its modifier ("core name") is tried;
+  the point is then the main village's.
+
+Ambiguous matches are re-ranked by distance to the median position of the
+gmina's confident matches; a match over 40 km from it is flagged `far` and
+not mapped.
+
+## Status (in progress)
+
+All volumes above are queued in four CPU lanes (`scripts/queue_chain.sh`,
+logs `data/interim/skorowidz1921/lane<n>.log` and `run_<tag>.log`; pages
+made before the current page-geometry code, 2026-12-05 13:35 UTC, are
+redone). On 5 December at about 19:30 UTC the Kraków, Wilno, Lublin and
+Warsaw volumes were stopped half-way, so that their remaining pages are read
+with the header, short-table and table-bottom fixes; `scripts/finish_volume.sh`
+reads those pages, repairs the pages read before (`--below-retry`), retries
+badly verified pages at other skews, and assembles and geocodes the volume
+(logs `finish_<tag>.log`). The notes below are from the Polesie pilot.
+
+
+* Pages p-013–p-019 processed (Brześć powiat): 269 of 269 rows with numbers
+  pass the four identities; gmina totals agree in population for most
+  gminas, and the remaining differences point at unread rows (now handled)
+  or gminas continuing on unprocessed pages.
+* 93 % of the population of those pages is geocoded.
+* Map: `scripts/make_dotmap_1921.py` → `outputs/maps/skorowidz1921_poleskie_nat.png`
+  (one panel per nationality, 1 dot = 50 people) and `_rel.png` (religion).
+* Progress map of all volumes: `scripts/make_progress_map.py` →
+  `outputs/maps/progress_1921_gazetteer.png` (share of table pages OCR'd per
+  volume; dot density of declared nationality for the volumes assembled and
+  geocoded, 1 dot = 100 people; unverified rows only if their nationality
+  columns add up to their population). It also prints an overcount check:
+  located people in each 1934 powiat against the powiat's 1921 population;
+  since not everyone is located the ratio should stay at or under 1.
+  After the fixes above no powiat exceeds 110 % (Białystok city does, but
+  only because the base table's 1921 figure for it, 2,647, is wrong).
+  Usable totals: Polesie 0.88, Wołyń 1.33 (1921: about 1.44; the rest in
+  unread or unverified rows), Nowogródek 0.81, Białystok 1.29, Stanisławów
+  1.34, Tarnopol 1.42 million.
+* The Galician volumes are complete (5 December). All rows summed, after
+  the fixes of that evening: Lwów 2.734 million against 2.718 printed (2.499
+  in the powiats' section totals plus Lwów city, 219,388), Stanisławów 1.358
+  against 1.349, Tarnopol 1.437 against 1.429 (+0.6 to +0.7 %), Kraków 2.021
+  against 1.992 (+1.4 %; the rest mostly in Żywiec and Nowy Targ, whose
+  gmina sections exceed their printed totals by 10–35 %, probably parts not
+  recognised as parts), Cieszyn 0.149 million. The excess is unverified
+  rows whose population is misread and parts not marked as such.
+* Volume totals counting only rows that satisfy population = men + women
+  (verified, or unverified with that identity holding; a few rows read e.g.
+  42,000 for 2,510): Wołyń 1.414 million (1921: 1.438), Polesie 0.882
+  (0.879), Nowogródek 0.813 (about 0.80), Białystok 1.301 (1.305), Lwów 2.721
+  (2.718), Stanisławów 1.356 (1.349), Tarnopol 1.432 (1.429), Kraków 2.007
+  (1.993), Wilno 0.453 (0.474 printed in the volume): from −4.3 % to +1.6 %.
+  (Wołyń, Polesie and Nowogródek after the gmina rows read as towns were
+  removed: before, Wołyń counted Gm. Czaruków's 18,416 people twice, and
+  Nowogródek and Polesie 7,590 and 4,793.) The census figures for Wołyń, Polesie,
+  Nowogródek and Białystok are the voivodeship totals as commonly cited, at
+  1921 boundaries; the Galician ones are the volumes' own printed totals.
+* The overcount check now lists separately the powiats without a 1921 figure
+  in the base table (Silesia: Bielsko, Cieszyn, and a few Cieszyn villages
+  placed in Pszczyna and Rybnik; Oszmiana, outside the 1921 census, 3,254
+  people of Wilno land placed there). Of the two powiats still flagged, both
+  are artefacts of the areal base: Białystok city (2,647) and Równe, whose
+  1921 population is shared with Kostopol (split off in 1925) by area, so
+  Równe, with its city, gets too little. Pińsk (1.10) is the same case: the
+  1921 Pińsk and Łuniniec powiats were redrawn (Stolin was formed from
+  parts of them) and the base spreads Pińsk city's 23,468 people by area;
+  the volume's own 1921 Pińsk powiat has 138,808 in consistent rows.
+* The Kielce page of the 1931 census that Wikimedia refused (Tabl. 11
+  p. 63) was fetched later; it is not needed: the base table's 1931
+  religion figures for its powiats (Końskie 179,174, Kozienice 143,107,
+  Olkusz 151,729, Opatów 186,547, Opoczno 130,524) are those printed there.
+* Wilno (the four powiats of the 1921 census: Brasław, Duniłowicze, Dzisna,
+  Wilejka; finished 5 December, after the fixes for gmina rows read as
+  towns and the repeated pages): consistent rows 453,370. The volume's own
+  printed gmina totals add up to 453,515, plus 20,260 in its six towns:
+  473,775, so 95.7 % is in rows that pass the identity. The base table gives
+  the same area (1934 powiats Brasław, Dzisna, Postawy, Wilejka, Mołodeczno)
+  about 493,000 for 1921, spread by area from the 1921 powiats; the gap of
+  about 19,000 between that and the volume is not explained yet (powiat
+  boundaries changed in the 1920s: Druja, Miory and other Dzisna gminas went
+  to Brasław, and Mołodeczno was formed partly from Oszmiana, which was
+  outside the 1921 census).
+* Kielce (finished 5 December): 9,581 locality rows, 134 of 307
+  gminas match their printed totals in every population column; consistent
+  rows 2,511,182 against 2,535,898 in the 1921 census as commonly cited
+  (99.0 %). Some gminas are folded into their neighbours by missed gmina
+  headings (Suchedniów 32,919 against 11,535 printed, Osiek 18,458 against
+  8,394), which leaves the totals as they are.
+
+## Known limits
+
+* Some row identities can be met by a wrong combination of readings; the
+  gmina check catches most of these, not all. The typical case: a small
+  number (often with a footnote letter, e.g. "2ᶜ") is read as blank, and
+  the one computed cell of that identity absorbs it (3 + 2 read as 5 + 0;
+  751 + 5 read as 756 + 0). Measured with the gmina check, in gminas whose
+  localities add up exactly to the printed population (5 December): people
+  moved between nationalities by such misreadings are about 0.25 % of the
+  people in Polesie, 0.3 % in Białystok, 0.15 % in Stanisławów (there one
+  way, Ruthenian to Polish: about 1,000 people in 677,000), 0.1 % in Wołyń,
+  under 0.05 % in Nowogródek and Tarnopol. 5–20 % of verified rows have a
+  cell read as blank next to the computed one, but most of those blanks are
+  faint dashes; the gmina sums show the net effect is small. The larger
+  error is rows missing altogether: in gminas with every row read, the
+  localities fall short of the printed totals by 0.2 % (Białystok) to 10 %
+  (Wołyń), from rows lost in line segmentation or filed under a
+  neighbouring gmina.
+* A check of the number of digits from the ink width of each cell
+  (`SKOROWIDZ_DIGIT_CHECK=1`, tabular figures about 17 px apart) was meant
+  to catch these, but on faint scans (Polesie) the estimate undercounts and
+  rejected right rows; it is off. Marking such cells unknown instead
+  (`SKOROWIDZ_INK_UNKNOWN=1`) let wrong rows through (Turki, Nowogródek
+  p-016: 550/429 for 250/129); also off.
+* Hamlets that disappeared after 1939 are often missing from GeoNames;
+  they are listed with `quality = none` and their people are not mapped
+  (the share is printed on each map panel).
+* Dot positions within a locality are illustrative.

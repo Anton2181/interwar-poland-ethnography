@@ -1,0 +1,664 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,total,231310.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,rc,198211.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,gc,101.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,orth,365.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,ev_aug,180.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,ev_ref,33.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,ev_uni,4.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,ev_unsp,95.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,ochr,107.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,jew,31875.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,undet,21.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,r,notgiven,317.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,total,114135.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,rc,98074.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,gc,57.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,orth,203.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,ev_aug,92.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,ev_ref,19.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,ev_uni,3.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,ev_unsp,40.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,ochr,48.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,jew,15436.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,undet,14.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,m,notgiven,148.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,total,117175.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,rc,100137.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,gc,44.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,orth,162.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,ev_aug,88.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,ev_ref,14.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,ev_unsp,55.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,ochr,59.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,jew,16439.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,undet,7.0,ocr,p062.json
+Woj_kieleckie,11,BĘDZIŃSKI,Będzin,pop_exact,total,k,notgiven,169.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,total,105542.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,rc,77114.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,gc,37.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,orth,183.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,ev_aug,108.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,ev_ref,24.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,ev_unsp,63.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,ochr,82.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,jew,27852.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,undet,16.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,r,notgiven,62.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,total,51481.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,rc,37732.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,gc,19.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,orth,96.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,ev_aug,55.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,ev_ref,14.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,ev_unsp,27.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,ochr,37.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,jew,13465.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,undet,10.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,m,notgiven,25.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,total,54061.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,rc,39382.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,gc,18.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,orth,87.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,ev_aug,53.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,ev_ref,10.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,ev_unsp,36.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,ochr,45.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,jew,14387.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,undet,6.0,ocr,p062.json
+Woj_kieleckie,11,?bedzin,Będzin,,total,k,notgiven,37.0,ocr,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,total,47597.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,rc,25790.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,gc,21.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,orth,45.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,ev_aug,26.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,ev_ref,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,ev_unsp,19.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,ochr,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,jew,2625.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,undet,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,r,notgiven,35.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,total,22838.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,rc,12324.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,gc,9.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,orth,25.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,ev_aug,15.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,ev_ref,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,ev_unsp,9.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,ochr,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,jew,10427.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,undet,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,m,notgiven,13.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,total,24759.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,rc,13466.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,gc,12.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,orth,20.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,ev_aug,12.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,ev_ref,7.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,ev_unsp,10.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,ochr,9.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,jew,1198.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,onchr,9999.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,undet,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m bedzin,m. Będzin,,total,k,notgiven,22.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,total,21003.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,rc,19822.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,gc,24.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,orth,28.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,ev_aug,22.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,ev_ref,5.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,ev_unsp,14.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,ochr,5.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,jew,1077.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,onchr,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,undet,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,r,notgiven,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,total,552.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,rc,9969.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,gc,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,orth,18.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,ev_aug,42.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,ev_ref,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,ev_unsp,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,ochr,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,jew,25.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,onchr,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,undet,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,m,notgiven,8.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,total,10451.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,rc,9853.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,gc,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,orth,10.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,ev_aug,9.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,ev_ref,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,ev_unsp,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,ochr,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,jew,552.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,undet,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?mczeladz o,m.Czeladź o... £,,total,k,notgiven,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,total,36942.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,rc,31502.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,gc,8.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,orth,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,ev_aug,61.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,ev_ref,8.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,ev_unsp,30.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,ochr,62.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,jew,5150.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,onchr,109.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,undet,5.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,r,notgiven,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,total,1891.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,rc,15439.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,gc,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,orth,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,ev_aug,28.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,ev_ref,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,ev_unsp,14.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,ochr,27.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,jew,2813.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,onchr,109.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,undet,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,m,notgiven,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,total,18851.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,rc,16063.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,gc,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,orth,37.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,ev_aug,33.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,ev_ref,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,ev_unsp,16.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,ochr,35.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,jew,2637.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,undet,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?m dabrowa,", m. Dabrowa",,total,k,notgiven,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,total,125768.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,rc,121097.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,gc,64.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,orth,182.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,ev_aug,72.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,ev_ref,9.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,ev_uni,4.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,ev_unsp,32.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,ochr,25.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,jew,4023.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,undet,5.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,r,notgiven,255.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,total,62654.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,rc,60342.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,gc,38.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,orth,107.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,ev_aug,37.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,ev_ref,5.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,ev_uni,3.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,ev_unsp,13.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,ochr,11.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,jew,1971.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,undet,4.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,m,notgiven,123.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,total,63114.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,rc,60755.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,gc,26.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,orth,75.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,ev_aug,35.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,ev_ref,4.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,ev_unsp,19.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,ochr,14.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,jew,2052.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,undet,1.0,ocr,p062.json
+Woj_kieleckie,11,PIŃCZOWSKI,", m. Dabrowa",pop_1pct,total,k,notgiven,132.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,total,117179.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,rc,90343.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,gc,74.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,orth,335.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,ev_aug,443.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,ev_ref,29.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,ev_uni,3.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,ev_unsp,260.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,ochr,37.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,jew,25588.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,onchr,3.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,undet,19.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,r,notgiven,45.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,total,53954.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,rc,41165.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,gc,38.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,orth,170.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,ev_aug,207.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,ev_ref,17.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,ev_uni,2.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,ev_unsp,136.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,ochr,19.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,jew,12165.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,onchr,3.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,undet,10.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,m,notgiven,22.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,total,63225.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,rc,49178.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,gc,36.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,orth,165.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,ev_aug,236.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,ev_ref,12.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,ev_unsp,124.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,ochr,18.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,jew,13423.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,undet,9.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWA (MIASTO),1M. Częstochowa,pop_exact,total,k,notgiven,23.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,total,182466.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,rc,174127.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,gc,48.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,orth,82.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,ev_aug,573.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,ev_ref,5.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,ev_unsp,182.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,ochr,80.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,jew,6927.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,undet,14.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,r,notgiven,427.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,total,89639.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,rc,85515.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,gc,27.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,orth,53.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,ev_aug,282.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,ev_ref,2.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,ev_unsp,96.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,ochr,36.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,jew,3428.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,undet,10.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,m,notgiven,189.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,total,92827.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,rc,88612.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,gc,21.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,orth,29.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,ev_aug,291.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,ev_ref,3.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,ev_unsp,86.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,ochr,44.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,jew,3499.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,undet,4.0,ocr,p062.json
+Woj_kieleckie,11,CZĘSTOCHOWSKI,Częstochowa,pop_exact,total,k,notgiven,238.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,total,4461.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,rc,11260.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,gc,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,orth,18.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_aug,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_ref,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_unsp,,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,ochr,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,jew,3161.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,undet,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,notgiven,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,total,3401.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,rc,5499.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,gc,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,orth,11.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_aug,,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_ref,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_unsp,,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,ochr,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,jew,1377.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,undet,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,m,notgiven,7.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,total,9360.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,rc,5761.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,gc,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,orth,7.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_aug,2001.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_ref,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_unsp,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,ochr,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,jew,1584.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,undet,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,k,notgiven,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,?,,,total,r,total,168005.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,rc,162867.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,gc,46.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,orth,64.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_aug,571.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_ref,5.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,ev_unsp,181.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,ochr,76.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,jew,3766.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,undet,14.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,r,notgiven,414.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,total,82538.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,rc,80016.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,gc,25.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,orth,42.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_aug,281.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_ref,2.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,ev_unsp,95.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,ochr,33.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,jew,1851.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,undet,10.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,m,notgiven,182.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,total,85467.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,rc,82851.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,gc,21.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,orth,22.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_aug,290.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_ref,3.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,ev_unsp,86.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,ochr,43.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,jew,1915.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,undet,4.0,ocr,p062.json
+Woj_kieleckie,11,?,,,total,k,notgiven,232.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,total,159718.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,rc,147062.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,gc,61.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,orth,105.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,ev_aug,388.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,ev_ref,27.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,ev_uni,4.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,ev_unsp,241.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,ochr,98.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,jew,11377.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,undet,6.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,r,notgiven,348.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,total,79046.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,rc,72901.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,gc,39.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,orth,60.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,ev_aug,179.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,ev_ref,13.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,ev_uni,3.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,ev_unsp,120.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,ochr,57.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,jew,5496.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,undet,2.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,m,notgiven,175.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,total,80672.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,rc,74161.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,gc,22.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,orth,45.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,ev_aug,209.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,ev_ref,14.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,ev_unsp,121.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,ochr,41.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,jew,5881.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,undet,4.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,total,k,notgiven,173.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,total,12432.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,rc,8150.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,gc,15.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,orth,20.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,ev_aug,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,ev_ref,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,ev_unsp,6.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,ochr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,jew,4230.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,undet,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,r,notgiven,9.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,total,6089.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,rc,3985.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,gc,11.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,orth,12.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,ev_aug,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,ev_ref,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,ev_unsp,5.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,ochr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,jew,2071.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,undet,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,m,notgiven,5.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,total,6343.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,rc,4165.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,gc,4.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,orth,8.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,ev_aug,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,ev_ref,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,ev_unsp,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,ochr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,jew,2159.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,undet,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,urban,k,notgiven,4.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,total,147286.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,rc,138912.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,gc,46.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,orth,85.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,ev_aug,387.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,ev_ref,26.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,ev_uni,4.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,ev_unsp,235.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,ochr,98.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,jew,7147.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,undet,6.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,r,notgiven,339.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,total,72957.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,rc,68916.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,gc,28.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,orth,48.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,ev_aug,179.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,ev_ref,13.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,ev_uni,3.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,ev_unsp,115.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,ochr,57.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,jew,3425.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,onchr,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,undet,2.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,m,notgiven,170.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,total,74329.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,rc,69996.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,gc,18.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,orth,37.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,ev_aug,208.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,ev_ref,13.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,ev_uni,1.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,ev_unsp,120.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,ochr,41.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,jew,3722.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,undet,4.0,ocr,p062.json
+Woj_kieleckie,11,IŁŻECKI,Iłża ....... 1,pop_exact,rural,k,notgiven,169.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,total,108533.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,rc,98714.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,gc,21.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,orth,38.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,ev_aug,18.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,ev_ref,5.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,ev_unsp,4.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,ochr,4.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,jew,9435.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,undet,2.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,r,notgiven,292.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,total,53543.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,rc,48746.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,gc,14.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,orth,23.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,ev_aug,7.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,ev_ref,3.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,ev_unsp,4.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,ochr,2.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,jew,4587.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,undet,1.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,m,notgiven,156.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,total,54990.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,rc,49968.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,gc,7.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,orth,15.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,ev_aug,11.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,ev_ref,2.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,ev_uni,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,ev_unsp,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,ochr,2.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,jew,4848.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,undet,1.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),total,k,notgiven,136.0,ocr,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,total,12857.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,rc,8356.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,gc,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,orth,23.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,ev_aug,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,ev_ref,5.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,ev_uni,,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,ev_unsp,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,ochr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,jew,4440.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,undet,,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,r,notgiven,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,total,6165.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,rc,3998.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,gc,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,orth,12.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,ev_aug,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,ev_ref,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,ev_uni,,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,ev_unsp,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,ochr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,jew,2138.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,undet,,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,m,notgiven,5.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,total,6692.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,rc,4358.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,gc,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,orth,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,ev_aug,10.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,ev_ref,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,ev_unsp,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,ochr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,jew,2302.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,undet,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),urban,k,notgiven,8.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,total,95676.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,rc,90358.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,gc,7.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,orth,13.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,ev_aug,3.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,ev_ref,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,ev_uni,12.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,ev_unsp,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,ochr,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,jew,4995.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,undet,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,r,notgiven,279.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,total,47378.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,rc,44748.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,gc,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,orth,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,ev_aug,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,ev_ref,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,ev_uni,120.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,ev_unsp,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,ochr,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,jew,2449.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,undet,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,m,notgiven,51.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,total,48298.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,rc,45610.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,gc,6.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,orth,4.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,ev_aug,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,ev_ref,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,ev_uni,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,ev_unsp,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,ochr,2.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,jew,2546.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,onchr,0.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,undet,1.0,ocr_unverified,p062.json
+Woj_kieleckie,11,JĘDRZEJOWSKI,Jędrzejów,name(105),rural,k,notgiven,128.0,ocr_unverified,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,total,219297.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,rc,190243.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,gc,164.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,orth,381.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,ev_aug,842.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,ev_ref,30.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,ev_uni,8.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,ev_unsp,89.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,ochr,30.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,jew,26895.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,undet,30.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,r,notgiven,585.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,total,106430.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,rc,92217.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,gc,109.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,orth,219.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,ev_aug,419.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,ev_ref,20.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,ev_uni,6.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,ev_unsp,42.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,ochr,15.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,jew,13092.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,undet,27.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,m,notgiven,264.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,total,112867.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,rc,98026.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,gc,55.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,orth,162.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,ev_aug,423.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,ev_ref,10.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,ev_uni,2.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,ev_unsp,47.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,ochr,15.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,jew,13803.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,onchr,0.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,undet,3.0,ocr,p062.json
+Woj_kieleckie,11,KIELECKI,Kielce ......£,pop_exact,total,k,notgiven,321.0,ocr,p062.json

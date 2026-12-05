@@ -1,0 +1,1717 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,total,74751.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,rc,67821.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,gc,35.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,orth,840.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,ev_aug,230.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,ev_ref,25.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,ev_unsp,65.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,ochr,1356.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,jew,4266.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,onchr,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,undet,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,r,notgiven,99.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,total,36128.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,rc,32766.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,gc,23.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,orth,461.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,ev_aug,112.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,ev_ref,10.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,ev_unsp,29.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,ochr,656.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,jew,2012.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,onchr,5.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,undet,4.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,m,notgiven,48.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,total,38623.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,rc,35055.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,gc,12.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,orth,379.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,ev_aug,118.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,ev_ref,15.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,ev_unsp,36.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,ochr,700.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,jew,2254.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,total,k,notgiven,51.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,total,12099.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,rc,9348.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,gc,17.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,orth,171.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,ev_aug,62.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,ev_ref,14.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,ev_unsp,28.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,ochr,43.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,jew,2397.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,onchr,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,undet,5.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,r,notgiven,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,total,5806.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,rc,4507.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,gc,11.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,orth,90.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,ev_aug,27.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,ev_ref,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,ev_unsp,12.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,ochr,15.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,jew,1127.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,onchr,5.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,undet,3.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,m,notgiven,1.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,total,6293.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,rc,4841.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,gc,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,orth,81.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,ev_aug,35.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,ev_ref,8.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,ev_unsp,16.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,ochr,28.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,jew,1270.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,urban,k,notgiven,5.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,total,62652.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,rc,58473.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,gc,18.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,orth,669.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,ev_aug,168.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,ev_ref,11.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,ev_unsp,37.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,ochr,1313.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,jew,1869.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,undet,1.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,r,notgiven,93.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,total,30322.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,rc,28259.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,gc,12.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,orth,371.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,ev_aug,85.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,ev_ref,4.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,ev_unsp,17.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,ochr,641.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,jew,885.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,undet,1.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,m,notgiven,47.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,total,32330.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,rc,30214.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,gc,6.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,orth,298.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,ev_aug,83.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,ev_ref,7.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,ev_unsp,20.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,ochr,672.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,jew,984.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,AUGUSTOWSKI,Augustów .-,pop_exact,rural,k,notgiven,46.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,total,91101.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,rc,41493.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,gc,126.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,orth,7502.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,ev_aug,1585.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,ev_ref,101.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,ev_unsp,947.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,ochr,123.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,jew,39165.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,onchr,35.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,undet,14.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,r,notgiven,10.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,total,42416.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,rc,19254.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,gc,60.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,orth,3198.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,ev_aug,715.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,ev_ref,40.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,ev_unsp,416.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,ochr,54.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,jew,18642.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,onchr,20.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,undet,14.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,m,notgiven,3.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,total,48685.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,rc,22239.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,gc,66.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,orth,4304.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,ev_aug,870.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,ev_ref,61.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,ev_unsp,531.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,ochr,69.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,jew,20523.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,onchr,15.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁYSTOK (MIASTO),M. Białystok—v,pop_exact,total,k,notgiven,7.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,total,140078.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,rc,105685.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,gc,116.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,orth,21919.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,ev_aug,569.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,ev_ref,95.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,ev_uni,7.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,ev_unsp,312.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,ochr,75.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,jew,11005.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,onchr,10.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,undet,14.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,r,notgiven,271.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,total,69069.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,rc,52173.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,gc,66.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,orth,10941.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,ev_aug,264.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,ev_ref,59.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,ev_uni,5.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,ev_unsp,164.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,ochr,31.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,jew,5211.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,onchr,4.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,undet,12.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,m,notgiven,139.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,total,71009.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,rc,53512.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,gc,50.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,orth,10978.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,ev_aug,305.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,ev_ref,36.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,ev_unsp,148.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,ochr,44.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,jew,5794.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,onchr,6.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,total,k,notgiven,132.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,total,26206.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,rc,17296.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,gc,13.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,orth,2088.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,ev_aug,373.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,ev_ref,27.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,ev_unsp,82.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,ochr,28.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,jew,6217.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,undet,2.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,r,notgiven,79.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,total,12479.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,rc,8207.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,gc,5.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,orth,1034.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,ev_aug,171.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,ev_ref,14.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,ev_unsp,34.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,ochr,11.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,jew,2951.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,undet,2.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,m,notgiven,50.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,total,13727.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,rc,9089.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,gc,8.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,orth,1054.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,ev_aug,202.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,ev_ref,13.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,ev_unsp,48.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,ochr,17.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,jew,3266.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,urban,k,notgiven,29.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,total,113872.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,rc,88389.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,gc,103.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,orth,19831.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,ev_aug,196.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,ev_ref,68.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,ev_uni,6.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,ev_unsp,230.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,ochr,47.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,jew,4788.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,onchr,10.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,undet,12.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,r,notgiven,192.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,total,56590.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,rc,43966.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,gc,61.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,orth,9907.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,ev_aug,93.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,ev_ref,45.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,ev_uni,5.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,ev_unsp,130.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,ochr,20.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,jew,2260.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,onchr,4.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,undet,10.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,m,notgiven,89.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,total,57282.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,rc,44423.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,gc,42.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,orth,9924.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,ev_aug,103.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,ev_ref,23.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,ev_unsp,100.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,ochr,27.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,jew,2528.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,onchr,6.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,BIAŁOSTOCKI,Białystok,pop_exact,rural,k,notgiven,103.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,total,202410.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,rc,91215.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,gc,328.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,orth,91421.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,ev_aug,128.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,ev_ref,49.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,ev_uni,3.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,ev_unsp,150.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,ochr,430.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,jew,18502.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,onchr,9.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,undet,26.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,r,notgiven,149.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,total,99599.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,rc,45429.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,gc,172.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,orth,44658.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,ev_aug,58.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,ev_ref,31.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,ev_unsp,76.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,ochr,199.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,jew,8875.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,onchr,8.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,undet,24.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,m,notgiven,68.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,total,102811.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,rc,45786.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,gc,156.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,orth,46763.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,ev_aug,70.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,ev_ref,18.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,ev_unsp,74.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,ochr,231.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,jew,9627.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,total,k,notgiven,81.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,total,31249.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,rc,12140.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,gc,17.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,orth,5142.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,ev_aug,57.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,ev_ref,6.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,ev_unsp,15.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,ochr,25.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,jew,13825.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,undet,7.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,r,notgiven,14.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,total,14945.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,rc,5859.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,gc,7.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,orth,2404.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,ev_aug,25.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,ev_ref,3.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,ev_unsp,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,ochr,15.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,jew,6618.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,undet,6.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,m,notgiven,6.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,total,16304.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,rc,6281.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,gc,10.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,orth,2738.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,ev_aug,32.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,ev_ref,3.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,ev_unsp,14.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,ochr,10.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,jew,7207.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,undet,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,urban,k,notgiven,8.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,total,171161.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,rc,79075.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,gc,311.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,orth,86279.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,ev_aug,71.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,ev_ref,43.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,ev_uni,3.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,ev_unsp,135.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,ochr,405.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,jew,4677.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,onchr,8.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,undet,19.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,r,notgiven,135.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,total,84654.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,rc,39570.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,gc,165.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,orth,42254.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,ev_aug,33.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,ev_ref,28.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,ev_unsp,75.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,ochr,184.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,jew,2257.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,onchr,7.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,undet,18.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,m,notgiven,62.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,total,86507.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,rc,39505.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,gc,146.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,orth,44025.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,ev_aug,38.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,ev_ref,15.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,ev_uni,2.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,ev_unsp,60.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,ochr,221.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,jew,2420.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,undet,1.0,ocr,p057.json
+Woj_białostockie,11,BIELSKI (BIELSK PODLASKI),Bielsk ars. . FP,pop_exact,rural,k,notgiven,73.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,total,213105.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,rc,89122.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,gc,217.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,orth,86988.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,ev_aug,200.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,ev_ref,118.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,ev_uni,4.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,ev_unsp,167.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,ochr,140.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,jew,35693.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,onchr,324.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,undet,16.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,r,notgiven,116.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,total,102018.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,rc,42736.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,gc,106.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,orth,41687.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,ev_aug,86.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,ev_ref,63.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,ev_unsp,87.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,ochr,70.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,jew,16966.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,onchr,154.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,undet,15.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,m,notgiven,47.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,total,111087.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,rc,46386.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,gc,111.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,orth,45301.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,ev_aug,114.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,ev_ref,55.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,ev_uni,3.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,ev_unsp,80.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,ochr,70.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,jew,18727.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,onchr,170.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,undet,1.0,ocr,p057.json
+Woj_białostockie,11,GRODZIEŃSKI,Grodno ONEDOE,pop_exact,total,k,notgiven,69.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,total,63979.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,rc,25143.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,gc,176.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,orth,8271.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,ev_aug,166.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,ev_ref,87.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,ev_uni,4.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,ev_unsp,119.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,ochr,46.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,jew,29731.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,onchr,222.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,undet,7.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,r,notgiven,7.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,total,29741.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,rc,11551.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,gc,84.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,orth,3712.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,ev_aug,63.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,ev_ref,41.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,ev_unsp,60.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,ochr,20.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,jew,14094.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,onchr,102.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,undet,7.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,m,notgiven,6.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,total,34238.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,rc,13592.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,gc,92.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,orth,4559.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,ev_aug,103.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,ev_ref,46.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,ev_uni,3.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,ev_unsp,59.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,ochr,26.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,jew,15637.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,onchr,120.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,?grodno onedoe,Grodno ONEDOE,,total,k,notgiven,1.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,total,49669.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,rc,21556.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,gc,171.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,orth,6277.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_aug,157.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_ref,85.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_uni,4.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_unsp,112.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ochr,42.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,jew,21159.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,onchr,83.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,undet,6.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,notgiven,17.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,total,22934.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,rc,9857.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,gc,82.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,orth,2798.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_aug,60.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_ref,40.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_unsp,54.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ochr,18.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,jew,9973.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,onchr,39.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,undet,6.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,notgiven,6.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,total,26735.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,rc,11699.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,gc,89.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,orth,3479.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_aug,97.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_ref,45.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_uni,3.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_unsp,58.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ochr,24.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,jew,11186.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,onchr,44.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,notgiven,11.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,total,149116.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,rc,63979.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,gc,41.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,orth,78717.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_aug,34.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_ref,31.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ev_unsp,48.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,ochr,94.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,jew,5962.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,onchr,102.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,undet,9.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,r,notgiven,99.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,total,72277.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,rc,31185.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,gc,22.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,orth,37975.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_aug,23.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_ref,22.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ev_unsp,27.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,ochr,50.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,jew,2872.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,onchr,52.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,undet,8.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,m,notgiven,41.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,total,76839.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,rc,32794.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,gc,19.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,orth,40742.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_aug,11.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_ref,9.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ev_unsp,21.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,ochr,44.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,jew,3090.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,onchr,50.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,undet,1.0,ocr,p057.json
+Woj_białostockie,11,?m grodno,m. Grodno . . . £,,total,k,notgiven,58.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,total,168167.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,rc,145230.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,gc,84.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,orth,211.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,ev_aug,867.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,ev_ref,70.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,ev_unsp,110.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,ochr,45.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,jew,21451.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,onchr,9.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,undet,6.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,r,notgiven,83.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,total,82209.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,rc,71245.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,gc,50.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,orth,148.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,ev_aug,410.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,ev_ref,32.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,ev_unsp,52.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,ochr,26.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,jew,10195.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,onchr,8.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,undet,4.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,m,notgiven,39.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,total,85958.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,rc,73985.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,gc,34.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,orth,63.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,ev_aug,457.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,ev_ref,38.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,ev_unsp,58.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,ochr,19.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,jew,11256.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,total,k,notgiven,44.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,total,45062.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,rc,26900.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,gc,29.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,orth,146.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,ev_aug,309.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,ev_ref,21.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,ev_unsp,58.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,ochr,33.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,jew,17530.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,onchr,9.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,undet,6.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,r,notgiven,20.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,total,21542.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,rc,12878.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,gc,21.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,orth,104.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,ev_aug,135.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,ev_ref,8.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,ev_unsp,28.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,ochr,17.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,jew,8333.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,onchr,8.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,undet,4.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,m,notgiven,6.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,total,23520.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,rc,14022.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,gc,8.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,orth,42.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,ev_aug,174.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,ev_ref,13.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,ev_uni,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,ev_unsp,30.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,ochr,16.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,jew,9197.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,undet,2.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban,k,notgiven,14.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,total,25022.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,rc,15707.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,gc,14.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,orth,91.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,ev_aug,206.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,ev_ref,13.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,ev_unsp,41.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,ochr,17.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,jew,8912.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,onchr,9.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,undet,3.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,r,notgiven,9.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,total,11946.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,rc,7479.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,gc,12.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,orth,61.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,ev_aug,92.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,ev_ref,3.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,ev_unsp,18.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,ochr,10.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,jew,4258.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,onchr,8.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,undet,3.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,m,notgiven,2.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,total,13076.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,rc,8228.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,gc,2.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,orth,30.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,ev_aug,114.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,ev_ref,10.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,ev_unsp,23.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,ochr,7.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,jew,4654.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,onchr,1.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,urban20k,k,notgiven,7.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,total,123105.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,rc,118330.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,gc,55.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,orth,65.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,ev_aug,558.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,ev_ref,49.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,ev_unsp,52.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,ochr,12.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,jew,3921.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,undet,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,r,notgiven,63.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,total,60667.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,rc,58367.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,gc,29.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,orth,44.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,ev_aug,275.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,ev_ref,24.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,ev_unsp,24.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,ochr,9.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,jew,1862.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,undet,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,m,notgiven,33.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,total,62438.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,rc,59963.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,gc,26.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,orth,21.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,ev_aug,283.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,ev_ref,25.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,ev_uni,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,ev_unsp,28.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,ochr,3.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,jew,2059.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,onchr,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,undet,0.0,ocr,p057.json
+Woj_białostockie,11,ŁOMŻYŃSKI,Łomża . «1.1... PT,pop_exact,rural,k,notgiven,30.0,ocr,p057.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,total,112587.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,rc,103871.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,gc,44.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,orth,122.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,ev_aug,113.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,ev_ref,17.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,ev_unsp,29.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,ochr,177.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,jew,8122.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,undet,7.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,r,notgiven,85.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,total,54905.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,rc,50795.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,gc,19.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,orth,75.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,ev_aug,60.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,ev_ref,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,ev_unsp,12.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,ochr,85.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,jew,3805.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,undet,7.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,m,notgiven,41.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,total,57682.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,rc,53076.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,gc,25.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,orth,47.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,ev_aug,53.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,ev_ref,11.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,ev_unsp,17.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,ochr,92.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,jew,4317.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,undet,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,total,k,notgiven,44.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,total,13341.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,rc,8967.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,gc,10.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,orth,46.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,ev_aug,14.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,ev_ref,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,ev_unsp,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,ochr,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,jew,4291.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,undet,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,r,notgiven,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,total,6480.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,rc,4444.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,gc,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,orth,24.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,ev_aug,8.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,ev_ref,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,ev_unsp,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,ochr,3.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,jew,1993.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,undet,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,m,notgiven,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,total,6861.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,rc,4523.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,gc,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,orth,22.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,ev_aug,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,ev_ref,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,ev_unsp,3.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,ochr,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,jew,2298.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,undet,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,urban,k,notgiven,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,total,99246.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,rc,94904.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,gc,34.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,orth,76.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,ev_aug,99.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,ev_ref,15.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,ev_unsp,24.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,ochr,172.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,jew,3831.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,undet,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,r,notgiven,85.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,total,48425.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,rc,46351.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,gc,14.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,orth,51.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,ev_aug,52.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,ev_ref,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,ev_unsp,10.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,ochr,82.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,jew,1812.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,undet,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,m,notgiven,41.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,total,50821.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,rc,48553.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,gc,20.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,orth,25.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,ev_aug,47.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,ev_ref,9.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,ev_unsp,14.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,ochr,90.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,jew,2019.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,undet,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROŁĘCKI,Ostrołeka ..... P,pop_exact,rural,k,notgiven,44.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,total,99741.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,rc,85540.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,gc,56.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,orth,104.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,ev_aug,1395.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,ev_ref,15.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,ev_uni,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,ev_unsp,148.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,ochr,14.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,jew,12361.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,onchr,3.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,undet,8.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,r,notgiven,96.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,total,48676.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,rc,41921.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,gc,31.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,orth,71.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,ev_aug,712.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,ev_ref,11.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,ev_unsp,71.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,ochr,9.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,jew,5807.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,onchr,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,undet,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,m,notgiven,38.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,total,51065.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,rc,43619.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,gc,25.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,orth,33.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,ev_aug,683.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,ev_ref,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,ev_uni,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,ev_unsp,77.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,ochr,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,jew,6554.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,onchr,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,undet,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,total,k,notgiven,58.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,total,20541.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,rc,12864.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,gc,15.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,orth,57.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,ev_aug,12.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,ev_ref,8.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,ev_uni,-3.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,ev_unsp,9.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,ochr,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,jew,7572.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,undet,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,r,notgiven,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,total,9728.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,rc,6131.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,gc,8.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,orth,36.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,ev_aug,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,ev_ref,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,ev_unsp,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,ochr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,jew,3534.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,undet,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,m,notgiven,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,total,10813.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,rc,6733.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,gc,7.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,orth,21.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,ev_aug,6.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,ev_ref,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,ev_uni,-3.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,ev_unsp,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,ochr,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,jew,4038.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,onchr,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,undet,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,urban,k,notgiven,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,total,79200.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,rc,72676.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,gc,41.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,orth,47.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,ev_aug,1383.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,ev_ref,7.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,ev_uni,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,ev_unsp,139.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,ochr,13.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,jew,4789.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,onchr,3.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,undet,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,r,notgiven,94.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,total,38948.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,rc,35790.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,gc,23.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,orth,35.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,ev_aug,706.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,ev_ref,5.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,ev_uni,0.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,ev_unsp,67.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,ochr,9.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,jew,2273.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,onchr,1.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,undet,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,m,notgiven,37.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,total,40252.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,rc,36886.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,gc,18.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,orth,12.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,ev_aug,677.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,ev_ref,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,ev_uni,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,ev_unsp,72.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,ochr,4.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,jew,2516.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,onchr,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,undet,2.0,ocr,p058.json
+Woj_białostockie,11,OSTROWSKI (OSTRÓW MAZOWIECKA),Ostrów . |... «1. -,pop_exact,rural,k,notgiven,57.0,ocr,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,total,103135.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,rc,81030.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,gc,63.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,orth,13266.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,ev_aug,8.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,ev_ref,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,ev_uni,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,ev_unsp,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,ochr,8.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,jew,8528.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,onchr,208.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,r,notgiven,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,total,49687.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,rc,38964.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,gc,29.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,orth,6550.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,ev_aug,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,ev_ref,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,ev_uni,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,ev_unsp,5.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,ochr,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,jew,4027.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,onchr,95.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,m,notgiven,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,total,53448.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,rc,42066.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,gc,34.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,orth,6716.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,ev_aug,5.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,ev_ref,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,ev_unsp,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,ochr,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,jew,4501.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,onchr,413.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,undet,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,total,k,notgiven,,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,total,15656.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,rc,8836.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,gc,18.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,orth,533.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,ev_aug,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,ev_ref,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,ev_unsp,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,ochr,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,jew,6126.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,onchr,124.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,r,notgiven,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,total,7343.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,rc,4108.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,gc,9.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,orth,253.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,ev_aug,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,ev_ref,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,ev_unsp,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,ochr,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,jew,2906.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,onchr,58.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,m,notgiven,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,total,8313.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,rc,4728.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,gc,9.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,orth,280.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,ev_aug,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,ev_ref,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,ev_unsp,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,ochr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,jew,3220.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,onchr,66.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,urban,k,notgiven,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,total,87479.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,rc,72194.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,gc,48.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,orth,2733.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,ev_aug,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,ev_ref,9996.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,ev_uni,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,ev_unsp,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,ochr,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,jew,2404.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,onchr,84.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,r,notgiven,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,total,42344.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,rc,34856.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,gc,20.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,orth,6297.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,ev_aug,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,ev_ref,1010.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,ev_uni,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,ev_unsp,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,ochr,5.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,jew,112.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,onchr,37.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,m,notgiven,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,total,45135.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,rc,37338.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,gc,25.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,orth,6436.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,ev_aug,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,ev_ref,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,ev_unsp,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,ochr,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,jew,1281.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,onchr,47.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SOKÓLSKI,Sokółka . . . . . . . PT,pop_exact,rural,k,notgiven,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,total,110124.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,rc,87350.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,gc,173.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,orth,1346.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,ev_aug,6168.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,ev_ref,130.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,ev_uni,16.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,ev_unsp,849.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,ochr,5817.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,jew,8133.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,onchr,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,undet,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,r,notgiven,134.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,total,53217.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,rc,41952.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,gc,159.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,orth,677.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,ev_aug,3319.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,ev_ref,76.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,ev_uni,9.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,ev_unsp,417.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,ochr,2834.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,jew,3899.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,onchr,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,undet,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,m,notgiven,67.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,total,56907.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,rc,45398.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,gc,14.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,orth,669.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,ev_aug,2849.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,ev_ref,54.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,ev_uni,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,ev_unsp,432.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,ochr,2983.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,jew,4234.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SUWALSKI,Suwałki ...... ?,pop_exact,total,k,notgiven,67.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,total,25227.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,rc,17119.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,gc,320.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,orth,386.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,ev_aug,428.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,ev_ref,23.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,ev_uni,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,ev_unsp,223.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,ochr,286.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,jew,6630.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,onchr,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,r,notgiven,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,total,11926.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,rc,7960.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,gc,14.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,orth,89.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,ev_aug,203.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,ev_ref,20.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,ev_uni,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,ev_unsp,107.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,ochr,146.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,jew,3176.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,onchr,9.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,m,notgiven,199.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,total,13307.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,rc,9589.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,gc,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,orth,197.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,ev_aug,225.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,ev_ref,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,ev_unsp,116.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,ochr,140.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,jew,3454.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,onchr,,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?suwaki,Suwałki ...... ?,,total,k,notgiven,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,total,21826.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,rc,14755.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,gc,64.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,orth,371.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,ev_aug,388.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,ev_ref,14.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,ev_uni,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,ev_unsp,216.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,ochr,237.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,jew,58.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,onchr,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,r,notgiven,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,total,10215.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,rc,6789.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,gc,58.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,orth,182.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,ev_aug,178.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,ev_ref,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,ev_uni,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,ev_unsp,105.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,ochr,125.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,jew,23753.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,onchr,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,m,notgiven,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,total,1161.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,rc,7926.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,gc,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,orth,189.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,ev_aug,210.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,ev_ref,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,ev_unsp,11.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,ochr,112.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,jew,3053.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?mm suwaki    tr,mm. Suwałki . . . tr,,total,k,notgiven,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,total,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,rc,70231.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,gc,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,orth,955.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,ev_aug,31161.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,ev_ref,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,ev_uni,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,ev_unsp,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,ochr,5531.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,jew,1503.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,undet,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,r,notgiven,132.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,total,48291.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,rc,33992.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,gc,45.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,orth,483.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,ev_aug,2916.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,ev_ref,56.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,ev_uni,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,ev_unsp,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,ochr,2688.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,jew,723.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,undet,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,m,notgiven,66.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,total,43606.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,rc,36239.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,gc,,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,orth,472.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,ev_aug,28245.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,ev_ref,51.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,ev_uni,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,ev_unsp,316.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,ochr,2843.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,jew,780.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,?,_-,,total,k,notgiven,66.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,total,68215.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,rc,60763.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,gc,39.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,orth,161.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,ev_aug,51.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,ev_ref,17.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,ev_unsp,67.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,ochr,12.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,jew,698.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,onchr,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,r,notgiven,123.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,total,32953.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,rc,29393.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,gc,21.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,orth,90.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,ev_aug,25.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,ev_ref,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,ev_unsp,41.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,ochr,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,jew,3300.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,onchr,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,m,notgiven,73.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,total,35202.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,rc,31370.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,gc,18.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,orth,77.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,ev_aug,26.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,ev_ref,8.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,ev_unsp,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,ochr,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,jew,3681.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,onchr,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,total,k,notgiven,50.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,total,16732.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,rc,10662.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,gc,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,orth,83.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,ev_aug,38.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,ev_ref,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,ev_unsp,29.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,ochr,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,jew,5836.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,undet,48.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,r,notgiven,27.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,total,7779.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,rc,4894.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,gc,5.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,orth,46.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,ev_aug,15.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,ev_ref,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,ev_unsp,12.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,ochr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,jew,2791.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,m,notgiven,16.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,total,8953.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,rc,5768.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,gc,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,orth,37.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,ev_aug,23.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,ev_ref,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,ev_unsp,17.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,ochr,2.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,jew,3095.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,urban,k,notgiven,1.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,total,51483.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,rc,50101.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,gc,33.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,orth,78.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,ev_aug,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,ev_ref,16.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,ev_unsp,40.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,ochr,10.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,jew,1095.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,onchr,11.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,r,notgiven,96.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,total,25174.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,rc,24499.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,gc,16.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,orth,33.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,ev_aug,10.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,ev_ref,9.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,ev_unsp,29.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,ochr,6.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,jew,599.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,onchr,11.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,m,notgiven,57.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,total,26309.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,rc,25602.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,gc,17.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,orth,40.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,ev_aug,3.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,ev_ref,7.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,ev_uni,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,ev_unsp,11.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,ochr,4.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,jew,586.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,onchr,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,undet,0.0,ocr_unverified,p058.json
+Woj_białostockie,11,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE),Szczuczyn ..... P,pop_exact,rural,k,notgiven,39.0,ocr_unverified,p058.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,total,171327.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,rc,76373.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,gc,169.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,orth,80452.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,ev_aug,138.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,ev_ref,48.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,ev_uni,2.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,ev_unsp,96.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,ochr,613.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,jew,13283.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,onchr,75.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,undet,4.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,r,notgiven,74.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,total,82692.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,rc,37193.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,gc,77.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,orth,38546.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,ev_aug,69.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,ev_ref,23.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,ev_uni,2.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,ev_unsp,44.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,ochr,275.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,jew,6392.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,onchr,35.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,undet,3.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,m,notgiven,33.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,total,88635.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,rc,39180.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,gc,92.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,orth,41906.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,ev_aug,69.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,ev_ref,25.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,ev_unsp,52.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,ochr,338.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,jew,6891.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,onchr,40.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,undet,1.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,total,k,notgiven,41.0,ocr,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,total,18852.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,rc,8696.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,gc,39.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,orth,2625.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,ev_aug,27.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,ev_ref,18.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,ev_uni,0.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,ev_unsp,22.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,ochr,26.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,jew,7347.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,onchr,50.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,undet,9.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,r,notgiven,,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,total,8977.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,rc,4148.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,gc,20.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,orth,1200.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,ev_aug,12.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,ev_ref,10.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,ev_uni,0.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,ev_unsp,1.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,ochr,9.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,jew,3544.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,onchr,25.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,undet,8.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,m,notgiven,0.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,total,875.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,rc,4548.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,gc,19.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,orth,425.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,ev_aug,1.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,ev_ref,8.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,ev_uni,0.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,ev_unsp,12.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,ochr,18.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,jew,3803.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,onchr,25.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,undet,1.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,urban,k,notgiven,,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,total,152475.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,rc,67677.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,gc,130.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,orth,77827.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,ev_aug,2111.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,ev_ref,30.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,ev_uni,2.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,ev_unsp,74.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,ochr,587.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,jew,3936.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,onchr,25.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,undet,3.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,r,notgiven,73.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,total,73718.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,rc,33945.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,gc,57.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,orth,37346.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,ev_aug,37.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,ev_ref,13.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,ev_uni,2.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,ev_unsp,34.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,ochr,267.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,jew,2848.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,onchr,10.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,undet,3.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,m,notgiven,33.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,total,78760.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,rc,34632.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,gc,73.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,orth,40481.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,ev_aug,4.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,ev_ref,17.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,ev_uni,0.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,ev_unsp,40.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,ochr,320.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,jew,3088.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,onchr,15.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,undet,50.0,ocr_unverified,p059.json
+Woj_białostockie,11,WOŁKOWYSKI,Wołkowysk ......P,pop_exact,rural,k,notgiven,40.0,ocr_unverified,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,total,89103.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,rc,78584.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,gc,41.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,orth,335.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,ev_aug,74.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,ev_ref,12.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,ev_unsp,30.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,ochr,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,jew,9875.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,undet,7.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,r,notgiven,141.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,total,43808.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,rc,38814.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,gc,17.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,orth,176.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,ev_aug,37.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,ev_ref,6.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,ev_unsp,12.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,ochr,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,jew,4669.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,undet,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,m,notgiven,71.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,total,45295.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,rc,39770.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,gc,24.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,orth,159.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,ev_aug,37.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,ev_ref,6.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,ev_unsp,18.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,ochr,1.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,jew,5206.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,undet,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,total,k,notgiven,70.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,total,16002.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,rc,10328.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,gc,13.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,orth,211.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,ev_aug,52.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,ev_ref,9.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,ev_unsp,23.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,ochr,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,jew,5358.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,undet,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,r,notgiven,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,total,7664.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,rc,4997.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,gc,5.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,orth,99.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,ev_aug,24.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,ev_ref,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,ev_unsp,8.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,ochr,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,jew,2521.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,undet,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,m,notgiven,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,total,8338.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,rc,5331.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,gc,8.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,orth,112.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,ev_aug,28.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,ev_ref,5.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,ev_unsp,15.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,ochr,1.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,jew,2837.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,undet,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,urban,k,notgiven,1.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,total,73101.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,rc,68256.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,gc,28.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,orth,124.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,ev_aug,22.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,ev_ref,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,ev_unsp,7.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,ochr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,jew,4517.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,undet,7.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,r,notgiven,137.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,total,36144.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,rc,33817.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,gc,12.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,orth,77.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,ev_aug,13.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,ev_ref,2.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,ev_unsp,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,ochr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,jew,2148.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,undet,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,m,notgiven,68.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,total,36957.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,rc,34439.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,gc,16.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,orth,47.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,ev_aug,9.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,ev_ref,1.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,ev_unsp,3.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,ochr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,jew,2369.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,onchr,0.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,undet,4.0,ocr,p059.json
+Woj_białostockie,11,WYSOKOMAZOWIECKI,Wysokie Mazowieckie,pop_exact,rural,k,notgiven,69.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,total,74751.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,rc,68674.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,gc,38.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,orth,26.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,ev_aug,104.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,ev_ref,1478.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,ev_uni,1.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,ev_unsp,12.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,ochr,45.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,jew,4140.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,onchr,91.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,undet,22.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,r,notgiven,120.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,total,36128.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,rc,33177.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,gc,29.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,orth,14.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,ev_aug,60.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,ev_ref,745.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,ev_uni,1.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,ev_unsp,5.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,ochr,27.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,jew,1950.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,onchr,44.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,undet,12.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,m,notgiven,64.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,total,38623.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,rc,35497.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,gc,9.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,orth,12.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,ev_aug,44.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,ev_ref,733.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,ev_unsp,7.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,ochr,18.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,jew,2190.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,onchr,47.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,undet,10.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,total,k,notgiven,56.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,total,12099.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,rc,9524.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,gc,16.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,orth,4.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,ev_aug,10.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,ev_ref,127.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,ev_uni,1.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,ev_unsp,6.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,ochr,31.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,jew,2293.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,onchr,76.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,undet,5.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,r,notgiven,6.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,total,5806.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,rc,4579.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,gc,12.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,orth,1.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,ev_aug,7.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,ev_ref,69.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,ev_uni,1.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,ev_unsp,2.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,ochr,17.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,jew,1076.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,onchr,36.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,undet,5.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,m,notgiven,1.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,total,6293.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,rc,4945.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,gc,4.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,orth,3.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,ev_aug,3.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,ev_ref,58.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,ev_unsp,4.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,ochr,14.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,jew,1217.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,onchr,40.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,undet,0.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,urban,k,notgiven,5.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,total,62652.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,rc,59150.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,gc,22.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,orth,22.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,ev_aug,94.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,ev_ref,1351.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,ev_unsp,6.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,ochr,14.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,jew,1847.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,onchr,15.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,undet,17.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,r,notgiven,114.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,total,30322.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,rc,28598.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,gc,17.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,orth,13.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,ev_aug,53.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,ev_ref,676.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,ev_unsp,3.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,ochr,10.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,jew,874.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,onchr,8.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,undet,7.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,m,notgiven,63.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,total,32330.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,rc,30552.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,gc,5.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,orth,9.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,ev_aug,41.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,ev_ref,675.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,ev_uni,0.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,ev_unsp,3.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,ochr,4.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,jew,973.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,onchr,7.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,undet,10.0,ocr,p059.json
+Woj_białostockie,11,?augustow,Augustów,,rural,k,notgiven,51.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,total,91101.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,rc,46386.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,gc,87.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,orth,13.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,ev_aug,518.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,ev_ref,3263.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,ev_uni,12.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,ev_unsp,4.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,ochr,1948.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,jew,33487.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,onchr,5303.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,undet,47.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,r,notgiven,33.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,total,42416.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,rc,21495.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,gc,59.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,orth,2.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,ev_aug,314.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,ev_ref,1186.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,ev_uni,5.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,ev_unsp,1.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,ochr,868.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,jew,15827.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,onchr,2626.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,undet,23.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,m,notgiven,10.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,total,48685.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,rc,24891.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,gc,28.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,orth,11.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,ev_aug,204.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,ev_ref,2077.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,ev_uni,7.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,ev_unsp,3.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,ochr,1080.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,jew,17660.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,onchr,2677.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,undet,24.0,ocr,p059.json
+Woj_białostockie,11,?m biaystokv,M. Białystok—v,,total,k,notgiven,23.0,ocr,p059.json

@@ -1,0 +1,112 @@
+# Scenario parameters for the religion-anchored reallocation model (v0).
+#
+# Every number here is a modelling assumption, not a census figure.  Each
+# parameter names the census cell it acts on (religion x mother tongue) and
+# the share of that cell moved to another identity group.  Scenarios:
+#   literal      identity = mother tongue as published (the census baseline)
+#   polish_max   readings favoured by Polish official / national-democratic
+#                interpretations
+#   best         our central estimate
+#   minority_max readings favoured by minority (Ukrainian, Belarusian,
+#                Lithuanian, German) claims
+# Ranges reported for each group are min/max over polish_max, best and
+# minority_max, and over 'best' with the low/high Ukrainian-Belarusian split
+# (config/eslav_split.csv).  STATUS: provisional v0 values; to be calibrated against the
+# Tabl. 10 cross-tabs, 1921 nationality, 1897 language, EWZ resettlement
+# counts, Kubijovyč 1939 and the 1944-46 population exchange (see docs/).
+
+scenarios: [literal, polish_max, best, minority_max]
+
+params:
+  # Greek Catholics declaring Polish mother tongue -> Ukrainian identity
+  gc_polish_to_ukr:        {literal: 0.0, polish_max: 0.0, best: 0.5, minority_max: 0.9}
+  # Roman Catholics declaring Ukrainian/Ruthenian ("latynnyky") -> Ukrainian
+  # (literal keeps them Ukrainian by language; Polish view: Poles)
+  rc_ukr_to_ukr:           {literal: 1.0, polish_max: 0.0, best: 0.4, minority_max: 1.0}
+  # Orthodox declaring Polish -> local East Slavic group
+  orth_polish_to_eslav:    {literal: 0.0, polish_max: 0.0, best: 0.7, minority_max: 0.95}
+  # Orthodox declaring Russian -> local East Slavic group
+  orth_russian_to_eslav:   {literal: 0.0, polish_max: 0.0, best: 0.5, minority_max: 0.9}
+  # Roman Catholics declaring Belarusian -> Belarusian (rest Polish)
+  rc_bel_to_bel:           {literal: 1.0, polish_max: 0.2, best: 0.6, minority_max: 1.0}
+  # Roman Catholics declaring Polish in the Belarusian-Catholic zone -> Belarusian
+  rc_polish_to_bel:        {literal: 0.0, polish_max: 0.0, best: 0.10, minority_max: 0.30}
+  # Roman Catholics declaring Polish in the Lithuanian zone -> Lithuanian
+  rc_polish_to_lit:        {literal: 0.0, polish_max: 0.0, best: 0.05, minority_max: 0.25}
+  # Tutejszy (Polesie "local") -> East Slavic by dialect zone (rest stays "Polesian")
+  tutejszy_to_eslav:       {literal: 0.0, polish_max: 0.0, best: 0.0, minority_max: 1.0}
+  # Jews by religion who declared Polish -> Jewish (rest Polish)
+  jew_polish_to_jew:       {literal: 0.0, polish_max: 0.0, best: 1.0, minority_max: 1.0}
+  # Upper Silesia (former Prussian part): RC Polish-speakers with German identity
+  silesia_rc_polish_to_de: {literal: 0.0, polish_max: 0.0, best: 0.05, minority_max: 0.20}
+  # Evangelicals declaring a non-German language in the eastern colonist areas -> German
+  ev_nonde_to_de_east:     {literal: 0.0, polish_max: 0.0, best: 0.7, minority_max: 1.0}
+
+# "Other" mother tongue (lang31_oth) is split by voivodeship until the OCR'd
+# detailed tables (tutejszy / Lithuanian / Czech / other) replace it.
+other_language_split:
+  POLESKIE:          {tut: 1.0}
+  ZIEMIA WILEŃSKA:   {lit: 0.9, other: 0.1}
+  BIAŁOSTOCKIE:      {lit: 0.6, other: 0.4}
+  NOWOGRÓDZKIE:      {lit: 0.4, other: 0.6}
+  WOŁYŃSKIE:         {cz: 0.9, other: 0.1}
+  default:           {other: 1.0}
+
+# Share of the local East Slavic population counted Ukrainian (rest Belarusian).
+eslav_ukr_share:
+  default_by_voiv:
+    WOŁYŃSKIE: 1.0
+    LWOWSKIE: 1.0
+    STANISŁAWOWSKIE: 1.0
+    TARNOPOLSKIE: 1.0
+    LUBELSKIE: 1.0
+    KRAKOWSKIE: 1.0
+    POLESKIE: 0.6
+    BIAŁOSTOCKIE: 0.0
+    NOWOGRÓDZKIE: 0.0
+    ZIEMIA WILEŃSKA: 0.0
+  # Per-powiat values for Polesie and Bielsk Podlaski are in config/eslav_split.csv
+  # (scripts/calibrate_eslav_split.py): low/high = the 1921 Polish and 1897
+  # Russian census classifications, best = their mean.  The model reports
+  # Ukrainian/Belarusian ranges that include both.
+
+zones:
+  # weight in [0, 1] applied to the zone parameters above
+  belarusian_catholic:
+    OSZMIAŃSKI: 1.0
+    MOŁODECZAŃSKI: 1.0
+    WILEJSKI: 1.0
+    DZIŚNIEŃSKI: 1.0
+    POSTAWSKI: 1.0
+    BRASŁAWSKI: 1.0
+    WILEŃSKO-TROCKI: 0.5
+    ŚWIĘCIAŃSKI: 0.5
+    BARANOWICKI: 1.0
+    LIDZKI: 1.0
+    NIEŚWIESKI: 1.0
+    NOWOGRÓDZKI: 1.0
+    STOŁPECKI: 1.0
+    SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE): 1.0
+    SŁONIMSKI: 1.0
+    WOŁOŻYŃSKI: 1.0
+    GRODZIEŃSKI: 1.0
+    WOŁKOWYSKI: 1.0
+    SOKÓLSKI: 0.5
+  lithuanian:
+    ŚWIĘCIAŃSKI: 1.0
+    WILEŃSKO-TROCKI: 1.0
+    OSZMIAŃSKI: 0.3
+    BRASŁAWSKI: 0.3
+    LIDZKI: 0.3
+    SUWALSKI: 0.5
+    AUGUSTOWSKI: 0.1
+  silesia_prussian:
+    CHORZÓW: 1.0
+    KATOWICE (MIASTO): 1.0
+    KATOWICKI: 1.0
+    LUBLINIECKI: 1.0
+    PSZCZYŃSKI: 1.0
+    RYBNICKI: 1.0
+    TARNOGÓRSKI: 1.0
+    ŚWIĘTOCHŁOWICKI: 1.0
+  german_colonist_east_voivs: [WOŁYŃSKIE, LWOWSKIE, STANISŁAWOWSKIE, TARNOPOLSKIE, LUBELSKIE, POLESKIE]

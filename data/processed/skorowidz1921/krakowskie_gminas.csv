@@ -1,0 +1,105 @@
+powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
+Biafa,I. Miasta,p-019,True,1,0,0,7746,7746,False,True,0,"{""bld"": -388}"
+Biafa,II. Gminy,p-019,True,28,1,0,43531,39936,False,False,0,"{""bld"": 1894, ""bld_oth"": 5, ""pop"": -3595, ""m"": -1674, ""k"": -1921, ""rel_rc"": -3578, ""rel_gc"": 9, ""rel_ev"": -12, ""rel_ochr"": -2, ""rel_jew"": -14, ""rel_onchr"": 2, ""nat_pl"": -3576, ""nat_de"": -15, ""nat_jew"": -4}"
+Biafa,I. Miasta,p-019,True,2,0,0,7525,7525,False,True,0,"{""bld"": 6368}"
+Biafa,II. Gminy,p-019,True,18,0,1,22329,22329,True,True,0,{}
+Bochnia,I. Miasta,p-020,True,2,0,0,12390,12390,False,False,0,"{""bld"": 2665, ""rel_ochr"": 1, ""rel_onchr"": -1, ""nat_rus"": 7, ""nat_oth"": -7}"
+Bochnia,II. Gminy,p-020,True,56,4,0,33588,33239,False,False,0,"{""bld"": 7171, ""bld_oth"": 3, ""pop"": -349, ""m"": -154, ""k"": -1163, ""rel_rc"": -2161, ""rel_ochr"": 3, ""rel_jew"": -39, ""nat_pl"": -3058, ""nat_jew"": -44, ""nat_oth"": -7}"
+Bochnia,I. Miasta,p-021,True,1,0,0,4071,4071,False,False,0,"{""rel_rc"": -10, ""rel_gc"": 7, ""rel_ochr"": 3}"
+Bochnia,II. Gminy,p-021,True,33,1,0,21429,21429,False,False,0,"{""bld"": 7150, ""bld_oth"": 5, ""rel_rc"": 7, ""rel_ev"": 7, ""rel_jew"": -14}"
+Bochnia,I. Miasta,p-021,True,1,0,0,2691,2691,True,True,0,{}
+Bochnia,II. Gminy,p-021,True,52,0,0,34208,34211,False,False,0,"{""bld"": 14653, ""pop"": 3, ""m"": 55, ""k"": -52, ""rel_rc"": 3, ""rel_ochr"": 1, ""rel_onchr"": -1, ""nat_oth"": 3}"
+Brzesko,I. Miasta,p-022,True,1,0,0,3144,3144,False,True,0,"{""bld"": 3153}"
+Brzesko,II. Gminy,p-022,True,40,0,1,40913,40913,False,True,0,"{""bld"": 70464, ""bld_oth"": 5}"
+Brzesko,I. Miasta,p-023,True,0,0,0,0,0,True,True,0,{}
+Brzesko,II. Gminy,p-023,True,27,2,0,22808,22808,False,False,0,"{""bld"": 8127, ""bld_oth"": 74, ""rel_gc"": -1, ""rel_ochr"": 1, ""nat_pl"": -2, ""nat_rus"": -2, ""nat_oth"": 4}"
+Brzesko,I. Miasta,p-023,True,1,0,0,1910,1910,False,False,0,"{""rel_gc"": -1, ""rel_jew"": 1}"
+Brzesko,II. Gminy,p-023,True,19,0,0,13064,13069,False,False,0,"{""bld"": 5021, ""bld_oth"": 7, ""pop"": 5, ""m"": 1, ""k"": 4, ""rel_rc"": 1, ""rel_ev"": 4, ""nat_pl"": 2, ""nat_jew"": 3}"
+Brzesko,I. Miasta,p-024,True,0,0,0,0,0,True,True,0,{}
+Brzesko,II. Gminy,p-024,True,27,0,0,14358,14358,False,False,0,"{""bld"": 6785, ""rel_rc"": -1, ""rel_ochr"": 1, ""nat_pl"": -2, ""nat_oth"": 2}"
+Chrzanów,I. Miasta,p-024,True,1,0,0,11392,11392,False,False,1,"{""rel_gc"": 1, ""rel_ev"": -5, ""rel_ochr"": 4, ""nat_de"": 8, ""nat_oth"": -8}"
+Chrzanów,II. Gminy,p-024,False,42,2,0,42282,44495,False,False,0,"{""bld"": 18473, ""bld_oth"": 4, ""pop"": 2213, ""m"": 21313, ""k"": 1140, ""rel_rc"": 2256, ""rel_ev"": 68, ""rel_jew"": 7, ""rel_onchr"": 3, ""rel_unk"": -6, ""nat_pl"": 2263, ""nat_de"": 66, ""nat_jew"": 4, ""nat_oth"": -384}"
+Chrzanów,I. Miasta,p-025,True,2,0,0,19655,19655,False,False,0,"{""bld"": 13348, ""rel_gc"": -1, ""rel_ochr"": 9, ""rel_jew"": -12, ""rel_unk"": 4}"
+Chrzanów,II. Gminy,p-025,True,6,0,0,11882,11882,False,False,0,"{""bld"": 5951, ""bld_oth"": -5, ""m"": -1000, ""k"": 1000, ""rel_ev"": -10, ""rel_ochr"": 1, ""rel_onchr"": 6, ""rel_unk"": 3, ""nat_pl"": -5, ""nat_jew"": 5}"
+Chrzanów,I. Miasta,p-025,True,0,0,0,0,0,True,True,0,{}
+Chrzanów,II. Gminy,p-025,True,39,7,0,31507,31056,False,False,0,"{""bld"": 22667, ""bld_oth"": 10, ""pop"": -451, ""m"": -1125, ""k"": -2075, ""rel_rc"": -3741, ""rel_ochr"": 5, ""rel_jew"": -41, ""rel_unk"": -5, ""nat_pl"": -2345}"
+Dąbrowa,I. Miasta,p-026,True,1,0,0,2660,2660,True,True,0,{}
+Dąbrowa,II. Gminy,p-026,True,66,0,0,38491,42169,False,False,0,"{""bld"": 5069, ""bld_oth"": 20, ""pop"": 3678, ""m"": 1686, ""k"": 1992, ""rel_rc"": 2915, ""rel_gc"": 2, ""rel_jew"": 761, ""nat_pl"": 3115, ""nat_rus"": 10, ""nat_jew"": 551, ""nat_oth"": 2}"
+Dąbrowa,II. Gminy,p-027,True,48,1,0,21338,21201,False,False,0,"{""bld"": 619, ""pop"": -137, ""m"": -59, ""k"": 186, ""rel_rc"": -120, ""rel_jew"": -2, ""rel_onchr"": 1, ""nat_pl"": -140, ""nat_jew"": 1, ""nat_oth"": -1}"
+Gorlice,I. Miasta,p-028,True,1,0,0,3673,3673,False,False,0,"{""rel_gc"": -16, ""rel_ochr"": 13, ""rel_onchr"": 3, ""nat_pl"": 90, ""nat_rus"": -90}"
+Gorlice,II. Gminy,p-028,True,25,0,0,25637,25637,False,True,0,"{""bld"": 4882, ""bld_oth"": -58}"
+Gorlice,I. Miasta,p-028,True,1,0,0,5611,5611,False,False,0,"{""rel_rc"": -3, ""rel_onchr"": 3, ""nat_de"": 7, ""nat_oth"": -7}"
+Gorlice,II. Gminy,p-028,True,64,0,0,43168,43168,False,False,0,"{""bld"": 36295, ""bld_oth"": 5, ""rel_rc"": -7, ""rel_gc"": 3, ""rel_jew"": 2, ""rel_onchr"": 2, ""nat_pl"": -3, ""nat_rus"": 10, ""nat_de"": -2, ""nat_jew"": 6, ""nat_oth"": -11}"
+Grybów,I. Miasta,p-029,True,2,0,0,1934,1939,False,False,0,"{""bld"": 3398, ""pop"": 5, ""m"": 1, ""k"": 4, ""rel_rc"": 3, ""rel_gc"": 6, ""rel_onchr"": -4, ""nat_rus"": 4, ""nat_oth"": 1}"
+Grybów,II. Gminy,p-030,True,26,1,0,17207,17235,False,False,0,"{""bld"": -1760, ""bld_oth"": -5, ""pop"": 28, ""k"": 7, ""rel_rc"": 8, ""rel_jew"": 3, ""nat_pl"": 5, ""nat_de"": 4, ""nat_jew"": -11, ""nat_oth"": 5}"
+Grybów,I. Miasta,p-030,True,1,0,0,2931,2931,False,True,0,"{""bld"": 3791}"
+Grybów,II. Gminy,p-030,True,50,3,0,29860,30087,False,False,0,"{""bld"": 2923, ""pop"": 227, ""m"": 226, ""k"": 213, ""rel_rc"": 459, ""rel_gc"": 44, ""rel_ochr"": 6, ""rel_jew"": 12, ""nat_pl"": 464, ""nat_rus"": -52, ""nat_jew"": 71}"
+Jasło,I. Miasta,p-031,True,1,0,0,10391,10391,False,False,0,"{""nat_de"": -2, ""nat_oth"": 2}"
+Jasło,II. Gminy,p-031,True,81,3,0,52733,52632,False,False,0,"{""bld"": 22461, ""pop"": -101, ""m"": -287, ""k"": -98, ""rel_rc"": -507, ""rel_gc"": 11, ""rel_ev"": 8, ""rel_ochr"": 8, ""rel_jew"": -42, ""rel_onchr"": -15, ""nat_pl"": -526, ""nat_jew"": -44}"
+Jasło,I. Miasta,p-032,True,0,0,0,0,0,True,True,0,{}
+Jasło,II. Gminy,p-032,False,44,0,0,22129,22129,False,False,0,"{""bld"": 7212, ""k"": -150, ""rel_ochr"": 2, ""rel_jew"": -505, ""rel_unk"": -7, ""nat_pl"": 30, ""nat_rus"": -30}"
+Kraków,I. Miasta,p-033,True,0,0,0,0,0,True,True,0,{}
+Kraków,II. Gminy,p-033,True,103,1,0,66138,67537,False,False,0,"{""bld"": 14966, ""pop"": 1399, ""m"": 614, ""k"": 382, ""rel_rc"": 711, ""rel_jew"": 12, ""rel_onchr"": 6, ""nat_pl"": 718}"
+Limanowa,I. Miasta,p-035,True,1,0,0,2143,2143,False,False,0,"{""bld"": 2398, ""bld_oth"": 3, ""rel_rc"": -5, ""rel_gc"": 5}"
+Limanowa,II. Gminy,p-035,True,70,1,0,50814,53891,False,False,0,"{""bld"": 16544, ""pop"": 3077, ""m"": 1453, ""k"": 1344, ""rel_rc"": 3025, ""rel_ev"": 9, ""rel_ochr"": -10, ""rel_jew"": 52, ""rel_onchr"": 1, ""nat_pl"": 3077}"
+Limanowa,I. Miasta,p-036,True,0,0,0,0,0,True,True,0,{}
+Limanowa,II. Gminy,p-036,True,25,0,1,25169,25169,False,True,0,"{""bld"": 195, ""bld_oth"": 22}"
+Mielec,I. Miasta,p-037,True,3,0,0,8067,8067,False,False,0,"{""bld"": 3458, ""bld_oth"": -5, ""nat_pl"": -5, ""nat_rus"": 5}"
+Mielec,II. Gminy,p-037,True,95,1,0,64773,64773,False,False,0,"{""bld"": 24771, ""bld_oth"": -55, ""m"": -97, ""rel_rc"": -1, ""rel_ev"": -20, ""rel_jew"": 21, ""nat_pl"": 1, ""nat_jew"": -1}"
+Myślenice,I. Miasta,p-038,True,1,0,0,1486,1486,False,True,1,"{""bld"": 2000}"
+Myślenice,II. Gminy,p-038,True,21,0,0,25723,25723,False,False,0,"{""bld"": 6540, ""rel_rc"": -2, ""rel_ochr"": 2, ""nat_rus"": -11, ""nat_oth"": 11}"
+Myślenice,I. Miasta,p-039,True,1,0,0,3226,3226,True,True,1,{}
+Myślenice,II. Gminy,p-039,True,10,0,0,18569,18569,False,True,0,"{""bld"": 4334}"
+Myślenice,I. Miasta,p-039,True,1,0,0,3134,3134,False,False,0,"{""bld"": 3865, ""rel_gc"": -5, ""rel_jew"": 5}"
+Myślenice,II. Gminy,p-039,True,32,0,0,86628,36628,False,False,0,"{""bld"": 5786, ""bld_oth"": -1, ""pop"": -50000, ""k"": -50000, ""rel_rc"": -50000, ""nat_pl"": -50000, ""nat_rus"": 5, ""nat_de"": -5}"
+Nowy Sącz,I. Miasta,p-040,True,2,0,0,4857,4857,False,True,0,"{""bld_oth"": 9}"
+Nowy Sącz,II. Gminy,p-040,True,22,0,0,13240,13240,False,False,1,"{""nat_pl"": -2, ""nat_jew"": 2}"
+Nowy Sącz,I. Miasta,p-040,True,1,0,0,26280,26280,False,False,0,"{""nat_pl"": 900, ""nat_rus"": -900}"
+Nowy Sącz,II. Gminy,p-040,True,96,3,0,47271,48923,False,False,0,"{""bld"": 8616, ""bld_oth"": 73, ""pop"": 1652, ""m"": 810, ""k"": 839, ""rel_rc"": 1599, ""rel_ev"": 2, ""rel_ochr"": 1, ""rel_jew"": 7, ""nat_pl"": 1613, ""nat_rus"": -924, ""nat_de"": 2, ""nat_jew"": 26, ""nat_oth"": -3}"
+Nowy Sącz,I. Miasta,p-042,True,2,0,0,8402,8402,False,False,0,"{""bld"": 79809, ""rel_rc"": -100, ""rel_gc"": -300, ""rel_jew"": 400, ""nat_pl"": -5, ""nat_de"": -2, ""nat_oth"": 7}"
+Nowy Sącz,II. Gminy,p-042,True,54,0,0,30742,30742,False,False,0,"{""bld"": 5476, ""m"": 1, ""k"": -1, ""nat_pl"": 7, ""nat_rus"": -55, ""nat_jew"": -7, ""nat_oth"": 55}"
+Nowy Targ,I. Miasta,p-043,True,0,0,0,0,0,True,True,0,{}
+Nowy Targ,II. Gminy,p-043,True,16,0,1,14711,14711,False,True,0,"{""bld"": 39771, ""bld_oth"": 10}"
+Nowy Targ,I. Miasta,p-043,True,0,0,0,0,0,True,True,0,{}
+Nowy Targ,II. Gminy,p-043,True,48,6,0,17950,22984,False,False,0,"{""bld"": 3019, ""bld_oth"": 6, ""pop"": 5034, ""m"": 2504, ""k"": 2562, ""rel_rc"": 4914, ""rel_gc"": 2, ""rel_ochr"": 5, ""rel_jew"": 113, ""nat_pl"": 5020, ""nat_de"": 6, ""nat_oth"": -1}"
+Nowy Targ,I. Miasta,p-044,True,2,0,0,16879,16879,False,False,0,"{""bld"": 14334, ""bld_oth"": -50, ""nat_rus"": -5, ""nat_de"": 9, ""nat_jew"": -50, ""nat_oth"": 41, ""nat_unk"": 5}"
+Nowy Targ,II. Gminy,p-044,True,57,5,0,28921,32554,False,False,0,"{""bld"": 324385, ""bld_oth"": 4, ""pop"": 3633, ""m"": 1763, ""k"": 1870, ""rel_rc"": 3627, ""rel_jew"": 6, ""nat_pl"": 3638, ""nat_jew"": -5}"
+Oświęcim,I. Miasta,p-045,True,2,0,0,12187,12187,False,False,0,"{""rel_onchr"": -9, ""rel_unk"": 9}"
+Oświęcim,II. Gminy,p-045,True,26,1,0,21348,22030,False,False,0,"{""bld"": 3523, ""bld_oth"": 1, ""pop"": 682, ""m"": 327, ""k"": 355, ""rel_rc"": 676, ""rel_gc"": -2, ""rel_ev"": 1, ""rel_jew"": 7, ""nat_pl"": 786, ""nat_rus"": -8, ""nat_jew"": -97, ""nat_oth"": 1}"
+Oświęcim,I. Miasta,p-045,True,1,0,0,1995,1995,False,False,0,"{""bld"": 2727, ""rel_ev"": 5, ""rel_unk"": -5, ""nat_rus"": 1, ""nat_oth"": -1}"
+Oświęcim,II. Gminy,p-045,True,21,0,0,16401,16401,False,False,0,"{""bld"": 4506, ""rel_gc"": 1, ""rel_ev"": 8, ""rel_ochr"": -9, ""nat_pl"": 1, ""nat_oth"": -1}"
+Pilzno,I. Miasta,p-046,True,2,0,0,1303,1303,False,False,0,"{""bld"": 1840, ""bld_oth"": 1, ""rel_gc"": 7, ""rel_ochr"": -7}"
+Pilzno,II. Gminy,p-046,True,21,0,0,16391,16391,False,False,0,"{""bld"": 1880, ""nat_rus"": 7, ""nat_oth"": -7}"
+Pilzno,I. Miasta,p-046,True,1,0,0,3546,3546,True,True,0,{}
+Pilzno,II. Gminy,p-046,True,41,5,0,26115,26115,False,False,0,"{""bld"": 5861, ""bld_oth"": 6, ""m"": 10, ""k"": -774, ""rel_rc"": -1162, ""rel_gc"": -5, ""rel_ev"": -1, ""rel_jew"": 501, ""nat_de"": -3, ""nat_oth"": 3}"
+Podgórze,II. Gminy,p-047,True,20,0,0,17597,17597,False,False,0,"{""bld"": 4942, ""rel_ochr"": -3, ""rel_onchr"": 1, ""rel_unk"": 2, ""nat_jew"": -19, ""nat_oth"": 19}"
+Podgórze,I. Miasta,p-047,True,1,0,0,2444,2444,False,False,0,"{""rel_ev"": 1, ""rel_ochr"": -1}"
+Podgórze,II. Gminy,p-047,True,31,0,0,19787,19787,False,False,0,"{""bld"": 28080, ""rel_ochr"": 8, ""rel_jew"": -10, ""rel_unk"": 2}"
+Ropczyce,I. Miasta,p-048,True,1,0,0,3972,3922,False,False,0,"{""pop"": -50, ""k"": -50, ""rel_gc"": -50, ""nat_pl"": -50}"
+Ropczyce,II. Gminy,p-048,True,31,2,0,22227,23384,False,False,0,"{""bld"": 3033, ""bld_oth"": -46, ""pop"": 1157, ""m"": 469, ""k"": 480, ""rel_rc"": 1271, ""rel_jew"": 36, ""nat_pl"": 1254, ""nat_oth"": 2}"
+Ropczyce,I. Miasta,p-049,True,2,0,0,4937,4937,False,False,0,"{""bld_oth"": 5, ""nat_de"": -2, ""nat_jew"": 2}"
+Ropczyce,II. Gminy,p-049,True,52,1,0,44834,44834,False,False,0,"{""bld"": 5293, ""bld_oth"": 5, ""rel_rc"": 10, ""rel_gc"": 7, ""rel_jew"": -16, ""rel_unk"": -1, ""nat_rus"": -5, ""nat_oth"": 5}"
+Spisz,I. Miasta,p-049,True,0,0,0,0,0,True,True,0,{}
+Spisz,II. Gminy,p-049,False,14,0,0,14880,14380,False,False,0,"{""bld"": 16254, ""pop"": -500, ""rel_rc"": 9, ""rel_unk"": 3, ""nat_pl"": -2000, ""nat_oth"": 217}"
+Spisz,I. Miasta,p-050,True,0,0,0,0,0,True,True,0,{}
+Spisz,II. Gminy,p-050,True,13,0,0,8263,8263,False,False,0,"{""bld"": 1462, ""rel_gc"": 5, ""rel_ev"": 5, ""rel_ochr"": -10}"
+Tarnów,I. Miasta,p-050,True,1,0,0,35347,35347,False,False,0,"{""rel_ochr"": -500, ""rel_jew"": 500, ""rel_onchr"": -9, ""rel_unk"": 9}"
+Tarnów,II. Gminy,p-050,True,81,5,0,46220,49526,False,False,0,"{""bld"": -6, ""bld_oth"": 9, ""pop"": 3306, ""m"": 1561, ""k"": 1745, ""rel_rc"": 3299, ""rel_gc"": 25, ""rel_ochr"": -50, ""rel_jew"": 32, ""nat_pl"": 3304, ""nat_rus"": 6, ""nat_de"": 1, ""nat_jew"": -14, ""nat_oth"": 4, ""nat_unk"": 5}"
+Tarnów,I. Miasta,p-051,True,1,0,0,2443,2443,True,True,0,{}
+Tarnów,II. Gminy,p-051,False,42,2,0,24855,29125,False,False,0,"{""bld"": -24, ""bld_oth"": 2, ""pop"": 4270, ""m"": 11491, ""k"": 1745, ""rel_rc"": -1634, ""rel_gc"": 2, ""rel_ochr"": -7, ""rel_jew"": 36, ""nat_pl"": 4514, ""nat_rus"": 4, ""nat_jew"": -357}"
+Wadowice,I. Miasta,p-052,True,1,0,0,4171,4171,False,False,0,"{""rel_rc"": -5, ""rel_gc"": 4, ""rel_ochr"": 1}"
+Wadowice,II. Gminy,p-052,True,12,0,0,18372,18372,False,False,0,"{""bld"": 4936, ""rel_rc"": -5, ""rel_gc"": 7, ""rel_onchr"": -2}"
+Wadowice,I. Miasta,p-052,True,2,0,0,1692,1692,True,True,0,{}
+Wadowice,II. Gminy,p-053,True,35,0,0,28148,28128,False,False,0,"{""bld"": 36832, ""bld_oth"": 22, ""pop"": -20, ""m"": -20, ""rel_rc"": -50, ""rel_ev"": 5, ""rel_ochr"": 5, ""rel_jew"": 20, ""nat_rus"": 11, ""nat_de"": -80, ""nat_jew"": 49}"
+Wadowice,I. Miasta,p-053,True,1,0,0,6862,6862,False,False,0,"{""nat_de"": -5, ""nat_oth"": 5}"
+Wadowice,II. Gminy,p-053,True,35,2,0,29421,28921,False,False,0,"{""bld"": 9019, ""bld_oth"": -6, ""pop"": -500, ""m"": -5000, ""k"": 5000, ""rel_rc"": -510, ""rel_ochr"": 1, ""rel_jew"": 8, ""rel_onchr"": 1, ""nat_pl"": -507}"
+Wieliczka,I. Miasta,p-054,True,1,0,0,2920,2920,False,False,1,"{""nat_rus"": 5, ""nat_jew"": -5}"
+Wieliczka,II. Gminy,p-054,True,46,0,0,21363,21363,False,True,0,"{""bld"": -789}"
+Wieliczka,I. Miasta,p-055,True,1,0,0,7235,7235,True,True,1,{}
+Wieliczka,II. Gminy,p-055,False,66,1,0,36566,37149,False,False,0,"{""bld"": 10940, ""bld_oth"": 7, ""pop"": 583, ""m"": 284, ""k"": 299, ""rel_rc"": -49426, ""rel_gc"": -5, ""rel_ochr"": -152, ""rel_jew"": 642, ""nat_pl"": -50426, ""nat_rus"": 1, ""nat_jew"": 9, ""nat_oth"": -1}"
+Żywiec,I. Miasta,p-056,True,0,0,0,0,0,True,True,0,{}
+Żywiec,II. Gminy,p-056,True,18,1,0,29661,29661,False,False,0,"{""bld"": 81448, ""bld_oth"": -2, ""rel_gc"": 7, ""rel_ochr"": -7, ""nat_de"": -4, ""nat_jew"": -2, ""nat_oth"": 6}"
+Żywiec,I. Miasta,p-056,True,1,0,0,5651,5151,False,False,0,"{""bld"": -50, ""bld_oth"": 4, ""pop"": -500, ""m"": -500, ""rel_jew"": -500, ""nat_rus"": -500}"
+Żywiec,II. Gminy,p-056,True,12,0,0,14813,14813,False,False,0,"{""bld"": 3409, ""bld_oth"": 5, ""rel_rc"": 5, ""rel_ochr"": -5}"
+Żywiec,I. Miasta,p-056,True,1,0,0,5320,5320,True,True,1,{}
+Żywiec,II. Gminy,p-057,True,59,5,0,54902,57639,False,False,0,"{""bld"": -61826, ""bld_oth"": 1, ""pop"": 2737, ""m"": 666, ""k"": 753, ""rel_rc"": 2510, ""rel_gc"": 1, ""rel_ev"": -2, ""rel_ochr"": 2, ""rel_jew"": 6, ""nat_pl"": 2516, ""nat_de"": -3}"

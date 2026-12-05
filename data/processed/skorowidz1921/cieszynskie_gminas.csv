@@ -1,0 +1,9 @@
+powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
+Bielsko,I. Miasta,p-079,True,0,0,0,0,0,True,True,0,{}
+Bielsko,II. Gminy,p-079,True,23,0,0,39127,39127,False,False,0,"{""bld"": 1728, ""bld_oth"": 48, ""rel_rc"": 1, ""rel_ev"": -491, ""rel_ochr"": 2, ""rel_jew"": 499, ""rel_onchr"": -11, ""nat_pl"": 5, ""nat_de"": -599, ""nat_jew"": 605, ""nat_oth"": -11}"
+Bielsko,I. Miasta,p-079,True,1,0,0,1566,1566,False,False,0,"{""rel_ev"": 43, ""rel_ochr"": 13, ""rel_jew"": -56, ""nat_pl"": 50, ""nat_jew"": -50}"
+Bielsko,II. Gminy,p-079,True,22,8,0,13748,16051,False,False,0,"{""bld"": 94, ""bld_oth"": 15, ""pop"": 2303, ""m"": 155, ""k"": -281, ""rel_rc"": -1945, ""rel_ev"": 9, ""rel_ochr"": 3, ""rel_jew"": 12, ""nat_pl"": -1822, ""nat_de"": 5, ""nat_oth"": 4}"
+Cieszyn,I. Miasta,p-080,True,1,0,0,15268,15268,False,True,0,"{""bld"": 8326}"
+Cieszyn,II. Gminy,p-080,True,24,1,0,25883,26086,False,False,0,"{""bld"": 2112, ""bld_oth"": 30, ""pop"": 203, ""m"": 4, ""nat_pl"": 37, ""nat_de"": -35, ""nat_oth"": 4}"
+Cieszyn,I. Miasta,p-080,True,2,0,0,7492,7492,False,False,0,"{""bld"": 4480, ""rel_ochr"": -2, ""rel_onchr"": 2}"
+Cieszyn,II. Gminy,p-080,True,29,0,0,21802,24027,False,False,0,"{""bld"": -677, ""bld_oth"": 1, ""pop"": 2225, ""m"": 1998, ""k"": 227, ""rel_rc"": 2038, ""rel_ev"": 145, ""rel_ochr"": 9, ""rel_onchr"": 33, ""nat_pl"": 2195, ""nat_de"": 22, ""nat_oth"": 8}"

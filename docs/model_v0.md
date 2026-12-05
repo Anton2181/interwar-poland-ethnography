@@ -1,0 +1,197 @@
+# Model v0: religion-anchored reallocation at powiat level (1931)
+
+Status: **provisional**. This is the first end-to-end version, built to test the
+pipeline and to show where the uncertainty sits. Its parameters are explicit
+assumptions in `config/scenarios.yaml`; none has been calibrated yet.
+
+## Inputs
+
+* **Boundaries**: 265 powiats in the administrative state of 1 Oct 1934, from
+  the Kiljański *Interwar Poland database*
+  (github.com/jjkiljanski/interwar_poland_database_website, MIT licence),
+  copied to `data/raw/external/kiljanski_interwar_db/`.
+  - Fryštát (Zaolzie, annexed 1938) has a polygon but no 1931 data.
+* **1931 margins per powiat**: religion and mother tongue totals from the same
+  database (`1931-religion`, `1931-ethnicity`).
+  - The database built them from the voivodeship volumes (state of 1933-01-01
+    and 1934-08-01) and harmonised them to 1934-10-01 in proportion to area.
+  - National sums reproduce the published totals. Polish is 21,993,444, Yiddish
+    2,489,034, Hebrew 243,539, Belarusian 989,852, German 740,992, Jewish by
+    religion 3,113,933, total 31,915,779. Ukrainian is 75 short of 3,221,975.
+  - The database merges two things: the Protestant churches into one
+    category, and tutejszy, Lithuanian and Czech into "Other". Until our own
+    OCR of Tabl. 11/12 replaces it, "Other" is split by voivodeship using
+    `other_language_split` (Polesie: tutejszy; Wilno region: mostly
+    Lithuanian; Volhynia: Czech).
+* **1921 nationality and religion per powiat** are in the base table too, for
+  the 1921/1931 comparison (not used by v0). The database moved the 1921
+  figures onto the 1934 powiats, apparently in proportion to area: a city
+  county created after 1921 gets only its area's share and its surrounding
+  powiat the rest (pop21: Białystok city 2,647 against about 76,800 in the
+  1921 census, Białystok county 184,107 against 140,078 in 1931; likewise
+  Radom, Częstochowa, Sosnowiec, Gniezno, Inowrocław, Gdynia, the Warsaw
+  districts). Use the 1921 columns for such a city only summed with its
+  surrounding powiat. Silesia and the Wilno land have no 1921 figures (not
+  in the 1921 census). The 1921 locality gazetteer gives the cities' true
+  1921 figures.
+
+Built by `scripts/build_base_table.py` → `data/processed/powiat_base_1931.csv`
+and `data/processed/powiats_1934.gpkg`.
+
+## Method (`scripts/model_v0.py`)
+
+1. **Cross-table estimate.** The 1931 census published religion × mother
+   tongue only per voivodeship (Tabl. 10, split into towns and countryside),
+   never per powiat. For each powiat, v0 therefore estimates the
+   7 × 12 religion × language table from the two margins. It uses iterative
+   proportional fitting from a plausibility seed (`SEED` in the script).
+   - **v1** replaces the seed with the voivodeship Tabl. 10 cross-tables,
+     separately for towns and countryside. These are now being OCR'd. That
+     change matters most for the Polish-speaking Greek Catholic and Orthodox
+     cells, which carry most of the disputed population.
+2. **Identity assignment.** Each religion × language cell is split between
+   identity groups by scenario shares. Main rules:
+   - Jews by religion are Jews, whatever language they declared. The
+     exception is `polish_max`, which treats Polish-speaking Jews as Poles.
+   - Greek Catholics declaring Polish, and Orthodox declaring Polish or
+     Russian, are partly reassigned to the local East Slavic group. That
+     group is Ukrainian or Belarusian by powiat (`eslav_ukr_share`).
+   - Roman Catholics declaring Ukrainian or Ruthenian ("latynnyky") and Roman
+     Catholics declaring Belarusian are split between Poles and that group.
+   - A share of Roman Catholics declaring Polish is reassigned in three
+     zones: the Belarusian-Catholic zone (to Belarusians), the Lithuanian
+     zone (to Lithuanians) and Prussian Upper Silesia (to Germans).
+   - Evangelicals declaring a non-German language in the eastern
+     German-colonist voivodeships are partly reassigned to Germans. The EWZ
+     1939–41 resettlement counts exceed the census German-speakers there.
+   - Tutejszy stay "Polesians" except in `minority_max`. There they go to
+     Ukrainians or Belarusians by dialect zone.
+3. **Scenarios.**
+   - `literal`: mother tongue as published, reproducing the census.
+   - `polish_max`, `best`, `minority_max`: the three interpretations.
+   - `best_split_low`, `best_split_high` (v1): `best` with the Ukrainian
+     share of each Polesie/Podlasie powiat's East Slavs set to the 1921
+     figure or to the 1897 figure (`config/eslav_split.csv`, written by
+     `scripts/calibrate_eslav_split.py`; `best` uses their mean). The two
+     censuses classified the same people differently (Brzeski: 5 % vs 98 %
+     Ukrainian), so this is a classification range, not a sampling error.
+     See `docs/sources_and_parameters.md`.
+   - Each group's range is the min/max over `polish_max`, `best`,
+     `minority_max` and the two split variants.
+
+## v1: Tabl. 10 seeds (in progress)
+
+`python scripts/model_v0.py --tabl10` replaces the plausibility seed, row by
+row, with the voivodeship religion × mother-tongue table (Tabl. 10, all
+areas), wherever that table has been OCR'd and passed its checks
+(`scripts/assemble_tabl10.py`). Outputs go to `model_v1_*`.
+
+Volumes assembled so far:
+
+| volume | Tabl. 10 | check against the district dataset |
+|---|---|---|
+| Nowogródzkie | complete: all areas, towns, towns > 20k, countryside | Ogółem matches after repair (the printed Ogółem was misread with two compensating digit errors; replaced by towns + countryside) |
+| Wileńskie (without Wilno city) | complete: all areas, towns, countryside | Ogółem matches exactly |
+| Białostockie | partial (low-resolution thumbnails); being re-run | Ogółem matches |
+
+How good was the v0 seed? Voivodeship totals of v0's powiat estimates
+against the true Tabl. 10 cells (Nowogródzkie):
+
+| religion × mother tongue | Tabl. 10 | v0 (seed only) | v1 (Tabl. 10 seed) |
+|---|---:|---:|---:|
+| Roman Catholic × Polish | 397,365 | 384,309 | 398,113 |
+| Roman Catholic × Belarusian | 23,895 | 36,902 | 22,021 |
+| Orthodox × Polish | 147,236 | 156,797 | 146,428 |
+| Orthodox × Belarusian | 386,801 | 375,781 | 388,298 |
+| Greek Catholic × Belarusian | 1,134 | 43 | 1,196 |
+
+The large disputed cell (Orthodox declaring Polish) was within 7% even with
+the guessed seed; Belarusian-speaking Catholics were over-estimated by half.
+v1 reproduces the published cells to within a few per cent (the residual is
+the IPF spreading them over powiats).
+
+National totals hardly move between v0 and v1, as expected: the seed only
+redistributes within the religion and language margins, which are fixed.
+The change is in *where* the disputed cells sit, which is what the maps
+show.
+
+Known gap: the district dataset's Wilno voivodeship ("ZIEMIA WILEŃSKA")
+includes Wilno city, which has its own census volume (not yet obtained), so
+the city borrows the countryside seed.
+
+v1 national totals (thousands; best, with range): Poles 20,869
+(19,713–22,433), Ukrainians 4,791 (4,066–5,611), Belarusians 1,303
+(931–2,140), Jews 3,132. The Belarusian range is wider than in v0 because
+the split variants are now part of it.
+
+## v2: urban and rural parts fitted separately (`--v2`)
+
+v2 seeds each voivodeship's cross-table from its own Tabl. 10, separately
+for towns and for the countryside, where those pages have been read and their
+rows pass the checks (`load_tabl10_seeds`; a voivodeship whose section is not
+read yet, e.g. Kielce towns, falls back to the v1 seed). Where the
+per-powiat Tabl. 11 / 12 (religion, mother tongue; all areas, towns,
+countryside) have been read and agree with the district dataset, the powiat
+is fitted as two parts: 45 powiats so far.
+
+Current national totals (thousands; 5 December, after the Polesie column fix
+and the Lwów Tabl. 10 page):
+
+| group | census literal | polish_max | best | minority_max | range |
+|---|---:|---:|---:|---:|---|
+| Poles | 21,999 | 22,323 | 20,847 | 19,803 | 19.8–22.3 M |
+| Ukrainians (incl. Ruthenians) | 4,439 | 4,215 | 4,810 | 5,489 | 4.2–5.5 M |
+| Belarusians | 990 | 890 | 1,314 | 2,172 | 0.9–2.2 M |
+| Polesians (tutejsi) | 708 | 708 | 708 | 0 | 0–0.7 M |
+| Jews | 2,735 | 2,735 | 3,131 | 3,131 | 2.7–3.1 M |
+| Germans | 741 | 741 | 835 | 1,011 | 0.74–1.02 M |
+| Lithuanians | 73 | 73 | 92 | 167 | 73–168 k |
+| Russians | 139 | 139 | 92 | 56 | 56–139 k |
+
+Compared with v0, the Ukrainian range shrinks from 4.1–5.9 to 4.2–5.5
+million (mostly at its upper end, −0.37 million) and the Polish one from
+19.7–22.5 to 19.8–22.3 million; the best estimates hardly move. Adding the
+Lwów Tabl. 10 page alone moved both ends of both ranges by about 100,000.
+
+## v0 results (national totals, thousands)
+
+| group | census literal | polish_max | best | minority_max | range |
+|---|---:|---:|---:|---:|---|
+| Poles | 21,999 | 22,486 | 20,865 | 19,683 | 19.7–22.5 M |
+| Ukrainians (incl. Ruthenians) | 4,440 | 4,065 | 4,804 | 5,856 | 4.1–5.9 M |
+| Belarusians | 990 | 878 | 1,297 | 1,929 | 0.9–1.9 M |
+| Polesians (tutejsi) | 708 | 708 | 708 | 0 | 0–0.7 M |
+| Jews | 2,735 | 2,735 | 3,136 | 3,136 | 2.7–3.1 M |
+| Germans | 741 | 741 | 841 | 1,018 | 0.74–1.02 M |
+| Lithuanians | 72 | 72 | 90 | 165 | 72–165 k |
+| Russians | 139 | 139 | 83 | 39 | 39–139 k |
+
+Maps:
+* `outputs/maps/v0_group_shares_best.png`: best estimate.
+* `outputs/maps/v0_group_shares_literal.png`: census as published.
+* `outputs/maps/v0_uncertainty.png`: width of the range.
+
+## Known limitations / next steps
+
+1. **The seed drives the cross-table.** v0 has no information on, for example,
+   how many Polish-speakers in a Galician powiat were Greek Catholic. Next:
+   seed from Tabl. 10, then fit urban and rural parts separately using the
+   Miasta/Wieś rows of Tabl. 11/12.
+2. **Parameters are uncalibrated.** Each one needs a documented source on
+   both sides. Candidates:
+   - Kubijovyč 1939 (Galicia, latynnyky);
+   - the 1921 nationality question versus the 1931 language question per
+     powiat (already in the base table);
+   - the 1897 Russian census language by uezd (Polesie dialect split,
+     Belarusian areas);
+   - EWZ resettlement counts (Germans);
+   - Lithuanian and Belarusian interwar estimates;
+   - 1944–46 population-exchange registrations (lower bounds for Ukrainians
+     and Poles).
+3. **Detail hidden in "Other".** Tutejszy, Lithuanian and Czech per powiat come
+   from the OCR'd Tabl. 12.
+4. **Lemkos/Rusyns** are counted with Ukrainians (via "ruski"). Whether to show
+   them separately is an interpretive choice to make explicitly.
+5. **Resolution.** Powiat level only. Gmina- and locality-level detail (the
+   "highly detailed" goal) needs the 1921 *Skorowidz miejscowości* and
+   gmina-level 1931 data (task #5).

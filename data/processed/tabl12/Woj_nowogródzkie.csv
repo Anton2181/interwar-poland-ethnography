@@ -1,0 +1,625 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,total,114464,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,pl,27933,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,ukr,69,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,rus,288,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,bel,76286,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,ru,808,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,lit,10,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,de,116,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,yi,7773,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,he,981,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,other,6,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,r,notgiven,193,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,total,56205,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,pl,14184,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,ukr,42,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,rus,147,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,bel,36988,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,ru,387,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,lit,4,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,de,105,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,yi,3786,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,he,467,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,other,3,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,m,notgiven,92,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,total,58259,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,pl,13749,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,ukr,27,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,rus,141,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,bel,39298,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,ru,421,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,lit,6,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,de,11,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,yi,3987,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,he,514,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,other,3,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,total,k,notgiven,101,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,total,13505,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,pl,4526,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,ukr,5,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,bel,1940,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,ru,301,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,lit,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,de,46,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,yi,5880,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,he,797,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,other,5,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,r,notgiven,2,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,total,6492,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,pl,2206,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,ukr,4,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,bel,874,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,ru,127,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,de,36,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,yi,2868,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,he,374,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,other,2,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,m,notgiven,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,total,7013,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,pl,2320,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,ukr,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,bel,1066,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,ru,174,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,lit,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,de,10,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,yi,3012,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,he,423,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,other,3,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,urban,k,notgiven,2,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,total,100959,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,pl,23407,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,ukr,64,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,rus,287,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,bel,74346,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,ru,507,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,lit,9,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,de,70,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,yi,1893,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,he,184,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,other,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,r,notgiven,191,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,total,49713,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,pl,11978,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,ukr,38,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,rus,146,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,bel,36114,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,ru,260,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,lit,4,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,de,69,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,yi,918,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,he,93,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,other,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,m,notgiven,92,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,total,51246,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,pl,11429,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,ukr,26,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,rus,141,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,bel,38232,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,ru,247,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,lit,5,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,de,1,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,yi,975,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,he,91,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,other,0,ocr,s027R.json
+Woj_nowogródzkie,12,NIEŚWIESKI,aśwież,pop_exact,rural,k,notgiven,99,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,total,149536,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,pl,35084,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,ukr,67,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,rus,48,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,bel,102932,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,ru,851,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,lit,18,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,de,33,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,yi,9712,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,he,614,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,other,52,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,r,notgiven,124,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,total,71793,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,pl,16896,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,ukr,33,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,rus,22,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,bel,49371,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,ru,379,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,lit,7,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,de,12,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,yi,4676,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,he,317,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,other,22,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,m,notgiven,58,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,total,77743,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,pl,18188,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,ukr,34,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,rus,26,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,bel,53561,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,ru,472,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,lit,11,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,de,21,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,yi,5036,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,he,297,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,other,30,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),total,k,notgiven,66,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,total,13252,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,pl,4750,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,ukr,10,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,bel,2015,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,ru,191,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,lit,5,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,de,12,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,yi,5703,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,he,556,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,other,4,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,r,notgiven,5,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,total,6237,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,pl,2189,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,ukr,7,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,bel,959,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,ru,78,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,de,4,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,yi,2710,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,he,287,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,other,1,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,m,notgiven,2,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,total,7015,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,pl,2561,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,ukr,3,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,bel,1056,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,ru,113,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,lit,5,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,de,8,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,yi,2993,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,he,269,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,other,3,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),urban,k,notgiven,3,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,total,136284,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,pl,30334,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,ukr,57,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,rus,48,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,bel,100917,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,ru,660,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,lit,13,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,de,21,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,yi,4009,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,he,58,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,other,48,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,r,notgiven,119,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,total,65556,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,pl,14707,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,ukr,26,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,rus,22,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,bel,48412,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,ru,301,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,lit,7,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,de,8,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,yi,1966,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,he,30,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,other,21,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,m,notgiven,56,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,total,70728,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,pl,15627,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,ukr,31,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,rus,26,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,bel,52505,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,ru,359,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,lit,6,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,de,13,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,yi,2043,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,he,28,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,other,27,ocr,s027R.json
+Woj_nowogródzkie,12,NOWOGRÓDZKI,owogródek,name(105),rural,k,notgiven,63,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,total,126510,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,pl,52313,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,ukr,77,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,rus,248,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,bel,62434,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,ru,1011,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,cz,8,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,lit,2,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,de,26,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,yi,9193,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,he,865,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,other,14,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,r,notgiven,319,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,total,60874,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,pl,25380,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,ukr,49,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,rus,107,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,bel,29888,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,ru,445,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,cz,5,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,de,10,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,yi,4415,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,he,423,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,other,7,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,m,notgiven,145,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,total,65636,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,pl,26933,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,ukr,28,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,rus,141,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,bel,32546,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,ru,566,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,cz,3,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,lit,2,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,de,16,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,yi,4778,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,he,442,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,other,7,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,total,k,notgiven,174,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,total,16251,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,pl,8452,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,ukr,13,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,rus,32,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,bel,656,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,ru,369,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,lit,2,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,de,9,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,yi,5927,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,he,756,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,other,3,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,r,notgiven,31,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,total,7724,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,pl,4000,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,ukr,8,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,rus,16,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,bel,306,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,ru,159,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,de,1,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,yi,2847,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,he,369,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,other,2,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,m,notgiven,15,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,total,8527,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,pl,4452,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,ukr,5,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,rus,16,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,bel,350,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,ru,210,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,lit,2,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,de,8,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,yi,3080,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,he,387,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,other,1,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,urban,k,notgiven,16,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,total,110259,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,pl,43861,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,ukr,64,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,rus,216,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,bel,61778,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,ru,642,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,cz,7,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,de,17,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,yi,3266,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,he,109,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,other,11,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,r,notgiven,288,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,total,53150,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,pl,21380,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,ukr,41,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,rus,91,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,bel,29582,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,ru,286,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,cz,4,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,de,9,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,yi,1568,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,he,54,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,other,5,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,m,notgiven,130,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,total,57109,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,pl,22481,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,ukr,23,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,rus,125,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,bel,32196,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,ru,356,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,cz,3,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,de,8,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,yi,1698,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,he,55,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,other,6,ocr,s027R.json
+Woj_nowogródzkie,12,SŁONIMSKI,łonim . . . . . . £,pop_exact,rural,k,notgiven,158,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,total,99389,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,pl,51820,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,ukr,43,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,rus,20,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,bel,40278,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,ru,597,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,lit,9,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,de,54,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,yi,5518,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,he,823,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,other,18,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,r,notgiven,209,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,total,48870,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,pl,25876,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,ukr,23,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,rus,9,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,bel,19482,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,ru,280,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,lit,3,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,de,41,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,yi,2675,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,he,378,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,other,12,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,m,notgiven,91,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,total,50519,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,pl,25944,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,ukr,20,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,rus,11,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,bel,20796,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,ru,317,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,lit,6,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,de,13,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,yi,2843,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,he,445,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,other,6,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,total,k,notgiven,118,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,total,6557,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,pl,3020,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,ukr,16,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,rus,3,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,bel,1351,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,ru,141,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,lit,2,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,de,16,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,yi,1346,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,he,661,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,other,1,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,r,notgiven,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,total,3288,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,pl,1653,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,ukr,9,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,rus,2,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,bel,599,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,ru,72,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,de,15,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,yi,642,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,he,296,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,other,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,m,notgiven,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,total,3269,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,pl,1367,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,ukr,7,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,bel,752,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,ru,69,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,lit,2,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,de,1,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,yi,704,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,he,365,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,other,1,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,urban,k,notgiven,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,total,92832,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,pl,48800,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,ukr,27,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,rus,17,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,bel,38927,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,ru,456,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,lit,7,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,de,38,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,yi,4172,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,he,162,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,other,17,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,r,notgiven,209,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,total,45582,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,pl,24223,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,ukr,14,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,rus,7,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,bel,18883,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,ru,208,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,lit,3,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,de,26,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,yi,2033,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,he,82,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,other,12,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,m,notgiven,91,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,total,47250,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,pl,24577,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,ukr,13,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,rus,10,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,bel,20044,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,ru,248,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,lit,4,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,de,12,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,yi,2139,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,he,80,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,other,5,ocr,s027R.json
+Woj_nowogródzkie,12,?tobce,tołbce,,rural,k,notgiven,118,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,total,107203,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,pl,89462,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,ukr,21,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,rus,16,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,bel,10369,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,ru,289,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,lit,14,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,de,5,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,yi,5980,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,he,725,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,other,11,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,r,notgiven,310,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,total,52427,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,pl,43683,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,ukr,14,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,rus,9,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,bel,5106,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,ru,136,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,lit,7,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,de,3,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,yi,2945,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,he,362,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,other,5,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,m,notgiven,157,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,total,54776,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,pl,45779,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,ukr,7,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,rus,7,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,bel,5263,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,ru,153,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,cz,1,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,lit,7,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,de,2,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,yi,3035,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,he,363,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,other,6,ocr,s027R.json
+Woj_nowogródzkie,12,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),zczuczyn (Wieś),pop_exact,total,k,notgiven,153,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,total,115522,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,pl,76722,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,ukr,21,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,rus,2,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,bel,32716,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,ru,524,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,lit,47,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,de,102,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,yi,5036,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,he,225,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,other,30,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,r,notgiven,97,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,total,56350,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,pl,37750,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,ukr,15,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,bel,15645,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,ru,250,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,lit,20,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,de,94,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,yi,2394,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,he,125,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,other,14,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,m,notgiven,42,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,total,59172,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,pl,38972,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,ukr,6,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,bel,17071,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,ru,274,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,lit,27,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,de,8,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,yi,2642,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,he,100,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,other,16,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,total,k,notgiven,55,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,total,6361,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,pl,2274,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,ukr,4,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,bel,2209,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,ru,131,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,de,79,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,yi,1569,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,he,92,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,other,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,r,notgiven,3,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,total,3404,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,pl,1423,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,ukr,3,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,bel,1035,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,ru,60,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,de,79,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,yi,756,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,he,46,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,other,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,m,notgiven,2,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,total,2957,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,pl,851,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,ukr,1,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,rus,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,bel,1174,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,ru,71,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,lit,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,de,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,yi,813,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,he,46,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,other,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,urban,k,notgiven,1,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,total,109161,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,pl,74448,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,ukr,17,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,rus,2,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,bel,30507,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,ru,393,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,lit,47,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,de,23,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,yi,3467,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,he,133,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,other,30,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,r,notgiven,94,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,total,52946,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,pl,36327,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,ukr,12,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,bel,14610,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,ru,190,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,lit,20,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,de,15,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,yi,1638,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,he,79,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,other,14,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,m,notgiven,40,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,total,56215,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,pl,38121,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,ukr,5,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,rus,1,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,bel,15897,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,ru,203,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,cz,0,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,lit,27,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,de,8,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,yi,1829,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,he,54,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,other,16,ocr,s027R.json
+Woj_nowogródzkie,12,WOŁOŻYŃSKI,Vołożyn . . . . . FT,pop_exact,rural,k,notgiven,54,ocr,s027R.json

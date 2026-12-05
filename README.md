@@ -1,0 +1,68 @@
+# Interwar Poland ethnographic map: reconstruction from biased censuses
+
+Goal: a detailed ethnographic map of the Second Polish Republic around 1931,
+with explicit uncertainty. The official censuses (1921 nationality, 1931 mother
+tongue) are known to under-count minorities in contested areas. This project:
+- anchors on religion, the most reliable census variable;
+- reallocates the disputed religion × language cells under documented
+  scenarios;
+- reports ranges, not single numbers.
+
+## Layout
+
+| path | contents |
+|---|---|
+| `config/scenarios.yaml` | every modelling assumption, per scenario |
+| `scripts/build_base_table.py` | powiat base table (1931 + 1921 margins) and boundaries |
+| `scripts/model_v0.py` | IPF cross-table estimate + identity reallocation |
+| `scripts/make_maps_v0.py` | static small-multiple maps |
+| `scripts/table_ocr.py`, `page_pipeline.py`, `validate_blocks.py`, `run_tables.py` | OCR of the 1931 census tables (Tabl. 10–12) with arithmetic verification (r = m + k, totals = sum of columns) |
+| `scripts/assemble_tabl10.py` | voivodeship religion × mother-tongue cross-tables (Tabl. 10) with section, sum, parent-bound and external-anchor checks |
+| `scripts/assemble_powiat_tables.py` | per-powiat Tabl. 11 (religion) and 12 (mother tongue), all areas / towns / countryside, matched to the district dataset |
+| `scripts/skorowidz_ocr.py`, `skorowidz_assemble.py` | 1921 locality gazetteer (*Skorowidz miejscowości*): row OCR verified by pop = men + women = Σ religion = Σ nationality; gmina totals check; `--skew-retry` re-reads badly verified pages at other skew estimates; `--below-retry` re-reads pages whose last rows fell under the detected table bottom |
+| `scripts/finish_volume.sh` | after a volume is OCR'd: repair pages read by older code (`--below-retry`), `--skew-retry`, relabel, digit heights (Poznań, Pomorze), assemble, geocode |
+| `scripts/skorowidz_digits.py` | type size of each row's figures (Poznań, Pomorze: communes in large type, their parts in small type), cached per page for the assembler |
+| `scripts/geocode_localities.py` | 1921 localities → GeoNames points (Polish/Cyrillic phonetic keys, powiat and gmina constraints) |
+| `scripts/queue_census.sh`, `queue_census2.sh`, `queue_skorowidz.sh` | resumable OCR queues (`--redo-before=<time>` redoes only pages written by older code) |
+| `scripts/tess_capi.py`, `check_tess_capi.py` | in-process tesseract (system libtesseract via ctypes), ~25x faster than one process per cell; the check compares it with the command line on real cells |
+| `scripts/queue_chain.sh`, `queue_skorowidz_volume.sh` | gazetteer OCR lanes: volumes one after another; pages that failed are retried on the next run |
+| `scripts/make_progress_map.py` | progress map: share of gazetteer table pages OCR'd per volume, and dot density of declared nationality for the volumes mapped so far |
+| `scripts/make_dotmap_1921.py`, `calibrate_galicia_1921.py` | dot maps per volume (nationality, religion); village-level religion × nationality crossover bounds in Galicia |
+| `scripts/fetch_mbc_volumes.sh`, `render_volume.sh` | Mazowiecka BC downloads (verified TLS with the missing intermediate, `config/certs/`) and page rendering |
+| `scripts/fetch_demoscope1897.py`, `parse_demoscope1897.py` | 1897 Russian census, mother tongue per uezd (Demoscope Weekly) |
+| `scripts/calibrate_eslav_split.py` | Ukrainian/Belarusian classification bounds per powiat from 1921 and 1897 → `config/eslav_split.csv` |
+| `scripts/fetch_commons_table_pages.py`, `split_spreads.py` | page acquisition (Wikimedia Commons thumbnails; two-page spread PDFs) |
+| `data/raw/` | sources as downloaded (untouched) |
+| `data/interim/census1931/<volume>/*.json` | OCR output per page, with per-block verification status |
+| `data/processed/` | base table, model outputs |
+| `outputs/maps/` | figures |
+| `docs/model_v0.md` | method, results and limitations of the current model |
+| `docs/sources_and_parameters.md` | evidence for each scenario parameter, status (calibrated / bounded / assumed) |
+
+## Run
+
+```
+. .venv/bin/activate
+python scripts/build_base_table.py
+python scripts/calibrate_eslav_split.py
+python scripts/model_v0.py            # v0; --tabl10 for v1, --v2 for v2
+python scripts/make_maps_v0.py v1     # maps for a model version
+```
+
+## Data sources
+
+* Kiljański, *Interwar Poland database*: powiat boundaries (1934) and
+  harmonised 1921/1931 census margins, MIT.
+* GUS, *Skorowidz miejscowości Rzeczypospolitej Polskiej* (1923–26), 1921 census
+  by locality: Polesie, Galicia (Lwów, Stanisławów, Tarnopol) from Podlaska BC
+  (editions 3106, 3113–3115); the other volumes from Mazowiecka BC (editions
+  14615–14644, scans by the Centralna Biblioteka Statystyczna). Each download
+  has a `SOURCE.txt`. Silesia (t. XVI) was not found online.
+* GeoNames country dumps (BY, UA, PL, LT), CC BY 4.0, for geocoding localities.
+* Demoscope Weekly, *First General Census of the Russian Empire 1897*,
+  mother tongue by uezd (table XIII), for the 1897 language baseline.
+* GUS, *Drugi Powszechny Spis Ludności z dn. 9 XII 1931 r.* (Statystyka Polski,
+  seria C), voivodeship volumes, from three places:
+  - Kujawsko-Pomorska BC: Pomorskie, Poznańskie;
+  - Podlaska BC: Wileńskie, Nowogródzkie, Białostockie, m. Wilno;
+  - Wikimedia Commons: all volumes, via page thumbnails.

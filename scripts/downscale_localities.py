@@ -24,6 +24,8 @@ religions = sum of nationalities) and a geocoded point:
    under 5 %, the located points are taken for geocoding spill and left out.
    A powiat without a 1921 figure in the base table (Silesia; the Wilno land
    outside the 1921 census) gets one from 1931 at the national growth rate.
+4. The Wilno land (Wilno-Troki, Oszmiana, Święciany) has no 1921 localities:
+   its 1931 gminas stand in for them (gmina_points).
 
 Assumes the unlocated or unverified localities of a powiat have the same
 composition as the located ones.
@@ -127,6 +129,67 @@ def fit(seed, pop, R, N, member, rel_ok, nat_ok, iters=80):
         f[~nat_ok] = 1
         m *= (f @ member)[:, None, :]
     return m
+
+
+WILNO_LAND = {'WILEŃSKO-TROCKI': 'wilenskotrocki', 'OSZMIAŃSKI': 'oszmianski', 'ŚWIĘCIAŃSKI': 'swiecianski'}
+
+
+def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
+    """The Wilno land's localities: its 1931 gminas (skorowidz_gmin1931.py),
+    one point at each seat (config/gmina_seats_wilno.csv, GeoNames), with
+    the gmina's area for the map to spread its people over.  The powiat's
+    1931 cells (model_v0.fit_cells) are split into towns and countryside:
+    fitted apart where Tabl. 11 and 12 allow (Święciany); else each cell by
+    its religion's town share in Tabl. 11 (Wilno-Troki, Oszmiana: assumes
+    the language mix within a religion is the same in towns and villages).
+    Within each part, people are shared out by the gminas' 1931 populations,
+    so the composition is uniform across a powiat's rural gminas: the 1931
+    census has no finer figures here.  The few 1921 localities of these
+    powiats (parts counted in 1921, and geocoding spill) are replaced."""
+    g = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'gmin1931', 'gminy_cz1.csv'))
+    seats = pd.read_csv(os.path.join(ROOT, 'config', 'gmina_seats_wilno.csv'))
+    seeds, su, sr = M.load_tabl10_seeds(), M.load_tabl10_seeds('urban'), M.load_tabl10_seeds('rural')
+    ptab, t11 = M.load_powiat_tables(), M.town_shares_t11()
+    loc = loc[~loc.powiat34.isin(list(WILNO_LAND))].reset_index(drop=True)
+    recs = []
+    for P, u in WILNO_LAND.items():
+        row = base.loc[P].copy()
+        row['powiat'] = P
+        m, mu, mr = M.fit_cells(row, cfg, seeds, su, sr, ptab)
+        how = 'towns and countryside fitted apart'
+        if mu is None and P in t11:
+            mu = m * t11[P][:, None]
+            mr = m - mu
+            how = "cells split by their religion's town share"
+        gm = g[g.unit == u].merge(seats, on=['unit', 'section', 'name'], how='left', validate='1:1')
+        if gm.lat.isna().any():
+            raise ValueError(f'gminas without a seat: {gm[gm.lat.isna()].name.tolist()}')
+        xy = gpd.GeoSeries(gpd.points_from_xy(gm.lon, gm.lat), crs=4326).to_crs(3035)
+        town = (gm.section == 'towns').to_numpy()
+        w = gm.pop31.to_numpy(float)
+        voiv = pw.loc[pw.powiat34 == P, 'voiv34'].iloc[0]
+        pts = [{'vol': '(gmina 1931)', 'powiat': None, 'gmina': r.name, 'kind': 'miasto' if t else 'gmina',
+                'name': r.name if t else f'gm. {r.name}', 'x': p.x, 'y': p.y, 'quality': 'gmina seat',
+                'pop': np.nan, 'pop31_gmina': r.pop31, 'area_km2': r.area, 'powiat34': P, 'voiv34': voiv}
+               for r, p, t in zip(gm.itertuples(), xy, town)]
+        for sc in scen:
+            A = tensor(row, sc)
+            if mu is None:
+                G = np.outer(w / w.sum(), np.einsum('rl,rlg->g', m, A))
+            else:
+                G = np.zeros((len(gm), len(M.GROUPS)))
+                for part, mask in ((mu, town), (mr, ~town)):
+                    G[mask] = np.outer(w[mask] / w[mask].sum(), np.einsum('rl,rlg->g', part, A))
+            # the model's own totals (the cells are the model's: a check, not a fit)
+            tot, want = G.sum(0), target(P, sc)
+            G *= np.divide(want, tot, out=np.ones_like(tot), where=tot > 0)
+            for rec, gv in zip(pts, G):
+                rec.update({f'{sc}_{k}': v for k, v in zip(M.GROUPS, gv)})
+        recs += pts
+        diag = diag[diag.powiat != P].reset_index(drop=True)
+        diag.loc[len(diag)] = {'powiat': P, 'voiv': voiv, 'n_localities': len(gm), 'method': 'gmina points (1931)'}
+        print(f'{P}: {len(gm)} gminas, {int(w.sum()):,} people in 1931 ({how})')
+    return pd.concat([loc, pd.DataFrame(recs)], ignore_index=True), diag
 
 
 def main():
@@ -271,6 +334,11 @@ def main():
                 f = np.divide(out.sum(0), have, out=np.full_like(have, np.nan), where=have > 0)
                 for k, gname in enumerate(M.GROUPS):
                     diag.loc[diag.powiat == p, f'f_{gname}'] = f[k]
+    # the Wilno land (Wilno-Troki, Oszmiana, Święciany), outside the 1921 census:
+    # one point per 1931 gmina at its seat, carrying its share of the model's
+    # 1931 powiat estimate by its printed 1931 population; towns and rural
+    # gminas apart (see gmina_points)
+    loc, diag = gmina_points(loc, diag, base, cfg, tensor, scen, target, pw)
     # cities without 1921 locality data: Warsaw (not in the voivodeship
     # volumes; the model holds the whole city in its Śródmieście unit), Wilno
     # (outside the 1921 census) and the Silesian cities (German until 1922).
@@ -302,7 +370,8 @@ def main():
         allsc = loc[[f'{sc}_{g}' for sc in scen]]
         loc[f'low_{g}'] = allsc.min(axis=1)
         loc[f'high_{g}'] = allsc.max(axis=1)
-    keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'pop', 'powiat34', 'voiv34'] + \
+    keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'pop', 'pop31_gmina', 'area_km2',
+            'powiat34', 'voiv34'] + \
            [c for c in loc.columns if c.startswith('nat_') or c.startswith('rel_')] + \
            [c for sc in scen + ['low', 'high'] for c in [f'{sc}_{g}' for g in M.GROUPS]]
     out = loc[keep].rename(columns={'powiat': 'powiat_1921', 'pop': 'pop21', 'powiat34': 'powiat', 'voiv34': 'voiv'})

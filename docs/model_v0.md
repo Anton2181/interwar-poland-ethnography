@@ -205,6 +205,26 @@ powiat each group lived.
    (not in the voivodeship volumes; the model holds the whole city,
    1,171,898, in its Śródmieście unit), Wilno (outside the 1921 census) and
    the Silesian cities (German until 1922). Their `pop21` is empty.
+6. **The Wilno land** (Wilno-Troki, Oszmiana, Święciany) was outside the
+   1921 census. Its localities are its 44 gminas of 1931
+   (`docs/gmin1931.md`), one point at each seat
+   (`config/gmina_seats_wilno.csv`, GeoNames; one seat, Polany, is
+   uncertain). Each point carries its printed 1931 population's share of the
+   model's 1931 powiat estimate, towns and rural gminas apart:
+   - Święciany: the model's town and countryside cells, fitted apart from
+     Tabl. 11/12;
+   - Wilno-Troki and Oszmiana: Tabl. 12 is not verified for their towns, so
+     each religion × language cell is split by its religion's town share in
+     Tabl. 11. This assumes that within a religion the language mix of towns
+     and villages is the same. It likely puts too many Lithuanian and
+     Belarusian speakers in the towns.
+
+   Within a powiat, every rural gmina has the same composition. The 1931
+   census has no finer figures, so a Lithuanian-speaking area such as
+   Gierwiaty does not show as one. The map spreads each gmina's dots over a
+   disc of its printed area around the seat, kept within the powiat. This
+   adds about 455,000 people. The few 1921 localities of these powiats
+   (parts counted in 1921, and geocoding spill) are replaced.
 
 Outputs: `data/processed/localities_1931_downscaled.csv` (per locality:
 1921 population, `<scenario>_<group>`, and `low_` / `high_` over the

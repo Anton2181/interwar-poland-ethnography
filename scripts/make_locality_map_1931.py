@@ -9,14 +9,17 @@ side by side).  Within a panel:
               (maximum minus minimum): what the scenarios disagree on.
 The title gives the group's total in the mapped area: best estimate and the
 range over the scenarios.  Grey: no 1921 locality data (Upper Silesia, Polish
-only from 1922, and the Wilno land, both outside the 1921 census; cities carried
-by the model alone, Wilno, Katowice and Chorzów, are single points).
+only from 1922; cities carried by the model alone, Wilno, Katowice and
+Chorzów, are single points).  The Wilno land, outside the 1921 census, is
+drawn from its 1931 gminas: each gmina's dots spread over a disc of its own
+area around its seat, kept within its powiat; the composition is the
+powiat's (towns and countryside apart), not the gmina's own.
 
 Usage: python make_locality_map_1931.py
 Output: outputs/maps/localities_1931_estimate.png
 """
 import datetime, os, sys
-import numpy as np, pandas as pd, geopandas as gpd
+import numpy as np, pandas as pd, geopandas as gpd, shapely
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -32,6 +35,23 @@ PANELS = [(['pl'], 'Poles'), (['ukr'], 'Ukrainians (incl. Ruthenians)'), (['bel'
           (['polesian'], 'Polesians ("tutejsi")'), (['jew'], 'Jews'), (['de'], 'Germans'),
           (['lit'], 'Lithuanians'), (['ru', 'cz', 'other'], 'Russians, Czechs and others')]
 SCEN = ['literal', 'polish_max', 'best', 'minority_max', 'best_split_low', 'best_split_high']
+
+
+def disc_in(x, y, n, r, poly, rng):
+    """n points uniform on the disc of radius r around (x, y), within poly."""
+    xs, ys = np.empty(0), np.empty(0)
+    for _ in range(30):
+        a = rng.uniform(0, 2 * np.pi, 2 * n + 10)
+        d = r * np.sqrt(rng.uniform(0, 1, 2 * n + 10))
+        px, py = x + d * np.cos(a), y + d * np.sin(a)
+        k = shapely.contains_xy(poly, px, py)
+        xs, ys = np.concatenate([xs, px[k]]), np.concatenate([ys, py[k]])
+        if len(xs) >= n:
+            break
+    if len(xs) < n:                     # a seat at the powiat's edge: the rest at the seat's own radius
+        a, b = dots(x, y, n - len(xs), 1e4, rng)
+        xs, ys = np.concatenate([xs, a]), np.concatenate([ys, b])
+    return xs[:n], ys[:n]
 
 
 def main():
@@ -57,6 +77,10 @@ def main():
     # cities carried by the model alone have no 1921 figure: their 1931 total sets the spread
     R = L.pop21.fillna(L[[f'best_{g}' for gs, _ in PANELS for g in gs]].sum(axis=1)).to_numpy()
     X, Y = L.x.to_numpy(), L.y.to_numpy()
+    # gmina points (Wilno land): spread over the gmina's area, within the powiat
+    AREA = L.area_km2.to_numpy() if 'area_km2' in L else np.full(len(L), np.nan)
+    shape = pw.dissolve(by='powiat').geometry
+    POLY = [shape.get(p) if a > 0 else None for p, a in zip(L.powiat, AREA)]
 
     for ax, (gs, lab) in zip(axes, PANELS):
         pw.plot(ax=ax, color='#ececec', edgecolor='none')
@@ -67,12 +91,15 @@ def main():
         hi = sum(L[f'high_{g}'] for g in gs).to_numpy()
         for vals, col, s in ((hi - lo, SOFT, 0.45), (lo, FIRM, 0.35)):
             xs, ys = [], []
-            for x, y, r, v in zip(X, Y, R, vals):
+            for x, y, r, v, ar, poly in zip(X, Y, R, vals, AREA, POLY):
                 if not v > 0:
                     continue
                 n = int(v // DOT + (rng.uniform() < (v % DOT) / DOT))
                 if n:
-                    a, b = dots(x, y, n, r, rng)
+                    if poly is not None:
+                        a, b = disc_in(x, y, n, np.sqrt(ar * 1e6 / np.pi), poly, rng)
+                    else:
+                        a, b = dots(x, y, n, r, rng)
                     xs.append(a); ys.append(b)
             if xs:
                 ax.scatter(np.concatenate(xs), np.concatenate(ys), s=s, color=col, linewidths=0, alpha=0.85)
@@ -90,7 +117,7 @@ def main():
             Line2D([], [], marker='o', linestyle='', markersize=4, color=SOFT,
                    label='in the group under some scenarios only'),
             Line2D([], [], marker='s', linestyle='', markersize=7, color='#ececec',
-                   label='no 1921 locality census (Upper Silesia, Wilno land)')]
+                   label='no 1921 locality census (Upper Silesia)')]
     axes[0].legend(handles=hand, loc='upper left', fontsize=7.4, frameon=False, borderaxespad=0.1,
                    handletextpad=0.3, labelcolor=INK)
 
@@ -104,9 +131,11 @@ def main():
              'groups the censuses are known to under-count (religion as the anchor), and scaled to the model\'s 1931 '
              f'powiat totals. One dot = {DOT} people, spread around the locality (positions within it are '
              'illustrative). Dark: counted in the group under every scenario; light: the people the scenarios '
-             'disagree on. Lines: voivodeships, 1934.', fontsize=10, color=INK2, va='top', wrap=True)
+             'disagree on. Wilno land (no 1921 census): 1931 gminas, each spread over its own area, with its '
+             'powiat\'s composition. Lines: voivodeships, 1934.', fontsize=10, color=INK2, va='top', wrap=True)
     fig.text(0.01, 0.12 / H, 'Sources: GUS, Skorowidz miejscowości RP (1921 census by locality, OCR verified row by '
-             'row); GUS, 1931 census (powiat religion and mother tongue); Kiljański, Interwar Poland database '
+             'row); GUS, Skorowidz gmin RP 1931 (Wilno land); GUS, 1931 census (powiat religion and mother tongue); '
+             'Kiljański, Interwar Poland database '
              f'(boundaries); GeoNames (CC BY). Model: scenarios in config/scenarios.yaml. Provisional; {stamp}.',
              fontsize=8, color=INK2)
     fig.subplots_adjust(left=0.005, right=0.995, top=1 - 1.7 / H, bottom=0.35 / H, wspace=0.02,

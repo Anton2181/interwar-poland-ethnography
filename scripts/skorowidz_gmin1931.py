@@ -371,8 +371,13 @@ def table3(pg, units):
                 nw = [w[4] for w in L if w[0] < name_to and numeric(w[4]) is None]
                 if nums[2] is not None and nums[2] < 50:
                     nums[2] = None                  # Miadzioł (p-048): 1921 given jointly with Kobylnik
+                # area, km²: the decimal ending at the first column's edge ('1 022,4': two words)
+                aw = [w for w in L if name_to - 10 < w[0] and w[2] < E7[0] + 6]
+                at = ''.join(re.sub(r'[^\d,.]', '', numeric(w[4]) or '') for w in aw)
+                ma = re.search(r'(\d{1,4})[,.](\d)$', at)
+                area = float(f'{ma.group(1)}.{ma.group(2)}') if ma else None
                 rows.append({'page': p, 'half': half, 'y': round(L[0][1], 1), 'unit': powiat,
-                             'section': section, 'name': name, **dict(zip(NUM, nums)), 'marks': marks,
+                             'section': section, 'name': name, 'area': area, **dict(zip(NUM, nums)), 'marks': marks,
                              'hy': bool(nw) and nw[-1].endswith(('-', '\u00ad'))})
     return pd.DataFrame(rows).drop(columns='hy')
 

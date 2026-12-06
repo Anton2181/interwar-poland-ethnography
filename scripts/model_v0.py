@@ -120,6 +120,26 @@ def load_powiat_tables():
             out.setdefault(pw, {})[area] = (t11[(pw, area)], t12[(pw, area)])
     return {pw: a for pw, a in out.items() if {'total', 'urban', 'rural'} <= set(a)}
 
+def town_shares_t11():
+    """{powiat: share of each religion (REL) living in towns}, from Tabl. 11
+    where its all-areas and towns rows are verified or derived."""
+    import glob
+    ok = lambda st: str(st).split('|')[0] in ('ocr', 'derived_u+r', 'derived_t-u', 'derived_t-r') \
+        and 'conflict' not in str(st)
+    out = {}
+    for f in glob.glob(os.path.join(ROOT, 'data', 'processed', 'tabl11', '*.csv')):
+        d = pd.read_csv(f)
+        d = d[(d.sex == 'r') & ~d.powiat.str.startswith('?') & (d.powiat != 'VOIVODESHIP')]
+        for pw, g in d.groupby('powiat'):
+            v = {}
+            for area, ga in g.groupby('area'):
+                if ga.status.map(ok).all() and not ga.n.isna().any():
+                    n = ga.set_index('category').n
+                    v[area] = np.array([sum(n.get(c, 0) for c in T11_REL[r]) for r in REL], float)
+            if 'total' in v and 'urban' in v:
+                out[pw] = np.divide(v['urban'], v['total'], out=np.zeros(len(REL)), where=v['total'] > 0)
+    return out
+
 def ipf(seed, rows, cols, iters=500, tol=1e-7):
     m = seed.copy()
     for _ in range(iters):
@@ -223,6 +243,36 @@ def context(row, cfg, split, which='best'):
             'w_sil': float(z['silesia_prussian'].get(name, 0)),
             'german_colonist': voiv in z['german_colonist_east_voivs']}
 
+def fit_cells(row, cfg, seeds, seeds_u, seeds_r, ptab):
+    """A powiat's religion x language table (7 x 12), and its towns and
+    countryside parts where Tabl. 11/12 allow fitting them apart (else
+    None, None)."""
+    sd = seeds.get(row['voiv'])
+    rm, lm = margins(row, cfg, sd[2] if sd else None)
+    pt = ptab.get(row['powiat'])
+    if pt is not None:
+        # Tabl. 12 gives the 'other' languages (tutejszy, Lithuanian, Czech) per
+        # powiat: re-split the dataset's 'other' with the powiat's own shares
+        lt = pt['total'][1]
+        o_idx = [LANG.index(k) for k in ('tut', 'lit', 'cz', 'other')]
+        if lt[o_idx].sum() > 0:
+            lm[o_idx] = lm[o_idx].sum() * lt[o_idx] / lt[o_idx].sum()
+    if pt is not None and row['voiv'] in seeds_u and row['voiv'] in seeds_r:
+        # towns and countryside fitted separately: each category's town share
+        # from Tabl. 11/12, applied to the (1934-harmonised) dataset margins
+        (ru_, lu_), (rt_, lt_) = pt['urban'], pt['total']
+        fr = np.divide(ru_, rt_, out=np.zeros_like(ru_), where=rt_ > 0)
+        fl = np.divide(lu_, lt_, out=np.zeros_like(lu_), where=lt_ > 0)
+        rmu, lmu = rm * fr, lm * fl
+        lmu *= rmu.sum() / max(lmu.sum(), 1e-9)
+        rmr, lmr = rm - rmu, lm - lm * fl
+        lmr *= rmr.sum() / max(lmr.sum(), 1e-9)
+        mu = ipf(seeds_u[row['voiv']][0].copy(), rmu, lmu)
+        mr = ipf(seeds_r[row['voiv']][0].copy(), rmr, lmr)
+        return mu + mr, mu, mr
+    return ipf((sd[0] if sd else SEED).copy(), rm, lm), None, None
+
+
 def main():
     import sys
     v2 = '--v2' in sys.argv
@@ -241,30 +291,8 @@ def main():
     base = base[base.pop31.notna()]
     cells_out, ident_out = [], []
     for _, row in base.iterrows():
-        sd = seeds.get(row['voiv'])
-        rm, lm = margins(row, cfg, sd[2] if sd else None)
-        pt = ptab.get(row['powiat'])
-        if pt is not None:
-            # Tabl. 12 gives the 'other' languages (tutejszy, Lithuanian, Czech) per
-            # powiat: re-split the dataset's 'other' with the powiat's own shares
-            lt = pt['total'][1]
-            o_idx = [LANG.index(k) for k in ('tut', 'lit', 'cz', 'other')]
-            if lt[o_idx].sum() > 0:
-                lm[o_idx] = lm[o_idx].sum() * lt[o_idx] / lt[o_idx].sum()
-        if pt is not None and row['voiv'] in seeds_u and row['voiv'] in seeds_r:
-            # towns and countryside fitted separately: each category's town share
-            # from Tabl. 11/12, applied to the (1934-harmonised) dataset margins
-            (ru_, lu_), (rt_, lt_) = pt['urban'], pt['total']
-            fr = np.divide(ru_, rt_, out=np.zeros_like(ru_), where=rt_ > 0)
-            fl = np.divide(lu_, lt_, out=np.zeros_like(lu_), where=lt_ > 0)
-            rmu, lmu = rm * fr, lm * fl
-            lmu *= rmu.sum() / max(lmu.sum(), 1e-9)
-            rmr, lmr = rm - rmu, lm - lm * fl
-            lmr *= rmr.sum() / max(lmr.sum(), 1e-9)
-            m = ipf(seeds_u[row['voiv']][0].copy(), rmu, lmu) + ipf(seeds_r[row['voiv']][0].copy(), rmr, lmr)
-            n_split += 1
-        else:
-            m = ipf((sd[0] if sd else SEED).copy(), rm, lm)
+        m, mu, _ = fit_cells(row, cfg, seeds, seeds_u, seeds_r, ptab)
+        n_split += mu is not None
         ctx = context(row, cfg, split)
         for i, r in enumerate(REL):
             for j, l in enumerate(LANG):

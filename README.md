@@ -12,6 +12,8 @@ tongue) are known to under-count minorities in contested areas. This project:
 
 | path | contents |
 |---|---|
+| `docs/HANDOFF.md` | **start here**: state of the work, the step in progress, next steps, pitfalls |
+| `requirements.txt` | Python packages (frozen from the working environment) |
 | `config/scenarios.yaml` | every modelling assumption, per scenario |
 | `scripts/build_base_table.py` | powiat base table (1931 + 1921 margins) and boundaries |
 | `scripts/model_v0.py` | IPF cross-table estimate + identity reallocation |
@@ -54,7 +56,7 @@ tongue) are known to under-count minorities in contested areas. This project:
 ## Run
 
 ```
-. .venv/bin/activate
+python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
 python scripts/build_base_table.py
 python scripts/calibrate_eslav_split.py
 python scripts/model_v0.py            # v0; --tabl10 for v1, --v2 for v2

@@ -291,10 +291,15 @@ powiat each group lived.
      joined Chorzów city in 1934, so the city's point carries them.
    - **Size:** the six powiats add about 900,000 people.
    - **The cities:** Katowice and Chorzów stay single points.
-   - **Composition:** every rural gmina of a powiat again has the powiat's
-     composition. Here this matters more than elsewhere: the German
-     minority lived mostly in the towns and in a few industrial gminas. The
-     1921 plebiscite votes by gmina could show where; they are not used yet.
+   - **Composition:** each gmina starts with its powiat's composition
+     (towns and countryside apart). The German minority lived mostly in the
+     towns and in a few industrial gminas and old colonies, so the Polish
+     and German people are then shared out again, within the towns and
+     within the countryside of each powiat. The share follows each gmina's
+     German share in the 1910 census by commune and in the 1921 plebiscite
+     (`docs/plebiscite1921.md`); the powiat's German total stays the
+     model's. 316 of the 320 gminas are matched. German shares now run from
+     0.5 % to 75 % of a gmina, with a median of 5 %.
 
 Outputs: `data/processed/localities_1931_downscaled.csv` (per locality:
 1921 population, `<scenario>_<group>`, and `low_` / `high_` over the

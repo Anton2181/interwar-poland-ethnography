@@ -198,6 +198,59 @@ GMINA_LAND = {'WILEŃSKO-TROCKI': (1, 'wilenskotrocki', 'wilno'), 'OSZMIAŃSKI':
 MERGED_1934 = {('katowicki', 'Chorzów'), ('swietochlowicki', 'Hajduki Nowe')}
 
 
+def plebiscite_index():
+    """Upper Silesian gminas: (unit, section, name) -> how German the gmina was
+    before the partition, as a log-odds (plebiscite_gminas.py): the mean of
+    the log-odds of German in the 1910 census (mother tongue, of all people)
+    and of the votes for Germany in the plebiscite of 1921, each with half a
+    person added either way.  The census counts language and the vote
+    allegiance (swollen by out-voters, born there and living in Germany);
+    the mean keeps either's peculiarities from deciding alone.  A gmina whose
+    matched 1910 people are under a quarter of its 1931 people (Świerklaniec,
+    from the Neudeck manor alone) gets none: what it was in 1910 is too small
+    a part of what it is."""
+    f = os.path.join(ROOT, 'data', 'processed', 'plebiscite1921', 'gminas.csv')
+    g = pd.read_csv(f)
+    base10 = np.maximum(g.tot10, g.pl10 + g.de10)
+    g = g[~(g.pop31 > 4 * base10)]
+    base10 = base10[g.index]
+    s10 = (g.de10 + 0.5) / (base10 + 1)
+    sv = (g.v_de + 0.5) / (g.v_pl + g.v_de + 1)
+    lo = pd.concat([np.log(s10 / (1 - s10)), np.log(sv / (1 - sv))], axis=1).mean(axis=1, skipna=True)
+    return {(u, s, n): v for u, s, n, v in zip(g.unit, g.section, g.name, lo) if pd.notna(v)}
+
+
+def tilt(G, x, mask, w, i_pl=M.GROUPS.index('pl'), i_de=M.GROUPS.index('de')):
+    """Shares the Polish and German people of a powiat's towns (or of its
+    countryside) out among its gminas by their pre-partition log-odds x:
+    German = (Polish + German) * logistic(x + b), with one b for all, found so
+    that the part's German total is kept.  A gmina's row total and the other
+    groups stay as they were; a gmina without an index takes the part's mean
+    (weighted by people)."""
+    rows = np.flatnonzero(mask)
+    T = G[rows, i_pl] + G[rows, i_de]
+    D = G[rows, i_de].sum()
+    if len(rows) < 2 or D <= 0 or D >= T.sum():
+        return G
+    xr = x[rows].copy()
+    have = ~np.isnan(xr)
+    if not have.any():
+        return G
+    xr[~have] = np.average(xr[have], weights=w[rows][have])
+    lo, hi = -40.0, 40.0
+    for _ in range(100):
+        b = (lo + hi) / 2
+        if (T / (1 + np.exp(-(xr + b)))).sum() > D:
+            hi = b
+        else:
+            lo = b
+    de = T / (1 + np.exp(-(xr + b)))
+    G = G.copy()
+    G[rows, i_de] = de
+    G[rows, i_pl] = T - de
+    return G
+
+
 def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
     """The localities of the powiats outside the 1921 census: the Wilno land
     (Wilno-Troki, Oszmiana, Święciany) and Upper Silesia.  Their 1931 gminas
@@ -212,10 +265,16 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
     the language mix within a religion is the same in towns and villages).
     Within each part, people are shared out by the gminas' 1931 populations,
     so the composition is uniform across a powiat's rural gminas: the 1931
-    census has no finer figures here.  The few 1921 localities of these
-    powiats (parts counted in 1921, and geocoding spill) are replaced."""
+    census has no finer figures here.  In Upper Silesia, the part's Polish
+    and German people are then shared out by how German each gmina was before
+    the partition, in the 1910 census and the 1921 plebiscite
+    (plebiscite_index, tilt): the powiat's totals are the model's, only
+    their spread among the gminas comes from the earlier sources.  The few
+    1921 localities of these powiats (parts counted in 1921, and geocoding
+    spill) are replaced."""
     seeds, su, sr = M.load_tabl10_seeds(), M.load_tabl10_seeds('urban'), M.load_tabl10_seeds('rural')
     ptab, t11 = M.load_powiat_tables(), M.town_shares_t11()
+    pleb = plebiscite_index()
     loc = loc[~loc.powiat34.isin(list(GMINA_LAND))].reset_index(drop=True)
     recs = []
     for P, (part, u, region) in GMINA_LAND.items():
@@ -237,10 +296,14 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
         town = (gm.section == 'towns').to_numpy()
         w = gm.pop31.to_numpy(float)
         voiv = pw.loc[pw.powiat34 == P, 'voiv34'].iloc[0]
+        # Upper Silesia: how German each gmina was in 1910 and 1921
+        x = np.array([pleb.get((u, r.section, r.name), np.nan) for r in gm.itertuples()]) \
+            if region == 'silesia' else None
         pts = [{'vol': '(gmina 1931)', 'powiat': None, 'gmina': r.name, 'kind': 'miasto' if t else 'gmina',
                 'name': r.name if t else f'gm. {r.name}', 'x': p.x, 'y': p.y, 'quality': 'gmina seat',
-                'pop': np.nan, 'pop31_gmina': r.pop31, 'area_km2': r.area, 'powiat34': P, 'voiv34': voiv}
-               for r, p, t in zip(gm.itertuples(), xy, town)]
+                'pop': np.nan, 'pop31_gmina': r.pop31, 'area_km2': r.area, 'powiat34': P, 'voiv34': voiv,
+                'pleb_logodds_de': x[i] if x is not None else np.nan}
+               for i, (r, p, t) in enumerate(zip(gm.itertuples(), xy, town))]
         for sc in scen:
             A = tensor(row, sc)
             if mu is None:
@@ -252,11 +315,16 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
             # the model's own totals (the cells are the model's: a check, not a fit)
             tot, want = G.sum(0), target(P, sc)
             G *= np.divide(want, tot, out=np.ones_like(tot), where=tot > 0)
+            if x is not None:
+                for mask in (town, ~town):
+                    G = tilt(G, x, mask, w)
             for rec, gv in zip(pts, G):
                 rec.update({f'{sc}_{k}': v for k, v in zip(M.GROUPS, gv)})
         recs += pts
         diag = diag[diag.powiat != P].reset_index(drop=True)
         diag.loc[len(diag)] = {'powiat': P, 'voiv': voiv, 'n_localities': len(gm), 'method': 'gmina points (1931)'}
+        if x is not None:
+            how += f'; Polish and German shared by the 1910/1921 index, {np.isfinite(x).sum()} of {len(x)} gminas'
         print(f'{P}: {len(gm)} gminas, {int(w.sum()):,} people in 1931 ({how})')
     return pd.concat([loc, pd.DataFrame(recs)], ignore_index=True), diag
 
@@ -451,7 +519,7 @@ def main():
         loc[f'low_{g}'] = allsc.min(axis=1)
         loc[f'high_{g}'] = allsc.max(axis=1)
     keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'pop', 'pop31_gmina', 'area_km2',
-            'powiat34', 'voiv34', 'gmina_1932', 'growth_gmina'] + \
+            'powiat34', 'voiv34', 'gmina_1932', 'growth_gmina', 'pleb_logodds_de'] + \
            [c for c in loc.columns if c.startswith('nat_') or c.startswith('rel_')] + \
            [c for sc in scen + ['low', 'high'] for c in [f'{sc}_{g}' for g in M.GROUPS]]
     out = loc[keep].rename(columns={'powiat': 'powiat_1921', 'pop': 'pop21', 'powiat34': 'powiat', 'voiv34': 'voiv'})

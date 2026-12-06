@@ -13,7 +13,9 @@ Katowice, Chorzów) are single points.  The Wilno land and Upper Silesia
 (Polish only from 1922), both outside the 1921 census, are drawn from their
 1931 gminas: each gmina's dots spread over a disc of its own area around its
 seat, kept within its powiat; the composition is the powiat's (towns and
-countryside apart), not the gmina's own.  Grey: powiats with no data, if any.
+countryside apart), except that in Upper Silesia the Polish and German people
+are shared out by the gmina's 1910 census and 1921 plebiscite figures
+(docs/plebiscite1921.md).  Grey: powiats with no data, if any.
 
 Usage: python make_locality_map_1931.py
 Output: outputs/maps/localities_1931_estimate.png

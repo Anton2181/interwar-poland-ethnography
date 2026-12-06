@@ -27,6 +27,9 @@ tongue) are known to under-count minorities in contested areas. This project:
 | `scripts/skorowidz_gmin1931.py` | 1931 gmina populations (*Skorowidz gmin* 1931, from the PDF text layer; all three parts), checked against the printed powiat and voivodeship totals → `data/processed/gmin1931/` (`docs/gmin1931.md`) |
 | `scripts/gmina_growth.py` | each 1921 locality's 1932 gmina in the gmina index (by its gmina's or its own name, within its powiat), and that gmina's growth 1921–1931, for the downscaling; a gmina whose 1921 people differ from the gazetteer's (redrawn by 1932) is not used |
 | `scripts/geocode_gmina_seats.py` | seats of the 1931 gminas of a region located with GeoNames (plus a hand-checked table for the rest) → `config/gmina_seats_<region>.csv` |
+| `scripts/plebiscite1921.py`, `config/plebiscite1921_fixes.csv` | Upper Silesia by commune: 1910 census languages and 1921 plebiscite votes (Dziewulski 1921, tableau III), from the PDF text layer, with arithmetic and line checks and scan-checked corrections → `data/processed/plebiscite1921/communes.csv` (`docs/plebiscite1921.md`) |
+| `scripts/plebiscite_gminas.py`, `config/plebiscite1921_gminas.csv` | the plebiscite communes matched to the 320 gminas of 1931 (name, close spelling, by hand) → `data/processed/plebiscite1921/gminas.csv`; the downscaling shares each Silesian powiat's Polish and German people over its gminas by these figures |
+| `scripts/make_silesia_map.py` | Polish Upper Silesia by gmina: German share in 1910, in the 1921 vote and in the 1931 estimate → `outputs/maps/silesia_german_1910_1921_1931.png` |
 | `scripts/make_locality_map_1931.py` | map of the corrected 1931 estimate by locality: one panel per group, dark = in the group under every scenario, light = what the scenarios disagree on → `outputs/maps/localities_1931_estimate.png` |
 | `scripts/geocode_localities.py` | 1921 localities → GeoNames points (Polish/Cyrillic phonetic keys, powiat and gmina constraints) |
 | `scripts/queue_census.sh`, `queue_census2.sh`, `queue_skorowidz.sh` | resumable OCR queues (`--redo-before=<time>` redoes only pages written by older code) |
@@ -64,6 +67,9 @@ python scripts/make_maps_v0.py v1     # maps for a model version
   (editions 3106, 3113–3115); the other volumes from Mazowiecka BC (editions
   14615–14644, scans by the Centralna Biblioteka Statystyczna). Each download
   has a `SOURCE.txt`. Silesia (t. XVI) was not found online.
+* J. Dziewulski (ed.), *Les résultats du plébiscite en Haute-Silésie* (1921),
+  tableau III: Upper Silesia by commune, the 1910 Prussian census by mother
+  tongue and the 1921 plebiscite votes; Opole Digital Library (edition 12913).
 * GeoNames country dumps (BY, UA, PL, LT), CC BY 4.0, for geocoding localities.
 * Demoscope Weekly, *First General Census of the Russian Empire 1897*,
   mother tongue by uezd (table XIII), for the 1897 language baseline.

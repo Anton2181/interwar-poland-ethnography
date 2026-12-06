@@ -1,0 +1,323 @@
+unit,section,name,entries,how,pl10,de10,tot10,v_pl,v_de,v_tot,names_1921,flags,pop31,area
+katowicki,towns,Mysłowice,6:1,name,6419.0,9800.0,17838.0,4528.0,5827.0,10397.0,Mysłowice,,22943.0,14.71
+katowicki,rural,Bańgów,6:2,name,798.0,127.0,933.0,384.0,90.0,474.0,Bańgów,,996.0,3.99
+katowicki,rural,Bielszowice,21:1,name,9812.0,2075.0,12608.0,4546.0,1874.0,6461.0,B ielsz o w ic e,,14659.0,11.5
+katowicki,rural,Brzezinka,6:3,name,3889.0,785.0,4770.0,2362.0,523.0,2890.0,Brzezinka,,6579.0,8.99
+katowicki,rural,Brzęczkowice,6:7,name,2179.0,298.0,2602.0,1198.0,349.0,1550.0,Brzęczkowice,,3803.0,4.97
+katowicki,rural,Bykowina,6:11,name,1636.0,651.0,2376.0,841.0,353.0,1198.0,Bykowina,,2667.0,1.62
+katowicki,rural,Bytków,6:4,name,3167.0,607.0,4007.0,1376.0,672.0,2058.0,Bytków,,4550.0,3.25
+katowicki,rural,Chorzów,6:8,name,8295.0,2142.0,10875.0,2980.0,3242.0,6269.0,C h orzów,,15094.0,16.27
+katowicki,rural,Dąbrówka Mała,6:10,name,5694.0,2383.0,8503.0,3033.0,1754.0,4805.0,Dąbrówka Mała,,10152.0,5.18
+katowicki,rural,Halemba,6:12 6:35,name + 1 manor(s),1714.0,102.0,1824.0,829.0,176.0,1008.0,H a lem b a + H a lem b a,,2570.0,5.92
+katowicki,rural,Janów,6:13 6:34,by hand: Janów and the manor Giszowice (Gieschewald with the Nickisch shaft: Giszowiec and Nikiszowiec),7376.0,1581.0,9718.0,5100.0,1633.0,6761.0,J a n ó w + Giszowice,,17649.0,21.88
+katowicki,rural,Kłodnica,6:14,name,468.0,7.0,505.0,228.0,22.0,251.0,K ło d n ica,,752.0,4.51
+katowicki,rural,Kochłowice,6:15,name,6411.0,539.0,7173.0,3364.0,968.0,4351.0,K och łow ice,,11786.0,20.69
+katowicki,rural,Kończyce,21:7,name,2804.0,1144.0,4441.0,1584.0,949.0,2549.0,Kończyce,,5324.0,1.45
+katowicki,rural,Makoszowy,21:8,name,2341.0,367.0,2735.0,1054.0,468.0,1527.0,Makoszowy,,3185.0,7.63
+katowicki,rural,Michałkowice,6:18 6:38,name + 1 manor(s),2949.0,2429.0,5784.0,1915.0,1189.0,3112.0,Michałkowice + Michałkowice,,7858.0,
+katowicki,rural,Nowa Wieś,6:19 6:26,by hand: Nowa Wieś (Neudorf) and the manor Wirek (Antonienhütte): one gmina by 1931,11553.0,5431.0,17402.0,5569.0,4289.0,9892.0,Nowa wieś + Wirek,,21288.0,5.88
+katowicki,rural,Pawłów,21:10,name,4607.0,744.0,5585.0,1443.0,1391.0,2896.0,Pawłów,,5656.0,1.42
+katowicki,rural,Przełajka,6:20,name,1066.0,16.0,1082.0,465.0,99.0,567.0,Przełajka,,1201.0,3.49
+katowicki,rural,Rozdzień-Szopienice,6:21 6:22,by hand: Rozdzień and Szopienice merged,15713.0,5476.0,22148.0,6964.0,4129.0,11111.0,Rozdzień + Szopienice,,23694.0,9.16
+katowicki,rural,Siemianowice Śląskie,6:23 6:42 6:16,by hand: Siemianowice (commune and manor) and Huta Laura merged,17120.0,16596.0,35749.0,7377.0,11656.0,19120.0,Siemianowice + Siemianowice + Huta Laura,,37888.0,9.66
+katowicki,rural,Wełnowiec,6:29,by hand: the manor Bytków z Wełnowcem (Hohenlohehütte),1221.0,845.0,2274.0,298.0,643.0,942.0,Bytków z Wełnowcem,,10196.0,3.05
+lubliniecki,towns,Lubliniec,11:2,name,1060.0,2436.0,4157.0,351.0,2580.0,6939.0,Lubliniec,Lubliniec: void large,8512.0,23.47
+lubliniecki,towns,Woźniki,11:3,name,1091.0,262.0,1359.0,516.0,314.0,834.0,Woźniki,,2264.0,46.23
+lubliniecki,rural,Babienica,11:4,name,683.0,25.0,708.0,263.0,119.0,382.0,Babienica,,875.0,10.44
+lubliniecki,rural,Boronów,11:5 11:71,name + 1 manor(s),1706.0,183.0,1972.0,626.0,458.0,1087.0,B o ro n ó w + B oron ów,,2073.0,43.54
+lubliniecki,rural,Brusiek,11:p32y431.5 11:72,name + 1 manor(s),330.0,27.0,366.0,82.0,112.0,196.0,Brusiek + Brusiek,,343.0,16.19
+lubliniecki,rural,Chwostek,11:9,close spelling (0.88),314.0,8.0,324.0,134.0,55.0,189.0,Chwastek,,430.0,9.58
+lubliniecki,rural,Cieszowa,11:11 11:75,name + 1 manor(s),727.0,43.0,672.0,114.0,127.0,242.0,C ieszow a + C ieszow a,C ieszow a: 1910 parts exceed total,445.0,10.91
+lubliniecki,rural,Dębowa Góra,11:12,name,8.0,85.0,93.0,49.0,41.0,91.0,Dębowa Góra ‘,,139.0,13.25
+lubliniecki,rural,Dralin,11:13,name,267.0,13.0,280.0,128.0,57.0,185.0,D r a lin,,344.0,4.2
+lubliniecki,rural,Droniowice,11:22 11:84,by hand: Droniowice Wielkie,570.0,32.0,606.0,178.0,135.0,313.0,Droniowice Wielkie + Droniowice Wielkie,,444.0,9.78
+lubliniecki,rural,Droniowiczki,11:31 11:93,by hand: Droniowice Małe,595.0,33.0,644.0,168.0,345.0,441.0,Droniowice Małe + Droniowice Małe,Droniowice Małe: votes exceed total,1173.0,21.96
+lubliniecki,rural,Drutarnia,11:14,close spelling (0.89),374.0,20.0,470.0,120.0,121.0,243.0,Drôtarnia,,446.0,11.35
+lubliniecki,rural,Glinica,11:19,name,617.0,62.0,679.0,197.0,191.0,390.0,Glinica,,900.0,11.78
+lubliniecki,rural,Hadra,11:25,name,240.0,57.0,297.0,55.0,116.0,171.0,H a d r a,,425.0,4.4
+lubliniecki,rural,Harbułtowice,11:26,name,162.0,7.0,241.0,53.0,92.0,145.0,Harbułtowice,Harbułtowice: 1910 rest large,274.0,5.1
+lubliniecki,rural,Jawornica,11:27,name,308.0,19.0,331.0,76.0,108.0,194.0,Jawornica,Jawornica: void large,426.0,4.21
+lubliniecki,rural,Kalety,11:60 11:122,name + 1 manor(s),1161.0,305.0,1528.0,512.0,241.0,753.0,Kalety + Kalety,,1889.0,18.68
+lubliniecki,rural,Kalina,11:29,name,342.0,21.0,363.0,107.0,86.0,462.0,K a lin a,K a lin a: void large,723.0,7.4
+lubliniecki,rural,Kamienica,11:30,name,907.0,49.0,964.0,426.0,89.0,301.0,Kamienica,Kamienica: votes exceed total,1120.0,18.74
+lubliniecki,rural,Kochanowice,11:33 11:95,name + 1 manor(s),856.0,47.0,903.0,220.0,266.0,486.0,Kochanowice + Kochanowice,,1385.0,18.57
+lubliniecki,rural,Kochcice,11:34 11:96,name + 1 manor(s),1460.0,79.0,1562.0,528.0,325.0,853.0,Kochcice + Kochcice,,1643.0,41.02
+lubliniecki,rural,Kokotek,11:35,name,205.0,15.0,220.0,93.0,31.0,124.0,K o k o te k,,267.0,21.47
+lubliniecki,rural,Koszęcin,11:36 11:98,close spelling (0.88) + 1 manor(s),1574.0,416.0,2017.0,417.0,888.0,1307.0,Kosięcin + Kosięcin,,2608.0,43.03
+lubliniecki,rural,Kośmidry,11:37,name,936.0,20.0,960.0,393.0,140.0,545.0,Kośmidry,,884.0,22.74
+lubliniecki,rural,Ligota Woźnicka,11:17,name,828.0,22.0,850.0,347.0,87.0,436.0,Ligota Woznicka,,1040.0,16.67
+lubliniecki,rural,Lisowice,11:39,name,498.0,42.0,559.0,240.0,73.0,313.0,Lisowice,,671.0,11.09
+lubliniecki,rural,Lisów,11:38 11:100,name + 1 manor(s),519.0,104.0,631.0,138.0,243.0,381.0,Lisów + Lisów,,927.0,27.74
+lubliniecki,rural,Łubecko,11:41,name,635.0,46.0,691.0,219.0,210.0,431.0,L u b e c k o,,824.0,6.79
+lubliniecki,rural,Lubsza,11:43 11:104,name + 1 manor(s),747.0,63.0,822.0,298.0,167.0,465.0,Lubsza + Lubsza,,873.0,10.77
+lubliniecki,rural,Łagiewniki Wielkie,11:23 11:85,name + 1 manor(s),614.0,14.0,664.0,214.0,127.0,342.0,Łagiewniki Wielkie + Łagiewniki Wielkie,,670.0,10.38
+lubliniecki,rural,Olszyna,11:p34y222.6 11:109,name + 1 manor(s),661.0,218.0,896.0,248.0,206.0,455.0,Olszyna + Olszyna,,718.0,13.01
+lubliniecki,rural,Pawonków,11:48 11:110,name + 1 manor(s),784.0,26.0,822.0,215.0,215.0,432.0,Pawonków + Pawonków,,978.0,11.68
+lubliniecki,rural,Piasek,11:44,name,228.0,59.0,288.0,81.0,80.0,162.0,Piasek,,556.0,10.3
+lubliniecki,rural,Psary,11:51,name,671.0,24.0,717.0,272.0,115.0,388.0,Psary,,710.0,13.06
+lubliniecki,rural,Pusta Kuźnica,11:67 11:130,name + 1 manor(s),242.0,1.0,243.0,105.0,26.0,131.0,Pusta Kuźnica + Pusta Kuźnica,,217.0,15.9
+lubliniecki,rural,Rusinowice,11:52,name,415.0,9.0,445.0,105.0,152.0,258.0,Rusinowice,,523.0,4.52
+lubliniecki,rural,Sadów,11:57,name,690.0,57.0,766.0,149.0,304.0,455.0,Sadów,,864.0,11.98
+lubliniecki,rural,Solarnia,11:58,name,404.0,18.0,442.0,162.0,54.0,217.0,Solarnia,,508.0,20.45
+lubliniecki,rural,Steblów,11:61,name,264.0,3.0,274.0,43.0,113.0,156.0,Steblów,Steblów: lines,490.0,3.56
+lubliniecki,rural,Strzebiń,11:62,name,1017.0,46.0,1063.0,377.0,194.0,572.0,Strzebin,,1253.0,14.51
+lubliniecki,rural,Strzebińska Kolonja,11:18,name,183.0,2.0,196.0,67.0,35.0,102.0,Kolonja Strzebińska,,302.0,9.5
+lubliniecki,rural,Wierzbie,11:65 11:127,name + 1 manor(s),349.0,18.0,383.0,103.0,86.0,190.0,Wierzbie + Wierzbie,,421.0,7.74
+lubliniecki,rural,Wymyślacz,,unmatched,,,,,,,,,216.0,2.85
+lubliniecki,rural,Zielona,11:68,name,808.0,59.0,869.0,291.0,86.0,378.0,Zielona,,1084.0,
+pszczynski,towns,Pszczyna,14:3,name,1481.0,3539.0,5315.0,910.0,2843.0,3759.0,Pszczyna,,7240.0,13.61
+pszczynski,towns,Bieruń Stary,14:1,name,1980.0,267.0,2257.0,1172.0,255.0,1427.0,Stary Bieruń,,3059.0,19.94
+pszczynski,towns,Mikołów,14:2,name,4902.0,3460.0,8377.0,2434.0,3059.0,5537.0,Mikołów,,11463.0,23.14
+pszczynski,rural,Bieruń Nowy,14:51,name,661.0,222.0,888.0,292.0,208.0,502.0,Bieruń Nowy,,1703.0,4.44
+pszczynski,rural,Bijasowice,14:7 14:101,name + 1 manor(s),665.0,58.0,723.0,358.0,63.0,423.0,Bijasowice + Bijasowice,,830.0,9.68
+pszczynski,rural,Bojszowy,14:8,close spelling (0.88),409.0,14.0,423.0,277.0,30.0,308.0,Bojszawy,,646.0,7.43
+pszczynski,rural,Bojszowy Nowe,14:52,name,430.0,7.0,437.0,250.0,13.0,263.0,Bojszowy Nowe,,563.0,3.1
+pszczynski,rural,Borowa Wieś,,unmatched,,,,,,,,,1343.0,6.76
+pszczynski,rural,Borynia,14:9 14:140,by hand: Boryń and the manor Górna Boryń,688.0,71.0,759.0,299.0,97.0,399.0,B o r y ń + Górna Boryń,,828.0,8.32
+pszczynski,rural,Brzeźce,14:10,name,589.0,7.0,596.0,317.0,22.0,339.0,Brzeźce,,637.0,6.61
+pszczynski,rural,Bzie Dolne,14:55,name,337.0,14.0,352.0,63.0,137.0,200.0,Bzie Dolne,,402.0,3.69
+pszczynski,rural,Bzie Górne,14:58 14:143,name + 1 manor(s),674.0,13.0,688.0,216.0,146.0,362.0,Bzie Górne + Bzie Górne,,765.0,6.76
+pszczynski,rural,Bzie Zameckie,14:22,name,589.0,8.0,598.0,152.0,142.0,296.0,Bzie Zameckie,,618.0,6.37
+pszczynski,rural,Chełm,14:25,name,2047.0,366.0,2417.0,1213.0,242.0,1461.0,Chełm,,3317.0,15.58
+pszczynski,rural,Cielmice,14:11,name,803.0,10.0,813.0,423.0,24.0,448.0,C ie lm ic e,,1029.0,27.33
+pszczynski,rural,Czarków,14:13,name,815.0,19.0,834.0,441.0,42.0,483.0,C zark ó w,,1083.0,17.91
+pszczynski,rural,Czarnuchowice,14:14,name,168.0,2.0,170.0,84.0,4.0,88.0,Czarnuchowice,,209.0,3.02
+pszczynski,rural,Ćwiklice,14:12,close spelling (0.88),939.0,24.0,963.0,494.0,155.0,653.0,Ć w ik lic a,,1336.0,14.56
+pszczynski,rural,Dziećkowice,14:16 14:106,name + 1 manor(s),954.0,72.0,1030.0,525.0,77.0,603.0,Dziećkowice + Dziećkowice,,1333.0,14.57
+pszczynski,rural,Frydek,14:75,name,436.0,14.0,450.0,262.0,29.0,292.0,Frydek,,561.0,4.79
+pszczynski,rural,Gać,14:18,name,47.0,223.0,270.0,22.0,122.0,144.0,Gać,,289.0,2.23
+pszczynski,rural,Gardawice,14:19,name,809.0,26.0,835.0,419.0,81.0,507.0,Gardawice,,1358.0,
+pszczynski,rural,Gilowice,14:20,name,343.0,3.0,346.0,201.0,16.0,217.0,G ilo w ic e,,416.0,1.96
+pszczynski,rural,Goczałkowice Górne,14:57,name,962.0,23.0,985.0,534.0,85.0,620.0,Goczałkowice Górne,,1134.0,11.49
+pszczynski,rural,Goczałkowice Zdrój,14:54,"by hand: presumably Goczałkowice Dolne, where the spa lay (Goczałkowice Górne is a gmina of its own in 1931)",380.0,82.0,462.0,195.0,136.0,332.0,Goczałkowice Dolne,,1060.0,2.8
+pszczynski,rural,Golasowice,14:21,name,759.0,150.0,909.0,114.0,385.0,501.0,G o la so w ice,,914.0,6.4
+pszczynski,rural,Goławiec,14:23,name,502.0,12.0,515.0,257.0,36.0,298.0,Goławiec,,669.0,3.32
+pszczynski,rural,Gostyń,14:24,name,1103.0,32.0,1135.0,585.0,39.0,626.0,G ostyń,,1703.0,12.18
+pszczynski,rural,Góra,14:28 14:115,name + 1 manor(s),650.0,39.0,689.0,368.0,35.0,405.0,Góra + Góra,,878.0,
+pszczynski,rural,Górki,14:29,by hand: Gurka (Gurkau),396.0,2.0,398.0,221.0,17.0,238.0,Gurka,,457.0,3.78
+pszczynski,rural,Grzawa,14:27,name,418.0,13.0,431.0,235.0,12.0,247.0,Grzawa,,430.0,6.23
+pszczynski,rural,Hołdunów,14:6,name,81.0,563.0,644.0,76.0,294.0,370.0,Hołdunów,,758.0,3.0
+pszczynski,rural,Imielin,14:30,name,3058.0,201.0,3261.0,1725.0,175.0,1901.0,Im ielin,,5214.0,25.92
+pszczynski,rural,Jankowice,14:31,name,879.0,13.0,892.0,467.0,38.0,506.0,Jankowice,,1284.0,24.1
+pszczynski,rural,Jaroszowice,14:32,name,710.0,10.0,721.0,359.0,42.0,401.0,Jaroszowice,,825.0,8.01
+pszczynski,rural,Jarząbkowice,14:33 14:119,name + 1 manor(s),571.0,25.0,596.0,142.0,157.0,299.0,Jarzabkowice + Jarząbkowice,,717.0,8.41
+pszczynski,rural,Jedlina,14:34 14:120,close spelling (0.92) + 1 manor(s),897.0,31.0,929.0,536.0,43.0,579.0,Jedlin ) + Jedlin,,1158.0,11.38
+pszczynski,rural,Kamionka,14:35,name,334.0,11.0,345.0,184.0,11.0,195.0,Kamionka,,574.0,1.52
+pszczynski,rural,Kobielice,14:36,name,861.0,11.0,872.0,422.0,81.0,503.0,K obielice,,990.0,7.41
+pszczynski,rural,Kobiór,14:37 14:122,by hand: Kobier (commune and manor),1671.0,284.0,1956.0,1053.0,236.0,1291.0,Kobier + K obier,,2446.0,26.52
+pszczynski,rural,Kopciowice,14:38,name,439.0,29.0,480.0,235.0,44.0,280.0,Kopciowice,,570.0,7.82
+pszczynski,rural,Kosztowy,14:39,name,1457.0,78.0,1538.0,804.0,86.0,891.0,Kosztowy,,2211.0,3.69
+pszczynski,rural,Krasowy,14:41,name,1421.0,46.0,1475.0,749.0,70.0,819.0,Krasowy,,1765.0,9.88
+pszczynski,rural,Królówka,14:40,name,212.0,0.0,212.0,151.0,4.0,155.0,Królówka,,271.0,5.02
+pszczynski,rural,Kryry,14:43 14:126,name + 1 manor(s),979.0,25.0,1004.0,472.0,62.0,543.0,Kryry + Kryry,Kryry: void large,1141.0,15.27
+pszczynski,rural,Krzyżowiec,14:42 14:125,close spelling (0.90) + 1 manor(s),875.0,21.0,896.0,277.0,223.0,501.0,Krzyżowice + Krzyżowice,,924.0,10.89
+pszczynski,rural,Lędziny,14:44 14:127,name + 1 manor(s),2098.0,207.0,2305.0,1341.0,88.0,1429.0,Lędziny + Lędziny,,3457.0,21.03
+pszczynski,rural,Łaziska Dolne,14:56,name,1183.0,50.0,1233.0,659.0,59.0,718.0,Łaziska Dolne,,1866.0,3.3
+pszczynski,rural,Łaziska Górne,14:59 14:141,name + 1 manor(s),2986.0,195.0,3188.0,1598.0,299.0,1912.0,Łaziska Górne + Łaziska Górne,,5392.0,8.89
+pszczynski,rural,Łaziska Średnie,14:49 14:133,name + 1 manor(s),1501.0,173.0,1779.0,849.0,337.0,1189.0,Łaziska Średnie + Łaziska Średnie,Łaziska Średnie: 1910 parts exceed total; Łaziska Średnie: 1910 rest large,3583.0,5.22
+pszczynski,rural,Łąka,14:45,name,1728.0,52.0,1780.0,867.0,195.0,1062.0,Łąka,,2066.0,17.66
+pszczynski,rural,Miedźna,14:47,name,846.0,42.0,888.0,490.0,31.0,521.0,M ie d ź n a,,987.0,11.03
+pszczynski,rural,Międzyrzecze,14:46 14:130,close spelling (0.96) + 1 manor(s),629.0,20.0,649.0,346.0,34.0,380.0,Międzyrzecz + Międzyrzecz,,630.0,6.16
+pszczynski,rural,Mizerów,14:48 14:132,name + 1 manor(s),782.0,17.0,802.0,349.0,76.0,428.0,Mizerów + Mizerów,,688.0,7.46
+pszczynski,rural,Mokre,14:50 14:134,name + 1 manor(s),1866.0,100.0,1970.0,890.0,269.0,1164.0,Mokre + Mokre,,2420.0,15.05
+pszczynski,rural,Murcki,14:107,by hand: the manor Murcki (Emanuelssegen),2092.0,631.0,2761.0,1130.0,576.0,1707.0,Murcki,,3307.0,42.8
+pszczynski,rural,Ornontowice,14:60 14:145,name + 1 manor(s),2060.0,233.0,2299.0,1029.0,338.0,1374.0,Ornontowice + Ornontowice,,2953.0,15.64
+pszczynski,rural,Orzesze,14:61 14:146,name + 1 manor(s),2714.0,522.0,3244.0,1090.0,874.0,1968.0,Orzesze + Orzesze,,5154.0,16.73
+pszczynski,rural,Panewnik,14:62,name,1307.0,98.0,1405.0,667.0,147.0,819.0,Panewnik,,2321.0,11.26
+pszczynski,rural,Paniowy,21:5 21:19,by hand: Paniowy (Gross Paniow) of the Zabrze arrondissement,782.0,132.0,923.0,425.0,79.0,504.0,Paniowy + Paniowy,,1150.0,9.62
+pszczynski,rural,Paprocany,14:63,name,719.0,8.0,728.0,386.0,40.0,426.0,Paprocany,,902.0,9.61
+pszczynski,rural,Pawłowice,14:64 14:148,name + 1 manor(s),1166.0,103.0,1269.0,533.0,223.0,762.0,Pawłowice + Pawłowice,,1552.0,18.8
+pszczynski,rural,Piasek,14:73,name,885.0,43.0,928.0,439.0,161.0,600.0,Piasek,,1407.0,12.02
+pszczynski,rural,Pielgrzymowice,14:66 14:150,name + 1 manor(s),1383.0,38.0,1421.0,553.0,231.0,785.0,Pielgrzymowice + Pielgrzymowice,,1589.0,13.16
+pszczynski,rural,Piotrowice,14:65 14:149,name + 1 manor(s),3345.0,304.0,3659.0,1775.0,223.0,2004.0,Piotrowice + Piotrowice,,8066.0,
+pszczynski,rural,Pniówek,14:67,name,212.0,0.0,212.0,92.0,47.0,142.0,P n ió w e k,,305.0,2.44
+pszczynski,rural,Podlesie,14:68,name,1972.0,67.0,2041.0,1082.0,79.0,1162.0,P o d le s ie,,4336.0,
+pszczynski,rural,Poręba,14:69,name,618.0,24.0,642.0,267.0,103.0,371.0,Poręba,,746.0,
+pszczynski,rural,Radostowice,14:70,name,616.0,20.0,636.0,286.0,76.0,362.0,Radostowice,,691.0,3.9
+pszczynski,rural,Rudołtowice,14:72,name,621.0,19.0,652.0,253.0,101.0,354.0,Rudoltowice,,885.0,
+pszczynski,rural,Rudziczka,14:71,name,289.0,11.0,300.0,116.0,49.0,166.0,Rudziczka,,375.0,
+pszczynski,rural,Smardzowice,14:76,name,296.0,29.0,325.0,166.0,13.0,179.0,Smardzowice,,387.0,
+pszczynski,rural,Stara Kuźnia,14:5,close spelling (0.96),919.0,72.0,992.0,458.0,63.0,521.0,Stara Kuźnica,,1353.0,11.01
+pszczynski,rural,Stara Wieś,14:p40y429.2,name,1712.0,225.0,1944.0,740.0,411.0,1153.0,Stara Wieś,,2249.0,
+pszczynski,rural,Studzienice,14:79 14:163,close spelling (0.91) + 1 manor(s),672.0,7.0,679.0,314.0,22.0,337.0,Studzieniec + Studzieniec,,699.0,
+pszczynski,rural,Studzionka,14:78 14:161,name + 1 manor(s),1538.0,39.0,1577.0,624.0,244.0,879.0,Studzionka + Studzionka,,1795.0,
+pszczynski,rural,Suszec,14:80 14:164,name + 1 manor(s),1376.0,37.0,1415.0,592.0,139.0,735.0,Suszec + Suszec,,1422.0,36.43
+pszczynski,rural,Szeroka,14:83,name,1021.0,31.0,1052.0,620.0,22.0,642.0,Szeroka,,1244.0,10.51
+pszczynski,rural,Ściernie,14:74,name,265.0,13.0,278.0,156.0,19.0,175.0,Ściernie,,469.0,4.17
+pszczynski,rural,Śmiłowice,14:77 14:160,name + 1 manor(s),649.0,28.0,677.0,303.0,56.0,359.0,Śmiłowice + Śmiłowice,,727.0,8.87
+pszczynski,rural,Świerczyniec,14:81,name,552.0,8.0,560.0,324.0,9.0,334.0,Świerczyniec,,603.0,6.45
+pszczynski,rural,Tychy,14:82 14:166,name + 1 manor(s),5651.0,860.0,6524.0,2982.0,650.0,3635.0,Tychy + Tychy,,9163.0,35.45
+pszczynski,rural,Urbanowice,14:84 14:168,name + 1 manor(s),1208.0,39.0,1248.0,617.0,50.0,674.0,Urbanowice + Ürbanowice,,1398.0,9.71
+pszczynski,rural,Warszowice,14:85,name,1083.0,20.0,1103.0,342.0,296.0,639.0,W arszow ice,,1142.0,14.76
+pszczynski,rural,Wesoła,14:86,name,759.0,21.0,780.0,437.0,15.0,452.0,Wesoła,,1624.0,6.14
+pszczynski,rural,Wilkowyje,14:87,name,667.0,19.0,686.0,306.0,40.0,347.0,Wilkowyje,,774.0,8.47
+pszczynski,rural,Wisła Mała,14:15,name,763.0,32.0,795.0,299.0,152.0,452.0,Wisła Mała,,803.0,8.25
+pszczynski,rural,Wisła Wielka,14:26 14:113,name + 1 manor(s),1194.0,48.0,1242.0,546.0,120.0,674.0,Wisła Wielka + Wisła Wielka,,1324.0,12.94
+pszczynski,rural,Wola,14:88,name,840.0,45.0,885.0,473.0,8.0,481.0,Wola,,902.0,15.93
+pszczynski,rural,Woszczyce,14:89,name,456.0,62.0,518.0,186.0,113.0,299.0,W o s z c z y c e,,602.0,18.95
+pszczynski,rural,Wyry,14:90 14:174,name + 1 manor(s),1875.0,162.0,2043.0,1037.0,123.0,1164.0,Wyry + Wyry,,3056.0,25.67
+pszczynski,rural,Zarzecze,14:91,name,607.0,7.0,615.0,336.0,31.0,367.0,Zarzecze,,839.0,6.88
+pszczynski,rural,Zawada,14:93 14:177,name + 1 manor(s),755.0,42.0,797.0,367.0,94.0,462.0,Zawada + Zawada,,955.0,6.11
+pszczynski,rural,Zawadka,14:94,name,193.0,0.0,193.0,104.0,3.0,107.0,Zawadka,,245.0,2.09
+pszczynski,rural,Zawiść,14:95 14:179,name + 1 manor(s),379.0,182.0,562.0,202.0,101.0,304.0,Zaw iść + Z aw iść,,925.0,6.5
+pszczynski,rural,Zazdrość,14:92,name,459.0,16.0,475.0,222.0,50.0,273.0,Zazdrość,,589.0,1.38
+pszczynski,rural,Zgoń,14:96,name,786.0,12.0,798.0,404.0,17.0,421.0,Zgoń,,749.0,12.97
+rybnicki,towns,Rybnik,18:2,name,4239.0,6485.0,11656.0,1943.0,4714.0,6670.0,Rybnik,,23046.0,36.64
+rybnicki,towns,Wodzisław,18:1,name,735.0,2752.0,3493.0,662.0,1669.0,2333.0,Wodzisław,,4942.0,10.93
+rybnicki,towns,Żory,18:3,by hand: Żory (Sohrau),1646.0,2644.0,4936.0,1036.0,2353.0,3398.0,Żary,,5869.0,18.65
+rybnicki,rural,Adamowice,16:2,name,631.0,35.0,667.0,234.0,189.0,423.0,A dam ow ice,,666.0,3.65
+rybnicki,rural,Baranowice,18:6 18:117,name + 1 manor(s),429.0,196.0,635.0,272.0,101.0,374.0,B aranow ice + B aranow ice,,757.0,12.89
+rybnicki,rural,Bełk,18:8 18:119,name + 1 manor(s),1251.0,194.0,1453.0,538.0,287.0,835.0,Bełk + B ełk,,2032.0,15.26
+rybnicki,rural,Bełsznica,16:6,name,553.0,11.0,568.0,302.0,117.0,419.0,B ełsznica,,762.0,5.53
+rybnicki,rural,Biertułtowy,18:9,name,2157.0,326.0,2487.0,1043.0,548.0,1594.0,Biertułtowy,,4583.0,4.31
+rybnicki,rural,Bluszczów,16:10 16:120,name + 1 manor(s),601.0,16.0,617.0,309.0,107.0,421.0,Bluszczów + Bluszczów,,578.0,5.56
+rybnicki,rural,Bogunice,16:12,name,335.0,11.0,346.0,106.0,91.0,198.0,B og u n ice,,391.0,3.94
+rybnicki,rural,Boguszowice,18:10,name,1113.0,42.0,1162.0,596.0,134.0,723.0,Boguszowice,Boguszowice: votes exceed total,2559.0,8.92
+rybnicki,rural,Brzezie,16:36 16:138,name + 1 manor(s),2245.0,234.0,2482.0,738.0,742.0,1484.0,Brzezie + Brzezie,,2393.0,10.31
+rybnicki,rural,Bujaków,21:3 21:17,name + 1 manor(s),1263.0,148.0,1419.0,616.0,229.0,847.0,B u ja k ó w + Bujaków,,1590.0,
+rybnicki,rural,Buków,16:19 16:125,name + 1 manor(s),407.0,24.0,437.0,197.0,74.0,273.0,Buków + Buków,,363.0,3.89
+rybnicki,rural,Chudów,21:4 21:18,name + 1 manor(s),608.0,27.0,736.0,377.0,41.0,419.0,Chudów + C h u d ó w,C h u d ó w: 1910 rest large,979.0,8.22
+rybnicki,rural,Chwalowice,18:13,name,1366.0,561.0,2319.0,986.0,607.0,1593.0,C hw alow ice,,4451.0,5.33
+rybnicki,rural,Chwałęcice,18:12,name,479.0,21.0,500.0,233.0,41.0,274.0,Chwalęcice,,688.0,10.96
+rybnicki,rural,Ctsówka,18:14,close spelling (0.86),307.0,5.0,312.0,96.0,78.0,174.0,Cisówka,,353.0,3.08
+rybnicki,rural,Czernica,18:15 18:126,name + 1 manor(s),1267.0,95.0,1362.0,499.0,348.0,849.0,Czernica + C z e r n ic a,,1637.0,5.18
+rybnicki,rural,Czerwionka,18:16 18:127,by hand: Czerwionka (commune and manor; the manor read 'Czerwianka'),1674.0,1024.0,3054.0,1005.0,853.0,1863.0,C zerw ionka + C zerw ianka,,5099.0,
+rybnicki,rural,Ciuchów,18:18 18:129,close spelling (0.86) + 1 manor(s),1336.0,208.0,1693.0,652.0,305.0,959.0,Czuchów + Czuchów,,2525.0,8.84
+rybnicki,rural,Czyżowice,18:17,name,1034.0,7.0,1041.0,583.0,148.0,733.0,Czyżowice,,1385.0,8.37
+rybnicki,rural,Dębieńsko Stare,18:4,name,1002.0,61.0,1064.0,461.0,125.0,586.0,Dębieńsko Stare,,1510.0,5.1
+rybnicki,rural,Dębieńsko Wielkie,18:31 18:138,name + 1 manor(s),864.0,152.0,1018.0,426.0,248.0,675.0,Dębieńsko Wielkie + Dębieńsko Wielkie,,1381.0,9.55
+rybnicki,rural,Dzimierz,18:19 18:130,name + 1 manor(s),420.0,10.0,430.0,181.0,115.0,288.0,Dzimierz + Dzimierz,Dzimierz: votes exceed total,442.0,4.98
+rybnicki,rural,Folwarki,18:108,name,169.0,5.0,175.0,59.0,14.0,73.0,Folwarki,,226.0,2.2
+rybnicki,rural,Gaszowice,18:25 18:133,name + 1 manor(s),801.0,17.0,818.0,311.0,187.0,499.0,Gaszowice + Gaszowice,,1350.0,5.23
+rybnicki,rural,Gierałtowice,20:22 20:117,name + 1 manor(s),1379.0,77.0,1473.0,769.0,108.0,878.0,Gierałtowice + Gierałtowice,,2459.0,10.21
+rybnicki,rural,Godów,18:26,close spelling (0.91),754.0,29.0,783.0,422.0,143.0,566.0,Godowa,,1062.0,4.96
+rybnicki,rural,Gogołowa,18:27,name,507.0,21.0,528.0,268.0,54.0,323.0,Gogolowa,Gogolowa: lines,630.0,4.95
+rybnicki,rural,Golejów,18:29,name,954.0,31.0,985.0,488.0,75.0,565.0,Gołej ów,,1296.0,6.66
+rybnicki,rural,Gorzyce,16:31 16:134,name + 1 manor(s),1198.0,89.0,1290.0,745.0,297.0,1047.0,Gorzyce + Gorzyce,,1879.0,11.91
+rybnicki,rural,Gorzyczki,16:43 16:143,name + 1 manor(s),506.0,35.0,560.0,420.0,150.0,575.0,Gorzyczki + Gorzyczki,,1406.0,7.16
+rybnicki,rural,Gotartowice,18:30,name,1018.0,53.0,1021.0,469.0,65.0,534.0,Gotartowice,Gotartowice: 1910 parts exceed total,1365.0,7.25
+rybnicki,rural,Jankowice Rybnickie,18:35 18:141,name + 1 manor(s),1291.0,24.0,1320.0,748.0,109.0,857.0,Jankowice Rybnickie + Jankowice Rybnickie,,2275.0,11.2
+rybnicki,rural,Jastrzębie Dolne,18:45 18:148,by hand: Jastrząb Dolny (Königsdorf-Jastrzemb),542.0,121.0,664.0,337.0,172.0,410.0,Jastrząb Dolny + Jastrząb Dolny,Jastrząb Dolny: 1910 parts exceed total; Jastrząb Dolny: votes exceed total,790.0,3.96
+rybnicki,rural,Jastrzębie Górne,18:67 18:165,by hand: Jastrząb Górny,1678.0,98.0,1777.0,859.0,123.0,983.0,Jastrząb Górny + Jastrząb Górny,,2092.0,13.95
+rybnicki,rural,Jastrzębie Zdrój,,unmatched,,,,,,,,,359.0,2.39
+rybnicki,rural,Jedłownik,18:37,name,609.0,20.0,678.0,352.0,139.0,491.0,Jedlownik,Jedlownik: lines,983.0,4.74
+rybnicki,rural,Jejkowice,18:38,name,971.0,41.0,1012.0,463.0,98.0,561.0,Jejkowice,,1473.0,7.57
+rybnicki,rural,Kamień,18:105,name,643.0,33.0,478.0,348.0,62.0,412.0,Kamień,Kamień: 1910 parts exceed total,1285.0,5.76
+rybnicki,rural,Kamień nad Odrą,16:39,by hand: Kamień (Kamin) of the Racibórz arrondissement (seat on the Oder by Racibórz),190.0,4.0,198.0,108.0,42.0,151.0,Kamień,,311.0,2.16
+rybnicki,rural,Kleszczów,18:41,name,538.0,79.0,620.0,320.0,32.0,352.0,Kleszczów,,744.0,7.43
+rybnicki,rural,Kłokocin,18:42,name,459.0,7.0,466.0,259.0,22.0,281.0,Klokocin,,749.0,3.8
+rybnicki,rural,Knurów,18:44 18:147,name + 1 manor(s),2496.0,1539.0,4339.0,1772.0,1187.0,2969.0,Knurów + Knurów,,8686.0,7.72
+rybnicki,rural,Kobyla,16:108,name,760.0,12.0,772.0,318.0,90.0,408.0,Kobyla,,745.0,4.47
+rybnicki,rural,Kokoszyce,18:46 18:149,name + 1 manor(s),708.0,96.0,823.0,368.0,187.0,657.0,Kokoszyce + Kokoszyce,Kokoszyce: void large,1191.0,8.41
+rybnicki,rural,Kornowacz,16:49,name,476.0,16.0,492.0,211.0,67.0,278.0,K orn ow acz,,745.0,4.8
+rybnicki,rural,Krostoszowice,18:48,name,577.0,8.0,585.0,318.0,53.0,371.0,K rostoszow ice,,732.0,2.67
+rybnicki,rural,Krzyżkowice,18:49 18:150,name + 1 manor(s),1035.0,29.0,1068.0,549.0,132.0,682.0,Krzyżkowice + Krzyżkowice,,1747.0,6.44
+rybnicki,rural,Książenice,18:43,name,974.0,25.0,999.0,460.0,67.0,531.0,Książenice,,1305.0,16.27
+rybnicki,rural,Leszczyny,18:51 18:152,name + 1 manor(s),1212.0,162.0,1483.0,556.0,289.0,845.0,Leszczyny + Leszczyny,,2341.0,10.01
+rybnicki,rural,Ligota Tworkowska,16:26,name,240.0,3.0,243.0,131.0,36.0,167.0,Ligota Tworkowska,Ligota Tworkowska: lines,220.0,1.76
+rybnicki,rural,Liski,18:52 18:153,by hand: Lyski (Lissek),782.0,152.0,960.0,304.0,291.0,596.0,Lyski + Lyski,,1138.0,9.53
+rybnicki,rural,Lubomia,16:57 16:153,name + 1 manor(s),1857.0,84.0,1970.0,897.0,408.0,1305.0,Lubomia + Lubomia,,2422.0,14.84
+rybnicki,rural,Łańce,18:53,name,273.0,4.0,277.0,151.0,70.0,222.0,Łańce,,318.0,
+rybnicki,rural,Łaziska,18:50 18:151,name + 1 manor(s),702.0,47.0,750.0,387.0,161.0,552.0,Łaziska + Łaziska,,997.0,7.89
+rybnicki,rural,Łuków,18:54,name,318.0,8.0,326.0,166.0,69.0,235.0,Ł uków,,504.0,2.79
+rybnicki,rural,Marklowice Dolne,18:62,close spelling (0.93),1486.0,58.0,1544.0,820.0,112.0,933.0,Markławice Dolne,,2378.0,8.16
+rybnicki,rural,Marklowice Górne,18:68,name,553.0,9.0,562.0,296.0,35.0,331.0,Marklowice Górne,,699.0,5.6
+rybnicki,rural,Marusze,18:20,close spelling (0.92),242.0,4.0,246.0,92.0,86.0,178.0,Marusz,,262.0,0.64
+rybnicki,rural,Moszczenica,18:55,name,1169.0,40.0,1220.0,648.0,138.0,786.0,Moszczenica,,1911.0,10.23
+rybnicki,rural,Mszana,18:56,name,1767.0,24.0,1793.0,994.0,126.0,1122.0,Mszana,,2352.0,13.07
+rybnicki,rural,Nieboczowy,16:64,name,568.0,7.0,581.0,298.0,79.0,380.0,Nieboczowy,,725.0,
+rybnicki,rural,Niedobczyce,18:66,name,2683.0,210.0,3071.0,1419.0,395.0,1816.0,Niedobczyce,,5984.0,7.67
+rybnicki,rural,Niewiadom Górny,18:69,name,973.0,100.0,1092.0,434.0,187.0,621.0,Niewiadom Górny,,3071.0,4.97
+rybnicki,rural,Nowa Wieś,18:57,name,238.0,0.0,238.0,132.0,28.0,160.0,Nowa Wieś,,282.0,3.69
+rybnicki,rural,Ochojec,18:74,close spelling (0.86),455.0,35.0,498.0,231.0,52.0,283.0,Ochajec,,711.0,12.75
+rybnicki,rural,Odra,16:68,name,235.0,9.0,246.0,87.0,76.0,163.0,Odra,,339.0,2.98
+rybnicki,rural,Olza,16:69,name,654.0,27.0,689.0,275.0,185.0,460.0,Olza,,1174.0,4.35
+rybnicki,rural,Orzepowice,18:75,name,836.0,66.0,903.0,399.0,61.0,462.0,Orzepowice,,1206.0,3.8
+rybnicki,rural,Osiny,18:76 18:169,name + 1 manor(s),544.0,40.0,589.0,255.0,68.0,324.0,Osiny + Osiny,,599.0,6.25
+rybnicki,rural,Palowice,18:77,name,553.0,25.0,578.0,264.0,64.0,328.0,P a lo w ic e,,728.0,11.95
+rybnicki,rural,Paniówki,21:6,name,1061.0,9.0,1096.0,567.0,48.0,616.0,Paniówki,,1492.0,7.21
+rybnicki,rural,Piece,18:79 18:171,name + 1 manor(s),687.0,35.0,734.0,279.0,142.0,421.0,Piece + Piece,,938.0,2.32
+rybnicki,rural,Pietrzkowice,18:78,name,149.0,6.0,156.0,80.0,32.0,112.0,Pietrzkowice,,440.0,0.93
+rybnicki,rural,Podbucze,18:24,name,187.0,0.0,187.0,93.0,30.0,123.0,Podbucze,,207.0,0.6
+rybnicki,rural,Pogrzebień,16:75,name,486.0,31.0,520.0,238.0,112.0,351.0,Pogrzebień,,748.0,6.87
+rybnicki,rural,Połomia,18:81,name,1259.0,20.0,1279.0,682.0,75.0,758.0,Połomia,,1453.0,14.32
+rybnicki,rural,Popielów,18:82 18:174,by hand: Popielów (Poppelau),1796.0,164.0,2047.0,956.0,216.0,1176.0,Popielów Poppelau + Popielów,,3285.0,7.71
+rybnicki,rural,Przegędza,18:83,name,630.0,32.0,755.0,359.0,36.0,395.0,Przegędza,,884.0,15.5
+rybnicki,rural,Przyszowice,20:68,name,1623.0,471.0,2094.0,889.0,340.0,1230.0,Przyszowice,,2760.0,11.8
+rybnicki,rural,Pstrążna,18:23 18:132,name + 1 manor(s),440.0,20.0,492.0,165.0,107.0,273.0,Pstrążna + Pstrąźna,,559.0,3.94
+rybnicki,rural,Pszów,18:84 18:85 18:p51y115.0,"by hand: Pszów, Pszowskie Doły and the Anna mine (Kopalnia Anna), whose 1910 people are under Pszowskie Doły",3106.0,386.0,3546.0,1950.0,773.0,2725.0,P s z ó w + Pszowskie Doły + Kopalnia Anna,,6873.0,14.39
+rybnicki,rural,Radlin,18:86,name,4660.0,505.0,5180.0,2638.0,842.0,3490.0,R a d lin,,8876.0,18.83
+rybnicki,rural,Raszczyce,16:78,name,899.0,21.0,929.0,344.0,193.0,538.0,Raszczyce,,933.0,
+rybnicki,rural,Rogów,16:80,name,842.0,29.0,873.0,457.0,182.0,644.0,Rogów,,1382.0,6.83
+rybnicki,rural,Rogoźna,18:89 18:177,name + 1 manor(s),468.0,22.0,501.0,267.0,62.0,332.0,Rogoźna + Rogoźna,,789.0,
+rybnicki,rural,Rowień,18:91,name,743.0,65.0,808.0,374.0,33.0,407.0,Rowień,,916.0,5.21
+rybnicki,rural,Rój,18:92,name,492.0,1.0,493.0,335.0,40.0,375.0,Rój,,932.0,7.2
+rybnicki,rural,Ruptawa,18:93 18:178,name + 1 manor(s),1033.0,86.0,1124.0,418.0,304.0,723.0,Ruptawa + Ruptawa,,1378.0,11.7
+rybnicki,rural,Rydułtowy,18:63 18:71 18:p51y184.6,by hand: Rydułtowy Dolne and Górne and the Charlotte mine (Charlotengrube),5837.0,822.0,6891.0,2593.0,1465.0,4060.0,Rydułtowy Dolne + Rydułtowy Górne + Charlotengrube,,13154.0,13.54
+rybnicki,rural,Rzuchów,18:95 18:180,name + 1 manor(s),467.0,58.0,532.0,225.0,120.0,347.0,Rzuchów + Rzuchów,,600.0,4.4
+rybnicki,rural,Skrbeńsko,18:100,name,520.0,18.0,540.0,270.0,54.0,324.0,Skrbeńsko,,2290.0,10.57
+rybnicki,rural,Skrzeczkowice,18:21,name,37.0,24.0,79.0,27.0,49.0,76.0,Skrzeczkowice,,212.0,3.1
+rybnicki,rural,Skrzyszów,18:101,name,1006.0,29.0,1053.0,669.0,77.0,748.0,Skrzyszów,,1601.0,11.57
+rybnicki,rural,Stanowice,18:104 18:185,name + 1 manor(s),585.0,38.0,624.0,244.0,117.0,361.0,Stanowice + Stanowice,,825.0,6.64
+rybnicki,rural,Sumina,18:107,name,357.0,59.0,422.0,156.0,101.0,258.0,Sumina,,671.0,4.84
+rybnicki,rural,Syrynia,16:102,by hand: Syryń (Syrin) of the Racibórz arrondissement,1417.0,29.0,1471.0,792.0,196.0,991.0,Syryń,,2058.0,15.68
+rybnicki,rural,Szczejkowice,18:97,name,563.0,19.0,582.0,258.0,23.0,294.0,Szczejkowice,,719.0,10.86
+rybnicki,rural,Szczerbice,18:98,name,338.0,6.0,408.0,258.0,54.0,314.0,Szczerbice,,810.0,4.03
+rybnicki,rural,Szczygłowice,18:96,name,564.0,119.0,710.0,220.0,120.0,341.0,Szczygłowice,,1922.0,20.1
+rybnicki,rural,Świerklany Dolne,18:64,name,819.0,42.0,862.0,444.0,55.0,499.0,Świerklany Dolne,,1498.0,7.31
+rybnicki,rural,Świerklany Górne,18:72,name,641.0,16.0,662.0,362.0,62.0,426.0,Świerklany Górne,,1369.0,5.6
+rybnicki,rural,Turza,18:33,name,596.0,12.0,608.0,377.0,96.0,475.0,Turza,,1177.0,7.7
+rybnicki,rural,Turzyczka,18:40,name,301.0,4.0,305.0,164.0,26.0,190.0,Turzyczka,,379.0,1.8
+rybnicki,rural,Uchylsko,16:105,name,205.0,6.0,218.0,126.0,15.0,141.0,U ch ylsk o,,247.0,2.56
+rybnicki,rural,Wielopole,18:109,by hand: Wielopole Rybnickie,1056.0,90.0,1167.0,515.0,99.0,615.0,Wielopole Rybnickie,,1790.0,5.71
+rybnicki,rural,Wilchwy,18:111,close spelling (0.86),1030.0,16.0,1048.0,550.0,100.0,651.0,W ilc h w a,,1421.0,7.5
+rybnicki,rural,Wilcza Dolna,18:65,name,597.0,116.0,748.0,244.0,170.0,420.0,Wilcza Dolna,,789.0,6.86
+rybnicki,rural,Wilcza Górna,18:73 18:168,name + 1 manor(s),603.0,104.0,715.0,283.0,126.0,409.0,Wilcza Górna + Wilcza Górna,,899.0,9.1
+rybnicki,rural,Zamysłów,18:112,name,821.0,11.0,852.0,397.0,76.0,473.0,Zamysłów,,1236.0,2.66
+rybnicki,rural,Zawada,18:113,name,705.0,23.0,728.0,403.0,84.0,490.0,Zawada,,1151.0,3.82
+rybnicki,rural,Zebrzydowice,18:99,name,623.0,32.0,666.0,332.0,47.0,380.0,Zebrzydowice,,1032.0,5.11
+rybnicki,rural,Zofjówka,18:102,by hand: Sophienthal,72.0,0.0,72.0,34.0,11.0,45.0,Sophienthal,,87.0,0.27
+rybnicki,rural,Zwonowce,18:114,close spelling (0.94),655.0,10.0,671.0,294.0,62.0,357.0,Z w o n o w ice,,753.0,11.39
+rybnicki,rural,Żytna,18:115,name,322.0,8.0,331.0,147.0,102.0,249.0,Żytna,,509.0,
+swietochlowicki,rural,Brzeziny Śląskie,2:1,by hand: Brzezina (Birkenhain),3177.0,1146.0,4804.0,1910.0,852.0,2769.0,Brzezina,,6447.0,2.64
+swietochlowicki,rural,Brzozowiec,2:4,close spelling (0.90),1884.0,296.0,2292.0,991.0,189.0,1184.0,B rzo zo w ice,,3312.0,1.89
+swietochlowicki,rural,Bytom Nowy,2:19,by hand: Nowy Bytom (Friedenshütte): not listed apart; taken as the manor line of Świętochłowice and shares its entry,13087.0,8642.0,23640.0,5882.0,6340.0,12307.0,Świętochłowice,,16571.0,5.33
+swietochlowicki,rural,Chropaczów,2:17 2:28,name + 1 manor(s),5817.0,3249.0,10313.0,3622.0,1784.0,5423.0,Chropaczów + Chropaczów,Chropaczów: 1910 rest large,12044.0,3.26
+swietochlowicki,rural,Dąbrówka Wielka,2:6,name,3131.0,289.0,3591.0,1879.0,353.0,2239.0,Dąbrówka Wielka,,6013.0,8.98
+swietochlowicki,rural,Godula,,unmatched,,,,,,,,,8310.0,3.46
+swietochlowicki,rural,Hajduki Nowe,2:12,name,3100.0,2599.0,6242.0,1280.0,1905.0,3205.0,Hajduki Nowe,Hajduki Nowe: lines,6521.0,0.85
+swietochlowicki,rural,Hajduki Wielkie,2:2,name,11034.0,10423.0,22687.0,4655.0,8341.0,13088.0,Hajduki Wielkie,,28385.0,3.93
+swietochlowicki,rural,Kamień,2:8 2:23,name + 1 manor(s),1536.0,140.0,1887.0,996.0,159.0,1156.0,Kamień + Kamień,,2875.0,3.85
+swietochlowicki,rural,Lipiny,2:10,name,12382.0,4748.0,18190.0,5319.0,4053.0,9411.0,Lipiny,,17934.0,3.29
+swietochlowicki,rural,Łagiewniki,2:7 2:22,name + 1 manor(s),6988.0,3010.0,10853.0,3528.0,2552.0,6095.0,Łagiewniki + Łagiewniki,,13915.0,6.13
+swietochlowicki,rural,Orzegów,2:13 2:25,name + 1 manor(s),9950.0,3186.0,14166.0,5035.0,2677.0,7727.0,O rze g ó w + O rze g o w,,9871.0,2.44
+swietochlowicki,rural,Piekary Wielkie,2:5 2:20,name + 1 manor(s),8624.0,889.0,9733.0,4834.0,751.0,5601.0,Piekary Wielkie + Piekary Wielkie,,11882.0,12.29
+swietochlowicki,rural,Ruda,21:11,name,14413.0,3809.0,18858.0,6212.0,4105.0,10351.0,Ruda,,22201.0,10.62
+swietochlowicki,rural,Szarlej,2:16,name,5235.0,4843.0,11009.0,3915.0,1963.0,5888.0,Szarlej,,11980.0,5.36
+swietochlowicki,rural,Świętochłowice,2:19,by hand: Świętochłowice with a large manor (counted together in the vote): shared with Bytom Nowy,13087.0,8642.0,23640.0,5882.0,6340.0,12307.0,Świętochłowice,,29717.0,6.57
+tarnogorski,towns,Tarnowskie Góry,19:2,name,2272.0,10376.0,13582.0,1297.0,7451.0,8771.0,Tarnowskie Góry,,15773.0,9.86
+tarnogorski,towns,Miasteczko,19:1,name,1706.0,491.0,2212.0,666.0,524.0,1198.0,Miasteczko,,2408.0,8.49
+tarnogorski,rural,Bobrowniki,19:6,name,1461.0,140.0,1782.0,667.0,360.0,1029.0,Bobrowniki,,1961.0,7.24
+tarnogorski,rural,Boruszowice,19:7,name,477.0,36.0,513.0,226.0,55.0,282.0,Boruszowice,,777.0,6.75
+tarnogorski,rural,Brynica,19:8,name,431.0,52.0,483.0,147.0,88.0,236.0,Brynica,,510.0,26.02
+tarnogorski,rural,Jędrysek,19:13,name,654.0,30.0,739.0,315.0,45.0,362.0,J ę d r y s e k,J ę d r y s e k: lines,1258.0,9.77
+tarnogorski,rural,Kozłowa Góra,19:16,name,1562.0,111.0,1698.0,819.0,89.0,910.0,Kozłowa G ó r a,,2030.0,5.06
+tarnogorski,rural,Lasowice,19:18,name,848.0,442.0,1566.0,325.0,546.0,877.0,L a so w ice,,2596.0,22.92
+tarnogorski,rural,Mikoleska,20:52,name,168.0,44.0,212.0,74.0,23.0,97.0,Mikoleska,,222.0,9.26
+tarnogorski,rural,Nakło,19:21 19:55,name + 1 manor(s),1623.0,406.0,2029.0,658.0,509.0,1171.0,N a k ł o + N a k ł o,,2808.0,11.16
+tarnogorski,rural,Opatowiec,19:24,close spelling (0.89),617.0,38.0,721.0,277.0,80.0,357.0,Opatowice,,720.0,3.5
+tarnogorski,rural,Orzech,19:25,name,613.0,132.0,946.0,472.0,58.0,531.0,O rzech,O rzech: 1910 rest large,1439.0,2.28
+tarnogorski,rural,Piaseczna,19:26,name,856.0,869.0,1836.0,552.0,452.0,1009.0,Piaseczna,Piaseczna: lines,2208.0,9.07
+tarnogorski,rural,Piekary Rudne,19:31,name,1244.0,171.0,1498.0,603.0,219.0,825.0,Piekary Rudne,,1754.0,2.58
+tarnogorski,rural,Pniowiec,19:28,name,850.0,36.0,1002.0,396.0,144.0,541.0,P n io w iec,,1091.0,12.12
+tarnogorski,rural,Radzianków,19:30 19:63,close spelling (0.90) + 1 manor(s),9980.0,1951.0,12141.0,5626.0,1184.0,6818.0,Radzionków + Radzionków,,15359.0,15.82
+tarnogorski,rural,Repty Nowe,19:23,name,716.0,109.0,825.0,388.0,74.0,464.0,Repty Nowe,,1564.0,3.53
+tarnogorski,rural,Repty Stare,19:4,close spelling (0.90),898.0,117.0,1079.0,457.0,143.0,602.0,Rypty Stare,,782.0,4.09
+tarnogorski,rural,Rybna,19:32 19:65,name + 1 manor(s),658.0,272.0,1405.0,541.0,245.0,787.0,R y b n a + R y b n a,R y b n a: 1910 rest large,1779.0,6.89
+tarnogorski,rural,Sowice,19:33,name,113.0,197.0,428.0,160.0,98.0,258.0,S ow ice,S ow ice: 1910 rest large,1313.0,2.06
+tarnogorski,rural,Sucha Góra,19:35,name,1409.0,105.0,1523.0,696.0,146.0,842.0,Sucha Góra,Sucha Góra: lines,1998.0,1.72
+tarnogorski,rural,Świerklaniec,19:56,by hand: the manor Świerklaniec (Neudeck),191.0,292.0,503.0,71.0,279.0,352.0,Świerklaniec,,2985.0,26.55
+tarnogorski,rural,Tarnowice Stare,19:5 19:40,name + 1 manor(s),865.0,148.0,1136.0,416.0,243.0,661.0,Tarnowice Stare + Tarnowice Stare,Tarnowice Stare: 1910 rest large,1255.0,6.13
+tarnogorski,rural,Truszczyce,19:36 19:68,name + 1 manor(s),141.0,15.0,240.0,69.0,28.0,97.0,Truszczyce + Truszczyce,Truszczyce: 1910 rest large,208.0,11.74
+tarnogorski,rural,Żyglin,19:12,name,654.0,34.0,688.0,308.0,98.0,408.0,Zyglin,,757.0,9.7
+tarnogorski,rural,Żyglinek,19:15,name,527.0,17.0,591.0,208.0,94.0,304.0,Żyglinek,,607.0,

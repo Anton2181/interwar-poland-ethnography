@@ -1,0 +1,9 @@
+J. Dziewulski (ed.), Les résultats du plébiscite en Haute-Silésie (Warsaw 1921).
+Downloaded from the Opole Digital Library (Opolska Biblioteka Cyfrowa),
+https://obc.opole.pl/Content/12913/PDF/11100s.pdf (edition 12913), as
+11100s.pdf: a scan with the library's OCR text layer.
+text.txt is `pdftotext -layout 11100s.pdf text.txt` (reading aid only);
+scripts/plebiscite1921.py reads the PDF itself (pdftotext -bbox-layout).
+Used: tableau III (pp. 12-61), the 1910 census by mother tongue and the
+20 March 1921 votes by commune; ch. II for the out-voters (182,288 votes
+for Germany, 10,120 for Poland).  See docs/plebiscite1921.md.

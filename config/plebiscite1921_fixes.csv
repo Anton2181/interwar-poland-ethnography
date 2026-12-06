@@ -1,0 +1,69 @@
+page,y,field,value,note
+14,121.8,no,26,'2b.' read as 2: Rokitnica manor is 26 (Bytom)
+33,382.6,no,29,'20.' for 29: Kalina (Lubliniec)
+44,330.7,no,160,'16.' for 160: Śmiłowice manor (Pszczyna)
+56,421.8,no,41,'4.' for 41: Bibiela manor (Tarnowskie Góry)
+59,425.1,no,81,'8c.' for 81: Czekanów (Toszek-Gliwice)
+13,452.6,v_tot,0,Kamień manor: no votes of its own (dashes; counted with the commune)
+19,184.2,v_de,55,Siemianowice manor: 64 55 119 on the scan
+32,506.2,v_de,41,Dębowa Góra: 49 41 91 on the scan
+34,429.6,tot10,274,Steblów: two lines (168 1 176 and 96 2 98)
+35,210.5,v_de,38,Cieszowa manor: 30 38 68 on the scan
+36,111.7,de10,1,Pusta Kuźnica manor: 121 1 122 on the scan
+40,512.7,v_de,24,Cielmice: 423 24 448 on the scan
+41,211.6,v_tot,501,Golasowice: 114 385 501 on the scan
+41,432.4,v_tot,974,Kobier: 797 175 974 on the scan
+42,109.2,v_pl,419,Kryry: votes 419 60 481 on the scan (the line was lost)
+42,109.2,v_de,60,Kryry: votes 419 60 481 on the scan
+42,109.2,v_tot,481,Kryry: votes 419 60 481 on the scan
+43,129.5,de10,19,Rudołtowice: German printed '1/9' (a broken 19); 621 + 19 within 652
+43,409.2,de10,0,Zawadka: dashes for German on both lines
+44,365.1,v_tot,245,Tychy manor: 151 94 245 on the scan
+44,468.3,de10,35,Adamowice: two lines (557 28 585 and 74 7 82)
+45,255.5,tot10,243,Ligota Tworkowska: two lines (220 3 223 and 20 — 20)
+46,204.2,tot10,689,Olza: 654 27 689 on the scan
+51,360.1,pl10,507,Gogolowa: two lines (466 15 481 and 41 6 47)
+51,360.1,v_pl,268,Gogolowa: 268 54 323 on the scan
+52,110.8,pl10,609,Jedłownik: two lines (598 10 626 and 11 10 52)
+52,217.5,tot10,628,Kokoszyce: 601 26 628 on the scan
+52,260.2,de10,120,Leszczyny: 1.000 120 1.228 on the scan
+54,125.2,v_de,11,Sophienthal: 34 11 45 on the scan
+56,114.0,v_pl,208,Żyglinek: 208 94 304 on the scan
+56,242.4,pl10,856,Piaseczna: two lines (835 836 1.782 and 21 33 54)
+56,353.6,pl10,1409,Sucha Góra: two lines (1.407 105 1.512 and 2 — 11)
+61,309.3,de10,11,Chudów: 505 11 516 on the scan
+42,118.2,v_pl,1224,Lędziny: 1.224 83 1.307 on the scan (Kryry's votes had been added in)
+42,118.2,v_de,83,Lędziny: 1.224 83 1.307 on the scan
+42,118.2,v_tot,1307,Lędziny: 1.224 83 1.307 on the scan
+13,324.3,checked,,Hajduki Nowe: two lines (3.100 2.597 6.240 and — 2 2); read right
+14,139.2,checked,,Chropaczów manor: 953 1.656 3.308 as printed (707 neither Polish nor German)
+32,363.1,checked,,Lubliniec: votes 351 2.580 6.939 as printed (the total misprinted)
+33,326.6,checked,,Harbułtowice: two lines (160 — 160 and 2 7 81) as printed
+33,345.7,checked,,Jawornica: 76 108 194 as printed
+33,382.6,checked,,Kalina: 107 86 462 as printed (the total misprinted)
+33,397.9,checked,,Kamienica: 426 89 301 as printed (the total misprinted)
+33,413.0,checked,,Droniowice Małe: 147 313 388 as printed (one of the three misprinted)
+34,429.6,checked,,Steblów: read right with the fix
+35,210.5,checked,,Cieszowa manor: 288 16 205 as printed
+42,174.0,checked,,Łaziska Średnie: 1.290 136 1.406 as printed
+44,185.5,checked,,Kryry manor: 53 2 62 as printed
+44,219.7,checked,,Łaziska Średnie manor: 211 37 373 as printed
+45,255.5,checked,,Ligota Tworkowska: read right with the fix
+51,171.6,checked,,Boguszowice: 596 134 723 as printed
+51,360.1,checked,,Gogolowa: read right with the fixes
+51,402.4,checked,,Gotartowice: 969 44 963 and 49 9 58 as printed
+52,110.8,checked,,Jedłownik: read right with the fix
+52,200.6,checked,,Jastrząb Dolny: 406 51 456 as printed
+54,163.7,checked,,Kamień (Stein): 627 26 454 and 16 7 24 as printed (454 for 654?)
+54,415.3,checked,,Dzimierz manor: 39 27 56 as printed
+55,108.3,checked,,Jastrząb Dolny manor: 68 119 87 as printed
+55,125.4,checked,,Kokoszyce manor: 42 40 184 as printed
+55,488.6,checked,,Jędrysek: two lines (654 24 699 and — 6 40); read right
+56,225.4,checked,,Orzech: 592 131 921 and 21 1 25 as printed
+56,242.4,checked,,Piaseczna: read right with the fix
+56,315.4,checked,,Rybna: 577 249 1.301 as printed
+56,324.1,checked,,Sowice: 113 197 428 as printed
+56,353.6,checked,,Sucha Góra: read right with the fix
+56,413.2,checked,,Tarnowice Stare manor: 12 35 140 as printed
+57,132.0,checked,,Truszczyce manor: 21 15 120 as printed; no votes of its own
+61,475.8,checked,,Chudów manor: 103 16 220 as printed

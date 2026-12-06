@@ -8,8 +8,9 @@ side by side).  Within a panel:
   light dots  people in the group under some scenarios but not all
               (maximum minus minimum): what the scenarios disagree on.
 The title gives the group's total in the mapped area: best estimate and the
-range over the scenarios.  Grey: no locality data yet (volumes still being
-read, Silesia, the Wilno land outside the 1921 census).
+range over the scenarios.  Grey: no 1921 locality data (Upper Silesia, Polish
+only from 1922, and the Wilno land, both outside the 1921 census; cities carried
+by the model alone, Wilno, Katowice and Chorzów, are single points).
 
 Usage: python make_locality_map_1931.py
 Output: outputs/maps/localities_1931_estimate.png
@@ -89,13 +90,13 @@ def main():
             Line2D([], [], marker='o', linestyle='', markersize=4, color=SOFT,
                    label='in the group under some scenarios only'),
             Line2D([], [], marker='s', linestyle='', markersize=7, color='#ececec',
-                   label='no locality data yet')]
+                   label='no 1921 locality census (Upper Silesia, Wilno land)')]
     axes[0].legend(handles=hand, loc='upper left', fontsize=7.4, frameon=False, borderaxespad=0.1,
                    handletextpad=0.3, labelcolor=INK)
 
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
     n_loc, n_pw = len(L), (P.method != 'left out').sum()
-    fig.text(0.01, 1 - 0.12 / H, 'Interwar Poland around 1931: corrected estimate by locality (work in progress)',
+    fig.text(0.01, 1 - 0.12 / H, 'Interwar Poland around 1931: corrected estimate by locality (provisional)',
              fontsize=16, fontweight='bold', va='top')
     fig.text(0.01, 1 - 0.52 / H,
              f'{n_loc:,} localities in {n_pw} powiats, {total31 / 1e6:.1f} million people in 1931. Each locality\'s '

@@ -9,11 +9,21 @@ with `pdftotext -bbox`, so no OCR of our own is needed.
 
 Tabl. 3 (pages 26-54) lists the gminas, two columns of rows per page:
 name, area, farmland, arable land, dwelling buildings 1921 and 1931,
-people 1921 and 1931.  In the Wilno land (Wilno city, Wilno-Troki,
-Oszmiana, Święciany), outside the 1921 census, the '1921' column holds the
-1919 census (footnotes b-e of the table).
+people 1921 and 1931.  The Wilno land (Wilno-Troki, Święciany, most of
+Oszmiana), outside the 1921 census, has no 1921 figure; Tabl. 1 gives its
+1919 census by powiat in footnotes.  A 1921 figure marked 'a' covers only
+the part of a gmina counted in 1921 (Oszmiana, Bieniakonie in Lida).
 Tabl. 1 (pages 11-21) gives the powiat totals, towns and rural gminas
 apart: the check on every gmina row.
+
+Checks: the gminas of 124 of 125 units add up to the printed 1931 total
+(the 125th, Białystok city, lost its Tabl. 1 figure), and those of every
+voivodeship to its printed total.  The 1921 sums differ only where there was
+no 1921 census and in Lida (Tabl. 1's footnoted 134 672 for 133 696).
+Misreads are fixed with the column `fix` saying how: from the scan
+(config/gmin1931_fixes.csv, config/gmin1931_t1_fixes.csv; this copy's
+Tabl. 1 carries corrections by hand), or by `repair`, where one digit or one
+missing figure restores the printed total.
 
 Numbers are right-aligned and thousands are set off by a thin space, which
 the text layer gives as separate words ("9 415 10 565": 9,415 and 10,565,
@@ -22,7 +32,7 @@ columns' right edges are found per page half (where 3-digit groups end),
 and a number is the run of digit groups between two edges.
 
 Usage: python skorowidz_gmin1931.py
-Output: data/processed/gmin1931/gminy_cz1.csv, powiaty_cz1.csv
+Output: data/processed/gmin1931/gminy_cz1.csv, powiaty_cz1.csv, check_cz1.csv
 """
 import html, os, re, subprocess, sys
 import numpy as np, pandas as pd
@@ -82,6 +92,12 @@ def numeric(t):
     return re.sub(r'[^\d,.%]', '', s)
 
 
+def digits_of(t):
+    """t as digits after the OCR confusions, or None."""
+    d = t.translate(TRANS) if t else ''
+    return d if re.fullmatch(r'\d+', d) else None
+
+
 def edges(words, n, lo, hi, min_frac=0.15):
     """Right edges of the number columns in [lo, hi): peaks of the x where
     3-digit groups (or decimals) end.  Returns the n rightmost."""
@@ -106,14 +122,39 @@ def read_numbers(line, E, x_from, tol=7.5):
     space) belong to it.  Groups after the first must have 3 digits."""
     vals, marks, buf = [None] * len(E), '', []
     words = []
-    for w in line:
-        # '224,18' (Polesie p-052, Lenin): two groups of adjacent columns run together
-        m = re.fullmatch(r'(\d{1,3}),(\d{1,3})', w[4])
-        if m and any(w[0] + 4 < e + 2 < w[2] - 4 for e in E):
-            cut = w[0] + (w[2] - w[0]) * len(m.group(1)) / (len(w[4]))
-            words += [(w[0], w[1], cut, w[3], m.group(1)), (cut + 2, w[1], w[2], w[3], m.group(2))]
-        else:
-            words.append(w)
+    for i, w in enumerate(line):
+        t, x0, x1 = w[4], w[0], w[2]
+        cw = (x1 - x0) / max(len(t), 1)
+        at = lambda k: x0 + cw * k                  # x of the k-th character
+        straddle = lambda k: any(abs(at(k) - e) <= 4.5 for e in E) and at(k) - x0 > 3 and x1 - at(k) > 3
+        # '224,18' (Polesie p-052, Lenin), '750^32' (Płock p-028), "014'25" (Łomża
+        # p-045): the groups of two adjacent columns run together over a junk mark
+        # '10244|ll' (Klimontów p-038: 10 244 | 11 578), '19i;i4' (Żółkiewka p-041)
+        cand = []
+        for j in range(1, len(t) - 1):
+            if t[j].isdigit() or not straddle(j):
+                continue
+            for jj in (j + 1, j + 2):
+                le, ri = digits_of(t[:j]), digits_of(t[jj:])
+                if le and ri and len(le) <= 5 and len(ri) <= 3 and re.search(r'\d', t[:j]):
+                    cand.append((min(abs(at(j) - e) for e in E), j, jj, le, ri))
+        if cand:
+            _, j, jj, le, ri = min(cand)
+            words += [(x0, w[1], at(j), w[3], le), (at(jj), w[1], x1, w[3], ri)]
+            continue
+        # '63010' (Lipno p-027: 8 630 | 10 415), '76212147' (Augustów p-043):
+        # digits of two columns with no gap; cut at the column edge, leaving the
+        # thousands group 3 digits long when a leading group stands before it
+        if re.fullmatch(r'\d{4,}', t) and any(x0 + 4 < e < x1 - 4 for e in E):
+            e = min((e for e in E if x0 + 4 < e < x1 - 4), key=lambda e: abs(e - (x0 + x1) / 2))
+            k = int(round((e - x0) / cw))
+            lead = i > 0 and re.fullmatch(r'\d{1,2}', line[i - 1][4]) and x0 - line[i - 1][2] < 6
+            if lead and 2 <= k <= 4:
+                k = 3
+            if 1 <= k < len(t):
+                words += [(x0, w[1], at(k), w[3], t[:k]), (at(k) + 1, w[1], x1, w[3], t[k:])]
+                continue
+        words.append(w)
     for w in words:
         if w[0] < x_from - 2:
             continue
@@ -126,6 +167,9 @@ def read_numbers(line, E, x_from, tol=7.5):
             continue
         if re.search(r'[a-e]$', w[4]):
             marks += w[4][-1]
+        v = re.sub(r'(?<=\d)[,.]$', '', v)          # '394,' (Porzecze p-052)
+        if re.fullmatch(r'\d{1,3}[.,]\d{3}', v):     # '6.466' (Syrniki p-041): areas have one decimal
+            v = re.sub(r'\D', '', v)
         if re.search(r'[,.%]', v):                 # an area or a share
             buf = []; continue
         d = [abs(w[2] - e) for e in E]
@@ -134,6 +178,9 @@ def read_numbers(line, E, x_from, tol=7.5):
         # a leading group close to the edge of a column already filled ('15'
         # of 15 721 just right of the people-1921 edge) starts the next number
         if d[k] <= tol and vals[k] is None:
+            # '2 9641' (Dubienka p-040): a column rule run into the last group
+            if len(buf) >= 2 and len(buf[-1]) == 4 and buf[-1].endswith('1') and w[2] > E[k] + 1:
+                buf[-1] = buf[-1][:3]
             if len(buf) == 1 or (all(len(g) == 3 for g in buf[1:]) and len(buf[0]) <= 3):
                 vals[k] = int(''.join(buf)) if ''.join(buf) else None
             buf = []
@@ -143,14 +190,17 @@ def read_numbers(line, E, x_from, tol=7.5):
 def name_of(line, x_to):
     t = ' '.join(w[4] for w in line if w[2] <= x_to)
     t = re.sub(r'(\s*[.,]\s*){2,}', ' ', t)
-    t = re.sub(r'[|!•»«]', ' ', t)
-    return ' '.join(t.split()).strip(' .,—-')
+    t = re.sub(r'[|!•»«■^"?;<_]', ' ', t)
+    t = ' '.join(t.split()).strip(' .,—-\'’')
+    return re.sub(r'(\s+[.\'’])+$', '', t)
 
 
 POW = re.compile(r'Powiat\s+([^\s—«»]+(?:-\s*[^\s—«»]+)?)', re.I)
 CITY = re.compile(r'Miasto\s+(.+?)\s*[—-]+\s*Vil', re.I)
 VOIV = re.compile(r'WOJEW[ÓO]DZTWO\s+(\S+)')
-TOWNS = re.compile(r'^Mia[s5a][tl]a\b|^Miast\*')
+# 'Miásta — VU les' (p-040), 'miasta — Villes' (p-031); not a footnote's
+# 'miasta Ostrowca dla roku 1921' (p-037)
+TOWNS = re.compile(r'^[Mm]i[aáà][s5a][tl]a\b\s*(?:[—-]|V|W|$)|^Miast\*')
 RURAL = re.compile(r'^Gminy\s+wiej')
 
 
@@ -212,12 +262,21 @@ def unit_key(name):
 HEAD = re.compile(r'[PpRr]o[wv][il1]at|rr?ond|Arr|Miasto\s+[A-ZŁŚŻĆ]\w+.*Vil')
 
 
+def is_head(t):
+    """A powiat or city heading, not a footnote that names one ("c Liczba
+    ludności powiatu Święciany, nieobjętego spisem 1921", p-048)."""
+    t = t.strip()
+    if re.match(r'^\W{0,2}([PpRr]o[wv][il1]at\s|A?rr?ond|Miasto\s+[A-ZŁŚŻĆ]\w+.*Vil)', t):
+        return True
+    return bool(re.search(r'—.*(Arr|rrond)', t)) and len(t.split()) <= 9 and t[:1].isupper()
+
+
 def table3(pg, units):
     """units: Tabl. 1's powiats and city counties in printed order; Tabl. 3
     takes them in the same order, so a heading OCR garbled ("Powiat pło< jki",
     "rowiat makowski") is matched among the next few units only."""
     from rapidfuzz import fuzz
-    rows, powiat, section, ui = [], None, None, 0
+    rows, powiat, section, ui, seat = [], None, None, 0, None
     for p in T3_PAGES:
         words = [w for w in pg[p - 1] if w[1] > head_bottom(pg[p - 1])]   # below the column heads
         peaks = edges(words, 20, 95, 600, min_frac=0.08)
@@ -229,11 +288,14 @@ def table3(pg, units):
             E = E7[3:]
             x_from = E7[2] + 3.5                                # after the arable-land column
             name_to = E7[0] - 20                                # names end before the area column
-            pending = None
+            pending = carry = None
             for L in lines_of(ws):
                 txt = ' '.join(w[4] for w in L)
                 nums, marks = read_numbers(L, E, x_from)
-                if HEAD.search(txt) and not (nums[2] and nums[3]):
+                # a row's 1931 figures set a little higher, on the heading line
+                # above it (Gostynin p-026: 702 and 7 783 on "Miasta — Villes")
+                last, carry = carry, (nums if any(v is not None for v in nums) else None)
+                if is_head(txt) and not (nums[2] and nums[3]):
                     city = bool(re.search(r'Miasto\s+[A-ZŁŚŻĆ]\w+.*Vil', txt))
                     if city:
                         own = plain(re.sub(r'^.*?Miasto\s+', '', txt).split('—')[0].split('Vil')[0]) + ' m'
@@ -242,7 +304,11 @@ def table3(pg, units):
                         own = plain((mm.group(1) + (mm.group(2) or '')) if mm else '')
                     # the heading's own reading if Tabl. 1 knows it; else among the
                     # next few units in printed order ("Powiat pło< jki": płocki)
-                    best = max(((fuzz.ratio(own, k), k) for k in units if k.endswith(' m') == city), default=(0, None))
+                    # two powiats share a name (Szczuczyn, Białystok and Nowogródek
+                    # voivodeships): of equal readings the next in printed order
+                    best = max(((fuzz.ratio(own, k.split('#')[0]), -abs(i - ui), k) for i, k in enumerate(units)
+                                if k.endswith(' m') == city), default=(0, 0, None))
+                    best = (best[0], best[2])
                     if best[0] >= 80:
                         powiat = best[1]
                     else:
@@ -253,35 +319,110 @@ def table3(pg, units):
                         powiat = units[j] if sc >= 60 else (own or None)
                     if powiat in units:
                         ui = units.index(powiat) + 1
+                    ms = re.search(r'\b(?:de|d)\s+([A-ZŁŚŻĆ][^\s.]+)\.?\s*$', txt)
+                    seat = ms.group(1) if ms else None
                     section, pending = ('city' if city else None), None
                     continue
                 m = VOIV.search(txt)
                 if m:
                     continue
                 name = name_of([w for w in L if w[0] < name_to and numeric(w[4]) is None], 1e9)
-                if (TOWNS.match(name) or re.match(r'^Miasto\b(?!\s+[A-ZŁŚŻĆ]\w)', name)) and len(name) < 30 \
-                        and not (nums[2] and nums[3]):
+                # (a heading may carry the next row's figures: Płock p-028)
+                if (TOWNS.match(name) or re.match(r'^Miasto\b(?!\s+[A-ZŁŚŻĆ]\w)', name)) and len(name) < 30:
                     section, pending = 'towns', None; continue
-                if RURAL.match(name) and not (nums[2] and nums[3]):
+                if RURAL.match(name) and len(name) < 30:
                     section, pending = 'rural', None; continue
                 if re.match(r'^(Villes|Communes|Commune|Ville)', name) and not (nums[2] and nums[3]):
                     continue
+                if last and len(last) == len(nums):
+                    nums = [v if v is not None else c for v, c in zip(nums, last)]
                 if not (nums[2] or nums[3]):
+                    # 'Skarżysko - Ka-' / 'mienna' (p-036): the end of the row above's name
+                    if name and name[:1].islower() and len(name.split()) == 1 and rows and rows[-1]['page'] == p \
+                            and rows[-1]['half'] == half and L[0][1] - rows[-1]['y'] < 13 and rows[-1].get('hy'):
+                        rows[-1]['name'] = re.sub(r'\s*-\s*', '-', rows[-1]['name'] + name)
+                        continue
                     if name and not re.match(r'^(Tabl|Superf|Podział|Division|Miasto\s)', name):
                         pending = name                      # a name wrapped onto the next line
+                        nw = [w[4] for w in L if w[0] < name_to and numeric(w[4]) is None]
+                        hyph = bool(nw) and nw[-1].endswith(('-', '\u00ad'))
                     continue
-                if pending and (not name or name[:1].islower()):
-                    pend = pending.rstrip('\u00ad')
-                    name = (pend[:-1] if pend.endswith('-') else pend + ('' if pend != pending else ' ')) + name
-                pending = None
+                # 'Brzostowica' / 'Mała' (p-044)
+                adj = re.match(r'^(Mał[aey]|Wielk[aie]|Star[aey]|Now[aey]|Doln[aey]|Górn[aey]|Duż[aey])$', name)
+                if pending and (not name or name[:1].islower() or adj):
+                    # 'Nowo - Świę-' + 'ciany t' (p-048), 'Michów Lubar-' + 'towski' (p-041)
+                    name = pending.rstrip('\u00ad') + ('' if hyph and not adj else ' ') + re.sub(r'\s+[a-z]$', '', name)
+                    name = re.sub(r'\s*-\s*', '-', name)
+                pending = carry = None
+                # Olkusz (p-036): the seat's row has no name in the text layer
+                if not name and all(v is not None for v in nums):
+                    named = {r['name'] for r in rows if r['unit'] == powiat}
+                    name = seat if section == 'towns' and seat and seat not in named else '?'
                 # footnotes at the foot of the page read as rows
                 # ("fłecka Dąbrowa", Kutno p-027, is a gmina: its row is complete)
-                full = all(v is not None for v in nums)
-                if not name or (name[:1].islower() and not full) or len(name.split()) > 4 or (nums[3] or 0) < 50:
+                full = nums[1] is not None and nums[3] is not None
+                # (a row keeps a figure the text layer lost: Kamieniec Litewski p-051, 1931)
+                if not name or (name[:1].islower() and not full) or len(name.split()) > 4 \
+                        or max(nums[2] or 0, nums[3] or 0) < 50:
                     continue
+                if sum(v is not None for v in nums) < 2:
+                    continue                        # 'En vertu ... 1923' (p-034): a footnote
+                name = re.sub(r'^[a-z|!1]\s+(?=[A-ZŁŚŻĆ])', '', name)     # 'i Hoduciszki' (p-048)
+                nw = [w[4] for w in L if w[0] < name_to and numeric(w[4]) is None]
+                if nums[2] is not None and nums[2] < 50:
+                    nums[2] = None                  # Miadzioł (p-048): 1921 given jointly with Kobylnik
                 rows.append({'page': p, 'half': half, 'y': round(L[0][1], 1), 'unit': powiat,
-                             'section': section, 'name': name, **dict(zip(NUM, nums)), 'marks': marks})
-    return pd.DataFrame(rows)
+                             'section': section, 'name': name, **dict(zip(NUM, nums)), 'marks': marks,
+                             'hy': bool(nw) and nw[-1].endswith(('-', '\u00ad'))})
+    return pd.DataFrame(rows).drop(columns='hy')
+
+
+def apply_fixes(g):
+    """Figures read off the scan where the text layer is wrong
+    (config/gmin1931_fixes.csv)."""
+    f = pd.read_csv(os.path.join(ROOT, 'config', 'gmin1931_fixes.csv'), dtype=str)
+    g = g.copy()
+    g['fix'] = ''
+    for r in f.itertuples():
+        m = (g.page == int(r.page)) & (g.section == r.section) & (g.name == r.name)
+        if m.sum() != 1:
+            print(f'gmin1931 fix not applied, {m.sum()} rows: {tuple(r)}', file=sys.stderr)
+            continue
+        i = g.index[m][0]
+        old = g.at[i, r.field]
+        g.at[i, r.field] = r.value if r.field == 'name' else float(r.value)
+        g.at[i, 'fix'] += f'{r.field} {old}->{r.value} (scan); '
+    return g
+
+
+def apply_t1_fixes(t1):
+    """Tabl. 1 figures the text layer lost or misread, and printed figures
+    corrected by hand in this copy (config/gmin1931_t1_fixes.csv)."""
+    f = pd.read_csv(os.path.join(ROOT, 'config', 'gmin1931_t1_fixes.csv'), dtype=str)
+    t1 = t1.copy()
+    for r in f.itertuples():
+        m = (t1.level == 'powiat') & (t1.unit == r.unit) & (t1.section == r.section)
+        if m.sum() != 1:
+            print(f'Tabl. 1 fix not applied, {m.sum()} rows: {tuple(r)}', file=sys.stderr)
+            continue
+        t1.loc[m, r.field] = float(r.value)
+    return t1
+
+
+def city_rows(g, t1):
+    """City counties: their figures from Tabl. 1 (the Tabl. 3 lines of the
+    big cities are often garbled: '186 497' for Sosnowiec's 86 497)."""
+    cities = t1[(t1.level == 'powiat') & (t1.section == 'all') & (t1.unit.str.endswith(' m') | (t1.unit == 'mstwarszawa'))]
+    own = g[g.unit.isin(cities.unit)].drop_duplicates('unit').set_index('unit')
+    g = g[~(g.unit.isin(cities.unit) | g.unit.isna())]
+    add = pd.DataFrame({'page': cities.page, 'unit': cities.unit, 'section': 'city', 'name': cities.name,
+                        **{k: cities[k] for k in NUM}, 'fix': 'from Tabl. 1'})
+    for k in NUM:                                   # Białystok 1931 (Tabl. 1 line lost it)
+        miss = add[k].isna() & add.unit.isin(own.index)
+        if miss.any():
+            add.loc[miss, k] = add.loc[miss, 'unit'].map(own[k]).astype(float)
+            add.loc[miss, 'fix'] += f'; {k} from Tabl. 3'
+    return pd.concat([g, add], ignore_index=True)
 
 
 def table1(pg):
@@ -293,19 +434,23 @@ def table1(pg):
         if E is None:
             print(f'Tabl. 1 page {p}: no column fit {peaks}', file=sys.stderr)
             continue
-        E = E[-4:]
+        E5, E = E, E[-4:]
         cur = None
         for L in lines_of(words):
             nums, _ = read_numbers(L, E, E[0] - 45)
+            # the number of gminas, right-aligned about 46 pt left of the area's edge
+            cnt = [int(v) for w in L if E5[0] - 56 <= w[2] <= E5[0] - 38 and w[0] > 170
+                   and (v := numeric(w[4])) and re.fullmatch(r'\d{1,3}', v)]
+            n_gm = cnt[-1] if cnt else None
             name = name_of(L, 175)
             if not any(nums) or not name or name[:1].islower() or re.search(r'ludno|chiffre|Bez ', name):
                 continue
             if name.startswith('Woj'):
                 voiv, cur = name, None
                 rows.append({'page': p, 'level': 'voiv', 'voiv': voiv, 'unit': None, 'section': 'all', 'name': name,
-                             **dict(zip(NUM, nums))})
+                             'n_gm': n_gm, **dict(zip(NUM, nums))})
                 continue
-            if TOWNS.match(name) or name.startswith('Miaata'):
+            if re.match(r'^[Mm]i[aáà][s5a][tl]a\b|^Miast\*', name) or name.startswith('Miaata'):
                 sec = 'towns'
             elif RURAL.match(name):
                 sec = 'rural'
@@ -313,9 +458,82 @@ def table1(pg):
                 continue
             else:
                 sec, cur = 'all', unit_key(name)
+                if any(r['unit'] == cur and r['voiv'] != voiv for r in rows):
+                    cur += '#2'                     # Szczuczyński of Nowogródek
             rows.append({'page': p, 'level': 'powiat' if cur else 'voiv', 'voiv': voiv, 'unit': cur,
-                         'section': sec, 'name': name, **dict(zip(NUM, nums))})
+                         'section': sec, 'name': name, 'n_gm': n_gm, **dict(zip(NUM, nums))})
     return pd.DataFrame(rows)
+
+
+def digit_shifts(v, D):
+    """Values v - D that differ from v in one digit (the OCR swapped a digit),
+    or lose a leading digit ('114 314' for 14 314)."""
+    s, out = str(int(v)), []
+    if D <= 0 or v - D <= 0:
+        return out if D >= 0 or v - D <= 0 else [v - D] if len(str(int(v - D))) == len(s) and \
+            sum(a != b for a, b in zip(s, str(int(v - D)))) == 1 else out
+    t = str(int(v - D))
+    if len(t) == len(s) and sum(a != b for a, b in zip(s, t)) == 1:
+        out.append(v - D)
+    if len(t) == len(s) - 1 and s[1:] == t:
+        out.append(v - D)
+    return out
+
+
+def repair(g, t1):
+    """Misreads that the printed totals give away, fixed and logged in `fix`:
+    (1) a footnote mark read as a last digit ('4 102a' as 41020, Krewo p-047)
+    or a rule as one (Mosty 6511 for 651), seen as a 1921 figure ten times
+    too large beside its 1931 one; (2) one wrong digit or a leading digit too
+    many, when a section's sum is off by exactly that and only one row can
+    take the change; (3) one missing figure in a section, as the printed total
+    less the rest."""
+    g = g.copy()
+    for a, b in (('pop21', 'pop31'), ('bld21', 'bld31')):
+        r = g[b] / g[a]
+        bad = (r < 0.3) & g[a].notna() & g[b].notna()
+        for i in g.index[bad]:
+            v = int(g.at[i, a]) // 10
+            if 0.6 <= g.at[i, b] / v <= 3:
+                g.loc[i, 'fix'] += f'{a} {int(g.at[i, a])}->{v}; '
+                g.at[i, a] = v
+    tot = t1[t1.level == 'powiat'].pivot_table(index='unit', columns='section', values=['pop21', 'pop31'],
+                                                aggfunc='first')
+    for (u, sec), sub in g[g.section.isin(['towns', 'rural'])].groupby(['unit', 'section']):
+        for y, o in (('pop21', 'pop31'), ('pop31', 'pop21')):
+            if u not in tot.index:
+                continue
+            row = tot.loc[u]
+            other = 'rural' if sec == 'towns' else 'towns'
+            targets = {row.get((y, sec))}
+            if pd.notna(row.get((y, 'all'))):
+                targets.add(row.get((y, 'all')) - (row.get((y, other)) if pd.notna(row.get((y, other))) else 0))
+            targets = {t for t in targets if pd.notna(t)}
+            ssum = sub[y].sum()
+            if not targets or ssum in targets:
+                continue
+            done = False
+            for t in sorted(targets):
+                D = ssum - t
+                cand = [(i, nv) for i in sub.index if pd.notna(sub.at[i, y]) for nv in digit_shifts(sub.at[i, y], D)
+                        if pd.isna(sub.at[i, o]) or 0.5 <= (nv / sub.at[i, o]) ** (1 if y == 'pop31' else -1) <= 3]
+                if len(cand) == 1:
+                    i, nv = cand[0]
+                    g.loc[i, 'fix'] += f'{y} {int(g.at[i, y])}->{int(nv)} (sum); '
+                    g.at[i, y] = nv
+                    done = True
+                    break
+                miss = sub.index[sub[y].isna() & sub[o].notna()]
+                if len(miss) == 1 and D < 0:
+                    i = miss[0]
+                    if 0.3 <= ((-D) / sub.at[i, o]) ** (1 if y == 'pop21' else -1) <= 3:
+                        g.at[i, y] = -D
+                        g.loc[i, 'fix'] += f'{y} from the printed total; '
+                        done = True
+                        break
+            if done:
+                sub = g.loc[sub.index]
+    return g
 
 
 def check(g, t1):
@@ -325,21 +543,36 @@ def check(g, t1):
         sub = g[g.unit == r.unit]
         if r.section != 'all':
             sub = sub[sub.section == r.section]
-        out.append({'unit': r.unit, 'section': r.section, 'n': len(sub), 'pop21_t1': r.pop21,
+        out.append({'unit': r.unit, 'section': r.section, 'n': len(sub), 'n_t1': r.n_gm, 'pop21_t1': r.pop21,
                     'pop21_sum': sub.pop21.sum(min_count=1), 'pop31_t1': r.pop31, 'pop31_sum': sub.pop31.sum()})
     c = pd.DataFrame(out)
-    c['ok21'] = c.pop21_t1 == c.pop21_sum
-    c['ok31'] = c.pop31_t1 == c.pop31_sum
+    # Tabl. 1's own misreads ("6 273" for 61 273): a sum also checks against
+    # the other two printed figures of its powiat (all = towns + rural)
+    for y in ('21', '31'):
+        w = c.pivot_table(index='unit', columns='section', values='pop%s_t1' % y, aggfunc='first')
+        for sec in ('all', 'towns', 'rural'):
+            if sec not in w:
+                w[sec] = np.nan
+        alt = {'all': w.towns.fillna(0) + w.rural.fillna(0),
+               'towns': w['all'] - w.rural.fillna(0), 'rural': w['all'] - w.towns.fillna(0)}
+        c['alt%s' % y] = [alt[r.section].get(r.unit, np.nan) for r in c.itertuples()]
+        s_, t_ = c['pop%s_sum' % y], c['pop%s_t1' % y]
+        # or towns and rural sums together make the printed powiat total
+        ss = c[c.section != 'all'].groupby('unit')['pop%s_sum' % y].sum()
+        both = c.unit.map(ss) == c.unit.map(w['all'])
+        c['ok%s' % y] = (s_ == t_) | (s_ == c['alt%s' % y]) | ((c.section != 'all') & both)
     return c
 
 
 def main():
     pg = pages()
-    t1 = table1(pg)
+    t1 = apply_t1_fixes(table1(pg))
     units = list(dict.fromkeys(t1[(t1.level == 'powiat') & (t1.section == 'all')].unit))
     g = table3(pg, units)
     t1['voiv'] = t1.voiv.ffill()
+    g = city_rows(repair(apply_fixes(g), t1), t1)
     g['voiv'] = g.unit.map(t1.drop_duplicates('unit').set_index('unit').voiv)
+    g.loc[g.unit == 'mstwarszawa', 'voiv'] = 'M. st. Warszawa'
     c = check(g, t1)
     os.makedirs(OUT, exist_ok=True)
     g.to_csv(os.path.join(OUT, 'gminy_cz1.csv'), index=False)
@@ -349,6 +582,12 @@ def main():
     a = c[c.section == 'all']
     print(f'units whose gminas add up to the printed total: 1931 {a.ok31.sum()} of {len(a)}, '
           f'1921 {a.ok21.sum()} of {len(a)}')
+    v = t1[(t1.level == 'voiv') & (t1.section == 'all') & t1.n_gm.notna()].set_index('voiv')
+    s = g.groupby('voiv')[['pop21', 'pop31']].sum()
+    print('voivodeships whose gminas add up to the printed total: 1931',
+          int((s.pop31 == v.pop31.reindex(s.index)).sum()), 'of', len(s), '; 1921',
+          int((s.pop21 == v.pop21.reindex(s.index)).sum()), '(Wilno land: no 1921 census; Lida: a footnoted figure)')
+    print(f'{len(g)} rows, {(g.fix.fillna('') != '').sum()} with a logged fix; 1931 total {int(g.pop31.sum()):,}')
 
 
 if __name__ == '__main__':

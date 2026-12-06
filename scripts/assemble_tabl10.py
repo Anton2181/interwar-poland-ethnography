@@ -19,6 +19,10 @@ Checks and repairs, in order:
   * Ogółem = sum of religion blocks; an Ogółem that disagrees is replaced by
     the sum when all its religion blocks are verified, otherwise flagged.
 
+Blocks the OCR could not read are taken from config/tabl10_manual.csv (the
+"razem" row read from the scan; m and k are left empty), after checking that
+each row adds up; they replace the OCR's blocks and count as verified.
+
 Usage: python assemble_tabl10.py <volume> [--cols N]
 Output: data/processed/tabl10/<volume>.csv (long format) and a report on stdout.
 """
@@ -166,7 +170,7 @@ def sum_checks(tab, report):
                 tab[(s, 'total')] = {'v': ssum, 'verified': True, 'status': 'derived_sum', 'page': ''}
             continue
         diff = O['v'] - ssum
-        if np.abs(diff).max() == 0:
+        if np.nanmax(np.abs(diff)) == 0:     # NaN: rows a hand-read block lacks
             if not O['verified']:
                 O['verified'] = True; O['status'] += '|sum_ok'
             continue
@@ -200,7 +204,7 @@ def area_checks(tab):
             d = T['v'] - R['v']
             if (d >= 0).all():
                 tab[('urban', r)] = {'v': d, 'verified': True, 'status': 'derived_t-r', 'page': ''}
-        elif good(T) and good(U) and good(R) and not np.allclose(T['v'], U['v'] + R['v']):
+        elif good(T) and good(U) and good(R) and not np.allclose(T['v'], U['v'] + R['v'], equal_nan=True):
             for e in (T, U, R):
                 if 'conflict' not in e['status']:
                     e['status'] += '|conflict_t!=u+r'
@@ -250,6 +254,24 @@ def parent_bounds(tab, report):
             e['status'] += '|exceeds_parent'
             report.append(f'{s}/{r}: {int(over.sum())} cells exceed the {PARENT[s]} section, block flagged')
 
+def manual_blocks(vol, lang):
+    """Blocks read from the scan by hand (config/tabl10_manual.csv): the r row
+    only, checked to add up; m and k rows are NaN."""
+    f = os.path.join(ROOT, 'config', 'tabl10_manual.csv')
+    if not os.path.exists(f):
+        return {}
+    m = pd.read_csv(f)
+    m = m[m.volume == vol]
+    out = {}
+    for r in m.itertuples():
+        row = np.array([getattr(r, c) for c in lang], dtype=float)
+        if row[0] != row[1:].sum():
+            raise ValueError(f'tabl10_manual: {vol} {r.section} {r.religion}: {row[1:].sum():.0f} != {row[0]:.0f}')
+        v = np.full((3, len(lang)), np.nan)
+        v[0] = row
+        out[(r.section, r.religion)] = {'v': v, 'verified': True, 'status': 'manual', 'page': r.page}
+    return out
+
 def main():
     vol = sys.argv[1]
     blocks = assign_sections([b for b in load_blocks(vol) if b['rel']])
@@ -262,6 +284,7 @@ def main():
             continue
         tab[key] = {'v': arr(b), 'verified': bool(b['verified']), 'status': 'ocr' if b['verified'] else 'ocr_unverified',
                     'page': b['page']}
+    tab.update(manual_blocks(vol, lang))
     secs = sorted({s for s, _ in tab}, key=SECTIONS.index)
     # countryside vs towns > 20k: if a section labelled urban20k equals total - urban it is rural
     if 'urban20k' in secs and 'rural' not in secs:

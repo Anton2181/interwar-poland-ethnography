@@ -5,7 +5,9 @@ Sources: DjVu page files (kpbc.umk.pl downloads) or JPEG page renderings
 (Tabl. 10/11/12), and Tabl. 11 and 12 pages are processed; results go to
 data/interim/census1931/<volume>/<page>.json.
 
-Usage: python run_tables.py <volume_name> <page files or dir> ...
+Usage: python run_tables.py <volume_name> <page files or dir> ... [--table=N]
+  --table=N  take every page given as Tabl. N (a page whose heading the OCR
+             could not read, e.g. Stanisławów p054, a Tabl. 10 page)
 """
 import json, os, re, subprocess, sys, tempfile, time
 os.environ.setdefault('OMP_THREAD_LIMIT', '1')
@@ -87,6 +89,10 @@ def main():
             try:
                 img = to_image(f, tmp)
                 num, head = table_id(img)
+                forced = next((int(x.split('=', 1)[1]) for x in sys.argv if x.startswith('--table=')), None)
+                if forced is not None and num != forced:
+                    head = f'[taken as Tabl. {forced}; heading read as {num}] ' + head
+                    num = forced
             except Exception as e:   # unreadable file (e.g. a saved HTTP error page): record, go on
                 print(f'{vol} {stem}: ERROR unreadable page {e!r}', flush=True)
                 json.dump({'volume': vol, 'source_file': os.path.relpath(f, ROOT), 'error': repr(e)},

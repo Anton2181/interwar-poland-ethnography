@@ -60,7 +60,7 @@ def load_tabl10_seeds(section='total'):
         d = d[(d.section == section) & (d.sex == 'r') & (d.language != 'total')]
         if d.empty:              # this section's pages not read yet (e.g. Kielce: rural only)
             continue
-        ok =d.status.astype(str).apply(lambda st: (st.split('|')[0] in ('ocr', 'anchor_ok', 'replaced_by_sum')
+        ok = d.status.astype(str).apply(lambda st: (st.split('|')[0] in ('ocr', 'anchor_ok', 'replaced_by_sum', 'manual')
                                                     or st.startswith('derived') or 'soft_ok' in st)
                                         and 'conflict' not in st and 'vs_anchor' not in st
                                         and 'exceeds_parent' not in st and 'anchor_mismatch' not in st)

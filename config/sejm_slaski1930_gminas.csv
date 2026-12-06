@@ -1,0 +1,16 @@
+unit,name,rows,note
+katowicki,Brzęczkowice,p12y239.8 p12y252.6,two rows printed: Brzęczkowice and Brzęczkowice (Słupna)
+katowicki,Rozdzień-Szopienice,p11y528.2 p11y540.6,Rozdzień and Szopienice voted apart in 1930
+katowicki,Siemianowice Śląskie,p11y428.8,Siemianowice
+pszczynski,Hołdunów,p6y480.7,printed or read 'Kołdunów'
+pszczynski,Goławiec,p6y418.1,read 'Galowice' (between Golasowice and Góra in the alphabetical list)
+pszczynski,Łaziska Górne,p7y133.9 p7y146.8,two rows printed as Łaziska Górne
+rybnicki,Kamień,p9y324.0,Kamień nad Rzeką ('Kamień Nad Rz')
+rybnicki,Niewiadom Górny,p10y230.8,Niewiadom
+swietochlowicki,Bytom Nowy,p13y74.9,Nowy Bytom
+swietochlowicki,Hajduki Wielkie,p13y150.7,W. Hajduki
+tarnogorski,Żyglinek,p13y526.6,shares the row of Żyglin (no row of its own)
+pszczynski,Paniowy,p12y316.4,in the Katowice district
+rybnicki,Paniówki,p12y382.8,in the Katowice district
+rybnicki,Skrbeńsko,p10y561.3 p9y197.0,"Skrbeńsko and Gołkowice, as in 1910 (config/plebiscite1921_gminas.csv)"
+rybnicki,Ruptawa,p10y510.9 p10y523.7,Ruptawa and Ruptawiec

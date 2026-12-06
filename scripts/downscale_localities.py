@@ -28,8 +28,11 @@ religions = sum of nationalities) and a geocoded point:
    under 5 %, the located points are taken for geocoding spill and left out.
    A powiat without a 1921 figure in the base table (Silesia; the Wilno land
    outside the 1921 census) gets one from 1931 at the national growth rate.
-4. The Wilno land (Wilno-Troki, Oszmiana, Święciany) has no 1921 localities:
-   its 1931 gminas stand in for them (gmina_points).
+4. The Wilno land (Wilno-Troki, Oszmiana, Święciany) and Upper Silesia have
+   no 1921 localities: their 1931 gminas stand in for them (gmina_points).
+   In Upper Silesia the Polish and German people of each powiat are spread
+   over its gminas by the 1910 census, the 1921 plebiscite and the 1930
+   Silesian Sejm election (plebiscite_index, tilt).
 
 Assumes the unlocated or unverified localities of a powiat have the same
 composition as the located ones.
@@ -199,30 +202,42 @@ MERGED_1934 = {('katowicki', 'Chorzów'), ('swietochlowicki', 'Hajduki Nowe')}
 
 
 def plebiscite_index():
-    """Upper Silesian gminas: (unit, section, name) -> how German the gmina was
-    before the partition, as a log-odds (plebiscite_gminas.py): the mean of
-    the log-odds of German in the 1910 census (mother tongue, of all people)
-    and of the votes for Germany in the plebiscite of 1921, each with half a
-    person added either way.  The census counts language and the vote
-    allegiance (swollen by out-voters, born there and living in Germany);
-    the mean keeps either's peculiarities from deciding alone.  A gmina whose
-    matched 1910 people are under a quarter of its 1931 people (Świerklaniec,
-    from the Neudeck manor alone) gets none: what it was in 1910 is too small
-    a part of what it is."""
-    f = os.path.join(ROOT, 'data', 'processed', 'plebiscite1921', 'gminas.csv')
-    g = pd.read_csv(f)
-    base10 = np.maximum(g.tot10, g.pl10 + g.de10)
-    g = g[~(g.pop31 > 4 * base10)]
-    base10 = base10[g.index]
-    s10 = (g.de10 + 0.5) / (base10 + 1)
-    sv = (g.v_de + 0.5) / (g.v_pl + g.v_de + 1)
-    lo = pd.concat([np.log(s10 / (1 - s10)), np.log(sv / (1 - sv))], axis=1).mean(axis=1, skipna=True)
+    """Upper Silesian gminas: (unit, section, name) -> how German the gmina
+    was, as a log-odds: the mean of three log-odds, each with half a person
+    added either way:
+      - German in the 1910 census (mother tongue, of all people) and
+      - the votes for Germany in the plebiscite of 1921, of the votes for
+        either side (plebiscite_gminas.py);
+      - the German lists in the Silesian Sejm election of 11 May 1930 (the
+        Deutsche Wahlgemeinschaft and the German Social Democrats), of the
+        valid votes (sejm_slaski1930_gminas.py).
+    The census counts language and the votes allegiance: in 1921 swollen by
+    out-voters, born there and living in Germany; in 1930 cast after the
+    partition, after the emigration of 1922, by the people who stayed.  The
+    mean keeps any one's peculiarities from deciding alone; a gmina takes
+    the mean of those it has.  A source whose matched people are under a
+    quarter of what the gmina's 1931 people would give (1910 people under a
+    quarter of the 1931 people; valid votes of 1930 under a quarter of the
+    median ratio of valid votes to people) is left out for that gmina
+    (in 1910 Wełnowiec, and Świerklaniec, which has only the Neudeck manor;
+    none in 1930): what was counted then is too small a part of what it is."""
+    key = ['unit', 'section', 'name']
+    p = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'plebiscite1921', 'gminas.csv'))
+    base10 = np.maximum(p.tot10, p.pl10 + p.de10)
+    thin = p.pop31 > 4 * base10
+    p['s10'] = ((p.de10 + 0.5) / (base10 + 1)).where(~thin)
+    p['s21'] = ((p.v_de + 0.5) / (p.v_pl + p.v_de + 1)).where(~thin)
+    h = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'sejm_slaski1930', 'gminas_1931.csv'))
+    thin = h.valid < 0.25 * (h.valid / h.pop31).median() * h.pop31
+    h['s30'] = ((h.de + 0.5) / (h.valid + 1)).where(~thin)
+    g = p[key + ['s10', 's21']].merge(h[key + ['s30']], on=key, how='outer', validate='1:1')
+    lo = pd.concat([np.log(g[c] / (1 - g[c])) for c in ['s10', 's21', 's30']], axis=1).mean(axis=1, skipna=True)
     return {(u, s, n): v for u, s, n, v in zip(g.unit, g.section, g.name, lo) if pd.notna(v)}
 
 
 def tilt(G, x, mask, w, i_pl=M.GROUPS.index('pl'), i_de=M.GROUPS.index('de')):
     """Shares the Polish and German people of a powiat's towns (or of its
-    countryside) out among its gminas by their pre-partition log-odds x:
+    countryside) out among its gminas by their log-odds x (plebiscite_index):
     German = (Polish + German) * logistic(x + b), with one b for all, found so
     that the part's German total is kept.  A gmina's row total and the other
     groups stay as they were; a gmina without an index takes the part's mean
@@ -266,9 +281,9 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
     Within each part, people are shared out by the gminas' 1931 populations,
     so the composition is uniform across a powiat's rural gminas: the 1931
     census has no finer figures here.  In Upper Silesia, the part's Polish
-    and German people are then shared out by how German each gmina was before
-    the partition, in the 1910 census and the 1921 plebiscite
-    (plebiscite_index, tilt): the powiat's totals are the model's, only
+    and German people are then shared out by how German each gmina was in
+    the 1910 census, the 1921 plebiscite and the Silesian Sejm election of
+    1930 (plebiscite_index, tilt): the powiat's totals are the model's, only
     their spread among the gminas comes from the earlier sources.  The few
     1921 localities of these powiats (parts counted in 1921, and geocoding
     spill) are replaced."""
@@ -296,7 +311,7 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
         town = (gm.section == 'towns').to_numpy()
         w = gm.pop31.to_numpy(float)
         voiv = pw.loc[pw.powiat34 == P, 'voiv34'].iloc[0]
-        # Upper Silesia: how German each gmina was in 1910 and 1921
+        # Upper Silesia: how German each gmina was in 1910, 1921 and 1930
         x = np.array([pleb.get((u, r.section, r.name), np.nan) for r in gm.itertuples()]) \
             if region == 'silesia' else None
         pts = [{'vol': '(gmina 1931)', 'powiat': None, 'gmina': r.name, 'kind': 'miasto' if t else 'gmina',

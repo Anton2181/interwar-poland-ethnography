@@ -1,0 +1,229 @@
+page,y,field,value,note
+12,459.7,no,1,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,registered,43762,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,cast,41249,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,inv_local,208,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,inv_main,208,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,valid,41040,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l1,3861,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l2,394,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l3,3224,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l4,1370,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l6,2979,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l7,3682,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l8,4541,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l10,5,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l11,18746,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l12,472,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l13,185,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,l14,1581,Królewska Huta row garbled in the text layer: read from the scan (adds up to 41040)
+12,459.7,name,Królewska Huta,
+13,163.7,registered,6256,read from the scan (section adds up to its Ogółem 99586)
+11,478.8,drop,,first of two rows printed as Bielszowice (no. 7: 1508 registered); the printed Ogółem of the section leaves it out (sum without it = 208595 exactly)
+7,337.4,valid,149,valid votes printed swapped with Podlesie (1822); lists and cast give 149
+7,350.3,valid,1822,valid votes printed swapped with Pniowek (149); lists and cast less invalid give 1822
+8,365.0,valid,3524,read from the scan; the row adds up
+8,535.5,valid,1113,printed valid 1119; lists and cast less invalid give 1113
+8,535.5,l2,204,printed valid 1119; lists and cast less invalid give 1113
+9,59.9,cast,1030,cast read from the scan
+10,116.8,checked,,"printed cast 326 against 236 valid votes and no invalid: a misprint, left as printed"
+12,163.5,valid,3008,"valid read from the scan (3008, as the lists and cast less invalid)"
+9,38.5,l1,253,read from the scan; the row adds up
+9,38.5,l2,3,read from the scan; the row adds up
+9,38.5,l3,23,read from the scan; the row adds up
+9,38.5,l4,0,read from the scan; the row adds up
+9,38.5,l5,0,read from the scan; the row adds up
+9,38.5,l6,6,read from the scan; the row adds up
+9,38.5,l7,2,read from the scan; the row adds up
+9,38.5,l8,94,read from the scan; the row adds up
+9,38.5,l9,71,read from the scan; the row adds up
+9,38.5,l10,283,read from the scan; the row adds up
+9,38.5,l11,0,read from the scan; the row adds up
+9,38.5,l12,2,read from the scan; the row adds up
+9,38.5,l13,21,read from the scan; the row adds up
+9,38.5,l14,5,read from the scan; the row adds up
+9,38.5,l15,0,read from the scan; the row adds up
+9,48.6,l1,725,read from the scan; the row adds up
+9,48.6,l2,240,read from the scan; the row adds up
+9,48.6,l3,2,read from the scan; the row adds up
+9,48.6,l4,5,read from the scan; the row adds up
+9,48.6,l5,0,read from the scan; the row adds up
+9,48.6,l6,0,read from the scan; the row adds up
+9,48.6,l7,0,read from the scan; the row adds up
+9,48.6,l8,419,read from the scan; the row adds up
+9,48.6,l9,35,read from the scan; the row adds up
+9,48.6,l10,799,read from the scan; the row adds up
+9,48.6,l11,18,read from the scan; the row adds up
+9,48.6,l12,0,read from the scan; the row adds up
+9,48.6,l13,0,read from the scan; the row adds up
+9,48.6,l14,3,read from the scan; the row adds up
+9,48.6,l15,0,read from the scan; the row adds up
+9,71.8,cast,649,read from the scan; the row adds up
+9,71.8,l1,184,read from the scan; the row adds up
+9,71.8,l2,79,read from the scan; the row adds up
+9,71.8,l3,0,read from the scan; the row adds up
+9,71.8,l4,8,read from the scan; the row adds up
+9,71.8,l5,0,read from the scan; the row adds up
+9,71.8,l6,11,read from the scan; the row adds up
+9,71.8,l7,0,read from the scan; the row adds up
+9,71.8,l8,136,read from the scan; the row adds up
+9,71.8,l9,115,read from the scan; the row adds up
+9,71.8,l10,110,read from the scan; the row adds up
+9,71.8,l11,0,read from the scan; the row adds up
+9,71.8,l12,0,read from the scan; the row adds up
+9,71.8,l13,0,read from the scan; the row adds up
+9,71.8,l14,5,read from the scan; the row adds up
+9,71.8,l15,0,read from the scan; the row adds up
+9,349.7,l1,250,read from the scan; the row adds up
+9,349.7,l2,1,read from the scan; the row adds up
+9,349.7,l3,8,read from the scan; the row adds up
+9,349.7,l4,2,read from the scan; the row adds up
+9,349.7,l5,0,read from the scan; the row adds up
+9,349.7,l6,0,read from the scan; the row adds up
+9,349.7,l7,0,read from the scan; the row adds up
+9,349.7,l8,32,read from the scan; the row adds up
+9,349.7,l9,13,read from the scan; the row adds up
+9,349.7,l10,40,read from the scan; the row adds up
+9,349.7,l11,0,read from the scan; the row adds up
+9,349.7,l12,1,read from the scan; the row adds up
+9,349.7,l13,3,read from the scan; the row adds up
+9,349.7,l14,0,read from the scan; the row adds up
+9,349.7,l15,0,read from the scan; the row adds up
+9,413.3,l1,155,read from the scan; the row adds up
+9,413.3,l2,1,read from the scan; the row adds up
+9,413.3,l3,0,read from the scan; the row adds up
+9,413.3,l4,12,read from the scan; the row adds up
+9,413.3,l5,0,read from the scan; the row adds up
+9,413.3,l6,0,read from the scan; the row adds up
+9,413.3,l7,0,read from the scan; the row adds up
+9,413.3,l8,62,read from the scan; the row adds up
+9,413.3,l9,21,read from the scan; the row adds up
+9,413.3,l10,78,read from the scan; the row adds up
+9,413.3,l11,0,read from the scan; the row adds up
+9,413.3,l12,0,read from the scan; the row adds up
+9,413.3,l13,0,read from the scan; the row adds up
+9,413.3,l14,0,read from the scan; the row adds up
+9,413.3,l15,0,read from the scan; the row adds up
+9,426.0,l1,97,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l2,7,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l3,14,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l4,1,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l5,0,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l6,3,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l7,0,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l8,31,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l9,23,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l10,84,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l11,4,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l12,0,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l13,0,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l14,0,read from the scan; the lists as printed add up to 264 against 284 valid
+9,426.0,l15,0,read from the scan; the lists as printed add up to 264 against 284 valid
+9,488.3,l1,88,read from the scan; the row adds up
+9,488.3,l2,0,read from the scan; the row adds up
+9,488.3,l3,0,read from the scan; the row adds up
+9,488.3,l4,0,read from the scan; the row adds up
+9,488.3,l5,0,read from the scan; the row adds up
+9,488.3,l6,0,read from the scan; the row adds up
+9,488.3,l7,0,read from the scan; the row adds up
+9,488.3,l8,19,read from the scan; the row adds up
+9,488.3,l9,3,read from the scan; the row adds up
+9,488.3,l10,1,read from the scan; the row adds up
+9,488.3,l11,0,read from the scan; the row adds up
+9,488.3,l12,0,read from the scan; the row adds up
+9,488.3,l13,0,read from the scan; the row adds up
+9,488.3,l14,0,read from the scan; the row adds up
+9,488.3,l15,0,read from the scan; the row adds up
+9,513.0,l1,287,read from the scan; the row adds up
+9,513.0,l2,8,read from the scan; the row adds up
+9,513.0,l3,0,read from the scan; the row adds up
+9,513.0,l4,1,read from the scan; the row adds up
+9,513.0,l5,0,read from the scan; the row adds up
+9,513.0,l6,0,read from the scan; the row adds up
+9,513.0,l7,0,read from the scan; the row adds up
+9,513.0,l8,52,read from the scan; the row adds up
+9,513.0,l9,31,read from the scan; the row adds up
+9,513.0,l10,85,read from the scan; the row adds up
+9,513.0,l11,0,read from the scan; the row adds up
+9,513.0,l12,0,read from the scan; the row adds up
+9,513.0,l13,0,read from the scan; the row adds up
+9,513.0,l14,4,read from the scan; the row adds up
+9,513.0,l15,0,read from the scan; the row adds up
+9,146.3,l1,162,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l2,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l3,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l4,41,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l5,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l6,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l7,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l8,56,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l9,108,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l10,156,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l11,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l12,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l13,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l14,0,read from the scan; the lists as printed add up to 523 against 530 valid
+9,146.3,l15,0,read from the scan; the lists as printed add up to 523 against 530 valid
+10,129.4,l1,205,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l2,0,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l3,2,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l4,37,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l5,4,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l6,28,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l7,0,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l8,117,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l9,298,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l10,210,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l11,1,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l12,3,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l13,14,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l14,0,read from the scan; the lists as printed add up to 919 against 915 valid
+10,129.4,l15,0,read from the scan; the lists as printed add up to 919 against 915 valid
+10,370.7,l1,157,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l2,8,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l3,0,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l4,137,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l5,1,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l6,110,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l7,0,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l8,27,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l9,16,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l10,234,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l11,0,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l12,2,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l13,0,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l14,0,read from the scan; the lists as printed add up to 692 against 686 valid
+10,370.7,l15,0,read from the scan; the lists as printed add up to 692 against 686 valid
+11,358.8,l1,3639,read from the scan; the row adds up
+11,358.8,l2,637,read from the scan; the row adds up
+11,358.8,l3,21,read from the scan; the row adds up
+11,358.8,l4,9,read from the scan; the row adds up
+11,358.8,l5,0,read from the scan; the row adds up
+11,358.8,l6,34,read from the scan; the row adds up
+11,358.8,l7,27,read from the scan; the row adds up
+11,358.8,l8,1266,read from the scan; the row adds up
+11,358.8,l9,1074,read from the scan; the row adds up
+11,358.8,l10,2897,read from the scan; the row adds up
+11,358.8,l11,73,read from the scan; the row adds up
+11,358.8,l12,31,read from the scan; the row adds up
+11,358.8,l13,5,read from the scan; the row adds up
+11,358.8,l14,256,read from the scan; the row adds up
+11,358.8,l15,0,read from the scan; the row adds up
+11,403.1,l8,11876,read from the scan; the row adds up
+12,176.3,l1,380,read from the scan; the row adds up
+12,176.3,l2,24,read from the scan; the row adds up
+12,176.3,l3,204,read from the scan; the row adds up
+12,176.3,l4,88,read from the scan; the row adds up
+12,176.3,l5,364,read from the scan; the row adds up
+12,176.3,l6,3,read from the scan; the row adds up
+12,176.3,l7,165,read from the scan; the row adds up
+12,176.3,l8,302,read from the scan; the row adds up
+12,176.3,l9,0,read from the scan; the row adds up
+12,176.3,l10,0,read from the scan; the row adds up
+12,176.3,l11,473,read from the scan; the row adds up
+12,176.3,l12,6,read from the scan; the row adds up
+12,176.3,l13,46,read from the scan; the row adds up
+12,176.3,l14,169,read from the scan; the row adds up
+12,176.3,l15,1,read from the scan; the row adds up
+6,544.1,checked,,"printed registered 392 against 550 votes cast: a misprint, left as printed"
+8,351.9,checked,,the lists as printed add up to 5454 against 5452 valid

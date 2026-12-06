@@ -252,10 +252,10 @@ rybnicki,rural,Rogów,16:80,name,842.0,29.0,873.0,457.0,182.0,644.0,Rogów,,1382
 rybnicki,rural,Rogoźna,18:89 18:177,name + 1 manor(s),468.0,22.0,501.0,267.0,62.0,332.0,Rogoźna + Rogoźna,,789.0,
 rybnicki,rural,Rowień,18:91,name,743.0,65.0,808.0,374.0,33.0,407.0,Rowień,,916.0,5.21
 rybnicki,rural,Rój,18:92,name,492.0,1.0,493.0,335.0,40.0,375.0,Rój,,932.0,7.2
-rybnicki,rural,Ruptawa,18:93 18:178,name + 1 manor(s),1033.0,86.0,1124.0,418.0,304.0,723.0,Ruptawa + Ruptawa,,1378.0,11.7
+rybnicki,rural,Ruptawa,18:93 18:178 18:94,by hand: Ruptawa (commune and manor) and Ruptawiec,1094.0,88.0,1187.0,434.0,328.0,763.0,Ruptawa + Ruptawa + Ruptawiec,,1378.0,11.7
 rybnicki,rural,Rydułtowy,18:63 18:71 18:p51y184.6,by hand: Rydułtowy Dolne and Górne and the Charlotte mine (Charlotengrube),5837.0,822.0,6891.0,2593.0,1465.0,4060.0,Rydułtowy Dolne + Rydułtowy Górne + Charlotengrube,,13154.0,13.54
 rybnicki,rural,Rzuchów,18:95 18:180,name + 1 manor(s),467.0,58.0,532.0,225.0,120.0,347.0,Rzuchów + Rzuchów,,600.0,4.4
-rybnicki,rural,Skrbeńsko,18:100,name,520.0,18.0,540.0,270.0,54.0,324.0,Skrbeńsko,,2290.0,10.57
+rybnicki,rural,Skrbeńsko,18:100 18:28 18:135,"by hand: Skrbeńsko and Gołkowice (commune and manor): Gołkowice has no 1931 gmina, and the three make 1,928 people in 1910 against 2,290 in 1931 (Skrbeńsko alone 540)",1829.0,96.0,1928.0,1012.0,218.0,1230.0,Skrbeńsko + Gołkowice + Gołkowice,,2290.0,10.57
 rybnicki,rural,Skrzeczkowice,18:21,name,37.0,24.0,79.0,27.0,49.0,76.0,Skrzeczkowice,,212.0,3.1
 rybnicki,rural,Skrzyszów,18:101,name,1006.0,29.0,1053.0,669.0,77.0,748.0,Skrzyszów,,1601.0,11.57
 rybnicki,rural,Stanowice,18:104 18:185,name + 1 manor(s),585.0,38.0,624.0,244.0,117.0,361.0,Stanowice + Stanowice,,825.0,6.64

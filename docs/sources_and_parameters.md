@@ -286,11 +286,12 @@ Two caveats:
   electoral district is counted with their powiat as printed.
 
 **Where in the powiat.** Within a powiat, the downscaling places these
-Germans by the 1910/1921 index (`docs/plebiscite1921.md`).
+Germans by an index of the 1910 census, the 1921 plebiscite and the gmina
+rows of the May 1930 results (`docs/plebiscite1921.md`,
+`docs/sejm_slaski1930.md`).
 
 **Not yet used:**
 
-- the gmina rows of the May 1930 results, which are in the same gazette;
 - the minority-school enrolments of 1924–1926, reported as 12.6–13.8 % of
   the voivodeship's children in a 2019 article that was not readable here;
 - the Polish-speaking Evangelicals (23,243 in the zone), whom the model

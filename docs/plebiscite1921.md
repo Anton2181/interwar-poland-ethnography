@@ -100,17 +100,18 @@ left in Germany were dropped (Karb, Rozbark).
 
 ## Matching the 1931 gminas: `scripts/plebiscite_gminas.py`
 
-The 320 gminas of the six powiats come from part 2 of the 1931 gmina index
-(`docs/gmin1931.md`). Each is matched within the arrondissements that went
+The 322 gminas of the six powiats come from part 2 of the 1931 gmina index
+(`docs/gmin1931.md`). Two of them, Chorzów and Hajduki Nowe, went into the
+city of Chorzów in 1934, which leaves 320 on the map. Each is matched within the arrondissements that went
 to make its powiat, its own first. Rybnik also took communes of Racibórz
 and Toszek-Gliwice; Katowice took communes of Zabrze, among them
 Bielszowice, Kończyce, Makoszowy and Pawłów.
 
 | Matched by | Gminas |
 |---|---|
-| name: spaces and punctuation aside, words in any order, diacritics optional | 267 |
+| name: spaces and punctuation aside, words in any order, diacritics optional | 265 |
 | close spelling: ratio ≥ 0.85, same first letter, qualifiers agree (Dolne ≠ Górne) | 22 |
-| hand (`config/plebiscite1921_gminas.csv`) | 29 |
+| hand (`config/plebiscite1921_gminas.csv`) | 31 |
 | none | 4 |
 
 The 22 close spellings were each looked at. A gmina also takes the manors
@@ -122,7 +123,11 @@ The hand matches cover several kinds of case:
   Zofjówka for Sophienthal.
 - **Merged:** Rozdzień-Szopienice; Siemianowice Śląskie (Siemianowice and
   Huta Laura); Nowa Wieś with the Wirek manor (Antonienhütte); Janów with
-  the Giszowice manor (Giszowiec and Nikiszowiec).
+  the Giszowice manor (Giszowiec and Nikiszowiec); Ruptawa with Ruptawiec.
+- **Skrbeńsko with Gołkowice.** Gołkowice has no 1931 gmina. Skrbeńsko
+  alone had 540 people in 1910 against 2,290 in 1931. With the Gołkowice
+  commune and manor it comes to 1,928, and the 1930 votes fit the same way
+  (`docs/sejm_slaski1930.md`).
 - **Mine colonies:** Charlotengrube goes with Rydułtowy, and Kopalnia Anna
   with Pszów.
 - **Manors that became gminas:** Wełnowiec, Murcki, Świerklaniec.
@@ -167,9 +172,16 @@ Across the gminas the two correlate at r = 0.6: 0.3 in Lubliniec and
 alone.
 
 **Thinly matched gminas.** A gmina whose matched 1910 people are under a
-quarter of its 1931 people gets no index. This affects three gminas:
-Wełnowiec (Katowice powiat), Skrbeńsko (Rybnik) and Świerklaniec
-(Tarnowskie Góry), whose only match is the Neudeck manor.
+quarter of its 1931 people gets no 1910/1921 component. This affects two
+gminas: Wełnowiec (Katowice powiat) and Świerklaniec (Tarnowskie Góry),
+whose only match is the Neudeck manor.
+
+**The 1930 vote.** Since December 2026 the index has a third component: the
+German lists' share of the valid votes in the Silesian Sejm election of May
+1930, the one count of this kind after the partition. The index is now the
+mean of three log-odds, and a gmina takes the mean of those it has. The
+thinly matched gminas and the four without a 1910/1921 match get it from
+1930 alone. See `docs/sejm_slaski1930.md`.
 
 **The tilt.** Within a powiat, the towns and the countryside are handled
 apart:
@@ -188,29 +200,33 @@ scenario. The earlier counts decide only where in the powiat they lived.
 
 **Result.** In the best scenario, the 118,800 Germans of the six powiats
 (`silesia_rc_polish_to_de` = 0.10, `docs/sources_and_parameters.md`
-section 4) now range from 0.7 % of a gmina (Królówka) to 81 % in the old
-German colonies of Pszczyna powiat: Hołdunów (Anhalt) and Gać. The median
-is 8 %. Among the towns:
+section 4) are spread over the gminas by the three-source index. Rural
+gminas range from 0.7 % German (Królówka) to 77 % in the old German
+colonies of Pszczyna powiat, Hołdunów (Anhalt) and Gać. The median is 9 %.
+Among the towns:
 
 | Town | German share |
 |---|---|
-| Pszczyna | 18 % |
+| Tarnowskie Góry | 21 % |
+| Pszczyna | 17 % |
 | Lubliniec | 16 % |
-| Mikołów | 8 % |
-| Woźniki | 2 % |
-| Bieruń Stary | 1.5 % |
+| Mysłowice | 15 % |
+| Mikołów | 9 % |
+| Woźniki | 4 % |
+| Bieruń Stary | 2 % |
 
-`outputs/maps/silesia_german_1910_1921_1931.png`
-(`scripts/make_silesia_map.py`) shows the 1910 share, the 1921 vote and the
-1931 estimate side by side.
+`outputs/maps/silesia_german_1910_1921_1930_1931.png`
+(`scripts/make_silesia_map.py`) shows the 1910 share, the 1921 and 1930
+votes and the 1931 estimate side by side.
 
 ## Limits
 
-- **Two decades of change.** The index describes 1910–1921. After the
-  partition in 1922, many Germans left Polish Upper Silesia, mostly
-  officials and the educated from the towns and industrial gminas. Migrants
-  also came in. The tilt assumes that what was more German then stayed
-  relatively more German.
+- **Two decades of change.** Two of the index's three sources describe
+  1910–1921. After the partition in 1922, many Germans left Polish Upper
+  Silesia, mostly officials and the educated from the towns and industrial
+  gminas. Migrants also came in. The 1930 vote is the only source from
+  after the partition, and it is a vote, not a census
+  (`docs/sejm_slaski1930.md`).
 - **Size is not checked.** A gmina whose 1931 territory differs from its
   1910 communes in ways the index cannot see keeps an index from the wrong
   people. Only the size test above guards against this.

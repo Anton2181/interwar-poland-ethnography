@@ -1,0 +1,323 @@
+unit,section,name,pop31,rows_1930,names_1930,how,valid,de,flags,de_share
+katowicki,towns,Mysłowice,22943.0,p11y416.5,Mysłowice,name,11250.0,4297.0,,0.38195555555555555
+katowicki,rural,Bańgów,996.0,p12y227.1,Bańgów,name,531.0,115.0,,0.21657250470809794
+katowicki,rural,Bielszowice,14659.0,p11y490.1,Bielszowice,name,7207.0,2205.0,,0.3059525461357014
+katowicki,rural,Brzezinka,6579.0,p12y163.5,Brzezinka,name,3008.0,677.0,Brzezinka: lists 2508 != valid 3008,0.22506648936170212
+katowicki,rural,Brzęczkowice,3803.0,p12y239.8 p12y252.6,Brzęczkowice + Brzęczkowice (Słupna),by hand: two rows printed: Brzęczkowice and Brzęczkowice (Słupna),1663.0,331.0,Brzęczkowice: lists 871 != valid 872,0.19903788334335537
+katowicki,rural,Bykowina,2667.0,p12y265.4,Bykowina,name,1251.0,317.0,,0.2533972821742606
+katowicki,rural,Bytków,4550.0,p12y176.3,Bytków,name,2225.0,677.0,,0.3042696629213483
+katowicki,rural,Chorzów,15094.0,p11y503.7,Chorzów,name,7754.0,2749.0,,0.3545266958988909
+katowicki,rural,Dąbrówka Mała,10152.0,p11y516.4,M. Dąbrówka,name,4979.0,1858.0,,0.3731673026712191
+katowicki,rural,Halemba,2570.0,p12y278.2,Halemba,name,1047.0,214.0,,0.2043935052531041
+katowicki,rural,Janów,17649.0,p11y465.5,Janów,name,8830.0,2852.0,,0.32298980747451866
+katowicki,rural,Kłodnica,752.0,p12y290.9,Kłodnica,name,304.0,16.0,,0.05263157894736842
+katowicki,rural,Kochłowice,11786.0,p12y125.6,Kochłowice,name,5233.0,1012.0,,0.19338811389260463
+katowicki,rural,Kończyce,5324.0,p12y214.5,Kończyce,name,2497.0,1054.0,,0.4221065278334001
+katowicki,rural,Makoszowy,3185.0,p12y189.0,Makoszowy,name,1512.0,633.0,,0.41865079365079366
+katowicki,rural,Michałkowice,7858.0,p12y150.8,Michařkowice,close spelling (0.92),3857.0,1319.0,,0.3419756287269899
+katowicki,rural,Nowa Wieś,21288.0,p11y440.8,Nowawieś,close spelling (1.00),10077.0,4157.0,,0.4125235685223777
+katowicki,rural,Pawłów,5656.0,p12y201.6,Pawłów,name,2923.0,797.0,,0.27266507013342456
+katowicki,rural,Przełajka,1201.0,p12y303.8,Przełajka,name,564.0,112.0,,0.19858156028368795
+katowicki,rural,Rozdzień-Szopienice,23694.0,p11y528.2 p11y540.6,Rozdzień + Szopienice,by hand: Rozdzień and Szopienice voted apart in 1930,11789.0,4439.0,Szopienice: lists 5382 != valid 5381,0.3765374501654084
+katowicki,rural,Siemianowice Śląskie,37888.0,p11y428.8,Siemianowice,by hand: Siemianowice,20203.0,8574.0,,0.4243924169677771
+katowicki,rural,Wełnowiec,10196.0,p12y138.0,Wełnowiec,name,5199.0,2176.0,,0.4185420273129448
+lubliniecki,towns,Lubliniec,8512.0,p14y116.7,Lubliniec,name,3020.0,929.0,,0.3076158940397351
+lubliniecki,towns,Woźniki,2264.0,p14y129.6,Woźniki,name,991.0,292.0,,0.2946518668012109
+lubliniecki,rural,Babienica,875.0,p14y193.6,Babienica,name,1405.0,521.0,,0.3708185053380783
+lubliniecki,rural,Boronów,2073.0,p14y257.8,Boronów,name,954.0,306.0,,0.32075471698113206
+lubliniecki,rural,Brusiek,343.0,p14y180.6,Piasek,polling district of Piasek (nearest seat),1180.0,469.0,,0.3974576271186441
+lubliniecki,rural,Chwostek,430.0,p14y220.4,Lisów,polling district of Lisów (nearest seat),545.0,112.0,Lisów: lists 544 != valid 545,0.20550458715596331
+lubliniecki,rural,Cieszowa,445.0,p14y142.3,Droniowiczk,polling district of Droniowice (nearest seat),1019.0,485.0,,0.4759568204121688
+lubliniecki,rural,Dębowa Góra,139.0,p14y257.8,Boronów,polling district of Boronów (nearest seat),954.0,306.0,,0.32075471698113206
+lubliniecki,rural,Dralin,344.0,p14y167.4,Lubecko,polling district of Łubecko (nearest seat),1248.0,606.0,,0.4855769230769231
+lubliniecki,rural,Droniowice,444.0,p14y142.3,Droniowiczk,close spelling (0.86),1019.0,485.0,,0.4759568204121688
+lubliniecki,rural,Droniowiczki,1173.0,p14y142.3,Droniowiczk,close spelling (0.96),1019.0,485.0,,0.4759568204121688
+lubliniecki,rural,Drutarnia,446.0,p14y206.0,Kalety,polling district of Kalety (nearest seat),1053.0,328.0,,0.3114909781576448
+lubliniecki,rural,Glinica,900.0,p14y167.4,Lubecko,polling district of Łubecko (nearest seat),1248.0,606.0,,0.4855769230769231
+lubliniecki,rural,Hadra,425.0,p14y142.3,Droniowiczk,polling district of Droniowice (nearest seat),1019.0,485.0,,0.4759568204121688
+lubliniecki,rural,Harbułtowice,274.0,p14y142.3,Droniowiczk,polling district of Droniowice (nearest seat),1019.0,485.0,,0.4759568204121688
+lubliniecki,rural,Jawornica,426.0,p14y154.8,Kochcice,polling district of Kochcice (nearest seat),1395.0,657.0,,0.47096774193548385
+lubliniecki,rural,Kalety,1889.0,p14y206.0,Kalety,name,1053.0,328.0,,0.3114909781576448
+lubliniecki,rural,Kalina,723.0,p14y245.5,Olszyna,polling district of Olszyna (nearest seat),787.0,67.0,,0.08513341804320203
+lubliniecki,rural,Kamienica,1120.0,p14y193.6,Babienica,polling district of Babienica (nearest seat),1405.0,521.0,,0.3708185053380783
+lubliniecki,rural,Kochanowice,1385.0,p14y220.4,Lisów,polling district of Lisów (nearest seat),545.0,112.0,Lisów: lists 544 != valid 545,0.20550458715596331
+lubliniecki,rural,Kochcice,1643.0,p14y154.8,Kochcice,name,1395.0,657.0,,0.47096774193548385
+lubliniecki,rural,Kokotek,267.0,p14y142.3,Droniowiczk,polling district of Droniowiczki (nearest seat),1019.0,485.0,,0.4759568204121688
+lubliniecki,rural,Koszęcin,2608.0,p14y270.8,Koszęcin,name,1225.0,516.0,,0.42122448979591837
+lubliniecki,rural,Kośmidry,884.0,p14y283.6,Pawonków,polling district of Pawonków (nearest seat),1081.0,540.0,,0.49953746530989823
+lubliniecki,rural,Ligota Woźnicka,1040.0,p14y129.6,Woźniki,polling district of Woźniki (nearest seat),991.0,292.0,,0.2946518668012109
+lubliniecki,rural,Lisowice,671.0,p14y167.4,Lubecko,polling district of Łubecko (nearest seat),1248.0,606.0,,0.4855769230769231
+lubliniecki,rural,Lisów,927.0,p14y220.4,Lisów,name,545.0,112.0,Lisów: lists 544 != valid 545,0.20550458715596331
+lubliniecki,rural,Łubecko,824.0,p14y167.4,Lubecko,name,1248.0,606.0,,0.4855769230769231
+lubliniecki,rural,Lubsza,873.0,p14y193.6,Babienica,polling district of Babienica (nearest seat),1405.0,521.0,,0.3708185053380783
+lubliniecki,rural,Łagiewniki Wielkie,670.0,p14y283.6,Pawonków,polling district of Pawonków (nearest seat),1081.0,540.0,,0.49953746530989823
+lubliniecki,rural,Olszyna,718.0,p14y245.5,Olszyna,name,787.0,67.0,,0.08513341804320203
+lubliniecki,rural,Pawonków,978.0,p14y283.6,Pawonków,name,1081.0,540.0,,0.49953746530989823
+lubliniecki,rural,Piasek,556.0,p14y180.6,Piasek,name,1180.0,469.0,,0.3974576271186441
+lubliniecki,rural,Psary,710.0,p14y193.6,Babienica,polling district of Babienica (nearest seat),1405.0,521.0,,0.3708185053380783
+lubliniecki,rural,Pusta Kuźnica,217.0,p14y283.6,Pawonków,polling district of Pawonków (nearest seat),1081.0,540.0,,0.49953746530989823
+lubliniecki,rural,Rusinowice,523.0,p14y231.9,Wierzbie,polling district of Wierzbie (nearest seat),1335.0,599.0,,0.448689138576779
+lubliniecki,rural,Sadów,864.0,p14y231.9,Wierzbie,polling district of Wierzbie (nearest seat),1335.0,599.0,,0.448689138576779
+lubliniecki,rural,Solarnia,508.0,p14y116.7,Lubliniec,polling district of Lubliniec (nearest seat),3020.0,929.0,,0.3076158940397351
+lubliniecki,rural,Steblów,490.0,p14y167.4,Lubecko,polling district of Łubecko (nearest seat),1248.0,606.0,,0.4855769230769231
+lubliniecki,rural,Strzebiń,1253.0,p14y270.8,Koszęcin,polling district of Koszęcin (nearest seat),1225.0,516.0,,0.42122448979591837
+lubliniecki,rural,Strzebińska Kolonja,302.0,p14y270.8,Koszęcin,polling district of Koszęcin (nearest seat),1225.0,516.0,,0.42122448979591837
+lubliniecki,rural,Wierzbie,421.0,p14y231.9,Wierzbie,name,1335.0,599.0,,0.448689138576779
+lubliniecki,rural,Wymyślacz,216.0,p14y116.7,Lubliniec,polling district of Lubliniec (nearest seat),3020.0,929.0,,0.3076158940397351
+lubliniecki,rural,Zielona,1084.0,p14y296.0,Zielona,name,515.0,242.0,,0.46990291262135925
+pszczynski,towns,Pszczyna,7240.0,p8y365.0,Pszczyna,name,3524.0,1784.0,,0.5062429057888763
+pszczynski,towns,Bieruń Stary,3059.0,p8y339.2,Bieruń Stary,name,1396.0,295.0,,0.21131805157593123
+pszczynski,towns,Mikołów,11463.0,p8y351.9,Mikołów,name,5452.0,2437.0,Mikołów: lists 5454 != valid 5452,0.44699192956713135
+pszczynski,rural,Bieruń Nowy,1703.0,p6y126.0,Bieruń Nowy,name,686.0,103.0,,0.15014577259475217
+pszczynski,rural,Bijasowice,830.0,p6y138.0,Bijasowice,name,361.0,119.0,,0.3296398891966759
+pszczynski,rural,Bojszowy,646.0,p6y150.7,Bojszowy,name,268.0,36.0,,0.13432835820895522
+pszczynski,rural,Bojszowy Nowe,563.0,p6y163.2,Bojszowe Nowe,close spelling (0.92),257.0,105.0,,0.4085603112840467
+pszczynski,rural,Borowa Wieś,1343.0,p6y176.0,Borowa Wieś,name,533.0,60.0,,0.1125703564727955
+pszczynski,rural,Borynia,828.0,p6y188.4,Borynia,name,355.0,171.0,Borynia: lists 354 != valid 355,0.48169014084507045
+pszczynski,rural,Brzeźce,637.0,p6y200.9,Brzeźce,name,287.0,66.0,,0.22996515679442509
+pszczynski,rural,Bzie Dolne,402.0,p6y213.8,Bzie Dolne,name,187.0,121.0,,0.6470588235294118
+pszczynski,rural,Bzie Górne,765.0,p6y226.6,Bzie Górne,name,331.0,131.0,,0.3957703927492447
+pszczynski,rural,Bzie Zameckie,618.0,p6y239.3,Bzie Zameckie,name,262.0,126.0,,0.48091603053435117
+pszczynski,rural,Chełm,3317.0,p6y251.5,Chełm,name,1483.0,697.0,,0.46999325691166555
+pszczynski,rural,Cielmice,1029.0,p6y264.4,Cielmice,name,467.0,70.0,,0.14989293361884368
+pszczynski,rural,Czarków,1083.0,p6y289.8,Czarków,name,458.0,96.0,,0.2096069868995633
+pszczynski,rural,Czarnuchowice,209.0,p6y302.8,Czarnuchowice,name,85.0,0.0,,0.0
+pszczynski,rural,Ćwiklice,1336.0,p6y277.1,Ćwiklice,name,559.0,94.0,,0.16815742397137745
+pszczynski,rural,Dziećkowice,1333.0,p6y315.4,Dzieckowice,name,569.0,184.0,,0.3233743409490334
+pszczynski,rural,Frydek,561.0,p6y327.6,Frýdek,name,259.0,31.0,,0.11969111969111969
+pszczynski,rural,Gać,289.0,p6y340.1,Gać,name,146.0,123.0,,0.8424657534246576
+pszczynski,rural,Gardawice,1358.0,p6y353.3,Gardawice,name,602.0,251.0,,0.4169435215946844
+pszczynski,rural,Gilowice,416.0,p6y366.4,Gilowice,name,204.0,37.0,,0.18137254901960784
+pszczynski,rural,Goczałkowice Górne,1134.0,p6y392.0,Goczałkowice Górne,name,543.0,90.0,,0.16574585635359115
+pszczynski,rural,Goczałkowice Zdrój,1060.0,p6y379.1,Goczałkowice Dolne,close spelling (0.82),458.0,48.0,,0.10480349344978165
+pszczynski,rural,Golasowice,914.0,p6y404.9,Golasowice,name,424.0,276.0,,0.6509433962264151
+pszczynski,rural,Goławiec,669.0,p6y418.1,Galowice,by hand: read 'Galowice' (between Golasowice and Góra in the alphabetical list),300.0,174.0,,0.58
+pszczynski,rural,Gostyń,1703.0,p6y455.3,Gostyń,name,775.0,129.0,,0.1664516129032258
+pszczynski,rural,Góra,878.0,p6y430.6,Góra,name,343.0,3.0,,0.008746355685131196
+pszczynski,rural,Górki,457.0,p6y442.8,Górki,name,236.0,43.0,,0.18220338983050846
+pszczynski,rural,Grzawa,430.0,p6y468.0,Grzawa y,name,213.0,4.0,,0.018779342723004695
+pszczynski,rural,Hołdunów,758.0,p6y480.7,Kołdunów,by hand: printed or read 'Kołdunów',365.0,304.0,,0.8328767123287671
+pszczynski,rural,Imielin,5214.0,p6y493.3,Imielin,name,2065.0,798.0,,0.3864406779661017
+pszczynski,rural,Jankowice,1284.0,p6y506.0,Jankowice,name,512.0,32.0,,0.0625
+pszczynski,rural,Jaroszowice,825.0,p6y518.8,Jaroszowice,name,376.0,38.0,,0.10106382978723404
+pszczynski,rural,Jarząbkowice,717.0,p6y531.6,Jarząbkowice,name,329.0,124.0,,0.3768996960486322
+pszczynski,rural,Jedlina,1158.0,p6y544.1,Jadlina,close spelling (0.86),549.0,103.0,Jadlina: cast > registered,0.18761384335154827
+pszczynski,rural,Kamionka,574.0,p6y556.5,Kamionka,name,226.0,31.0,,0.13716814159292035
+pszczynski,rural,Kobielice,990.0,p6y569.6,Kobielice,name,458.0,65.0,Kobielice: lists 457 != valid 458,0.14192139737991266
+pszczynski,rural,Kobiór,2446.0,p7y15.4,Kobiór,name,1026.0,157.0,,0.1530214424951267
+pszczynski,rural,Kopciowice,570.0,p7y27.5,Kopciowice,name,251.0,67.0,Kopciowice: lists 252 != valid 251,0.26693227091633465
+pszczynski,rural,Kosztowy,2211.0,p7y36.4,Kosztowy,name,991.0,200.0,,0.20181634712411706
+pszczynski,rural,Krasowy,1765.0,p7y47.6,Krasowy,name,821.0,213.0,,0.25943970767356883
+pszczynski,rural,Królówka,271.0,p7y59.4,Królówka,name,124.0,2.0,,0.016129032258064516
+pszczynski,rural,Kryry,1141.0,p7y71.6,Kryry,name,486.0,52.0,,0.10699588477366255
+pszczynski,rural,Krzyżowiec,924.0,p7y83.8,Krzyżowice,close spelling (0.90),447.0,183.0,,0.40939597315436244
+pszczynski,rural,Lędziny,3457.0,p7y96.2,Lędziny,name,1514.0,311.0,,0.20541611624834874
+pszczynski,rural,Łaziska Dolne,1866.0,p7y121.1,Łaziska Dolne,name,853.0,55.0,,0.06447831184056271
+pszczynski,rural,Łaziska Górne,5392.0,p7y133.9 p7y146.8,Łaziska Górne + Łaziska Górne •,by hand: two rows printed as Łaziska Górne,2153.0,691.0,,0.32094751509521596
+pszczynski,rural,Łaziska Średnie,3583.0,p7y159.5,Łaziska Średnie,name,1533.0,461.0,,0.30071754729288974
+pszczynski,rural,Łąka,2066.0,p7y108.7,Łąka,name,877.0,175.0,,0.19954389965792474
+pszczynski,rural,Miedźna,987.0,p7y172.1,Miedźna,name,459.0,6.0,,0.013071895424836602
+pszczynski,rural,Międzyrzecze,630.0,p7y184.8,Międzyrzecze,name,324.0,149.0,,0.45987654320987653
+pszczynski,rural,Mizerów,688.0,p7y197.5,Mizerów,name,342.0,45.0,,0.13157894736842105
+pszczynski,rural,Mokre,2420.0,p7y210.2,Mokre,name,1032.0,329.0,,0.3187984496124031
+pszczynski,rural,Murcki,3307.0,p7y223.1,Murcki,name,1439.0,496.0,,0.344683808200139
+pszczynski,rural,Ornontowice,2953.0,p7y235.8,Ornontowice,name,1274.0,426.0,,0.33437990580847726
+pszczynski,rural,Orzesze,5154.0,p7y248.6,Orzesze,name,2136.0,1010.0,,0.47284644194756553
+pszczynski,rural,Panewnik,2321.0,p7y261.3,Panewnik,name,964.0,61.0,,0.06327800829875518
+pszczynski,rural,Paniowy,1150.0,p12y316.4,Pani owy,by hand: in the Katowice district,505.0,42.0,,0.08316831683168317
+pszczynski,rural,Paprocany,902.0,p7y274.8,Paprocany,name,410.0,79.0,,0.1926829268292683
+pszczynski,rural,Pawłowice,1552.0,p7y286.7,Pawłowice,name,690.0,182.0,,0.263768115942029
+pszczynski,rural,Piasek,1407.0,p7y299.5,Piasek,name,593.0,124.0,Piasek: lists 591 != valid 593,0.209106239460371
+pszczynski,rural,Pielgrzymowice,1589.0,p7y312.4,Pielgrzymowice,name,669.0,143.0,,0.21375186846038863
+pszczynski,rural,Piotrowice,8066.0,p7y324.9,Piotrowice,name,2916.0,329.0,,0.11282578875171467
+pszczynski,rural,Pniówek,305.0,p7y337.4,Pniowek,name,149.0,57.0,,0.3825503355704698
+pszczynski,rural,Podlesie,4336.0,p7y350.3,Podlesie,name,1822.0,422.0,Podlesie: cast-invalid 1832 != valid 1822,0.23161361141602635
+pszczynski,rural,Poręba,746.0,p7y362.9,Poręba,name,310.0,58.0,Poręba: lists 320 != valid 310,0.1870967741935484
+pszczynski,rural,Radostowice,691.0,p7y375.8,Radostowice,name,323.0,78.0,,0.24148606811145512
+pszczynski,rural,Rudołtowice,885.0,p7y387.9,Rudołtowice,name,342.0,2.0,,0.005847953216374269
+pszczynski,rural,Rudziczka,375.0,p7y400.7,Rudziczka,name,182.0,40.0,,0.21978021978021978
+pszczynski,rural,Smardzowice,387.0,p7y426.2,Smardzowice,name,178.0,19.0,,0.10674157303370786
+pszczynski,rural,Stara Kuźnia,1353.0,p7y451.0,Stara Kuźnia,name,525.0,103.0,,0.1961904761904762
+pszczynski,rural,Stara Wieś,2249.0,p7y463.6,Starawieś,close spelling (1.00),1031.0,299.0,,0.29000969932104753
+pszczynski,rural,Studzienice,699.0,p7y476.1,Studzienice,name,312.0,13.0,,0.041666666666666664
+pszczynski,rural,Studzionka,1795.0,p7y490.4,Studzionka,name,851.0,204.0,,0.23971797884841364
+pszczynski,rural,Suszec,1422.0,p7y500.9,Suszec,name,713.0,73.0,,0.10238429172510519
+pszczynski,rural,Szeroka,1244.0,p7y526.7,Szeroka,name,599.0,60.0,,0.1001669449081803
+pszczynski,rural,Ściernie,469.0,p7y413.5,Ściernie,name,221.0,46.0,,0.2081447963800905
+pszczynski,rural,Śmiłowice,727.0,p7y438.5,Śmiłowice,name,332.0,37.0,,0.11144578313253012
+pszczynski,rural,Świerczyniec,603.0,p7y514.4,Świerczyniec,name,279.0,98.0,,0.35125448028673834
+pszczynski,rural,Tychy,9163.0,p8y136.0,Tychy,name,3996.0,709.0,,0.17742742742742743
+pszczynski,rural,Urbanowice,1398.0,p8y148.7,Urbanowice,name,615.0,79.0,,0.12845528455284552
+pszczynski,rural,Warszowice,1142.0,p8y161.3,Warszowice,name,564.0,194.0,,0.34397163120567376
+pszczynski,rural,Wesoła,1624.0,p8y174.2,Wesoła,name,692.0,111.0,,0.16040462427745664
+pszczynski,rural,Wilkowyje,774.0,p8y187.1,Wilkowyje,name,364.0,28.0,,0.07692307692307693
+pszczynski,rural,Wisła Mała,803.0,p8y199.9,Wisła Mała,name,373.0,146.0,,0.3914209115281501
+pszczynski,rural,Wisła Wielka,1324.0,p8y212.1,Wisła Wielka,name,598.0,212.0,,0.35451505016722407
+pszczynski,rural,Wola,902.0,p8y224.8,Wola,name,376.0,11.0,,0.02925531914893617
+pszczynski,rural,Woszczyce,602.0,p8y237.5,W'oszczyce,close spelling (1.00),294.0,107.0,,0.36394557823129253
+pszczynski,rural,Wyry,3056.0,p8y250.3,Wyry,name,1303.0,150.0,,0.11511895625479662
+pszczynski,rural,Zarzecze,839.0,p8y262.8,Zarzecze,name,407.0,89.0,,0.21867321867321868
+pszczynski,rural,Zawada,955.0,p8y275.7,Zawada,name,418.0,144.0,,0.3444976076555024
+pszczynski,rural,Zawadka,245.0,p8y288.4,Zawadka,name,110.0,3.0,,0.02727272727272727
+pszczynski,rural,Zawiść,925.0,p8y301.6,Zawiść,name,393.0,235.0,,0.5979643765903307
+pszczynski,rural,Zazdrość,589.0,p8y314.1,Zazdrość,name,253.0,154.0,,0.6086956521739131
+pszczynski,rural,Zgoń,749.0,p8y326.4,Zgoń,name,375.0,79.0,Zgoń: cast-invalid 373 != valid 375,0.21066666666666667
+rybnicki,towns,Rybnik,23046.0,p11y358.8,Rybnik,name,9969.0,2918.0,Rybnik: conflict l2:637/1 l3:21/1 l4:9/1 l7:27/1 l12:31/1 l13:5/1 l14:256/1,0.2927073929180459
+rybnicki,towns,Wodzisław,4942.0,p11y314.2,Wodzisław,name,2275.0,618.0,,0.27164835164835166
+rybnicki,towns,Żory,5869.0,p11y326.9,Żory,name,2710.0,1159.0,,0.4276752767527675
+rybnicki,rural,Adamowice,666.0,p8y446.6,Adamowice,name,272.0,65.0,,0.23897058823529413
+rybnicki,rural,Baranowice,757.0,p8y459.3,Baranowice,name,345.0,56.0,,0.16231884057971013
+rybnicki,rural,Bełk,2032.0,p8y472.1,Bełk,name,846.0,196.0,,0.23167848699763594
+rybnicki,rural,Bełsznica,762.0,p8y484.7,Bełsznica,name,347.0,41.0,,0.11815561959654179
+rybnicki,rural,Biertułtowy,4583.0,p8y497.5,Biertułtowy,name,1930.0,536.0,,0.277720207253886
+rybnicki,rural,Bluszczów,578.0,p8y510.2,Bluszczów,name,324.0,16.0,Bluszczów: lists 319 != valid 324,0.04938271604938271
+rybnicki,rural,Bogunice,391.0,p8y523.1,Bogumce,close spelling (0.80),176.0,22.0,,0.125
+rybnicki,rural,Boguszowice,2559.0,p8y535.5,Boguszowice,name,1113.0,359.0,,0.3225516621743037
+rybnicki,rural,Brzezie,2393.0,p8y548.0,Brzezie,name,1093.0,320.0,,0.292772186642269
+rybnicki,rural,Bujaków,1590.0,p12y329.5,Bujaków,name,795.0,187.0,,0.23522012578616353
+rybnicki,rural,Buków,363.0,p8y560.3,Buków,name,206.0,0.0,,0.0
+rybnicki,rural,Chudów,979.0,p12y344.3,Chudów,name,449.0,94.0,,0.20935412026726058
+rybnicki,rural,Chwalowice,4451.0,p9y83.8,Chwało wice,close spelling (1.00),1901.0,708.0,,0.37243556023145713
+rybnicki,rural,Chwałęcice,688.0,p8y572.5,Chwałęcice,name,293.0,43.0,,0.14675767918088736
+rybnicki,rural,Ctsówka,353.0,p9y27.6,Cisówka ■ ■ »,close spelling (0.86),141.0,64.0,,0.45390070921985815
+rybnicki,rural,Czernica,1637.0,p9y38.5,Czernica,name,763.0,306.0,,0.40104849279161203
+rybnicki,rural,Czerwionka,5099.0,p9y48.6,Czerwionka,name,2246.0,801.0,,0.3566340160284951
+rybnicki,rural,Ciuchów,2525.0,p9y59.9,Czuchów,close spelling (0.86),1025.0,229.0,,0.22341463414634147
+rybnicki,rural,Czyżowice,1385.0,p9y71.8,Czyżowice,name,648.0,110.0,,0.1697530864197531
+rybnicki,rural,Dębieńsko Stare,1510.0,p9y96.1,Dębiensko Stare,name,599.0,243.0,,0.4056761268781302
+rybnicki,rural,Dębieńsko Wielkie,1381.0,p9y108.6,Dębieńsko Wielko,close spelling (0.90),655.0,291.0,,0.4442748091603053
+rybnicki,rural,Dzimierz,442.0,p9y120.7,Dzimierz,name,209.0,0.0,,0.0
+rybnicki,rural,Folwarki,226.0,p9y133.9,Folwarki,name,94.0,44.0,,0.46808510638297873
+rybnicki,rural,Gaszowice,1350.0,p9y146.3,Gaszowice,name,530.0,156.0,Gaszowice: lists 523 != valid 530,0.2943396226415094
+rybnicki,rural,Gierałtowice,2459.0,p12y354.9,Gierałtowice,name,967.0,295.0,,0.3050672182006205
+rybnicki,rural,Godów,1062.0,p9y159.0,Godów,name,491.0,136.0,,0.2769857433808554
+rybnicki,rural,Gogołowa,630.0,p9y171.6,Gogołowa,name,289.0,123.0,,0.42560553633217996
+rybnicki,rural,Golejów,1296.0,p9y184.5,Golejów,name,584.0,144.0,,0.2465753424657534
+rybnicki,rural,Gorzyce,1879.0,p9y209.3,Gorzyce,name,687.0,61.0,,0.08879184861717612
+rybnicki,rural,Gorzyczki,1406.0,p9y222.6,Gorzyczki,name,534.0,48.0,,0.0898876404494382
+rybnicki,rural,Gotartowice,1365.0,p9y234.9,Gotartowice,name,564.0,168.0,,0.2978723404255319
+rybnicki,rural,Jankowice Rybnickie,2275.0,p9y248.0,Jankowice Rvbn,close spelling (0.84),930.0,129.0,,0.13870967741935483
+rybnicki,rural,Jastrzębie Dolne,790.0,p9y260.6,Jastrzębie Dolne,name,309.0,47.0,,0.15210355987055016
+rybnicki,rural,Jastrzębie Górne,2092.0,p9y273.1,Jastrzębie Górne,name,876.0,38.0,,0.04337899543378995
+rybnicki,rural,Jastrzębie Zdrój,359.0,p9y285.8,Jastrzębie Zdrój,name,169.0,12.0,,0.07100591715976332
+rybnicki,rural,Jedłownik,983.0,p9y298.5,Jedłownik,name,386.0,57.0,,0.14766839378238342
+rybnicki,rural,Jejkowice,1473.0,p9y311.2,Jejkowice,name,589.0,134.0,,0.22750424448217318
+rybnicki,rural,Kamień,1285.0,p9y324.0,Kamień Nad Rz,by hand: Kamień nad Rzeką ('Kamień Nad Rz'),500.0,170.0,,0.34
+rybnicki,rural,Kamień nad Odrą,311.0,p9y336.7,Kamień Nad Odrą,name,149.0,4.0,,0.026845637583892617
+rybnicki,rural,Kleszczów,744.0,p9y349.7,Kleszczów,name,350.0,48.0,,0.13714285714285715
+rybnicki,rural,Kłokocin,749.0,p9y362.3,Klokocin,name,324.0,128.0,,0.3950617283950617
+rybnicki,rural,Knurów,8686.0,p9y375.2,Knurów,name,3906.0,1458.0,,0.37327188940092165
+rybnicki,rural,Kobyla,745.0,p9y387.9,Kobyła,name,340.0,42.0,,0.12352941176470589
+rybnicki,rural,Kokoszyce,1191.0,p9y400.6,Kokoszyce,name,505.0,76.0,,0.1504950495049505
+rybnicki,rural,Kornowacz,745.0,p9y413.3,Kornowac,close spelling (0.94),329.0,78.0,,0.23708206686930092
+rybnicki,rural,Krostoszowice,732.0,p9y426.0,Krostoszowice,name,284.0,98.0,Krostoszowice: lists 264 != valid 284,0.34507042253521125
+rybnicki,rural,Krzyżkowice,1747.0,p9y438.6,Krzyszkowice,close spelling (0.96),737.0,126.0,,0.17096336499321574
+rybnicki,rural,Książenice,1305.0,p9y451.2,Książenice,name,572.0,177.0,,0.3094405594405594
+rybnicki,rural,Leszczyny,2341.0,p9y476.8,Leszczyny,name,979.0,312.0,,0.31869254341164455
+rybnicki,rural,Ligota Tworkowska,220.0,p9y488.3,Ligota Tworkowska,name,111.0,1.0,,0.009009009009009009
+rybnicki,rural,Liski,1138.0,p9y513.0,Łyski,close spelling (0.80),468.0,85.0,,0.18162393162393162
+rybnicki,rural,Lubomia,2422.0,p9y500.6,Lubomja,close spelling (0.86),891.0,6.0,,0.006734006734006734
+rybnicki,rural,Łańce,318.0,p9y525.2,Lance,name,134.0,48.0,,0.3582089552238806
+rybnicki,rural,Łaziska,997.0,p9y538.1,Łaziska,name,424.0,99.0,,0.23349056603773585
+rybnicki,rural,Łuków,504.0,p10y116.8,Łuków,name,236.0,68.0,Łuków: conflict l1:117/1; cast-invalid 326 != valid 236; cast > registered,0.288135593220339
+rybnicki,rural,Marklowice Dolne,2378.0,p10y129.4,Marklowice Dolne,name,915.0,212.0,Marklowice Dolne: lists 919 != valid 915,0.23169398907103825
+rybnicki,rural,Marklowice Górne,699.0,p10y142.1,Marklowice Górne,name,330.0,73.0,,0.22121212121212122
+rybnicki,rural,Marusze,262.0,p10y154.7,Marusze,name,113.0,49.0,,0.4336283185840708
+rybnicki,rural,Moszczenica,1911.0,p10y167.3,Moszczenica,name,782.0,154.0,,0.1969309462915601
+rybnicki,rural,Mszana,2352.0,p10y180.2,Mszana,name,956.0,217.0,,0.22698744769874477
+rybnicki,rural,Nieboczowy,725.0,p10y205.5,Nieboczowy,name,295.0,8.0,,0.02711864406779661
+rybnicki,rural,Niedobczyce,5984.0,p10y218.1,Niedobczyce,name,2518.0,766.0,,0.30420969023034156
+rybnicki,rural,Niewiadom Górny,3071.0,p10y230.8,Niewiadom,by hand: Niewiadom,1262.0,424.0,,0.3359746434231379
+rybnicki,rural,Nowa Wieś,282.0,p10y192.8,Nowawieś,close spelling (1.00),130.0,20.0,,0.15384615384615385
+rybnicki,rural,Ochojec,711.0,p10y243.5,Ochojec,name,284.0,140.0,,0.49295774647887325
+rybnicki,rural,Odra,339.0,p10y256.2,Odra,name,141.0,4.0,,0.028368794326241134
+rybnicki,rural,Olza,1174.0,p10y268.9,Olza,name,508.0,62.0,,0.1220472440944882
+rybnicki,rural,Orzepowice,1206.0,p10y281.6,Orzepowiec,close spelling (0.90),536.0,76.0,,0.1417910447761194
+rybnicki,rural,Osiny,599.0,p10y294.2,Osiny,name,299.0,70.0,,0.23411371237458195
+rybnicki,rural,Palowice,728.0,p10y306.9,Palowice,name,328.0,85.0,,0.25914634146341464
+rybnicki,rural,Paniówki,1492.0,p12y382.8,Paniówka,by hand: in the Katowice district,671.0,272.0,,0.40536512667660207
+rybnicki,rural,Piece,938.0,p10y319.6,Piece,name,406.0,27.0,,0.0665024630541872
+rybnicki,rural,Pietrzkowice,440.0,p10y332.3,Pieczkowice,close spelling (0.87),222.0,30.0,,0.13513513513513514
+rybnicki,rural,Podbucze,207.0,p10y345.2,Podbucze,name,102.0,42.0,,0.4117647058823529
+rybnicki,rural,Pogrzebień,748.0,p10y358.1,Pogrzebień,name,268.0,42.0,,0.15671641791044777
+rybnicki,rural,Połomia,1453.0,p10y370.7,Połomja,close spelling (0.86),686.0,234.0,Połomja: conflict 1@472? 1@584?; lists 692 != valid 686,0.34110787172011664
+rybnicki,rural,Popielów,3285.0,p10y383.5,Popielów,name,1393.0,434.0,,0.31155778894472363
+rybnicki,rural,Przegędza,884.0,p10y396.2,Przegędza,name,391.0,29.0,,0.0741687979539642
+rybnicki,rural,Przyszowice,2760.0,p12y369.7,Przyszowice,name,1281.0,508.0,,0.39656518345042935
+rybnicki,rural,Pstrążna,559.0,p10y409.0,Pstrążna,name,284.0,12.0,Pstrążna: conflict 1@388?,0.04225352112676056
+rybnicki,rural,Pszów,6873.0,p10y421.8,Pszów,name,2925.0,621.0,,0.2123076923076923
+rybnicki,rural,Radlin,8876.0,p10y434.6,Radlin,name,3843.0,1125.0,,0.2927400468384075
+rybnicki,rural,Raszczyce,933.0,p10y447.5,Raszczyce,name,444.0,204.0,,0.4594594594594595
+rybnicki,rural,Rogów,1382.0,p10y460.0,Rogów,name,549.0,77.0,,0.14025500910746813
+rybnicki,rural,Rogoźna,789.0,p10y472.8,Rogoźna,name,335.0,140.0,,0.417910447761194
+rybnicki,rural,Rowień,916.0,p10y498.1,Rowień,name,417.0,146.0,,0.3501199040767386
+rybnicki,rural,Rój,932.0,p10y485.7,Rój,name,418.0,121.0,Rój: conflict 1@361?,0.2894736842105263
+rybnicki,rural,Ruptawa,1378.0,p10y510.9 p10y523.7,Ruptawa + Ruptawiec,by hand: Ruptawa and Ruptawiec,601.0,201.0,,0.33444259567387685
+rybnicki,rural,Rydułtowy,13154.0,p10y536.5,Rydułtowy,name,5522.0,1838.0,Rydułtowy: conflict 1@640?,0.33285041651575514
+rybnicki,rural,Rzuchów,600.0,p10y549.1,Rzuchów,name,261.0,30.0,,0.11494252873563218
+rybnicki,rural,Skrbeńsko,2290.0,p10y561.3 p9y197.0,Gołkowice + Skrbeńsko,"by hand: Skrbeńsko and Gołkowice, as in 1910 (config/plebiscite1921_gminas.csv)",1078.0,178.0,,0.16512059369202226
+rybnicki,rural,Skrzeczkowice,212.0,p11y25.0,Skrzeczkowice,name,96.0,50.0,,0.5208333333333334
+rybnicki,rural,Skrzyszów,1601.0,p11y37.0,Skrzvszów,name,652.0,213.0,,0.3266871165644172
+rybnicki,rural,Stanowice,825.0,p11y49.3,Stanowice,name,359.0,92.0,,0.2562674094707521
+rybnicki,rural,Sumina,671.0,p11y61.3,Sumina,name,299.0,51.0,,0.1705685618729097
+rybnicki,rural,Syrynia,2058.0,p11y99.4,Syrynja,close spelling (0.86),949.0,212.0,,0.22339304531085352
+rybnicki,rural,Szczejkowice,719.0,p11y111.9,Szczejkowice,name,309.0,132.0,,0.42718446601941745
+rybnicki,rural,Szczerbice,810.0,p11y124.9,Szczei bice,close spelling (0.90),301.0,42.0,,0.13953488372093023
+rybnicki,rural,Szczygłowice,1922.0,p11y137.4,Szczygłowice,name,851.0,199.0,Szczygłowice: lists 850 != valid 851,0.23384253819036427
+rybnicki,rural,Świerklany Dolne,1498.0,p11y74.0,Świerklany Dolne,name,572.0,289.0,,0.5052447552447552
+rybnicki,rural,Świerklany Górne,1369.0,p11y86.5,Świerklany Górne,name,579.0,224.0,,0.38687392055267705
+rybnicki,rural,Turza,1177.0,p11y150.1,Turza,name,487.0,47.0,,0.09650924024640657
+rybnicki,rural,Turzyczka,379.0,p11y162.6,Turzyczka,name,173.0,20.0,,0.11560693641618497
+rybnicki,rural,Uchylsko,247.0,p11y175.0,Uchylsko,name,133.0,0.0,,0.0
+rybnicki,rural,Wielopole,1790.0,p11y187.5,Wielonole,close spelling (0.89),707.0,94.0,,0.13295615275813297
+rybnicki,rural,Wilchwy,1421.0,p11y200.3,Wilchwy,name,605.0,159.0,,0.2628099173553719
+rybnicki,rural,Wilcza Dolna,789.0,p11y212.9,Wilcza Dolna,name,374.0,234.0,,0.6256684491978609
+rybnicki,rural,Wilcza Górna,899.0,p11y225.5,Wilcza Górna,name,408.0,236.0,,0.5784313725490197
+rybnicki,rural,Zamysłów,1236.0,p11y238.4,Zamysłów,name,515.0,131.0,,0.2543689320388349
+rybnicki,rural,Zawada,1151.0,p11y251.3,Zawada . . . 122^,name,457.0,31.0,,0.06783369803063458
+rybnicki,rural,Zebrzydowice,1032.0,p11y301.4,Zebrzydowice,name,434.0,106.0,,0.24423963133640553
+rybnicki,rural,Zofjówka,87.0,p11y289.2,Zofiówka,close spelling (0.88),38.0,7.0,,0.18421052631578946
+rybnicki,rural,Zwonowce,753.0,p11y276.0,Zwonowice,close spelling (0.94),324.0,34.0,,0.10493827160493827
+rybnicki,rural,Żytna,509.0,p11y263.6,Żytna,name,203.0,44.0,,0.21674876847290642
+swietochlowicki,rural,Brzeziny Śląskie,6447.0,p12y525.6,Brzeziny Śl,name,3159.0,878.0,Brzeziny Śl: lists 3154 != valid 3159,0.2779360557138335
+swietochlowicki,rural,Brzozowiec,3312.0,p12y538.2,Brzozowice,close spelling (0.90),1486.0,420.0,,0.28263795423956933
+swietochlowicki,rural,Bytom Nowy,16571.0,p13y74.9,Nowy Bvtoin,by hand: Nowy Bytom,8536.0,3923.0,,0.4595829428303655
+swietochlowicki,rural,Chropaczów,12044.0,p12y550.5,"Chropaczów . . . ,",name,6042.0,2070.0,,0.3426017874875869
+swietochlowicki,rural,Dąbrówka Wielka,6013.0,p13y138.2,W. Dąbrówka,name,2814.0,544.0,,0.19331911869225302
+swietochlowicki,rural,Godula,8310.0,p12y562.3,Godula,name,3942.0,1348.0,,0.3419583967529173
+swietochlowicki,rural,Hajduki Nowe,6521.0,p13y87.3,N. Hajduki,name,3302.0,1560.0,,0.47244094488188976
+swietochlowicki,rural,Hajduki Wielkie,28385.0,p13y150.7,W Hajduki,by hand: W. Hajduki,14029.0,5113.0,,0.36445933423622495
+swietochlowicki,rural,Kamień,2875.0,p13y38.7,Kamień,name,1303.0,328.0,,0.25172678434382195
+swietochlowicki,rural,Lipiny,17934.0,p13y51.1,Lipiny,name,9332.0,3577.0,Lipiny: lists 8732 != valid 9332,0.3833047578225461
+swietochlowicki,rural,Łagiewniki,13915.0,p13y62.2,Łagiewniki,name,6867.0,1990.0,,0.28979175768166593
+swietochlowicki,rural,Orzegów,9871.0,p13y99.6,Orzegów,name,4825.0,1484.0,,0.3075647668393782
+swietochlowicki,rural,Piekary Wielkie,11882.0,p13y163.7,W. Piekary,name,5808.0,1777.0,,0.30595730027548207
+swietochlowicki,rural,Ruda,22201.0,p11y454.4,Ruda,name,11739.0,3275.0,,0.2789845813101627
+swietochlowicki,rural,Szarlej,11980.0,p13y124.8,Szarlej,name,5950.0,2731.0,,0.45899159663865546
+swietochlowicki,rural,Świętochłowice,29717.0,p13y112.2,Świętochłowice,name,15076.0,4735.0,,0.31407535155213584
+tarnogorski,towns,Tarnowskie Góry,15773.0,p13y237.2,Tarn. Góry,name,7473.0,3462.0,,0.4632677639502208
+tarnogorski,towns,Miasteczko,2408.0,p13y338.6,Miasteczko,name,1167.0,424.0,,0.363324764353042
+tarnogorski,rural,Bobrowniki,1961.0,p13y262.5,Bobrowniki,name,907.0,487.0,,0.5369349503858876
+tarnogorski,rural,Boruszowice,777.0,p13y275.4,Boruszowiec,close spelling (0.91),344.0,121.0,,0.35174418604651164
+tarnogorski,rural,Brynica,510.0,p13y288.0,Brynica,name,243.0,78.0,,0.32098765432098764
+tarnogorski,rural,Jędrysek,1258.0,p13y300.5,Jędrysek,name,578.0,123.0,,0.21280276816608998
+tarnogorski,rural,Kozłowa Góra,2030.0,p13y313.0,Kozłowagóra,close spelling (1.00),963.0,355.0,,0.36863966770508827
+tarnogorski,rural,Lasowice,2596.0,p13y326.1,Lasowice,name,953.0,210.0,Lasowice: lists 954 != valid 953,0.2203567681007345
+tarnogorski,rural,Mikoleska,222.0,p13y351.2,Mikoleska,name,112.0,20.0,,0.17857142857142858
+tarnogorski,rural,Nakło,2808.0,p13y363.6,Nakio,close spelling (0.80),1141.0,471.0,,0.4127957931638913
+tarnogorski,rural,Opatowiec,720.0,p13y376.4,Oipatowice,close spelling (0.84),389.0,146.0,,0.37532133676092544
+tarnogorski,rural,Orzech,1439.0,p13y388.8,Orzech,name,658.0,335.0,,0.5091185410334347
+tarnogorski,rural,Piaseczna,2208.0,p13y401.6,Piaseczna,name,1056.0,585.0,,0.5539772727272727
+tarnogorski,rural,Piekary Rudne,1754.0,p13y414.0,Piekary Rudne,name,821.0,437.0,,0.5322777101096224
+tarnogorski,rural,Pniowiec,1091.0,p13y426.8,Pniowiec,name,513.0,331.0,,0.645224171539961
+tarnogorski,rural,Radzianków,15359.0,p13y249.3,Radzionków,close spelling (0.90),7020.0,2306.0,,0.3284900284900285
+tarnogorski,rural,Repty Nowe,1564.0,p13y440.4,Repty Nowe,name,750.0,382.0,,0.5093333333333333
+tarnogorski,rural,Repty Stare,782.0,p13y451.9,Repty Stare,name,420.0,289.0,,0.6880952380952381
+tarnogorski,rural,Rybna,1779.0,p13y464.5,Rybna,name,807.0,417.0,,0.516728624535316
+tarnogorski,rural,Sowice,1313.0,p13y476.8,Sowice,name,569.0,171.0,,0.30052724077328646
+tarnogorski,rural,Sucha Góra,1998.0,p13y489.3,Sucha Góra,name,844.0,193.0,,0.22867298578199052
+tarnogorski,rural,Świerklaniec,2985.0,p13y501.9,Świerklaniec,name,1368.0,782.0,Świerklaniec: lists 1365 != valid 1368; cast-invalid 1365 != valid 1368,0.5716374269005848
+tarnogorski,rural,Tarnowice Stare,1255.0,p13y514.8,Tarnowice S;aie,close spelling (0.89),611.0,280.0,,0.4582651391162029
+tarnogorski,rural,Truszczyce,208.0,,,unmatched,,,,
+tarnogorski,rural,Żyglin,757.0,p13y526.6,"Żyglin . ,",name,572.0,222.0,,0.3881118881118881
+tarnogorski,rural,Żyglinek,607.0,p13y526.6,"Żyglin . ,",by hand: shares the row of Żyglin (no row of its own),572.0,222.0,,0.3881118881118881

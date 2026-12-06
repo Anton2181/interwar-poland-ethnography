@@ -299,10 +299,12 @@ powiat each group lived.
      towns and in a few industrial gminas and old colonies, so the Polish
      and German people are then shared out again, within the towns and
      within the countryside of each powiat. The share follows each gmina's
-     German share in the 1910 census by commune and in the 1921 plebiscite
-     (`docs/plebiscite1921.md`); the powiat's German total stays the
-     model's. 316 of the 320 gminas are matched. German shares now run from
-     0.7 % to 81 % of a gmina, with a median of 8 % (best scenario).
+     German share in the 1910 census by commune, in the 1921 plebiscite and
+     in the Silesian Sejm election of May 1930 (`docs/plebiscite1921.md`,
+     `docs/sejm_slaski1930.md`); the powiat's German total stays the
+     model's. 319 of the 320 gminas have at least one of the three. German
+     shares of rural gminas now run from 0.7 % to 77 %, with a median of
+     9 % (best scenario).
 
 Outputs: `data/processed/localities_1931_downscaled.csv` (per locality:
 1921 population, `<scenario>_<group>`, and `low_` / `high_` over the

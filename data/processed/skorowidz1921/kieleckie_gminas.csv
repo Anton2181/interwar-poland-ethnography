@@ -1,10 +1,10 @@
 powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
 Będzin,Bobrowniki,p-014,True,29,0,1,11102,11102,True,True,0,{}
-Będzin,Choroń,p-014,True,25,0,1,4699,4699,True,True,0,{}
+Będzin,Choroń,p-014,True,30,4,0,4699,12905,False,False,1,"{""bld"": 505, ""bld_oth"": 13, ""pop"": 8206, ""m"": 4133, ""k"": 4072, ""rel_rc"": 7997, ""rel_ev"": 20, ""rel_ochr"": 21, ""rel_jew"": 166, ""rel_onchr"": 21, ""rel_unk"": 18, ""nat_pl"": 8126, ""nat_de"": 22, ""nat_jew"": 16, ""nat_oth"": 131, ""nat_unk"": 18}"
 Będzin,Grodziec,p-015,False,3,1,0,0,11022,False,False,0,"{""bld"": 494, ""bld_oth"": 2, ""pop"": 11022, ""m"": 5467, ""k"": 5555, ""rel_rc"": 10432, ""rel_ev"": 16, ""rel_ochr"": 68, ""rel_jew"": 495, ""rel_onchr"": -1, ""nat_pl"": 707, ""nat_de"": -1, ""nat_jew"": -22, ""nat_oth"": -17}"
 Będzin,Koziegłowy,p-015,True,11,5,0,0,3227,False,False,0,"{""bld"": 489, ""bld_oth"": 1, ""pop"": 3227, ""m"": 100775, ""k"": 1490, ""rel_rc"": 3274, ""rel_ev"": 1, ""rel_ochr"": 75, ""rel_jew"": 343, ""nat_pl"": 8675, ""nat_jew"": 18}"
 Będzin,Koziegłówki,p-015,False,38,9,0,340,5644,False,False,0,"{""bld"": 1004, ""pop"": 5304, ""m"": 2962, ""k"": 3357, ""rel_rc"": 5862, ""rel_ochr"": 27, ""nat_pl"": 5768, ""nat_jew"": 4}"
-Będzin,Kromołów,p-015,True,15,4,0,5866,5866,False,False,0,"{""bld"": 10, ""m"": -9, ""k"": -20, ""rel_rc"": -422, ""rel_ev"": 7, ""nat_pl"": -37}"
+Będzin,Kromołów,p-015,True,16,4,0,5866,5866,False,False,0,"{""bld"": 10, ""m"": -9, ""k"": -20, ""rel_rc"": -422, ""rel_ev"": 7, ""nat_pl"": -37}"
 Będzin,Łagisza,p-016,True,25,3,0,7360,7360,False,True,0,"{""bld"": 11}"
 Będzin,Łosień,p-016,True,18,0,1,4787,4787,False,True,0,"{""bld"": 3}"
 Będzin,Mierzęcice,p-016,True,23,1,0,7490,5640,False,False,0,"{""bld"": -306, ""pop"": -1850, ""m"": -873, ""k"": -977, ""rel_rc"": -1851, ""rel_ev"": -1, ""rel_ochr"": 4, ""rel_jew"": -2, ""nat_pl"": -1862, ""nat_jew"": -2, ""nat_oth"": 14}"

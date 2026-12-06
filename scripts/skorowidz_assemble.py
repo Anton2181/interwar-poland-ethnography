@@ -34,6 +34,10 @@ CITY = re.compile(r'^\W{0,3}(?:\d{1,3}\s*[.,]\s*)?(?:M-?\s?to|Miasto)\s+\w')   #
 CITY_PREFIX = re.compile(r'^\W*(?:\d{1,3}\W*)?(?:M-?\s?to|Miasto)\s+')
 COURT = re.compile(r'Okr[aąę][gz]\s*s[aą]d', re.I)
 SECTION_NAME = {'M': 'I. Miasta', 'G': 'II. Gminy', 'O': 'III. Obszary dworskie'}
+# "III. Obszary dworskie:" with "Obszary" lost ('m Qhezaru dworSkie:', Pomorze
+# p-068: Tczew's estates total, 6,010, was counted as a commune); the closing
+# colon of a heading is required, so that 'Nowe Pole dworskie' is not taken
+DWOR_HEAD = re.compile(r'^[\W\d_]*[A-Za-zł|!\[\]]{0,4}[\s.,]+\S{2,10}\s+dwor\s?[sś]kie\s*:[\s\W]*$', re.I)
 SECTION_KIND = {'M': 'town', 'G': 'gmina', 'O': 'estate'}
 GALICIAN = ('galicia', 'krakow', 'poznan', 'pomorze', 'cieszyn')   # towns / communes / manor estates with printed totals
 
@@ -51,6 +55,8 @@ def running_head(img_path, hb):
     names = [m.strip(' .|,') for m in
              re.findall(r'Powiat\s+([A-ZŁŚŻŹĆ][\wąćęłńóśźż]+(?:[ \t]+[A-ZŁŚŻŹĆ][\wąćęłńóśźż]+)?)', txt)]   # one line: not 'Przemyśl\nNE'
     return (names[0] if names else None), names, ' '.join(txt.split())[:160]
+
+HEAD_NO = re.compile(r'(?<!\d)(\d{1,2})\s*[.,]?\s*Pow(?:iat|\.)')
 
 CONFUSABLE = {frozenset(p) for p in ('38', '56', '68', '08', '06', '17', '89', '35', '14', '27', '09', '69')}
 
@@ -87,7 +93,9 @@ def manual_fixes(loc, tag):
     for large places only (names OCR garbled, or read one row off; gmina total
     rows read as towns; misread powiat names).  action 'name' sets the name,
     'total' marks the row as a total whose parts are listed (part_of = -1),
-    'powiat' renames a powiat everywhere ('old=new'; page and row empty)."""
+    'powiat' renames a powiat everywhere ('old=new'; page and row empty),
+    'values' sets the row's numbers as read on the scan ('pop=3164;m=1449;...';
+    the numeric columns not named are 0) and marks the row verified."""
     f = os.path.join(ROOT, 'config', 'skorowidz1921_fixes.csv')
     if not os.path.exists(f):
         return loc, {}
@@ -111,6 +119,15 @@ def manual_fixes(loc, tag):
             loc.loc[m, 'name'] = r.value
         elif r.action == 'total':
             loc.loc[m, 'part_of'] = -1
+        elif r.action == 'values':
+            vals = dict(kv.split('=') for kv in r.value.split(';'))
+            bad = set(vals) - set(NUMCOLS)
+            if bad:
+                print(f'{tag}: fix {r.page} row {r.row}: unknown columns {sorted(bad)}: skipped')
+                continue
+            for c in NUMCOLS:
+                loc.loc[m, c] = int(vals.get(c, 0))
+            loc.loc[m, 'verified'], loc.loc[m, 'method'] = True, 'manual values'
         loc.loc[m, 'fix'] = (loc.loc[m, 'fix'].astype(str) + ' manual').str.strip()
         n += 1
     if n:
@@ -376,7 +393,8 @@ def mark_city_districts(loc, big=20000, tol=1.02):
     `tol` times it (some district rows are misread, so an exact sum is not
     required), are marked `part_of` the city: counted once, not twice.
     Districts carry no entry number; Galician layouts only (elsewhere the
-    towns ahead of a powiat's gminas are separate towns: Łuck, then Ołyka...)"""
+    towns ahead of a powiat's gminas are separate towns: Łuck, then Ołyka...),
+    except in a city unit, where every later row is a district."""
     numbered = loc.label_ocr.fillna('').str.match(NUMBERED)
     for (pw, gm), g in loc[loc.gmina == '(towns)'].groupby(['powiat', 'gmina'], sort=False):
         idx = list(g.index)
@@ -384,6 +402,16 @@ def mark_city_districts(loc, big=20000, tol=1.02):
             P = loc.at[r, 'pop']
             if not (pd.notna(P) and P >= big) or pd.notna(loc.at[r, 'part_of']):
                 continue
+            if str(pw).endswith('(miasto)'):
+                # a city unit holds the city and its districts only: Poznań's are
+                # numbered ('1. Stare Miasto (na prawym brzegu Warty)' ... '7.
+                # Sołacz', the first with its numbers on a wrapped second line)
+                # and add up to the city's 169,422 exactly
+                rest = [q for q in idx[i + 1:] if pd.notna(loc.at[q, 'pop']) and pd.isna(loc.at[q, 'part_of'])]
+                tot = sum(loc.at[q, 'pop'] for q in rest)
+                if len(rest) >= 2 and 0.97 * P <= tot <= tol * P:
+                    loc.loc[rest, 'part_of'] = r
+                    continue
             parts, tot = [], 0
             for q in idx[i + 1:]:
                 p = loc.at[q, 'pop']
@@ -464,7 +492,7 @@ def infer_court_rows(docs, tol=0.003):
 # 'Ą fim Rarlrawa', '10. UM. £MUSUIOW' (an entry number or one stray letter,
 # a short token ending in m or read as UI/UIN, then a capitalised name)
 LOOSE_GM = re.compile(r'^\W*(?:\d{1,3}[A-Za-z]?|[^\W\d_])?\s*[.,%]{0,2}\s*'
-                      r'(?:[GgQqCcOfdl(|]{0,2}[il1|tq]?[mM]|U[l1|I]?[mM]|U[IN1|]{1,2}|Mm)\s*[.,]?\s+[A-ZĄĆĘŁŃÓŚŹŻ£$&€]')
+                      r'(?:[GgQqCcOfdl(|]{0,2}[il1|tq]?[mM]|U[l1|I]?[mM][I1|]?|U[IN1|]{1,2}|Mm)\s*[.,]?\s+[A-ZĄĆĘŁŃÓŚŹŻ£$&€]')
 
 def infer_gmina_rows(docs):
     """A gmina total row whose "Gm." OCR mangled beyond GMINA ("fiam
@@ -475,17 +503,31 @@ def infer_gmina_rows(docs):
     or within -15/+2 % for the whole block when rows are unread), and is at
     least twice the largest of them, is a gmina row.  Marks the rows in place;
     returns their labels."""
-    seq = []
+    seq, heading = [], {}
     for f, d in docs:
         for r in d.get('rows', []):
             if r['type'] == 'footnote':
                 continue
             lab = r.get('label') or ''
             if r['type'] == 'gmina' or re.search(r'\bPow(iat)?\b', lab) or SECTION.match(lab):
+                if r['type'] == 'gmina':
+                    heading[len(seq)] = r
                 seq.append(None)                      # a group boundary
             elif r['type'] == 'locality' and r['method'] != 'no_numbers':
                 seq.append(r)
     found = []
+    # a gmina's numbers line split from its heading line, the heading (without
+    # numbers) coming next: Warsaw p-051 '0 fim IVTanhelin' 6,048 / 'Y. tm.
+    # KoDYLN', p-175 '1. Mm Tala' 3,975 / '15. Gm. Załe'
+    for i, r in enumerate(seq):
+        if r is None or not r.get('values') or i + 1 >= len(seq) or seq[i + 1] is not None:
+            continue
+        g = heading.get(i + 1)
+        P, kd = r['values'][2], (r.get('kind') or '')
+        if (g is not None and not (g.get('values') or [None] * 3)[2] and P and P >= 1000
+                and (not kd or kd.startswith('?')) and LOOSE_GM.match(r.get('label') or '')):
+            r['type'], r['name'], r['inferred_gmina'] = 'gmina', clean_name(r.get('label') or ''), True
+            found.append(r.get('label'))
     for i, r in enumerate(seq):
         if r is None or not r.get('values'):
             continue
@@ -526,7 +568,12 @@ def infer_gmina_rows(docs):
                 nxt = q         # not the gmina's own label line ('fiam flawazna' / '3. Ulm. Ierazne', Wołyń p-063)
                 break
         m = re.match(r'^\W*(\d{1,3})\s*[.,\s]', (nxt or {}).get('label') or '')
-        if m and int(m.group(1)) > 2 and not loose:
+        # or, as before, the next row with people, if it has no number or 1-2
+        # (Lublin p-035: 'jLAljów', then '4. MIULA' for '2.')
+        first = next((q for q in seq[i + 1:] if q is None or ((q.get('values') or [None] * 3)[2] or 0) > 0), None)
+        m0 = re.match(r'^\W*(\d{1,3})\s*[.,]', (first or {}).get('label') or '')
+        old_ok = not (m0 and int(m0.group(1)) > 2)
+        if m and int(m.group(1)) > 2 and not loose and not old_ok:
             continue
         if (loose and not match and P >= 1000 and m and int(m.group(1)) <= 2):
             match = True        # the "Gm." token and the numbering restarting at 1 (its villages partly unread)
@@ -646,6 +693,12 @@ def main():
     docs = [(f, json.load(open(f))) for f in files]
     rep = repeated_pages(docs)
     docs = [(f, d) for f, d in docs if f not in rep]
+    for f, d in docs:
+        for r in d.get('rows', []):
+            lab = r.get('label') or ''
+            if r['type'] != 'footnote' and not SECTION.match(lab) and DWOR_HEAD.match(lab):
+                print(f'{tag}: {os.path.basename(f)[:-5]} {lab!r} read as the estates heading')
+                r['label_first'], r['label'] = lab, 'III. Obszary dworskie:'
     nk = keep_raw_triples(docs)
     if nk:
         print(f'{tag}: {nk} rows keep their own population, men and women reads')
@@ -683,12 +736,37 @@ def main():
         if inf:
             print(f'{tag}: {len(inf)} gmina rows found by their sums: {inf[:12]}')
     prev_gmina_empty = False
+    prev_no = prev_pw = None
+    known = base_powiat_names(tag)
+    known_powiat = lambda n: any(same_powiat(n, k) for k in known)
     for f, d in docs:
         if 'rows' not in d:
             continue
         page = os.path.splitext(os.path.basename(f))[0]
         pw, heads, head = running_head(os.path.join(ROOT, d['source_file']), d['header_bottom'])
         all_heads.extend((page, h) for h in heads)
+        # the powiat's number in the running head ("16. Powiat Mogilno") reads
+        # better than its name: Poznań p-069 has "16, Powiat Moszgllno", which
+        # had started a new powiat and cut Mogilno's communes in two.  Only
+        # against the previous page's running head: where a garbled heading row
+        # set the powiat ("Suify" for "5. Pow. Sarny", Polesie p-068), the
+        # next page's running head still renames it
+        # When the two names differ, the one the volume's powiat list knows
+        # wins: Nowogródek p-041 reads "2. Powiat Tida" between two pages of
+        # "2. Powiat Lida", and its rows are renamed, keeping their gmina
+        m = HEAD_NO.search(head or '')
+        no = m.group(1) if m else None
+        raw_pw = pw
+        if (pw and no and no == prev_no and prev_pw and not same_powiat(pw, prev_pw)
+                and powiat and not same_powiat(pw, powiat)):
+            if known_powiat(pw) and not known_powiat(powiat):
+                old = powiat
+                for r in recs + gminas + powiat_rows:
+                    if r.get('powiat') == old:
+                        r['powiat'] = pw
+                powiat = pw
+            pw = None
+        prev_no, prev_pw = no, raw_pw
         # a new powiat starts with its towns.  When the page prints the powiat's
         # own heading ("18. Pow. Przeworsk"), switch there: the rows above it
         # end the previous powiat (Lwów p-047: 36 manor estates of Przemyśl)

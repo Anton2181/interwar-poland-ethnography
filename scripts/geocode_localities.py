@@ -260,6 +260,15 @@ STEM_EXCEPTIONS = {
     'KIELECKIE': {'konskie': ['KONECKI'], 'ilza': ['IŁŻECKI']},
     'ŁÓDZKIE': {'kolo': ['KOLSKI'], 'slupca': ['KONIŃSKI', 'KOLSKI', 'WRZESIŃSKI']},
     # Puck and Wejherowo (Gdynia's powiat) made the Morski powiat in 1927; Gniew was abolished in 1932
+    # 1921 powiats abolished in 1932 (and seats whose stem the adjective hides:
+    # Kępno ~ KĘPIŃSKI, Środa ~ ŚREDZKI); the rural Bydgoszcz powiat, not the city
+    'POZNAŃSKIE': {'bydgoszcz': ['BYDGOSKI', 'BYDGOSZCZ (MIASTO)'], 'kepno': ['KĘPIŃSKI'], 'sroda': ['ŚREDZKI'],
+                   'nowy tomysl': ['NOWOTOMYSKI'], 'ostrzeszow': ['KĘPIŃSKI'], 'pleszew': ['JAROCIŃSKI'],
+                   'grodzisk': ['NOWOTOMYSKI', 'WOLSZTYŃSKI', 'KOŚCIAŃSKI', 'POZNAŃSKI'],
+                   'kozmin': ['KROTOSZYŃSKI', 'GOSTYŃSKI', 'JAROCIŃSKI'],
+                   'odolanow': ['OSTROWSKI (OSTRÓW WIELKOPOLSKI)', 'KROTOSZYŃSKI'],
+                   'strzelno': ['MOGILEŃSKI', 'INOWROCŁAWSKI'], 'witkowo': ['GNIEŹNIEŃSKI', 'WRZESIŃSKI'],
+                   'smigiel': ['KOŚCIAŃSKI', 'LESZCZYŃSKI']},
     'POMORSKIE': {'puck': ['MORSKI'], 'wejherowo': ['MORSKI', 'GDYNIA (MIASTO)'],
                   'gniew': ['TCZEWSKI', 'STAROGARDZKI']},
 }

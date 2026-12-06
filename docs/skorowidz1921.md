@@ -248,7 +248,13 @@ A page whose stored result is an error is tried again on the next run.
   populated row was no. 8). The gmina's own label line, when OCR split it
   from its numbers ("fiam flawazna" 12,761 / "3. Ulm. Ierazne", Wołyń p-063),
   is not taken for the first entry. Lists without entry numbers (Wilno
-  p-083) are not tested. A label with a mangled "Gm." (`LOOSE_GM`: "9. qm.
+  p-083) are not tested, and the test passes as before when the next row
+  with people has no number or 1–2 (Lublin p-035: "jLAljów", then "4." for
+  "2."). A mangled heading whose numbers line OCR split from its label line,
+  the label line coming next as a gmina row without numbers, is a gmina row
+  without any sum (Warsaw p-051 "0 fim IVTanhelin" 6,048 / "Y. tm. KoDYLN",
+  p-149 "14 fm Tatar" 5,503 / "10. Gm. Zatory", p-175 "1. Mm Tala" 3,975 /
+  "15. Gm. Załe"). A label with a mangled "Gm." (`LOOSE_GM`: "9. qm.
   Połaniec", "3. (im, Chomsk", "3. Gm Środziec", and Warsaw's heavy-face
   headings "0. UM. UZĄSCKOW", "o. UI. MLKOI", "1. Mm Tala") is not held to
   the numbering test (its "1." was read as "4." or "15."), its seat village
@@ -256,7 +262,7 @@ A page whose stored result is an error is tried again on the next run.
   it needs no exact sum when the numbering starts again at 1 or 2 after it
   (its villages partly unread). Run against the previous rule on every
   volume, the new one loses none of the gmina rows found before and adds
-  Połaniec, Środziec, Chomsk and three in Warsaw. Real entries
+  Połaniec, Środziec, Chomsk, seven in Warsaw and three in Lublin. Real entries
   that equal the sum of the rows after them by chance ("70. Rubieżewicze",
   miasteczko, 1,509 = its next 11 rows; "6. Bolimów", 1,160 = the next 16)
   keep their numbered place in the sequence and stay localities.
@@ -280,6 +286,11 @@ A page whose stored result is an error is tried again on the next run.
   million), Tarnopol to 1.52 (about 1.43).
   OCR also reads "Miasta" as "Miasla" / "Miasła" (Przemyśl: the section
   total of 49,823 was counted as a town).
+  A heading ending in "dworskie:" whose "Obszary" OCR lost ("m Qhezaru
+  dworSkie:", Pomorze p-068) is read as the estates heading (`DWOR_HEAD`; the
+  closing colon is required, so that a village "Pole dworskie" is not): Tczew's
+  estates total, 6,010, had been counted as a commune. It is the only such
+  label in the 16 volumes.
 * A page's running head names the powiat that *starts* on it; when the page
   also prints that powiat's own heading ("18. Pow. Przeworsk"), the switch
   happens at the heading, and the rows above it stay with the previous
@@ -292,7 +303,24 @@ A page whose stored result is an error is tried again on the next run.
   districts, two of them misread) are marked `part_of` it
   (`mark_city_districts`, Galician layouts only: in Wołyń the towns ahead
   of a powiat's gminas are separate towns). Lwów had been counted twice
-  over, as 395,000.
+  over, as 395,000. In a city unit every later row is a district, numbered
+  or not, if together they add up to the city: Poznań's seven numbered
+  districts ("1. Stare Miasto (na prawym brzegu Warty)" ... "7. Sołacz",
+  169,422 in all) had been counted on top of the city, 338,844.
+* A running head whose powiat name OCR garbled but whose number matches the
+  previous page's ("16, Powiat Moszgllno" after "16. Powiat Mogilno",
+  Poznań p-069) does not start a new powiat (`HEAD_NO`). It had cut
+  Mogilno's communes in two: the first half, ended by its page, looked
+  complete, and its one unread row was derived from the section's printed
+  total as 18,966 people (a manor farm of 11). Łódź p-051 ("Koónih") had
+  done the same to Konin's gmina Tuliszków (a hamlet derived as 6,782), and
+  Lublin p-104 and Kielce p-015 had moved a gmina's last rows to the
+  powiat's towns. Only the previous page's running head counts: where a
+  garbled heading row set the powiat ("Suify" for "5. Pow. Sarny", Polesie
+  p-068), the next page's running head still renames it. When two pages
+  with the same number disagree on the name, the one the volume's powiat
+  list knows wins and the other's rows are renamed, keeping their gmina
+  (Nowogródek p-041, "2. Powiat Tida" between pages of Lida).
 * Parts of a locality printed under it without an entry number (Poznań,
   Cieszyn, Galicia: "Jaworze Dolne, wieś" under "9. Jaworze") are marked
   `part_of` it and kept out of every sum when the numbers show it: a part
@@ -394,7 +422,9 @@ A page whose stored result is an error is tried again on the next run.
 * **Manual fixes** (`config/skorowidz1921_fixes.csv`, `manual_fixes`): a
   short list of corrections for large places, each checked against the scan
   and cited there: names OCR garbled or read one row off, gmina total rows
-  read as towns, misread powiat names. On Kielce p-014 the name column was
+  read as towns, misread powiat names, and (action `values`) the numbers of
+  a town whose row OCR misread, typed from the scan once its religion and
+  nationality columns are seen to add up (Radziejów, 3,164). On Kielce p-014 the name column was
   read one row below the figures, so Będzin's 27,855 people stood under
   "Czeladź", and Sosnowiec's 86,497 under "OK Zawiarnia". The five towns are
   renamed. Gm. Bejsce's total row (5,131) had been read as a town of
@@ -441,7 +471,9 @@ table for the eastern and Galician volumes, otherwise by the longest stem
 shared by the seat and the 1934 adjective (Kalisz ~ KALISKI). Where the
 stems differ (Rawa ~ RAWSKI, Końskie ~ KONECKI, Iłża ~ IŁŻECKI, Koło ~
 KOLSKI) or the seat has two words (Mińsk Mazowiecki), or the powiat was
-abolished (Słupca, 1932: Konin, Koło, Września), `STEM_EXCEPTIONS` gives the
+abolished (Słupca, 1932: Konin, Koło, Września; in Poznań Grodzisk, Koźmin,
+Odolanów, Ostrzeszów, Pleszew, Strzelno, Witkowo and Śmigiel), or the rural
+powiat shares its stem with a city unit (Bydgoszcz), `STEM_EXCEPTIONS` gives the
 answer; before, such powiats were matched against the whole voivodeship,
 which placed only 51 % of Rawa's and 63 % of Mińsk's people. Powiats missing
 from the explicit tables were added: Turka (Stanisławów voivodeship in

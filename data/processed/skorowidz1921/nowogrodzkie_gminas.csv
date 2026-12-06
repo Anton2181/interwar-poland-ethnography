@@ -26,7 +26,7 @@ Lida,Ostryna,p-037,True,35,1,0,4552,4545,False,False,0,"{""bld"": -40, ""pop"": 
 Lida,Raduń,p-037,True,101,1,0,9524,9520,False,False,0,"{""bld"": -80, ""bld_oth"": 9, ""pop"": -4, ""k"": -2, ""rel_rc"": -3, ""nat_pl"": -7, ""nat_oth"": 12, ""nat_unk"": -12}"
 Lida,Różanka,p-039,True,78,0,0,7740,7740,False,False,0,"{""bld"": -89, ""rel_rc"": -6, ""rel_orth"": 6}"
 Lida,Sobakińce,p-040,True,40,2,0,4740,2485,False,False,0,"{""bld"": -463, ""bld_oth"": 8, ""pop"": -2255, ""m"": -1090, ""k"": -1160, ""rel_rc"": -1350, ""rel_orth"": -768, ""rel_jew"": -126, ""rel_onchr"": -1, ""nat_pl"": -1180, ""nat_bel"": -890, ""nat_jew"": -75, ""nat_oth"": -110}"
-Lida,Szczuczyn,p-041,True,40,3,0,8730,3213,False,False,0,"{""bld"": -877, ""bld_oth"": -27, ""pop"": -5517, ""m"": -2653, ""k"": -2353, ""rel_rc"": -3099, ""rel_orth"": -178, ""rel_jew"": -1081, ""nat_pl"": -2552, ""nat_bel"": -47, ""nat_jew"": -1005, ""nat_oth"": 3}"
+Lida,Szczuczyn,p-041,True,110,6,0,8730,8239,False,False,0,"{""bld"": -69, ""bld_oth"": -17, ""pop"": -491, ""m"": -244, ""k"": 264, ""rel_rc"": 670, ""rel_orth"": -2, ""nat_pl"": 1416, ""nat_bel"": 1, ""nat_jew"": 1, ""nat_oth"": 7}"
 Lida,Tarnowo,p-042,True,58,0,1,5376,5376,False,True,0,"{""bld_oth"": 1}"
 Lida,Wasiliszki,p-043,True,137,5,0,11111,11000,False,False,0,"{""bld"": 4, ""pop"": -111, ""m"": -73, ""k"": -83, ""rel_rc"": -144, ""rel_orth"": 4, ""rel_jew"": -9, ""nat_pl"": -141, ""nat_bel"": -2, ""nat_jew"": 12, ""nat_unk"": 4}"
 Lida,Zabłoć,p-045,True,69,3,0,6508,6523,False,False,0,"{""bld"": -66, ""pop"": 15, ""m"": -11, ""rel_rc"": -6, ""rel_orth"": 3, ""rel_jew"": -5, ""nat_pl"": -17}"

@@ -39,3 +39,4 @@ warszawskie,p-143,5,name,Serock,scan: 4 694 = 3. Serock (the 1931 index has Sero
 warszawskie,p-143,6,name,Wyszków,scan: 9 084 = 4. Wyszków (OCR 'WYNZKUW')
 warszawskie,p-143,,gmina,UI0. UOŁĘDIE=Gołębie,"scan: 1. Gm. Gołębie, 7 516 people"
 kieleckie,p-054,3,name,Skarżysko-Kamienna,"scan: 2. Kamienna, the town named Skarżysko-Kamienna in the 1931 gmina index (8 163 in 1921 there too); GeoNames has it under that name only, and the geocoder had put it at Kamień, a village of Opoczno powiat"
+tarnopolskie,p-032,5,name,Tarnopol,"scan: 1. Tarnopol, 30 891 (OCR 'Tarnopai'; GeoNames gives only Ternopil, too far for the gmina match)"

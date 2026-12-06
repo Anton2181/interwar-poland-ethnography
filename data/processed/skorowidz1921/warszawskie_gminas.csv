@@ -177,7 +177,7 @@ Przasnysz,Karwacz,p-140,True,53,3,0,6639,6606,False,False,0,"{""bld"": -131, ""p
 Przasnysz,Krzynowłoga Mała,p-141,True,59,0,0,5035,5035,False,False,0,"{""bld"": -177, ""bld_oth"": -1, ""rel_rc"": 11, ""rel_ochr"": -11}"
 Przasnysz,Krzynowłoga Wielka,p-141,True,59,2,0,4735,4625,False,False,1,"{""pop"": -110, ""rel_rc"": -111, ""nat_pl"": -110}"
 Przasnysz,Zaręby,p-142,True,18,0,0,3288,3288,False,False,1,"{""rel_rc"": 30, ""rel_ochr"": -30}"
-Pułtusk,UI0. UOŁĘDIE,p-143,True,80,4,0,7516,7242,False,False,0,"{""bld"": 285, ""bld_oth"": -11, ""pop"": -274, ""m"": -160, ""k"": -127, ""rel_rc"": -268, ""rel_jew"": -6, ""nat_pl"": -278}"
+Pułtusk,Gołębie,p-143,True,80,4,0,7516,7242,False,False,80,"{""bld"": 285, ""bld_oth"": -11, ""pop"": -274, ""m"": -160, ""k"": -127, ""rel_rc"": -268, ""rel_jew"": -6, ""nat_pl"": -278}"
 Pułtusk,Gzowo,p-144,True,61,3,0,6576,6560,False,False,0,"{""bld"": 53, ""bld_oth"": 6, ""pop"": -16, ""m"": -22, ""k"": 6, ""rel_rc"": -21, ""nat_pl"": -448}"
 Pułtusk,UM. BIGSZOWO,p-145,True,29,6,0,4621,5903,False,False,0,"{""bld"": -25, ""bld_oth"": -9, ""pop"": 1282, ""m"": -385, ""k"": -404, ""rel_rc"": -766, ""rel_ev"": -10, ""nat_pl"": 18242}"
 Pułtusk,Kozłowo,p-145,True,60,0,0,5428,5428,False,True,0,"{""bld"": -24, ""bld_oth"": 24}"

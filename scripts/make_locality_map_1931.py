@@ -53,7 +53,9 @@ def main():
     fig, axes = plt.subplots(nr, nc, figsize=(W, H))
     axes = axes.ravel()
     rng = np.random.default_rng(1931)
-    X, Y, R = L.x.to_numpy(), L.y.to_numpy(), L.pop21.to_numpy()
+    # cities carried by the model alone have no 1921 figure: their 1931 total sets the spread
+    R = L.pop21.fillna(L[[f'best_{g}' for gs, _ in PANELS for g in gs]].sum(axis=1)).to_numpy()
+    X, Y = L.x.to_numpy(), L.y.to_numpy()
 
     for ax, (gs, lab) in zip(axes, PANELS):
         pw.plot(ax=ax, color='#ececec', edgecolor='none')

@@ -22,7 +22,8 @@ Brześć,Wołczyn,p-022,True,33,5,0,4793,4793,False,False,0,"{""bld"": 622, ""bl
 Brześć,Wysokie Lit.,p-022,True,42,0,0,4379,4309,False,False,0,"{""bld"": -238, ""bld_oth"": -1, ""pop"": -70, ""m"": -27, ""k"": -43, ""rel_orth"": -70, ""nat_pl"": 233, ""nat_bel"": -325, ""nat_rus"": 8, ""nat_de"": 17, ""nat_oth"": -3}"
 Brześć,Życin,p-023,True,18,1,0,1849,1849,False,False,0,"{""bld"": -280, ""bld_oth"": -9, ""nat_bel"": -1, ""nat_oth"": 1}"
 Drohiczyn,Bezdzicz,p-023,True,24,0,0,8578,8573,False,False,0,"{""bld"": -65, ""pop"": -5, ""k"": -5, ""rel_rc"": -5, ""nat_pl"": -5, ""nat_bel"": 900, ""nat_tut"": -400, ""nat_oth"": -500}"
-Drohiczyn,Braszewicze,p-024,True,35,1,0,2610,13292,False,False,0,"{""bld"": 4609, ""bld_oth"": 8, ""pop"": 10682, ""m"": 4930, ""k"": 5752, ""rel_rc"": 30, ""rel_orth"": 8415, ""rel_ev"": -17, ""rel_ochr"": 1148, ""rel_jew"": 1101, ""nat_pl"": 120, ""nat_bel"": 4838, ""nat_rus"": 64, ""nat_tut"": 3764, ""nat_jew"": 1883, ""nat_oth"": 8}"
+Drohiczyn,Braszewicze,p-024,True,17,1,0,2610,2610,False,False,0,"{""bld"": 3073, ""rel_rc"": 20, ""rel_orth"": -4, ""rel_ev"": -21, ""nat_pl"": -1, ""nat_tut"": -5, ""nat_oth"": 1}"
+Drohiczyn,Chomsk,p-024,True,17,0,0,5341,5341,False,False,0,"{""bld"": 1342, ""rel_rc"": 10, ""rel_orth"": 11, ""rel_ochr"": -1122, ""rel_jew"": 1101, ""nat_pl"": 65, ""nat_bel"": 250, ""nat_tut"": -299, ""nat_jew"": -15, ""nat_oth"": -1}"
 Drohiczyn,Drohiczyn,p-024,True,34,4,0,4833,4799,False,False,0,"{""bld"": -169, ""bld_oth"": 26, ""pop"": -34, ""m"": -19, ""k"": -9, ""rel_rc"": -116, ""rel_orth"": -352, ""rel_ev"": 4, ""rel_jew"": 427, ""nat_pl"": -1, ""nat_tut"": -55, ""nat_oth"": -1}"
 Drohiczyn,Drużyłowicze,p-025,True,20,0,0,5513,5513,False,True,0,"{""bld"": -213}"
 Drohiczyn,Imienin,p-025,True,17,1,0,2088,1868,False,False,0,"{""bld"": -104, ""pop"": -220, ""m"": -110, ""k"": 10, ""rel_orth"": -5, ""rel_ev"": 1, ""rel_jew"": -1, ""nat_de"": -9, ""nat_jew"": -8, ""nat_oth"": 8}"
@@ -66,7 +67,7 @@ Kossów,Telechany,p-044,True,28,2,0,5298,5288,False,False,0,"{""bld"": -240, ""p
 Łuniniec,Dobrosławka,p-047,True,32,0,1,5672,5672,True,True,1,{}
 Łuniniec,Kożangródck,p-047,True,22,0,1,9488,9488,True,True,1,{}
 Łuniniec,Kruhowicze,p-048,True,73,0,0,13474,13457,False,False,0,"{""bld"": -155, ""bld_oth"": 10, ""pop"": -17, ""m"": -17, ""rel_rc"": -2, ""rel_orth"": -14, ""rel_ev"": -1, ""nat_pl"": -11, ""nat_bel"": -1, ""nat_oth"": -5}"
-Łuniniec,Lenin,p-049,True,44,0,0,13615,13615,False,True,0,"{""bld"": -346}"
+Łuniniec,Lenin,p-049,True,45,0,0,13615,13615,False,True,0,"{""bld"": -346}"
 Łuniniec,Łachwa,p-049,True,20,0,0,8711,8711,False,False,0,"{""bld"": -237, ""nat_pl"": 1, ""nat_rus"": 1, ""nat_de"": -2}"
 Łuniniec,Łunin,p-050,True,30,3,0,7470,7470,False,False,0,"{""bld"": -6, ""nat_pl"": -90, ""nat_bel"": 90}"
 Łuniniec,Płotnica,p-050,True,32,0,0,11557,11557,False,False,0,"{""bld"": -78, ""rel_ev"": 1, ""rel_ochr"": -1, ""nat_bel"": 1, ""nat_oth"": -1}"
@@ -97,7 +98,7 @@ Prużana,Kotra,p-063,True,33,2,0,2699,2689,False,False,0,"{""bld"": 255, ""bld_o
 Prużana,Linowo,p-063,True,20,1,0,2273,2273,False,False,0,"{""bld"": -58, ""bld_oth"": -1, ""nat_pl"": 4, ""nat_rus"": 2, ""nat_jew"": -8, ""nat_oth"": 2}"
 Prużana,Maciejewicze,p-064,True,14,0,0,2520,2520,False,False,0,"{""bld"": -20, ""nat_pl"": 50, ""nat_oth"": -50}"
 Prużana,Malecz,p-064,True,23,0,0,2445,2445,False,False,0,"{""bld"": -31, ""rel_rc"": -200, ""rel_jew"": 200, ""nat_pl"": 30, ""nat_bel"": 20, ""nat_jew"": -50}"
-Prużana,Matiasy,p-064,True,50,4,0,3607,3518,False,False,0,"{""bld"": -41, ""bld_oth"": -1, ""pop"": -89, ""m"": -29, ""k"": -49, ""rel_rc"": -11, ""rel_orth"": -75, ""rel_ev"": 5, ""rel_jew"": -5, ""nat_pl"": 12, ""nat_bel"": -89, ""nat_rus"": 53, ""nat_jew"": -5, ""nat_oth"": -57}"
+Prużana,Matiasy,p-064,True,50,4,0,3607,3588,False,False,0,"{""bld"": -41, ""bld_oth"": -1, ""pop"": -19, ""m"": -6, ""k"": -2, ""rel_rc"": -11, ""rel_orth"": -75, ""rel_ev"": 5, ""rel_jew"": -5, ""nat_pl"": 12, ""nat_bel"": -89, ""nat_rus"": 53, ""nat_jew"": -5, ""nat_oth"": -57}"
 Prużana,Mikitycze,p-065,True,16,0,0,1845,1845,False,True,0,"{""bld"": -3}"
 Prużana,Noski,p-065,True,39,1,0,4620,4620,False,False,0,"{""bld"": 498, ""bld_oth"": 7, ""rel_rc"": -10, ""rel_orth"": 10, ""rel_ev"": -1, ""rel_jew"": -4, ""nat_pl"": -7, ""nat_bel"": -3}"
 Prużana,Rewiatycze,p-066,True,29,0,0,3273,3273,False,True,0,"{""bld"": -21}"

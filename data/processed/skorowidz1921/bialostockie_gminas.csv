@@ -76,7 +76,7 @@ Kolno,Łyse,p-060,True,23,3,0,6419,6424,False,False,0,"{""bld"": 1857, ""pop"": 
 Kolno,Mały Płock,p-060,False,31,6,0,6044,5276,False,False,0,"{""bld"": -169, ""bld_oth"": -15, ""pop"": -768, ""m"": -366, ""k"": -416, ""rel_rc"": -838, ""nat_pl"": 4444, ""nat_jew"": 29, ""nat_oth"": 11}"
 Kolno,Przytuły,p-061,True,54,0,0,6643,6643,False,True,0,"{""bld"": -19}"
 Kolno,Rogienice,p-062,True,44,3,0,5369,5369,False,False,0,"{""bld"": -9, ""bld_oth"": -1, ""rel_rc"": -11, ""nat_pl"": -11}"
-Kolno,Stawiski,p-062,True,48,5,0,5926,5880,False,False,0,"{""bld"": -60, ""pop"": -46, ""m"": -26, ""k"": -23, ""rel_rc"": -100, ""rel_jew"": 1, ""nat_pl"": -133, ""nat_oth"": -10, ""nat_unk"": 40}"
+Kolno,Stawiski,p-062,True,48,5,0,5926,5925,False,False,0,"{""bld"": -60, ""pop"": -1, ""m"": -2, ""k"": -2, ""rel_rc"": -100, ""rel_jew"": 1, ""nat_pl"": -133, ""nat_oth"": -10, ""nat_unk"": 40}"
 Kolno,Turośl,p-063,True,30,0,0,6914,6914,False,True,0,"{""bld"": -39}"
 Łomża,Bożejewo,p-063,True,30,0,1,5148,5148,True,True,0,{}
 Łomża,Chlebiotki,p-064,True,53,9,0,6016,6119,False,False,0,"{""bld"": -29, ""pop"": 103, ""m"": 65, ""k"": -219, ""rel_rc"": -381, ""rel_ochr"": 9, ""rel_jew"": -6, ""nat_pl"": -593, ""nat_bel"": 9, ""nat_jew"": 55, ""nat_oth"": -2}"
@@ -92,7 +92,7 @@ Kolno,Turośl,p-063,True,30,0,0,6914,6914,False,True,0,"{""bld"": -39}"
 Łomża,Szumowo,p-069,True,21,0,0,4435,4435,True,True,0,{}
 Łomża,Śniadowo,p-069,True,39,0,0,4408,4408,False,True,0,"{""bld"": -27}"
 Łomża,Wizna,p-070,True,1,0,0,2670,2670,True,True,0,{}
-Ostrołęka,Gan. Czerwin,p-070,True,43,5,0,7194,6889,False,False,0,"{""bld"": -65, ""pop"": -305, ""m"": -132, ""k"": -258, ""rel_rc"": -296, ""rel_orth"": 1, ""rel_jew"": -16, ""nat_pl"": -952, ""nat_jew"": 46, ""nat_oth"": -2}"
+Ostrołęka,Gan. Czerwin,p-070,True,43,5,0,7194,7171,False,False,0,"{""bld"": -65, ""pop"": -23, ""m"": -4, ""k"": -104, ""rel_rc"": -296, ""rel_orth"": 1, ""rel_jew"": -16, ""nat_pl"": -952, ""nat_jew"": 46, ""nat_oth"": -2}"
 Ostrołęka,Dylewo,p-071,True,26,0,0,6426,6426,False,True,0,"{""bld"": -5}"
 Ostrołęka,Goworowo,p-071,True,31,0,0,5924,5924,True,True,0,{}
 Ostrołęka,Qtm. Myszyniec,p-072,True,18,0,1,7671,7671,False,True,0,"{""bld"": 2}"
@@ -112,9 +112,9 @@ Ostrów,Komorowo,p-079,True,72,0,0,10981,10981,False,False,0,"{""bld"": 71, ""na
 Ostrów,Nur,p-080,True,21,0,1,4414,4414,True,True,0,{}
 Ostrów,Orło,p-080,True,46,5,0,9207,9211,False,False,0,"{""bld"": -6, ""pop"": 4}"
 Ostrów,Poręba,p-081,True,43,0,0,7037,7037,False,False,0,"{""bld"": -100, ""bld_oth"": 5, ""m"": -5, ""k"": 5}"
-Ostrów,Szulborze-Koty,p-081,True,53,2,0,5171,5157,False,False,0,"{""pop"": -14, ""k"": -67, ""rel_rc"": -14, ""nat_pl"": -14}"
+Ostrów,Szulborze-Koty,p-081,True,53,2,0,5171,5171,False,False,0,"{""k"": -53, ""rel_rc"": -14, ""nat_pl"": -14}"
 Ostrów,Warchoły,p-082,True,33,3,0,3781,3672,False,False,1,"{""pop"": -109, ""m"": -22, ""k"": -55, ""rel_rc"": -107, ""nat_pl"": 59}"
-Ostrów,Zaręby Kościelne,p-082,False,49,3,0,6528,6248,False,False,0,"{""bld"": -56, ""pop"": -280, ""m"": -102, ""k"": 2936, ""rel_rc"": -310, ""rel_jew"": 1410, ""rel_onchr"": 1, ""nat_pl"": 3747, ""nat_bel"": -2, ""nat_jew"": 1349, ""nat_oth"": 26}"
+Ostrów,Zaręby Kościelne,p-082,False,49,3,0,6528,6291,False,False,0,"{""bld"": -56, ""pop"": -237, ""m"": -59, ""k"": 2936, ""rel_rc"": -310, ""rel_jew"": 1410, ""rel_onchr"": 1, ""nat_pl"": 3747, ""nat_bel"": -2, ""nat_jew"": 1349, ""nat_oth"": 26}"
 Sejny,Berżniki,p-083,True,43,0,1,3272,3272,True,True,0,{}
 Sejny,Giby,p-084,True,77,2,0,5278,5278,False,False,0,"{""bld"": -43, ""bld_oth"": -5, ""nat_pl"": -56, ""nat_de"": 3, ""nat_oth"": -51}"
 Sejny,Krasnopol,p-085,True,69,0,0,5891,5891,False,False,0,"{""bld"": -10, ""m"": 5, ""k"": -5, ""rel_ev"": -2, ""rel_onchr"": 2}"
@@ -130,7 +130,7 @@ Sokółka,Sidra,p-091,True,35,0,1,4370,4370,False,True,0,"{""bld"": 772}"
 Sokółka,Sokolany,p-091,True,26,0,0,3569,3569,False,False,0,"{""nat_pl"": -1, ""nat_bel"": 1}"
 Sokółka,Sokółka,p-092,True,76,13,0,8904,9467,False,False,0,"{""bld"": -52, ""pop"": 563, ""m"": -101, ""k"": 526, ""rel_rc"": 788, ""rel_orth"": -4, ""rel_onchr"": -12, ""nat_pl"": -125, ""nat_bel"": -13, ""nat_oth"": 25}"
 Sokółka,Suchowola,p-093,True,60,7,0,7743,7513,False,False,0,"{""bld"": -41, ""pop"": -230, ""m"": -30, ""k"": -259, ""rel_rc"": 2987, ""nat_pl"": -577}"
-Sokółka,Szudziałowo,p-094,True,90,7,0,7243,7256,False,False,0,"{""bld"": -28, ""bld_oth"": -16, ""pop"": 13, ""m"": -44, ""k"": 53, ""rel_rc"": -21, ""rel_orth"": 29, ""rel_ev"": -1, ""rel_onchr"": 2, ""nat_pl"": -122, ""nat_bel"": 86, ""nat_jew"": -12, ""nat_oth"": 6}"
+Sokółka,Szudziałowo,p-094,True,90,7,0,7243,7279,False,False,0,"{""bld"": -28, ""bld_oth"": -16, ""pop"": 36, ""m"": -21, ""k"": 53, ""rel_rc"": -21, ""rel_orth"": 29, ""rel_ev"": -1, ""rel_onchr"": 2, ""nat_pl"": -122, ""nat_bel"": 86, ""nat_jew"": -12, ""nat_oth"": 6}"
 Sokółka,Zalesie,p-095,True,28,0,0,1892,1892,False,True,0,"{""bld"": -11}"
 Suwałki,Andrzejewo,p-095,True,36,0,0,1985,1985,False,True,0,"{""bld"": -1}"
 Suwałki,Czostków,p-096,True,50,10,0,3429,3023,False,False,0,"{""bld"": -47, ""pop"": -406, ""m"": -197, ""k"": -222, ""rel_rc"": -134, ""rel_orth"": 2, ""rel_ev"": -67, ""rel_ochr"": -85, ""nat_pl"": -179}"

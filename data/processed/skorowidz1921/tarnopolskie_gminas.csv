@@ -1,7 +1,7 @@
 powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
 Borszczów,I. Miasta,p-014,True,2,0,0,9028,9028,False,False,0,"{""nat_pl"": 1, ""nat_oth"": -1}"
 Borszczów,II. Gminy,p-014,True,80,1,0,83876,86224,False,False,0,"{""bld"": 16044, ""bld_oth"": -7, ""pop"": 2348, ""m"": 1100, ""k"": 1248, ""rel_rc"": 458, ""rel_gc"": 1541, ""rel_ev"": 7, ""rel_ochr"": 4, ""rel_jew"": 338, ""nat_pl"": 1013, ""nat_rus"": 829, ""nat_jew"": 499, ""nat_oth"": -2}"
-Borszczów,III. Obszary dworskie,p-015,True,60,1,0,1863,1848,False,False,0,"{""bld"": -19, ""bld_oth"": -2, ""pop"": -15, ""m"": -2, ""k"": -13, ""rel_rc"": -124, ""rel_gc"": -4, ""rel_ev"": 80, ""rel_ochr"": -11, ""rel_jew"": 44, ""nat_pl"": -96, ""nat_rus"": 82, ""nat_oth"": -1}"
+Borszczów,III. Obszary dworskie,p-015,True,60,1,0,1863,1861,False,False,0,"{""bld"": -19, ""bld_oth"": -2, ""pop"": -2, ""m"": -2, ""rel_rc"": -124, ""rel_gc"": -4, ""rel_ev"": 80, ""rel_ochr"": -11, ""rel_jew"": 44, ""nat_pl"": -96, ""nat_rus"": 82, ""nat_oth"": -1}"
 Brody,I. Miasta,p-016,True,1,0,0,10867,10867,False,False,0,"{""bld"": -1000, ""rel_ochr"": 1, ""rel_onchr"": -1}"
 Brody,II. Gminy,p-016,True,63,2,0,62996,64777,False,False,0,"{""bld"": -380, ""bld_oth"": -17, ""pop"": 1781, ""m"": 816, ""k"": 188, ""rel_rc"": 88, ""rel_gc"": 1009, ""rel_ev"": 140, ""rel_ochr"": 2, ""rel_jew"": -123, ""nat_pl"": 651, ""nat_rus"": -3160, ""nat_de"": 17, ""nat_jew"": 1085, ""nat_oth"": -2}"
 Brody,III. Obszary dworskie,p-017,True,25,2,0,993,993,False,False,0,"{""bld"": -12, ""bld_oth"": -2, ""nat_rus"": 1, ""nat_de"": -2, ""nat_jew"": 1}"

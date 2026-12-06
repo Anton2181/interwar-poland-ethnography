@@ -101,7 +101,7 @@ Bochnia,II. Gminy,p-020,52,"Ostrów , Szlachecki","40. Ostrów , Szlachecki",gmi
 Bochnia,II. Gminy,p-020,53,Popędzyna,41. Popędzyna,gmina,False,16.0,0.0,83.0,41.0,42.0,83.0,0.0,0.0,0.0,0.0,0.0,0.0,83.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Bochnia,II. Gminy,p-020,54,Proszówki,42. Proszówki,gmina,False,127.0,0.0,801.0,395.0,406.0,778.0,0.0,0.0,0.0,23.0,0.0,0.0,794.0,0.0,0.0,7.0,0.0,0.0,True,candidates,,
 Bochnia,II. Gminy,p-020,55,Rzezawa,43. Rzezawa,gmina,False,241.0,1.0,1269.0,569.0,700.0,1219.0,1.0,0.0,0.0,49.0,0.0,0.0,1268.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
-Bochnia,II. Gminy,p-020,56,,iovdoocrakid,gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
+Bochnia,II. Gminy,p-020,56,R mera,R mera wa,gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Bochnia,II. Gminy,p-020,57,Siedlec,44. Siedlec,gmina,False,1355.0,0.0,685.0,315.0,370.0,685.0,0.0,0.0,0.0,0.0,0.0,0.0,685.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,
 Bochnia,II. Gminy,p-020,58,Słomka,45. Słomka,gmina,False,46.0,2.0,257.0,128.0,129.0,228.0,0.0,0.0,0.0,29.0,0.0,0.0,257.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_jew; computed nat_pl,,
 Bochnia,II. Gminy,p-020,59,Stanisławice,46. Stanisławice,gmina,False,120.0,1.0,831.0,386.0,445.0,820.0,0.0,0.0,0.0,11.0,0.0,0.0,831.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -172,7 +172,7 @@ Bochnia,II. Gminy,p-022,1,Leszczyna,20. Leszczyna,gmina,False,114.0,7.0,784.0,37
 Bochnia,II. Gminy,p-022,2,Lipnica Dolna,21. Lipnica Dolna,gmina,False,204.0,0.0,1170.0,541.0,629.0,1139.0,0.0,0.0,0.0,31.0,0.0,0.0,1170.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Bochnia,II. Gminy,p-022,3,Lipnica Qórna,22. Lipnica Qórna,gmina,False,270.0,0.0,1338.0,634.0,704.0,1331.0,0.0,0.0,0.0,7.0,0.0,0.0,1338.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Bochnia,II. Gminy,p-022,4,Lipnica Murowana,"23. Lipnica Murowana,",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Bochnia,II. Gminy,p-022,5,EEEEEEENEEZE,EEEEEEENEEZE,gmina,False,164.0,0.0,757.0,350.0,407.0,689.0,0.0,0.0,0.0,68.0,0.0,0.0,757.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bochnia,II. Gminy,p-022,5,NSE m-ko,NSE m-ko,gmina,False,164.0,0.0,757.0,350.0,407.0,689.0,0.0,0.0,0.0,68.0,0.0,0.0,757.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Bochnia,II. Gminy,p-022,6,Lubomierz,24. Lubomierz,gmina,False,66.0,1.0,347.0,172.0,175.0,347.0,0.0,0.0,0.0,0.0,0.0,0.0,346.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
 Bochnia,II. Gminy,p-022,7,Lapanów,25. Lapanów,gmina,False,833.0,0.0,468.0,215.0,253.0,354.0,0.0,0.0,0.0,114.0,0.0,0.0,449.0,0.0,0.0,19.0,0.0,0.0,True,direct,,
 Bochnia,II. Gminy,p-022,8,Łąkta Dolna,26. Łąkta Dolna,gmina,False,139.0,2.0,873.0,417.0,456.0,857.0,0.0,0.0,0.0,16.0,0.0,0.0,857.0,0.0,0.0,16.0,0.0,0.0,True,direct,,
@@ -224,7 +224,7 @@ Brzesko,II. Gminy,p-022,58,Lewniowa,17. Lewniowa,gmina,False,158.0,0.0,827.0,418
 Brzesko,II. Gminy,p-022,59,Lęki,18. Lęki,gmina,False,181.0,1.0,860.0,381.0,479.0,858.0,0.0,0.0,0.0,2.0,0.0,0.0,860.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Brzesko,II. Gminy,p-022,60,Loniowy,19. Loniowy,gmina,False,2221.0,0.0,1006.0,462.0,544.0,1002.0,0.0,0.0,0.0,4.0,0.0,0.0,1006.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Brzesko,II. Gminy,p-022,61,Maszkienice,20. Maszkienice,gmina,False,219.0,1.0,949.0,434.0,515.0,946.0,0.0,0.0,0.0,3.0,0.0,0.0,949.0,0.0,0.0,0.0,0.0,0.0,True,computed k,,
-Brzesko,II. Gminy,p-022,62,,4. tem 1 budynek ni,gmina,False,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,derived_gmina_total,,
+Brzesko,II. Gminy,p-022,62,I budynek,4. tem I budynek ni,gmina,False,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,derived_gmina_total,,
 Brzesko,II. Gminy,p-023,0,Mokrzyska,21. Mokrzyska,gmina,False,539.0,2.0,2489.0,1123.0,1366.0,2463.0,0.0,2.0,0.0,23.0,0.0,1.0,2489.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Brzesko,II. Gminy,p-023,1,Okocim,22. Okocim,gmina,False,355.0,8.0,2106.0,977.0,1129.0,2066.0,2.0,2.0,1.0,35.0,0.0,0.0,2077.0,0.0,6.0,17.0,6.0,0.0,True,computed nat_oth,,
 Brzesko,II. Gminy,p-023,2,Połom Mały,23. Połom Mały,gmina,False,36.0,0.0,172.0,79.0,93.0,169.0,0.0,0.0,0.0,3.0,0.0,0.0,172.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -334,7 +334,7 @@ Chrzanów,II. Gminy,p-024,57,Czyżówka,6. Czyżówka,gmina,False,79.0,0.0,462.0
 Chrzanów,II. Gminy,p-024,58,Dulowa,7. Dulowa,gmina,False,367.0,0.0,233.0,107.0,126.0,227.0,0.0,0.0,0.0,6.0,0.0,0.0,227.0,0.0,0.0,6.0,0.0,0.0,True,direct,,
 Chrzanów,II. Gminy,p-025,0,Gorzów,8. Gorzów,gmina,False,164.0,1.0,742.0,341.0,401.0,736.0,0.0,0.0,0.0,5.0,1.0,0.0,742.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Chrzanów,II. Gminy,p-025,1,Górka,9. Górka,gmina,False,86.0,0.0,666.0,352.0,314.0,666.0,0.0,0.0,0.0,0.0,0.0,0.0,666.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Chrzanów,II. Gminy,p-025,2,,"berozka, przys.",gmina,False,26.0,0.0,172.0,76.0,96.0,172.0,0.0,0.0,0.0,0.0,0.0,0.0,172.0,0.0,0.0,0.0,0.0,0.0,True,direct,,334.0
+Chrzanów,II. Gminy,p-025,2,"Herozka, przys.","Herozka, przys.",gmina,False,26.0,0.0,172.0,76.0,96.0,172.0,0.0,0.0,0.0,0.0,0.0,0.0,172.0,0.0,0.0,0.0,0.0,0.0,True,direct,,334.0
 Chrzanów,II. Gminy,p-025,3,Górka wies,Górka wies”,gmina,False,0.0,0.0,494.0,276.0,218.0,494.0,0.0,0.0,0.0,0.0,0.0,0.0,494.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,334.0
 Chrzanów,II. Gminy,p-025,4,Góry Luszowskie,10. Góry Luszowskie,gmina,False,139.0,0.0,964.0,477.0,487.0,954.0,0.0,0.0,0.0,10.0,0.0,0.0,964.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Chrzanów,II. Gminy,p-025,5,Gromiec,11. Gromiec,gmina,False,167.0,0.0,918.0,391.0,527.0,909.0,0.0,0.0,0.0,9.0,0.0,0.0,915.0,0.0,0.0,3.0,0.0,0.0,True,candidates,,
@@ -661,7 +661,7 @@ Grybów,II. Gminy,p-030,26,Zborowice,24. Zborowice,gmina,False,214.0,0.0,1134.0,
 Grybów,I. Miasta,p-030,30,"Grybów, m-to","1. Grybów, m-to",town,False,4212.0,1.0,2931.0,1351.0,1580.0,2034.0,48.0,1.0,1.0,847.0,0.0,0.0,2211.0,26.0,1.0,691.0,2.0,0.0,True,computed nat_de,,
 Grybów,II. Gminy,p-030,32,Banica . | _,lBanica . | _ .,gmina,False,78.0,0.0,458.0,222.0,236.0,1.0,455.0,0.0,0.0,2.0,0.0,0.0,0.0,451.0,0.0,2.0,5.0,0.0,True,computed nat_rus,,
 Grybów,II. Gminy,p-030,33,Berdechów ad Bugaj,2. Berdechów ad Bugaj,gmina,False,43.0,0.0,247.0,123.0,124.0,243.0,0.0,0.0,0.0,4.0,0.0,0.0,247.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Grybów,II. Gminy,p-030,34,,wk,gmina,False,0.0,0.0,1.0,0.0,73.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
+Grybów,II. Gminy,p-030,34,Hi wła,Hi wła,gmina,False,0.0,0.0,1.0,0.0,73.0,0.0,0.0,0.0,0.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
 Grybów,II. Gminy,p-030,35,Berest,3. Berest,gmina,False,98.0,0.0,522.0,248.0,274.0,10.0,495.0,0.0,0.0,17.0,0.0,0.0,9.0,495.0,0.0,17.0,1.0,0.0,True,direct,,
 Grybów,II. Gminy,p-030,36,Biała Niżna,4: Biała Niżna,gmina,False,181.0,0.0,1122.0,496.0,626.0,1122.0,0.0,0.0,0.0,0.0,0.0,0.0,1122.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Grybów,II. Gminy,p-030,37,Biała Wyżna,5. Biała Wyżna,gmina,False,145.0,1.0,919.0,433.0,486.0,899.0,1.0,0.0,0.0,19.0,0.0,0.0,900.0,0.0,0.0,19.0,0.0,0.0,True,candidates,,
@@ -850,7 +850,7 @@ Kraków (miasto),(towns),p-033,29,I. Śródmieście,- _ I. Śródmieście,town,F
 Kraków (miasto),(towns),p-033,30,II. Wawel.,II. Wawel.,town,False,0.0,0.0,271.0,118.0,153.0,265.0,1.0,0.0,1.0,4.0,0.0,0.0,270.0,1.0,0.0,0.0,0.0,0.0,True,direct,,846.0
 Kraków (miasto),(towns),p-033,31,Il. Nowy Świat,Il. Nowy Świat,town,False,256.0,6.0,6892.0,2837.0,4055.0,6213.0,30.0,47.0,10.0,589.0,3.0,0.0,6694.0,9.0,20.0,136.0,33.0,0.0,True,direct,,846.0
 Kraków (miasto),(towns),p-033,32,IV.Piasek,IV.Piasek,town,False,725.0,7.0,18903.0,7864.0,11039.0,17523.0,104.0,106.0,18.0,1137.0,15.0,0.0,18512.0,35.0,60.0,222.0,74.0,0.0,True,computed nat_pl,,846.0
-Kraków (miasto),(towns),p-033,33,V. Kleparz,- V. Kleparz,town,False,441.0,6.0,11406.0,4837.0,6569.0,10345.0,66.0,55.0,16.0,922.0,2.0,0.0,11033.0,29.0,35.0,264.0,45.0,0.0,True,candidates,,846.0
+Kraków (miasto),(towns),p-033,33,Kleparz,- v. Kleparz,town,False,441.0,6.0,11406.0,4837.0,6569.0,10345.0,66.0,55.0,16.0,922.0,2.0,0.0,11033.0,29.0,35.0,264.0,45.0,0.0,True,candidates,,846.0
 Kraków (miasto),(towns),p-033,34,VI. Wesoła,VI. Wesoła,town,False,540.0,8.0,19922.0,8907.0,11015.0,17030.0,154.0,140.0,26.0,2555.0,17.0,0.0,19111.0,55.0,72.0,613.0,71.0,0.0,True,computed nat_de,,846.0
 Kraków (miasto),(towns),p-033,35,VII. Stradom,VII. Stradom,town,False,210.0,10.0,8303.0,3517.0,4786.0,3273.0,27.0,13.0,3.0,4987.0,0.0,0.0,5137.0,4.0,20.0,3127.0,15.0,0.0,True,candidates,,846.0
 Kraków (miasto),(towns),p-033,36,"VIII, Kazimierz","VIII, Kazimierz",town,False,71.0,19.0,32186.0,14719.0,17467.0,7620.0,31.0,25.0,14.0,24493.0,3.0,0.0,14412.0,12.0,27.0,17707.0,28.0,0.0,True,candidates,,846.0
@@ -1136,8 +1136,8 @@ Mielec,II. Gminy,p-037,63,Pień,50. Pień,gmina,False,64.0,0.0,335.0,150.0,185.0
 Mielec,II. Gminy,p-037,64,Plutv,l 51. Plutv,gmina,False,295.0,0.0,126.0,56.0,70.0,126.0,0.0,0.0,0.0,0.0,0.0,0.0,126.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Mielec,II. Gminy,p-037,65,Piawo,52. Piawo,gmina,False,1177.0,1.0,618.0,286.0,332.0,613.0,0.0,0.0,0.0,5.0,0.0,0.0,618.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Mielec,II. Gminy,p-038,0,Podborze,53. Podborze,gmina,False,167.0,0.0,942.0,457.0,485.0,924.0,0.0,0.0,0.0,18.0,0.0,0.0,942.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Mielec,II. Gminy,p-038,1,KEEEEEEEEEEEEA,KEEEEEEEEEEEEA,gmina,False,82.0,0.0,520.0,251.0,269.0,512.0,0.0,0.0,0.0,8.0,0.0,0.0,520.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1136.0
-Mielec,II. Gminy,p-038,2,,,gmina,False,62.0,0.0,321.0,155.0,166.0,311.0,0.0,0.0,0.0,10.0,0.0,0.0,321.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,1136.0
+Mielec,II. Gminy,p-038,1,"Podborze, wieś","Podborze, wieś",gmina,False,82.0,0.0,520.0,251.0,269.0,512.0,0.0,0.0,0.0,8.0,0.0,0.0,520.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1136.0
+Mielec,II. Gminy,p-038,2,"Podlesie, przys.","Podlesie, przys.",gmina,False,62.0,0.0,321.0,155.0,166.0,311.0,0.0,0.0,0.0,10.0,0.0,0.0,321.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,1136.0
 Mielec,II. Gminy,p-038,3,Przye.,"a notą eko, Przye.",gmina,False,23.0,0.0,101.0,51.0,50.0,101.0,0.0,0.0,0.0,0.0,0.0,0.0,101.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1136.0
 Mielec,II. Gminy,p-038,4,Podłeszany,54. Podłeszany,gmina,False,147.0,0.0,795.0,411.0,384.0,761.0,0.0,0.0,0.0,34.0,0.0,0.0,795.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Mielec,II. Gminy,p-038,5,Podole,55. Podole,gmina,False,148.0,0.0,855.0,441.0,414.0,855.0,0.0,0.0,0.0,0.0,0.0,0.0,855.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -1219,7 +1219,7 @@ Myślenice,II. Gminy,p-039,22,Skawica,s. Skawica -,gmina,False,331.0,0.0,1602.0,
 Myślenice,II. Gminy,p-039,23,Zawoia,9. Zawoia-,gmina,False,1079.0,2.0,5335.0,2462.0,2873.0,5276.0,0.0,1.0,0.0,58.0,0.0,0.0,5326.0,0.0,6.0,3.0,0.0,0.0,True,computed nat_pl,,
 Myślenice,II. Gminy,p-039,24,Żarnówka,10. Żarnówka,gmina,False,264.0,0.0,1369.0,612.0,757.0,1369.0,0.0,0.0,0.0,0.0,0.0,0.0,1369.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Myślenice,I. Miasta,p-039,28,"Myślenice, m-to","1. Myślenice, m-to",town,False,4294.0,6.0,3134.0,1449.0,1685.0,2456.0,3.0,0.0,0.0,675.0,0.0,0.0,3015.0,1.0,1.0,117.0,0.0,0.0,True,direct,,
-Myślenice,II. Gminy,p-039,30,I. Keczarka,l I. Keczarka,gmina,False,135.0,0.0,700.0,322.0,378.0,700.0,0.0,0.0,0.0,0.0,0.0,0.0,700.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
+Myślenice,II. Gminy,p-039,30,Reczarka,1. Reczarka,gmina,False,135.0,0.0,700.0,322.0,378.0,700.0,0.0,0.0,0.0,0.0,0.0,0.0,700.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Myślenice,II. Gminy,p-039,31,Biertowice,2 Biertowice,gmina,False,112.0,0.0,628.0,281.0,347.0,628.0,0.0,0.0,0.0,0.0,0.0,0.0,628.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Myślenice,II. Gminy,p-039,32,Rorzeta,2 Rorzeta ©,gmina,False,1695.0,0.0,951.0,455.0,496.0,951.0,0.0,0.0,0.0,0.0,0.0,0.0,951.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Myślenice,II. Gminy,p-039,33,Brzaczowica,2 Brzaczowica,gmina,False,158.0,0.0,806.0,376.0,430.0,791.0,0.0,0.0,0.0,15.0,0.0,0.0,796.0,0.0,0.0,10.0,0.0,0.0,True,candidates,,
@@ -1248,7 +1248,7 @@ Myślenice,II. Gminy,p-039,55,Trzebunia,26. Trzebunia,gmina,False,339.0,0.0,1821
 Myślenice,II. Gminy,p-039,56,Trzemeśnia,27. Trzemeśnia,gmina,False,163.0,0.0,975.0,440.0,535.0,963.0,0.0,0.0,0.0,12.0,0.0,0.0,975.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Myślenice,II. Gminy,p-039,57,Więciórka.,28. Więciórka.,gmina,False,44.0,0.0,401.0,188.0,213.0,401.0,0.0,0.0,0.0,0.0,0.0,0.0,401.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Myślenice,II. Gminy,p-039,58,Wola Radziszowska,29. Wola Radziszowska,gmina,False,375.0,0.0,1770.0,805.0,965.0,1742.0,0.0,0.0,0.0,28.0,0.0,0.0,1770.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Myślenice,II. Gminy,p-039,59,,sozasań,gmina,False,71.0,1.0,441.0,216.0,225.0,441.0,0.0,0.0,0.0,0.0,0.0,0.0,441.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Myślenice,II. Gminy,p-039,59,Zasań,soZasań,gmina,False,71.0,1.0,441.0,216.0,225.0,441.0,0.0,0.0,0.0,0.0,0.0,0.0,441.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Myślenice,II. Gminy,p-040,0,Zawada-Szembek,31. Zawada-Szembek,gmina,False,118.0,0.0,703.0,305.0,398.0,703.0,0.0,0.0,0.0,0.0,0.0,0.0,703.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Myślenice,II. Gminy,p-040,1,Zawadka,32. Zawadka,gmina,False,59.0,0.0,324.0,147.0,177.0,324.0,0.0,0.0,0.0,0.0,0.0,0.0,324.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Nowy Sącz,I. Miasta,p-040,6,"Krynica-Zdrój, wieś","1. Krynica-Zdrój, wieś",town,False,201.0,6.0,2341.0,987.0,1354.0,951.0,342.0,20.0,4.0,1023.0,1.0,0.0,1540.0,278.0,2.0,514.0,7.0,0.0,True,computed nat_de,,
@@ -1364,8 +1364,8 @@ Nowy Sącz,II. Gminy,p-041,68,Trzetrzewina,70. Trzetrzewina,gmina,False,1964.0,0
 Nowy Sącz,II. Gminy,p-041,69,Trzycież,71. Trzycież,gmina,False,59.0,0.0,378.0,188.0,190.0,366.0,0.0,0.0,0.0,12.0,0.0,0.0,373.0,0.0,0.0,5.0,0.0,0.0,True,direct,,
 Nowy Sącz,II. Gminy,p-041,70,Uhrvń,72 Uhrvń,gmina,False,785.0,0.0,458.0,227.0,231.0,3.0,455.0,0.0,0.0,0.0,0.0,0.0,0.0,453.0,0.0,0.0,5.0,0.0,True,candidates,,
 Nowy Sącz,II. Gminy,p-041,71,Wielogłowy,73. Wielogłowy,gmina,False,104.0,0.0,636.0,304.0,332.0,612.0,0.0,0.0,0.0,24.0,0.0,0.0,636.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Nowy Sącz,II. Gminy,p-041,72,,"""9 ""gbiad, wieś",gmina,False,2.0,0.0,303.0,141.0,162.0,287.0,0.0,0.0,0.0,16.0,0.0,0.0,303.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1364.0
-Nowy Sącz,II. Gminy,p-041,73,"Wielogłowy, wieś","Wielogłowy, wieś",gmina,False,0.0,0.0,333.0,163.0,170.0,325.0,0.0,0.0,0.0,8.0,0.0,0.0,333.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1364.0
+Nowy Sącz,II. Gminy,p-041,72,VVICIUBIUW Y,40. VVICIUBIUW Y,gmina,False,2.0,0.0,303.0,141.0,162.0,287.0,0.0,0.0,0.0,16.0,0.0,0.0,303.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Nowy Sącz,II. Gminy,p-041,73,"Wielogłowy, wieś","Wielogłowy, wieś",gmina,False,0.0,0.0,333.0,163.0,170.0,325.0,0.0,0.0,0.0,8.0,0.0,0.0,333.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Nowy Sącz,II. Gminy,p-041,74,Wielopole,74. Wielopole,gmina,False,647.0,0.0,423.0,207.0,216.0,418.0,0.0,5.0,0.0,0.0,0.0,0.0,423.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Nowy Sącz,II. Gminy,p-041,75,Wilkonosza,75. Wilkonosza,gmina,False,28.0,0.0,195.0,83.0,112.0,195.0,0.0,0.0,0.0,0.0,0.0,0.0,195.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Nowy Sącz,II. Gminy,p-041,76,Witowice Dolne,76. Witowice Dolne,gmina,False,0.0,0.0,492.0,221.0,271.0,491.0,1.0,0.0,0.0,0.0,0.0,0.0,492.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -1582,7 +1582,7 @@ Oświęcim,II. Gminy,p-045,30,Fiarmcże,Fiarmcże,gmina,False,0.0,0.0,1833.0,860
 Oświęcim,II. Gminy,p-045,31,Jawiszowice,Jawiszowice,gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Oświęcim,II. Gminy,p-045,32,Klucznikowice,Klucznikowice,gmina,False,44.0,0.0,446.0,213.0,233.0,319.0,6.0,0.0,0.0,121.0,0.0,0.0,440.0,0.0,0.0,4.0,2.0,0.0,True,computed nat_pl,,
 Oświęcim,II. Gminy,p-045,33,Kruki W ivVU,Kruki W ivVU,gmina,False,21.0,0.0,116.0,61.0,55.0,116.0,0.0,0.0,0.0,0.0,0.0,0.0,116.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Oświęcim,II. Gminy,p-045,34,,? azv,gmina,False,34.0,0.0,179.0,92.0,87.0,170.0,0.0,0.0,0.0,9.0,0.0,0.0,179.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Oświęcim,II. Gminy,p-045,34,I azv,I azv,gmina,False,34.0,0.0,179.0,92.0,87.0,170.0,0.0,0.0,0.0,9.0,0.0,0.0,179.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Oświęcim,II. Gminy,p-045,35,Mom owice,Mom owice,gmina,False,1597.0,2.0,990.0,446.0,544.0,986.0,1.0,0.0,0.0,3.0,0.0,0.0,990.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_gc,,
 Oświęcim,II. Gminy,p-045,36,Pławv,Pławv,gmina,False,9.0,1.0,250.0,118.0,132.0,250.0,0.0,0.0,0.0,0.0,0.0,0.0,250.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Oświęcim,II. Gminy,p-045,37,Polanka Wielka,Polanka Wielka,gmina,False,328.0,0.0,2104.0,985.0,1119.0,2096.0,0.0,1.0,0.0,7.0,0.0,0.0,2096.0,0.0,1.0,7.0,0.0,0.0,True,candidates,,
@@ -1664,7 +1664,7 @@ Pilzno,II. Gminy,p-046,60,"Kozia Wola, przys.","Kozia Wola, przys.",gmina,False,
 Pilzno,II. Gminy,p-046,61,"Lipiny, wieś","Lipiny, wieś 4",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Pilzno,II. Gminy,p-046,62,Z Pattyrzys.,Z Pattyrzys.,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Pilzno,II. Gminy,p-046,63,AoócddakiikaAA M admi,"mów la AoócddakiikaAA M admi ać ,",gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
-Pilzno,II. Gminy,p-047,0,,,gmina,False,339.0,0.0,1904.0,881.0,1023.0,1887.0,0.0,0.0,0.0,17.0,0.0,0.0,1904.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
+Pilzno,II. Gminy,p-047,0,Lubcza,Lubcza,gmina,False,339.0,0.0,1904.0,881.0,1023.0,1887.0,0.0,0.0,0.0,17.0,0.0,0.0,1904.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Pilzno,II. Gminy,p-047,1,Lęki Dolne,Lęki Dolne,gmina,False,251.0,0.0,1392.0,640.0,752.0,1354.0,0.0,0.0,0.0,38.0,0.0,0.0,1391.0,1.0,0.0,0.0,0.0,0.0,True,computed k,,
 Pilzno,II. Gminy,p-047,2,Lęki Górne,Lęki Górne,gmina,False,385.0,0.0,1961.0,934.0,1027.0,1934.0,9.0,0.0,0.0,18.0,0.0,0.0,1946.0,6.0,0.0,9.0,0.0,0.0,True,direct,,
 Pilzno,II. Gminy,p-047,3,Machowa,Machowa,gmina,False,122.0,0.0,678.0,340.0,338.0,623.0,0.0,0.0,0.0,55.0,0.0,0.0,677.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -1674,7 +1674,7 @@ Pilzno,II. Gminy,p-047,6,Parkosz —_,Parkosz —_,gmina,False,65.0,0.0,417.0,20
 Pilzno,II. Gminy,p-047,7,Pilznionek *,Pilznionek *),gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Pilzno,II. Gminy,p-047,8,Połomyja,Połomyja |.,gmina,False,383.0,0.0,153.0,71.0,82.0,153.0,0.0,0.0,0.0,0.0,0.0,0.0,153.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Pilzno,II. Gminy,p-047,9,Przeryty Bór,Przeryty Bór,gmina,False,49.0,0.0,265.0,137.0,128.0,257.0,0.0,0.0,0.0,8.0,0.0,0.0,265.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Pilzno,II. Gminy,p-047,10,EEEE,EEEE,gmina,False,316.0,0.0,1508.0,734.0,0.0,1436.0,0.0,0.0,0.0,72.0,0.0,0.0,1508.0,0.0,0.0,0.0,0.0,0.0,False,unverified,,
+Pilzno,II. Gminy,p-047,10,Róża,Róża,gmina,False,316.0,0.0,1508.0,734.0,0.0,1436.0,0.0,0.0,0.0,72.0,0.0,0.0,1508.0,0.0,0.0,0.0,0.0,0.0,False,unverified,,
 Pilzno,II. Gminy,p-047,11,Słotowa,Słotowa,gmina,False,208.0,0.0,1121.0,539.0,582.0,1114.0,0.0,0.0,0.0,7.0,0.0,0.0,1114.0,0.0,0.0,7.0,0.0,0.0,True,candidates,,
 Pilzno,II. Gminy,p-047,12,Strzegocice,Strzegocice,gmina,False,54.0,1.0,284.0,127.0,157.0,266.0,2.0,0.0,0.0,16.0,0.0,0.0,268.0,0.0,0.0,16.0,0.0,0.0,True,direct,,
 Pilzno,II. Gminy,p-047,13,Wiewiórka,Wiewiórka,gmina,False,214.0,0.0,1090.0,525.0,565.0,1032.0,1.0,0.0,0.0,57.0,0.0,0.0,1087.0,0.0,0.0,0.0,3.0,0.0,True,computed rel_gc,,
@@ -1797,6 +1797,7 @@ Ropczyce,II. Gminy,p-049,19,Glinik,14. Glinik,gmina,False,240.0,1.0,1233.0,565.0
 Ropczyce,II. Gminy,p-049,20,Gnojnica,_ 15. Gnojnica .,gmina,False,404.0,0.0,2099.0,1047.0,1052.0,2074.0,4.0,0.0,0.0,21.0,0.0,0.0,2086.0,3.0,0.0,10.0,0.0,0.0,True,candidates,,
 Ropczyce,II. Gminy,p-049,21,Góra Ropczycka,16. Góra Ropczycka,gmina,False,166.0,0.0,849.0,385.0,464.0,833.0,0.0,0.0,0.0,16.0,0.0,0.0,833.0,0.0,0.0,16.0,0.0,0.0,True,direct,,
 Ropczyce,II. Gminy,p-049,22,Iwierzyce,17. Iwierzyce,gmina,False,203.0,1.0,1043.0,506.0,537.0,1025.0,0.0,0.0,0.0,18.0,0.0,0.0,1025.0,0.0,0.0,18.0,0.0,0.0,True,candidates,,
+Ropczyce,II. Gminy,p-049,23,"Iwierzyce, wieś","Iwierzyce, wieś )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Ropczyce,II. Gminy,p-049,24,"Olimpów, wieś","h _Olimpów, wieś",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Ropczyce,II. Gminy,p-049,25,Kamionka,18. Kamionka,gmina,False,180.0,0.0,909.0,421.0,488.0,905.0,0.0,0.0,0.0,4.0,0.0,0.0,905.0,0.0,0.0,4.0,0.0,0.0,True,direct,,
 Ropczyce,II. Gminy,p-049,26,Kawęczyn,19. Kawęczyn s,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
@@ -1840,7 +1841,7 @@ Spisz,II. Gminy,p-050,1,Harkabuz,4. Harkabuz,gmina,False,69.0,0.0,293.0,139.0,15
 Spisz,II. Gminy,p-050,2,Jabłonka,5. Jabłonka,gmina,False,550.0,2.0,2525.0,1223.0,1302.0,2481.0,1.0,1.0,0.0,42.0,0.0,0.0,2512.0,0.0,7.0,0.0,6.0,0.0,True,direct,,
 Spisz,II. Gminy,p-050,3,Lipnica Mała,6. Lipnica Mała,gmina,False,3335.0,4.0,1419.0,692.0,727.0,1415.0,1.0,0.0,0.0,3.0,0.0,0.0,1338.0,0.0,0.0,0.0,81.0,0.0,True,direct,,
 Spisz,II. Gminy,p-050,4,Lipnica Wielka,7. Lipnica Wielka,gmina,False,3704.0,0.0,1585.0,742.0,843.0,1577.0,0.0,0.0,0.0,8.0,0.0,0.0,1572.0,0.0,0.0,5.0,8.0,0.0,True,direct,,
-Spisz,II. Gminy,p-050,5,EEEEEEEEENEEME,EEEEEEEEENEEME,gmina,False,146.0,0.0,657.0,304.0,353.0,653.0,0.0,0.0,0.0,4.0,0.0,0.0,655.0,0.0,1.0,0.0,1.0,0.0,True,direct,,
+Spisz,II. Gminy,p-050,5,Orawka,8. Orawka,gmina,False,146.0,0.0,657.0,304.0,353.0,653.0,0.0,0.0,0.0,4.0,0.0,0.0,655.0,0.0,1.0,0.0,1.0,0.0,True,direct,,
 Spisz,II. Gminy,p-050,6,Piekielnik,9. Piekielnik,gmina,False,2954.0,0.0,1081.0,501.0,580.0,1074.0,0.0,0.0,0.0,7.0,0.0,0.0,1074.0,0.0,0.0,3.0,4.0,0.0,True,candidates,,
 Spisz,II. Gminy,p-050,7,Podsarnie,10. Podsarnie,gmina,False,90.0,1.0,415.0,210.0,205.0,410.0,0.0,0.0,0.0,5.0,0.0,0.0,410.0,0.0,0.0,0.0,5.0,0.0,True,candidates,,
 Spisz,II. Gminy,p-050,8,Podwilk,11. Podwilk,gmina,False,3077.0,0.0,1187.0,566.0,621.0,1137.0,0.0,1.0,0.0,49.0,0.0,0.0,1120.0,0.0,34.0,1.0,32.0,0.0,True,direct,,
@@ -1864,8 +1865,8 @@ Tarnów,I. Miasta,p-050,33,"Tarnów, m-to","1. Tarnów, m-to",town,False,2184.0,
 Tarnów,II. Gminy,p-050,35,Biała,1. Biała,gmina,False,42.0,0.0,212.0,105.0,107.0,203.0,0.0,0.0,0.0,9.0,0.0,0.0,203.0,0.0,0.0,9.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,36,Błnie,2.Błnie,gmina,False,73.0,0.0,385.0,180.0,205.0,378.0,0.0,0.0,0.0,7.0,0.0,0.0,385.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,37,Bobrowniki Małe,3. Bobrowniki Małe,gmina,False,121.0,7.0,588.0,279.0,309.0,583.0,0.0,0.0,0.0,5.0,0.0,0.0,588.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_jew,,
-Tarnów,II. Gminy,p-050,38,"Bobrowniki Nale, wieś","07 ""Bobrowniki Nale, wieś",gmina,False,94.0,1.0,433.0,205.0,228.0,428.0,0.0,0.0,0.0,5.0,0.0,0.0,433.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1864.0
-Tarnów,II. Gminy,p-050,39,"Dobczyce, przys.","Dobczyce, przys.",gmina,False,27.0,6.0,155.0,74.0,81.0,155.0,0.0,0.0,0.0,0.0,0.0,0.0,155.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1864.0
+Tarnów,II. Gminy,p-050,38,"Bobrowniki Nale, wieś","07 ""Bobrowniki Nale, wieś",gmina,False,94.0,1.0,433.0,205.0,228.0,428.0,0.0,0.0,0.0,5.0,0.0,0.0,433.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1865.0
+Tarnów,II. Gminy,p-050,39,"Dobczyce, przys.","Dobczyce, przys.",gmina,False,27.0,6.0,155.0,74.0,81.0,155.0,0.0,0.0,0.0,0.0,0.0,0.0,155.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1865.0
 Tarnów,II. Gminy,p-050,40,Bobrowniki. Wielkie,4. Bobrowniki. Wielkie,gmina,False,74.0,2.0,392.0,181.0,211.0,380.0,0.0,0.0,0.0,12.0,0.0,0.0,392.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,41,"Bobrowniki Wiejkie, wieś","Bobrowniki Wiejkie, wieś",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-050,42,"Jurków,kt.","Jurków,kt. ,, (",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
@@ -1876,28 +1877,28 @@ Tarnów,II. Gminy,p-050,46,Szczepanowska.,_.. Szczepanowska.,gmina,False,139.0,0
 Tarnów,II. Gminy,p-050,47,Dzbęówka Bzezcpanówaka,"Dzbęówka Bzezcpanówaka,",gmina,False,104.0,0.0,567.0,263.0,304.0,566.0,0.0,0.0,0.0,1.0,0.0,0.0,566.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,48,Lubeza Szczepanowska,"Lubeza Szczepanowska,",gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Tarnów,II. Gminy,p-050,49,,,gmina,False,0.0,0.0,160.0,73.0,87.0,160.0,0.0,0.0,0.0,0.0,0.0,0.0,159.0,0.0,1.0,0.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-050,50,EEEEENA,EEEEENA,gmina,False,22.0,7.0,223.0,110.0,113.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,223.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
+Tarnów,II. Gminy,p-050,50,Glów,8. Glów,gmina,False,22.0,7.0,223.0,110.0,113.0,223.0,0.0,0.0,0.0,0.0,0.0,0.0,223.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-050,51,Gumniska,9. Gumniska,gmina,False,101.0,0.0,742.0,349.0,393.0,742.0,0.0,0.0,0.0,0.0,0.0,0.0,742.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-050,52,Ilkowice,10. Ilkowice,gmina,False,110.0,12.0,657.0,307.0,350.0,657.0,0.0,0.0,0.0,0.0,0.0,0.0,657.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-050,53,KEEEEEEEKEENEMA,KEEEEEEEKEENEMA,gmina,False,56.0,0.0,311.0,144.0,167.0,311.0,0.0,0.0,0.0,0.0,0.0,0.0,311.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-050,54,REEEEEEEENENEMA,REEEEEEEENENEMA,gmina,False,0.0,0.0,134.0,60.0,74.0,134.0,0.0,0.0,0.0,0.0,0.0,0.0,134.0,0.0,0.0,0.0,0.0,0.0,True,computed k; computed rel_rc; computed nat_pl,,
-Tarnów,II. Gminy,p-050,55,EEEEKZEEZINE,EEEEKZEEZINE,gmina,False,21.0,12.0,162.0,73.0,89.0,162.0,0.0,0.0,0.0,0.0,0.0,0.0,162.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Tarnów,II. Gminy,p-050,54,"Rudno, przys.","Rudno, przys.",gmina,False,0.0,0.0,134.0,60.0,74.0,134.0,0.0,0.0,0.0,0.0,0.0,0.0,134.0,0.0,0.0,0.0,0.0,0.0,True,computed k; computed rel_rc; computed nat_pl,,
+Tarnów,II. Gminy,p-050,55,"Sanoka, przys.","Sanoka, przys.",gmina,False,21.0,12.0,162.0,73.0,89.0,162.0,0.0,0.0,0.0,0.0,0.0,0.0,162.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,56,Janowice _.,11 Janowice _. i,gmina,False,226.0,1.0,1383.0,662.0,721.0,1344.0,0.0,0.0,1.0,38.0,0.0,0.0,1383.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-050,57,Jastrząbka Nowa,12. Jastrząbka Nowa,gmina,False,178.0,0.0,880.0,421.0,459.0,866.0,0.0,0.0,0.0,14.0,0.0,0.0,877.0,0.0,0.0,3.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,58,Jodłówka ad Wałki,13. Jodłówka ad Wałki,gmina,False,131.0,1.0,639.0,295.0,344.0,629.0,2.0,0.0,0.0,8.0,0.0,0.0,639.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-050,59,Klikowa,14. Klikowa,gmina,False,256.0,0.0,1341.0,639.0,702.0,1340.0,1.0,0.0,0.0,0.0,0.0,0.0,1341.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-050,61,Lm .. 0 W_tem 7 budynków,"Lm .. 0 W_tem 7 budynków,",gmina,False,0.0,0.0,23.0,19.0,4.0,0.0,20.0,0.0,0.0,3.0,0.0,0.0,9.0,6.0,0.0,0.0,3.0,5.0,True,computed rel_jew; computed nat_pl,,
 Tarnów,II. Gminy,p-051,0,Kobierzyn,15. Kobierzyn,gmina,False,159.0,0.0,832.0,373.0,459.0,832.0,0.0,0.0,0.0,0.0,0.0,0.0,832.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-051,1,EEEEEEEEENA,EEEEEEEEENA,gmina,False,8.0,0.0,253.0,109.0,144.0,253.0,0.0,0.0,0.0,0.0,0.0,0.0,253.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1888.0
-Tarnów,II. Gminy,p-051,2,,),gmina,False,89.0,0.0,457.0,203.0,254.0,457.0,0.0,0.0,0.0,0.0,0.0,0.0,457.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1888.0
-Tarnów,II. Gminy,p-051,3,REEEEEEENNEEME,REEEEEEENNEEME,gmina,False,22.0,0.0,122.0,61.0,61.0,122.0,0.0,0.0,0.0,0.0,0.0,0.0,122.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1888.0
+Tarnów,II. Gminy,p-051,1,"Breń, przys.","Breń, przys.",gmina,False,8.0,0.0,253.0,109.0,144.0,253.0,0.0,0.0,0.0,0.0,0.0,0.0,253.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1889.0
+Tarnów,II. Gminy,p-051,2,"Kobierzyn, wieś","Kobierzyn, wieś",gmina,False,89.0,0.0,457.0,203.0,254.0,457.0,0.0,0.0,0.0,0.0,0.0,0.0,457.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1889.0
+Tarnów,II. Gminy,p-051,3,"Wymysł, przys","-_— Wymysł, przys,",gmina,False,22.0,0.0,122.0,61.0,61.0,122.0,0.0,0.0,0.0,0.0,0.0,0.0,122.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1889.0
 Tarnów,II. Gminy,p-051,4,Komorów .,16. Komorów . 1,gmina,False,65.0,5.0,336.0,149.0,187.0,335.0,0.0,0.0,1.0,0.0,0.0,0.0,335.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,5,"Komorów Dolny, przys.","Komorów Dolny, przys.",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-051,6,"Komorów Górny, przys","Komorów Górny, przys, (",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnów,II. Gminy,p-051,7,EEEEEEEKEEEEME,EEEEEEEKEEEEME,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Tarnów,II. Gminy,p-051,7,"SYPisko, przys","1» „2 dSYPisko, przys, / )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-051,8,Koszyce Małe,17. Koszyce Małe,gmina,False,0.0,0.0,475.0,239.0,236.0,464.0,0.0,0.0,0.0,11.0,0.0,0.0,475.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,
 Tarnów,II. Gminy,p-051,9,Koszyce Wielkie,18. Koszyce Wielkie,gmina,False,116.0,0.0,634.0,312.0,322.0,613.0,0.0,0.0,2.0,19.0,0.0,0.0,632.0,0.0,0.0,0.0,2.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-051,10,,,gmina,False,278.0,1.0,1490.0,699.0,791.0,1458.0,0.0,0.0,0.0,32.0,0.0,0.0,1489.0,0.0,0.0,1.0,0.0,0.0,True,computed nat_pl,,
+Tarnów,II. Gminy,p-051,10,Krzyż,19.Krzyż,gmina,False,278.0,1.0,1490.0,699.0,791.0,1458.0,0.0,0.0,0.0,32.0,0.0,0.0,1489.0,0.0,0.0,1.0,0.0,0.0,True,computed nat_pl,,
 Tarnów,II. Gminy,p-051,11,Lisia Góra,20. Lisia Góra,gmina,False,350.0,1.0,1692.0,775.0,917.0,1683.0,0.0,0.0,0.0,9.0,0.0,0.0,1692.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,12,Lęg ad Partyń,21. Lęg ad Partyń,gmina,False,209.0,0.0,1368.0,674.0,694.0,1368.0,0.0,0.0,0.0,0.0,0.0,0.0,1363.0,0.0,0.0,5.0,0.0,0.0,True,computed rel_rc,,
 Tarnów,II. Gminy,p-051,13,Lękawica,22. Lękawica,gmina,False,293.0,2.0,1528.0,733.0,795.0,1515.0,0.0,0.0,0.0,13.0,0.0,0.0,1528.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -1906,18 +1907,18 @@ Tarnów,II. Gminy,p-051,15,Lowczówek,24. Lowczówek,gmina,False,4.0,0.0,487.0,2
 Tarnów,II. Gminy,p-051,16,Lukowa,25. Lukowa,gmina,False,160.0,0.0,816.0,378.0,438.0,802.0,0.0,0.0,0.0,14.0,0.0,0.0,816.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-051,17,Mikołajowice,26. Mikołajowice l,gmina,False,124.0,1.0,601.0,306.0,295.0,595.0,0.0,0.0,0.0,6.0,0.0,0.0,601.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,18,"Mikołajowice, wieś","(77 Mikołajowice, wieś ©",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnów,II. Gminy,p-051,19,,,gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
+Tarnów,II. Gminy,p-051,19,"Rierukowice, przys.","Rierukowice, przys.",gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Tarnów,II. Gminy,p-051,20,Niedomicec,27.Niedomicec,gmina,False,81.0,10.0,501.0,238.0,263.0,501.0,0.0,0.0,0.0,0.0,0.0,0.0,501.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,21,Nowadworze,. 28. Nowadworze,gmina,False,31.0,1.0,215.0,96.0,119.0,215.0,0.0,0.0,0.0,0.0,0.0,0.0,215.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,
 Tarnów,II. Gminy,p-051,22,Ostrów,29. Ostrów,gmina,False,47.0,0.0,233.0,111.0,122.0,233.0,0.0,0.0,0.0,0.0,0.0,0.0,233.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,23,Bawęzów,30. Bawęzów,gmina,False,102.0,1.0,600.0,290.0,310.0,597.0,0.0,0.0,0.0,3.0,0.0,0.0,597.0,0.0,0.0,3.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-051,24,Pleśna,31. Pleśna,gmina,False,129.0,0.0,729.0,343.0,386.0,675.0,0.0,0.0,9.0,45.0,0.0,0.0,719.0,9.0,0.0,0.0,1.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,25,Pogórska Wola,32. Pogórska Wola,gmina,False,277.0,0.0,1374.0,681.0,693.0,1350.0,0.0,0.0,0.0,24.0,0.0,0.0,1374.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-051,26,"Pezórska Wola, i wieś","i * Pezórska Wola, i wieś",gmina,False,16.0,0.0,418.0,203.0,215.0,404.0,0.0,0.0,0.0,14.0,0.0,0.0,418.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,1913.0
-Tarnów,II. Gminy,p-051,27,"Pogórz, przyn.","Pogórz, przyn.",gmina,False,8.0,0.0,255.0,130.0,125.0,255.0,0.0,0.0,0.0,0.0,0.0,0.0,255.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,1913.0
-Tarnów,II. Gminy,p-051,28,"Poskle, przys.","Poskle, przys.",gmina,False,55.0,0.0,241.0,124.0,117.0,238.0,0.0,0.0,0.0,3.0,0.0,0.0,241.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1913.0
-Tarnów,II. Gminy,p-051,29,"Siedliska, jrzys.","Siedliska, jrzys. )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,1913.0
-Tarnów,II. Gminy,p-051,30,"Wielkie ole, przy.","Wielkie ole, przy. y",gmina,False,98.0,0.0,460.0,224.0,236.0,453.0,0.0,0.0,0.0,7.0,0.0,0.0,460.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,1913.0
+Tarnów,II. Gminy,p-051,26,"Pezórska Wola, i wieś","i * Pezórska Wola, i wieś",gmina,False,16.0,0.0,418.0,203.0,215.0,404.0,0.0,0.0,0.0,14.0,0.0,0.0,418.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,1914.0
+Tarnów,II. Gminy,p-051,27,"Pogórz, przyn.","Pogórz, przyn.",gmina,False,8.0,0.0,255.0,130.0,125.0,255.0,0.0,0.0,0.0,0.0,0.0,0.0,255.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,1914.0
+Tarnów,II. Gminy,p-051,28,"Poskle, przys.","Poskle, przys.",gmina,False,55.0,0.0,241.0,124.0,117.0,238.0,0.0,0.0,0.0,3.0,0.0,0.0,241.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1914.0
+Tarnów,II. Gminy,p-051,29,"Siedliska, jrzys.","Siedliska, jrzys. )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,1914.0
+Tarnów,II. Gminy,p-051,30,"Wielkie ole, przy.","Wielkie ole, przy. y",gmina,False,98.0,0.0,460.0,224.0,236.0,453.0,0.0,0.0,0.0,7.0,0.0,0.0,460.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,1914.0
 Tarnów,II. Gminy,p-051,31,"Żurawieniec, przys.","Żurawieniec, przys.",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-051,32,Poręba Radlna,33. Poręba Radlna,gmina,False,130.0,1.0,570.0,260.0,310.0,570.0,0.0,0.0,0.0,0.0,0.0,0.0,570.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-051,33,Radina,34 Radina,gmina,False,44.0,1.0,359.0,168.0,191.0,359.0,0.0,0.0,0.0,0.0,0.0,0.0,359.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -1925,17 +1926,17 @@ Tarnów,II. Gminy,p-051,34,Rudka,35. Rudka,gmina,False,72.0,29.0,422.0,196.0,226
 Tarnów,II. Gminy,p-051,35,Rzedzin,36. Rzedzin,gmina,False,287.0,0.0,1955.0,902.0,1053.0,1866.0,0.0,0.0,10.0,79.0,0.0,0.0,1925.0,9.0,0.0,20.0,1.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,36,Rzuchowa,37. Rzuchowa,gmina,False,93.0,0.0,602.0,296.0,306.0,598.0,0.0,0.0,0.0,4.0,0.0,0.0,602.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,
 Tarnów,II. Gminy,p-051,37,Siedlec,38. Siedlec,gmina,False,7.0,19.0,477.0,231.0,246.0,477.0,0.0,0.0,0.0,0.0,0.0,0.0,477.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Tarnów,II. Gminy,p-051,38,"Łęka Siedlecka, przy","o: ""Łęka Siedlecka, przy8.",gmina,False,20.0,1.0,160.0,84.0,76.0,160.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,1925.0
-Tarnów,II. Gminy,p-051,39,"Siedlec, wieś","Siedlec, wieś",gmina,False,5.0,8.0,317.0,147.0,170.0,317.0,0.0,0.0,0.0,0.0,0.0,0.0,317.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1925.0
+Tarnów,II. Gminy,p-051,38,"Łęka Siedlecka, przy","o: ""Łęka Siedlecka, przy8.",gmina,False,20.0,1.0,160.0,84.0,76.0,160.0,0.0,0.0,0.0,0.0,0.0,0.0,160.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,1926.0
+Tarnów,II. Gminy,p-051,39,"Siedlec, wieś","Siedlec, wieś",gmina,False,5.0,8.0,317.0,147.0,170.0,317.0,0.0,0.0,0.0,0.0,0.0,0.0,317.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1926.0
 Tarnów,II. Gminy,p-051,40,Skrzyszów,39. Skrzyszów,gmina,False,488.0,0.0,2344.0,1109.0,1235.0,2325.0,1.0,0.0,0.0,18.0,0.0,0.0,2344.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Tarnów,II. Gminy,p-051,41,"Łada, przys.","07 Łada, przys. —",gmina,False,22.0,0.0,101.0,49.0,52.0,101.0,0.0,0.0,0.0,0.0,0.0,0.0,101.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1928.0
-Tarnów,II. Gminy,p-051,42,"Skrzyszów, wieś","Skrzyszów, wieś",gmina,False,417.0,0.0,2025.0,952.0,1073.0,2006.0,1.0,0.0,0.0,18.0,0.0,0.0,2025.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,1928.0
-Tarnów,II. Gminy,p-051,43,"Średźiny, przye.","Średźiny, przye.",gmina,False,49.0,0.0,218.0,108.0,110.0,218.0,0.0,0.0,0.0,0.0,0.0,0.0,218.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1928.0
+Tarnów,II. Gminy,p-051,41,"Łada, przys.","07 Łada, przys. —",gmina,False,22.0,0.0,101.0,49.0,52.0,101.0,0.0,0.0,0.0,0.0,0.0,0.0,101.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1929.0
+Tarnów,II. Gminy,p-051,42,"Skrzyszów, wieś","Skrzyszów, wieś",gmina,False,417.0,0.0,2025.0,952.0,1073.0,2006.0,1.0,0.0,0.0,18.0,0.0,0.0,2025.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,1929.0
+Tarnów,II. Gminy,p-051,43,"Średźiny, przye.","Średźiny, przye.",gmina,False,49.0,0.0,218.0,108.0,110.0,218.0,0.0,0.0,0.0,0.0,0.0,0.0,218.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1929.0
 Tarnów,II. Gminy,p-051,44,Szczepanowice,40. Szczepanowice,gmina,False,162.0,1.0,946.0,473.0,473.0,925.0,0.0,0.0,0.0,21.0,0.0,0.0,946.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-051,45,Szynwałd,41. Szynwałd,gmina,False,394.0,1.0,1975.0,899.0,1076.0,1975.0,0.0,0.0,0.0,0.0,0.0,0.0,1975.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,46,Śmigno,42. Śmigno,gmina,False,122.0,1.0,652.0,306.0,346.0,641.0,0.0,0.0,0.0,11.0,0.0,0.0,641.0,0.0,0.0,11.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,47,Świebodzin,43. Świebodzin,gmina,False,67.0,0.0,407.0,199.0,208.0,398.0,0.0,0.0,0.0,9.0,0.0,0.0,407.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Tarnów,II. Gminy,p-051,48,NSEGSNE,NSEGSNE,gmina,False,7.0,0.0,218.0,112.0,106.0,189.0,0.0,0.0,0.0,29.0,0.0,0.0,218.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_jew,,
+Tarnów,II. Gminy,p-051,48,Suetaię,Suetaię wa,gmina,False,7.0,0.0,218.0,112.0,106.0,189.0,0.0,0.0,0.0,29.0,0.0,0.0,218.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_jew,,
 Tarnów,II. Gminy,p-051,49,Świerczków,44. Świerczków,gmina,False,20.0,0.0,489.0,236.0,253.0,476.0,0.0,0.0,0.0,13.0,0.0,0.0,489.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-051,50,Tarnowiec,45. Tarnowiec,gmina,False,98.0,0.0,609.0,280.0,329.0,607.0,0.0,0.0,0.0,2.0,0.0,0.0,606.0,0.0,2.0,0.0,1.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-051,51,Trzemesna,46. Trzemesna,gmina,False,86.0,0.0,453.0,197.0,256.0,453.0,0.0,0.0,0.0,0.0,0.0,0.0,453.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -1944,8 +1945,8 @@ Tarnów,II. Gminy,p-051,53,Brzeźnica (Dwudniaki,"Brzeźnica (Dwudniaki,",gmina,
 Tarnów,II. Gminy,p-051,54,,,gmina,False,70.0,2.0,321.0,158.0,163.0,321.0,0.0,0.0,0.0,0.0,0.0,0.0,321.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,55,,"goósławice,przys.",gmina,False,7.0,0.0,329.0,168.0,161.0,329.0,0.0,0.0,0.0,0.0,0.0,0.0,329.0,0.0,0.0,0.0,0.0,0.0,True,computed k; computed nat_pl,,
 Tarnów,II. Gminy,p-051,56,Podlesie (Frzydniaki,"Podlesie (Frzydniaki),",gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
-Tarnów,II. Gminy,p-051,57,EEEE,EEEE,gmina,False,88.0,0.0,265.0,123.0,142.0,261.0,0.0,0.0,0.0,4.0,0.0,0.0,265.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-051,58,,,gmina,False,7.0,0.0,327.0,145.0,182.0,327.0,0.0,0.0,0.0,0.0,0.0,0.0,327.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Tarnów,II. Gminy,p-051,57,Pmys.,„Pmys.,gmina,False,88.0,0.0,265.0,123.0,142.0,261.0,0.0,0.0,0.0,4.0,0.0,0.0,265.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Tarnów,II. Gminy,p-051,58,"Szujec, przys.","Szujec, przys.",gmina,False,7.0,0.0,327.0,145.0,182.0,327.0,0.0,0.0,0.0,0.0,0.0,0.0,327.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,59,"Wierzchosławice, wieś","Wierzchosławice, wieś",gmina,False,42.0,1.0,243.0,114.0,129.0,243.0,0.0,0.0,0.0,0.0,0.0,0.0,243.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,60,"Wola, przys.","Wola, przys.",gmina,False,0.0,0.0,246.0,109.0,137.0,240.0,0.0,0.0,0.0,6.0,0.0,0.0,246.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-051,61,Wola Rzędzińska,48. Wola Rzędzińska,gmina,False,455.0,2.0,2329.0,1126.0,1203.0,2329.0,0.0,0.0,0.0,0.0,0.0,0.0,2329.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -1962,18 +1963,18 @@ Tarnów,II. Gminy,p-051,75,Bistuszowa,1. Bistuszowa,gmina,False,105.0,1.0,646.0,
 Tarnów,II. Gminy,p-051,76,"Bistaszowa, wieś","© Bistaszowa, wieś 4.",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-051,77,"Kielanowice Górne, wieś","Kielanowice Górne, wieś f",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-052,0,Brzozowa | (I,2. Brzozowa | (I,gmina,False,293.0,0.0,1565.0,750.0,815.0,1547.0,0.0,0.0,0.0,18.0,0.0,0.0,1565.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Tarnów,II. Gminy,p-052,1,KEEEESKEESEKKA,KEEEESKEESEKKA,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnów,II. Gminy,p-052,2,KEECEEEENNM,KEECEEEENNM,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnów,II. Gminy,p-052,3,,,gmina,False,122.0,0.0,629.0,287.0,342.0,625.0,0.0,0.0,0.0,4.0,0.0,0.0,625.0,0.0,0.0,4.0,0.0,0.0,True,direct,,
+Tarnów,II. Gminy,p-052,1,"Brzozowa, wieś","7 ""Brzozowa, wieś )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Tarnów,II. Gminy,p-052,2,"Polichty, przys.","_Polichty, przys. """,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Tarnów,II. Gminy,p-052,3,Burzyn *,' 3.Burzyn *-,gmina,False,122.0,0.0,629.0,287.0,342.0,625.0,0.0,0.0,0.0,4.0,0.0,0.0,625.0,0.0,0.0,4.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,4,Chojnik,4. Chojnik,gmina,False,190.0,0.0,1095.0,512.0,583.0,1088.0,0.0,0.0,0.0,7.0,0.0,0.0,1088.0,0.0,0.0,7.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-052,5,Dąbrówka Tuchowska,5. Dąbrówka Tuchowska,gmina,False,89.0,0.0,487.0,228.0,259.0,466.0,0.0,0.0,0.0,21.0,0.0,0.0,487.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,6,Garbek,6.Garbek,gmina,False,48.0,0.0,287.0,135.0,152.0,285.0,0.0,0.0,0.0,2.0,0.0,0.0,287.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-052,7,Golanka,7. Golanka,gmina,False,49.0,1.0,266.0,122.0,144.0,263.0,0.0,0.0,0.0,3.0,0.0,0.0,263.0,0.0,0.0,3.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,8,Gromnik,8. Gromnik,gmina,False,259.0,4.0,1511.0,710.0,801.0,1371.0,0.0,0.0,0.0,140.0,0.0,0.0,1392.0,0.0,0.0,119.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-052,9,"Berdechów, wieś","7"" Berdechów, wieś",gmina,False,0.0,0.0,222.0,108.0,114.0,222.0,0.0,0.0,0.0,0.0,0.0,0.0,222.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1970.0
-Tarnów,II. Gminy,p-052,10,ZE SA,; ZE SA,gmina,False,219.0,4.0,1289.0,602.0,687.0,1149.0,0.0,0.0,0.0,140.0,0.0,0.0,1170.0,0.0,0.0,119.0,0.0,0.0,True,candidates,,1970.0
-Tarnów,II. Gminy,p-052,11,EEEEZKEKENENEEMA,EEEEZKEKENENEEMA,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnów,II. Gminy,p-052,12,KEEEKEZESZEENNA,KEEEKEZESZEENNA,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Tarnów,II. Gminy,p-052,9,"Berdechów, wieś","7"" Berdechów, wieś",gmina,False,0.0,0.0,222.0,108.0,114.0,222.0,0.0,0.0,0.0,0.0,0.0,0.0,222.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1971.0
+Tarnów,II. Gminy,p-052,10,"Gromnik, wież","Gromnik, wież",gmina,False,219.0,4.0,1289.0,602.0,687.0,1149.0,0.0,0.0,0.0,140.0,0.0,0.0,1170.0,0.0,0.0,119.0,0.0,0.0,True,candidates,,1971.0
+Tarnów,II. Gminy,p-052,11,"Pozma,preya. Y","Pozma,preya. Y",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Tarnów,II. Gminy,p-052,12,"Zalesie, przys.","Zalesie, przys.",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Tarnów,II. Gminy,p-052,13,Jodłówka Tuchowska,9. Jodłówka Tuchowska:,gmina,False,256.0,3.0,1627.0,789.0,838.0,1612.0,0.0,0.0,0.0,15.0,0.0,0.0,1622.0,0.0,0.0,5.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,14,Jonmy,10.Jonmy,gmina,False,166.0,0.0,916.0,432.0,484.0,910.0,0.0,0.0,1.0,5.0,0.0,0.0,915.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,15,Karwodrza,11. Karwodrza,gmina,False,8.0,0.0,458.0,210.0,248.0,447.0,0.0,0.0,0.0,11.0,0.0,0.0,458.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -1988,14 +1989,14 @@ Tarnów,II. Gminy,p-052,23,Meszna Szlachecka,19. Meszna Szlachecka,gmina,False,1
 Tarnów,II. Gminy,p-052,24,Piotrkowice,20. Piotrkowice,gmina,False,111.0,1.0,655.0,304.0,351.0,643.0,0.0,0.0,0.0,12.0,0.0,0.0,655.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,25,Rychwałd,21. Rychwałd,gmina,False,80.0,4.0,471.0,227.0,244.0,471.0,0.0,0.0,0.0,0.0,0.0,0.0,471.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-052,26,Rvglice,22. Rvglice,gmina,False,482.0,3.0,2679.0,1215.0,1464.0,2395.0,2.0,0.0,0.0,282.0,0.0,0.0,2536.0,4.0,0.0,139.0,0.0,0.0,True,candidates,,
-Tarnów,II. Gminy,p-052,27,,"© ""bukowina, przys.",gmina,False,62.0,0.0,492.0,248.0,244.0,474.0,0.0,0.0,0.0,18.0,0.0,0.0,474.0,0.0,0.0,18.0,0.0,0.0,True,candidates,,
+Tarnów,II. Gminy,p-052,27,"Bukowina, przys.","e ""Bukowina, przys.",gmina,False,62.0,0.0,492.0,248.0,244.0,474.0,0.0,0.0,0.0,18.0,0.0,0.0,474.0,0.0,0.0,18.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-052,28,"Galia,przys.","Galia,przys.",gmina,False,85.0,0.0,418.0,182.0,236.0,418.0,0.0,0.0,0.0,0.0,0.0,0.0,418.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Tarnów,II. Gminy,p-052,29,KEEEENESEENMA,KEEEENESEENMA,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnów,II. Gminy,p-052,30,,"podięcie, frzyś.",gmina,False,0.0,3.0,1368.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,1181.0,4.0,0.0,121.0,0.0,0.0,False,zero_pop_unread,,
+Tarnów,II. Gminy,p-052,29,"Góra, przys.","Góra, przys. 1)",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Tarnów,II. Gminy,p-052,30,"Podlesie, przyć","Podlesie, przyć",gmina,False,0.0,3.0,1368.0,0.0,0.0,0.0,2.0,0.0,0.0,0.0,0.0,0.0,1181.0,4.0,0.0,121.0,0.0,0.0,False,zero_pop_unread,,
 Tarnów,II. Gminy,p-052,31,"Wisze, przys.","Wisze, przys.",gmina,False,5.0,0.0,264.0,121.0,143.0,264.0,0.0,0.0,0.0,0.0,0.0,0.0,264.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-052,32,Siedliska,23. Siedliska,gmina,False,247.0,0.0,1384.0,652.0,732.0,1362.0,3.0,0.0,0.0,19.0,0.0,0.0,1381.0,3.0,0.0,0.0,0.0,0.0,True,direct,,
-Tarnów,II. Gminy,p-052,33,"Stedliska, wieś","7 Stedliska, wieś",gmina,False,213.0,0.0,1228.0,580.0,648.0,1206.0,3.0,0.0,0.0,19.0,0.0,0.0,1220.0,8.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,1994.0
-Tarnów,II. Gminy,p-052,34,"Zabiele, przys.","Zabiele, przys.",gmina,False,0.0,0.0,161.0,72.0,89.0,161.0,0.0,0.0,0.0,0.0,0.0,0.0,161.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1994.0
+Tarnów,II. Gminy,p-052,33,"Stedliska, wieś","7 Stedliska, wieś",gmina,False,213.0,0.0,1228.0,580.0,648.0,1206.0,3.0,0.0,0.0,19.0,0.0,0.0,1220.0,8.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,1995.0
+Tarnów,II. Gminy,p-052,34,"Zabiele, przys.","Zabiele, przys.",gmina,False,0.0,0.0,161.0,72.0,89.0,161.0,0.0,0.0,0.0,0.0,0.0,0.0,161.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,1995.0
 Tarnów,II. Gminy,p-052,35,Siemiechów,24. Siemiechów,gmina,False,320.0,1.0,1783.0,833.0,950.0,1757.0,1.0,0.0,0.0,25.0,0.0,0.0,1782.0,0.0,0.0,0.0,1.0,0.0,True,direct,,
 Tarnów,II. Gminy,p-052,36,Uniszowa,25. Uniszowa,gmina,False,66.0,1.0,375.0,181.0,194.0,362.0,0.0,0.0,0.0,13.0,0.0,0.0,375.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnów,II. Gminy,p-052,37,Zablędza,26. Zablędza,gmina,False,106.0,0.0,588.0,302.0,286.0,571.0,0.0,0.0,1.0,16.0,0.0,0.0,588.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -2025,7 +2026,7 @@ Wadowice,II. Gminy,p-053,8,Benzyn,3.Benzyn,gmina,False,117.0,1.0,633.0,296.0,337
 Wadowice,II. Gminy,p-053,9,Brody,4. Brody,gmina,False,353.0,4.0,2006.0,924.0,1082.0,1977.0,2.0,1.0,0.0,26.0,0.0,0.0,1993.0,0.0,0.0,9.0,4.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,10,Brzezinka,5. Brzezinka,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Wadowice,II. Gminy,p-053,11,Kopytówka,. ad Kopytówka,gmina,False,77.0,0.0,396.0,181.0,215.0,396.0,0.0,0.0,0.0,0.0,0.0,0.0,396.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Wadowice,II. Gminy,p-053,12,,(,gmina,False,74.0,2.0,377.0,174.0,203.0,377.0,0.0,0.0,0.0,0.0,0.0,0.0,377.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Wadowice,II. Gminy,p-053,12,Bugaj,6 Bugaj,gmina,False,74.0,2.0,377.0,174.0,203.0,377.0,0.0,0.0,0.0,0.0,0.0,0.0,377.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,13,Dąbrówka,7. Dąbrówka,gmina,False,76.0,0.0,455.0,223.0,232.0,455.0,0.0,0.0,0.0,0.0,0.0,0.0,455.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,14,Harbutowice,8. Harbutowice,gmina,False,271.0,1.0,1399.0,671.0,728.0,1393.0,0.0,0.0,0.0,6.0,0.0,0.0,1399.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,15,Izdebnik,9. Izdebnik,gmina,False,389.0,0.0,2063.0,951.0,1112.0,2039.0,1.0,4.0,0.0,19.0,0.0,0.0,2054.0,0.0,0.0,8.0,1.0,0.0,True,direct,,
@@ -2033,9 +2034,9 @@ Wadowice,II. Gminy,p-053,16,Jastrzębia,10. Jastrzębia,gmina,False,764.0,0.0,37
 Wadowice,II. Gminy,p-053,17,Jaśkowice,11. Jaśkowice,gmina,False,126.0,1.0,604.0,291.0,313.0,604.0,0.0,0.0,0.0,0.0,0.0,0.0,604.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,18,Kopytówka,12. Kopytówka,gmina,False,46.0,0.0,301.0,139.0,162.0,301.0,0.0,0.0,0.0,0.0,0.0,0.0,299.0,0.0,0.0,0.0,2.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,19,Lanckorona,13. Lanckorona,gmina,False,3275.0,0.0,1617.0,751.0,866.0,1607.0,1.0,0.0,0.0,9.0,0.0,0.0,1607.0,1.0,0.0,9.0,0.0,0.0,True,candidates,,
-Wadowice,II. Gminy,p-053,20,"Jastrzębia, przys.","© Jastrzębia, przys.",gmina,False,68.0,0.0,347.0,187.0,160.0,347.0,0.0,0.0,0.0,0.0,0.0,0.0,347.0,0.0,0.0,0.0,0.0,0.0,True,computed k; computed rel_rc,,2033.0
-Wadowice,II. Gminy,p-053,21,"Lanckorona, m-to","Lanckorona, m-to",gmina,False,204.0,0.0,1001.0,66.0,535.0,3.0,1.0,0.0,0.0,9.0,0.0,0.0,991.0,1.0,0.0,9.0,0.0,0.0,False,unverified,,2033.0
-Wadowice,II. Gminy,p-053,22,,,gmina,False,0.0,0.0,269.0,118.0,151.0,269.0,0.0,0.0,0.0,0.0,0.0,0.0,269.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,2033.0
+Wadowice,II. Gminy,p-053,20,"Jastrzębia, przys.","© Jastrzębia, przys.",gmina,False,68.0,0.0,347.0,187.0,160.0,347.0,0.0,0.0,0.0,0.0,0.0,0.0,347.0,0.0,0.0,0.0,0.0,0.0,True,computed k; computed rel_rc,,2034.0
+Wadowice,II. Gminy,p-053,21,"Lanckorona, m-to","Lanckorona, m-to",gmina,False,204.0,0.0,1001.0,66.0,535.0,3.0,1.0,0.0,0.0,9.0,0.0,0.0,991.0,1.0,0.0,9.0,0.0,0.0,False,unverified,,2034.0
+Wadowice,II. Gminy,p-053,22,"Łaśnica, przys.","- Łaśnica, przys.",gmina,False,0.0,0.0,269.0,118.0,151.0,269.0,0.0,0.0,0.0,0.0,0.0,0.0,269.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,2034.0
 Wadowice,II. Gminy,p-053,23,Leńcze Górne,14. Leńcze Górne,gmina,False,171.0,2.0,819.0,390.0,429.0,802.0,3.0,0.0,4.0,10.0,0.0,0.0,810.0,7.0,0.0,0.0,2.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,24,Leśnica,15. Leśnica,gmina,False,60.0,0.0,298.0,147.0,151.0,298.0,0.0,0.0,0.0,0.0,0.0,0.0,298.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,25,Palcza,16. Palcza,gmina,False,163.0,0.0,833.0,395.0,438.0,833.0,0.0,0.0,0.0,0.0,0.0,0.0,833.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2051,8 +2052,8 @@ Wadowice,II. Gminy,p-053,34,Stronie,25. Stronie,gmina,False,167.0,0.0,818.0,388.
 Wadowice,II. Gminy,p-053,35,Stryszów | I,26. Stryszów | I,gmina,False,344.0,0.0,1799.0,818.0,981.0,1789.0,6.0,0.0,0.0,4.0,0.0,0.0,1797.0,2.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,36,Wielkie Drogi,27. Wielkie Drogi,gmina,False,108.0,0.0,623.0,272.0,351.0,612.0,0.0,0.0,0.0,11.0,0.0,0.0,623.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,37,Wysoka,"28. Wysoka, ©",gmina,False,248.0,0.0,1417.0,691.0,726.0,1411.0,0.0,0.0,0.0,6.0,0.0,0.0,1409.0,0.0,2.0,6.0,0.0,0.0,True,direct,,
-Wadowice,II. Gminy,p-053,38,"Radocka Góra, przys.","77 Radocka Góra, przys.",gmina,False,19.0,0.0,102.0,49.0,53.0,102.0,0.0,0.0,0.0,0.0,0.0,0.0,102.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2051.0
-Wadowice,II. Gminy,p-053,39,"Wysoka, wieś","_Wysoka, wieś """,gmina,False,29.0,0.0,1315.0,642.0,673.0,1309.0,0.0,0.0,0.0,6.0,0.0,0.0,1307.0,0.0,2.0,6.0,0.0,0.0,True,computed nat_pl,,2051.0
+Wadowice,II. Gminy,p-053,38,"Radocka Góra, przys.","77 Radocka Góra, przys.",gmina,False,19.0,0.0,102.0,49.0,53.0,102.0,0.0,0.0,0.0,0.0,0.0,0.0,102.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2052.0
+Wadowice,II. Gminy,p-053,39,"Wysoka, wieś","_Wysoka, wieś """,gmina,False,29.0,0.0,1315.0,642.0,673.0,1309.0,0.0,0.0,0.0,6.0,0.0,0.0,1307.0,0.0,2.0,6.0,0.0,0.0,True,computed nat_pl,,2052.0
 Wadowice,II. Gminy,p-053,40,Zachełmna.,29. Zachełmna.,gmina,False,97.0,0.0,483.0,229.0,254.0,483.0,0.0,0.0,0.0,0.0,0.0,0.0,483.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,41,Zakrzów,30. Zakrzów -,gmina,False,131.0,3.0,777.0,337.0,440.0,777.0,0.0,0.0,0.0,0.0,0.0,0.0,777.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,
 Wadowice,II. Gminy,p-053,42,Zarzyce Małe,31. Zarzyce Małe,gmina,False,37.0,0.0,174.0,75.0,99.0,173.0,0.0,0.0,1.0,0.0,0.0,0.0,174.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -2069,8 +2070,8 @@ Wadowice,II. Gminy,p-053,56,Gorzeń Dolny,6. Gorzeń Dolny,gmina,False,71.0,5.0,
 Wadowice,II. Gminy,p-053,57,Gorzeń Górny,7. Gorzeń Górny,gmina,False,40.0,0.0,210.0,107.0,103.0,208.0,0.0,0.0,1.0,1.0,0.0,0.0,209.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,58,Jaroszowice,8. Jaroszowice,gmina,False,143.0,2.0,804.0,396.0,408.0,801.0,0.0,0.0,0.0,3.0,0.0,0.0,804.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,59,Jaszczurowa,9. Jaszczurowa,gmina,False,178.0,0.0,1053.0,510.0,543.0,1051.0,0.0,0.0,2.0,0.0,0.0,0.0,1052.0,0.0,1.0,0.0,0.0,0.0,True,direct,,
-Wadowice,II. Gminy,p-053,60,"Jamniki, przys.","7 ""Jamniki, przys.",gmina,False,0.0,0.0,228.0,104.0,124.0,228.0,0.0,0.0,0.0,0.0,0.0,0.0,228.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2069.0
-Wadowice,II. Gminy,p-053,61,"Jaszczurowa, wieś","Jaszczurowa, wieś",gmina,False,138.0,0.0,825.0,406.0,419.0,823.0,0.0,0.0,2.0,0.0,0.0,0.0,824.0,0.0,1.0,0.0,0.0,0.0,True,candidates,,2069.0
+Wadowice,II. Gminy,p-053,60,"Jamniki, przys.","7 ""Jamniki, przys.",gmina,False,0.0,0.0,228.0,104.0,124.0,228.0,0.0,0.0,0.0,0.0,0.0,0.0,228.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2070.0
+Wadowice,II. Gminy,p-053,61,"Jaszczurowa, wieś","Jaszczurowa, wieś",gmina,False,138.0,0.0,825.0,406.0,419.0,823.0,0.0,0.0,2.0,0.0,0.0,0.0,824.0,0.0,1.0,0.0,0.0,0.0,True,candidates,,2070.0
 Wadowice,II. Gminy,p-053,62,Kaczyna,10. Kaczyna,gmina,False,48.0,0.0,287.0,137.0,150.0,287.0,0.0,0.0,0.0,0.0,0.0,0.0,287.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-053,63,Klecza Dolita,11. Klecza Dolita,gmina,False,163.0,0.0,1014.0,519.0,495.0,1006.0,0.0,0.0,0.0,8.0,0.0,0.0,990.0,0.0,0.0,0.0,24.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-053,64,Kosowa,12. Kosowa,gmina,False,61.0,0.0,380.0,178.0,202.0,380.0,0.0,0.0,0.0,0.0,0.0,0.0,380.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2083,21 +2084,21 @@ Wadowice,II. Gminy,p-053,70,Marcyporęba,17. Marcyporęba,gmina,False,5.0,0.0,13
 Wadowice,II. Gminy,p-053,71,Mucharz,18. Mucharz,gmina,False,147.0,0.0,846.0,420.0,426.0,845.0,0.0,1.0,0.0,0.0,0.0,0.0,846.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-054,0,Nowe Dwory,19. Nowe Dwory,gmina,False,45.0,0.0,250.0,114.0,136.0,243.0,1.0,6.0,0.0,0.0,0.0,0.0,250.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-054,1,Ponikiew,20. Ponikiew,gmina,False,216.0,0.0,1093.0,522.0,571.0,1093.0,0.0,0.0,0.0,0.0,0.0,0.0,1093.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Wadowice,II. Gminy,p-054,2,REEEEEENEEEEA,REEEEEENEEEEA,gmina,False,20.0,0.0,131.0,66.0,65.0,131.0,0.0,0.0,0.0,0.0,0.0,0.0,131.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2083.0
-Wadowice,II. Gminy,p-054,3,REKEEEEENEEN,REKEEEEENEEN,gmina,False,196.0,0.0,962.0,456.0,506.0,962.0,0.0,0.0,0.0,0.0,0.0,0.0,962.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2083.0
-Wadowice,II. Gminy,p-054,4,EREEEENENNEMA,EREEEENENNEMA,gmina,False,168.0,0.0,1020.0,474.0,546.0,1019.0,0.0,1.0,0.0,0.0,0.0,0.0,1019.0,0.0,1.0,0.0,0.0,0.0,True,direct,,
+Wadowice,II. Gminy,p-054,2,"Hobot, przys.","Hobot, przys.",gmina,False,20.0,0.0,131.0,66.0,65.0,131.0,0.0,0.0,0.0,0.0,0.0,0.0,131.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2084.0
+Wadowice,II. Gminy,p-054,3,"Ponikiew, wieś","Ponikiew, wieś",gmina,False,196.0,0.0,962.0,456.0,506.0,962.0,0.0,0.0,0.0,0.0,0.0,0.0,962.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2084.0
+Wadowice,II. Gminy,p-054,4,Radocza,"""21. Radocza",gmina,False,168.0,0.0,1020.0,474.0,546.0,1019.0,0.0,1.0,0.0,0.0,0.0,0.0,1019.0,0.0,1.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-054,5,Roków,22. Roków,gmina,False,39.0,0.0,215.0,97.0,118.0,206.0,0.0,0.0,0.0,9.0,0.0,0.0,215.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-054,6,Skawce,23. Skawce,gmina,False,98.0,0.0,521.0,243.0,278.0,497.0,0.0,0.0,1.0,23.0,0.0,0.0,521.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-054,7,Śleszowice,24. Śleszowice |.,gmina,False,160.0,0.0,919.0,424.0,495.0,918.0,1.0,0.0,0.0,0.0,0.0,0.0,919.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-054,8,Świnna Poręba,25. Świnna Poręba,gmina,False,66.0,1.0,405.0,183.0,222.0,400.0,0.0,0.0,0.0,5.0,0.0,0.0,405.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-054,9,Tarnawa,26. Tarnawa  ..,gmina,False,0.0,0.0,1886.0,882.0,1004.0,1880.0,0.0,0.0,0.0,6.0,0.0,0.0,1880.0,0.0,0.0,6.0,0.0,0.0,True,direct,,
-Wadowice,II. Gminy,p-054,10,RANE ONE,: . RANE ONE,gmina,False,279.0,0.0,1472.0,695.0,777.0,1466.0,0.0,0.0,0.0,6.0,0.0,0.0,1466.0,0.0,0.0,6.0,0.0,0.0,True,computed m,,2091.0
-Wadowice,II. Gminy,p-054,11,KEEEZOENESKNESUNNA,KEEEZOENESKNESUNNA,gmina,False,0.0,0.0,414.0,187.0,227.0,414.0,0.0,0.0,0.0,0.0,0.0,0.0,414.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2091.0
+Wadowice,II. Gminy,p-054,10,"Tarnawa Dolna, wieś","""Tarnawa Dolna, wieś",gmina,False,279.0,0.0,1472.0,695.0,777.0,1466.0,0.0,0.0,0.0,6.0,0.0,0.0,1466.0,0.0,0.0,6.0,0.0,0.0,True,computed m,,2092.0
+Wadowice,II. Gminy,p-054,11,"Tarnawa Górna, wieć","Tarnawa Górna, wieć",gmina,False,0.0,0.0,414.0,187.0,227.0,414.0,0.0,0.0,0.0,0.0,0.0,0.0,414.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2092.0
 Wadowice,II. Gminy,p-054,12,Tłuczań Dolna,27. Tłuczań Dolna,gmina,False,86.0,0.0,458.0,217.0,241.0,457.0,0.0,0.0,0.0,1.0,0.0,0.0,458.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-054,13,Tłuczań Górna,"""28. Tłuczań Górna",gmina,False,128.0,0.0,677.0,317.0,360.0,677.0,0.0,0.0,0.0,0.0,0.0,0.0,677.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Wadowice,II. Gminy,p-054,14,EEEE,EEEE,gmina,False,149.0,0.0,936.0,435.0,501.0,923.0,0.0,0.0,2.0,11.0,0.0,0.0,932.0,4.0,0.0,0.0,0.0,0.0,True,direct,,
+Wadowice,II. Gminy,p-054,14,Tomice,29. Tomice,gmina,False,149.0,0.0,936.0,435.0,501.0,923.0,0.0,0.0,2.0,11.0,0.0,0.0,932.0,4.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-054,15,Witanowice,30. Witanowice,gmina,False,180.0,0.0,998.0,460.0,538.0,988.0,0.0,0.0,0.0,10.0,0.0,0.0,998.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Wadowice,II. Gminy,p-054,16,ESEEEENENNMA,ESEEEENENNMA,gmina,False,158.0,0.0,762.0,366.0,396.0,759.0,0.0,0.0,0.0,3.0,0.0,0.0,762.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Wadowice,II. Gminy,p-054,16,Woźniki,31. Woźniki,gmina,False,158.0,0.0,762.0,366.0,396.0,759.0,0.0,0.0,0.0,3.0,0.0,0.0,762.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wadowice,II. Gminy,p-054,17,Zawadka,32. Zawadka,gmina,False,81.0,0.0,432.0,205.0,227.0,432.0,0.0,0.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-054,18,Zembrzyce,33. Zembrzyce,gmina,False,416.0,0.0,1867.0,875.0,992.0,1801.0,2.0,0.0,0.0,64.0,0.0,0.0,1865.0,2.0,0.0,0.0,0.0,0.0,True,direct,,
 Wadowice,II. Gminy,p-054,19,Zygodowice,34. Zygodowice,gmina,False,83.0,0.0,479.0,237.0,242.0,479.0,0.0,0.0,0.0,0.0,0.0,0.0,479.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2151,8 +2152,8 @@ Wieliczka,II. Gminy,p-055,5,Żerosławice,44. Żerosławice,gmina,False,65.0,0.0
 Wieliczka,I. Miasta,p-055,9,"Wieliczka, m-to","1. Wieliczka, m-to",town,False,642.0,6.0,7235.0,3336.0,3899.0,6032.0,16.0,2.0,0.0,1185.0,0.0,0.0,6648.0,10.0,10.0,565.0,2.0,0.0,True,computed nat_oth,"gmina_total: {""rel_rc"": 6082, ""rel_jew"": 1135}",
 Wieliczka,II. Gminy,p-055,11,Bieńkowice,1. Bieńkowice,gmina,False,722.0,0.0,382.0,183.0,199.0,381.0,1.0,0.0,0.0,0.0,0.0,0.0,382.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-055,12,Bierzanów,"2. Bierzanów ©,",gmina,False,310.0,1.0,2467.0,1204.0,1263.0,2446.0,4.0,2.0,2.0,13.0,0.0,0.0,2465.0,2.0,0.0,0.0,0.0,0.0,True,computed nat_rus,,
-Wieliczka,II. Gminy,p-055,13,"Bierzanów, wieś","Bierzanów, wieś",gmina,False,263.0,1.0,2047.0,986.0,1061.0,2026.0,4.0,2.0,2.0,13.0,0.0,0.0,2046.0,1.0,0.0,0.0,0.0,0.0,True,candidates,,2151.0
-Wieliczka,II. Gminy,p-055,14,REEEEEEEE,REEEEEEEE,gmina,False,47.0,0.0,420.0,218.0,202.0,420.0,0.0,0.0,0.0,0.0,0.0,0.0,419.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,2151.0
+Wieliczka,II. Gminy,p-055,13,"Bierzanów, wieś","Bierzanów, wieś",gmina,False,263.0,1.0,2047.0,986.0,1061.0,2026.0,4.0,2.0,2.0,13.0,0.0,0.0,2046.0,1.0,0.0,0.0,0.0,0.0,True,candidates,,2152.0
+Wieliczka,II. Gminy,p-055,14,"Kaim, przys.","Kaim, przys. -",gmina,False,47.0,0.0,420.0,218.0,202.0,420.0,0.0,0.0,0.0,0.0,0.0,0.0,419.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,2152.0
 Wieliczka,II. Gminy,p-055,15,Biskupice,3. Biskupice,gmina,False,83.0,0.0,473.0,236.0,237.0,462.0,0.0,0.0,0.0,11.0,0.0,0.0,473.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-055,16,Bodzanów,4. Bodzanów,gmina,False,121.0,0.0,686.0,326.0,360.0,678.0,0.0,0.0,0.0,8.0,0.0,0.0,686.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-055,17,Bogucice,5. Bogucice,gmina,False,16.0,0.0,749.0,364.0,385.0,742.0,1.0,0.0,1.0,5.0,0.0,0.0,749.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2165,8 +2166,8 @@ Wieliczka,II. Gminy,p-055,23,Czechówka,11. Czechówka,gmina,False,117.0,1.0,626
 Wieliczka,II. Gminy,p-055,24,Dobranowice,12. Dobranowice,gmina,False,65.0,0.0,433.0,198.0,235.0,433.0,0.0,0.0,0.0,0.0,0.0,0.0,433.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-055,25,Gorzków,13. Gorzków,gmina,False,74.0,2.0,390.0,178.0,212.0,385.0,0.0,0.0,0.0,5.0,0.0,0.0,390.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-055,26,Grabie,14. Grabie,gmina,False,90.0,1.0,578.0,283.0,295.0,578.0,0.0,0.0,0.0,0.0,0.0,0.0,578.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Wieliczka,II. Gminy,p-055,27,"Grabie, wieś","77 Grabie, wieś",gmina,False,0.0,1.0,456.0,220.0,236.0,456.0,0.0,0.0,0.0,0.0,0.0,0.0,456.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2165.0
-Wieliczka,II. Gminy,p-055,28,"Szczurów, przys.","Szczurów, przys.",gmina,False,19.0,0.0,122.0,64.0,58.0,122.0,0.0,0.0,0.0,0.0,0.0,0.0,122.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,2165.0
+Wieliczka,II. Gminy,p-055,27,"Grabie, wieś","77 Grabie, wieś",gmina,False,0.0,1.0,456.0,220.0,236.0,456.0,0.0,0.0,0.0,0.0,0.0,0.0,456.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2166.0
+Wieliczka,II. Gminy,p-055,28,"Szczurów, przys.","Szczurów, przys.",gmina,False,19.0,0.0,122.0,64.0,58.0,122.0,0.0,0.0,0.0,0.0,0.0,0.0,122.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,2166.0
 Wieliczka,II. Gminy,p-055,29,Grabówki,15. Grabówki,gmina,False,64.0,0.0,504.0,265.0,239.0,504.0,0.0,0.0,0.0,0.0,0.0,0.0,504.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-055,30,Grajów,16. Grajów -,gmina,False,131.0,0.0,656.0,312.0,344.0,656.0,0.0,0.0,0.0,0.0,0.0,0.0,656.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-055,31,Jankówka,17. Jankówka,gmina,False,45.0,0.0,264.0,116.0,148.0,259.0,0.0,0.0,0.0,5.0,0.0,0.0,264.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2185,11 +2186,11 @@ Wieliczka,II. Gminy,p-055,43,Mała Wieś,20. Mała Wieś,gmina,False,50.0,0.0,29
 Wieliczka,II. Gminy,p-055,44,Mietniów,30. Mietniów,gmina,False,69.0,1.0,457.0,223.0,234.0,457.0,0.0,0.0,0.0,0.0,0.0,0.0,457.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-055,45,Ochmanów,31. Ochmanów,gmina,False,38.0,0.0,243.0,119.0,124.0,240.0,0.0,0.0,0.0,3.0,0.0,0.0,243.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-055,46,Ochojno,"32. Ochojno , ..",gmina,False,189.0,0.0,905.0,411.0,494.0,902.0,3.0,0.0,0.0,0.0,0.0,0.0,904.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
-Wieliczka,II. Gminy,p-055,47,"Ochojno Dolne, wieś","wa ""Ochojno Dolne, wieś",gmina,False,3.0,0.0,359.0,162.0,197.0,356.0,3.0,0.0,0.0,0.0,0.0,0.0,358.0,1.0,0.0,0.0,0.0,0.0,True,candidates,,2185.0
-Wieliczka,II. Gminy,p-055,48,"Ochojno Górne, wieb","Ochojno Górne, wieb",gmina,False,116.0,0.0,546.0,249.0,297.0,546.0,0.0,0.0,0.0,0.0,0.0,0.0,546.0,0.0,0.0,0.0,0.0,0.0,True,computed k,,2185.0
+Wieliczka,II. Gminy,p-055,47,"Ochojno Dolne, wieś","wa ""Ochojno Dolne, wieś",gmina,False,3.0,0.0,359.0,162.0,197.0,356.0,3.0,0.0,0.0,0.0,0.0,0.0,358.0,1.0,0.0,0.0,0.0,0.0,True,candidates,,2186.0
+Wieliczka,II. Gminy,p-055,48,"Ochojno Górne, wieb","Ochojno Górne, wieb",gmina,False,116.0,0.0,546.0,249.0,297.0,546.0,0.0,0.0,0.0,0.0,0.0,0.0,546.0,0.0,0.0,0.0,0.0,0.0,True,computed k,,2186.0
 Wieliczka,II. Gminy,p-055,49,Pawlikowice,33. Pawlikowice,gmina,False,105.0,1.0,875.0,490.0,385.0,865.0,0.0,0.0,0.0,10.0,0.0,0.0,875.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Wieliczka,II. Gminy,p-055,50,"Pawlikowice, wieś","mńsa Pawlikowice, wieś",gmina,False,39.0,0.0,392.0,266.0,126.0,392.0,0.0,0.0,0.0,0.0,0.0,0.0,392.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2188.0
-Wieliczka,II. Gminy,p-055,51,"Taszyce, przys.","Taszyce, przys.",gmina,False,66.0,1.0,483.0,224.0,259.0,473.0,0.0,0.0,0.0,10.0,0.0,0.0,483.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2188.0
+Wieliczka,II. Gminy,p-055,50,"Pawlikowice, wieś","mńsa Pawlikowice, wieś",gmina,False,39.0,0.0,392.0,266.0,126.0,392.0,0.0,0.0,0.0,0.0,0.0,0.0,392.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2189.0
+Wieliczka,II. Gminy,p-055,51,"Taszyce, przys.","Taszyce, przys.",gmina,False,66.0,1.0,483.0,224.0,259.0,473.0,0.0,0.0,0.0,10.0,0.0,0.0,483.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2189.0
 Wieliczka,II. Gminy,p-055,52,Podstolice,34. Podstolice —,gmina,False,99.0,0.0,610.0,282.0,328.0,610.0,0.0,0.0,0.0,0.0,0.0,0.0,610.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-055,53,Przebieczany,35. Przebieczany,gmina,False,103.0,0.0,608.0,298.0,310.0,597.0,0.0,0.0,0.0,11.0,0.0,0.0,608.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-055,54,Przewóz,36. Przewóz,gmina,False,100.0,0.0,575.0,287.0,288.0,575.0,0.0,0.0,0.0,0.0,0.0,0.0,575.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -2212,24 +2213,24 @@ Wieliczka,II. Gminy,p-055,70,Svgneczów,52. Svgneczów,gmina,False,47.0,0.0,335.
 Wieliczka,II. Gminy,p-055,71,Szczygłów,53. Szczygłów,gmina,False,33.0,0.0,221.0,108.0,113.0,221.0,0.0,0.0,0.0,0.0,0.0,0.0,221.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-056,0,Śledziejowice,54. Śledziejowice,gmina,False,63.0,0.0,420.0,217.0,203.0,420.0,0.0,0.0,0.0,0.0,0.0,0.0,419.0,0.0,0.0,0.0,1.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-056,1,Tomaszkowice,55. Tomaszkowice,gmina,False,23.0,0.0,154.0,79.0,75.0,147.0,0.0,0.0,0.0,7.0,0.0,0.0,154.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Wieliczka,II. Gminy,p-056,2,EEEZEEMA,EEEZEEMA,gmina,False,103.0,0.0,583.0,284.0,299.0,574.0,0.0,0.0,0.0,9.0,0.0,0.0,574.0,0.0,0.0,9.0,0.0,0.0,True,candidates,,
-Wieliczka,II. Gminy,p-056,3,KEEEEENENENNEME,KEEEEENENENNEME,gmina,False,291.0,1.0,174.0,92.0,82.0,174.0,0.0,0.0,0.0,0.0,0.0,0.0,174.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Wieliczka,II. Gminy,p-056,4,KEEEEEENEEE,KEEEEEENEEE,gmina,False,749.0,0.0,409.0,192.0,217.0,400.0,0.0,0.0,0.0,9.0,0.0,0.0,400.0,0.0,0.0,9.0,0.0,0.0,True,candidates,,
+Wieliczka,II. Gminy,p-056,2,Trąbki,56. Trąbki,gmina,False,103.0,0.0,583.0,284.0,299.0,574.0,0.0,0.0,0.0,9.0,0.0,0.0,574.0,0.0,0.0,9.0,0.0,0.0,True,candidates,,
+Wieliczka,II. Gminy,p-056,3,"Batszyce, wieś","77 ""Batszyce, wieś",gmina,False,291.0,1.0,174.0,92.0,82.0,174.0,0.0,0.0,0.0,0.0,0.0,0.0,174.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2214.0
+Wieliczka,II. Gminy,p-056,4,"Trąbki, wieś","Trąbki, wieś",gmina,False,749.0,0.0,409.0,192.0,217.0,400.0,0.0,0.0,0.0,9.0,0.0,0.0,400.0,0.0,0.0,9.0,0.0,0.0,True,candidates,,2214.0
 Wieliczka,II. Gminy,p-056,5,Węgrzce Wielkie,57. Węgrzce Wielkie,gmina,False,98.0,7.0,518.0,242.0,276.0,514.0,1.0,0.0,0.0,3.0,0.0,0.0,518.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-056,6,Wola Podłazańska,58. Wola Podłazańska,gmina,False,24.0,0.0,128.0,68.0,60.0,128.0,0.0,0.0,0.0,0.0,0.0,0.0,128.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Wieliczka,II. Gminy,p-056,7,EEEE,EEEE,gmina,False,66.0,0.0,498.0,267.0,231.0,489.0,0.0,0.0,0.0,9.0,0.0,0.0,498.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
+Wieliczka,II. Gminy,p-056,7,Zabawa,59. Zabawa,gmina,False,66.0,0.0,498.0,267.0,231.0,489.0,0.0,0.0,0.0,9.0,0.0,0.0,498.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-056,8,Zabłocie,60. Zabłocie,gmina,False,37.0,0.0,245.0,118.0,127.0,245.0,0.0,0.0,0.0,0.0,0.0,0.0,245.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Wieliczka,II. Gminy,p-056,9,EEEE,EEEE,gmina,False,68.0,0.0,430.0,199.0,231.0,424.0,0.0,0.0,0.0,6.0,0.0,0.0,424.0,0.0,0.0,6.0,0.0,0.0,True,direct,,
+Wieliczka,II. Gminy,p-056,9,Zagórze,61. Zagórze,gmina,False,68.0,0.0,430.0,199.0,231.0,424.0,0.0,0.0,0.0,6.0,0.0,0.0,424.0,0.0,0.0,6.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-056,10,Zakliczyn,62. Zakliczyn -,gmina,False,2239.0,0.0,1090.0,524.0,566.0,1079.0,0.0,0.0,0.0,11.0,0.0,0.0,1090.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Wieliczka,II. Gminy,p-056,11,Zakrzów,"63. Zakrzów,",gmina,False,1374.0,1.0,747.0,360.0,387.0,739.0,0.0,0.0,0.0,8.0,0.0,0.0,747.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Wieliczka,II. Gminy,p-056,12,Zborówek,64. Zborówek,gmina,False,29.0,0.0,164.0,79.0,85.0,164.0,0.0,0.0,0.0,0.0,0.0,0.0,164.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,18,Brzuśnik,1. Brzuśnik,gmina,False,103.0,0.0,498.0,230.0,268.0,498.0,0.0,0.0,0.0,0.0,0.0,0.0,498.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,
 Żywiec,II. Gminy,p-056,19,Bystra,2. Bystra,gmina,False,789.0,0.0,507.0,228.0,279.0,507.0,0.0,0.0,0.0,0.0,0.0,0.0,507.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-056,20,Cięcina,3. Cięcina ©,gmina,False,474.0,1.0,2811.0,1290.0,1521.0,2757.0,2.0,28.0,0.0,24.0,0.0,0.0,2789.0,0.0,20.0,2.0,0.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-056,21,"Gięcina,wieś","©  Gięcina,wieś | y",gmina,False,4129.0,1.0,2383.0,1095.0,1288.0,2352.0,0.0,7.0,0.0,24.0,0.0,0.0,2379.0,0.0,2.0,2.0,0.0,0.0,True,candidates,,2226.0
-Żywiec,II. Gminy,p-056,22,"Przeniczyska, przys. I","Przeniczyska, przys. I 1",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,2226.0
-Żywiec,II. Gminy,p-056,23,Weriercka Górka osada,Weriercka Górka osada 7,gmina,False,629.0,0.0,428.0,195.0,233.0,405.0,2.0,21.0,0.0,0.0,0.0,0.0,410.0,0.0,18.0,0.0,0.0,0.0,True,candidates,,2226.0
-Żywiec,II. Gminy,p-056,24,EEEE,EEEE,gmina,False,4165.0,1.0,2130.0,979.0,1151.0,2105.0,1.0,0.0,0.0,24.0,0.0,0.0,2130.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
+Żywiec,II. Gminy,p-056,21,"Gięcina,wieś","©  Gięcina,wieś | y",gmina,False,4129.0,1.0,2383.0,1095.0,1288.0,2352.0,0.0,7.0,0.0,24.0,0.0,0.0,2379.0,0.0,2.0,2.0,0.0,0.0,True,candidates,,2227.0
+Żywiec,II. Gminy,p-056,22,"Przeniczyska, przys. I","Przeniczyska, przys. I 1",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,2227.0
+Żywiec,II. Gminy,p-056,23,Weriercka Górka osada,Weriercka Górka osada 7,gmina,False,629.0,0.0,428.0,195.0,233.0,405.0,2.0,21.0,0.0,0.0,0.0,0.0,410.0,0.0,18.0,0.0,0.0,0.0,True,candidates,,2227.0
+Żywiec,II. Gminy,p-056,24,Cisiec,4.Cisiec,gmina,False,4165.0,1.0,2130.0,979.0,1151.0,2105.0,1.0,0.0,0.0,24.0,0.0,0.0,2130.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,25,Kamesznica,5. Kamesznica,gmina,False,5764.0,0.0,3031.0,1418.0,1613.0,2996.0,0.0,16.0,0.0,19.0,0.0,0.0,3029.0,0.0,0.0,2.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-056,26,"Milówka „, R","6. Milówka „, R",gmina,False,4214.0,0.0,2585.0,1222.0,1363.0,2422.0,0.0,0.0,0.0,163.0,0.0,0.0,2585.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,27,"Milówka, mko","Milówka, mko",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
@@ -2241,21 +2242,21 @@ Wieliczka,II. Gminy,p-056,12,Zborówek,64. Zborówek,gmina,False,29.0,0.0,164.0,
 Żywiec,II. Gminy,p-056,33,Rycerka Dolna,9. Rycerka Dolna,gmina,False,26419.0,0.0,1278.0,626.0,652.0,1263.0,0.0,0.0,0.0,15.0,0.0,0.0,1278.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-056,34,Rycerka Górna,10. Rycerka Górna,gmina,False,337.0,0.0,2051.0,924.0,1127.0,2051.0,0.0,0.0,0.0,0.0,0.0,0.0,2051.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,35,Sól,11. Sól,gmina,False,451.0,2.0,2479.0,1169.0,1310.0,2470.0,0.0,0.0,0.0,9.0,0.0,0.0,2474.0,0.0,0.0,0.0,5.0,0.0,True,computed nat_oth,,
-Żywiec,II. Gminy,p-056,36,"Ożra, przys.",""""" ""©Ożra, przys.",gmina,False,48.0,0.0,238.0,100.0,138.0,238.0,0.0,0.0,0.0,0.0,0.0,0.0,238.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2241.0
-Żywiec,II. Gminy,p-056,37,,,gmina,False,3301.0,0.0,1783.0,853.0,930.0,1779.0,0.0,0.0,0.0,4.0,0.0,0.0,1781.0,0.0,2.0,0.0,0.0,0.0,True,computed k; computed rel_rc,,2241.0
-Żywiec,II. Gminy,p-056,38,Zwardoń. przys.,Zwardoń. przys.,gmina,False,64.0,2.0,448.0,216.0,232.0,443.0,0.0,0.0,0.0,5.0,0.0,0.0,446.0,0.0,2.0,0.0,0.0,0.0,True,computed nat_pl,,2241.0
+Żywiec,II. Gminy,p-056,36,"Ożra, przys.",""""" ""©Ożra, przys.",gmina,False,48.0,0.0,238.0,100.0,138.0,238.0,0.0,0.0,0.0,0.0,0.0,0.0,238.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2242.0
+Żywiec,II. Gminy,p-056,37,Sólwieś,Sólwieś,gmina,False,3301.0,0.0,1783.0,853.0,930.0,1779.0,0.0,0.0,0.0,4.0,0.0,0.0,1781.0,0.0,2.0,0.0,0.0,0.0,True,computed k; computed rel_rc,,2242.0
+Żywiec,II. Gminy,p-056,38,Zwardoń. przys.,Zwardoń. przys.,gmina,False,64.0,2.0,448.0,216.0,232.0,443.0,0.0,0.0,0.0,5.0,0.0,0.0,446.0,0.0,2.0,0.0,0.0,0.0,True,computed nat_pl,,2242.0
 Żywiec,II. Gminy,p-056,39,Szare,12. Szare,gmina,False,344.0,0.0,1899.0,833.0,1066.0,1885.0,0.0,0.0,2.0,12.0,0.0,0.0,1899.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,40,Ujsoły,13. Ujsoły,gmina,False,890.0,0.0,4457.0,2042.0,2415.0,4404.0,0.0,3.0,0.0,50.0,0.0,0.0,4457.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-056,41,Cicha; przys.,77 Cicha; przys.,gmina,False,107.0,0.0,577.0,265.0,312.0,577.0,0.0,0.0,0.0,0.0,0.0,0.0,577.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2246.0
-Żywiec,II. Gminy,p-056,42,Glinka; przys.,Glinka; przys.,gmina,False,1659.0,0.0,756.0,324.0,432.0,748.0,0.0,0.0,0.0,8.0,0.0,0.0,756.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,2246.0
-Żywiec,II. Gminy,p-056,43,REEEEEEZNENEA,REEEEEEZNENEA,gmina,False,435.0,0.0,2148.0,987.0,1161.0,2107.0,0.0,0.0,0.0,41.0,0.0,0.0,2148.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2246.0
-Żywiec,II. Gminy,p-056,44,"Złatnk, przys.","Złatnk, przys.",gmina,False,1838.0,0.0,976.0,466.0,510.0,967.0,0.0,3.0,0.0,6.0,0.0,0.0,976.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,2246.0
+Żywiec,II. Gminy,p-056,41,Cicha; przys.,77 Cicha; przys.,gmina,False,107.0,0.0,577.0,265.0,312.0,577.0,0.0,0.0,0.0,0.0,0.0,0.0,577.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2247.0
+Żywiec,II. Gminy,p-056,42,Glinka; przys.,Glinka; przys.,gmina,False,1659.0,0.0,756.0,324.0,432.0,748.0,0.0,0.0,0.0,8.0,0.0,0.0,756.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,2247.0
+Żywiec,II. Gminy,p-056,43,"Ujsoły, wieś","Ujsoły, wieś",gmina,False,435.0,0.0,2148.0,987.0,1161.0,2107.0,0.0,0.0,0.0,41.0,0.0,0.0,2148.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2247.0
+Żywiec,II. Gminy,p-056,44,"Złatnk, przys.","Złatnk, przys.",gmina,False,1838.0,0.0,976.0,466.0,510.0,967.0,0.0,3.0,0.0,6.0,0.0,0.0,976.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,2247.0
 Żywiec,II. Gminy,p-056,45,Żabnica,14. Żabnica ©,gmina,False,39749.0,1.0,1765.0,827.0,938.0,1751.0,0.0,1.0,0.0,13.0,0.0,0.0,1765.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,
 Żywiec,I. Miasta,p-056,48,"Sucha, m-ko","1. Sucha, m-ko",town,False,730.0,7.0,5151.0,2384.0,2767.0,4801.0,15.0,2.0,1.0,332.0,0.0,0.0,5022.0,11.0,0.0,117.0,1.0,0.0,True,computed rel_ochr,,
 Żywiec,II. Gminy,p-056,50,Kocoń,1. Kocoń,gmina,False,132.0,0.0,745.0,339.0,406.0,744.0,0.0,0.0,0.0,0.0,0.0,1.0,745.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-056,51,Krzeszów,2. Krzeszów,gmina,False,439.0,0.0,2569.0,1220.0,1349.0,2569.0,0.0,0.0,0.0,0.0,0.0,0.0,2569.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-056,52,"Krzeszów, wieś","Krzeszów, wieś",gmina,False,344.0,0.0,1975.0,932.0,1043.0,1975.0,0.0,0.0,0.0,0.0,0.0,0.0,1975.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2254.0
-Żywiec,II. Gminy,p-056,53,"Tarposzów, przys.","Tarposzów, przys.",gmina,False,96.0,0.0,594.0,288.0,306.0,594.0,0.0,0.0,0.0,0.0,0.0,0.0,594.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,2254.0
+Żywiec,II. Gminy,p-056,52,"Krzeszów, wieś","Krzeszów, wieś",gmina,False,344.0,0.0,1975.0,932.0,1043.0,1975.0,0.0,0.0,0.0,0.0,0.0,0.0,1975.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2255.0
+Żywiec,II. Gminy,p-056,53,"Tarposzów, przys.","Tarposzów, przys.",gmina,False,96.0,0.0,594.0,288.0,306.0,594.0,0.0,0.0,0.0,0.0,0.0,0.0,594.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc; computed nat_pl,,2255.0
 Żywiec,II. Gminy,p-056,54,Kuków,ss Kuków,gmina,False,234.0,0.0,1361.0,623.0,738.0,1361.0,0.0,0.0,0.0,0.0,0.0,0.0,1361.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,55,Kurów,4. Kurów,gmina,False,146.0,0.0,813.0,364.0,449.0,813.0,0.0,0.0,0.0,0.0,0.0,0.0,813.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-056,56,Lachowice,5. Lachowice,gmina,False,407.0,0.0,2086.0,943.0,1143.0,2078.0,8.0,0.0,0.0,0.0,0.0,0.0,2079.0,7.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2267,33 +2268,33 @@ Wieliczka,II. Gminy,p-056,12,Zborówek,64. Zborówek,gmina,False,29.0,0.0,164.0,
 Żywiec,II. Gminy,p-056,62,Bugezakaj wieć,Bugezakaj wieć,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Żywiec,II. Gminy,p-056,63,Ślemień,9. Ślemień,gmina,False,3765.0,0.0,1971.0,910.0,1061.0,1963.0,0.0,0.0,0.0,8.0,0.0,0.0,1971.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,I. Miasta,p-057,0,"Żywiec, m-to","1. Żywiec, m-to",town,False,649.0,18.0,5320.0,2469.0,2851.0,5277.0,21.0,20.0,0.0,2.0,0.0,0.0,5284.0,4.0,26.0,0.0,6.0,0.0,True,direct,"gmina_total: {""bld_oth"": 13}",
-Żywiec,II. Gminy,p-057,2,EEEEEEEEMA,EEEEEEEEMA,gmina,False,87.0,1.0,517.0,243.0,274.0,517.0,0.0,0.0,0.0,0.0,0.0,0.0,517.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Żywiec,II. Gminy,p-057,3,REEEEEESENN,REEEEEESENN,gmina,False,72.0,1.0,433.0,203.0,230.0,433.0,0.0,0.0,0.0,0.0,0.0,0.0,433.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-057,4,REEEKEEEEEENEMA,REEEKEEEEEENEMA,gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
+Żywiec,II. Gminy,p-057,2,Bierna,l. Bierna,gmina,False,87.0,1.0,517.0,243.0,274.0,517.0,0.0,0.0,0.0,0.0,0.0,0.0,517.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
+Żywiec,II. Gminy,p-057,3,"Bierna, wieś","77 ""Bierna, wieś",gmina,False,72.0,1.0,433.0,203.0,230.0,433.0,0.0,0.0,0.0,0.0,0.0,0.0,433.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
+Żywiec,II. Gminy,p-057,4,"Glemienice, przye.","Glemienice, przye.",gmina,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Żywiec,II. Gminy,p-057,5,Czernichów,2. Czernichów,gmina,False,96.0,0.0,586.0,268.0,318.0,585.0,0.0,1.0,0.0,0.0,0.0,0.0,585.0,0.0,1.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,6,Gilowice,3. Gilowice,gmina,False,4605.0,0.0,2595.0,1146.0,1449.0,2587.0,0.0,0.0,0.0,8.0,0.0,0.0,2595.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Żywiec,II. Gminy,p-057,7,REEEEENEMA,REEEEENEMA,gmina,False,61.0,0.0,352.0,155.0,197.0,347.0,0.0,0.0,0.0,5.0,0.0,0.0,351.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
+Żywiec,II. Gminy,p-057,7,Hucisko,4. Hucisko,gmina,False,61.0,0.0,352.0,155.0,197.0,347.0,0.0,0.0,0.0,5.0,0.0,0.0,351.0,1.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,8,KONNE,KONNE,gmina,False,674.0,0.0,579.0,262.0,317.0,486.0,0.0,2.0,1.0,90.0,0.0,0.0,565.0,0.0,13.0,1.0,0.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-057,9,,,gmina,False,5074.0,0.0,2805.0,1316.0,1489.0,2715.0,0.0,0.0,0.0,90.0,0.0,0.0,2800.0,0.0,4.0,0.0,1.0,0.0,True,direct,,
+Żywiec,II. Gminy,p-057,9,Jeleśnia,- 6. Jeleśnia,gmina,False,5074.0,0.0,2805.0,1316.0,1489.0,2715.0,0.0,0.0,0.0,90.0,0.0,0.0,2800.0,0.0,4.0,0.0,1.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,10,Juszczyna,7. Juszczyna,gmina,False,196.0,0.0,1129.0,530.0,599.0,1129.0,0.0,0.0,0.0,0.0,0.0,0.0,1129.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,11,Ę h e,Ę h e : a,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Żywiec,II. Gminy,p-057,12,Moszczanica,. ad Moszczanica,gmina,False,113.0,1.0,659.0,309.0,350.0,656.0,1.0,0.0,0.0,2.0,0.0,0.0,659.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,13,Kocierz ad Rychwałd,9. Kocierz ad Rychwałd,gmina,False,66.0,0.0,445.0,211.0,234.0,445.0,0.0,0.0,0.0,0.0,0.0,0.0,445.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,14,Korbielów,10. Korbielów,gmina,False,221.0,0.0,949.0,456.0,493.0,949.0,0.0,0.0,0.0,0.0,0.0,0.0,948.0,0.0,0.0,0.0,1.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-057,15,Kamienna. przys.,Kamienna. przys.,gmina,False,0.0,0.0,106.0,42.0,64.0,106.0,0.0,0.0,0.0,0.0,0.0,0.0,106.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,2280.0
-Żywiec,II. Gminy,p-057,16,RENEZEEEEEEEA,RENEZEEEEEEEA,gmina,False,197.0,0.0,843.0,404.0,439.0,843.0,0.0,0.0,0.0,0.0,0.0,0.0,842.0,0.0,0.0,0.0,1.0,0.0,True,computed k,,2280.0
+Żywiec,II. Gminy,p-057,15,Kamienna. przys.,Kamienna. przys.,gmina,False,0.0,0.0,106.0,42.0,64.0,106.0,0.0,0.0,0.0,0.0,0.0,0.0,106.0,0.0,0.0,0.0,0.0,0.0,True,computed m,,2281.0
+Żywiec,II. Gminy,p-057,16,"Korbietów, wieś","Korbietów, wieś",gmina,False,197.0,0.0,843.0,404.0,439.0,843.0,0.0,0.0,0.0,0.0,0.0,0.0,842.0,0.0,0.0,0.0,1.0,0.0,True,computed k,,2281.0
 Żywiec,II. Gminy,p-057,17,Koszarawa,11. Koszarawa,gmina,False,494.0,0.0,2472.0,1139.0,1333.0,2465.0,1.0,0.0,0.0,6.0,0.0,0.0,2472.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,18,"Bystra, przys.","Bystra, przys.",gmina,False,33.0,0.0,432.0,213.0,219.0,432.0,0.0,0.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,19,"Kommirawi, wie","Kommirawi, wie",gmina,False,3185.0,0.0,167.0,0.0,8.0,18.0,1.0,0.0,0.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
 Żywiec,II. Gminy,p-057,20,Krzyżowa,12. Krzyżowa,gmina,False,279.0,1.0,1404.0,662.0,742.0,1388.0,2.0,0.0,0.0,14.0,0.0,0.0,1403.0,0.0,0.0,0.0,1.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-057,21,,,gmina,False,2135.0,1.0,1123.0,534.0,589.0,1107.0,2.0,0.0,0.0,14.0,0.0,0.0,1122.0,0.0,0.0,0.0,1.0,0.0,True,computed nat_pl,,2286.0
-Żywiec,II. Gminy,p-057,22,"Krzyżówki, przys.","Krzyżówki, przys.",gmina,False,0.0,0.0,281.0,128.0,153.0,281.0,0.0,0.0,0.0,0.0,0.0,0.0,281.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2286.0
+Żywiec,II. Gminy,p-057,21,"Krzyżowa, wieś","Krzyżowa, wieś",gmina,False,2135.0,1.0,1123.0,534.0,589.0,1107.0,2.0,0.0,0.0,14.0,0.0,0.0,1122.0,0.0,0.0,0.0,1.0,0.0,True,computed nat_pl,,2287.0
+Żywiec,II. Gminy,p-057,22,"Krzyżówki, przys.","Krzyżówki, przys.",gmina,False,0.0,0.0,281.0,128.0,153.0,281.0,0.0,0.0,0.0,0.0,0.0,0.0,281.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2287.0
 Żywiec,II. Gminy,p-057,23,Leśna,13. Leśna,gmina,False,219.0,0.0,983.0,454.0,529.0,973.0,1.0,0.0,0.0,9.0,0.0,0.0,983.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,24,Lipowa,( 14. Lipowa,gmina,False,402.0,0.0,2436.0,1119.0,1317.0,2374.0,0.0,40.0,0.0,22.0,0.0,0.0,2436.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Żywiec,II. Gminy,p-057,25,"Bheziny, przys.","7% ""Bheziny, przys. )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,2290.0
-Żywiec,II. Gminy,p-057,26,,),gmina,False,350.0,0.0,2114.0,967.0,1147.0,2059.0,0.0,40.0,0.0,15.0,0.0,0.0,2114.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2290.0
-Żywiec,II. Gminy,p-057,27,"Poddzielec, przys.","Poddzielec, przys.",gmina,False,0.0,0.0,322.0,152.0,170.0,315.0,0.0,0.0,0.0,7.0,0.0,0.0,322.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2290.0
-Żywiec,II. Gminy,p-057,28,KEENEEEKEEE,KEENEEEKEEE,gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
+Żywiec,II. Gminy,p-057,25,"Bheziny, przys.","7% ""Bheziny, przys. )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,2291.0
+Żywiec,II. Gminy,p-057,26,Lipowa; wieć,Lipowa; wieć ?,gmina,False,350.0,0.0,2114.0,967.0,1147.0,2059.0,0.0,40.0,0.0,15.0,0.0,0.0,2114.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2291.0
+Żywiec,II. Gminy,p-057,27,"Poddzielec, przys.","Poddzielec, przys.",gmina,False,0.0,0.0,322.0,152.0,170.0,315.0,0.0,0.0,0.0,7.0,0.0,0.0,322.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2291.0
+Żywiec,II. Gminy,p-057,28,"Podlas, przys. *","Podlas, przys. *)",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Żywiec,II. Gminy,p-057,29,Lękawica,15. Lękawica,gmina,False,202.0,0.0,1139.0,569.0,570.0,1116.0,1.0,0.0,0.0,22.0,0.0,0.0,1138.0,1.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,30,Łodygowice,16. Łodygowice,gmina,False,460.0,5.0,2992.0,1392.0,1600.0,2971.0,0.0,6.0,0.0,15.0,0.0,0.0,2988.0,0.0,4.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,31,Łysina,17. Łysina,gmina,False,48.0,0.0,230.0,113.0,117.0,230.0,0.0,0.0,0.0,0.0,0.0,0.0,230.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -2301,8 +2302,8 @@ Wieliczka,II. Gminy,p-056,12,Zborówek,64. Zborówek,gmina,False,29.0,0.0,164.0,
 Żywiec,II. Gminy,p-057,33,"Międzybrodzie, wieś","Międzybrodzie, wieś )",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Żywiec,II. Gminy,p-057,34,"Ż8r, przys.","_Ż8r, przys.",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Żywiec,II. Gminy,p-057,35,Moszczanica,19. Moszczanica,gmina,False,236.0,1.0,1457.0,699.0,758.0,1451.0,1.0,0.0,0.0,5.0,0.0,0.0,1455.0,0.0,0.0,0.0,2.0,0.0,True,candidates,,
-Żywiec,II. Gminy,p-057,36,"Koeurów, przys.","Koeurów, przys.",gmina,False,0.0,0.0,391.0,191.0,200.0,391.0,0.0,0.0,0.0,0.0,0.0,0.0,390.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,2301.0
-Żywiec,II. Gminy,p-057,37,"Moszczanica, wieś","Moszczanica, wieś",gmina,False,176.0,1.0,1066.0,508.0,558.0,1060.0,1.0,0.0,0.0,5.0,0.0,0.0,1065.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,2301.0
+Żywiec,II. Gminy,p-057,36,"Koeurów, przys.","Koeurów, przys.",gmina,False,0.0,0.0,391.0,191.0,200.0,391.0,0.0,0.0,0.0,0.0,0.0,0.0,390.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,2302.0
+Żywiec,II. Gminy,p-057,37,"Moszczanica, wieś","Moszczanica, wieś",gmina,False,176.0,1.0,1066.0,508.0,558.0,1060.0,1.0,0.0,0.0,5.0,0.0,0.0,1065.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,2302.0
 Żywiec,II. Gminy,p-057,38,"Rędzina, przys.","Rędzina, przys.",gmina,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Żywiec,II. Gminy,p-057,39,Mutne,20. Mutne,gmina,False,66.0,0.0,370.0,186.0,184.0,370.0,0.0,0.0,0.0,0.0,0.0,0.0,370.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,40,Oczków,21. Oczków,gmina,False,1047.0,0.0,677.0,338.0,339.0,674.0,0.0,0.0,0.0,3.0,0.0,0.0,677.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
@@ -2311,8 +2312,8 @@ Wieliczka,II. Gminy,p-056,12,Zborówek,64. Zborówek,gmina,False,29.0,0.0,164.0,
 Żywiec,II. Gminy,p-057,43,Pewel Mała,24. Pewel Mała,gmina,False,129.0,1.0,755.0,360.0,395.0,747.0,0.0,0.0,0.0,8.0,0.0,0.0,755.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,44,Pewel Ślemieńska,25. Pewel Ślemieńska,gmina,False,2201.0,0.0,1048.0,452.0,596.0,1048.0,0.0,0.0,0.0,0.0,0.0,0.0,1048.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,45,Pewel Wielka,26. Pewel Wielka,gmina,False,306.0,0.0,1589.0,763.0,826.0,1587.0,0.0,0.0,0.0,2.0,0.0,0.0,1589.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
-Żywiec,II. Gminy,p-057,46,"Adamki, przys.","© Adamki, przys. |.",gmina,False,22.0,0.0,132.0,71.0,61.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2311.0
-Żywiec,II. Gminy,p-057,47,"Pewel Wielka, wieś","Pewel Wielka, wieś",gmina,False,2841.0,0.0,1457.0,692.0,765.0,1455.0,0.0,0.0,0.0,2.0,0.0,0.0,1457.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2311.0
+Żywiec,II. Gminy,p-057,46,"Adamki, przys.","© Adamki, przys. |.",gmina,False,22.0,0.0,132.0,71.0,61.0,132.0,0.0,0.0,0.0,0.0,0.0,0.0,132.0,0.0,0.0,0.0,0.0,0.0,True,direct,,2312.0
+Żywiec,II. Gminy,p-057,47,"Pewel Wielka, wieś","Pewel Wielka, wieś",gmina,False,2841.0,0.0,1457.0,692.0,765.0,1455.0,0.0,0.0,0.0,2.0,0.0,0.0,1457.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,2312.0
 Żywiec,II. Gminy,p-057,48,Pletrzykowice,27. Pletrzykowice,gmina,False,375.0,2.0,2269.0,1074.0,1195.0,2263.0,0.0,1.0,0.0,5.0,0.0,0.0,2269.0,0.0,0.0,0.0,0.0,0.0,True,direct,,
 Żywiec,II. Gminy,p-057,49,Przyborów,28. Przyborów,gmina,False,3625.0,2.0,1911.0,906.0,1005.0,1905.0,0.0,0.0,0.0,6.0,0.0,0.0,1905.0,0.0,0.0,6.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,50,Przyłęków,29. Przyłęków,gmina,False,674.0,0.0,392.0,203.0,189.0,392.0,0.0,0.0,0.0,0.0,0.0,0.0,391.0,0.0,0.0,0.0,1.0,0.0,True,candidates,,
@@ -2327,9 +2328,9 @@ Wieliczka,II. Gminy,p-056,12,Zborówek,64. Zborówek,gmina,False,29.0,0.0,164.0,
 Żywiec,II. Gminy,p-057,59,Sopotnia Mata,35. Sopotnia Mata,gmina,False,210.0,1.0,1046.0,509.0,537.0,1025.0,0.0,0.0,0.0,20.0,1.0,0.0,1046.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,60,Sopotnia Wielka,36. Sopotnia Wielka,gmina,False,215.0,0.0,1159.0,554.0,605.0,1159.0,0.0,0.0,0.0,0.0,0.0,0.0,1158.0,0.0,1.0,0.0,0.0,0.0,True,computed m,,
 Żywiec,II. Gminy,p-057,61,Sporvsz,37. Sporvsz,gmina,False,266.0,0.0,1887.0,881.0,1006.0,1790.0,2.0,26.0,0.0,69.0,0.0,0.0,1824.0,0.0,32.0,22.0,9.0,0.0,True,direct,,
-Żywiec,II. Gminy,p-057,62,,"777 dhezar, folw.",gmina,False,0.0,0.0,402.0,181.0,221.0,345.0,1.0,18.0,0.0,38.0,0.0,0.0,373.0,0.0,20.0,0.0,9.0,0.0,True,computed rel_rc,,2327.0
-Żywiec,II. Gminy,p-057,63,"Przedmieście, przys.","Przedmieście, przys.",gmina,False,55.0,0.0,338.0,164.0,174.0,278.0,1.0,8.0,0.0,51.0,0.0,0.0,304.0,0.0,12.0,22.0,0.0,0.0,True,candidates,,2327.0
-Żywiec,II. Gminy,p-057,64,"Śporysz, wieć","Śporysz, wieć",gmina,False,204.0,0.0,1147.0,536.0,611.0,1137.0,0.0,0.0,0.0,10.0,0.0,0.0,1147.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,2327.0
+Żywiec,II. Gminy,p-057,62,"Obezar, folw.","777 Obezar, folw.",gmina,False,0.0,0.0,402.0,181.0,221.0,345.0,1.0,18.0,0.0,38.0,0.0,0.0,373.0,0.0,20.0,0.0,9.0,0.0,True,computed rel_rc,,2328.0
+Żywiec,II. Gminy,p-057,63,"Przedmieście, przys.","Przedmieście, przys.",gmina,False,55.0,0.0,338.0,164.0,174.0,278.0,1.0,8.0,0.0,51.0,0.0,0.0,304.0,0.0,12.0,22.0,0.0,0.0,True,candidates,,2328.0
+Żywiec,II. Gminy,p-057,64,"Śporysz, wieć","Śporysz, wieć",gmina,False,204.0,0.0,1147.0,536.0,611.0,1137.0,0.0,0.0,0.0,10.0,0.0,0.0,1147.0,0.0,0.0,0.0,0.0,0.0,True,computed rel_rc,,2328.0
 Żywiec,II. Gminy,p-057,65,Świnna,38. Świnna,gmina,False,180.0,0.0,1125.0,552.0,573.0,1125.0,0.0,0.0,0.0,0.0,0.0,0.0,1125.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Żywiec,II. Gminy,p-057,66,"Klelbasów, leśn.","o  Klelbasów, leśn.",gmina,False,1759.0,0.0,1088.0,0.0,0.0,1088.0,0.0,0.0,0.0,0.0,0.0,0.0,1088.0,0.0,0.0,0.0,0.0,0.0,False,unverified,,
 Żywiec,II. Gminy,p-057,67,Tresna.,"39, Tresna. 1",gmina,False,131.0,0.0,781.0,366.0,415.0,781.0,0.0,0.0,0.0,0.0,0.0,0.0,781.0,0.0,0.0,0.0,0.0,0.0,True,direct,,

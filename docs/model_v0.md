@@ -171,6 +171,46 @@ Maps:
 * `outputs/maps/v0_group_shares_literal.png`: census as published.
 * `outputs/maps/v0_uncertainty.png`: width of the range.
 
+## Downscaling to localities (`scripts/downscale_localities.py`)
+
+The v2 powiat estimates are carried down to the 1921 localities of the
+gazetteer (`docs/skorowidz1921.md`), so that the map can show where in a
+powiat each group lived.
+
+1. **Each locality's 1921 table.** Its religion × language table is fitted
+   (iterative proportional fitting) to the locality's own 1921 margins:
+   population, religion and declared nationality, each used only if its
+   columns add up to the population. The seed is the powiat's 1931 v2 cells
+   plus a small floor, so that any margin can be met.
+2. **Groups per scenario.** The model's identity rules (`model_v0.assign`,
+   with each powiat's context) turn every table into group counts for each
+   scenario: literal, polish_max, best, minority_max and the low and high
+   Ukrainian / Belarusian splits.
+3. **Fit to the 1931 powiat totals.** Per 1934 powiat, a two-way fit
+   (`rake`) makes the localities sum to coverage × the model's 1931 group
+   totals. Row growth is clipped to 0.5–3 and the seeds are smoothed (an East
+   Slav block share of 0.5 and a 1 % background), so that a village does not
+   change group wholesale.
+4. **Coverage** is the located 1921 people over the powiat's 1921
+   population, estimated from the gazetteer itself: each located row stands
+   for its 1921 powiat's unlocated and unread rows too. The base table's 1921
+   figures are areal where powiats were split (Sosnowiec 8,083 for about
+   85,000) and are not used for this. Where the gazetteer estimate is under
+   80 % of the powiat's 1931 people over its voivodeship's growth (the 1921
+   census covered only part of it), the latter is used. Under 5 %, the
+   located points are taken for geocoding spill and left out; 5–50 % uses the
+   voivodeship's pooled factors instead of the powiat's own.
+5. **Cities without 1921 locality data** are one point each, at the city's
+   centre, with the model's own 1931 estimate and no downscaling: Warsaw
+   (not in the voivodeship volumes; the model holds the whole city,
+   1,171,898, in its Śródmieście unit), Wilno (outside the 1921 census) and
+   the Silesian cities (German until 1922). Their `pop21` is empty.
+
+Outputs: `data/processed/localities_1931_downscaled.csv` (per locality:
+1921 population, `<scenario>_<group>`, and `low_` / `high_` over the
+scenarios) and `localities_1931_powiats.csv` (coverage, method and the
+group factors per powiat). The map is `scripts/make_locality_map_1931.py`.
+
 ## Known limitations / next steps
 
 1. **The seed drives the cross-table.** v0 has no information on, for example,

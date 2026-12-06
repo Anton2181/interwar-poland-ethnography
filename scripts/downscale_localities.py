@@ -271,6 +271,33 @@ def main():
                 f = np.divide(out.sum(0), have, out=np.full_like(have, np.nan), where=have > 0)
                 for k, gname in enumerate(M.GROUPS):
                     diag.loc[diag.powiat == p, f'f_{gname}'] = f[k]
+    # cities without 1921 locality data: Warsaw (not in the voivodeship
+    # volumes; the model holds the whole city in its Śródmieście unit), Wilno
+    # (outside the 1921 census) and the Silesian cities (German until 1922).
+    # A city is one place anyway: one point at its centre carries the model's
+    # own 1931 estimate (no downscaling, so pop21 is left empty)
+    have = set(loc.powiat34)
+    add = []
+    for p in sorted(ident.powiat.unique()):
+        city = p == 'ŚRÓDMIEJSKO-WARSZAWSKI' or p.endswith('(MIASTO)') or p == 'CHORZÓW'
+        if not city or p in have or target(p, 'best').sum() <= 0:
+            continue
+        geo = pw[pw.voiv34 == 'M. ST. WARSZAWA'] if p == 'ŚRÓDMIEJSKO-WARSZAWSKI' else pw[pw.powiat34 == p]
+        if geo.empty:
+            continue
+        pt = geo.geometry.union_all().centroid
+        name = 'Warszawa' if p == 'ŚRÓDMIEJSKO-WARSZAWSKI' else p.replace(' (MIASTO)', '').title()
+        rec = {'vol': '(city: model only)', 'powiat': None, 'gmina': None, 'name': name, 'kind': 'miasto',
+               'x': pt.x, 'y': pt.y, 'quality': 'city centre', 'pop': np.nan, 'powiat34': p,
+               'voiv34': geo.voiv34.iloc[0]}
+        for sc in scen:
+            rec.update({f'{sc}_{g}': v for g, v in zip(M.GROUPS, target(p, sc))})
+        add.append(rec)
+        diag.loc[len(diag)] = {'powiat': p, 'voiv': rec['voiv34'], 'n_localities': 1, 'method': 'city point'}
+    if add:
+        loc = pd.concat([loc, pd.DataFrame(add)], ignore_index=True)
+        print('cities added as one point with the model\'s 1931 estimate: ' +
+              ', '.join(f"{r['name']} {sum(r[f'best_{g}'] for g in M.GROUPS):,.0f}" for r in add))
     for g in M.GROUPS:
         allsc = loc[[f'{sc}_{g}' for sc in scen]]
         loc[f'low_{g}'] = allsc.min(axis=1)

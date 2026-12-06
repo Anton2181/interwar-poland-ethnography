@@ -55,7 +55,7 @@ Myślenice,II. Gminy,p-039,True,32,0,0,86628,36628,False,False,0,"{""bld"": 5786
 Nowy Sącz,I. Miasta,p-040,True,2,0,0,4857,4857,False,True,0,"{""bld_oth"": 9}"
 Nowy Sącz,II. Gminy,p-040,True,22,0,0,13240,13240,False,False,1,"{""nat_pl"": -2, ""nat_jew"": 2}"
 Nowy Sącz,I. Miasta,p-040,True,1,0,0,26280,26280,False,False,0,"{""nat_pl"": 900, ""nat_rus"": -900}"
-Nowy Sącz,II. Gminy,p-040,True,96,3,0,47271,48923,False,False,0,"{""bld"": 8616, ""bld_oth"": 73, ""pop"": 1652, ""m"": 810, ""k"": 839, ""rel_rc"": 1599, ""rel_ev"": 2, ""rel_ochr"": 1, ""rel_jew"": 7, ""nat_pl"": 1613, ""nat_rus"": -924, ""nat_de"": 2, ""nat_jew"": 26, ""nat_oth"": -3}"
+Nowy Sącz,II. Gminy,p-040,True,98,3,0,47271,49559,False,False,0,"{""bld"": 8618, ""bld_oth"": 73, ""pop"": 2288, ""m"": 1114, ""k"": 1171, ""rel_rc"": 2211, ""rel_ev"": 2, ""rel_ochr"": 1, ""rel_jew"": 31, ""nat_pl"": 2249, ""nat_rus"": -924, ""nat_de"": 2, ""nat_jew"": 26, ""nat_oth"": -3}"
 Nowy Sącz,I. Miasta,p-042,True,2,0,0,8402,8402,False,False,0,"{""bld"": 79809, ""rel_rc"": -100, ""rel_gc"": -300, ""rel_jew"": 400, ""nat_pl"": -5, ""nat_de"": -2, ""nat_oth"": 7}"
 Nowy Sącz,II. Gminy,p-042,True,54,0,0,30742,30742,False,False,0,"{""bld"": 5476, ""m"": 1, ""k"": -1, ""nat_pl"": 7, ""nat_rus"": -55, ""nat_jew"": -7, ""nat_oth"": 55}"
 Nowy Targ,I. Miasta,p-043,True,0,0,0,0,0,True,True,0,{}
@@ -78,7 +78,7 @@ Podgórze,II. Gminy,p-047,True,31,0,0,19787,19787,False,False,0,"{""bld"": 28080
 Ropczyce,I. Miasta,p-048,True,1,0,0,3972,3922,False,False,0,"{""pop"": -50, ""k"": -50, ""rel_gc"": -50, ""nat_pl"": -50}"
 Ropczyce,II. Gminy,p-048,True,31,2,0,22227,23384,False,False,0,"{""bld"": 3033, ""bld_oth"": -46, ""pop"": 1157, ""m"": 469, ""k"": 480, ""rel_rc"": 1271, ""rel_jew"": 36, ""nat_pl"": 1254, ""nat_oth"": 2}"
 Ropczyce,I. Miasta,p-049,True,2,0,0,4937,4937,False,False,0,"{""bld_oth"": 5, ""nat_de"": -2, ""nat_jew"": 2}"
-Ropczyce,II. Gminy,p-049,True,52,1,0,44834,44834,False,False,0,"{""bld"": 5293, ""bld_oth"": 5, ""rel_rc"": 10, ""rel_gc"": 7, ""rel_jew"": -16, ""rel_unk"": -1, ""nat_rus"": -5, ""nat_oth"": 5}"
+Ropczyce,II. Gminy,p-049,True,53,1,0,44834,44834,False,False,0,"{""bld"": 5293, ""bld_oth"": 5, ""rel_rc"": 10, ""rel_gc"": 7, ""rel_jew"": -16, ""rel_unk"": -1, ""nat_rus"": -5, ""nat_oth"": 5}"
 Spisz,I. Miasta,p-049,True,0,0,0,0,0,True,True,0,{}
 Spisz,II. Gminy,p-049,False,14,0,0,14880,14380,False,False,0,"{""bld"": 16254, ""pop"": -500, ""rel_rc"": 9, ""rel_unk"": 3, ""nat_pl"": -2000, ""nat_oth"": 217}"
 Spisz,I. Miasta,p-050,True,0,0,0,0,0,True,True,0,{}
@@ -96,7 +96,7 @@ Wadowice,II. Gminy,p-053,True,35,2,0,29421,28921,False,False,0,"{""bld"": 9019, 
 Wieliczka,I. Miasta,p-054,True,1,0,0,2920,2920,False,False,1,"{""nat_rus"": 5, ""nat_jew"": -5}"
 Wieliczka,II. Gminy,p-054,True,46,0,0,21363,21363,False,True,0,"{""bld"": -789}"
 Wieliczka,I. Miasta,p-055,True,1,0,0,7235,7235,True,True,1,{}
-Wieliczka,II. Gminy,p-055,False,66,1,0,36566,37149,False,False,0,"{""bld"": 10940, ""bld_oth"": 7, ""pop"": 583, ""m"": 284, ""k"": 299, ""rel_rc"": -49426, ""rel_gc"": -5, ""rel_ochr"": -152, ""rel_jew"": 642, ""nat_pl"": -50426, ""nat_rus"": 1, ""nat_jew"": 9, ""nat_oth"": -1}"
+Wieliczka,II. Gminy,p-055,False,64,1,0,36566,36566,False,False,0,"{""bld"": 9900, ""bld_oth"": 6, ""rel_rc"": -50000, ""rel_gc"": -5, ""rel_ochr"": -152, ""rel_jew"": 633, ""nat_pl"": -51000, ""nat_rus"": 1, ""nat_oth"": -1}"
 Żywiec,I. Miasta,p-056,True,0,0,0,0,0,True,True,0,{}
 Żywiec,II. Gminy,p-056,True,18,1,0,29661,29661,False,False,0,"{""bld"": 81448, ""bld_oth"": -2, ""rel_gc"": 7, ""rel_ochr"": -7, ""nat_de"": -4, ""nat_jew"": -2, ""nat_oth"": 6}"
 Żywiec,I. Miasta,p-056,True,1,0,0,5651,5151,False,False,0,"{""bld"": -50, ""bld_oth"": 4, ""pop"": -500, ""m"": -500, ""rel_jew"": -500, ""nat_rus"": -500}"

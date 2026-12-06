@@ -366,14 +366,19 @@ def repair(V, unk=frozenset(), allowed=None):
             best = (v, sc, how)
     return best[0], best[2]
 
-def ocr_text(gray, ya, yb, x0, x1):
+def ocr_text(gray, ya, yb, x0, x1, pad='white'):
     """Polish text from a grey crop, upscaled 2.2x and Otsu-binarised
-    (clearly better than the rule-cleaned binary for the small name font)."""
+    (clearly better than the rule-cleaned binary for the small name font).
+    pad='paper': the margin added around the crop has the crop's paper
+    colour, not white.  On dark scans (paper ~190 grey) a white margin draws
+    Otsu's threshold between the paper and the margin, the paper turns black
+    and the name reads 'KENNNNENNNNNNNNNEME' (Warsaw p-080: 2 of 30 names)."""
     crop = gray[max(0, ya - 6):yb + 6, x0:x1]
     if crop.size == 0:
         return ''
     up = cv2.resize(crop, None, fx=2.2, fy=2.2, interpolation=cv2.INTER_CUBIC)
-    up = cv2.copyMakeBorder(up, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=255)
+    fill = int(np.percentile(up, 95)) if pad == 'paper' else 255
+    up = cv2.copyMakeBorder(up, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=fill)
     _, bw = cv2.threshold(up, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
     return T.safe_ocr(bw, lang='pol', config='--psm 7').strip(' |\n')
 
@@ -404,6 +409,8 @@ def needs_relabel(lab):
     if good_label(lab):
         return False
     n = clean_name(lab)
+    if len(re.sub(r'\W', '', n)) >= 4 and not re.search(r'[a-ząćęłńóśźż]', n):
+        return True                     # no small letter: 'KENNNNENNNE', 'EEEE' (dark paper)
     return len(re.sub(r'\W', '', n)) < 3 or bool(re.match(rf'^[{CAP}]\s*[.,]\s*[{CAP}]', n))
 
 def name_label(gray, ya, yb, x0, x1):
@@ -412,14 +419,23 @@ def name_label(gray, ya, yb, x0, x1):
     Other scalings / page-segmentation modes are tried, keeping the first
     line that reads as 'N. Name'."""
     t = ocr_text(gray, ya, yb, x0, x1)
+    if good_label(t):
+        return t
+    t2 = ocr_text(gray, ya, yb, x0, x1, pad='paper')
+    if good_label(t2):
+        return t2
     if not needs_relabel(t):
         return t
+    if not needs_relabel(t2):
+        return t2
     crop = gray[max(0, ya - 6):yb + 6, x0:x1]
     if crop.size == 0:
         return t
-    for fx, binar, psm in ((2.2, True, 6), (3.0, True, 6), (3.0, True, 7), (3.0, False, 7)):
+    for fx, binar, psm, fill in ((2.2, True, 6, 255), (3.0, True, 6, 255), (3.0, True, 7, 255), (3.0, False, 7, 255),
+                                 (2.2, True, 6, None), (3.0, True, 7, None), (3.0, False, 7, None)):
         up = cv2.resize(crop, None, fx=fx, fy=fx, interpolation=cv2.INTER_CUBIC)
-        up = cv2.copyMakeBorder(up, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=255)
+        fill = int(np.percentile(up, 95)) if fill is None else fill      # the paper's colour (dark scans)
+        up = cv2.copyMakeBorder(up, 20, 20, 20, 20, cv2.BORDER_CONSTANT, value=fill)
         if binar:
             _, up = cv2.threshold(up, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
         for line in T.safe_ocr(up, lang='pol', config=f'--psm {psm}').splitlines()[::-1]:
@@ -973,6 +989,62 @@ def relabel(path):
     json.dump(d, open(path, 'w'), ensure_ascii=False)
     return n
 
+def label_geometry(od):
+    """Volume medians of the name column's width (rules[1] - rules[0]) and of
+    the type column's (rules[2] - rules[1]), over pages that found their rules."""
+    w, t = [], []
+    for f in sorted(os.listdir(od)):
+        try:
+            r = json.load(open(os.path.join(od, f))).get('rules') or []
+        except (ValueError, OSError):
+            continue
+        if len(r) >= 3:
+            w.append(r[1] - r[0]); t.append(r[2] - r[1])
+    return (float(np.median(w)), float(np.median(t))) if w else (None, None)
+
+def fix_left(path, W, T2, dry=False):
+    """A false left border of the name column: a vertical run of letter strokes
+    (names in W- or Z- down the page) taken for the rule, which cuts off the
+    entry numbers and the first letter ('51. Wielgie' -> 'Fielgie'; Warsaw,
+    27 pages).  The type column's rules are found reliably, so a name column
+    narrower than 0.92 of the volume median is re-anchored there: rules[1]
+    stays (or, if the type column's width is also off by 15 %, is put back at
+    rules[2] - its median width) and rules[0] = rules[1] - the median name
+    width.  Every label of the page is then read again (numbers are kept); the
+    rules as first found are kept in 'rules_ocr'."""
+    from concurrent.futures import ThreadPoolExecutor
+    d = json.load(open(path))
+    r = d.get('rules') or []
+    if 'rows' not in d or len(r) < 3 or 'rules_ocr' in d:
+        return None
+    r0, r1, r2 = r[:3]
+    n1 = r1 if abs((r2 - r1) - T2) <= 0.15 * T2 else int(round(r2 - T2))
+    if r1 - r0 >= 0.92 * W and n1 == r1:
+        return None
+    n0 = max(0, int(round(n1 - W)))
+    if r0 - n0 < 20 and n1 == r1:      # at the scan's edge already (Wołyń p-025)
+        return None
+    if dry:
+        return (r0, r1, r2), (n0, n1)
+    gray = T.load_gray(os.path.join(ROOT, d['source_file']))
+    gray = T.rotate(gray, d['skew']) if d.get('skew') is not None else T.deskew(gray)[0]
+    gray, _ = T.deshear(gray)
+    d['rules_ocr'] = list(r)
+    d['rules'] = [n0, n1] + list(r[2:])
+    def read(row):
+        if row['type'] == 'footnote':
+            return row
+        lab = name_label(gray, row['y'], row['yb'], n0 + 4, n1 - 4)
+        if lab != row['label']:
+            row.setdefault('label_first', row['label'])
+            row['label'] = lab
+        row['type'], row['name'] = classify_row(row['label'], row['kind'], (row.get('values') or [None] * 3)[2])
+        return row
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        d['rows'] = list(ex.map(read, d['rows']))
+    json.dump(d, open(path, 'w'), ensure_ascii=False)
+    return (r0, r1, r2), (n0, n1)
+
 def stale(out):
     """--redo-before=<ISO time>: a result written before that time is redone
     (pages processed by older code), later ones are kept, so a run can be
@@ -1074,6 +1146,17 @@ def below_retry(f, out, tag, stem):
 def main():
     tag = sys.argv[1]
     set_layout(tag)
+    if '--fix-left' in sys.argv:
+        od = os.path.join(ROOT, 'data', 'interim', 'skorowidz1921', tag)
+        W, T2 = label_geometry(od)
+        dry = '--dry' in sys.argv
+        print(tag, f'median name column {W:.0f} px, type column {T2:.0f} px', flush=True)
+        for f in sorted(os.listdir(od)):
+            if f.endswith('.json'):
+                res = fix_left(os.path.join(od, f), W, T2, dry)
+                if res:
+                    print(tag, f, 'name column', res[0][:2], '->', res[1], '(dry run)' if dry else 're-read', flush=True)
+        sys.exit(0)
     if '--relabel' in sys.argv:
         od = os.path.join(ROOT, 'data', 'interim', 'skorowidz1921', tag)
         for f in sorted(os.listdir(od)):

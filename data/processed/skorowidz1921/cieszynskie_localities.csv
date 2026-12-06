@@ -16,7 +16,7 @@ Bielsko,II. Gminy,p-079,18,"Blatnia, wieś","0 Blatnia, wieś",gmina,False,42.0,
 Bielsko,II. Gminy,p-079,19,"Jaworze Dolne, wieś","Jaworze Dolne, wieś",gmina,False,106.0,1.0,983.0,469.0,514.0,481.0,427.0,0.0,75.0,0.0,0.0,975.0,0.0,0.0,8.0,0.0,True,computed nat_pl,,12.0
 Bielsko,II. Gminy,p-079,20,"Jaworze Górne, wieś","Jaworze Górne, wieś",gmina,False,2.0,0.0,348.0,164.0,184.0,137.0,187.0,0.0,1.0,23.0,0.0,347.0,1.0,0.0,0.0,0.0,True,computed nat_pl,,12.0
 Bielsko,II. Gminy,p-079,21,"Jaworze Średnie, wieś","Jaworze Średnie, wieś",gmina,False,74.0,1.0,645.0,308.0,337.0,226.0,413.0,5.0,0.0,1.0,0.0,633.0,12.0,0.0,0.0,0.0,True,direct,,12.0
-Bielsko,II. Gminy,p-079,22,,,gmina,False,28.0,1.0,211.0,107.0,104.0,199.0,12.0,0.0,0.0,0.0,0.0,211.0,0.0,0.0,0.0,0.0,True,candidates,,12.0
+Bielsko,II. Gminy,p-079,22,"Nałęż, wieś","Nałęż, wieś j",gmina,False,28.0,1.0,211.0,107.0,104.0,199.0,12.0,0.0,0.0,0.0,0.0,211.0,0.0,0.0,0.0,0.0,True,candidates,,12.0
 Bielsko,II. Gminy,p-079,23,"Piełgczy m,  przyz.","Piełgczy m,  przyz.",gmina,False,4.0,0.0,29.0,14.0,15.0,10.0,19.0,0.0,0.0,0.0,0.0,29.0,0.0,0.0,0.0,0.0,True,candidates,,12.0
 Bielsko,II. Gminy,p-079,24,Kamienica,10. Kamienica,gmina,False,298.0,2.0,3258.0,1525.0,1733.0,1776.0,1346.0,8.0,128.0,0.0,0.0,676.0,2489.0,90.0,3.0,0.0,True,direct,,
 Bielsko,II. Gminy,p-079,25,"Kamienica, wieś","Kamienica, wieś",gmina,False,2784.0,2.0,3025.0,1417.0,1608.0,1618.0,1286.0,3.0,118.0,0.0,0.0,6.0,2931.0,80.0,8.0,0.0,True,computed rel_ochr,,19.0
@@ -47,7 +47,7 @@ Bielsko,II. Gminy,p-079,54,Nvchuld. wieś,Nvchuld. wieś,gmina,False,2.0,0.0,169
 Bielsko,II. Gminy,p-079,55,Ghvhie,2 Ghvhie,gmina,False,142.0,3.0,1376.0,684.0,692.0,1266.0,55.0,2.0,53.0,0.0,0.0,1351.0,17.0,0.0,8.0,0.0,True,computed rel_ev,,
 Bielsko,II. Gminy,p-079,56,Ńracamvcl,2 Ńracamvcl,gmina,False,152.0,1.0,1283.0,574.0,709.0,537.0,731.0,0.0,15.0,0.0,0.0,1274.0,5.0,0.0,4.0,0.0,True,candidates,,
 Bielsko,II. Gminy,p-079,57,Uzasomytl. wieć,3% Uzasomytl. wieć,gmina,False,198.0,1.0,1104.0,490.0,614.0,469.0,623.0,0.0,12.0,0.0,0.0,1095.0,5.0,0.0,4.0,0.0,True,computed nat_pl,,
-Bielsko,II. Gminy,p-079,58,,knał wież,gmina,False,0.0,0.0,170.0,0.0,0.0,0.0,108.0,0.0,3.0,0.0,0.0,179.0,0.0,0.0,0.0,0.0,False,unverified,,
+Bielsko,II. Gminy,p-079,58,Kai. wież,Kai. wież,gmina,False,0.0,0.0,170.0,0.0,0.0,0.0,108.0,0.0,3.0,0.0,0.0,179.0,0.0,0.0,0.0,0.0,False,unverified,,
 Bielsko,II. Gminy,p-079,59,Frelihów,a Frelihów,gmina,False,0.0,0.0,346.0,162.0,184.0,316.0,15.0,0.0,15.0,0.0,0.0,333.0,5.0,8.0,0.0,0.0,True,candidates,,
 Bielsko,II. Gminy,p-079,60,R Trawmica,R Trawmica,gmina,False,106.0,2.0,708.0,340.0,368.0,693.0,15.0,0.0,0.0,0.0,0.0,708.0,0.0,0.0,0.0,0.0,True,direct,,
 Bielsko,II. Gminy,p-079,61,Z r owdak,Z r owdak,gmina,False,39.0,0.0,299.0,128.0,171.0,293.0,6.0,0.0,0.0,0.0,0.0,299.0,0.0,0.0,0.0,0.0,True,direct,,
@@ -59,10 +59,10 @@ Bielsko,II. Gminy,p-079,67,Pruchna,o Pruchna,gmina,False,163.0,4.0,1520.0,704.0,
 Bielsko,II. Gminy,p-079,68,Dudsica,10 Dudsica,gmina,False,179.0,0.0,1355.0,636.0,719.0,1228.0,125.0,0.0,2.0,0.0,0.0,1346.0,9.0,0.0,0.0,0.0,True,candidates,,
 Bielsko,II. Gminy,p-079,69,"Laryszówka, osada","Laryszówka, osada",gmina,False,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Bielsko,II. Gminy,p-079,70,"Rudzica, wieś","Rudzica, wieś",gmina,False,1.0,0.0,14.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,zero_pop_unread,,
-Bielsko,II. Gminy,p-080,0,EEEEEEEMA,EEEEEEEMA,gmina,False,129.0,2.0,965.0,470.0,495.0,947.0,11.0,0.0,7.0,0.0,0.0,965.0,0.0,0.0,0.0,0.0,True,candidates,,
-Bielsko,II. Gminy,p-080,1,EEEEEEKENMA,EEEEEEKENMA,gmina,False,48.0,0.0,432.0,200.0,232.0,282.0,150.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,0.0,0.0,True,candidates,,
-Bielsko,II. Gminy,p-080,2,KEEESEKZENNNA,KEEESEKZENNNA,gmina,False,0.0,0.0,73.0,35.0,38.0,52.0,21.0,0.0,0.0,0.0,0.0,73.0,0.0,0.0,0.0,0.0,True,candidates,,
-Bielsko,II. Gminy,p-080,3,KEEEEEEENENA,KEEEEEEENENA,gmina,False,37.0,0.0,359.0,165.0,194.0,230.0,129.0,0.0,0.0,0.0,0.0,359.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,0,Zabłocie,11. Zabłocie,gmina,False,129.0,2.0,965.0,470.0,495.0,947.0,11.0,0.0,7.0,0.0,0.0,965.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,1,Zaborze —.,12. Zaborze —.,gmina,False,48.0,0.0,432.0,200.0,232.0,282.0,150.0,0.0,0.0,0.0,0.0,432.0,0.0,0.0,0.0,0.0,True,candidates,,
+Bielsko,II. Gminy,p-080,2,"Uchylany, wieć","Uchylany, wieć",gmina,False,0.0,0.0,73.0,35.0,38.0,52.0,21.0,0.0,0.0,0.0,0.0,73.0,0.0,0.0,0.0,0.0,True,candidates,,61.0
+Bielsko,II. Gminy,p-080,3,"Zaborze, wieś","Zaborze, wieś",gmina,False,37.0,0.0,359.0,165.0,194.0,230.0,129.0,0.0,0.0,0.0,0.0,359.0,0.0,0.0,0.0,0.0,True,candidates,,61.0
 Bielsko,II. Gminy,p-080,4,Zarzecze,13. Zarzecze,gmina,False,301.0,2.0,2517.0,1182.0,1335.0,2504.0,5.0,1.0,7.0,0.0,0.0,2517.0,0.0,0.0,0.0,0.0,True,direct,,
 Bielsko,II. Gminy,p-080,5,Zbytków,14. Zbytków,gmina,False,60.0,0.0,359.0,166.0,193.0,326.0,29.0,0.0,4.0,0.0,0.0,359.0,0.0,0.0,0.0,0.0,True,candidates,,
 Cieszyn,I. Miasta,p-080,10,"Cieszyn, m-to","1. Cieszyn, m-to",town,False,9251.0,26.0,15268.0,7419.0,7849.0,9875.0,3721.0,64.0,1591.0,17.0,0.0,9241.0,4777.0,1014.0,236.0,0.0,True,candidates,,

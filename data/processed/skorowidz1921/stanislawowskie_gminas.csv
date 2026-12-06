@@ -39,7 +39,7 @@ Stryj,III. Obszary dworskie,p-030,True,36,1,0,1283,1283,False,False,0,"{""bld"":
 Śniatyn,II. Gminy,p-031,True,40,0,0,64018,64018,False,False,0,"{""bld"": 8806, ""bld_oth"": -2, ""rel_gc"": 1, ""rel_ev"": -1, ""rel_ochr"": -1, ""rel_jew"": 1}"
 Śniatyn,III. Obszary dworskie,p-032,True,29,0,0,1026,1026,False,False,0,"{""bld"": 107, ""rel_ev"": 1, ""rel_ochr"": -1}"
 Tłumacz,I. Miasta,p-032,True,2,0,0,12815,12815,True,True,0,{}
-Tłumacz,II. Gminy,p-032,True,67,1,0,90715,90812,False,False,0,"{""bld"": 5878, ""bld_oth"": 14, ""pop"": 97, ""m"": 569, ""k"": -584, ""rel_rc"": 233, ""rel_gc"": -714, ""rel_ev"": -1, ""rel_ochr"": 2, ""rel_jew"": 484, ""nat_pl"": 539, ""nat_rus"": -316, ""nat_jew"": 5, ""nat_oth"": 1}"
+Tłumacz,II. Gminy,p-032,True,67,1,0,90715,91417,False,False,0,"{""bld"": 5878, ""bld_oth"": 14, ""pop"": 702, ""m"": 569, ""k"": 21, ""rel_rc"": 233, ""rel_gc"": -714, ""rel_ev"": -1, ""rel_ochr"": 2, ""rel_jew"": 484, ""nat_pl"": 539, ""nat_rus"": -316, ""nat_jew"": 5, ""nat_oth"": 1}"
 Tłumacz,III. Obszary dworskie,p-033,True,47,0,1,1145,1145,False,True,0,"{""bld"": 193}"
 Turka,I. Miasta,p-034,True,1,0,0,10030,10030,False,False,0,"{""nat_de"": 1, ""nat_oth"": -1}"
 Turka,II. Gminy,p-034,True,73,1,0,65960,65960,False,False,0,"{""bld"": -250, ""bld_oth"": -11, ""rel_rc"": 2, ""rel_gc"": 1, ""rel_ev"": -13, ""rel_ochr"": -3, ""rel_jew"": 9, ""nat_pl"": 9, ""nat_de"": 1, ""nat_jew"": -9, ""nat_oth"": -1}"

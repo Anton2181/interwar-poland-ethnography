@@ -1,7 +1,7 @@
 powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
 Bóbrka,I. Miasta,p-016,True,2,0,0,8597.0,8597,False,False,0,"{""bld"": 4513, ""rel_rc"": -1, ""rel_gc"": 1, ""rel_ochr"": -1, ""rel_jew"": 1, ""nat_de"": -1, ""nat_oth"": 1}"
 Bóbrka,II. Gminy,p-016,True,93,5,0,71277.0,69365,False,False,0,"{""bld"": 2020, ""pop"": -1912, ""m"": -1448, ""k"": -1308, ""rel_rc"": -446, ""rel_gc"": -2780, ""rel_ev"": -1, ""rel_ochr"": -1, ""rel_jew"": -179, ""nat_pl"": 509, ""nat_rus"": -4396, ""nat_de"": -7, ""nat_jew"": 494, ""nat_oth"": -2}"
-Bóbrka,III. Obszary dworskie,p-017,True,57,0,0,3407.0,3386,False,False,0,"{""bld"": 343, ""bld_oth"": -2, ""pop"": -21, ""m"": -100, ""k"": 79, ""rel_rc"": 77, ""rel_gc"": -91, ""rel_jew"": -7, ""nat_pl"": -10, ""nat_rus"": -10, ""nat_oth"": -1}"
+Bóbrka,III. Obszary dworskie,p-017,True,57,0,0,3407.0,3407,False,False,0,"{""bld"": 343, ""bld_oth"": -2, ""m"": -100, ""k"": 100, ""rel_rc"": 77, ""rel_gc"": -91, ""rel_jew"": -7, ""nat_pl"": -10, ""nat_rus"": -10, ""nat_oth"": -1}"
 Brzozów,I. Miasta,p-018,True,1,0,0,4160.0,4160,True,True,0,{}
 Brzozów,II. Gminy,p-018,True,65,3,0,74765.0,76894,False,False,0,"{""bld"": 23501, ""bld_oth"": -2, ""pop"": 2129, ""m"": 1495, ""k"": 612, ""rel_rc"": 1795, ""rel_gc"": 161, ""rel_ochr"": 1, ""rel_jew"": 177, ""nat_pl"": 1766, ""nat_rus"": 741, ""nat_jew"": 35}"
 Brzozów,III. Obszary dworskie,p-019,True,5,0,0,182.0,182,False,True,0,"{""bld"": 30, ""bld_oth"": -1}"
@@ -30,11 +30,11 @@ Krosno,I. Miasta,p-032,True,2,0,0,8369.0,8369,False,True,0,"{""bld_oth"": -1}"
 Krosno,II. Gminy,p-032,True,86,6,0,72579.0,71378,False,False,0,"{""bld"": 3139, ""bld_oth"": -5, ""pop"": -1201, ""m"": -595, ""k"": -479, ""rel_rc"": -394, ""rel_gc"": -890, ""rel_ev"": -1, ""rel_jew"": 12, ""nat_pl"": 400, ""nat_rus"": -968, ""nat_de"": -8, ""nat_jew"": -31, ""nat_oth"": 97, ""nat_unk"": 1}"
 Krosno,III. Obszary dworskie,p-033,False,0,0,0,,0,,,0,{}
 Lisko,I. Miasta,p-033,True,2,0,0,7040.0,7040,False,False,0,"{""bld"": -80, ""bld_oth"": -1, ""rel_rc"": 1, ""rel_gc"": 1, ""rel_ochr"": -2}"
-Lisko,II. Gminy,p-033,True,158,4,0,83704.0,83891,False,False,0,"{""bld"": -64, ""bld_oth"": -3, ""pop"": 187, ""m"": -133, ""k"": -17, ""rel_rc"": 289, ""rel_gc"": 26, ""rel_ev"": -1, ""rel_ochr"": -2, ""rel_jew"": 710, ""nat_pl"": 362, ""nat_rus"": 829, ""nat_de"": -1, ""nat_jew"": -1, ""nat_oth"": -2, ""nat_unk"": 1}"
+Lisko,II. Gminy,p-033,True,158,4,0,83704.0,83291,False,False,0,"{""bld"": -64, ""bld_oth"": -3, ""pop"": -413, ""m"": -433, ""k"": -317, ""rel_rc"": 289, ""rel_gc"": 26, ""rel_ev"": -1, ""rel_ochr"": -2, ""rel_jew"": 710, ""nat_pl"": 362, ""nat_rus"": 829, ""nat_de"": -1, ""nat_jew"": -1, ""nat_oth"": -2, ""nat_unk"": 1}"
 Lisko,III. Obszary dworskie,p-036,True,72,1,0,1832.0,1830,False,False,0,"{""bld"": 82, ""pop"": -2, ""k"": -2, ""rel_rc"": 18, ""rel_gc"": -20, ""nat_pl"": 9, ""nat_rus"": -10, ""nat_oth"": -1}"
 Lwów,I. Miasta,p-037,True,2,0,0,3075.0,3075,True,True,0,{}
 Lwów,II. Gminy,p-037,True,135,3,0,143279.0,143501,False,False,0,"{""bld"": 9336, ""bld_oth"": -4, ""pop"": 222, ""m"": -7, ""k"": -425, ""rel_rc"": -673, ""rel_gc"": -1127, ""rel_ev"": 702, ""rel_ochr"": 2, ""rel_jew"": 172, ""rel_onchr"": -1, ""nat_pl"": 412, ""nat_rus"": -1524, ""nat_de"": 153, ""nat_jew"": 28, ""nat_oth"": 85}"
-Lwów,III. Obszary dworskie,p-039,True,91,1,0,3197.0,3176,False,False,0,"{""bld"": -3, ""pop"": -21, ""m"": -4, ""k"": -17, ""rel_rc"": 1, ""rel_gc"": -10, ""rel_ev"": 1, ""rel_ochr"": 1, ""rel_jew"": -10, ""rel_onchr"": -4, ""nat_pl"": -22, ""nat_jew"": 1}"
+Lwów,III. Obszary dworskie,p-039,True,91,1,0,3197.0,3186,False,False,0,"{""bld"": -3, ""pop"": -11, ""m"": -4, ""k"": -7, ""rel_rc"": 1, ""rel_gc"": -10, ""rel_ev"": 1, ""rel_ochr"": 1, ""rel_jew"": -10, ""rel_onchr"": -4, ""nat_pl"": -22, ""nat_jew"": 1}"
 Łańcut,I. Miasta,p-040,True,2,0,0,9581.0,9581,False,False,0,"{""rel_ev"": 1, ""rel_ochr"": -3, ""rel_jew"": 2}"
 Łańcut,II. Gminy,p-040,True,66,0,0,79561.0,79561,False,False,0,"{""bld"": -347, ""bld_oth"": -12, ""rel_rc"": 1, ""rel_gc"": 2, ""rel_ochr"": -3, ""rel_jew"": 1, ""rel_onchr"": -1, ""nat_rus"": 1, ""nat_oth"": -1}"
 Łańcut,III. Obszary dworskie,p-041,False,0,0,0,,0,,,0,{}

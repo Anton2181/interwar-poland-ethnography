@@ -61,7 +61,7 @@ Słonim,Derewna,p-073,True,55,2,0,6573,6573,False,False,0,"{""bld"": -26, ""bld_
 Słonim,Dobromyśl,p-073,True,55,0,0,3102,3102,False,True,0,"{""bld"": -12}"
 Słonim,Dworzec,p-074,True,43,2,0,7489,7489,False,False,0,"{""bld"": -28, ""rel_orth"": -4, ""rel_ochr"": -4, ""rel_jew"": -2, ""rel_onchr"": 4}"
 Słonim,Kostvowicze,p-075,True,52,1,0,4358,4358,False,False,0,"{""bld"": -27, ""bld_oth"": -10, ""m"": -7, ""k"": 7}"
-Słonim,Kozłowszczyzna,p-075,True,107,14,0,9198,8285,False,False,0,"{""bld"": -69, ""bld_oth"": 17, ""pop"": -913, ""m"": -405, ""k"": -496, ""rel_rc"": -483, ""rel_orth"": -825, ""rel_jew"": -32, ""nat_pl"": -484, ""nat_bel"": -369, ""nat_jew"": 49, ""nat_oth"": 12}"
+Słonim,Kozłowszczyzna,p-075,True,107,14,0,9198,8611,False,False,0,"{""bld"": -69, ""bld_oth"": 17, ""pop"": -587, ""m"": -282, ""k"": -293, ""rel_rc"": -483, ""rel_orth"": -825, ""rel_jew"": -32, ""nat_pl"": -484, ""nat_bel"": -369, ""nat_jew"": 49, ""nat_oth"": 12}"
 Słonim,Kuryłowicze,p-077,True,38,3,0,5604,5581,False,False,0,"{""bld"": -6, ""pop"": -23, ""m"": -13, ""k"": -10, ""rel_rc"": -18, ""rel_orth"": -16, ""rel_jew"": 4, ""nat_pl"": -513, ""nat_bel"": 129, ""nat_jew"": -6}"
 Słonim,Maryjska,p-077,True,59,10,0,3327,3295,False,False,0,"{""bld"": 236, ""pop"": -32, ""m"": 2, ""k"": -14, ""rel_rc"": -11, ""rel_orth"": -7, ""rel_jew"": -10, ""nat_pl"": 18, ""nat_bel"": -54}"
 Słonim,Miżewicze,p-078,True,36,3,0,5652,5644,False,False,0,"{""bld"": -2, ""pop"": -8, ""rel_rc"": -10, ""nat_pl"": -8, ""nat_bel"": -3}"
@@ -79,7 +79,7 @@ Stołpce,Rubieżewicze,p-089,True,96,0,0,10872,10872,False,False,0,"{""bld"": -3
 Stołpce,Stołpee,p-091,True,18,0,0,5557,5557,True,True,0,{}
 Stołpce,Świerżeń,p-091,True,52,6,0,6944,6833,False,False,0,"{""bld"": -34, ""pop"": -111, ""m"": -60, ""k"": -41, ""rel_rc"": -91, ""rel_orth"": -17, ""rel_jew"": -4, ""nat_pl"": -140, ""nat_bel"": -26, ""nat_oth"": 10, ""nat_unk"": 47}"
 Stołpce,Wołma,p-092,True,77,0,0,5387,5387,False,False,0,"{""bld"": -31, ""bld_oth"": 1, ""m"": -5, ""k"": 5, ""nat_bel"": -1, ""nat_jew"": 1}"
-Stołpce,Zasule,p-093,True,49,8,0,6578,6468,False,False,0,"{""bld"": 36, ""pop"": -110, ""m"": -60, ""k"": 12, ""rel_rc"": -14, ""rel_orth"": -97, ""nat_pl"": -21, ""nat_bel"": 63, ""nat_jew"": -6, ""nat_oth"": 2}"
+Stołpce,Żasule,p-093,True,50,8,0,6578,6468,False,False,0,"{""bld"": 36, ""pop"": -110, ""m"": -60, ""k"": 12, ""rel_rc"": -14, ""rel_orth"": -97, ""nat_pl"": -21, ""nat_bel"": 63, ""nat_jew"": -6, ""nat_oth"": 2}"
 Wołożyn,Bakszty,p-094,True,57,0,1,4655,4655,True,True,0,{}
 Wołożyn,Derewna,p-094,True,70,6,0,6542,6522,False,False,0,"{""bld"": -116, ""pop"": -20, ""m"": -4, ""k"": -14, ""rel_rc"": -26, ""rel_orth"": -11, ""nat_pl"": -35, ""nat_bel"": -12, ""nat_oth"": 7}"
 Wołożyn,Iwje,p-095,True,56,0,0,8264,8264,False,False,0,"{""bld"": -4, ""rel_orth"": -1, ""rel_jew"": 1}"
@@ -94,4 +94,4 @@ Wołożyn,Subotniki,p-103,True,62,4,0,6626,6505,False,False,0,"{""bld"": -39, ""
 Wołożyn,Traby,p-104,True,98,3,0,6551,6419,False,False,0,"{""bld"": 238, ""pop"": -132, ""m"": -77, ""k"": -55, ""rel_rc"": -153, ""rel_orth"": -39, ""rel_jew"": 60, ""nat_pl"": -169, ""nat_jew"": -6, ""nat_oth"": 43}"
 Wołożyn,Wiszniew,p-106,True,102,0,0,9892,9892,False,True,0,"{""bld"": -22, ""bld_oth"": -1}"
 Wołożyn,Wołożyn,p-107,True,141,1,0,15290,15279,False,False,0,"{""bld"": -92, ""bld_oth"": -1, ""pop"": -11, ""m"": -5, ""k"": -6, ""rel_rc"": -6, ""rel_orth"": -5, ""nat_pl"": -6, ""nat_bel"": -6, ""nat_oth"": 1}"
-Wołożyn,Zabrzeż,p-109,True,79,11,0,10726,10754,False,False,0,"{""bld"": -21, ""bld_oth"": 4, ""pop"": 28, ""m"": 1102, ""k"": -40, ""rel_rc"": -41, ""rel_orth"": -259, ""rel_jew"": -14, ""nat_pl"": -148, ""nat_bel"": 78, ""nat_jew"": -8}"
+Wołożyn,Zabrzeż,p-109,True,79,11,0,10726,10809,False,False,0,"{""bld"": -21, ""bld_oth"": 4, ""pop"": 83, ""m"": 1102, ""k"": 15, ""rel_rc"": -41, ""rel_orth"": -259, ""rel_jew"": -14, ""nat_pl"": -148, ""nat_bel"": 78, ""nat_jew"": -8}"

@@ -458,6 +458,14 @@ def infer_court_rows(docs, tol=0.003):
             found.append(r.get('label'))
     return found
 
+# "Gm." mangled past GMINA: 'qm. Połaniec', '(im, Chomsk', 'Gm Środziec',
+# 'fm Tatar', and the heavy face of Warsaw's headings: '0. UM. UZĄSCKOW',
+# 'o. UI. MLKOI', '1U. UIN. NOWOE£TOU', '1. Mm Tala', '0 fim IVTanhelin',
+# 'Ą fim Rarlrawa', '10. UM. £MUSUIOW' (an entry number or one stray letter,
+# a short token ending in m or read as UI/UIN, then a capitalised name)
+LOOSE_GM = re.compile(r'^\W*(?:\d{1,3}[A-Za-z]?|[^\W\d_])?\s*[.,%]{0,2}\s*'
+                      r'(?:[GgQqCcOfdl(|]{0,2}[il1|tq]?[mM]|U[l1|I]?[mM]|U[IN1|]{1,2}|Mm)\s*[.,]?\s+[A-ZĄĆĘŁŃÓŚŹŻ£$&€]')
+
 def infer_gmina_rows(docs):
     """A gmina total row whose "Gm." OCR mangled beyond GMINA ("fiam
     flawazna" for "Gm. Złazno", Wołyń p-063) would be counted as a village,
@@ -502,18 +510,27 @@ def infer_gmina_rows(docs):
         if not match and ended and cnt >= 3 and 0.85 * P <= s <= 1.02 * P:
             match = True
         # localities are numbered from 1 again after a gmina row (the next row
-        # with people: a broken label line of the gmina itself may come first)
-        nxt = None
+        # with an entry number: a broken label line of the gmina itself may
+        # come first, and the first entries may be unread, Łódź p-140).  A
+        # label with a mangled "Gm." ('9. qm. Połaniec', '3. (im, Chomsk',
+        # '3. Gm Środziec') is not held to it (its '1.' was read '4.' or
+        # '15.'), and its seat village may hold up to 80 % of the gmina
+        loose = bool(LOOSE_GM.match(r.get('label') or ''))
+        nxt, seen = None, 0
         for q in seq[i + 1:]:
-            if q is None:
+            if q is None or seen >= 3:
+                break       # up to the third row with people (lists without numbers: Wilno p-083)
+            lq = q.get('label') or ''
+            seen += ((q.get('values') or [None] * 3)[2] or 0) > 0
+            if re.match(r'^\W*\d{1,3}\s*[.,\s]', lq) and not LOOSE_GM.match(lq):
+                nxt = q         # not the gmina's own label line ('fiam flawazna' / '3. Ulm. Ierazne', Wołyń p-063)
                 break
-            if ((q.get('values') or [None] * 3)[2] or 0) > 0:
-                nxt = q
-                break
-        m = re.match(r'^\W*(\d{1,3})\s*[.,]', (nxt or {}).get('label') or '')
-        if m and int(m.group(1)) > 2:
+        m = re.match(r'^\W*(\d{1,3})\s*[.,\s]', (nxt or {}).get('label') or '')
+        if m and int(m.group(1)) > 2 and not loose:
             continue
-        if match and P >= 2 * mx:
+        if (loose and not match and P >= 1000 and m and int(m.group(1)) <= 2):
+            match = True        # the "Gm." token and the numbering restarting at 1 (its villages partly unread)
+        if match and P >= (1.25 if loose else 2) * mx:
             r['type'], r['name'], r['inferred_gmina'] = 'gmina', clean_name(r.get('label') or ''), True
             found.append(r.get('label'))
     return found
@@ -574,6 +591,48 @@ def head_block(rows, scan=15):
             end = k + 1
     return end
 
+def keep_raw_triples(docs):
+    """Rows whose own cell reads agree (population = men + women) but whose
+    stored numbers come from another reading that changed the population by
+    more than half: the alternative made the religion and nationality sums
+    work by computing a cell, from digits of two printed lines run together
+    (Pomorze p-037: '14. Czeczewo' 258 = 136 + 122 stored as 25 929 = 13 663
+    + 12 266, the whole 2.8 % excess of the volume; Bielsk 4 759 -> 14 759,
+    Gm. Busk 3 549 -> 8 549).  Three cells read alike outweigh a sum closed
+    by a computed cell: population, men and women go back to the cells.  A
+    religion or nationality group is taken from the cells too when they add
+    up to that population; otherwise it is left, and no longer adds up (the
+    downscaling then uses the row's population only)."""
+    def num(c):
+        c = (c or '').strip()
+        if c in ('', '-', '—', '–'):
+            return 0
+        d = re.sub(r'\D', '', c)
+        return int(d) if d else None
+    n = 0
+    for f, d in docs:
+        for r in d.get('rows', []):
+            v, c = r.get('values'), r.get('cells')
+            if r.get('type') == 'footnote' or not v or not c or len(c) != len(NUMCOLS) or v[2] is None:
+                continue
+            raw = [num(x) for x in c]
+            p, m, k = raw[2:5]
+            if not p or p < 10 or m is None or k is None or p != m + k or v[2] == p:
+                continue
+            if p / 1.5 <= v[2] <= 1.5 * p:
+                continue
+            old = list(v)
+            v[2:5] = [p, m, k]
+            for pre in ('rel_', 'nat_'):
+                ix = [j for j, col in enumerate(NUMCOLS) if col.startswith(pre)]
+                if all(raw[j] is not None for j in ix) and sum(raw[j] for j in ix) == p:
+                    for j in ix:
+                        v[j] = raw[j]
+            r['values_alt'], r['method'] = old, (r.get('method') or '') + '; raw pop/m/k kept'
+            n += 1
+            print(f"  {os.path.basename(f)[:-5]} {r.get('label', '')[:28]!r}: population {old[2]} -> {p} (cells agree)")
+    return n
+
 def main():
     global NUMCOLS
     tag = sys.argv[1]
@@ -587,6 +646,9 @@ def main():
     docs = [(f, json.load(open(f))) for f in files]
     rep = repeated_pages(docs)
     docs = [(f, d) for f, d in docs if f not in rep]
+    nk = keep_raw_triples(docs)
+    if nk:
+        print(f'{tag}: {nk} rows keep their own population, men and women reads')
     if layout in SIZE_PARTS:            # before rows are set aside: the cache is keyed by the page's row bands
         import skorowidz_digits as DG
         nd = 0

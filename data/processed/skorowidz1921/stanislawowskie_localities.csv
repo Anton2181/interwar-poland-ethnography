@@ -1192,7 +1192,7 @@ Tłumacz,II. Gminy,p-033,40,"Jackówka, wieś","Jackówka, wieś",gmina,False,12
 Tłumacz,II. Gminy,p-033,41,,tokułkii wieść.,gmina,False,143.0,0.0,672.0,323.0,349.0,69.0,593.0,0.0,0.0,10.0,0.0,0.0,104.0,567.0,0.0,0.0,1.0,0.0,True,candidates,,
 Tłumacz,II. Gminy,p-033,42,Słobódka ad Tłumacz,"Słobódka ad Tłumacz,",gmina,False,7.0,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tłumacz,II. Gminy,p-033,43,A a | wieś,i e m ak) A a | wieś,gmina,False,0.0,2.0,112.0,0.0,0.0,0.0,15.0,0.0,4.0,0.0,0.0,0.0,222.0,18.0,4.0,0.0,0.0,0.0,False,zero_pop_unread,,
-Tłumacz,II. Gminy,p-033,44,Strupków,_56. Strupków,gmina,False,4.0,0.0,565.0,565.0,0.0,0.0,137.0,4.0,0.0,424.0,0.0,0.0,0.0,541.0,0.0,24.0,0.0,0.0,True,computed rel_jew; computed nat_rus,,
+Tłumacz,II. Gminy,p-033,44,Strupków,_56. Strupków,gmina,False,4.0,0.0,1170.0,565.0,605.0,0.0,137.0,4.0,0.0,424.0,0.0,0.0,0.0,541.0,0.0,24.0,0.0,0.0,True,computed rel_jew; computed nat_rus; raw pop/m/k kept,,
 Tłumacz,II. Gminy,p-033,45,Stryhańce,57. Stryhańce,gmina,False,239.0,0.0,1326.0,645.0,681.0,1.0,1230.0,0.0,0.0,95.0,0.0,0.0,86.0,1240.0,0.0,0.0,0.0,0.0,True,computed rel_jew,,
 Tłumacz,II. Gminy,p-033,46,Targowica,58. Targowica,gmina,False,355.0,0.0,1614.0,780.0,834.0,54.0,1543.0,1.0,0.0,16.0,0.0,0.0,54.0,1548.0,0.0,12.0,0.0,0.0,True,computed rel_rc,,
 Tłumacz,II. Gminy,p-033,47,Tarnowica Polna,59. Tarnowica Polna,gmina,False,3143.0,6.0,1548.0,721.0,827.0,1434.0,87.0,0.0,2.0,25.0,0.0,0.0,1492.0,40.0,0.0,15.0,1.0,0.0,True,computed rel_gc,,

@@ -73,7 +73,7 @@ def pages_done(tag, a, b):
     return n
 
 def dots(x, y, n, pop, rng):
-    r = 250 + 22 * np.sqrt(max(pop, 1))
+    r = min(250 + 22 * np.sqrt(max(pop, 1)), 12000)     # a big city: spread over its own area, not the county
     a = rng.uniform(0, 2 * np.pi, n)
     d = r * np.sqrt(rng.uniform(0, 1, n))
     return x + d * np.cos(a), y + d * np.sin(a)

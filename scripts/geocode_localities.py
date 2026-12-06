@@ -30,16 +30,19 @@ POWIATS_1921 = {
         'Sarny': ['SARNEŃSKI', 'STOLIŃSKI'],
     },
     # 1921 powiats abolished by 1934: Bohorodczany (1932: Stanisławów, Nadwórna),
-    # Peczeniżyn (1925: Kołomyja), Skole (1932: Stryj); Husiatyn = Kopyczyńce (seat moved 1925)
+    # Peczeniżyn (1925: Kołomyja), Skole (1932: Stryj); Husiatyn = Kopyczyńce (seat moved 1925);
+    # Turka (in this voivodeship in 1921, moved to Lwów voivodeship 1931)
     'stanislawowskie': {
         'Bohorodczany': ['STANISŁAWOWSKI', 'NADWÓRNIAŃSKI', 'KAŁUSKI'], 'Dolina': ['DOLIŃSKI', 'STRYJSKI'],
         'Horodenka': ['HORODEŃSKI'], 'Kałusz': ['KAŁUSKI'], 'Kołomyja': ['KOŁOMYJSKI'],
         'Kosów': ['KOSOWSKI (KOSÓW HUCULSKI)'], 'Nadwórna': ['NADWÓRNIAŃSKI'], 'Peczeniżyn': ['KOŁOMYJSKI'],
         'Rohatyn': ['ROHATYŃSKI'], 'Śniatyn': ['ŚNIATYŃSKI'], 'Stanisławów': ['STANISŁAWOWSKI'],
         'Stryj': ['STRYJSKI'], 'Skole': ['STRYJSKI'], 'Tłumacz': ['TŁUMACKI'], 'Żydaczów': ['ŻYDACZOWSKI'],
+        'Turka': ['TURCZAŃSKI'],
     },
     # Bircza (abolished 1931: Przemyśl, Dobromil), Staremiasto / Stary Sambor
-    # (1931: Sambor, Turka), Cieszanów (= Lubaczów, seat moved), Lisko = Lesko
+    # (1931: Sambor, Turka), Cieszanów (= Lubaczów, seat moved), Lisko = Lesko,
+    # Strzyżów (abolished 1932: its neighbours Rzeszów, Krosno, Ropczyce, Jasło)
     'lwowskie': {
         'Bóbrka': ['BÓBRECKI'], 'Bircza': ['PRZEMYSKI', 'DOBROMILSKI', 'LESKI'], 'Brzozów': ['BRZOZOWSKI'],
         'Cieszanów': ['LUBACZOWSKI'], 'Lubaczów': ['LUBACZOWSKI'], 'Dobromil': ['DOBROMILSKI'],
@@ -51,6 +54,7 @@ POWIATS_1921 = {
         'Sanok': ['SANOCKI'], 'Sokal': ['SOKALSKI'], 'Staremiasto': ['SAMBORSKI', 'TURCZAŃSKI'],
         'Stary Sambor': ['SAMBORSKI', 'TURCZAŃSKI'], 'Tarnobrzeg': ['TARNOBRZESKI'], 'Turka': ['TURCZAŃSKI'],
         'Żółkiew': ['ŻÓŁKIEWSKI'], 'Mielec': ['MIELECKI'], 'Ropczyce': ['ROPCZYCKI'],
+        'Strzyżów': ['RZESZOWSKI', 'KROŚNIEŃSKI', 'ROPCZYCKI', 'JASIELSKI'],
     },
     'tarnopolskie': {
         'Borszczów': ['BORSZCZOWSKI'], 'Brody': ['BRODZKI'], 'Brzeżany': ['BRZEŻAŃSKI'], 'Buczacz': ['BUCZACKI'],
@@ -79,7 +83,8 @@ POWIATS_1921 = {
         'Brasław': ['BRASŁAWSKI'], 'Duniłowicze': ['POSTAWSKI', 'DZIŚNIEŃSKI'], 'Dzisna': ['DZIŚNIEŃSKI'],
         'Wilejka': ['WILEJSKI', 'MOŁODECZAŃSKI'],
     },
-    # Kolno (abolished 1932: Łomża, Szczuczyn, Ostrołęka), Sejny (1925: Suwałki, Augustów)
+    # Kolno (abolished 1932: Łomża, Szczuczyn, Ostrołęka), Sejny (1925: Suwałki, Augustów),
+    # Białowieża (the forest powiat of 1921, later Bielsk and Prużany)
     'bialostockie': {
         'Augustów': ['AUGUSTOWSKI'], 'Białystok': ['BIAŁOSTOCKI', 'BIAŁYSTOK (MIASTO)'],
         'Bielsk': ['BIELSKI (BIELSK PODLASKI)'], 'Grodno': ['GRODZIEŃSKI'],
@@ -87,7 +92,7 @@ POWIATS_1921 = {
         'Ostrów': ['OSTROWSKI (OSTRÓW MAZOWIECKA)'], 'Ostrołęka': ['OSTROŁĘCKI'],
         'Sejny': ['SUWALSKI', 'AUGUSTOWSKI'], 'Sokółka': ['SOKÓLSKI'], 'Suwałki': ['SUWALSKI'],
         'Szczuczyn': ['SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE)'], 'Wołkowysk': ['WOŁKOWYSKI'],
-        'Wysokie Mazowieckie': ['WYSOKOMAZOWIECKI'],
+        'Wysokie Mazowieckie': ['WYSOKOMAZOWIECKI'], 'Białowieża': ['BIELSKI (BIELSK PODLASKI)', 'PRUŻAŃSKI'],
     },
     # Konstantynów (abolished 1932: Biała), Nowo-Aleksandria = Puławy
     'lubelskie': {
@@ -101,13 +106,14 @@ POWIATS_1921 = {
     },
     # Grybów (abolished 1932: Gorlice, Nowy Sącz), Oświęcim (1932: Biała, Chrzanów,
     # Wadowice), Pilzno (1932: Ropczyce, Jasło, Tarnów), Podgórze and Wieliczka (1932:
-    # Kraków, Bochnia, Myślenice); Mielec and Ropczyce were in Lwów voivodeship in 1921
+    # Kraków, Bochnia, Myślenice); Mielec and Ropczyce were in Lwów voivodeship in 1921;
+    # Spisz (the Polish Spisz and Orawa, joined to Nowy Targ in 1925)
     'krakowskie': {
         'Biała': ['BIALSKI (BIAŁA KRAKOWSKA)'], 'Bochnia': ['BOCHEŃSKI'], 'Brzesko': ['BRZESKI (BRZESKO)'],
         'Chrzanów': ['CHRZANOWSKI'], 'Dąbrowa': ['DĄBROWSKI'], 'Gorlice': ['GORLICKI'],
         'Grybów': ['GORLICKI', 'NOWOSĄDECKI'], 'Jasło': ['JASIELSKI'], 'Kraków': ['KRAKOWSKI', 'KRAKÓW (MIASTO)'],
         'Limanowa': ['LIMANOWSKI'], 'Mielec': ['MIELECKI'], 'Myślenice': ['MYŚLENICKI'],
-        'Nowy Sącz': ['NOWOSĄDECKI'], 'Nowy Targ': ['NOWOTARSKI'],
+        'Nowy Sącz': ['NOWOSĄDECKI'], 'Nowy Targ': ['NOWOTARSKI'], 'Spisz': ['NOWOTARSKI'],
         'Oświęcim': ['BIALSKI (BIAŁA KRAKOWSKA)', 'CHRZANOWSKI', 'WADOWICKI'],
         'Pilzno': ['ROPCZYCKI', 'JASIELSKI', 'TARNOWSKI'], 'Podgórze': ['KRAKOWSKI', 'KRAKÓW (MIASTO)'],
         'Ropczyce': ['ROPCZYCKI'], 'Tarnów': ['TARNOWSKI'], 'Wadowice': ['WADOWICKI'],
@@ -245,6 +251,19 @@ def core_name(name):
 def plain(s):
     return unicodedata.normalize('NFKD', s.lower()).encode('ascii', 'ignore').decode().replace('l', 'l')
 
+# Seats whose 1934 powiat adjective shares no 4-letter stem with the 1921 seat
+# name (or a two-word seat whose last word misleads), for the volumes without
+# an explicit mapping: voivodeship -> plain seat name -> 1934 powiats.
+# Słupca was abolished in 1932 (Konin, Koło and Września took its gminas).
+STEM_EXCEPTIONS = {
+    'WARSZAWSKIE': {'rawa': ['RAWSKI (RAWA MAZOWIECKA)'], 'minsk mazowiecki': ['MIŃSKI'], 'minsk': ['MIŃSKI']},
+    'KIELECKIE': {'konskie': ['KONECKI'], 'ilza': ['IŁŻECKI']},
+    'ŁÓDZKIE': {'kolo': ['KOLSKI'], 'slupca': ['KONIŃSKI', 'KOLSKI', 'WRZESIŃSKI']},
+    # Puck and Wejherowo (Gdynia's powiat) made the Morski powiat in 1927; Gniew was abolished in 1932
+    'POMORSKIE': {'puck': ['MORSKI'], 'wejherowo': ['MORSKI', 'GDYNIA (MIASTO)'],
+                  'gniew': ['TCZEWSKI', 'STAROGARDZKI']},
+}
+
 def stem_powiats(pw, voiv):
     """Fallback for a 1921 powiat with no explicit mapping: the 1934 powiat(s)
     of the voivodeship whose name shares the longest stem with the seat
@@ -252,6 +271,9 @@ def stem_powiats(pw, voiv):
     voivodeship (hit = '(voivodeship)')."""
     seat = re.sub(r'[^a-z ]', ' ', plain(pw.replace('ł', 'l').replace('Ł', 'L')))
     seat = re.sub(r'\b(pow|powiat|m|miasto)\b', ' ', seat).split()
+    exc = STEM_EXCEPTIONS.get(voiv, {}).get(' '.join(seat))
+    if exc:
+        return exc, ' '.join(seat)
     seat = seat[-1] if seat else ''
     gp = gpd.read_file(os.path.join(ROOT, 'data', 'processed', 'powiats_1934.gpkg'))
     names = gp.loc[gp.voiv == voiv, 'powiat'].tolist()

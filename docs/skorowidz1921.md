@@ -116,6 +116,34 @@ their numbers: the same column can be 0.65 or 1.2 times its usual width).
   brackets and speckle join most lines); of the two nearest numbers of
   lines, the split with the emptiest cuts and most even heights is used.
 
+* **False left border of the name column** (`fix_left`, `--fix-left`): a
+  vertical run of letter strokes (a page of names in W- or Z-, the column of
+  full stops after the entry numbers) can be taken for the table's left rule.
+  The entry numbers and often the first letter are then cut off ("51.
+  Wielgie" read "Fielgie", "53. Wilczewko" "Tilczawko"), names do not
+  geocode and gmina headings lose their "Gm.". In Warsaw 49 pages had a name
+  column narrower than 0.92 of the volume median (645 px); those whose
+  border fell inside the names placed only 5–26 % of their people on the map,
+  against 81–87 % elsewhere. The type column's rules are found reliably, so
+  the name column is re-anchored on them (rules[1] stays, or is put back at
+  rules[2] minus the median type width when that column is off by 15 %, and
+  rules[0] = rules[1] minus the median name width) and every label of the
+  page is read again; the numbers are kept, and the rules as first found are
+  stored as `rules_ocr`. Also 1 page in Pomorze, 2 in Wilno and 2 in
+  Nowogródek. Pages already at the scan's edge (a shift under 20 px: Wołyń
+  p-025/027, whose scans cut the first letters) are left.
+
+* **Names on dark paper** (`ocr_text(..., pad='paper')`): each name is read
+  from a grey crop with a margin added around it, then binarised with Otsu's
+  threshold. The margin was white; on dark scans (paper around 190 grey) it
+  drew the threshold between the paper and the margin, the paper turned black
+  and names read as "KENNNNENNNNNNNNNEME" or nothing (Warsaw p-080: 28 of 30
+  names; the scan is clean). A name that does not read as "N. Name" is now
+  read again with a margin of the paper's own colour (95th percentile of the
+  crop), then with the other scalings; a label with four or more letters and
+  no small letter counts as unread. 3,322 labels in the 14 finished volumes
+  were tried again and 2,004 changed (Warsaw 1,096, Pomorze 549).
+
 A page whose stored result is an error is tried again on the next run.
 
 ## OCR and checks (`scripts/skorowidz_ocr.py`)
@@ -212,6 +240,38 @@ A page whose stored result is an error is tried again on the next run.
   (Krasne Sioło, Rejowiec). A gmina name printed on two lines ("4. Gm.
   Kamienica" / "Żyrowicka", the numbers on the second line) is merged into
   one gmina; before, the second line was counted as a village of 2,955.
+  The numbering test now looks at the first row *with an entry number*
+  (followed by a full stop or a space: Kielce prints "1 Rakówek") among the
+  rows up to the third one with people, not just at the next row with
+  people: the first entries of a gmina may be unread (Łódź p-140, "11. Gm.
+  Kuźnica" / "Grabowska", 6,409 people counted twice because the first
+  populated row was no. 8). The gmina's own label line, when OCR split it
+  from its numbers ("fiam flawazna" 12,761 / "3. Ulm. Ierazne", Wołyń p-063),
+  is not taken for the first entry. Lists without entry numbers (Wilno
+  p-083) are not tested. A label with a mangled "Gm." (`LOOSE_GM`: "9. qm.
+  Połaniec", "3. (im, Chomsk", "3. Gm Środziec", and Warsaw's heavy-face
+  headings "0. UM. UZĄSCKOW", "o. UI. MLKOI", "1. Mm Tala") is not held to
+  the numbering test (its "1." was read as "4." or "15."), its seat village
+  may hold up to 80 % of the gmina (Połaniec), and with 1,000 people or more
+  it needs no exact sum when the numbering starts again at 1 or 2 after it
+  (its villages partly unread). Run against the previous rule on every
+  volume, the new one loses none of the gmina rows found before and adds
+  Połaniec, Środziec, Chomsk and three in Warsaw. Real entries
+  that equal the sum of the rows after them by chance ("70. Rubieżewicze",
+  miasteczko, 1,509 = its next 11 rows; "6. Bolimów", 1,160 = the next 16)
+  keep their numbered place in the sequence and stay localities.
+* Rows whose own cell reads agree (population = men + women) but whose
+  stored numbers came from another reading that changed the population by
+  more than half (`keep_raw_triples`): such an alternative closed the
+  religion and nationality sums with a computed cell, using digits of two
+  printed lines run together. Pomorze p-037 "14. Czeczewo", printed 258 =
+  136 + 122, was stored as 25,929 = 13,663 + 12,266: the whole excess of the
+  volume over the census (961,748 against 935,643). Others: Bielsk 4,759
+  stored as 14,759, Gm. Busk 3,549 as 8,549, Krzeszowice 31,507 as 81,507.
+  Population, men and women go back to the cells; a religion or nationality
+  group too when its cells add up to that population, otherwise it is left
+  and no longer adds up, and the downscaling uses the row's population only.
+  Smaller disagreements (63 against 68) are left as they are.
 * Galician section headings ("I. Miasta:", "II. Gminy:", "III. Obszary
   dworskie") come out of OCR as "Ii Gminy:", "NI. Obszary", "jj Miasta:" or
   ". Miasta:"; the pattern (`SECTION`) now goes by the plural word after up to
@@ -375,6 +435,18 @@ most populous of the near-equal candidates, and towns are left out of the
 gmina re-ranking below, since a powiat's town section is not one place
 (Lida had been flagged `far`). Located population rose from 76.7 to 89.8 %
 in Lwów, 84.2 to 91.1 % in Kraków and 86.8 to 94.0 % in Kielce.
+
+1921 powiats are mapped to the 1934 powiats they overlap: by an explicit
+table for the eastern and Galician volumes, otherwise by the longest stem
+shared by the seat and the 1934 adjective (Kalisz ~ KALISKI). Where the
+stems differ (Rawa ~ RAWSKI, Końskie ~ KONECKI, Iłża ~ IŁŻECKI, Koło ~
+KOLSKI) or the seat has two words (Mińsk Mazowiecki), or the powiat was
+abolished (Słupca, 1932: Konin, Koło, Września), `STEM_EXCEPTIONS` gives the
+answer; before, such powiats were matched against the whole voivodeship,
+which placed only 51 % of Rawa's and 63 % of Mińsk's people. Powiats missing
+from the explicit tables were added: Turka (Stanisławów voivodeship in
+1921), Strzyżów (abolished 1932), Spisz (joined to Nowy Targ 1925) and
+Białowieża (the 1921 forest powiat).
 
 Ambiguous matches are re-ranked by distance to the median position of the
 gmina's confident matches; a match over 40 km from it is flagged `far` and

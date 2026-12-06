@@ -228,7 +228,9 @@ def read_numbers(line, E, x_from, tol=7.5):
 
 
 def name_of(line, x_to):
-    t = ' '.join(w[4] for w in line if w[2] <= x_to)
+    # a word with its dot leader runs past x_to: 'm......' (Bydgoszcz m, cz. 2 p-007)
+    t = ' '.join(w[4] if w[2] <= x_to else re.sub(r'[.,]{3,}.*$', '', w[4]) for w in line
+                 if w[2] <= x_to or w[0] < x_to and re.match(r'^[^\d\W]+[.,]{3,}', w[4]))
     t = re.sub(r'(\s*[.,]\s*){2,}', ' ', t)
     t = re.sub(r'[|!•»«■^"?;<_]', ' ', t)
     t = ' '.join(t.split()).strip(' .,—-\'’')
@@ -242,7 +244,7 @@ VOIV = re.compile(r'WOJEW[ÓO]DZTWO\s+(\S+)')
 # 'Miásta — VU les' (p-040), 'miasta — Villes' (p-031); not a footnote's
 # 'miasta Ostrowca dla roku 1921' (p-037)
 TOWNS = re.compile(r'^[Mm]i[aáà][s5a][tl]a\b\s*(?:[—-]|V|W|$)|^Miast\*')
-RURAL = re.compile(r'^Gminy\s+wiej')
+RURAL = re.compile(r'^Gminy\s+[wW]iej')             # 'Gminy Wiejskie' (cz. 2 p-051)
 MANOR = re.compile(r'^Obszary\s+dwor')
 
 
@@ -304,6 +306,32 @@ def deskew(ws, E7, lo, hi):
     return (out, E) if E is not None else (ws, E7)
 
 
+def snap_counts(ws, E7):
+    """The buildings columns of a half page of small manors hold no 3-digit
+    group, so the template alone places them, up to 9 pt off (cz. 2 p-035:
+    Krotoszyn's 1-2 digit counts end at 204 and 231, the template at 212 and
+    239).  A count column's edge moves to where its short figures end, if
+    most of them end at one place within 13 pt left or 5 pt right of it."""
+    E7 = list(E7)
+    for k in (3, 4, 5, 6):
+        xs = []
+        for L in lines_of(ws):
+            for i, w in enumerate(L):
+                if not re.fullmatch(r'\d{1,3}', w[4]) or not E7[k] - 13 <= w[2] <= E7[k] + 5 or w[0] < E7[k - 1] + 2:
+                    continue
+                nxt = L[i + 1] if i + 1 < len(L) else None
+                if nxt and re.fullmatch(r'\d{3}', nxt[4]) and nxt[0] - w[2] < 6:
+                    continue                                # the thousands of a longer figure
+                xs.append(w[2])
+        if len(xs) < 8:
+            continue
+        xs = np.array(xs)
+        top = max(np.arange(E7[k] - 13, E7[k] + 5.5, 0.5), key=lambda x: (np.abs(xs - x) <= 1.5).sum())
+        if (np.abs(xs - top) <= 1.5).sum() >= 0.6 * len(xs) and abs(top - E7[k]) > 3:
+            E7[k] = float(top)
+    return E7
+
+
 def head_bottom(words, default=255):
     """Bottom of the column heads: the lowest '1921'/'1931' near the top."""
     hy = [w[3] for w in words if w[4] in ('1921', '1931') and w[1] < 330]
@@ -325,14 +353,15 @@ def unit_key(name):
     return plain(n)
 
 
-HEAD = re.compile(r'[PpRr]o[wv][il1]at|rr?ond|Arr|Miasto\s+[A-ZŁŚŻĆ]\w+.*Vil')
+# a city heading: 'Miasto Gniezno — Ville de Gniezno', also 'Kille de' (cz. 2 p-019)
+HEAD = re.compile(r'[PpRr]o[wv][il1]at|rr?ond|Arr|Miasto\s+[A-ZŁŚŻĆ]\w+.*(?:[VK]il|\bde\s+[A-ZŁŚŻĆ])')
 
 
 def is_head(t):
     """A powiat or city heading, not a footnote that names one ("c Liczba
     ludności powiatu Święciany, nieobjętego spisem 1921", p-048)."""
     t = t.strip()
-    if re.match(r'^\W{0,2}([PpRr]o[wv][il1]at\s|A?rr?ond|Miasto\s+[A-ZŁŚŻĆ]\w+.*Vil)', t):
+    if re.match(r'^\W{0,2}([PpRr]o[wv][il1]at\s|A?rr?ond|Miasto\s+[A-ZŁŚŻĆ]\w+.*(?:[VK]il|\bde\s+[A-ZŁŚŻĆ]))', t):
         return True
     return bool(re.search(r'—.*(Arr|rrond)', t)) and len(t.split()) <= 9 and t[:1].isupper()
 
@@ -353,6 +382,7 @@ def table3(pg, units):
             ws = [w for w in words if lo <= (w[0] + w[2]) / 2 < hi]
             if SKEW:
                 ws, E7 = deskew(ws, E7, lo, hi)
+                E7 = snap_counts(ws, E7)
             E = E7[3:]
             x_from = E7[2] + 3.5                                # after the arable-land column
             name_to = E7[0] - 20                                # names end before the area column
@@ -363,9 +393,13 @@ def table3(pg, units):
                 # a row's 1931 figures set a little higher, on the heading line
                 # above it (Gostynin p-026: 702 and 7 783 on "Miasta — Villes")
                 last, carry = carry, (nums if any(v is not None for v in nums) else None)
-                if is_head(txt) and not (nums[2] and nums[3]):
-                    city = bool(re.search(r'Miasto\s+[A-ZŁŚŻĆ]\w+.*Vil', txt))
-                    if city:
+                # the French half alone where 'Miasto Gdynia' is lost (cz. 2 p-074)
+                vd = re.match(r'^\W*[VK]ille\s+de\s+([A-ZŁŚŻĆ][^\s.]+)', txt)
+                if (is_head(txt) or vd) and not (nums[2] and nums[3]):
+                    city = bool(vd or re.search(r'Miasto\s+[A-ZŁŚŻĆ]\w+.*(?:[VK]il|\bde\s+[A-ZŁŚŻĆ])', txt))
+                    if vd:
+                        own = plain(vd.group(1)) + ' m'
+                    elif city:
                         own = plain(re.sub(r'^.*?Miasto\s+', '', txt).split('—')[0].split('Vil')[0]) + ' m'
                     else:
                         mm = re.search(r'[PpRr]o[wv][il1]at\s+(\S+?)(?:-\s*(\S+))?(?:\s|$)', txt)
@@ -396,13 +430,19 @@ def table3(pg, units):
                     continue
                 name = name_of([w for w in L if w[0] < name_to and numeric(w[4]) is None], 1e9)
                 # (a heading may carry the next row's figures: Płock p-028)
-                if (TOWNS.match(name) or re.match(r'^Miasto\b(?!\s+[A-ZŁŚŻĆ]\w)', name)) and len(name) < 30:
+                # 'Miasto — Ville', not the village 'Miasto wice' (Miastowice, cz. 2 p-067)
+                if (TOWNS.match(name) or re.match(r'^Miasto\b\s*(?:[—-]|V|$)', name)) and len(name) < 30:
                     section, pending = 'towns', None; continue
                 if RURAL.match(name) and len(name) < 30:
                     section, pending = 'rural', None; continue
                 if MANOR.match(name) and len(name) < 30:
                     section, pending = 'manor', None; continue
                 if re.match(r'^(Villes|Communes|Commune|Ville|Terrains)', name) and not (nums[2] and nums[3]):
+                    # the French line names the section too, where the Polish one
+                    # is lost (Działdowo, cz. 2 p-073: only 'Communes rurales')
+                    sec = {'V': 'towns', 'C': 'rural', 'T': 'manor'}[name[0]]
+                    if section != 'city' and len(name) < 30 and not re.match(r'^Ville\s+de', name):
+                        section, pending = sec, None
                     continue
                 if last and len(last) == len(nums):
                     nums = [v if v is not None else c for v, c in zip(nums, last)]
@@ -414,6 +454,7 @@ def table3(pg, units):
                 # a row whose people figure the text layer lost ('m' for 717,
                 # Jarząbkowice cz. 2 p-094) keeps its place: `repair` fills it in
                 lost = SKEW and area is not None and nums[1] is not None and name[:1].isupper()
+                # (a manor district of a few people, 'Kąty 2 2 11 9': kept in parts 2-3)
                 if not (nums[2] or nums[3]) and not lost:
                     # 'Skarżysko - Ka-' / 'mienna' (p-036): the end of the row above's name
                     if name and name[:1].islower() and len(name.split()) == 1 and rows and rows[-1]['page'] == p \
@@ -442,18 +483,26 @@ def table3(pg, units):
                 # footnotes at the foot of the page read as rows
                 # ("fłecka Dąbrowa", Kutno p-027, is a gmina: its row is complete)
                 full = nums[1] is not None and nums[3] is not None
+                # a small manor with both people figures and its area, its counts
+                # lost (Podborowo 17 / 21, cz. 2 p-050)
+                small = area is not None and name[:1].isupper() and nums[2] is not None and nums[3] is not None
                 # (a row keeps a figure the text layer lost: Kamieniec Litewski p-051, 1931)
                 if not name or (name[:1].islower() and not full) or len(name.split()) > 4 \
-                        or (max(nums[2] or 0, nums[3] or 0) < 50 and not lost):
+                        or (max(nums[2] or 0, nums[3] or 0) < 50 and not (lost or SKEW and (full or small))):
                     continue
                 if sum(v is not None for v in nums) < 2 and not lost:
                     continue                        # 'En vertu ... 1923' (p-034): a footnote
                 name = re.sub(r'^[a-z|!1]\s+(?=[A-ZŁŚŻĆ])', '', name)     # 'i Hoduciszki' (p-048)
                 nw = [w[4] for w in L if w[0] < name_to and numeric(w[4]) is None]
-                if nums[2] is not None and nums[2] < 50:
+                if SKEW:
+                    # manor districts of a few dozen people are common in part 2
+                    # (Stopka, cz. 2 p-017: 41 and 49); only a figure below its
+                    # buildings is impossible
+                    for y, bl in ((2, 0), (3, 1)):
+                        if nums[y] is not None and nums[bl] is not None and nums[y] < nums[bl]:
+                            nums[y] = None
+                elif nums[2] is not None and nums[2] < 50:
                     nums[2] = None                  # Miadzioł (p-048): 1921 given jointly with Kobylnik
-                if nums[3] is not None and nums[3] < 50 and lost:
-                    nums[3] = None
                 rows.append({'page': p, 'half': half, 'y': round(L[0][1], 1), 'unit': powiat,
                              'section': section, 'name': name, 'area': area, **dict(zip(NUM, nums)), 'marks': marks,
                              'hy': bool(nw) and nw[-1].endswith(('-', '\u00ad'))})
@@ -512,6 +561,16 @@ def city_rows(g, t1):
     return pd.concat([g, add], ignore_index=True)
 
 
+def loose_section(name):
+    """A section line the OCR garbled, matched loosely on its start."""
+    from rapidfuzz import fuzz
+    k = plain(name)
+    for sec, ref, cut in (('towns', 'miasta', 72), ('rural', 'gminywiejskie', 80), ('manor', 'obszarydworskie', 80)):
+        if fuzz.ratio(k[:len(ref)], ref) >= cut:
+            return sec
+    return None
+
+
 def table1(pg):
     rows, voiv = [], None
     for p in T1_PAGES:
@@ -537,6 +596,8 @@ def table1(pg):
                 rows.append({'page': p, 'level': 'voiv', 'voiv': voiv, 'unit': None, 'section': 'all', 'name': name,
                              'n_gm': n_gm, **dict(zip(NUM, nums))})
                 continue
+            if name.startswith(('Uwaga', 'Note')):
+                continue                            # 'Uwaga. Liczba budynków ... 1921' (cz. 2 p-011)
             if re.match(r'^[Mm]i[aáà][s5a][tl]a\b|^Miast\*', name) or name.startswith('Miaata'):
                 sec = 'towns'
             elif RURAL.match(name):
@@ -545,6 +606,8 @@ def table1(pg):
                 sec = 'manor'
             elif name.startswith(('Powiaty', 'Arrond')):
                 continue
+            elif loose_section(name):
+                sec = loose_section(name)           # 'Misst', 'Gminy wiajskie', 'Obazary dworskie' (cz. 2)
             else:
                 sec, cur = 'all', unit_key(name)
                 if any(r['unit'] == cur and r['voiv'] != voiv for r in rows):

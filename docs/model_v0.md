@@ -95,7 +95,13 @@ Volumes assembled so far:
 | Białostockie | partial (low-resolution thumbnails); being re-run | Ogółem matches |
 | Lwowskie (without Lwów city) | complete: all areas, towns, countryside | Ogółem matches |
 | Stanisławowskie | countryside by OCR; towns read by hand (`config/tabl10_manual.csv`); all areas = towns + countryside for the main religions | Ogółem matches; Greek Catholics and Jews exact, Roman Catholics +5 |
-| Tarnopolskie | all areas read by hand (every row and column adds up); towns and countryside not yet fetched (Commons rate limit) | Ogółem matches |
+| Tarnopolskie | all areas and towns read by hand (every row and column adds up); countryside = all areas − towns | Ogółem matches |
+
+In v2 the towns and countryside seeds are used only in powiats whose own
+Tabl. 11 / 12 (by towns and countryside) have been read. None have been
+read for the three Galician voivodeships yet, so there the model still uses
+the all-areas seed, and their towns and countryside seeds wait for those
+tables.
 
 How good was the v0 seed? Voivodeship totals of v0's powiat estimates
 against the true Tabl. 10 cells (Nowogródzkie):

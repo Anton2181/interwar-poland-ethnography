@@ -198,11 +198,11 @@ def area_checks(tab):
             tab[('total', r)] = {'v': U['v'] + R['v'], 'verified': True, 'status': 'derived_u+r', 'page': ''}
         elif good(T) and good(U) and not good(R):
             d = T['v'] - U['v']
-            if (d >= 0).all():
+            if not (d < 0).any():          # NaN (sexes of hand-read rows) is not negative
                 tab[('rural', r)] = {'v': d, 'verified': True, 'status': 'derived_t-u', 'page': ''}
         elif good(T) and good(R) and not good(U):
             d = T['v'] - R['v']
-            if (d >= 0).all():
+            if not (d < 0).any():
                 tab[('urban', r)] = {'v': d, 'verified': True, 'status': 'derived_t-r', 'page': ''}
         elif good(T) and good(U) and good(R) and not np.allclose(T['v'], U['v'] + R['v'], equal_nan=True):
             for e in (T, U, R):

@@ -215,13 +215,14 @@ Tabl. 10 of each voivodeship volume cross-tabulates religion by mother tongue,
 for all areas, towns and countryside. For Lwów it is read by OCR. For
 Stanisławów and Tarnopol, where the OCR failed on most blocks, the razem rows
 were read from the scan, and each row and each column adds up
-(`config/tabl10_manual.csv`). The Greek Catholics with Polish mother tongue:
+(`config/tabl10_manual.csv`). Tarnopol's countryside is all areas less
+towns. The Greek Catholics with Polish mother tongue:
 
 | 1931 | Greek Catholics | Polish mother tongue | in towns | in the countryside | 1921, declaring Polish: at least – at most |
 |---|---:|---:|---:|---:|---|
 | Lwów voiv. (without Lwów city) | 1,255,592 | 236,851 (18.9 %) | 34.7 % of 88,502 | 17.7 % of 1,167,090 | 13.4 – 37.3 % |
 | Stanisławów voiv. | 1,079,019 | 65,097 (6.0 %) | 13.2 % of 99,610 | 5.3 % of 979,409 | 5.2 – 22.4 % |
-| Tarnopol voiv. | 871,971 | 157,219 (18.0 %) | not yet read | not yet read | 15.7 – 51.2 % |
+| Tarnopol voiv. | 871,971 | 157,219 (18.0 %) | 29.3 % of 73,852 | 17.0 % of 798,119 | 15.7 – 51.2 % |
 
 Roman Catholics with Ukrainian or Ruthenian mother tongue are few: 6,413 in
 Lwów (0.5 % of them), 3,812 in Stanisławów (1.5 %) and 11,392 in Tarnopol
@@ -237,8 +238,8 @@ The table supports three conclusions:
   enumerators wrote Ukrainians down as Poles, they did so in 1921 as well,
   and at least as often. Both censuses were taken by the Polish
   administration, so this does not settle what the declarations meant.
-- **Mostly in towns.** In the towns the share is two to three times the
-  rural one. This fits the Polish reading (an urban lower middle class, mixed
+- **Mostly in towns.** In the towns the share is 1.7 (Tarnopol) to 2.5
+  (Stanisławów) times the rural one. This fits the Polish reading (an urban lower middle class, mixed
   marriages) and also stronger pressure in towns.
 - **The guessed seed was wrong.** Before Tabl. 10, Stanisławów and Tarnopol
   ran on a guessed seed. It doubled the Polish-speaking Greek Catholics in

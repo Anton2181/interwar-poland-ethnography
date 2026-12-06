@@ -116,43 +116,40 @@ not read at all.
 | Pomorskie | 468/507 | 507/507 | 468/507 | 507/507 |
 | Poznańskie | 507/507 | 507/507 | 507/507 | 507/507 |
 | Stanisławowskie | 39/234 | 507/507 (by hand) | 39/39 | 195/390 |
-| Tarnopolskie | 507/507 (by hand) | – | – | – |
+| Tarnopolskie | 507/507 (by hand) | 507/507 (by hand) | – | 507/507 (all areas − towns) |
 | Wileńskie (without the city) | 507/507 | 390/507 | – | 468/507 |
 | Wołyńskie | 0/195 | 273/507 | 312/507 | 351/507 |
 | Lubelskie, Krakowskie, Warszawskie, Łódzkie, Śląskie | – | – | – | – |
 
-### The step that was running when work stopped
+Tarnopol was finished on 6 December. Its towns page (p. 58) was read by
+hand, and its countryside is all areas less towns, so pages 59–60, which
+Commons kept refusing, were not needed.
 
-**Tarnopol towns and countryside.** These are pages 58–60 of the
-Commons volume `Woj.tarnopolskie`. Commons answers with HTTP 429 (too many
-requests) after a few pages.
+### How to read a voivodeship's Tabl. 10
 
-- Page 58 had been fetched and classified as Tabl. 10.
-- Page 59 was still an HTML error page and was being retried.
-- The fetch queue is `scripts/queue_tabl10_galicia.sh`. It fetches, then
-  OCRs the Tarnopol pages and Lwów's pages 64–66. Its log is
-  `data/interim/census1931/run_tabl10_galicia.log`.
-
-The fetched pages are in `data/raw`, so they are not in git. The next
-session has to fetch them again:
-
-1. **Fetch.** Run `scripts/queue_tabl10_galicia.sh 0` in the background. It
-   waits 8 s between pages and backs off from 30 s to 600 s on a 429.
-2. **Check the pages.** The thumbnails are in
-   `data/raw/census1931/thumbs/Woj_tarnopolskie/`. `file p0NN.jpg` must say
-   JPEG; delete any HTML error pages and fetch again.
-3. **OCR.** If the page heading is unreadable, use
-   `run_tables.py Woj_tarnopolskie <pages> --table=10`.
+1. **Fetch.** Run
+   `fetch_commons_table_pages.py data/raw/census1931/urls.tsv data/raw/census1931/thumbs <slug>`
+   in the background. It waits 8 s between pages and backs off from 30 s to
+   600 s when Commons answers HTTP 429 (too many requests).
+   `scripts/queue_tabl10_galicia.sh` shows a whole queue.
+2. **Check the pages.** The page log
+   `data/raw/census1931/thumbs/<slug>/pages.log` gives each page's table
+   number. `file p0NN.jpg` must say JPEG; delete any HTML error page and
+   fetch again.
+3. **OCR.** Run `run_tables.py <slug> <pages>`. Add `--table=10` if a page
+   heading is unreadable.
 4. **Read missing rows by hand.** Where the OCR fails a block, read the
    *razem* rows off the scan into `config/tabl10_manual.csv` (format below).
-5. **Assemble.** Run `assemble_tabl10.py Woj_tarnopolskie`.
+   Two sections are enough: the assembler derives the third (all areas =
+   towns + countryside).
+5. **Assemble.** Run `assemble_tabl10.py <slug>`.
 6. **Rebuild.** Run `model_v0.py --v2`, `make_maps_v0.py v2`,
    `downscale_localities.py` and `make_locality_map_1931.py`.
 7. **Update the docs.**
-   - In `docs/sources_and_parameters.md`, section 3, fill the "towns /
-     countryside" share for Tarnopol, which reads "not yet read".
-   - In `docs/model_v0.md`, update the Tabl. 10 status row and the national
-     totals.
+   - In `docs/model_v0.md`, update the Tabl. 10 status table and the
+     national totals.
+   - Where the voivodeship bears on a parameter, add it to
+     `docs/sources_and_parameters.md`.
 
 **The hand-read rows.** Each row of `config/tabl10_manual.csv` is one
 religion's *razem* (both sexes) row of one section:
@@ -162,24 +159,32 @@ volume,section,religion,page,total,pl,ukr,rus,bel,ru,cz,lit,de,yi,he,other,notgi
 ```
 
 `assemble_tabl10.py` checks that the total equals the sum of the language
-columns and refuses a row that does not add up. The rows for all areas must
-also add up to the printed voivodeship total. Read every figure off the
-page itself, at full size.
+columns, and refuses a row that does not add up. Before entering a section,
+also check that each column of the religion rows adds up to the section's
+*Ogółem* row. Read every figure off the page itself, at full size: the
+1280 px thumbnail can be read in three horizontal strips.
 
-### Next after Tarnopol
+### Next
 
-1. **Lubelskie and Krakowskie Tabl. 10.** Their thumbnails are not fetched
+1. **Tabl. 11 and 12 for the Galician powiats** (Lwów, Stanisławów,
+   Tarnopol). Model v2 fits a powiat's towns and countryside apart only
+   where these per-powiat tables are read (`docs/model_v0.md`, v2). They
+   are read for 45 powiats so far, none of them in Galicia. Until then
+   the Galician towns and countryside seeds of Tabl. 10 have no effect. This
+   is where the Polish-speaking Greek Catholics are concentrated in towns,
+   at 1.7–2.5 times the rural share. Use `assemble_powiat_tables.py`.
+2. **Lubelskie and Krakowskie Tabl. 10.** Their thumbnails are not fetched
    yet; the slugs are in `data/raw/census1931/urls.tsv`.
    - Lublin matters for the Chełm and Podlasie Orthodox: the Ukrainian and
      Belarusian split, and Polish declared by the Orthodox.
    - Kraków matters for the Lemko powiats (Nowy Sącz, Gorlice) and for the
      Jews.
-2. **Wołyń "all areas" and the Stanisławów countryside.** The OCR failed
+3. **Wołyń "all areas" and the Stanisławów countryside.** The OCR failed
    on most of their cells.
    - Wołyń's all-areas section can be rebuilt as towns plus countryside,
      as was done for Stanisławów.
    - Otherwise, read the *razem* rows by hand.
-3. **Kielce towns, Wilno towns over 20k.**
+4. **Kielce towns, Wilno towns over 20k.**
 
 ## Open questions and leads
 

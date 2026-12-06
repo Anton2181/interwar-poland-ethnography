@@ -8,12 +8,12 @@ side by side).  Within a panel:
   light dots  people in the group under some scenarios but not all
               (maximum minus minimum): what the scenarios disagree on.
 The title gives the group's total in the mapped area: best estimate and the
-range over the scenarios.  Grey: no 1921 locality data (Upper Silesia, Polish
-only from 1922; cities carried by the model alone, Wilno, Katowice and
-Chorzów, are single points).  The Wilno land, outside the 1921 census, is
-drawn from its 1931 gminas: each gmina's dots spread over a disc of its own
-area around its seat, kept within its powiat; the composition is the
-powiat's (towns and countryside apart), not the gmina's own.
+range over the scenarios.  Cities carried by the model alone (Warsaw, Wilno,
+Katowice, Chorzów) are single points.  The Wilno land and Upper Silesia
+(Polish only from 1922), both outside the 1921 census, are drawn from their
+1931 gminas: each gmina's dots spread over a disc of its own area around its
+seat, kept within its powiat; the composition is the powiat's (towns and
+countryside apart), not the gmina's own.  Grey: powiats with no data, if any.
 
 Usage: python make_locality_map_1931.py
 Output: outputs/maps/localities_1931_estimate.png
@@ -61,7 +61,11 @@ def main():
     pw = pw[pw.voiv.notna()]
     country = pw.dissolve().boundary
     voivs = pw.dissolve(by='voiv').boundary
-    covered = pw[pw.powiat.isin(P[P.method != 'left out'].powiat)]
+    cov = set(P[P.method != 'left out'].powiat)
+    if 'ŚRÓDMIEJSKO-WARSZAWSKI' in cov:             # one point carries the whole city
+        cov |= set(pw[pw.voiv == 'M. ST. WARSZAWA'].powiat)
+    covered = pw[pw.powiat.isin(cov)]
+    uncovered = sorted(set(pw.powiat) - cov)
     total31 = L[[f'best_{g}' for gs, _ in PANELS for g in gs]].sum().sum()
 
     xmin, ymin, xmax, ymax = pw.total_bounds
@@ -77,7 +81,7 @@ def main():
     # cities carried by the model alone have no 1921 figure: their 1931 total sets the spread
     R = L.pop21.fillna(L[[f'best_{g}' for gs, _ in PANELS for g in gs]].sum(axis=1)).to_numpy()
     X, Y = L.x.to_numpy(), L.y.to_numpy()
-    # gmina points (Wilno land): spread over the gmina's area, within the powiat
+    # gmina points (Wilno land, Upper Silesia): spread over the gmina's area, within the powiat
     AREA = L.area_km2.to_numpy() if 'area_km2' in L else np.full(len(L), np.nan)
     shape = pw.dissolve(by='powiat').geometry
     POLY = [shape.get(p) if a > 0 else None for p, a in zip(L.powiat, AREA)]
@@ -115,9 +119,10 @@ def main():
     hand = [Line2D([], [], marker='o', linestyle='', markersize=4, color=FIRM,
                    label='in the group under every scenario'),
             Line2D([], [], marker='o', linestyle='', markersize=4, color=SOFT,
-                   label='in the group under some scenarios only'),
-            Line2D([], [], marker='s', linestyle='', markersize=7, color='#ececec',
-                   label='no 1921 locality census (Upper Silesia)')]
+                   label='in the group under some scenarios only')]
+    if uncovered:
+        hand.append(Line2D([], [], marker='s', linestyle='', markersize=7, color='#ececec',
+                           label='no data: ' + ', '.join(p.title() for p in uncovered)))
     axes[0].legend(handles=hand, loc='upper left', fontsize=7.4, frameon=False, borderaxespad=0.1,
                    handletextpad=0.3, labelcolor=INK)
 
@@ -131,10 +136,10 @@ def main():
              'groups the censuses are known to under-count (religion as the anchor), and scaled to the model\'s 1931 '
              f'powiat totals. One dot = {DOT} people, spread around the locality (positions within it are '
              'illustrative). Dark: counted in the group under every scenario; light: the people the scenarios '
-             'disagree on. Wilno land (no 1921 census): 1931 gminas, each spread over its own area, with its '
-             'powiat\'s composition. Lines: voivodeships, 1934.', fontsize=10, color=INK2, va='top', wrap=True)
+             'disagree on. Wilno land and Upper Silesia (no 1921 census): 1931 gminas, each spread over its own '
+             'area, with its powiat\'s composition. Lines: voivodeships, 1934.', fontsize=10, color=INK2, va='top', wrap=True)
     fig.text(0.01, 0.12 / H, 'Sources: GUS, Skorowidz miejscowości RP (1921 census by locality, OCR verified row by '
-             'row); GUS, Skorowidz gmin RP 1931 (Wilno land); GUS, 1931 census (powiat religion and mother tongue); '
+             'row); GUS, Skorowidz gmin RP 1931 (Wilno land, Upper Silesia); GUS, 1931 census (powiat religion and mother tongue); '
              'Kiljański, Interwar Poland database '
              f'(boundaries); GeoNames (CC BY). Model: scenarios in config/scenarios.yaml. Provisional; {stamp}.',
              fontsize=8, color=INK2)

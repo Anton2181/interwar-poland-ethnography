@@ -225,6 +225,32 @@ powiat each group lived.
    disc of its printed area around the seat, kept within the powiat. This
    adds about 455,000 people. The few 1921 localities of these powiats
    (parts counted in 1921, and geocoding spill) are replaced.
+7. **Upper Silesia** (Katowice, Lubliniec, Pszczyna, Rybnik, Świętochłowice
+   and Tarnowskie Góry powiats) was German until 1922, so the 1921 census
+   did not count it. It is drawn the same way, from its 320 gminas of 1931
+   (part 2 of the gmina index, `docs/gmin1931.md`). The model's town and
+   countryside cells are fitted apart from Tabl. 11/12 in all six powiats.
+   - **Seats:** `scripts/geocode_gmina_seats.py` places them by GeoNames,
+     with the seats it cannot match in
+     `config/gmina_seats_silesia_manual.csv`. Five places that are now city
+     districts and absent from GeoNames sit at their city's point:
+     - Gać, at Orzesze;
+     - Zawadka, at Zawada;
+     - Popielów, at Rybnik;
+     - Zofiówka, at Jastrzębie-Zdrój;
+     - Sowice, at Tarnowskie Góry.
+     Three more are probable rather than certain: Pusta Kuźnica, Krzyżowiec
+     and Cisówka.
+   - **Powiats:** a gmina goes to the 1934 powiat of its 1932 unit. The
+     1934 boundary file is too coarse to place a seat by polygon:
+     Dziećkowice falls just inside Chrzanów. Chorzów and Hajduki Nowe
+     joined Chorzów city in 1934, so the city's point carries them.
+   - **Size:** the six powiats add about 900,000 people.
+   - **The cities:** Katowice and Chorzów stay single points.
+   - **Composition:** every rural gmina of a powiat again has the powiat's
+     composition. Here this matters more than elsewhere: the German
+     minority lived mostly in the towns and in a few industrial gminas. The
+     1921 plebiscite votes by gmina could show where; they are not used yet.
 
 Outputs: `data/processed/localities_1931_downscaled.csv` (per locality:
 1921 population, `<scenario>_<group>`, and `low_` / `high_` over the

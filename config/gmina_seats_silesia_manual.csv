@@ -1,0 +1,16 @@
+unit,name,geonameid,geonames_name,lat,lon,note
+katowicki,Rozdzień-Szopienice,3083651,Szopienice,50.267,19.097,the joint gmina's larger part
+lubliniecki,Pusta Kuźnica,3094162,Kuźnica,50.663,18.583,probably (the one Kuźnica in the powiat)
+lubliniecki,Strzebińska Kolonja,3095488,Kolonia Strzebinska,50.613,18.903,
+pszczynski,Chełm,3101788,Chełm Śląski,50.108,19.196,
+pszczynski,Gać,3089965,Orzesze,50.156,18.779,not in GeoNames; now a district of Orzesze: placed there
+pszczynski,Krzyżowiec,3094386,Krzyżowice,49.985,18.673,probably (no Krzyżowiec in GeoNames)
+pszczynski,Zawadka,3080586,Zawada,50.130,18.759,not in GeoNames; placed at Zawada (alphabetical neighbours are Orzesze villages)
+rybnicki,Ctsówka,3101278,Cisówka,49.905,18.597,OCR name; Cisówka in the powiat's south
+rybnicki,Popielów,3086586,Rybnik,50.097,18.542,not in GeoNames; now a district of Rybnik: placed there
+rybnicki,Wilchwy,3082017,Wilchwa,49.988,18.501,
+rybnicki,Zofjówka,3097391,Jastrzębie Zdrój,49.955,18.575,not in GeoNames; now a district of Jastrzębie-Zdrój: placed there
+swietochlowicki,Brzozowiec,3102300,Brzozowice-Kamień,50.367,18.967,OCR name (Brzozowice)
+tarnogorski,Opatowiec,3090065,Opatowice,50.459,18.816,OCR name (Opatowice)
+tarnogorski,Sowice,3083440,Tarnowskie Góry,50.445,18.861,not in GeoNames; now a district of Tarnowskie Góry: placed there
+swietochlowicki,Ruda,3086800,Ruda Śląska,50.296,18.866,approximate: the GeoNames point is the modern city's centre (in old Kochłowice); placed at the old village

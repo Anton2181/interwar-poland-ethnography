@@ -37,8 +37,11 @@ params:
   tutejszy_to_eslav:       {literal: 0.0, polish_max: 0.0, best: 0.0, minority_max: 1.0}
   # Jews by religion who declared Polish -> Jewish (rest Polish)
   jew_polish_to_jew:       {literal: 0.0, polish_max: 0.0, best: 1.0, minority_max: 1.0}
-  # Upper Silesia (former Prussian part): RC Polish-speakers with German identity
-  silesia_rc_polish_to_de: {literal: 0.0, polish_max: 0.0, best: 0.05, minority_max: 0.20}
+  # Upper Silesia (former Prussian part): RC Polish-speakers with German identity.
+  # 1,022,250 of them (model v2), so 0.01 = ~10,200 Germans on top of the
+  # census's 68,735: best ~170k (middle of the Polish historians' 130-210k),
+  # minority_max ~252k (German historians' ~250k); docs/sources_and_parameters.md
+  silesia_rc_polish_to_de: {literal: 0.0, polish_max: 0.0, best: 0.10, minority_max: 0.18}
   # Evangelicals declaring a non-German language in the eastern colonist areas -> German
   ev_nonde_to_de_east:     {literal: 0.0, polish_max: 0.0, best: 0.7, minority_max: 1.0}
 
@@ -100,13 +103,16 @@ zones:
     LIDZKI: 0.3
     SUWALSKI: 0.5
     AUGUSTOWSKI: 0.1
+  # weights: share of the voters not of German mother tongue who voted for a
+  # German list in the Silesian Sejm election of May 1930, relative to the
+  # zone's mean (scripts/sejm_slaski1930.py)
   silesia_prussian:
-    CHORZÓW: 1.0
-    KATOWICE (MIASTO): 1.0
-    KATOWICKI: 1.0
-    LUBLINIECKI: 1.0
-    PSZCZYŃSKI: 1.0
-    RYBNICKI: 1.0
-    TARNOGÓRSKI: 1.0
-    ŚWIĘTOCHŁOWICKI: 1.0
+    CHORZÓW: 1.52
+    KATOWICE (MIASTO): 1.06
+    KATOWICKI: 1.02
+    LUBLINIECKI: 1.16
+    PSZCZYŃSKI: 0.80
+    RYBNICKI: 0.83
+    TARNOGÓRSKI: 1.17
+    ŚWIĘTOCHŁOWICKI: 0.97
   german_colonist_east_voivs: [WOŁYŃSKIE, LWOWSKIE, STANISŁAWOWSKIE, TARNOPOLSKIE, LUBELSKIE, POLESKIE]

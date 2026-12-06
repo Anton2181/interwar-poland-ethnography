@@ -134,24 +134,27 @@ per-powiat Tabl. 11 / 12 (religion, mother tongue; all areas, towns,
 countryside) have been read and agree with the district dataset, the powiat
 is fitted as two parts: 45 powiats so far.
 
-Current national totals (thousands; 5 December, after the Polesie column fix
-and the Lwów Tabl. 10 page):
+Current national totals (thousands; 6 December, after the Silesian
+recalibration of `silesia_rc_polish_to_de`, `docs/sources_and_parameters.md`
+section 4):
 
 | group | census literal | polish_max | best | minority_max | range |
 |---|---:|---:|---:|---:|---|
-| Poles | 21,999 | 22,323 | 20,847 | 19,803 | 19.8–22.3 M |
+| Poles | 21,999 | 22,323 | 20,796 | 19,823 | 19.8–22.3 M |
 | Ukrainians (incl. Ruthenians) | 4,439 | 4,215 | 4,810 | 5,489 | 4.2–5.5 M |
 | Belarusians | 990 | 890 | 1,314 | 2,172 | 0.9–2.2 M |
 | Polesians (tutejsi) | 708 | 708 | 708 | 0 | 0–0.7 M |
 | Jews | 2,735 | 2,735 | 3,131 | 3,131 | 2.7–3.1 M |
-| Germans | 741 | 741 | 835 | 1,011 | 0.74–1.02 M |
+| Germans | 741 | 741 | 886 | 990 | 0.74–1.00 M |
 | Lithuanians | 73 | 73 | 92 | 167 | 73–168 k |
 | Russians | 139 | 139 | 92 | 56 | 56–139 k |
 
 Compared with v0, the Ukrainian range shrinks from 4.1–5.9 to 4.2–5.5
 million (mostly at its upper end, −0.37 million) and the Polish one from
 19.7–22.5 to 19.8–22.3 million; the best estimates hardly move. Adding the
-Lwów Tabl. 10 page alone moved both ends of both ranges by about 100,000.
+Lwów Tabl. 10 page alone moved both ends of both ranges by about 100,000. The Silesian recalibration (best 0.05 → 0.10,
+minority_max 0.20 → 0.18) moved about 51,000 people from Poles to Germans in
+the best estimate and 21,000 back at minority_max.
 
 ## v0 results (national totals, thousands)
 
@@ -299,7 +302,7 @@ powiat each group lived.
      German share in the 1910 census by commune and in the 1921 plebiscite
      (`docs/plebiscite1921.md`); the powiat's German total stays the
      model's. 316 of the 320 gminas are matched. German shares now run from
-     0.5 % to 75 % of a gmina, with a median of 5 %.
+     0.7 % to 81 % of a gmina, with a median of 8 % (best scenario).
 
 Outputs: `data/processed/localities_1931_downscaled.csv` (per locality:
 1921 population, `<scenario>_<group>`, and `low_` / `high_` over the

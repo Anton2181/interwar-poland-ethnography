@@ -29,6 +29,7 @@ tongue) are known to under-count minorities in contested areas. This project:
 | `scripts/geocode_gmina_seats.py` | seats of the 1931 gminas of a region located with GeoNames (plus a hand-checked table for the rest) → `config/gmina_seats_<region>.csv` |
 | `scripts/plebiscite1921.py`, `config/plebiscite1921_fixes.csv` | Upper Silesia by commune: 1910 census languages and 1921 plebiscite votes (Dziewulski 1921, tableau III), from the PDF text layer, with arithmetic and line checks and scan-checked corrections → `data/processed/plebiscite1921/communes.csv` (`docs/plebiscite1921.md`) |
 | `scripts/plebiscite_gminas.py`, `config/plebiscite1921_gminas.csv` | the plebiscite communes matched to the 320 gminas of 1931 (name, close spelling, by hand) → `data/processed/plebiscite1921/gminas.csv`; the downscaling shares each Silesian powiat's Polish and German people over its gminas by these figures |
+| `scripts/sejm_slaski1930.py` | Silesian Sejm election of May 1930 by powiat (German lists 35 % of the vote in the former Prussian part), checked against the printed totals; the per-powiat weights of `silesia_rc_polish_to_de` (`docs/sources_and_parameters.md`, section 4) |
 | `scripts/make_silesia_map.py` | Polish Upper Silesia by gmina: German share in 1910, in the 1921 vote and in the 1931 estimate → `outputs/maps/silesia_german_1910_1921_1931.png` |
 | `scripts/make_locality_map_1931.py` | map of the corrected 1931 estimate by locality: one panel per group, dark = in the group under every scenario, light = what the scenarios disagree on → `outputs/maps/localities_1931_estimate.png` |
 | `scripts/geocode_localities.py` | 1921 localities → GeoNames points (Polish/Cyrillic phonetic keys, powiat and gmina constraints) |
@@ -70,6 +71,9 @@ python scripts/make_maps_v0.py v1     # maps for a model version
 * J. Dziewulski (ed.), *Les résultats du plébiscite en Haute-Silésie* (1921),
   tableau III: Upper Silesia by commune, the 1910 Prussian census by mother
   tongue and the 1921 plebiscite votes; Opole Digital Library (edition 12913).
+* *Gazeta Urzędowa Województwa Śląskiego* 1930 nr 22: results of the
+  Silesian Sejm election of May 1930 by powiat and gmina (Śląska Biblioteka
+  Cyfrowa, edition 25115).
 * GeoNames country dumps (BY, UA, PL, LT), CC BY 4.0, for geocoding localities.
 * Demoscope Weekly, *First General Census of the Russian Empire 1897*,
   mother tongue by uezd (table XIII), for the 1897 language baseline.

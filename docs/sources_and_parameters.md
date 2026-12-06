@@ -210,7 +210,96 @@ needs the sources listed above.
 
 Status: **assumed** (0 / 0.5 / 0.9).
 
-## 4. Other parameters
+## 4. Upper Silesia: Polish speakers with German identity (`silesia_rc_polish_to_de`)
+
+This section covers the former Prussian part of the Silesian voivodeship:
+
+- the powiats of Katowice, Lubliniec, Pszczyna, Rybnik, Świętochłowice and
+  Tarnowskie Góry;
+- the cities of Katowice and Chorzów (Królewska Huta);
+- 1,129,024 people in 1931.
+
+The 1931 census found 68,735 of them with German as mother tongue (6.1 %).
+No other count comes near that figure:
+
+| Count | German | Source |
+|---|---|---|
+| 1910 Prussian census, mother tongue (communes that went to Poland) | 237,138 of 792,538 (29.9 %) | Dziewulski 1921, tableau III (`docs/plebiscite1921.md`) |
+| 1921 plebiscite, votes for Germany (same area) | 201,586 of 457,857 cast for either side (44.0 %) | same; the votes include out-voters born there and living in Germany (182,288 votes for Germany over the whole plebiscite area) |
+| May 1930 Silesian Sejm election, German lists | 189,369 of 534,413 valid votes (35.4 %) | *Gazeta Urzędowa Województwa Śląskiego* 1930 nr 22, by powiat (`scripts/sejm_slaski1930.py`) |
+| November 1930 Silesian Sejm election, German lists | 18.4 % of valid votes, whole voivodeship (Cieszyn part included) | Wikipedia, *November 1930 Silesian Parliament election* (from *Gazeta Urzędowa* 1931 nr 2) |
+| 1931 census, mother tongue | 68,735 (6.1 %) | GUS; Kiljański database |
+| Germans at the partition in 1922 | 340–350 thousand, of whom about 150 thousand left by the end of the 1920s | M. Czapliński, *Śląsk*, p. 439, cited by A. Namysło (IPN) |
+| Germans around 1931, Polish researchers | 130–210 thousand | F. Serafin, *Stosunki społeczne i demograficzne*, p. 87, cited by Namysło |
+| Germans around 1931, German historians | about 250 thousand | Czapliński, p. 439, cited by Namysło |
+
+Korfanty put the people of unsettled national identity (*tutejsi*,
+"Ślązacy") at a third of the region (Namysło).
+
+The gap between language and allegiance is real. In May 1930 the German
+lists took a third of the votes, five to six times the German mother tongue
+of 1931:
+
+- **What the German vote also carried.** It carried Polish-speaking
+  Catholics opposed to the voivode Grażyński: a regionalist and protest
+  vote. It is not a count of Germans. G. Wnętrzak, *Studia Interkulturowe
+  Europy Środkowo-Wschodniej* 10 (2017), 67–85, compares those elections
+  with the number of Germans; that article has not been read here.
+- **What pressure did.** In November 1930 the vote was held under heavy
+  pressure, with 10 % of the ballots invalid. The German lists then fell to
+  18 % of the voivodeship.
+
+**Calibration.** The parameter moves Polish-speaking Roman Catholics to
+German. There are 1,022,250 of them in the model (v2), so each 0.01 adds
+about 10,200 Germans to the census's 68,735.
+
+| Scenario | Value | Germans in the zone | Matches |
+|---|---|---|---|
+| literal, polish_max | 0 | 68,735 | the 1931 census |
+| best | 0.10 | 170,638 (15.1 %) | middle of the Polish researchers' 130–210 thousand |
+| minority_max | 0.18 | 252,454 (22.4 %) | the German historians' estimate |
+
+**Not used as the upper bound.** At the May 1930 vote, with every German
+voter counted German, the value would be about 0.32 (about 400 thousand).
+
+**By powiat** (`zones.silesia_prussian`). The parameter is weighted by the
+share of the voters not of German mother tongue who voted for a German list
+in May 1930. It is taken relative to the zone's mean, weighted by the Roman
+Catholic Polish speakers, so the zone's total is unchanged.
+
+| Unit | German share of valid votes | Weight |
+|---|---|---|
+| Pszczyna | 27 % | 0.80 |
+| Rybnik | 28 % | 0.83 |
+| Świętochłowice | 34 % | 0.97 |
+| Katowice powiat | 36 % | 1.02 |
+| Katowice city | 42 % | 1.06 |
+| Lubliniec | 38 % | 1.16 |
+| Tarnowskie Góry | 42 % | 1.17 |
+| Królewska Huta | 54 % | 1.52 |
+
+Two caveats:
+
+- **Królewska Huta.** Its vote is the city's alone. The 1931 unit Chorzów
+  may include the gminas that joined it in 1934.
+- **Rybnik and Pszczyna.** The vote of the few gminas assigned to another
+  electoral district is counted with their powiat as printed.
+
+**Where in the powiat.** Within a powiat, the downscaling places these
+Germans by the 1910/1921 index (`docs/plebiscite1921.md`).
+
+**Not yet used:**
+
+- the gmina rows of the May 1930 results, which are in the same gazette;
+- the minority-school enrolments of 1924–1926, reported as 12.6–13.8 % of
+  the voivodeship's children in a 2019 article that was not readable here;
+- the Polish-speaking Evangelicals (23,243 in the zone), whom the model
+  keeps Polish.
+
+Status: **calibrated** against the historians' range (0 / 0.10 / 0.18),
+weighted by the 1930 vote.
+
+## 5. Other parameters
 
 | Parameter | Status | Evidence to use |
 |---|---|---|
@@ -218,7 +307,6 @@ Status: **assumed** (0 / 0.5 / 0.9).
 | `orth_polish_to_eslav`, `orth_russian_to_eslav` | assumed | 1921 nationality of the Orthodox per powiat (Tabl. 10 seeds give the 1931 cells); 1897 language |
 | `rc_bel_to_bel`, `rc_polish_to_bel` | assumed | 1921 Belarusian nationality among Roman Catholics (Nowogródek, Wilno), the 1897 language of the Catholic peasantry (Belarusian in most of Vilna governorate: 891,903 of 1,591,207 in 1897) |
 | `rc_polish_to_lit` | assumed | the 1923 Lithuanian claims for the Wilno region, the 1897 language (Lithuanian 279,720 in Vilna governorate) |
-| `silesia_rc_polish_to_de` | assumed | 1921 plebiscite by commune; 1931 Polish census; German 1933 census on the other side of the border for comparison |
 | `ev_nonde_to_de_east` | assumed | EWZ (Einwandererzentralstelle) resettlement counts 1939–41 for Volhynia, Galicia and the Chełm/Lublin area |
 
 ## Sources used here
@@ -229,3 +317,14 @@ Status: **assumed** (0 / 0.5 / 0.9).
 * Wikipedia: *Brestsky uezd*, *Kobrinsky Uyezd* (1897 shares; to be replaced
   by the Demoscope tables), *Polesie Voivodeship*, *Tutejszy*, *Demographic
   history of Poland*, *Tarnopol Voivodeship*.
+* *Gazeta Urzędowa Województwa Śląskiego* 1930 nr 22, *Zestawienie wyników
+  głosowania do Sejmu Śląskiego według powiatów i miast* (Śląska Biblioteka
+  Cyfrowa, edition 25115).
+* J. Dziewulski (ed.), *Les résultats du plébiscite en Haute-Silésie* (1921),
+  Opole Digital Library, edition 12913.
+* A. Namysło, chapter on the Silesian voivodeship, IPN Poznań,
+  poznan.ipn.gov.pl/download/1/747050/wojewodztwoslaskie.pdf (pp. 649–650),
+  citing M. Czapliński, *Śląsk*, and F. Serafin, *Stosunki społeczne i
+  demograficzne* [in:] *Województwo śląskie*.
+* Wikipedia: *May 1930 Silesian Parliament election*, *November 1930
+  Silesian Parliament election*.

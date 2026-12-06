@@ -186,18 +186,19 @@ were. A gmina without an index takes the part's mean.
 So the model still decides how many Germans a powiat had in 1931, in each
 scenario. The earlier counts decide only where in the powiat they lived.
 
-**Result.** In the best scenario, the 81,800 Germans of the six powiats now
-range from 0.5 % of a gmina (Królówka) to 75 % in the old German colonies
-of Pszczyna powiat: Hołdunów (Anhalt) and Gać. The median is 5 %. Among
-the towns:
+**Result.** In the best scenario, the 118,800 Germans of the six powiats
+(`silesia_rc_polish_to_de` = 0.10, `docs/sources_and_parameters.md`
+section 4) now range from 0.7 % of a gmina (Królówka) to 81 % in the old
+German colonies of Pszczyna powiat: Hołdunów (Anhalt) and Gać. The median
+is 8 %. Among the towns:
 
 | Town | German share |
 |---|---|
-| Pszczyna | 14 % |
-| Lubliniec | 8 % |
-| Mikołów | 6 % |
-| Bieruń Stary | 1 % |
-| Woźniki | 1 % |
+| Pszczyna | 18 % |
+| Lubliniec | 16 % |
+| Mikołów | 8 % |
+| Woźniki | 2 % |
+| Bieruń Stary | 1.5 % |
 
 `outputs/maps/silesia_german_1910_1921_1931.png`
 (`scripts/make_silesia_map.py`) shows the 1910 share, the 1921 vote and the
@@ -218,5 +219,6 @@ the towns:
 - **Cieszyn Silesia is not covered.** It was Austrian until 1920 and held no
   plebiscite, so these sources do not reach it.
 - **Not used for the totals.** The plebiscite does not change the powiat
-  totals. Calibrating `silesia_rc_polish_to_de` against it
-  (`docs/sources_and_parameters.md`) is a separate step, not taken.
+  totals. Those come from `silesia_rc_polish_to_de`, calibrated against
+  historians' estimates and the 1930 Silesian Sejm vote
+  (`docs/sources_and_parameters.md`, section 4).

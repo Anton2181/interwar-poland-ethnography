@@ -1,0 +1,10 @@
+Gazeta Urzędowa Województwa Śląskiego 1930, R. 9, nr 22: "Zestawienie wyników
+głosowania do Sejmu Śląskiego według powiatów i miast" (official results of
+the election to the 2nd Silesian Sejm, 11 May 1930, by powiat and town, and
+by gmina within each electoral district).
+Downloaded from the Śląska Biblioteka Cyfrowa,
+https://www.sbc.org.pl/Content/25115/PDF/iv4408-1930-22-0001.pdf
+(publication 28055, edition 25115), as iv4408-1930-22-0001.pdf: scan with
+the library's ABBYY text layer.  The powiat rows were typed into
+data/processed/sejm_slaski1930/powiats_may1930.csv from that text layer;
+scripts/sejm_slaski1930.py checks them against the printed totals.

@@ -1,0 +1,10 @@
+part,unit,section,name,n_gm,bld21,bld31,pop21,pop31,after,source
+3,kolbuszowski,all,Kolbuszowski,59,12875,13251,67082,68812,,scan p-008 (text figures garbled)
+3,kolbuszowski,towns,Miasta,2,1118,1160,6415,6749,,scan p-008
+3,kolbuszowski,rural,Gminy wiejskie,57,11757,12091,60667,62063,,scan p-008
+3,krosnienski,all,Krośnieński,113,18832,21029,102127,113296,,scan p-008
+3,krosnienski,towns,Miasta,2,1566,1754,12536,14282,,scan p-008
+3,krosnienski,rural,Gminy wiejskie,111,17266,19275,89591,99014,,scan p-008
+3,leski,all,Leski,154,14820,16666,92576,111462,krosnienski,scan p-008 (the line lost its name)
+3,leski,towns,Miasta,2,817,987,7112,7907,krosnienski,scan p-008
+3,leski,rural,Gminy wiejskie,152,14003,15679,85464,103555,krosnienski,scan p-008

@@ -455,7 +455,12 @@ def table3(pg, units):
                 # Jarząbkowice cz. 2 p-094) keeps its place: `repair` fills it in
                 lost = SKEW and area is not None and nums[1] is not None and name[:1].isupper()
                 # (a manor district of a few people, 'Kąty 2 2 11 9': kept in parts 2-3)
-                if not (nums[2] or nums[3]) and not lost:
+                # 'Rabe ad Bali- 688' / 'gród . . . 23,14 ... 456' (cz. 3 p-044): the
+                # first line of a two-line name carries a raised figure only
+                nw = [w[4] for w in L if w[0] < name_to and numeric(w[4]) is None]
+                raised = SKEW and area is None and nums[0] is None and nums[1] is None and bool(nw) \
+                    and nw[-1].endswith(('-', '\u00ad')) and name[:1].isupper()
+                if (not (nums[2] or nums[3]) or raised) and not lost:
                     # 'Skarżysko - Ka-' / 'mienna' (p-036): the end of the row above's name
                     if name and name[:1].islower() and len(name.split()) == 1 and rows and rows[-1]['page'] == p \
                             and rows[-1]['half'] == half and L[0][1] - rows[-1]['y'] < 13 and rows[-1].get('hy'):
@@ -487,7 +492,10 @@ def table3(pg, units):
                 # lost (Podborowo 17 / 21, cz. 2 p-050)
                 small = area is not None and name[:1].isupper() and nums[2] is not None and nums[3] is not None
                 # (a row keeps a figure the text layer lost: Kamieniec Litewski p-051, 1931)
-                if not name or (name[:1].islower() and not full) or len(name.split()) > 4 \
+                name = re.sub(r'(\s+[a-e])+$', '', name)  # 'Terło Rustykalne a a a a' (cz. 3 p-055): footnote marks
+                # ('Wola Wielka vel Wola Dalsza', cz. 3 p-047: five words)
+                if not name or (name[:1].islower() and not full) \
+                        or len([t for t in name.split() if t not in ('vel', 'ad')]) > 4 \
                         or (max(nums[2] or 0, nums[3] or 0) < 50 and not (lost or SKEW and (full or small))):
                     continue
                 if sum(v is not None for v in nums) < 2 and not lost:
@@ -511,11 +519,23 @@ def table3(pg, units):
 
 def apply_fixes(g):
     """Figures read off the scan where the text layer is wrong
-    (config/gmin1931_fixes.csv)."""
+    (config/gmin1931_fixes.csv), and whole rows it lost
+    (config/gmin1931_rows.csv: Komarno, cz. 3 p-052, its figures printed on
+    the heading line)."""
     f = pd.read_csv(os.path.join(ROOT, 'config', 'gmin1931_fixes.csv'), dtype=str)
     f = f[f.part.astype(int) == PART]
     g = g.copy()
     g['fix'] = ''
+    a = pd.read_csv(os.path.join(ROOT, 'config', 'gmin1931_rows.csv'))
+    a = a[a.part == PART]
+    for r in a.itertuples():
+        if ((g.unit == r.unit) & (g.section == r.section) & (g.name == r.name)).any():
+            print(f'gmin1931 row not added, it is there: {tuple(r)}', file=sys.stderr)
+            continue
+        g = pd.concat([g, pd.DataFrame([{'page': r.page, 'half': r.half, 'y': np.nan, 'unit': r.unit,
+                                         'section': r.section, 'name': r.name, 'area': r.area,
+                                         **{k: float(getattr(r, k)) for k in NUM}, 'marks': '',
+                                         'fix': 'row from the scan; '}])], ignore_index=True)
     for r in f.itertuples():
         m = (g.page == int(r.page)) & (g.section == r.section) & (g.name == r.name)
         if pd.notna(r.unit):                        # two 'Góra' on cz. 2 p-093
@@ -528,6 +548,28 @@ def apply_fixes(g):
         g.at[i, r.field] = r.value if r.field == 'name' else float(r.value)
         g.at[i, 'fix'] += f'{r.field} {old}->{r.value} (scan); '
     return g
+
+
+def apply_t1_rows(t1):
+    """Whole Tabl. 1 rows read off the scan where a page's text layer is past
+    repair (cz. 3 p-008: Kolbuszowa, Krosno and Lesko, whose line lost its
+    name), from config/gmin1931_t1_rows.csv: they take the place of the
+    unit's rows, or follow the unit named in `after`."""
+    f = pd.read_csv(os.path.join(ROOT, 'config', 'gmin1931_t1_rows.csv'), dtype={'after': str})
+    f = f[f.part == PART]
+    for u, fu in f.groupby('unit', sort=False):
+        own = t1.index[(t1.level == 'powiat') & (t1.unit == u)]
+        if len(own):
+            at = own[0]
+        else:
+            prev = t1.index[(t1.level == 'powiat') & (t1.unit == fu.after.iloc[0])]
+            at = (prev[-1] if len(prev) else t1.index[-1]) + 0.5
+        ref = t1.loc[t1.index[t1.index <= at][-1]]
+        add = pd.DataFrame({'page': ref.page, 'level': 'powiat', 'voiv': ref.voiv, 'unit': u, 'section': fu.section,
+                            'name': fu.name, 'n_gm': fu.n_gm.astype(float), **{k: fu[k].astype(float) for k in NUM}})
+        add.index = at + np.arange(len(add)) * 1e-3
+        t1 = pd.concat([t1.drop(own), add]).sort_index()
+    return t1.reset_index(drop=True)
 
 
 def apply_t1_fixes(t1):
@@ -722,7 +764,7 @@ def check(g, t1):
 def main(part=1):
     configure(part)
     pg = pages()
-    t1 = apply_t1_fixes(table1(pg))
+    t1 = apply_t1_fixes(apply_t1_rows(table1(pg)))
     units = list(dict.fromkeys(t1[(t1.level == 'powiat') & (t1.section == 'all')].unit))
     g = table3(pg, units)
     t1['voiv'] = t1.voiv.ffill()

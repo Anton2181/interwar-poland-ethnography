@@ -270,9 +270,9 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 18,1.0,680.7,czarnkowski,towns,Czarnków,13.52,488.0,522.0,3970.0,4737.0,,,Woj. poznańskie
 18,1.0,697.5,czarnkowski,towns,Wieleń nad Notecią,11.61,360.0,406.0,2870.0,3403.0,,,Woj. poznańskie
 19,0.0,318.7,czarnkowski,rural,Antoniewo,4.8,46.0,45.0,344.0,293.0,,,Woj. poznańskie
-19,0.0,327.1,czarnkowski,rural,Biała a,5.37,72.0,83.0,477.0,460.0,,,Woj. poznańskie
+19,0.0,327.1,czarnkowski,rural,Biała,5.37,72.0,83.0,477.0,460.0,,,Woj. poznańskie
 19,0.0,335.1,czarnkowski,rural,Białężyn,2.86,21.0,21.0,170.0,165.0,,,Woj. poznańskie
-19,0.0,343.5,czarnkowski,rural,Bronice . a,1.61,14.0,11.0,93.0,96.0,,,Woj. poznańskie
+19,0.0,343.5,czarnkowski,rural,Bronice .,1.61,14.0,11.0,93.0,96.0,,,Woj. poznańskie
 19,0.0,351.6,czarnkowski,rural,Brzeźno,9.83,57.0,62.0,451.0,414.0,,,Woj. poznańskie
 19,0.0,360.3,czarnkowski,rural,Chełst,7.15,62.0,61.0,357.0,330.0,,,Woj. poznańskie
 19,0.0,368.0,czarnkowski,rural,Ciszkowo,1.43,28.0,27.0,198.0,217.0,,,Woj. poznańskie
@@ -515,7 +515,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 21,1.0,432.3,gnieznienski,manor,G o I hdowo,2.35,3.0,3.0,103.0,86.0,,,Woj. poznańskie
 21,1.0,440.4,gnieznienski,manor,Goranin,4.23,7.0,7.0,155.0,156.0,,,Woj. poznańskie
 21,1.0,449.1,gnieznienski,manor,Gorzuchowo,5.02,9.0,13.0,122.0,162.0,,,Woj. poznańskie
-21,1.0,457.5,gnieznienski,manor,Grotkowo e,3.12,8.0,8.0,146.0,159.0,,,Woj. poznańskie
+21,1.0,457.5,gnieznienski,manor,Grotkowo,3.12,8.0,8.0,146.0,159.0,,,Woj. poznańskie
 21,1.0,466.1,gnieznienski,manor,Gurowo,2.15,5.0,5.0,95.0,91.0,,,Woj. poznańskie
 21,1.0,473.8,gnieznienski,manor,Imiołki t,3.69,9.0,9.0,134.0,107.0,,,Woj. poznańskie
 21,1.0,482.2,gnieznienski,manor,Jaworowo,5.2,20.0,20.0,324.0,288.0,,,Woj. poznańskie
@@ -2193,7 +2193,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,0.0,596.2,mogilenski,manor,Leszcze,3.43,20.0,14.0,172.0,183.0,,,Woj. poznańskie
 40,0.0,604.4,mogilenski,manor,Linowiec,5.25,6.0,6.0,146.0,126.0,,,Woj. poznańskie
 40,0.0,612.5,mogilenski,manor,Ludkowo,2.55,11.0,11.0,145.0,147.0,,,Woj. poznańskie
-40,0.0,620.9,mogilenski,manor,Ludwinie c,4.98,7.0,9.0,196.0,212.0,,,Woj. poznańskie
+40,0.0,620.9,mogilenski,manor,Ludwinie,4.98,7.0,9.0,196.0,212.0,,,Woj. poznańskie
 40,0.0,629.3,mogilenski,manor,Ludzisko,7.0,13.0,14.0,236.0,287.0,,,Woj. poznańskie
 40,0.0,637.5,mogilenski,manor,Marcinkowo,2.99,11.0,10.0,318.0,156.0,,,Woj. poznańskie
 40,0.0,645.9,mogilenski,manor,Markowice,9.92,27.0,28.0,629.0,608.0,,,Woj. poznańskie
@@ -5302,7 +5302,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 76,0.0,344.4,kartuski,rural,Grabowo,6.22,16.0,17.0,145.0,134.0,,,Woj. pomorskie
 76,0.0,352.8,kartuski,rural,Hopowo,2.47,50.0,52.0,347.0,331.0,,,Woj. pomorskie
 76,0.0,361.2,kartuski,rural,Jamno,9.78,60.0,62.0,495.0,567.0,,,Woj. pomorskie
-76,0.0,369.6,kartuski,rural,Kamei a,2.9,36.0,38.0,259.0,248.0,,,Woj. pomorskie
+76,0.0,369.6,kartuski,rural,Kamei,2.9,36.0,38.0,259.0,248.0,,,Woj. pomorskie
 76,0.0,386.2,kartuski,rural,Kamienica Królewska,10.8,74.0,81.0,621.0,650.0,,,Woj. pomorskie
 76,0.0,402.8,kartuski,rural,Kamienica Szlachecka,17.94,128.0,142.0,1255.0,1343.0,,,Woj. pomorskie
 76,0.0,411.4,kartuski,rural,Kamienicki Młyn,4.93,25.0,25.0,209.0,188.0,,,Woj. pomorskie
@@ -6816,7 +6816,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 93,1.0,294.5,lubliniecki,rural,Pawonków,11.68,,107.0,,978.0,aa,,Woj. śląskie
 93,1.0,303.6,lubliniecki,rural,Piasek,10.3,,70.0,,556.0,a,,Woj. śląskie
 93,1.0,311.8,lubliniecki,rural,Psary,13.06,,92.0,,710.0,a,,Woj. śląskie
-93,1.0,319.7,lubliniecki,rural,Pusta Kuźnica,15.9,,32.0,,217.0,a,name Pusta Kuźnic. a->Pusta Kuźnica (scan); ,Woj. śląskie
+93,1.0,319.7,lubliniecki,rural,Pusta Kuźnica,15.9,,32.0,,217.0,a,name Pusta Kuźnic.->Pusta Kuźnica (scan); ,Woj. śląskie
 93,1.0,329.1,lubliniecki,rural,Rusinowice,4.52,,73.0,,523.0,a,,Woj. śląskie
 93,1.0,337.0,lubliniecki,rural,Sadów,11.98,,120.0,,864.0,a,,Woj. śląskie
 93,1.0,345.1,lubliniecki,rural,Solarnia,20.45,,64.0,,508.0,a,,Woj. śląskie
@@ -6926,7 +6926,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 94,1.0,489.6,rybnicki,towns,Rybnik,36.64,,1591.0,,23046.0,a,pop31 from the printed total; ,Woj. śląskie
 94,1.0,497.6,rybnicki,towns,Wodzisław,10.93,,460.0,,4942.0,aa,,Woj. śląskie
 94,1.0,506.2,rybnicki,towns,Żory,18.65,,552.0,,5869.0,aa,name Zory->Żory (scan); ,Woj. śląskie
-94,1.0,537.2,rybnicki,rural,Adamowice,3.65,,97.0,,666.0,aa,name Adamowie e->Adamowice (scan); ,Woj. śląskie
+94,1.0,537.2,rybnicki,rural,Adamowice,3.65,,97.0,,666.0,aa,name Adamowie->Adamowice (scan); ,Woj. śląskie
 94,1.0,545.3,rybnicki,rural,Baranowice,12.89,,93.0,,757.0,aa,,Woj. śląskie
 94,1.0,553.7,rybnicki,rural,Bełk,15.26,,212.0,,2032.0,aa,,Woj. śląskie
 94,1.0,562.1,rybnicki,rural,Bełsznica,5.53,,116.0,,762.0,aa,,Woj. śląskie

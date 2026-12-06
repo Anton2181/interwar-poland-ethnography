@@ -40,7 +40,7 @@ Output: data/processed/localities_1931_downscaled.csv (one row per locality,
         scaling factors).
 """
 import glob, os, sys
-import numpy as np, pandas as pd, geopandas as gpd, yaml
+import numpy as np, pandas as pd, geopandas as gpd, shapely, yaml
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
@@ -52,6 +52,7 @@ REL1921 = {'rel_rc': 'rc', 'rel_gc': 'gc', 'rel_orth': 'orth', 'rel_ev': 'ev', '
 NAT1921 = {'nat_pl': ['pl'], 'nat_rus': ['ukr', 'rus'], 'nat_bel': ['bel'], 'nat_tut': ['tut'],
            'nat_de': ['de'], 'nat_jew': ['yi', 'he'], 'nat_lit': ['lit'], 'nat_cz': ['cz'], 'nat_ru': ['ru']}
 GOODQ = ('exact', 'good', 'fuzzy', 'core_name')
+TOL = 0.01           # a margin this close to the population is used, scaled to it
 MIN_COVER = 0.5      # below: the voivodeship's factors
 DROP_COVER = 0.05    # below: located points taken for geocoding spill
 CLIP = (0.5, 3.0)    # bounds of a group's growth factor in a locality's 1931 total
@@ -94,9 +95,12 @@ def rake(G, tgt, gg=None, iters=300):
 
 def load_localities():
     """Rows whose population is consistent (pop = men + women), with at least
-    one of the two margins adding up to it (verified rows have both; Łuck's
-    "other nationality" 16 224 for 1 022 leaves religion only).  Returns the
-    rows per volume and the consistent population per (volume, 1921 powiat)."""
+    one of the two margins adding up to it within TOL (verified rows have
+    both exactly; Łuck's religions are 108 over its 21 157 people, Bielsko's
+    as printed 36 short of 19 785; Łuck's "other nationality" 16 224 for
+    1 022 leaves religion only).  A margin within TOL is scaled to the
+    population in the fit.  Returns the rows per volume and the consistent
+    population per (volume, 1921 powiat)."""
     out, tot = [], {}
     for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'processed', 'skorowidz1921', '*_geocoded.csv'))):
         vol = os.path.basename(f)[:-len('_geocoded.csv')]
@@ -105,13 +109,46 @@ def load_localities():
         d['vol'] = vol
         relc = [c for c in REL1921 if c in d]
         natc = [c for c in d.columns if c.startswith('nat_')]
-        d['ok_rel'] = (d[relc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5
-        d['ok_nat'] = ((d[natc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5) & \
+        tol = np.maximum(0.5, TOL * d['pop'])
+        d['ok_rel'] = (d[relc].fillna(0).sum(axis=1) - d['pop']).abs() <= tol
+        d['ok_nat'] = ((d[natc].fillna(0).sum(axis=1) - d['pop']).abs() <= tol) & \
                       (d[[c for c in natc if c != 'nat_unk']].fillna(0).sum(axis=1) > 0)
         for p, v in d.groupby('powiat')['pop'].sum().items():
             tot[(vol, p)] = v
         out.append(d[d.ok_rel | d.ok_nat])
     return out, tot
+
+
+def city_counties(d, pw, near=3000):
+    """The 1934 city counties are coarse polygons: a town within `near` m of
+    the city county of its own name (or GeoNames name) goes into it
+    (Gniezno's point lies 235 m outside), and a town inside a city county of
+    another voivodeship than most of its volume goes to the nearest powiat of
+    that voivodeship (Biała, at the Bielsko-Biała point, inside Bielsko).
+    City districts of other names (Kazimierz in Kraków) stay."""
+    city = pw[pw.powiat34.str.endswith('(MIASTO)', na=False)].set_index('powiat34')
+    ckey = {GG.key(p.replace('(MIASTO)', '')): p for p in city.index}
+    sec, _ = GG.section_of(d)
+    town = (sec == 'towns') & d.x.notna()
+    home = d.voiv34.mode().iloc[0] if d.voiv34.notna().any() else None
+    moved = []
+    for i in d.index[town]:
+        pt = shapely.Point(d.at[i, 'x'], d.at[i, 'y'])
+        ks = {GG.key(d.at[i, 'name']), GG.key(d.at[i, 'gn_name']) if isinstance(d.at[i, 'gn_name'], str) else ''}
+        own = [ckey[k] for k in ks if k in ckey]
+        if own and d.at[i, 'powiat34'] != own[0] and city.geometry[own[0]].distance(pt) <= near:
+            d.loc[i, ['powiat34', 'voiv34']] = [own[0], city.voiv34[own[0]]]
+            moved.append(f"{d.at[i, 'name']} -> {own[0]}")
+        elif not own and d.at[i, 'powiat34'] in city.index and d.at[i, 'voiv34'] != home and home:
+            alt = pw[(pw.voiv34 == home) & ~pw.powiat34.isin(city.index)]
+            dist = alt.distance(pt)
+            if dist.min() <= 5000:
+                p = alt.powiat34[dist.idxmin()]
+                moved.append(f"{d.at[i, 'name']} {d.at[i, 'powiat34']} -> {p}")
+                d.loc[i, ['powiat34', 'voiv34']] = [p, home]
+    if moved:
+        print(f"{d.vol.iloc[0]}: towns moved between city counties and powiats: {'; '.join(moved)}")
+    return d
 
 
 def partition(cols):
@@ -272,6 +309,7 @@ def main():
             j.loc[nn.index, ['powiat34', 'voiv34']] = nn[['powiat34', 'voiv34']]
         d['powiat34'] = j['powiat34'].values
         d['voiv34'] = j['voiv34'].values
+        d = city_counties(d, pw)
         lost = d.powiat34.isna() | ~d.powiat34.isin(list(seeds))
         if lost.any():
             print(f'{vol}: {lost.sum()} localities ({int(d[lost]["pop"].sum()):,} people) outside the modelled powiats: left out')
@@ -287,6 +325,7 @@ def main():
             R[:, M.REL.index(REL1921[c])] += d[c].fillna(0).to_numpy(float)
         N = np.stack([d[c].fillna(0).to_numpy(float) for c, _ in parts], axis=1)
         pop = d['pop'].to_numpy(float)
+        R *= np.divide(pop, R.sum(1), out=np.zeros_like(pop), where=R.sum(1) > 0)[:, None]   # within TOL
         # "not stated" spread like the stated nationalities
         N *= np.divide(pop, N.sum(1), out=np.zeros_like(pop), where=N.sum(1) > 0)[:, None]
         S = np.stack([seeds[p] for p in d.powiat34])

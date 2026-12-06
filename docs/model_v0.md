@@ -180,8 +180,22 @@ powiat each group lived.
 1. **Each locality's 1921 table.** Its religion × language table is fitted
    (iterative proportional fitting) to the locality's own 1921 margins:
    population, religion and declared nationality, each used only if its
-   columns add up to the population. The seed is the powiat's 1931 v2 cells
-   plus a small floor, so that any margin can be met.
+   columns add up to the population within 1 % (then scaled to it: Łuck's
+   religions are 108 over its 21,157 people, and Bielsko's as printed are 36
+   short). The seed is the powiat's 1931 v2 cells plus a small floor, so that
+   any margin can be met. A row where neither margin adds up is left out;
+   if its men and women add up, its people still count in its 1921 powiat
+   and are spread over the powiat's located rows. Towns
+   lost that way were read off the scans (`config/skorowidz1921_fixes.csv`):
+   Bielsko 19,785, Kozienice 6,878, Niwka 5,038, Bielsk 4,759, Ożarów 3,456,
+   Izbica 3,085 and Łączna 2,455.
+   - **City counties.** A locality's 1934 powiat is the polygon its point
+     falls in, and the city counties' polygons are coarse. A town within
+     3 km of the city county of its own name goes into it: Gniezno's point
+     lies 235 m outside, and its 25,694 people had been fitted to the rural
+     powiat's 1931 total. A town inside a city county of another voivodeship
+     goes to the nearest powiat of its own: Biała, at the Bielsko-Biała
+     point, inside Bielsko. City districts (Kazimierz in Kraków) stay.
 2. **Groups per scenario.** The model's identity rules (`model_v0.assign`,
    with each powiat's context) turn every table into group counts for each
    scenario: literal, polish_max, best, minority_max and the low and high

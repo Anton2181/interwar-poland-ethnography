@@ -2659,7 +2659,7 @@ Kielce,Zajączków,p-053,65,Wymysłów,28. Wymysłów,wies,False,13.0,0.0,78.0,4
 Kielce,Zajączków,p-053,66,Zajączków,29. Zajączków,wies,False,110.0,0.0,631.0,322.0,309.0,631.0,0.0,0.0,0.0,0.0,0.0,631.0,0.0,0.0,0.0,0.0,True,direct,,
 Kielce,Zajączków,p-053,67,Żabieniec,30. Żabieniec,osada_mlynska,False,1.0,0.0,8.0,4.0,4.0,8.0,0.0,0.0,0.0,0.0,0.0,8.0,0.0,0.0,0.0,0.0,True,direct,,
 Końskie,(towns),p-054,2,Końskie,1. Końskie,miasto,False,473.0,0.0,8291.0,3802.0,4489.0,3248.0,5.0,0.0,5037.0,1.0,0.0,3797.0,0.0,4494.0,0.0,0.0,True,computed m; computed rel_rc; computed nat_pl,,
-Końskie,(towns),p-054,3,Kamienna,2. Kamienna,miasto,False,707.0,0.0,8163.0,3935.0,4228.0,6526.0,12.0,29.0,1590.0,6.0,0.0,7211.0,0.0,946.0,6.0,0.0,True,computed m; computed rel_rc,,
+Końskie,(towns),p-054,3,Skarżysko-Kamienna,2. Kamienna,miasto,False,707.0,0.0,8163.0,3935.0,4228.0,6526.0,12.0,29.0,1590.0,6.0,0.0,7211.0,0.0,946.0,6.0,0.0,True,computed m; computed rel_rc,manual,
 Końskie,(towns),p-054,4,Przedbórz,"""8. Przedbórz",?mżo,False,418.0,6.0,5885.0,2786.0,3099.0,2128.0,5.0,2.0,3749.0,1.0,0.0,3161.0,0.0,2723.0,1.0,0.0,True,computed nat_jew,,
 Końskie,(towns),p-054,5,Szydłowiec,"4, Szydłowiec",miasto,False,657.0,2.0,7232.0,3353.0,3879.0,1697.0,0.0,0.0,5508.0,27.0,0.0,1756.0,0.0,5470.0,6.0,0.0,True,computed rel_jew,,
 Końskie,Blizin,p-054,8,Barwinek,1. Barwinek,kolonja,False,8.0,0.0,53.0,31.0,22.0,53.0,0.0,0.0,0.0,0.0,0.0,53.0,0.0,0.0,0.0,0.0,True,direct,,

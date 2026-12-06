@@ -1224,7 +1224,7 @@ Skałat,III. Obszary dworskie,p-031,70,Turówka,37. Turówka,estate,False,3.0,0.
 Skałat,III. Obszary dworskie,p-032,0,Wolica,38. Wolica '),estate,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
 Skałat,III. Obszary dworskie,p-032,1,Zielona.,39. Zielona.,estate,False,5.0,0.0,36.0,21.0,15.0,20.0,16.0,0.0,0.0,0.0,0.0,0.0,22.0,14.0,0.0,0.0,0.0,0.0,True,candidates,,
 Skałat,III. Obszary dworskie,p-032,2,Żerebki Szlacheckie,40. Żerebki Szlacheckie !),estate,False,,,,,,,,,,,,,,,,,,,False,no_numbers,,
-Tarnopol,I. Miasta,p-032,5,Tarnopai,/ 1. Tarnopai,town,False,2754.0,14.0,30891.0,14535.0,16356.0,9237.0,7738.0,28.0,120.0,13768.0,0.0,0.0,16556.0,6044.0,11.0,8205.0,75.0,0.0,True,computed rel_rc,"gmina_total: {""bld"": 2751}",
+Tarnopol,I. Miasta,p-032,5,Tarnopol,/ 1. Tarnopai,town,False,2754.0,14.0,30891.0,14535.0,16356.0,9237.0,7738.0,28.0,120.0,13768.0,0.0,0.0,16556.0,6044.0,11.0,8205.0,75.0,0.0,True,computed rel_rc,"manual gmina_total: {""bld"": 2751}",
 Tarnopol,I. Miasta,p-032,6,Mikulińce,' 2. Mikulińce,town,False,458.0,0.0,3217.0,1475.0,1742.0,764.0,560.0,0.0,2.0,1891.0,0.0,0.0,1659.0,423.0,0.0,1134.0,1.0,0.0,True,computed nat_jew,,
 Tarnopol,II. Gminy,p-032,8,Bajkowce,1. Bajkowce,gmina,False,159.0,0.0,951.0,455.0,496.0,419.0,526.0,0.0,0.0,6.0,0.0,0.0,449.0,502.0,0.0,0.0,0.0,0.0,True,candidates,,
 Tarnopol,II. Gminy,p-032,9,Baworów,2. Baworów a,gmina,False,253.0,0.0,1326.0,638.0,688.0,644.0,583.0,0.0,0.0,99.0,0.0,0.0,1025.0,286.0,0.0,15.0,0.0,0.0,True,candidates,,

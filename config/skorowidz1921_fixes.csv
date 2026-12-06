@@ -40,3 +40,4 @@ warszawskie,p-143,6,name,Wyszków,scan: 9 084 = 4. Wyszków (OCR 'WYNZKUW')
 warszawskie,p-143,,gmina,UI0. UOŁĘDIE=Gołębie,"scan: 1. Gm. Gołębie, 7 516 people"
 kieleckie,p-054,3,name,Skarżysko-Kamienna,"scan: 2. Kamienna, the town named Skarżysko-Kamienna in the 1931 gmina index (8 163 in 1921 there too); GeoNames has it under that name only, and the geocoder had put it at Kamień, a village of Opoczno powiat"
 tarnopolskie,p-032,5,name,Tarnopol,"scan: 1. Tarnopol, 30 891 (OCR 'Tarnopai'; GeoNames gives only Ternopil, too far for the gmina match)"
+cieszynskie,p-079,0,values,bld=1063;bld_oth=23;pop=19785;m=9023;k=10762;rel_rc=10694;rel_ev=5040;rel_ochr=15;rel_jew=3982;rel_onchr=18;nat_pl=4621;nat_de=12247;nat_jew=2779;nat_oth=138,"scan: 1. M-to Bielsko (OCR read 5 010, 982, 19 247 and 198 for 5 040, 3 982, 12 247 and 138); the printed religions add to 19 749, 36 short of the 19 785 people, so only the nationalities verify"

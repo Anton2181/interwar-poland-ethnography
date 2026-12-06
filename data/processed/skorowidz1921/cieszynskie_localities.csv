@@ -1,5 +1,5 @@
 powiat,gmina,page,row,name,label_ocr,kind,destroyed,bld,bld_oth,pop,m,k,rel_rc,rel_ev,rel_ochr,rel_jew,rel_onchr,rel_unk,nat_pl,nat_de,nat_jew,nat_oth,nat_unk,verified,method,fix,part_of
-Bielsko (miasto),(towns),p-079,0,M-to Bielsko,1. M-to Bielsko,town,False,1063.0,23.0,19785.0,9023.0,10762.0,10694.0,5010.0,158.0,982.0,18.0,0.0,4621.0,19247.0,2779.0,198.0,0.0,False,unverified,,
+Bielsko (miasto),(towns),p-079,0,M-to Bielsko,1. M-to Bielsko,town,False,1063.0,23.0,19785.0,9023.0,10762.0,10694.0,5040.0,15.0,3982.0,18.0,0.0,4621.0,12247.0,2779.0,138.0,0.0,True,manual values,manual,
 Bielsko,II. Gminy,p-079,6,Aleksandrowice,4. Aleksandrowice,gmina,False,205.0,4.0,2475.0,1168.0,1307.0,1147.0,1238.0,9.0,81.0,0.0,0.0,647.0,1156.0,672.0,0.0,0.0,True,computed rel_ochr; computed nat_jew,,
 Bielsko,II. Gminy,p-079,7,Bielowicko,2. Bielowicko,gmina,False,34.0,1.0,276.0,131.0,145.0,275.0,1.0,0.0,0.0,0.0,0.0,276.0,0.0,0.0,0.0,0.0,True,direct,,
 Bielsko,II. Gminy,p-079,8,Bronów,- 3. Bronów,gmina,False,106.0,0.0,797.0,381.0,416.0,743.0,46.0,0.0,8.0,0.0,0.0,794.0,3.0,0.0,0.0,0.0,True,candidates,,

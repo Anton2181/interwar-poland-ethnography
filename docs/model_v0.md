@@ -93,6 +93,9 @@ Volumes assembled so far:
 | Nowogródzkie | complete: all areas, towns, towns > 20k, countryside | Ogółem matches after repair (the printed Ogółem was misread with two compensating digit errors; replaced by towns + countryside) |
 | Wileńskie (without Wilno city) | complete: all areas, towns, countryside | Ogółem matches exactly |
 | Białostockie | partial (low-resolution thumbnails); being re-run | Ogółem matches |
+| Lwowskie (without Lwów city) | complete: all areas, towns, countryside | Ogółem matches |
+| Stanisławowskie | countryside by OCR; towns read by hand (`config/tabl10_manual.csv`); all areas = towns + countryside for the main religions | Ogółem matches; Greek Catholics and Jews exact, Roman Catholics +5 |
+| Tarnopolskie | all areas read by hand (every row and column adds up); towns and countryside not yet fetched (Commons rate limit) | Ogółem matches |
 
 How good was the v0 seed? Voivodeship totals of v0's powiat estimates
 against the true Tabl. 10 cells (Nowogródzkie):
@@ -136,25 +139,40 @@ is fitted as two parts: 45 powiats so far.
 
 Current national totals (thousands; 6 December, after the Silesian
 recalibration of `silesia_rc_polish_to_de`, `docs/sources_and_parameters.md`
-section 4):
+section 4, and the Tabl. 10 seeds of Stanisławów and Tarnopol):
 
 | group | census literal | polish_max | best | minority_max | range |
 |---|---:|---:|---:|---:|---|
-| Poles | 21,999 | 22,323 | 20,796 | 19,823 | 19.8–22.3 M |
-| Ukrainians (incl. Ruthenians) | 4,439 | 4,215 | 4,810 | 5,489 | 4.2–5.5 M |
-| Belarusians | 990 | 890 | 1,314 | 2,172 | 0.9–2.2 M |
+| Poles | 21,999 | 22,189 | 20,778 | 19,944 | 19.9–22.2 M |
+| Ukrainians (incl. Ruthenians) | 4,441 | 4,352 | 4,826 | 5,369 | 4.35–5.38 M |
+| Belarusians | 990 | 890 | 1,315 | 2,172 | 0.9–2.2 M |
 | Polesians (tutejsi) | 708 | 708 | 708 | 0 | 0–0.7 M |
 | Jews | 2,735 | 2,735 | 3,131 | 3,131 | 2.7–3.1 M |
-| Germans | 741 | 741 | 886 | 990 | 0.74–1.00 M |
-| Lithuanians | 73 | 73 | 92 | 167 | 73–168 k |
-| Russians | 139 | 139 | 92 | 56 | 56–139 k |
+| Germans | 741 | 741 | 885 | 986 | 0.74–0.99 M |
+| Lithuanians | 73 | 73 | 92 | 168 | 73–168 k |
+| Russians | 139 | 139 | 93 | 56 | 56–139 k |
 
-Compared with v0, the Ukrainian range shrinks from 4.1–5.9 to 4.2–5.5
-million (mostly at its upper end, −0.37 million) and the Polish one from
-19.7–22.5 to 19.8–22.3 million; the best estimates hardly move. Adding the
-Lwów Tabl. 10 page alone moved both ends of both ranges by about 100,000. The Silesian recalibration (best 0.05 → 0.10,
-minority_max 0.20 → 0.18) moved about 51,000 people from Poles to Germans in
-the best estimate and 21,000 back at minority_max.
+The changes so far:
+
+- **Against v0.** The Ukrainian range shrinks from 4.1–5.9 to 4.35–5.38
+  million, and the Polish one from 19.7–22.5 to 19.9–22.2 million. The best
+  estimates hardly move.
+- **Lwów Tabl. 10.** The first page alone moved both ends of both ranges by
+  about 100,000.
+- **Silesian recalibration.** `silesia_rc_polish_to_de` went from 0.05 to
+  0.10 in best and from 0.20 to 0.18 at minority_max. This moved about
+  51,000 people from Poles to Germans in the best estimate, and 21,000 back
+  at minority_max.
+- **Stanisławów and Tarnopol Tabl. 10** (6 December). Until then these two
+  voivodeships ran on the guessed seed. It put 130,248 (Stanisławów) and
+  229,821 (Tarnopol) Greek Catholics in the Polish-mother-tongue cell, where
+  the tables print 65,097 and 157,219. It also gave 68,880 and 83,244 Roman
+  Catholics Ukrainian or Ruthenian, where the tables print 3,812 and 11,392.
+  The guessed seed thus inflated both disputed crossovers, which cancelled
+  in the margins. With the tables, the Ukrainian range narrows by about
+  0.13 million at each end. In the two voivodeships, Ukrainians now run
+  68.5–72.8 % (Stanisławów) and 44.7–54.4 % (Tarnopol), against 64.2–76.6 %
+  and 40.3–58.4 % before.
 
 ## v0 results (national totals, thousands)
 

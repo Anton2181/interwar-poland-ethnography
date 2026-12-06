@@ -17,7 +17,8 @@ tongue) are known to under-count minorities in contested areas. This project:
 | `scripts/model_v0.py` | IPF cross-table estimate + identity reallocation |
 | `scripts/make_maps_v0.py` | static small-multiple maps |
 | `scripts/table_ocr.py`, `page_pipeline.py`, `validate_blocks.py`, `run_tables.py` | OCR of the 1931 census tables (Tabl. 10–12) with arithmetic verification (r = m + k, totals = sum of columns) |
-| `scripts/assemble_tabl10.py` | voivodeship religion × mother-tongue cross-tables (Tabl. 10) with section, sum, parent-bound and external-anchor checks |
+| `scripts/assemble_tabl10.py`, `config/tabl10_manual.csv` | voivodeship religion × mother-tongue cross-tables (Tabl. 10) with section, sum, parent-bound and external-anchor checks; blocks the OCR could not read are taken from the hand-read razem rows (Stanisławów towns, Tarnopol all areas), each checked to add up |
+| `scripts/queue_tabl10_galicia.sh` | fetch the Tarnopol Tabl. 10 pages from Commons (rate-limited) and OCR them with the rest of Lwów's |
 | `scripts/assemble_powiat_tables.py` | per-powiat Tabl. 11 (religion) and 12 (mother tongue), all areas / towns / countryside, matched to the district dataset |
 | `scripts/skorowidz_ocr.py`, `skorowidz_assemble.py` | 1921 locality gazetteer (*Skorowidz miejscowości*): row OCR verified by pop = men + women = Σ religion = Σ nationality; gmina totals check; `--skew-retry` re-reads badly verified pages at other skew estimates; `--below-retry` re-reads pages whose last rows fell under the detected table bottom |
 | `scripts/finish_volume.sh` | after a volume is OCR'd: repair pages read by older code (`--below-retry`), `--skew-retry`, relabel, digit heights (Poznań, Pomorze), assemble, geocode |

@@ -168,7 +168,8 @@ in the secondary literature (*source to pin down before citing*).
 Calibration sources still to be digitised:
 
 * Kubijovyč's 1939 estimates for Galicia ("Etnichni hrupy pivdenno-zakhidnoi
-  Ukrainy", 1983, built on church records and the 1931 census), gmina-level;
+  Ukrainy", 1983; first edition London–Munich 1953), by village; only its
+  totals are in hand (below);
 * the Greek Catholic diocesan schematisms (number of faithful per parish);
 * the 1944–46 population exchange, which recorded people who registered
   for resettlement to Poland or to Soviet Ukraine.
@@ -208,7 +209,104 @@ nothing. These figures bound the 1921 *declarations*; how many of those
 people saw themselves as Poles is what `gc_polish_to_ukr` stands for, and
 needs the sources listed above.
 
-Status: **assumed** (0 / 0.5 / 0.9).
+### 1931, by voivodeship (Tabl. 10)
+
+Tabl. 10 of each voivodeship volume cross-tabulates religion by mother tongue,
+for all areas, towns and countryside. For Lwów it is read by OCR. For
+Stanisławów and Tarnopol, where the OCR failed on most blocks, the razem rows
+were read from the scan, and each row and each column adds up
+(`config/tabl10_manual.csv`). The Greek Catholics with Polish mother tongue:
+
+| 1931 | Greek Catholics | Polish mother tongue | in towns | in the countryside | 1921, declaring Polish: at least – at most |
+|---|---:|---:|---:|---:|---|
+| Lwów voiv. (without Lwów city) | 1,255,592 | 236,851 (18.9 %) | 34.7 % of 88,502 | 17.7 % of 1,167,090 | 13.4 – 37.3 % |
+| Stanisławów voiv. | 1,079,019 | 65,097 (6.0 %) | 13.2 % of 99,610 | 5.3 % of 979,409 | 5.2 – 22.4 % |
+| Tarnopol voiv. | 871,971 | 157,219 (18.0 %) | not yet read | not yet read | 15.7 – 51.2 % |
+
+Roman Catholics with Ukrainian or Ruthenian mother tongue are few: 6,413 in
+Lwów (0.5 % of them), 3,812 in Stanisławów (1.5 %) and 11,392 in Tarnopol
+(1.9 %).
+
+The table supports three conclusions:
+
+- **No more than in 1921.** In each voivodeship, the 1931 share is just
+  above the 1921 lower bound. The 1921 bound is the least mixing the village
+  figures allow, so the real 1921 share was at least that. Under the
+  nationality question of 1921, then, at least as many Greek Catholics were
+  recorded as Poles as were recorded with Polish mother tongue in 1931. If
+  enumerators wrote Ukrainians down as Poles, they did so in 1921 as well,
+  and at least as often. Both censuses were taken by the Polish
+  administration, so this does not settle what the declarations meant.
+- **Mostly in towns.** In the towns the share is two to three times the
+  rural one. This fits the Polish reading (an urban lower middle class, mixed
+  marriages) and also stronger pressure in towns.
+- **The guessed seed was wrong.** Before Tabl. 10, Stanisławów and Tarnopol
+  ran on a guessed seed. It doubled the Polish-speaking Greek Catholics in
+  Stanisławów and put 69,000–83,000 Ruthenian-speaking Roman Catholics in
+  each voivodeship, against the 3,800–11,400 printed (`docs/model_v0.md`).
+
+### Kubijovyč's 1939 estimate (as quoted)
+
+The book itself could not be read from here:
+
+- the national library's copy (irbis-nbuv.gov.ua) is behind a Cloudflare
+  challenge;
+- academia.edu refuses automated requests;
+- the Issuu copy is gone;
+- Diasporiana gates automated clients.
+
+Its totals are quoted in *Галичина в етнополітичному вимірі* (IPiEND NAN
+Ukrainy, Kyiv 2017, p. 29), citing Kubijovyč 1983, p. 14. For "Ukrainian
+Galicia" within the Lwów, Stanisławów and Tarnopol voivodeships, 5,824,100
+people on 1 January 1939:
+
+| Group | People | Share |
+|---|---:|---:|
+| Ukrainians (Ukrainian-speaking) | 3,727,000 | 64.1 % |
+| Ukrainians (Polish-speaking) | 16,300 | 0.3 % |
+| Poles | 874,700 | 15 % |
+| Polish colonists | 73,200 | 1.2 % |
+| latynnyky | 514,300 | 8.8 % |
+| Jews | 569,400 | 9.8 % |
+| others | 49,200 | 0.8 % |
+
+By voivodeship he gives Ukrainians, Poles and Jews as follows:
+
+| Voivodeship | Ukrainians | Poles | Jews |
+|---|---:|---:|---:|
+| Lwów (his part) | 58 % | 29 % | 13 % |
+| Tarnopol | 61 % | 30 % | 8 % |
+| Stanisławów | 75 % | 15 % | 9 % |
+
+Weighted, these shares reproduce his totals only if the latynnyky are
+counted with the Poles. A description of the book found in a web search, not
+checked against the book itself, says it built on the 1910, 1921 and 1931
+censuses and on church statistics of 1932–1939.
+
+Against the census and the model, where the voivodeship lies wholly in his
+area:
+
+| | Kubijovyč 1939, Ukrainians | Greek Catholics, 1931 census | model, Ukrainians: polish_max – minority_max (best) |
+|---|---:|---:|---|
+| Stanisławów | 75 % | 72.9 % | 68.5 – 72.8 % (70.8 %) |
+| Tarnopol | 61 % | 54.5 % | 44.7 – 54.4 % (50.0 %) |
+
+His Ukrainians exceed the census's Greek Catholics, by 6.5 points in
+Tarnopol. So his figure is not a reading of `gc_polish_to_ukr`: even counting
+every Greek Catholic as a Ukrainian stays at the Greek Catholic share. He
+corrects the religious count itself, presumably by the church statistics.
+Growth from 1931 to 1939 cannot make up 6.5 points.
+
+The model takes the census's religion as its anchor, so it does not reach
+his figures. Reaching them would take a parameter for Greek Catholics whom
+the census recorded under another religion. Only his estimate supports one
+so far. The Greek Catholic schematisms (faithful per parish, 1930s) would
+test it, and his 58 powiat tables would allow a powiat-by-powiat comparison,
+if a copy can be had.
+
+Status: **assumed** (0 / 0.5 / 0.9). The cell it applies to is now observed
+in all three voivodeships (in Tarnopol for all areas only). Kubijovyč lies
+beyond the upper end, for the reason above.
 
 ## 4. Upper Silesia: Polish speakers with German identity (`silesia_rc_polish_to_de`)
 
@@ -329,3 +427,10 @@ weighted by the 1930 vote.
   demograficzne* [in:] *Województwo śląskie*.
 * Wikipedia: *May 1930 Silesian Parliament election*, *November 1930
   Silesian Parliament election*.
+* Kotyhorenko V. O. et al., *Галичина в етнополітичному вимірі* (IPiEND NAN
+  Ukrainy, Kyiv 2017), p. 29, quoting V. Kubijovyč, *Етнічні групи
+  південнозахідної України (Галичини) на 1.1.1939* (Wiesbaden 1983), p. 14;
+  ipiend.gov.ua/wp-content/uploads/2018/07/galychyna_218.pdf.
+* GUS, *Drugi Powszechny Spis Ludności z dn. 9 XII 1931 r.*, volumes for the
+  Lwów, Stanisławów and Tarnopol voivodeships, Tabl. 10 (page images from
+  Wikimedia Commons).

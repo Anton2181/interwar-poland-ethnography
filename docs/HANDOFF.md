@@ -173,6 +173,10 @@ also check that each column of the religion rows adds up to the section's
    the Galician towns and countryside seeds of Tabl. 10 have no effect. This
    is where the Polish-speaking Greek Catholics are concentrated in towns,
    at 1.7–2.5 times the rural share. Use `assemble_powiat_tables.py`.
+   - Started on 6 December. Lwów p. 68 is OCR'd, with 12 of 17 blocks
+     verified. Lwów pp. 69–76 are still to OCR. The Tabl. 11/12 pages are
+     Lwów pp. 68–76 and Stanisławów pp. 56–59 (p. 57 must be fetched
+     again). For Tarnopol, the pages after p. 59 are not fetched yet.
 2. **Lubelskie and Krakowskie Tabl. 10.** Their thumbnails are not fetched
    yet; the slugs are in `data/raw/census1931/urls.tsv`.
    - Lublin matters for the Chełm and Podlasie Orthodox: the Ukrainian and

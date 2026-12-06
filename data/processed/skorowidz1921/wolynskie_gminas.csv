@@ -85,7 +85,7 @@ Równe,Bereźne,p-062,True,91,5,0,25201,25201,False,False,0,"{""bld"": -52, ""bl
 Równe,Buhryn,p-063,True,44,4,0,15097,15097,False,False,0,"{""bld"": -184, ""rel_rc"": -1, ""rel_orth"": 1, ""nat_pl"": -8, ""nat_rus"": -2, ""nat_oth"": 10}"
 Równe,,p-063,True,59,3,0,12761,12558,False,False,0,"{""bld"": 1938, ""pop"": -203, ""m"": -8, ""k"": -196, ""rel_orth"": -204, ""nat_rus"": -204}"
 Równe,Dziatkowicze,p-064,True,61,2,0,19001,19005,False,False,0,"{""bld"": 48, ""bld_oth"": 29, ""pop"": 4, ""nat_pl"": 19, ""nat_rus"": -20, ""nat_de"": 17, ""nat_jew"": -15, ""nat_oth"": -1}"
-Równe,Hoszeza,p-065,True,30,13,0,13196,56280,False,False,0,"{""bld"": -669, ""bld_oth"": 8, ""pop"": 43084, ""m"": 304, ""k"": 858, ""rel_rc"": 11, ""rel_orth"": -225, ""rel_ev"": -5, ""rel_jew"": -6, ""nat_pl"": -12, ""nat_rus"": -482, ""nat_de"": -4, ""nat_jew"": -29, ""nat_oth"": -23}"
+Równe,Hoszeza,p-065,True,30,12,0,13196,16648,False,False,1,"{""bld"": -689, ""bld_oth"": 9, ""pop"": 3452, ""m"": 83, ""k"": 937, ""rel_rc"": 13, ""rel_orth"": 2139, ""rel_ev"": -5, ""rel_jew"": -4, ""nat_pl"": -10, ""nat_rus"": 1878, ""nat_de"": -4, ""nat_jew"": -27, ""nat_oth"": -19}"
 Równe,Klewań,p-066,True,55,3,0,15729,15729,False,False,0,"{""bld"": 436, ""bld_oth"": -12, ""rel_rc"": -6, ""rel_ev"": 6}"
 Równe,Korzee,p-066,True,25,0,0,14188,14188,False,False,0,"{""bld"": -121, ""bld_oth"": 9, ""nat_jew"": 3, ""nat_oth"": -3}"
 Równe,Kostopol,p-067,True,62,4,0,13005,12524,False,False,0,"{""bld"": -13, ""pop"": -481, ""m"": -131, ""k"": -743, ""rel_rc"": -30, ""rel_orth"": -1327, ""rel_ev"": -52, ""rel_jew"": -2, ""nat_pl"": -36, ""nat_rus"": -652, ""nat_de"": -66, ""nat_jew"": -4, ""nat_oth"": 32}"

@@ -219,13 +219,20 @@ powiat each group lived.
      gazetteer's 1921 people of the gmina are 50–160 % of the index's 1921
      figure; outside that, the gmina was redrawn by 1932, or the match is
      wrong.
-   - About 78 % of the 1921 people are matched (Wilno and Polesie volumes
-     57–67 %, where gminas were most often redrawn). About 3.6 % of the
-     people move between localities compared with growth at the powiat's
-     pace. Brześć falls from 63,282 to 48,150, against 48,431 counted in
-     1931; Pińsk falls from 44,222 to 29,613 and Baranowicze from 36,593 to
-     23,469. Fast-growing suburbs and resorts rise: Wawer, Chojny, Obłuże,
-     Białowieża.
+   - 78 % of the localities and 86 % of their 1921 people are matched
+     (the large cities, alone in their city counties, count here but gain
+     nothing from it). The Wilno, Polesie and Nowogródek volumes match
+     least (59, 67 and 70 % of their people), where gminas were most often
+     redrawn. About 3.8 % of the people move between localities compared
+     with growth at the powiat's pace. Brześć falls from 63,282 to 48,177,
+     against 48,431 counted in 1931; Pińsk from 44,222 to 29,613 (31,913
+     counted) and Baranowicze from 36,593 to 23,469 (22,893). Fast-growing
+     suburbs and resorts rise: Wawer, Chojny, Obłuże, Białowieża.
+   - The match is also a check on the 1921 data: a town whose 1921 figure
+     fits another town of the index is misnamed or misplaced. It found the
+     Pułtusk towns read one row low, Kamienna (Skarżysko-Kamienna) placed at
+     a village of the next powiat, and Rudki and Komarno swapped in the
+     index (`docs/skorowidz1921.md`, `docs/gmin1931.md`).
    - Within a gmina every village still grows alike, and a town that the
      index lists with its suburbs (Borysław) is not matched.
 4. **Coverage** is the located 1921 people over the powiat's 1921

@@ -134,15 +134,16 @@ def main():
              f'{n_loc:,} localities in {n_pw} powiats, {total31 / 1e6:.1f} million people in 1931. Each locality\'s '
              '1921 religion and declared nationality are re-estimated with the powiat model, which corrects for the '
              'groups the censuses are known to under-count (religion as the anchor), and scaled to the model\'s 1931 '
-             f'powiat totals. One dot = {DOT} people, spread around the locality (positions within it are '
+             'powiat totals, each locality growing from 1921 as its own gmina did where the 1931 gmina index has it. '
+             f'One dot = {DOT} people, spread around the locality (positions within it are '
              'illustrative). Dark: counted in the group under every scenario; light: the people the scenarios '
              'disagree on. Wilno land and Upper Silesia (no 1921 census): 1931 gminas, each spread over its own '
              'area, with its powiat\'s composition. Lines: voivodeships, 1934.', fontsize=10, color=INK2, va='top', wrap=True)
-    fig.text(0.01, 0.12 / H, 'Sources: GUS, Skorowidz miejscowości RP (1921 census by locality, OCR verified row by '
-             'row); GUS, Skorowidz gmin RP 1931 (Wilno land, Upper Silesia); GUS, 1931 census (powiat religion and mother tongue); '
-             'Kiljański, Interwar Poland database '
-             f'(boundaries); GeoNames (CC BY). Model: scenarios in config/scenarios.yaml. Provisional; {stamp}.',
-             fontsize=8, color=INK2)
+    fig.text(0.01, 0.06 / H, 'Sources: GUS, Skorowidz miejscowości RP (1921, by locality, OCR checked row by row); '
+             'GUS, Skorowidz gmin RP 1931 (gmina growth; Wilno land, Upper Silesia); GUS, 1931 census (powiat religion, '
+             'mother tongue);\nKiljański, Interwar Poland database (boundaries); GeoNames (CC BY). '
+             f'Model: config/scenarios.yaml. Provisional; {stamp}.',
+             fontsize=8, color=INK2, va='bottom')
     fig.subplots_adjust(left=0.005, right=0.995, top=1 - 1.7 / H, bottom=0.35 / H, wspace=0.02,
                         hspace=0.62 / (ph - 0.62))
     od = os.path.join(ROOT, 'outputs', 'maps'); os.makedirs(od, exist_ok=True)

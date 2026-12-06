@@ -24,6 +24,7 @@ tongue) are known to under-count minorities in contested areas. This project:
 | `scripts/skorowidz_digits.py` | type size of each row's figures (Poznań, Pomorze: communes in large type, their parts in small type), cached per page for the assembler |
 | `config/skorowidz1921_fixes.csv` | scan-checked corrections for large places (garbled names, rows read one off, totals read as towns, misread powiat names), applied by the assembler |
 | `scripts/downscale_localities.py` | the powiat model downscaled to the 1921 localities: per-locality religion x language fit to its 1921 margins (seeded by the powiat's 1931 cells), the model's identity rules per scenario, then fitted to the powiat's 1931 group totals (work in progress) |
+| `scripts/make_locality_map_1931.py` | map of the corrected 1931 estimate by locality: one panel per group, dark = in the group under every scenario, light = what the scenarios disagree on → `outputs/maps/localities_1931_estimate.png` |
 | `scripts/geocode_localities.py` | 1921 localities → GeoNames points (Polish/Cyrillic phonetic keys, powiat and gmina constraints) |
 | `scripts/queue_census.sh`, `queue_census2.sh`, `queue_skorowidz.sh` | resumable OCR queues (`--redo-before=<time>` redoes only pages written by older code) |
 | `scripts/tess_capi.py`, `check_tess_capi.py` | in-process tesseract (system libtesseract via ctypes), ~25x faster than one process per cell; the check compares it with the command line on real cells |

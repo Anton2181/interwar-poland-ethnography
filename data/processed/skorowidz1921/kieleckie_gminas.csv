@@ -10,7 +10,7 @@ Będzin,Łosień,p-016,True,18,0,1,4787,4787,False,True,0,"{""bld"": 3}"
 Będzin,Mierzęcice,p-016,True,23,1,0,7490,5640,False,False,0,"{""bld"": -306, ""pop"": -1850, ""m"": -873, ""k"": -977, ""rel_rc"": -1851, ""rel_ev"": -1, ""rel_ochr"": 4, ""rel_jew"": -2, ""nat_pl"": -1862, ""nat_jew"": -2, ""nat_oth"": 14}"
 Będzin,Mrzygłód,p-017,False,9,7,0,2335,1571,False,False,0,"{""bld"": -3, ""bld_oth"": 4, ""pop"": -764, ""m"": 472, ""k"": -3699, ""rel_rc"": 544, ""rel_ochr"": 11, ""rel_jew"": 15, ""nat_pl"": 1720, ""nat_oth"": 1}"
 Będzin,Niegowa,p-017,True,36,2,0,6284,6284,False,True,1,"{""bld"": -9}"
-Będzin,Niwka,p-017,False,9,9,0,211,9311,False,False,0,"{""bld"": 81, ""bld_oth"": 6, ""pop"": 9100, ""m"": 629, ""k"": 1265, ""rel_rc"": 914, ""rel_ev"": 16, ""rel_ochr"": 8, ""rel_jew"": 97, ""nat_pl"": 8133, ""nat_de"": 4, ""nat_jew"": 32, ""nat_oth"": 16}"
+Będzin,Niwka,p-017,False,9,8,0,211,9311,False,False,1,"{""bld"": 81, ""bld_oth"": 5, ""pop"": 9100, ""m"": 2884, ""k"": 3799, ""rel_rc"": 5594, ""rel_ev"": 31, ""rel_ochr"": 16, ""rel_jew"": 382, ""nat_pl"": 11377, ""nat_de"": 8, ""nat_jew"": 64, ""nat_oth"": 23}"
 Będzin,Olkusko-Siewierska,p-018,True,41,2,0,37150,37150,False,False,0,"{""bld"": -47, ""rel_ev"": -2, ""rel_onchr"": 2}"
 Będzin,Ożarowice,p-018,True,31,0,0,5112,5112,False,True,0,"{""bld"": 346}"
 Będzin,Pińczyce,p-019,True,25,0,1,5581,5581,True,True,0,{}
@@ -93,7 +93,7 @@ Kielce,Piekoszów,p-050,True,39,1,0,7778,7778,False,False,0,"{""bld"": -127, ""b
 Kielce,Samsonów,p-051,True,53,0,1,11470,11470,True,True,0,{}
 Kielce,Słupia Nowa,p-051,True,22,0,1,5870,5870,True,True,0,{}
 Kielce,Snochowice,p-052,True,43,2,0,5913,5913,False,True,0,"{""bld"": -73, ""bld_oth"": 5}"
-Kielce,Suchedniów,p-052,False,23,10,0,11535,32919,False,False,0,"{""bld"": -123, ""pop"": 21384, ""m"": -1532, ""k"": -1704, ""rel_rc"": 896, ""rel_ochr"": 15, ""rel_jew"": 2, ""rel_onchr"": -1, ""nat_pl"": -796, ""nat_jew"": 994, ""nat_oth"": 8}"
+Kielce,Suchedniów,p-052,False,23,9,0,11535,10784,False,False,1,"{""bld"": -138, ""pop"": -751, ""m"": -358, ""k"": -449, ""rel_rc"": -739, ""rel_ochr"": 15, ""rel_jew"": 92, ""rel_onchr"": -1, ""nat_pl"": 1659, ""nat_jew"": 994, ""nat_oth"": 8}"
 Kielce,Szczecno,p-053,True,33,0,0,4447,4447,False,False,0,"{""bld"": -46, ""nat_pl"": 10, ""nat_jew"": -10}"
 Kielce,Zajączków,p-053,True,30,0,1,3952,3952,False,True,0,"{""bld"": 211}"
 Końskie,Blizin,p-054,True,31,0,0,7728,7723,False,False,0,"{""bld"": 1090, ""bld_oth"": -1, ""pop"": -5, ""k"": -5, ""rel_ochr"": -5, ""nat_jew"": -1, ""nat_oth"": -4}"
@@ -184,7 +184,7 @@ Opatów,Łagów,p-094,True,19,2,0,6292,6340,False,False,0,"{""bld"": -11, ""pop"
 Opatów,Malkowice,p-095,True,74,7,0,6012,6022,False,False,0,"{""bld"": 9, ""bld_oth"": 6, ""pop"": 10, ""m"": 5, ""k"": 4, ""rel_rc"": -2, ""rel_ochr"": 3, ""rel_onchr"": 14, ""nat_pl"": 3, ""nat_de"": 3, ""nat_jew"": 6, ""nat_unk"": 3}"
 Opatów,Modliborzyce,p-096,True,47,0,0,5881,5881,False,False,0,"{""bld"": -42, ""bld_oth"": 2, ""m"": -1, ""k"": 1}"
 Opatów,Opatów,p-096,True,61,0,0,6111,6110,False,False,0,"{""bld"": -38, ""pop"": -1, ""m"": -1, ""rel_rc"": -1, ""nat_pl"": -1}"
-Opatów,Ożarów,p-097,True,24,2,0,6122,6122,False,False,1,"{""k"": -1080, ""rel_rc"": 1, ""rel_jew"": -2014, ""nat_pl"": -69, ""nat_jew"": -1948}"
+Opatów,Ożarów,p-097,True,24,0,1,6122,6122,True,True,2,{}
 Opatów,Piórków,p-097,False,7,1,0,3588,3610,False,False,0,"{""bld"": -100, ""pop"": 22, ""k"": -10000, ""rel_jew"": 25, ""nat_pl"": -4518, ""nat_jew"": 82}"
 Opatów,Rembów,p-098,True,42,2,0,7398,7398,False,False,0,"{""m"": -11, ""k"": 2000, ""rel_jew"": -1100, ""nat_jew"": -1112}"
 Opatów,Ruda Kościelna,p-098,True,35,3,0,4129,4129,False,False,0,"{""bld"": -36, ""bld_oth"": 1, ""rel_jew"": -11, ""nat_pl"": -209}"

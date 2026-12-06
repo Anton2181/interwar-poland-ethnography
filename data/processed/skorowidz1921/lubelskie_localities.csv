@@ -3119,7 +3119,7 @@ Krasnystaw,,p-067,65,Bartoszów,1. Bartoszów,folwark,False,,,,,,,,,,,,,,,,,,,Fa
 Krasnystaw,,p-067,66,Dąbrówka,2. Dąbrówka 4),lesniczowka,False,,,,,,,,,,,,,,,,,,,False,zero_pop_unread,,
 Krasnystaw,,p-067,68,E NmoczYSKA,E NmoczYSKA,folwark,False,1.0,0.0,48.0,19.0,29.0,46.0,2.0,0.0,0.0,0.0,0.0,0.0,48.0,0.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,
 Krasnystaw,,p-067,69,Dworzyska,"4, Dworzyska",wies,False,27.0,0.0,184.0,96.0,88.0,183.0,1.0,0.0,0.0,0.0,0.0,0.0,180.0,4.0,0.0,0.0,0.0,0.0,True,computed nat_pl,,
-Krasnystaw,,p-067,70,Izbica,3. Izbica,osada_mlynska,False,303.0,0.0,3085.0,1455.0,1630.0,222.0,1.0,0.0,0.0,929.0,0.0,0.0,183.0,1.0,0.0,0.0,0.0,0.0,False,unverified,,
+Krasnystaw,,p-067,70,Izbica,3. Izbica,osada_mlynska,False,303.0,1.0,3085.0,1455.0,1630.0,222.0,1.0,0.0,0.0,2862.0,0.0,0.0,457.0,1.0,0.0,2627.0,0.0,0.0,True,manual values,manual,
 Krasnystaw,,p-067,71,Izbica,6. Izbica,wies,False,113.0,0.0,856.0,409.0,454.0,8.0,0.0,0.0,0.0,0.0,0.0,0.0,407.0,1.0,0.0,2627.0,0.0,0.0,False,unverified,,
 Krasnystaw,,p-067,72,Izbica Iowa,5 Izbica Iowa,wies,False,24.0,2.0,10.0,1.0,9.0,10.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,9.0,0.0,0.0,True,computed rel_rc; computed nat_jew,,
 Krasnystaw,,p-067,73,Kryniczki,8. Kryniczki,wies,False,78.0,0.0,480.0,230.0,250.0,480.0,0.0,0.0,0.0,0.0,0.0,0.0,133.0,0.0,0.0,53.0,0.0,0.0,False,unverified,,

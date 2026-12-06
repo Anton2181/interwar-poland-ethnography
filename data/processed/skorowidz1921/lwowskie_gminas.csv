@@ -14,7 +14,7 @@ Dobromiil,III. Obszary dworskie,p-022,True,20,1,0,681.0,681,False,False,0,"{""bl
 Drohobycz,I. Miasta,p-023,True,3,0,0,56075.0,56075,False,True,1,"{""bld"": 23941}"
 Drohobycz,II. Gminy,p-023,True,76,1,0,106085.0,105385,False,False,0,"{""bld"": -7362, ""bld_oth"": -57, ""pop"": -700, ""m"": -110, ""k"": 450, ""rel_rc"": -828, ""rel_gc"": 110, ""rel_ev"": 798, ""rel_ochr"": -1, ""rel_jew"": -50, ""nat_pl"": 2, ""nat_de"": -2, ""nat_jew"": -1, ""nat_oth"": 1}"
 Drohobycz,III. Obszary dworskie,p-024,True,34,0,0,1103.0,1103,False,False,0,"{""bld"": 171, ""bld_oth"": -1, ""rel_rc"": 11, ""rel_gc"": -10, ""rel_jew"": -1, ""nat_pl"": 1, ""nat_rus"": -1}"
-Gródek Jagielloński,I. Miasta,p-024,True,2,0,1,12299.0,12299,True,True,0,{}
+Gródek Jagielloński,I. Miasta,p-024,True,2,0,1,12299.0,12299,True,True,1,{}
 Gródek Jagielloński,II. Gminy,p-025,True,68,0,0,58280.0,58280,False,False,0,"{""bld"": 257, ""bld_oth"": -23, ""rel_ev"": 10, ""rel_ochr"": -2, ""rel_jew"": -7, ""rel_onchr"": -1, ""nat_pl"": 61, ""nat_rus"": -60, ""nat_de"": -1}"
 Gródek Jagielloński,III. Obszary dworskie,p-026,True,45,0,0,1679.0,1679,False,False,0,"{""bld"": 224, ""rel_rc"": 3, ""rel_gc"": -3, ""nat_rus"": -1, ""nat_oth"": 1}"
 Jarosław,I. Miasta,p-026,True,3,0,0,23704.0,23704,False,True,0,"{""bld_oth"": -1}"
@@ -51,7 +51,7 @@ Przeworsk,I. Miasta,p-047,True,2,0,0,5767.0,5767,False,False,0,"{""rel_ochr"": 1
 Przeworsk,II. Gminy,p-047,True,47,1,0,51861.0,53176,False,False,0,"{""bld"": 5530, ""pop"": 1315, ""m"": 1265, ""k"": 544, ""rel_rc"": 1100, ""rel_ochr"": -2, ""rel_jew"": 8, ""nat_pl"": 1119, ""nat_rus"": 1, ""nat_de"": -1, ""nat_oth"": -3, ""nat_unk"": 1}"
 Przeworsk,III. Obszary dworskie,p-048,False,0,0,0,,0,,,0,{}
 Rawa Ruska,I. Miasta,p-048,True,3,0,0,15008.0,15008,False,False,0,"{""bld_oth"": -14, ""rel_ochr"": 2, ""rel_onchr"": -2}"
-Rawa Ruska,II. Gminy,p-048,True,82,6,0,88490.0,92297,False,False,0,"{""bld"": 3919, ""bld_oth"": -14, ""pop"": 3807, ""m"": 1765, ""k"": 2466, ""rel_rc"": -20, ""rel_gc"": 4409, ""rel_ochr"": 3, ""rel_jew"": -574, ""nat_pl"": 891, ""nat_rus"": 4869, ""nat_jew"": -567, ""nat_oth"": -2}"
+Rawa Ruska,II. Gminy,p-048,True,82,6,0,88490.0,92297,False,False,1,"{""bld"": 3919, ""bld_oth"": -14, ""pop"": 3807, ""m"": 1765, ""k"": 2466, ""rel_rc"": -20, ""rel_gc"": 4409, ""rel_ochr"": 3, ""rel_jew"": -574, ""nat_pl"": 891, ""nat_rus"": 4869, ""nat_jew"": -567, ""nat_oth"": -2}"
 Rawa Ruska,III. Obszary dworskie,p-049,True,48,0,0,3109.0,3109,False,False,0,"{""bld"": -55, ""bld_oth"": -2, ""rel_rc"": 3, ""rel_gc"": 1, ""rel_ev"": -4, ""rel_ochr"": -1, ""rel_jew"": 1, ""nat_pl"": 1, ""nat_rus"": 1, ""nat_de"": -1, ""nat_oth"": -1}"
 Rudki,I. Miasta,p-050,True,2,0,0,8461.0,8461,True,True,0,{}
 Rudki,II. Gminy,p-050,True,74,3,0,64006.0,64602,False,False,0,"{""bld"": 4414, ""bld_oth"": -2, ""pop"": 596, ""m"": 188, ""k"": 777, ""rel_rc"": 327, ""rel_gc"": 153, ""rel_ev"": -1, ""rel_ochr"": -3, ""rel_jew"": 14, ""nat_pl"": 269, ""nat_rus"": 319, ""nat_jew"": -5, ""nat_oth"": -1, ""nat_unk"": -1}"

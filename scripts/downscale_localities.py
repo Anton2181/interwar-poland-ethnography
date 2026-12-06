@@ -86,12 +86,12 @@ def load_localities():
         d['vol'] = vol
         relc = [c for c in REL1921 if c in d]
         natc = [c for c in d.columns if c.startswith('nat_')]
-        d['rel_ok'] = (d[relc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5
-        d['nat_ok'] = ((d[natc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5) & \
+        d['ok_rel'] = (d[relc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5
+        d['ok_nat'] = ((d[natc].fillna(0).sum(axis=1) - d['pop']).abs() < 0.5) & \
                       (d[[c for c in natc if c != 'nat_unk']].fillna(0).sum(axis=1) > 0)
         for p, v in d.groupby('powiat')['pop'].sum().items():
             tot[(vol, p)] = v
-        out.append(d[d.rel_ok | d.nat_ok])
+        out.append(d[d.ok_rel | d.ok_nat])
     return out, tot
 
 
@@ -195,7 +195,7 @@ def main():
         # "not stated" spread like the stated nationalities
         N *= np.divide(pop, N.sum(1), out=np.zeros_like(pop), where=N.sum(1) > 0)[:, None]
         S = np.stack([seeds[p] for p in d.powiat34])
-        m = fit(S, pop, R, N, member, d.rel_ok.to_numpy(), d.nat_ok.to_numpy())
+        m = fit(S, pop, R, N, member, d.ok_rel.to_numpy(), d.ok_nat.to_numpy())
         d = d.reset_index(drop=True)
         # people each located row stands for: its 1921 powiat's consistent
         # population over the part of it located and used here

@@ -314,6 +314,23 @@ A page whose stored result is an error is tried again on the next run.
   read so far it finds 16 such rows, after which every row but Kraków city
   (183,706) falls inside a section; in the three eastern volumes it finds
   none.
+* **City counties outside Galicia:** a "Miasto X" row of 10,000 or more
+  people that does not stand in a powiat's town section is a city county
+  printed between two powiats, as in Galicia. Łódź city (451,974, p-073)
+  had been filed under the last gmina of Łęczyca (573,922 against about
+  122,000).
+* **Manual fixes** (`config/skorowidz1921_fixes.csv`, `manual_fixes`): a
+  short list of corrections for large places, each checked against the scan
+  and cited there: names OCR garbled or read one row off, gmina total rows
+  read as towns, misread powiat names. On Kielce p-014 the name column was
+  read one row below the figures, so Będzin's 27,855 people stood under
+  "Czeladź", and Sosnowiec's 86,497 under "OK Zawiarnia". The five towns are
+  renamed. Gm. Bejsce's total row (5,131) had been read as a town of
+  Pińczów, counting its people twice. In Łódź the running heads read
+  "Koónih" (two pages of Konin), "Łódł" and "Śleradz". The one-row shift of
+  Kielce p-014 may occur elsewhere: it is caught only where it garbles a
+  name badly enough not to geocode, and a village under its neighbour's name
+  is placed within the same gmina.
 * Only each volume's table pages are assembled (`TABLE_PAGES`): the
   alphabetical index at the end of a volume OCRs as phantom rows (Polesie
   p-076–094 added about 75,000 people).
@@ -337,6 +354,15 @@ Belarusian, Russian and Ukrainian:
   "Bol'shie Motykaly";
 * if nothing matches, the name without its modifier ("core name") is tried;
   the point is then the main village's.
+
+Town markers are stripped before matching ("M-to Lwów", "Bochnia, m-to",
+"Lubaczów. m to.", "Komarno, in-to", "Borysław, wieś"). Before that fix,
+Lwów city (219,388) and many Galician towns did not match or matched a
+village (Krosno → Mała Krasna, Sambor → Staryi Sambir). A town takes the
+most populous of the near-equal candidates, and towns are left out of the
+gmina re-ranking below, since a powiat's town section is not one place
+(Lida had been flagged `far`). Located population rose from 76.7 to 89.8 %
+in Lwów, 84.2 to 91.1 % in Kraków and 86.8 to 94.0 % in Kielce.
 
 Ambiguous matches are re-ranked by distance to the median position of the
 gmina's confident matches; a match over 40 km from it is flagged `far` and
@@ -420,10 +446,17 @@ badly verified pages at other skews, and assembles and geocodes the volume
   outside the 1921 census).
 * Kielce (finished 5 December): 9,581 locality rows, 134 of 307
   gminas match their printed totals in every population column; consistent
-  rows 2,511,182 against 2,535,898 in the 1921 census as commonly cited
-  (99.0 %). Some gminas are folded into their neighbours by missed gmina
+  rows 2,506,051 against 2,535,898 in the 1921 census as commonly cited
+  (98.8 %; 2,511,182 before Gm. Bejsce's total row, read as a town, was
+  taken out). Some gminas are folded into their neighbours by missed gmina
   headings (Suchedniów 32,919 against 11,535 printed, Osiek 18,458 against
   8,394), which leaves the totals as they are.
+* Łódź (finished 5 December): 9,016 locality rows, 105 of 239 gminas match
+  their printed totals; consistent rows 2,266,955 against 2,252,769 in the
+  base table (+0.6 %). Per powiat the volume agrees with the base table
+  where boundaries did not change (Łęczyca 121,948 against 122,422, Brzeziny
+  123,616 against 125,529, Piotrków 196,752 against 197,285), once Łódź city
+  is its own unit.
 
 ## Known limits
 

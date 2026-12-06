@@ -1,8 +1,8 @@
 powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
-Biafa,I. Miasta,p-019,True,1,0,0,7746,7746,False,True,0,"{""bld"": -388}"
-Biafa,II. Gminy,p-019,True,28,1,0,43531,39936,False,False,0,"{""bld"": 1894, ""bld_oth"": 5, ""pop"": -3595, ""m"": -1674, ""k"": -1921, ""rel_rc"": -3578, ""rel_gc"": 9, ""rel_ev"": -12, ""rel_ochr"": -2, ""rel_jew"": -14, ""rel_onchr"": 2, ""nat_pl"": -3576, ""nat_de"": -15, ""nat_jew"": -4}"
-Biafa,I. Miasta,p-019,True,2,0,0,7525,7525,False,True,0,"{""bld"": 6368}"
-Biafa,II. Gminy,p-019,True,18,0,1,22329,22329,True,True,0,{}
+Bochnia,I. Miasta,p-019,True,1,0,0,7746,7746,False,True,0,"{""bld"": -388}"
+Bochnia,II. Gminy,p-019,True,28,1,0,43531,39936,False,False,0,"{""bld"": 1894, ""bld_oth"": 5, ""pop"": -3595, ""m"": -1674, ""k"": -1921, ""rel_rc"": -3578, ""rel_gc"": 9, ""rel_ev"": -12, ""rel_ochr"": -2, ""rel_jew"": -14, ""rel_onchr"": 2, ""nat_pl"": -3576, ""nat_de"": -15, ""nat_jew"": -4}"
+Bochnia,I. Miasta,p-019,True,2,0,0,7525,7525,False,True,0,"{""bld"": 6368}"
+Bochnia,II. Gminy,p-019,True,18,0,1,22329,22329,True,True,0,{}
 Bochnia,I. Miasta,p-020,True,2,0,0,12390,12390,False,False,0,"{""bld"": 2665, ""rel_ochr"": 1, ""rel_onchr"": -1, ""nat_rus"": 7, ""nat_oth"": -7}"
 Bochnia,II. Gminy,p-020,True,56,4,0,33588,33239,False,False,0,"{""bld"": 7171, ""bld_oth"": 3, ""pop"": -349, ""m"": -154, ""k"": -1163, ""rel_rc"": -2161, ""rel_ochr"": 3, ""rel_jew"": -39, ""nat_pl"": -3058, ""nat_jew"": -44, ""nat_oth"": -7}"
 Bochnia,I. Miasta,p-021,True,1,0,0,4071,4071,False,False,0,"{""rel_rc"": -10, ""rel_gc"": 7, ""rel_ochr"": 3}"
@@ -62,9 +62,9 @@ Nowy Targ,I. Miasta,p-043,True,0,0,0,0,0,True,True,0,{}
 Nowy Targ,II. Gminy,p-043,True,16,0,1,14711,14711,False,True,0,"{""bld"": 39771, ""bld_oth"": 10}"
 Nowy Targ,I. Miasta,p-043,True,0,0,0,0,0,True,True,0,{}
 Nowy Targ,II. Gminy,p-043,True,48,6,0,17950,22984,False,False,0,"{""bld"": 3019, ""bld_oth"": 6, ""pop"": 5034, ""m"": 2504, ""k"": 2562, ""rel_rc"": 4914, ""rel_gc"": 2, ""rel_ochr"": 5, ""rel_jew"": 113, ""nat_pl"": 5020, ""nat_de"": 6, ""nat_oth"": -1}"
-Nowy Targ,I. Miasta,p-044,True,2,0,0,16879,16879,False,False,0,"{""bld"": 14334, ""bld_oth"": -50, ""nat_rus"": -5, ""nat_de"": 9, ""nat_jew"": -50, ""nat_oth"": 41, ""nat_unk"": 5}"
+Nowy Targ,I. Miasta,p-044,True,2,0,0,16879,16879,False,False,1,"{""bld"": 14334, ""bld_oth"": -50, ""nat_rus"": -5, ""nat_de"": 9, ""nat_jew"": -50, ""nat_oth"": 41, ""nat_unk"": 5}"
 Nowy Targ,II. Gminy,p-044,True,57,5,0,28921,32554,False,False,0,"{""bld"": 324385, ""bld_oth"": 4, ""pop"": 3633, ""m"": 1763, ""k"": 1870, ""rel_rc"": 3627, ""rel_jew"": 6, ""nat_pl"": 3638, ""nat_jew"": -5}"
-Oświęcim,I. Miasta,p-045,True,2,0,0,12187,12187,False,False,0,"{""rel_onchr"": -9, ""rel_unk"": 9}"
+Oświęcim,I. Miasta,p-045,True,2,0,0,12187,12187,False,False,1,"{""rel_onchr"": -9, ""rel_unk"": 9}"
 Oświęcim,II. Gminy,p-045,True,26,1,0,21348,22030,False,False,0,"{""bld"": 3523, ""bld_oth"": 1, ""pop"": 682, ""m"": 327, ""k"": 355, ""rel_rc"": 676, ""rel_gc"": -2, ""rel_ev"": 1, ""rel_jew"": 7, ""nat_pl"": 786, ""nat_rus"": -8, ""nat_jew"": -97, ""nat_oth"": 1}"
 Oświęcim,I. Miasta,p-045,True,1,0,0,1995,1995,False,False,0,"{""bld"": 2727, ""rel_ev"": 5, ""rel_unk"": -5, ""nat_rus"": 1, ""nat_oth"": -1}"
 Oświęcim,II. Gminy,p-045,True,21,0,0,16401,16401,False,False,0,"{""bld"": 4506, ""rel_gc"": 1, ""rel_ev"": 8, ""rel_ochr"": -9, ""nat_pl"": 1, ""nat_oth"": -1}"

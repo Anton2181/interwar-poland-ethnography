@@ -11,3 +11,6 @@ lwowskie,p-024,55,name,Gródek Jagielloński,"scan: 1. Gródek Jagielloński, m-
 lwowskie,p-048,47,name,Kamionka Wołoska,OCR 'Ia K amionka Wołoska'
 krakowskie,p-045,19,name,Oświęcim,OCR 'Ylswiacim m_tn'
 krakowskie,p-044,23,name,Nowy Targ,OCR 'Nowv Tarz. m-to'
+lodzkie,,,powiat,Koónih=Konin,"running heads p-051-052 misread; between Konin (p-044-050) and Łask, no other 1921 powiat"
+lodzkie,,,powiat,Łódł=Łódź,running heads misread
+lodzkie,,,powiat,Śleradz=Sieradz,running heads misread

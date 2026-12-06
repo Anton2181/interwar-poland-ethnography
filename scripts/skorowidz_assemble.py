@@ -85,18 +85,27 @@ def pkey(name):
 def manual_fixes(loc, tag):
     """config/skorowidz1921_fixes.csv: corrections checked against the scans,
     for large places only (names OCR garbled, or read one row off; gmina total
-    rows read as towns).  action 'name' sets the name, 'total' marks the row
-    as a total whose parts are listed (part_of = -1)."""
+    rows read as towns; misread powiat names).  action 'name' sets the name,
+    'total' marks the row as a total whose parts are listed (part_of = -1),
+    'powiat' renames a powiat everywhere ('old=new'; page and row empty)."""
     f = os.path.join(ROOT, 'config', 'skorowidz1921_fixes.csv')
     if not os.path.exists(f):
-        return loc
+        return loc, {}
     fx = pd.read_csv(f, dtype=str, keep_default_na=False)
     fx = fx[fx.volume == tag]
-    n = 0
+    n, ren = 0, {}
     for r in fx.itertuples():
-        m = (loc.page == r.page) & (loc.row == int(r.row))
-        if m.sum() != 1:
+        m = (loc.page == r.page) & (loc.row == int(r.row or -1))
+        if r.action != 'powiat' and m.sum() != 1:
             print(f'{tag}: fix {r.page} row {r.row} matches {m.sum()} rows: skipped')
+            continue
+        if r.action == 'powiat':                  # a misread powiat name: every row
+            old, new = r.value.split('=')
+            k = (loc.powiat == old).sum()
+            loc.loc[loc.powiat == old, 'powiat'] = new
+            ren[old] = new
+            print(f'{tag}: powiat {old!r} -> {new!r} ({k} rows)')
+            n += 1
             continue
         if r.action == 'name':
             loc.loc[m, 'name'] = r.value
@@ -106,7 +115,7 @@ def manual_fixes(loc, tag):
         n += 1
     if n:
         print(f'{tag}: {n} manual fixes (config/skorowidz1921_fixes.csv)')
-    return loc
+    return loc, ren
 
 
 def misread_powiats(loc, heads, tag=''):
@@ -631,10 +640,12 @@ def main():
                 # pages OCR'd before zero_ok existed: an all-zero repair of unread cells
                 v = r['values'] = [None] * len(NUMCOLS)
                 r['verified'], r['method'] = False, 'zero_pop_unread'
-            if (layout in GALICIAN and CITY.match(r['label']) and v and (v[2] or 0) >= 10000
-                    and (gmina in ('II. Gminy', 'III. Obszary dworskie') or powiat is None)):
+            if (CITY.match(r['label']) and v and (v[2] or 0) >= 10000
+                    and ((layout in GALICIAN and (gmina in ('II. Gminy', 'III. Obszary dworskie') or powiat is None))
+                         or (layout not in GALICIAN and gmina != '(towns)'))):
                 # a city county printed between two powiats ('M-to Lwów', then its
-                # districts, then '13. Pow. Lwów'): its own unit, not the last section
+                # districts, then '13. Pow. Lwów'; Łódź p-073 'Miasto Łódź' after the
+                # last gmina of Łęczyca): its own unit, not the last section
                 city = CITY_PREFIX.sub('', clean_name(r['label']) or r['name'])
                 powiat, gmina, kind = f"{city} (miasto)", '(towns)', 'town'
             if POW_HEAD.search(r['label']):
@@ -684,7 +695,9 @@ def main():
     loc = loc.drop(columns='digit_h')
     if layout in GALICIAN:
         loc = mark_city_districts(loc)
-    loc = manual_fixes(loc, tag)
+    loc, ren = manual_fixes(loc, tag)
+    for g in gminas + powiat_rows:
+        g['powiat'] = ren.get(g['powiat'], g['powiat'])
     out = []
     for gi, g in enumerate(gminas):
         pv = g['printed']

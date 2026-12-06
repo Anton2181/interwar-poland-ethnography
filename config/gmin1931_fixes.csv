@@ -1,12 +1,59 @@
-page,section,name,field,value,source
-44,towns,Narew,pop21,963,scan (text layer 903)
-51,towns,B rześć n/Bugiem,pop31,48431,scan (text layer 18431)
-51,towns,Kamieniec Litew,pop31,3001,scan (text layer unreadable)
-47,rural,Smorgonie,pop21,4001,scan (4 001ab; 1921 figure for the part counted in 1921)
-43,towns,Węgrów,pop31,9416,scan (text layer lost it)
-43,towns,Węgrów,bld31,843,scan
-54,rural,Nowomalin,pop21,8999,scan (text layer 8995)
-51,towns,B rześć n/Bugiem,name,Brześć n/Bugiem,scan
-43,rural,Korytnica,pop31,5028,scan (text layer 5023)
-47,rural,Dziewieniszkí,name,Dziewieniszki,scan
-48,rural,Szemetowszczy zna,name,Szemetowszczyzna,scan
+part,page,section,name,field,value,source,unit
+1,44,towns,Narew,pop21,963,scan (text layer 903),
+1,51,towns,B rześć n/Bugiem,pop31,48431,scan (text layer 18431),
+1,51,towns,Kamieniec Litew,pop31,3001,scan (text layer unreadable),
+1,47,rural,Smorgonie,pop21,4001,scan (4 001ab; 1921 figure for the part counted in 1921),
+1,43,towns,Węgrów,pop31,9416,scan (text layer lost it),
+1,43,towns,Węgrów,bld31,843,scan,
+1,54,rural,Nowomalin,pop21,8999,scan (text layer 8995),
+1,51,towns,B rześć n/Bugiem,name,Brześć n/Bugiem,scan,
+1,43,rural,Korytnica,pop31,5028,scan (text layer 5023),
+1,47,rural,Dziewieniszkí,name,Dziewieniszki,scan,
+1,48,rural,Szemetowszczy zna,name,Szemetowszczyzna,scan,
+2,91,rural,Landek,pop31,326,scan (text layer lost it),
+2,91,rural,Łazy,pop31,398,scan (text layer '3<Mt'),
+2,91,rural,Mazańcowice,pop31,1563,scan (text layer '1 5A2'),
+2,91,rural,Komorowice,pop31,1012,scan (text layer 1 015),
+2,93,towns,Mikołów,pop31,11463,scan (text layer 'U 463'),
+2,91,rural,Bystra,pop31,955,scan (text layer 355),
+2,91,rural,Mikuszowice,pop21,1625,scan (text layer 162),
+2,91,rural,Jaworze,area,22.13,scan (text layer 2.13),
+2,91,rural,Aleks androwice,name,Aleksandrowice,scan,
+2,92,rural,Nierodzim,pop21,579,scan (the raised thousands digit belongs to Ochaby),
+2,92,rural,Ochaby,pop21,1103,scan (text layer 103),
+2,92,rural,Ogrodzona,pop21,461,scan (the raised thousands digit belongs to Pastwiska),
+2,92,rural,Pastwiska,pop21,1509,scan (text layer 509),
+2,92,rural,Pruchna,pop21,1520,scan (text layer 520),
+2,92,rural,Puńców,pop21,1062,scan (text layer '*062'),
+2,92,rural,Simoradz,pop21,490,"scan (text layer ',490')",
+2,92,rural,Zamarski,pop21,960,"scan (text layer ',960')",
+2,92,rural,Koniaków,pop21,1155,scan (printed '1|155'; 1 155 makes the printed total),
+2,92,rural,Hermanie*,name,Hermanice,scan,
+2,92,rural,Bładmce ne,name,Bładnice Dolne,OCR name,
+2,92,rural,Michałkowie*,name,Michałkowice,OCR name,
+2,93,rural,Przełaj ka,name,Przełajka,OCR name,
+2,93,rural,Rozdzień* Szopienice,name,Rozdzień-Szopienice,OCR name,
+2,93,rural,Góra,name,Dębowa Góra,scan,lubliniecki
+2,93,rural,: Wielkie,name,Łagiewniki Wielkie,scan,
+2,93,rural,Pusta Kuźnic. a,name,Pusta Kuźnica,OCR name,
+2,93,rural,Dzieckow’ce,name,Dziećkowice,OCR name,
+2,93,rural,Frýdek,name,Frydek,OCR name,
+2,94,rural,Łaziska średnie,name,Łaziska Średnie,OCR name,
+2,94,rural,Stara Wież,name,Stara Wieś,OCR name,
+2,94,rural,Wtlkowyje,name,Wilkowyje,OCR name,
+2,94,towns,Zory,name,Żory,OCR name,
+2,94,rural,Adamowie e,name,Adamowice,OCR name,
+2,94,rural,Bujaków j,name,Bujaków,OCR name,
+2,94,rural,Dębieńsko Stare *,name,Dębieńsko Stare,OCR name,
+2,94,rural,Dębieńsko Wielkie-.,name,Dębieńsko Wielkie,OCR name,
+2,95,rural,Dzímíerz,name,Dzimierz,OCR name,
+2,95,rural,Janko wice Rybnickie,name,Jankowice Rybnickie,OCR name,
+2,95,rural,JastrzębieZdrój,name,Jastrzębie Zdrój,OCR name,
+2,95,rural,Kamień nad drą,name,Kamień nad Odrą,OCR name,
+2,95,rural,Ksiąźenice,name,Książenice,OCR name,
+2,95,rural,Ligota Tworkowtka,name,Ligota Tworkowska,OCR name,
+2,95,rural,Rogóžna,name,Rogoźna,OCR name,
+2,96,rural,Kozłowa Gć ra,name,Kozłowa Góra,OCR name,
+2,96,rural,re,name,Tarnowice Stare,scan,
+2,96,rural,Zyglin,name,Żyglin,OCR name,
+2,96,rural,Zy glinek,name,Żyglinek,OCR name,

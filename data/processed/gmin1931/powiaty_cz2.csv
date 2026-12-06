@@ -1,0 +1,221 @@
+page,level,voiv,unit,section,name,n_gm,bld21,bld31,pop21,pop31
+7,voiv,Woj. zachodnie,,all,Woj. zachodnie,99.0,34331.0,411880.0,3048546.0,4498862.0
+7,voiv,Woj. zachodnie,,towns,Miasta,169.0,68671.0,92867.0,972130.0,1548853.0
+7,voiv,Woj. zachodnie,,rural,Gminy wiejskie,723.0,216946.0,287476.0,1605583.0,2494588.0
+7,voiv,Woj. zachodnie,,manor,Obszary dworskie,207.0,28714.0,31537.0,470833.0,455421.0
+7,voiv,Woj. poznańskie,,all,Woj. poznańskie,660.0,196347.0,208874.0,1967865.0,2114251.0
+7,voiv,Woj. poznańskie,,towns,Miasta,118.0,48905.0,54956.0,689451.0,848014.0
+7,voiv,Woj. poznańskie,,rural,Gminy wiejskie,975.0,127493.0,132627.0,926207.0,931593.0
+7,voiv,Woj. poznańskie,,manor,Obszary dworskie,567.0,19949.0,21291.0,352207.0,334644.0
+7,powiat,Woj. poznańskie,bydgoszcz,all,Bydgoszcz,1.0,6040.0,6902.0,87643.0,117528.0
+7,powiat,Woj. poznańskie,bydgoski,all,Bydgoski,161.0,6976.0,7162.0,52620.0,58391.0
+7,powiat,Woj. poznańskie,bydgoski,towns,Miasta,3.0,1210.0,1318.0,10390.0,14273.0
+7,powiat,Woj. poznańskie,bydgoski,rural,Gminy wiejskie,120.0,5252.0,5289.0,35073.0,37019.0
+7,powiat,Woj. poznańskie,bydgoski,manor,Obszary dworskie,38.0,514.0,555.0,7157.0,7099.0
+7,powiat,Woj. poznańskie,chodzieski,all,Chodzieski,107.0,5545.0,5781.0,41742.0,44687.0
+7,powiat,Woj. poznańskie,chodzieski,towns,Miasta,5.0,1551.0,1676.0,12810.0,15678.0
+7,powiat,Woj. poznańskie,chodzieski,rural,Gminy wiejskie,75.0,3595.0,3653.0,23246.0,23349.0
+7,powiat,Woj. poznańskie,chodzieski,manor,Obszary dworskie,27.0,399.0,452.0,5686.0,5660.0
+7,powiat,Woj. poznańskie,czarnkowski,all,Czarnkowski,69.0,4653.0,5038.0,35586.0,35771.0
+7,powiat,Woj. poznańskie,czarnkowski,towns,Miasta,2.0,848.0,928.0,6840.0,8140.0
+7,powiat,Woj. poznańskie,czarnkowski,rural,Gminy wiejskie,48.0,3512.0,3798.0,,24348.0
+7,powiat,Woj. poznańskie,czarnkowski,manor,Obszary dworskie,19.0,293.0,312.0,3795.0,3283.0
+7,powiat,Woj. poznańskie,gniezno m,all,Gniezno m,1.0,1154.0,1145.0,25694.0,29924.0
+7,powiat,Woj. poznańskie,gnieznienski,all,Gnieźnieński,230.0,6163.0,6222.0,58151.0,56332.0
+7,powiat,Woj. poznańskie,gnieznienski,towns,Miasta,4.0,645.0,676.0,3843.0,6169.0
+7,powiat,Woj. poznańskie,gnieznienski,rural,Gminy wiejskie,52.0,4754.0,4784.0,38478.0,36918.0
+7,powiat,Woj. poznańskie,gnieznienski,manor,Obszary dworskie,74.0,764.0,762.0,13830.0,13245.0
+7,powiat,Woj. poznańskie,gostynski,all,Gostyński,151.0,5514.0,5688.0,50093.0,49657.0
+7,powiat,Woj. poznańskie,gostynski,towns,Miasta,4.0,1385.0,1556.0,12210.0,13706.0
+7,powiat,Woj. poznańskie,gostynski,rural,Gminy wiejskie,84.0,3390.0,3380.0,23624.0,21985.0
+7,powiat,Woj. poznańskie,obszarydworskie,all,Obszary £ dworskie,63.0,739.0,752.0,14259.0,13966.0
+7,powiat,Woj. poznańskie,inowroclaw m,all,Inowrocław m,1.0,1250.0,1351.0,24277.0,30862.0
+7,powiat,Woj. poznańskie,inowroclawski,all,Inowrocławski,189.0,4953.0,5073.0,51118.0,52476.0
+7,powiat,Woj. poznańskie,inowroclawski,towns,Miasta,,256.0,280.0,3330.0,3873.0
+7,powiat,Woj. poznańskie,inowroclawski,rural,Gminy wiejskie,97.0,3802.0,3887.0,29586.0,32413.0
+7,powiat,Woj. poznańskie,inowroclawski,manor,Obszary dworskie,91.0,895.0,906.0,18202.0,16190.0
+7,powiat,Woj. poznańskie,jarocinski,all,Jarociński,236.0,9297.0,10036.0,92596.0,92745.0
+7,powiat,Woj. poznańskie,jarocinski,towns,Miasta,5.0,1414.0,1723.0,18091.0,20752.0
+7,powiat,Woj. poznańskie,jarocinski,rural,Gminy wiejskie,139.0,6449.0,6809.0,48763.0,47451.0
+7,powiat,Woj. poznańskie,jarocinski,manor,Obszary dworskie,92.0,1434.0,1504.0,25742.0,24542.0
+7,powiat,Woj. poznańskie,kepinski,all,Kępiński,203.0,11643.0,12242.0,92752.0,94020.0
+7,powiat,Woj. poznańskie,kepinski,towns,Miasta,5.0,1511.0,1692.0,15704.0,17139.0
+7,powiat,Woj. poznańskie,kepinski,rural,Gminy wiejskie,129.0,9409.0,9659.0,64843.0,65253.0
+7,powiat,Woj. poznańskie,kepinski,manor,Obszary dworskie,69.0,723.0,891.0,12205.0,628.0
+7,powiat,Woj. poznańskie,koscianski,all,Kościański,255.0,9542.0,10015.0,86535.0,84978.0
+7,powiat,Woj. poznańskie,koscianski,towns,Miasta,,1600.0,1790.0,17300.0,19501.0
+7,powiat,Woj. poznańskie,koscianski,rural,Gminy wiejskie,160.0,6752.0,6918.0,47572.0,44716.0
+7,powiat,Woj. poznańskie,koscianski,manor,Obszary dworskie,90.0,1190.0,1307.0,21663.0,20761.0
+8,powiat,Woj. poznańskie,krotoszynski,all,Krotoszyński,156.0,8761.0,9211.0,78087.0,77960.0
+8,powiat,Woj. poznańskie,krotoszynski,towns,Miasta,7.0,2818.0,3072.0,26050.0,29003.0
+8,powiat,Woj. poznańskie,krotoszynski,rural,Gminy wiejskie,107.0,5389.0,5589.0,40602.0,38288.0
+8,powiat,Woj. poznańskie,krotoszynski,manor,Obszary dworskie,42.0,554.0,550.0,11435.0,10669.0
+8,powiat,Woj. poznańskie,leszczynski,all,Leszczyński,121.0,6067.0,6448.0,54402.0,57459.0
+8,powiat,Woj. poznańskie,leszczynski,towns,Miasta,4.0,1637.0,1816.0,20573.0,23551.0
+8,powiat,Woj. poznańskie,leszczynski,rural,Gminy wiejskie,76.0,3851.0,4014.0,23889.0,24198.0
+8,powiat,Woj. poznańskie,leszczynski,manor,Obszary dworskie,41.0,579.0,618.0,9940.0,9710.0
+8,powiat,Woj. poznańskie,miedzychodzki,all,Międzychodzki,95.0,3497.0,3615.0,30131.0,31183.0
+8,powiat,Woj. poznańskie,miedzychodzki,towns,Miasta,2.0,783.0,854.0,6808.0,8143.0
+8,powiat,Woj. poznańskie,miedzychodzki,rural,Gminy wiejskie,62.0,2233.0,2269.0,16340.0,16230.0
+8,powiat,Woj. poznańskie,miedzychodzki,manor,Obszary dworskie,31.0,481.0,492.0,6983.0,6810.0
+8,powiat,Woj. poznańskie,mogilenski,all,Mogileński,279.0,8092.0,8494.0,88811.0,90540.0
+8,powiat,Woj. poznańskie,mogilenski,towns,Miasta,6.0,1670.0,1958.0,21816.0,24826.0
+8,powiat,Woj. poznańskie,mogilenski,rural,Gminy wiej.kie,176.0,5414.0,5531.0,47161.0,47567.0
+8,powiat,Woj. poznańskie,mogilenski,manor,Obszary dworskie,97.0,1008.0,1005.0,19834.0,18147.0
+8,powiat,Woj. poznańskie,nowotomyski,all,Nowotomyski,189.0,10579.0,11084.0,86045.0,87798.0
+8,powiat,Woj. poznańskie,nowotomyski,towns,Miasta,6.0,2203.0,2461.0,21437.0,24654.0
+8,powiat,Woj. poznańskie,nowotomyski,rural,Gminy wiejskie,134.0,7477.0,7704.0,48034.0,47295.0
+8,powiat,Woj. poznańskie,obszarfdworskie,all,Obszar f dworskie,49.0,899.0,919.0,16574.0,15849.0
+8,powiat,Woj. poznańskie,obornicki,all,Obornicki,160.0,6119.0,6305.0,55146.0,56813.0
+8,powiat,Woj. poznańskie,obornicki,towns,Miasta,4.0,1308.0,1401.0,12841.0,15016.0
+8,powiat,Woj. poznańskie,obornicki,rural,Gminy wiejskie,109.0,4188.0,4236.0,30935.0,30948.0
+8,powiat,Woj. poznańskie,obornicki,manor,Obszary dworskie,47.0,623.0,668.0,11370.0,10849.0
+8,powiat,Woj. poznańskie,ostrowski,all,Ostrowski,190.0,10751.0,11481.0,91346.0,95592.0
+8,powiat,Woj. poznańskie,ostrowski,towns,Miasta,4.0,1719.0,1848.0,23001.0,26195.0
+8,powiat,Woj. poznańskie,ostrowski,rural,Gminy wiejskie,118.0,8400.0,8909.0,58538.0,60080.0
+8,powiat,Woj. poznańskie,ostrowski,manor,Obszary dworskie,68.0,632.0,724.0,9807.0,9317.0
+8,powiat,Woj. poznańskie,poznan m,all,Poznań m,1.0,5407.0,6491.0,184758.0,246698.0
+8,powiat,Woj. poznańskie,poznanski,all,Poznański,251.0,8137.0,10012.0,82376.0,95620.0
+8,powiat,Woj. poznańskie,poznanski,towns,Miasta,3.0,853.0,967.0,8952.0,10428.0
+8,powiat,Woj. poznańskie,poznanski,rural,Gminy wiejskie,176.0,6140.0,7760.0,52170.0,63279.0
+8,powiat,Woj. poznańskie,poznanski,manor,Obszary dworskie,72.0,1144.0,1285.0,21254.0,21913.0
+8,powiat,Woj. poznańskie,rawicki,all,Rawicki,124.0,6435.0,6557.0,48929.0,49156.0
+8,powiat,Woj. poznańskie,rawicki,towns,Miasta,5.0,2026.0,2160.0,16684.0,19171.0
+8,powiat,Woj. poznańskie,rawicki,rural,Gminy wiejskie,75.0,3992.0,3992.0,25936.0,24191.0
+8,powiat,Woj. poznańskie,rawicki,manor,Obszary dworskie,44.0,417.0,405.0,6309.0,5794.0
+8,powiat,Woj. poznańskie,szamotulski,all,Szamotulski,167.0,6504.0,6984.0,66056.0,67953.0
+8,powiat,Woj. poznańskie,szamotulski,towns,Miasta,5.0,1519.0,1746.0,17258.0,19988.0
+8,powiat,Woj. poznańskie,szamotulski,rural,Gminy wiejskie,96.0,3843.0,4044.0,28674.0,28707.0
+8,powiat,Woj. poznańskie,szamotulski,manor,Obszary dworskie,66.0,1142.0,1194.0,20124.0,19258.0
+8,powiat,Woj. poznańskie,szubinski,all,Szubiński,173.0,5220.0,5357.0,46089.0,48083.0
+8,powiat,Woj. poznańskie,szubinski,towns,Miasta,5.0,1086.0,1232.0,10273.0,12912.0
+8,powiat,Woj. poznańskie,szubinski,rural,Gminy wiejskie,111.0,3366.0,3402.0,,24141.0
+8,powiat,Woj. poznańskie,szubinski,manor,Obszary dworskie,57.0,768.0,723.0,12441.0,11030.0
+8,powiat,Woj. poznańskie,sredzki,all,Średzki,177.0,4480.0,4874.0,49812.0,49850.0
+8,powiat,Woj. poznańskie,sredzki,towns,Miasta,3.0,844.0,1021.0,599.0,12792.0
+8,powiat,Woj. poznańskie,sredzki,rural,Gminy wiejskie,94.0,2745.0,2841.0,21677.0,20898.0
+8,powiat,Woj. poznańskie,sredzki,manor,Obszary dworskie,80.0,891.0,1012.0,16536.0,16160.0
+9,powiat,Woj. poznańskie,sremski,all,Śremski,196.0,6046.0,6418.0,56445.0,57341.0
+9,powiat,Woj. poznańskie,sremski,towns,Miasta,6.0,1363.0,576.0,14553.0,16758.0
+9,powiat,Woj. poznańskie,sremski,rural,Gminy wiejskie,125.0,3829.0,3982.0,27539.0,26995.0
+9,powiat,Woj. poznańskie,sremski,manor,Obszary dworskie,65.0,854.0,860.0,14353.0,13588.0
+9,powiat,Woj. poznańskie,wagrowiecki,all,Wągrowiecki,207.0,5450.0,5799.0,54375.0,54380.0
+9,powiat,Woj. poznańskie,wagrowiecki,towns,Miasta,4.0,996.0,1126.0,10995.0,12055.0
+9,powiat,Woj. poznańskie,wagrowiecki,rural,Gminy wiejskie,147.0,3668.0,3877.0,29842.0,30490.0
+9,powiat,Woj. poznańskie,wagrowiecki,manor,Obszary dworskie,,786.0,796.0,13538.0,11835.0
+9,powiat,Woj. poznańskie,wolsztynski,all,Wolsztyński,112.0,7136.0,7279.0,48661.0,47986.0
+9,powiat,Woj. poznańskie,wolsztynski,towns,Miasta,4.0,927.0,954.0,7801.0,8224.0
+9,powiat,Woj. poznańskie,wolsztynski,rural,Gminy wiejskie,84.0,5845.0,5901.0,35336.0,
+9,powiat,Woj. poznańskie,wolsztynski,manor,Obszary dworskie,24.0,364.0,424.0,5524.0,5643.0
+9,powiat,Woj. poznańskie,wrzesinski,all,Wrzesiński,149.0,3833.0,4092.0,43995.0,43778.0
+9,powiat,Woj. poznańskie,wrzesinski,towns,Miasta,2.0,550.0,680.0,9126.0,10600.0
+9,powiat,Woj. poznańskie,wrzesinski,rural,Gminy wiejskie,79.0,2582.0,2638.0,22078.0,21437.0
+9,powiat,Woj. poznańskie,wrzesinski,manor,Obszary dworskie,68.0,701.0,774.0,12791.0,11741.0
+9,powiat,Woj. poznańskie,wyrzyski,all,Wyrzyski,175.0,6813.0,7282.0,62531.0,67032.0
+9,powiat,Woj. poznańskie,wyrzyski,towns,Miasta,6.0,1545.0,1691.0,15592.0,19303.0
+9,powiat,Woj. poznańskie,wyrzyski,rural,Gminy wiejskie,107.0,4491.0,4630.0,32848.0,34217.0
+9,powiat,Woj. poznańskie,wyrzyski,manor,Obszary dworskie,62.0,777.0,961.0,14091.0,13512.0
+9,powiat,Woj. poznańskie,zninski,all,Żniński,134.0,4290.0,4436.0,41063.0,41658.0
+9,powiat,Woj. poznańskie,zninski,towns,Miasta,4.0,787.0,865.0,9202.0,10152.0
+9,powiat,Woj. poznańskie,gminywiajskie,all,Gminy wiajskie,95.0,3125.0,3131.0,25097.0,25061.0
+9,powiat,Woj. poznańskie,gminywiajskie,manor,Obszary dworskie,35.0,378.0,440.0,6764.0,6445.0
+9,voiv,Woj. pomorskie,,all,Woj. pomorskie,25.0,102787.0,112300.0,935643.0,1086259.0
+9,voiv,Woj. pomorskie,,towns,Miasta,34.0,16981.0,21173.0,239309.0,338820.0
+9,voiv,Woj. pomorskie,,rural,Gminy wiejskie,351.0,77041.0,80881.0,577708.0,626662.0
+9,voiv,Woj. pomorskie,,manor,Obszary dworskie,640.0,8765.0,10246.0,118626.0,120777.0
+9,powiat,Woj. pomorskie,rrodnicki,all,Rrodnicki,121.0,6100.0,6345.0,50929.0,54435.0
+9,powiat,Woj. pomorskie,rrodnicki,towns,Miasta,2.0,801.0,846.0,8578.0,10327.0
+9,powiat,Woj. pomorskie,rrodnicki,rural,Gminy wiejskie,83.0,4705.0,4838.0,34808.0,36649.0
+9,powiat,Woj. pomorskie,obazarydworskie,all,Obazary dworskie,36.0,594.0,661.0,7543.0,7459.0
+9,powiat,Woj. pomorskie,chelminski,all,Chełmiński,141.0,5249.0,5362.0,46823.0,52230.0
+9,powiat,Woj. pomorskie,chelminski,towns,Miasta,,729.0,782.0,10208.0,12531.0
+9,powiat,Woj. pomorskie,chelminski,rural,Gminy wiejskie,85.0,3900.0,3920.0,26178.0,29579.0
+9,powiat,Woj. pomorskie,chelminski,manor,Obszary dworskie,55.0,620.0,660.0,10437.0,10120.0
+9,powiat,Woj. pomorskie,chojnicki,all,Chojnicki,122.0,8097.0,8657.0,71018.0,78184.0
+9,powiat,Woj. pomorskie,chojnicki,rural,Gminy wiejskie,86.0,6042.0,6286.0,46616.0,48698.0
+9,powiat,Woj. pomorskie,chojnicki,manor,Obszary dworskie,34.0,672.0,749.0,7293.0,7474.0
+9,powiat,Woj. pomorskie,dzialdowski,all,Działdowski,107.0,4594.0,4758.0,40501.0,43750.0
+9,powiat,Woj. pomorskie,dzialdowski,towns,Miasta,2.0,590.0,719.0,6893.0,9135.0
+9,powiat,Woj. pomorskie,dzialdowski,rural,Gminy wiejskie,76.0,3607.0,3642.0,28081.0,29645.0
+9,powiat,Woj. pomorskie,dzialdowski,manor,Obszary dworskie,29.0,397.0,397.0,5527.0,4970.0
+9,powiat,Woj. pomorskie,gdynia m,all,Gdynia m,1.0,338.0,2155.0,3164.0,30210.0
+9,powiat,Woj. pomorskie,grudziadz m,all,Grudziądz m,1.0,1485.0,1727.0,33516.0,50405.0
+10,powiat,Woj. pomorskie,grudziadzki,all,Grudziądzki,132.0,5162.0,5387.0,43515.0,48246.0
+10,powiat,Woj. pomorskie,grudziadzki,towns,Miasta,2.0,53.0,503.0,3823.0,4497.0
+10,powiat,Woj. pomorskie,grudziadzki,rural,Gminy wiejskie,77.0,4001.0,4171.0,29618.0,33582.0
+10,powiat,Woj. pomorskie,grudziadzki,manor,Obszary dworskie,53.0,648.0,73.0,10074.0,10167.0
+10,powiat,Woj. pomorskie,kartuski,all,Kartuski,154.0,7780.0,8425.0,67007.0,71672.0
+10,powiat,Woj. pomorskie,kartuski,towns,Miasta,,249.0,321.0,3717.0,5055.0
+10,powiat,Woj. pomorskie,kartuski,rural,Gminy wiejskie,8.0,7034.0,7464.0,57766.0,60414.0
+10,powiat,Woj. pomorskie,kartuski,manor,Obszary dworskie,35.0,497.0,640.0,5524.0,6203.0
+10,powiat,Woj. pomorskie,koscierski,all,Kościerski,142.0,5771.0,5891.0,49935.0,53293.0
+10,powiat,Woj. pomorskie,koscierski,towns,Miasta,2.0,709.0,744.0,8858.0,10835.0
+10,powiat,Woj. pomorskie,koscierski,rural,Gminy wiejskie,,4636.0,4661.0,36025.0,37082.0
+10,powiat,Woj. pomorskie,koscierski,manor,Obszary dworskie,39.0,426.0,486.0,5052.0,5376.0
+10,powiat,Woj. pomorskie,lubawski,all,Lubawski,116.0,6103.0,6402.0,51972.0,54084.0
+10,powiat,Woj. pomorskie,lubawski,towns,Miasta,2.0,751.0,818.0,8356.0,9991.0
+10,powiat,Woj. pomorskie,lubawski,rural,Gminy wiejskie,83.0,5019.0,5180.0,38503.0,39001.0
+10,powiat,Woj. pomorskie,lubawski,manor,Obszary dworskie,31.0,333.0,404.0,,5092.0
+10,powiat,Woj. pomorskie,morski,all,Morski,164.0,7045.0,9358.0,66152.0,86390.0
+10,powiat,Woj. pomorskie,morski,towns,Miasta,2.0,672.0,899.0,11578.0,16407.0
+10,powiat,Woj. pomorskie,morski,rural,Gminy wiejskie,102.0,5485.0,7235.0,43771.0,58236.0
+10,powiat,Woj. pomorskie,morski,manor,Obszary dworskie,60.0,888.0,1224.0,10803.0,11747.0
+10,powiat,Woj. pomorskie,sepolenski,all,Sępoleński,63.0,3872.0,3881.0,27876.0,29639.0
+10,powiat,Woj. pomorskie,sepolenski,towns,Miast*,3.0,1043.0,46.0,7611.0,9252.0
+10,powiat,Woj. pomorskie,sepolenski,rural,Gminy wiejskie,48.0,2606.0,2582.0,17127.0,1737.0
+10,powiat,Woj. pomorskie,sepolenski,manor,Obszary dworskie,12.0,223.0,253.0,3138.0,3250.0
+10,powiat,Woj. pomorskie,starogardzki,all,Starogardzki,108.0,7035.0,7529.0,63056.0,71018.0
+10,powiat,Woj. pomorskie,starogardzki,towns,Miast*,,552.0,746.0,10466.0,13356.0
+10,powiat,Woj. pomorskie,starogardzki,rural,Gminy wiejskie,71.0,6016.0,6225.0,45049.0,49666.0
+10,powiat,Woj. pomorskie,starogardzki,manor,Obszary dworskie,36.0,467.0,558.0,7541.0,7996.0
+10,powiat,Woj. pomorskie,swiecki,all,Świecki,214.0,10690.0,11021.0,82330.0,89372.0
+10,powiat,Woj. pomorskie,swiecki,towns,Miasta,2.0,922.0,1088.0,10611.0,13400.0
+10,powiat,Woj. pomorskie,swiecki,rural,Gminy wiejskie,147.0,8764.0,8833.0,59527.0,63658.0
+10,powiat,Woj. pomorskie,swiecki,manor,Obszary dworskie,65.0,1004.0,1100.0,12192.0,12314.0
+10,powiat,Woj. pomorskie,tczewski,all,Tczewski,113.0,4902.0,5427.0,58123.0,67339.0
+10,powiat,Woj. pomorskie,tczewski,towns,Miasta,3.0,1429.0,1714.0,22994.0,30552.0
+10,powiat,Woj. pomorskie,tczewski,rural,Gminy wiejskie,69.0,3000.0,3096.0,27756.0,29423.0
+10,powiat,Woj. pomorskie,tczewski,manor,Obszary dworskie,41.0,473.0,617.0,7373.0,7364.0
+10,powiat,Woj. pomorskie,torun m,all,Toruń m,1.0,2277.0,2740.0,39424.0,54280.0
+10,powiat,Woj. pomorskie,torunski,all,Toruński,125.0,5417.0,5914.0,53823.0,60423.0
+10,powiat,Woj. pomorskie,torunski,towns,Miasta,2.0,732.0,842.0,13930.0,5756.0
+10,powiat,Woj. pomorskie,torunski,rural,Gminy wiejskie,69.0,3949.0,4254.0,28823.0,33609.0
+10,powiat,Woj. pomorskie,torunski,manor,Obszary dworskie,54.0,736.0,818.0,11070.0,11058.0
+10,powiat,Woj. pomorskie,tucholski,all,Tucholski,91.0,5053.0,5332.0,39379.0,40545.0
+10,powiat,Woj. pomorskie,misst,all,Misst*,,525.0,539.0,5583.0,5477.0
+10,powiat,Woj. pomorskie,misst,rural,Gminy wiejskie,66.0,4164.0,4369.0,30299.0,31295.0
+10,powiat,Woj. pomorskie,misst,manor,Obszary dworskie,24.0,364.0,424.0,3497.0,3773.0
+10,powiat,Woj. pomorskie,wabrzeski,all,Wąbrzeski,109.0,5817.0,5989.0,47100.0,50744.0
+10,powiat,Woj. pomorskie,wabrzeski,towns,Miasta,3.0,1281.0,1322.0,12890.0,15342.0
+10,powiat,Woj. pomorskie,wabrzeski,rural,Gminy wiejskie,70.0,4113.0,4125.0,27761.0,28988.0
+10,powiat,Woj. pomorskie,wabrzeski,manor,Obszary dworskie,36.0,423.0,542.0,6449.0,6414.0
+11,voiv,Woj. śląskie,,all,Woj. śląskie,,15197.0,90706.0,145038.0,
+11,voiv,Woj. śląskie,,towns,Miasta,,2785.0,16738.0,43370.0,362019.0
+11,voiv,Woj. śląskie,,rural,Gminy wiejskie,,12412.0,73968.0,101668.0,936333.0
+11,powiat,Woj. śląskie,bielsko m,all,Bielsko m,1.0,1062.0,1227.0,19785.0,22573.0
+11,powiat,Woj. śląskie,bielski,all,Bielski,36.0,5444.0,7054.0,51745.0,62813.0
+11,powiat,Woj. śląskie,bielski,towns,Miasta,1.0,194.0,233.0,1566.0,1984.0
+11,powiat,Woj. śląskie,bielski,rural,Gminy wiejskie,35.0,5250.0,6821.0,50179.0,60829.0
+11,powiat,Woj. śląskie,cieszynski,all,Cieszyński,53.0,8691.0,10200.0,73508.0,81423.0
+11,powiat,Woj. śląskie,cieszynski,towns,Miasta,2.0,529.0,785.0,22019.0,22165.0
+11,powiat,Woj. śląskie,cieszynski,rural,Gminy wiejskie,51.0,7162.0,8415.0,51489.0,59258.0
+11,powiat,Woj. śląskie,katowice m,all,Katowice m,1.0,,4094.0,,127044.0
+11,powiat,Woj. śląskie,katowicki,all,Katowicki,22.0,,9861.0,,230490.0
+11,powiat,Woj. śląskie,katowicki,towns,Miasta,1.0,,927.0,,22943.0
+11,powiat,Woj. śląskie,katowicki,rural,Gminy wiejskie,21.0,,8934.0,,207547.0
+11,powiat,Woj. śląskie,krolewskahuta m,all,Królewska Huta m,1.0,,2230.0,,80734.0
+11,powiat,Woj. śląskie,lubliniecki,all,Lubliniecki,44.0,,4850.0,,43877.0
+11,powiat,Woj. śląskie,lubliniecki,towns,Miasta,2.0,,788.0,,10776.0
+11,powiat,Woj. śląskie,lubliniecki,rural,Gminy wiejskie,42.0,,4062.0,,33101.0
+11,powiat,Woj. śląskie,pszczynski,all,Pszczyński,97.0,,16155.0,,161987.0
+11,powiat,Woj. śląskie,pszczynski,towns,Miasta,3.0,,825.0,,21762.0
+11,powiat,Woj. śląskie,pszczynski,rural,Gminy wiejskie,94.0,,4330.0,,140225.0
+11,powiat,Woj. śląskie,rybnicki,all,Rybnicki,117.0,,22157.0,,213271.0
+11,powiat,Woj. śląskie,rybnicki,towns,Miasta,3.0,,2603.0,,33857.0
+11,powiat,Woj. śląskie,rybnicki,rural,Gminy wiejskie,114.0,,9554.0,,179414.0
+11,powiat,Woj. śląskie,swietochlowicki,all,Świętochłowicki,16.0,,7361.0,,207978.0
+11,powiat,Woj. śląskie,swietochlowicki,rural,Gminy wiejskie,16.0,,7361.0,,207978.0
+11,powiat,Woj. śląskie,tarnogorski,all,Tarnogórski,26.0,,5517.0,,66162.0
+11,powiat,Woj. śląskie,tarnogorski,towns,Miasta,2.0,,7026.0,,18181.0
+11,powiat,Woj. śląskie,tarnogorski,rural,Gminy wiejskie,24.0,,4491.0,,47981.0
+11,powiat,Woj. śląskie,uwagaliczba,all,Uwaga. Liczba,,,,192.0,

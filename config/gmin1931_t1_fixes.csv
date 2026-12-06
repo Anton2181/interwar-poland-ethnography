@@ -1,7 +1,18 @@
-unit,section,field,value,source
-konecki,all,pop31,178922,scan: printed figure corrected by hand in this copy (text layer lost it)
-konecki,towns,pop31,42799,scan: printed 42 790 corrected by hand
-wegrowski,towns,n_gm,1,scan
-wegrowski,towns,pop31,9416,scan (text layer lost it)
-wegrowski,rural,bld31,11345,scan (text layer 1345)
-wegrowski,rural,pop31,79514,scan (text layer 7954)
+part,unit,section,field,value,source
+1,konecki,all,pop31,178922,scan: printed figure corrected by hand in this copy (text layer lost it)
+1,konecki,towns,pop31,42799,scan: printed 42 790 corrected by hand
+1,wegrowski,towns,n_gm,1,scan
+1,wegrowski,towns,pop31,9416,scan (text layer lost it)
+1,wegrowski,rural,bld31,11345,scan (text layer 1345)
+1,wegrowski,rural,pop31,79514,scan (text layer 7954)
+2,bielski,all,n_gm,36,scan (text layer lost it)
+2,bielski,towns,pop31,1984,scan (text layer 984)
+2,bielski,rural,pop21,50179,scan (text layer '5° r79')
+2,cieszynski,towns,pop21,22019,scan (text layer '22 Olę')
+2,cieszynski,towns,pop31,22165,scan (text layer lost it)
+2,cieszynski,rural,pop21,51489,scan (text layer 5' 489)
+2,lubliniecki,rural,pop31,33101,scan (text layer 33 10')
+2,pszczynski,rural,pop31,140225,scan (text layer '4° 225)
+2,rybnicki,rural,pop31,179414,scan (text layer >794‘4)
+2,tarnogorski,all,n_gm,26,scan (text layer '2 I')
+2,tarnogorski,rural,n_gm,24,scan (text layer lost it)

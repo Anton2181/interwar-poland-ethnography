@@ -63,7 +63,7 @@ page,level,voiv,unit,section,name,n_gm,bld21,bld31,pop21,pop31
 13,powiat,Woj. warszawskie,sierpecki,towns,Miasta,3.0,1332.0,1643.0,1694.0,19005.0
 13,powiat,Woj. warszawskie,sierpecki,rural,Gminy wiejskie,13.0,6670.0,7681.0,55522.0,64033.0
 13,powiat,Woj. warszawskie,skierniewicki,all,Skierniewicki,9.0,7712.0,9501.0,64942.0,71229.0
-13,powiat,Woj. warszawskie,skierniewicki,towns,Miasta,,,1553.0,16647.0,20191.0
+13,powiat,Woj. warszawskie,skierniewicki,towns,Miasta,,17.0,1553.0,16647.0,20191.0
 13,powiat,Woj. warszawskie,skierniewicki,rural,Gminy wiejskie,8.0,6595.0,7948.0,48295.0,51038.0
 13,powiat,Woj. warszawskie,sochaczewski,all,Sochaczewski,11.0,7870.0,10780.0,62806.0,75325.0
 13,powiat,Woj. warszawskie,sochaczewski,towns,Miasta,,338.0,886.0,5445.0,10822.0
@@ -204,7 +204,7 @@ page,level,voiv,unit,section,name,n_gm,bld21,bld31,pop21,pop31
 16,powiat,Woj. lubelskie,lukowski,towns,Miasta,3.0,1819.0,2037.0,19425.0,22022.0
 16,powiat,Woj. lubelskie,lukowski,rural,Gminy wiejskie,17.0,13925.0,15918.0,96356.0,107026.0
 16,powiat,Woj. lubelskie,pulawski,all,Puławski,20.0,19416.0,24451.0,148894.0,172673.0
-16,powiat,Woj. lubelskie,pulawski,towns,Miasta,2.0,,,62.0,13707.0
+16,powiat,Woj. lubelskie,pulawski,towns,Miasta,2.0,,1610.0,62.0,13707.0
 16,powiat,Woj. lubelskie,pulawski,rural,Gminy wiejskie,18.0,18305.0,22841.0,137832.0,158966.0
 16,powiat,Woj. lubelskie,radzynski,all,Radzyński,16.0,11773.0,14120.0,88381.0,99364.0
 16,powiat,Woj. lubelskie,radzynski,towns,Miasta,2.0,1771.0,2168.0,19044.0,22128.0
@@ -310,7 +310,7 @@ page,level,voiv,unit,section,name,n_gm,bld21,bld31,pop21,pop31
 19,powiat,Woj. nowogródzkie,nieswieski,rural,Gminy wiejskie,8.0,,18138.0,88657.0,100900.0
 19,powiat,Woj. nowogródzkie,nowogrodzki,all,Nowogródzki,14.0,17869.0,26687.0,109150.0,150026.0
 19,powiat,Woj. nowogródzkie,nowogrodzki,towns,Miasta,2.0,,1673.0,9447.0,
-19,powiat,Woj. nowogródzkie,nowogrodzki,rural,Gminy wiejskie,12.0,,25014.0,99703.0,
+19,powiat,Woj. nowogródzkie,nowogrodzki,rural,Gminy wiejskie,12.0,16674.0,25014.0,99703.0,
 19,powiat,Woj. nowogródzkie,slonimski,all,Słonimski,14.0,14385.0,22457.0,79209.0,126114.0
 19,powiat,Woj. nowogródzkie,slonimski,towns,Miasta,,1115.0,2033.0,9643.0,16284.0
 19,powiat,Woj. nowogródzkie,slonimski,rural,Gminy wiejskie,13.0,13270.0,20424.0,69566.0,109830.0

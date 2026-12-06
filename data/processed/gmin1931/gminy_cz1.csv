@@ -79,7 +79,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,0.0,403.2,kutnowski,rural,Sójki,115.4,714.0,1101.0,8974.0,8777.0,,,Woj. warszawskie
 27,0.0,412.3,kutnowski,rural,Wojszyce,82.1,670.0,777.0,6053.0,6102.0,,,Woj. warszawskie
 27,0.0,457.5,lipnowski,towns,Lipno,11.9,646.0,919.0,8630.0,10415.0,,,Woj. warszawskie
-27,0.0,476.0,lipnowski,towns,Wisłą,8.8,282.0,317.0,2693.0,2838.0,,,Woj. warszawskie
+27,0.0,476.0,lipnowski,towns,Dobrzyń nad Wisłą,8.8,282.0,317.0,2693.0,2838.0,,,Woj. warszawskie
 27,0.0,507.8,lipnowski,rural,Bobrowniki,109.6,601.0,686.0,3962.0,4428.0,,,Woj. warszawskie
 27,0.0,517.0,lipnowski,rural,Chalin,100.5,522.0,684.0,4829.0,5373.0,,,Woj. warszawskie
 27,0.0,526.1,lipnowski,rural,Czarne,102.5,746.0,836.0,5510.0,6143.0,,,Woj. warszawskie
@@ -257,7 +257,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 29,1.0,373.2,rawski,rural,Watowice,98.0,476.0,759.0,4700.0,5454.0,,,Woj. warszawskie
 29,1.0,382.1,rawski,rural,Żelechlin,71.8,733.0,808.0,4693.0,5180.0,,,Woj. warszawskie
 29,1.0,428.2,rypinski,towns,Rypin,11.9,459.0,587.0,7234.0,8348.0,,,Woj. warszawskie
-29,1.0,446.9,rypinski,towns,Drwęcą,6.2,360.0,411.0,4085.0,5176.0,,,Woj. warszawskie
+29,1.0,446.9,rypinski,towns,Dobrzyń nad Drwęcą,6.2,360.0,411.0,4085.0,5176.0,,,Woj. warszawskie
 29,1.0,479.8,rypinski,rural,Chrostkowo,50.4,339.0,429.0,2877.0,3069.0,,,Woj. warszawskie
 29,1.0,488.9,rypinski,rural,Czermin,97.2,752.0,870.0,5704.0,6741.0,,,Woj. warszawskie
 29,1.0,498.2,rypinski,rural,Dzierzno,81.4,708.0,877.0,5512.0,6254.0,,,Woj. warszawskie
@@ -696,7 +696,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 35,0.0,756.7,ilzecki,rural,Wąchock,75.2,838.0,1098.0,5892.0,7549.0,,,Woj. kieleckie
 35,1.0,314.7,jedrzejowski,towns,Jędrzejów,22.7,970.0,1245.0,11740.0,12853.0,,,Woj. kieleckie
 35,1.0,348.7,jedrzejowski,rural,Brzegi,85.9,621.0,702.0,3925.0,4403.0,,,Woj. kieleckie
-35,1.0,357.8,jedrzejowski,rural,Małogoszcz,118.5,,,6960.0,7802.0,,,Woj. kieleckie
+35,1.0,357.8,jedrzejowski,rural,Małogoszcz,118.5,,1147.0,6960.0,7802.0,,,Woj. kieleckie
 35,1.0,367.0,jedrzejowski,rural,Mierzwin,115.8,1376.0,1544.0,8844.0,9471.0,,,Woj. kieleckie
 35,1.0,376.1,jedrzejowski,rural,Mstyczów,67.3,820.0,910.0,5556.0,5328.0,,,Woj. kieleckie
 35,1.0,385.0,jedrzejowski,rural,Nagłowice,91.0,781.0,869.0,5704.0,6253.0,,,Woj. kieleckie
@@ -1294,7 +1294,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 43,1.0,383.5,zamojski,rural,Sułów,113.2,1444.0,1654.0,9549.0,10307.0,,,Woj. lubelskie
 43,1.0,392.4,zamojski,rural,Tereszpol,173.3,913.0,973.0,5395.0,5984.0,,,Woj. lubelskie
 43,1.0,401.8,zamojski,rural,Wysokie,84.8,893.0,1092.0,6188.0,6849.0,,,Woj. lubelskie
-43,1.0,420.5,zamojski,rural,Osada),76.1,923.0,1280.0,6853.0,8433.0,,,Woj. lubelskie
+43,1.0,420.5,zamojski,rural,Zamość (Nowa Osada),76.1,923.0,1280.0,6853.0,8433.0,,,Woj. lubelskie
 43,1.0,430.1,zamojski,rural,Zwierzyniec,174.5,1339.0,1699.0,9157.0,11108.0,,,Woj. lubelskie
 43,1.0,505.4,augustowski,towns,Augustów,79.8,1170.0,1523.0,8762.0,12147.0,,,Woj. białostockie
 43,1.0,540.0,augustowski,rural,Balia Wielka,121.9,866.0,1023.0,5325.0,6191.0,,,Woj. białostockie
@@ -1925,7 +1925,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 54,1.0,314.4,sarnenski,towns,Sarny,,667.0,987.0,5931.0,7587.0,,,Woj. wołyńskie
 54,1.0,323.6,sarnenski,towns,Dąbrowica,,371.0,370.0,2694.0,2914.0,,,Woj. wołyńskie
 54,1.0,332.7,sarnenski,towns,Rokitno,,164.0,440.0,1491.0,4004.0,,,Woj. wołyńskie
-54,1.0,369.1,sarnenski,rural,Horyniem,430.4,2521.0,3013.0,14975.0,19237.0,,,Woj. wołyńskie
+54,1.0,369.1,sarnenski,rural,Antonówka nad Horyniem,430.4,2521.0,3013.0,14975.0,19237.0,,,Woj. wołyńskie
 54,1.0,377.8,sarnenski,rural,Bielska Wola,582.6,1338.0,1954.0,7461.0,11239.0,,,Woj. wołyńskie
 54,1.0,387.1,sarnenski,rural,Dąbrowica,494.8,3555.0,4392.0,20528.0,26691.0,,,Woj. wołyńskie
 54,1.0,396.5,sarnenski,rural,Kisorycze,946.6,2296.0,3034.0,13063.0,18953.0,,,Woj. wołyńskie

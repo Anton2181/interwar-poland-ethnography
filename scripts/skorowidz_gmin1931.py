@@ -520,8 +520,8 @@ def table3(pg, units):
 def apply_fixes(g):
     """Figures read off the scan where the text layer is wrong
     (config/gmin1931_fixes.csv), and whole rows it lost
-    (config/gmin1931_rows.csv: Komarno, cz. 3 p-052, its figures printed on
-    the heading line)."""
+    (config/gmin1931_rows.csv: Komarno, cz. 3 p-052, whose figures are
+    printed on Rudki's line, Rudki's on the heading line)."""
     f = pd.read_csv(os.path.join(ROOT, 'config', 'gmin1931_fixes.csv'), dtype=str)
     f = f[f.part.astype(int) == PART]
     g = g.copy()

@@ -308,7 +308,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 17,1.0,382.1,chrzanowski,towns,Chrzanów (m-ko),35.28,1148.0,1654.0,13171.0,17833.0,,,Woj. krakowskie
 17,1.0,390.5,chrzanowski,towns,Jaworzno (m-ko),46.98,1483.0,2011.0,15932.0,19055.0,,,Woj. krakowskie
 17,1.0,406.6,chrzanowski,towns,Krzeszowice (wieś),7.34,352.0,388.0,2933.0,3366.0,,,Woj. krakowskie
-17,1.0,423.1,chrzanowski,towns,(wieś),15.58,355.0,514.0,3723.0,4558.0,,,Woj. krakowskie
+17,1.0,423.1,chrzanowski,towns,Szczakowa (wieś),15.58,355.0,514.0,3723.0,4558.0,,name (wieś)->Szczakowa (wieś) (scan); ,Woj. krakowskie
 17,1.0,431.8,chrzanowski,towns,Trzebinia (m-ko),7.15,468.0,732.0,4801.0,6084.0,,,Woj. krakowskie
 17,1.0,467.1,chrzanowski,rural,Alwernia (m-ko),1.11,76.0,70.0,421.0,431.0,,,Woj. krakowskie
 17,1.0,475.5,chrzanowski,rural,Babice,14.23,135.0,145.0,719.0,754.0,,,Woj. krakowskie
@@ -3446,7 +3446,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 52,0.0,483.1,rawski,rural,Zamek,11.51,221.0,247.0,1125.0,1308.0,,,Woj. lwowskie
 52,0.0,491.5,rawski,rural,Zastawie,4.06,97.0,115.0,559.0,573.0,,,Woj. lwowskie
 52,0.0,499.2,rawski,rural,Żurawce,24.48,422.0,539.0,2476.0,2665.0,,,Woj. lwowskie
-52,0.0,540.3,rudecki,towns,Rudki (m-koj,4.97,736.0,863.0,5009.0,5598.0,,,Woj. lwowskie
+52,0.0,540.3,rudecki,towns,Rudki (m-ko),4.97,460.0,539.0,3462.0,3649.0,,bld21 736.0->460 (scan); bld31 863.0->539 (scan); pop21 5009.0->3462 (scan); pop31 5598.0->3649 (scan); name Rudki (m-koj->Rudki (m-ko) (scan); ,Woj. lwowskie
 52,0.0,573.4,rudecki,rural,Andryanów,4.82,137.0,154.0,770.0,846.0,,,Woj. lwowskie
 52,0.0,581.8,rudecki,rural,Beńkowa Wisznia,16.72,321.0,408.0,1781.0,2030.0,,,Woj. lwowskie
 52,0.0,590.4,rudecki,rural,Błozew Dolna,4.57,76.0,88.0,425.0,522.0,,,Woj. lwowskie
@@ -6207,7 +6207,7 @@ page,half,y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 85,1.0,408.8,zloczowski,rural,Zazule,28.37,469.0,570.0,2592.0,2908.0,,,Woj. tarnopolskie
 85,1.0,416.7,zloczowski,rural,Żuków,17.93,195.0,222.0,1122.0,1229.0,,,Woj. tarnopolskie
 85,1.0,424.8,zloczowski,rural,Żulice,15.3,232.0,241.0,1151.0,1232.0,,,Woj. tarnopolskie
-52,0.0,,rudecki,towns,Komarno,10.57,460.0,539.0,3462.0,3649.0,,row from the scan; ,Woj. lwowskie
-54,1.0,,samborski,rural,Hordynia Szlachecka,5.22,100.0,96.0,464.0,418.0,,row from the scan; ,Woj. lwowskie
+52,0.0,,rudecki,towns,Komarno,10.57,736.0,863.0,5009.0,5598.0,,row from the scan; ,Woj. lwowskie
+54,1.0,,samborski,rural,Hordynia Szlachecka,,100.0,96.0,464.0,418.0,,row from the scan; ,Woj. lwowskie
 7,,,krakow m,city,Kraków m,,7199.0,8103.0,183706.0,221260.0,,from Tabl. 1,Woj. krakowskie
 9,,,lwow m,city,Lwów m,,9729.0,14058.0,245152.0,316177.0,,from Tabl. 1,Woj. lwowskie

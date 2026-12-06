@@ -433,6 +433,17 @@ A page whose stored result is an error is tried again on the next run.
   Kielce p-014 may occur elsewhere: it is caught only where it garbles a
   name badly enough not to geocode, and a village under its neighbour's name
   is placed within the same gmina.
+  The 1931 gmina index gives a second check on towns: each town's 1921
+  figure there (on 1932 boundaries) should be close to the gazetteer's under
+  the same name (`scripts/gmina_growth.py`). It found the same shift among
+  the towns of Pułtusk (Warsaw p-143): Pułtusk's 13,504 people stood under
+  "Nasielsk", Nasielsk's under "Seronk", Serock's under "Wyszków", and
+  Wyszków's under "WYNZKUW", so Pułtusk's people were mapped at Nasielsk.
+  The gmina below, Gm. Gołębie, was read "UI0. UOŁĘDIE": action `gmina`
+  renames a gmina in the powiat of a page (`old=new`), for its villages.
+  Kamienna (Kielce p-054, 8,163) is renamed Skarżysko-Kamienna, its name in
+  the gmina index and in GeoNames: under its 1921 name it had been placed at
+  Kamień, a village of Opoczno powiat.
 * Only each volume's table pages are assembled (`TABLE_PAGES`): the
   alphabetical index at the end of a volume OCRs as phantom rows (Polesie
   p-076–094 added about 75,000 people).

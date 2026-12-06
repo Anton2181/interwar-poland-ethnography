@@ -33,3 +33,9 @@ poznanskie,,,powiat,Moglino=Mogilno,"running head p-070 misread (16. Powiat Mogi
 poznanskie,p-111,75,total,,"scan: the 'I. Miasta' section total of Szubin (10 273 = 2 744 + 1 628 + 3 369 + 1 834 + 698), its label read on the next line"
 poznanskie,p-111,77,name,Szubin,"scan: 1. Szubin, 2 744 (labels one row low at the page foot)"
 poznanskie,p-111,78,name,Barcin,"scan: 2. Barcin, 1 628 (labels one row low at the page foot)"
+warszawskie,p-143,3,name,Pułtusk,scan: 13 504 = 1. Pułtusk; the four town names were read one row low on this page (the index of 1931 has Pułtusk 13 742 in 1921 on its 1932 boundary)
+warszawskie,p-143,4,name,Nasielsk,scan: 5 030 = 2. Nasielsk (OCR 'Seronk' is the next name)
+warszawskie,p-143,5,name,Serock,scan: 4 694 = 3. Serock (the 1931 index has Serock 4 694 in 1921)
+warszawskie,p-143,6,name,Wyszków,scan: 9 084 = 4. Wyszków (OCR 'WYNZKUW')
+warszawskie,p-143,,gmina,UI0. UOŁĘDIE=Gołębie,"scan: 1. Gm. Gołębie, 7 516 people"
+kieleckie,p-054,3,name,Skarżysko-Kamienna,"scan: 2. Kamienna, the town named Skarżysko-Kamienna in the 1931 gmina index (8 163 in 1921 there too); GeoNames has it under that name only, and the geocoder had put it at Kamień, a village of Opoczno powiat"

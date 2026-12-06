@@ -1,3 +1,3 @@
 part,page,half,unit,section,name,area,bld21,bld31,pop21,pop31,source
-3,52,0,rudecki,towns,Komarno,10.57,460,539,3462,3649,"scan: the figures printed on the 'Miasta' line above Rudki; towns 9 247 = Rudki 5 598 + 3 649"
-3,54,1,samborski,rural,Hordynia Szlachecka,5.22,100,96,464,418,"scan: the people figures are missing from the text layer; 1931 printed 1 418, taken as 418 (a misprint: 96 buildings, 464 in 1921, and Tabl. 1, whose towns and gminas add up to its total, agree with 418)"
+3,52,0,rudecki,towns,Komarno,10.57,736,863,5009,5598,"scan: the figures are printed one line high (the 'Miasta' heading carries Rudki's, Rudki's line Komarno's, Komarno's line its area only); the 1921 gazetteer has Komarno 5 009 and Rudki 3 452, and the areas (Rudki 4.97 km², Komarno 10.57) agree"
+3,54,1,samborski,rural,Hordynia Szlachecka,,100,96,464,418,"scan: the people figures are missing from the text layer; no area of its own (footnote b: given together with Siekierczyce; 5.22 is its farmland); 1931 printed 1 418, taken as 418 (a misprint: 96 buildings, 464 in 1921, and Tabl. 1, whose towns and gminas add up to its total, agree with 418)"

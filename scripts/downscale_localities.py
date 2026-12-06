@@ -16,7 +16,11 @@ religions = sum of nationalities) and a geocoded point:
 3. Per 1934 powiat and scenario, the localities x groups table is fitted
    (IPF, `rake`) to the model's 1931 group totals times the share of the
    powiat's 1921 people the located localities hold (coverage), with each
-   locality's 1931 total grown by its groups' factors (clipped to 0.5-3).
+   locality's 1931 total grown by its groups' factors (clipped to 0.5-3),
+   or, where its 1932 gmina is found in the 1931 gmina index
+   (gmina_growth.py), as that gmina grew from 1921 to 1931 relative to the
+   powiat's other matched gminas (clipped to 0.4-2.5): a town that grew
+   less than its powiat (Brześć) no longer grows at the powiat's pace.
    The model's corrections and group-specific growth thus reach every
    locality, while the pattern within the powiat is that of the 1921
    villages: religion first, then the 1921 nationality within a religion.
@@ -41,6 +45,7 @@ import numpy as np, pandas as pd, geopandas as gpd, yaml
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 import model_v0 as M
+import gmina_growth as GG
 
 REL1921 = {'rel_rc': 'rc', 'rel_gc': 'gc', 'rel_orth': 'orth', 'rel_ev': 'ev', 'rel_jew': 'jew',
            'rel_ochr': 'ochr', 'rel_onchr': 'oth', 'rel_unk': 'oth'}
@@ -50,13 +55,18 @@ GOODQ = ('exact', 'good', 'fuzzy', 'core_name')
 MIN_COVER = 0.5      # below: the voivodeship's factors
 DROP_COVER = 0.05    # below: located points taken for geocoding spill
 CLIP = (0.5, 3.0)    # bounds of a group's growth factor in a locality's 1931 total
+GCLIP = (0.4, 2.5)   # bounds of a gmina's growth over that of the powiat's matched gminas
 ESLAV = [M.GROUPS.index(g) for g in ('ukr', 'bel', 'polesian', 'ru')]
 
 
-def rake(G, tgt, iters=300):
+def rake(G, tgt, gg=None, iters=300):
     """Localities x groups (1921 fit) -> fitted to the powiat's 1931 group
     totals tgt.  Row totals: each group grown by its powiat factor (clipped
-    to CLIP), rescaled to the target total.  Seed: the 1921 fit, plus the
+    to CLIP), rescaled to the target total.  Where a locality's 1932 gmina is
+    known (gg: the gmina's 1931 / 1921 people in the gmina index, NaN where
+    not), its total grows as its gmina did instead, relative to the other
+    matched gminas of the powiat (clipped to GCLIP): the matched localities
+    keep their joint share, and the gminas' own growth sets how it is spread.  Seed: the 1921 fit, plus the
     powiat's East Slav split over each locality's East Slavs (the labels
     Ukrainian / Belarusian / Polesian / Russian moved between 1921 and 1931:
     Polesie's 1931 "tutejszy" had few 1921 declarants), plus 1 % of every
@@ -66,6 +76,13 @@ def rake(G, tgt, iters=300):
         return G
     f = np.divide(tgt, have, out=np.ones_like(tgt), where=have > 0)
     rows = (G * np.clip(f, *CLIP)).sum(1)
+    if gg is not None:
+        m = np.isfinite(gg) & (G.sum(1) > 0)
+        if m.any():
+            n = G.sum(1)[m]
+            rel = np.clip(gg[m] / (n * gg[m]).sum() * n.sum(), *GCLIP)
+            new = n * rel
+            rows[m] = new * rows[m].sum() / new.sum()
     rows *= tgt.sum() / rows.sum()
     seed = G.copy()
     E, tE = G[:, ESLAV].sum(1), tgt[ESLAV]
@@ -291,6 +308,13 @@ def main():
                     d.loc[idx, f'{sc}_{gname}'] = g[:, k]
         recs.append(d)
     loc = pd.concat(recs, ignore_index=True)
+    # each locality's 1932 gmina and its growth 1921-1931 (gmina_growth.py)
+    gm = GG.match(loc)
+    use = GG.usable(gm)
+    loc['gmina_1932'] = gm.gmina.where(use)
+    loc['growth_gmina'] = (gm.g31.astype(float) / gm.g21.astype(float)).where(use)
+    print(f'gmina growth: {use.mean():.1%} of localities, {loc.loc[use, "pop"].sum() / loc["pop"].sum():.1%} '
+          f'of their 1921 people matched to a 1932 gmina of the index')
 
     # fitting to the model's 1931 totals per powiat
     cols = {sc: [f'{sc}_{g}' for g in M.GROUPS] for sc in scen}
@@ -316,6 +340,8 @@ def main():
                          'pop21_located': located.values, 'pop21_gazetteer': est.reindex(located.index).values,
                          'pop21_from_1931': d31.values, 'pop21_base_areal': base.pop21.reindex(located.index).values,
                          'coverage': cover.values})
+    gshare = loc['pop'].where(loc.growth_gmina.notna(), 0).groupby(loc.powiat34).sum() / located
+    diag['gmina_growth_share'] = gshare.reindex(located.index).values
     diag['method'] = np.where(diag.coverage >= MIN_COVER, 'powiat',
                               np.where(diag.coverage >= DROP_COVER, 'voivodeship', 'left out'))
     drop = set(diag[diag.method == 'left out'].powiat)
@@ -339,7 +365,7 @@ def main():
         for sc in scen:
             G = loc.loc[idx, cols[sc]].to_numpy()
             if meth == 'powiat':
-                out = rake(G, c * target(p, sc))
+                out = rake(G, c * target(p, sc), loc.growth_gmina.to_numpy()[idx])
             else:
                 v = loc.voiv34.iloc[idx[0]]
                 out = G * np.clip(pooled.get((v, sc), np.ones(len(M.GROUPS))), *CLIP)
@@ -386,7 +412,7 @@ def main():
         loc[f'low_{g}'] = allsc.min(axis=1)
         loc[f'high_{g}'] = allsc.max(axis=1)
     keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'pop', 'pop31_gmina', 'area_km2',
-            'powiat34', 'voiv34'] + \
+            'powiat34', 'voiv34', 'gmina_1932', 'growth_gmina'] + \
            [c for c in loc.columns if c.startswith('nat_') or c.startswith('rel_')] + \
            [c for sc in scen + ['low', 'high'] for c in [f'{sc}_{g}' for g in M.GROUPS]]
     out = loc[keep].rename(columns={'powiat': 'powiat_1921', 'pop': 'pop21', 'powiat34': 'powiat', 'voiv34': 'voiv'})

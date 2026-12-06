@@ -94,16 +94,31 @@ def manual_fixes(loc, tag):
     rows read as towns; misread powiat names).  action 'name' sets the name,
     'total' marks the row as a total whose parts are listed (part_of = -1),
     'powiat' renames a powiat everywhere ('old=new'; page and row empty),
+    'gmina' renames a gmina in the powiat of the page given ('old=new'; row
+    empty: the gmina's heading was misread, and its villages carry the name),
     'values' sets the row's numbers as read on the scan ('pop=3164;m=1449;...';
     the numeric columns not named are 0) and marks the row verified."""
     f = os.path.join(ROOT, 'config', 'skorowidz1921_fixes.csv')
     if not os.path.exists(f):
-        return loc, {}
+        return loc, {}, {}
     fx = pd.read_csv(f, dtype=str, keep_default_na=False)
     fx = fx[fx.volume == tag]
-    n, ren = 0, {}
+    n, ren, gren = 0, {}, {}
     for r in fx.itertuples():
         m = (loc.page == r.page) & (loc.row == int(r.row or -1))
+        if r.action == 'gmina':                   # a misread gmina heading: its villages
+            old, new = r.value.split('=')
+            pw = loc.loc[loc.page == r.page, 'powiat'].dropna().unique()
+            k = (loc.gmina == old) & loc.powiat.isin(pw)
+            if len(pw) != 1 or not k.any():
+                print(f'{tag}: gmina fix {r.value!r} on {r.page}: {k.sum()} rows in {list(pw)}: skipped')
+                continue
+            loc.loc[k, 'gmina'] = new
+            loc.loc[k, 'fix'] = (loc.loc[k, 'fix'].astype(str) + ' manual gmina').str.strip()
+            gren[(pw[0], old)] = new
+            print(f'{tag}: gmina {old!r} -> {new!r} ({k.sum()} rows)')
+            n += 1
+            continue
         if r.action != 'powiat' and m.sum() != 1:
             print(f'{tag}: fix {r.page} row {r.row} matches {m.sum()} rows: skipped')
             continue
@@ -132,7 +147,7 @@ def manual_fixes(loc, tag):
         n += 1
     if n:
         print(f'{tag}: {n} manual fixes (config/skorowidz1921_fixes.csv)')
-    return loc, ren
+    return loc, ren, gren
 
 
 def misread_powiats(loc, heads, tag=''):
@@ -854,9 +869,11 @@ def main():
     loc = loc.drop(columns='digit_h')
     if layout in GALICIAN:
         loc = mark_city_districts(loc)
-    loc, ren = manual_fixes(loc, tag)
+    loc, ren, gren = manual_fixes(loc, tag)
     for g in gminas + powiat_rows:
         g['powiat'] = ren.get(g['powiat'], g['powiat'])
+    for g in gminas:
+        g['gmina'] = gren.get((g['powiat'], g['gmina']), g['gmina'])
     out = []
     for gi, g in enumerate(gminas):
         pv = g['printed']

@@ -191,6 +191,29 @@ powiat each group lived.
    totals. Row growth is clipped to 0.5–3 and the seeds are smoothed (an East
    Slav block share of 0.5 and a 1 % background), so that a village does not
    change group wholesale.
+   - **Growth within the powiat.** By default a locality's 1931 total grows
+     by its groups' powiat factors, so every village of a powiat grows at
+     about the same pace. Where its 1932 gmina is found in the 1931 gmina
+     index (`scripts/gmina_growth.py`, `docs/gmin1931.md`), it grows as that
+     gmina did between 1921 and 1931 (both on 1932 boundaries), relative to
+     the powiat's other matched gminas (clipped to 0.4–2.5). The matched
+     localities keep their joint share; the gminas' own growth sets how it is
+     spread among them. A village is matched through the gmina the 1921
+     gazetteer names; a town, and in Galicia, Poznań and Pomorze every row,
+     by its own name (else by the GeoNames name the geocoder gave it, or as
+     a city of its own in the index). A match is used only where the
+     gazetteer's 1921 people of the gmina are 50–160 % of the index's 1921
+     figure; outside that, the gmina was redrawn by 1932, or the match is
+     wrong.
+   - About 78 % of the 1921 people are matched (Wilno and Polesie volumes
+     57–67 %, where gminas were most often redrawn). About 3.6 % of the
+     people move between localities compared with growth at the powiat's
+     pace. Brześć falls from 63,282 to 48,150, against 48,431 counted in
+     1931; Pińsk falls from 44,222 to 29,613 and Baranowicze from 36,593 to
+     23,469. Fast-growing suburbs and resorts rise: Wawer, Chojny, Obłuże,
+     Białowieża.
+   - Within a gmina every village still grows alike, and a town that the
+     index lists with its suburbs (Borysław) is not matched.
 4. **Coverage** is the located 1921 people over the powiat's 1921
    population, estimated from the gazetteer itself: each located row stands
    for its 1921 powiat's unlocated and unread rows too. The base table's 1921

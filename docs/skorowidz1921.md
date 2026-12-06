@@ -444,6 +444,19 @@ A page whose stored result is an error is tried again on the next run.
   Kamienna (Kielce p-054, 8,163) is renamed Skarżysko-Kamienna, its name in
   the gmina index and in GeoNames: under its 1921 name it had been placed at
   Kamień, a village of Opoczno powiat.
+  Places whose figures fail both checks are left out of the locality
+  estimate, so the large ones were read off the scans (action `values`):
+  Bielsko 19,785, Kozienice 6,878, Niwka 5,038, Bielsk 4,759, Ożarów 3,456,
+  Izbica 3,085, Łączna 2,455 (OCR 24,590), Symonów 2,368 (OCR 42,000) and
+  Łużki 1,362 (OCR 13,269).
+* **Nationalities printed one line low.** On some pages the nationality
+  block is set one line below the rest of the row (Niwka, Izbica, Łużki), so
+  each row is read with its upper neighbour's nationalities. Such a row is
+  still used through its religion, which adds up. Counted as a row whose
+  nationalities fail while the next row's add up to its population, this
+  affects 61 rows with about 16,000 people: 39 rows on 17 pages of the
+  Lublin volume, 13 in the Wilno volume, 5 in Kielce, and single rows
+  elsewhere. They are not shifted back yet.
 * Only each volume's table pages are assembled (`TABLE_PAGES`): the
   alphabetical index at the end of a volume OCRs as phantom rows (Polesie
   p-076–094 added about 75,000 people).

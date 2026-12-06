@@ -52,9 +52,17 @@ GROUPS = [('nat_pl', 'Polish'), ('nat_rus', 'Ruthenian (Ukrainian)'), ('nat_bel'
 OK = ('exact', 'good', 'fuzzy', 'core_name')
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'text.color': INK})
 
+# scans that are not table pages inside a volume's page range
+NOT_TABLE = {'poznanskie': {105}}      # the cover, scanned between book pages 83 and 84
+
+def n_pages(tag, a, b):
+    return b - a + 1 - len(NOT_TABLE.get(tag, ()))
+
 def pages_done(tag, a, b):
     n = 0
     for i in range(a, b + 1):
+        if i in NOT_TABLE.get(tag, ()):
+            continue
         f = os.path.join(ROOT, 'data', 'interim', 'skorowidz1921', tag, f'p-{i:03d}.json')
         if os.path.exists(f):
             try:
@@ -107,11 +115,11 @@ def main():
         if only:
             ar = ar[ar.powiat.isin(only[0])]
         done = pages_done(tag, a, b)
-        frac = done / (b - a + 1)
+        frac = done / n_pages(tag, a, b)
         mapped = os.path.exists(os.path.join(ROOT, 'data', 'processed', 'skorowidz1921', f'{tag}_geocoded.csv'))
         k = 0 if done == 0 else 1 if frac < 0.5 else 2 if frac < 1 else (4 if mapped else 3)
         areas.append(gpd.GeoDataFrame({'tag': [tag], 'k': [k]}, geometry=[ar.union_all()], crs=pw.crs))
-        rows.append((tag, lab, done, b - a + 1, k))
+        rows.append((tag, lab, done, n_pages(tag, a, b), k))
     A = pd.concat(areas)
     covered = A.union_all()
     outside = pw[~pw.geometry.representative_point().within(covered)]   # not in the 1921 census volumes

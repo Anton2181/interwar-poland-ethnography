@@ -1,8 +1,8 @@
 powiat,gmina,page,printed_verified,n_localities,n_unread,n_derived,printed_pop,sum_pop,match,match_people,fixed,diffs
-Bochnia,I. Miasta,p-019,True,1,0,0,7746,7746,False,True,0,"{""bld"": -388}"
-Bochnia,II. Gminy,p-019,True,28,1,0,43531,39936,False,False,0,"{""bld"": 1894, ""bld_oth"": 5, ""pop"": -3595, ""m"": -1674, ""k"": -1921, ""rel_rc"": -3578, ""rel_gc"": 9, ""rel_ev"": -12, ""rel_ochr"": -2, ""rel_jew"": -14, ""rel_onchr"": 2, ""nat_pl"": -3576, ""nat_de"": -15, ""nat_jew"": -4}"
-Bochnia,I. Miasta,p-019,True,2,0,0,7525,7525,False,True,0,"{""bld"": 6368}"
-Bochnia,II. Gminy,p-019,True,18,0,1,22329,22329,True,True,0,{}
+Biała,I. Miasta,p-019,True,1,0,0,7746,7746,False,True,0,"{""bld"": -388}"
+Biała,II. Gminy,p-019,True,28,1,0,43531,39936,False,False,0,"{""bld"": 1894, ""bld_oth"": 5, ""pop"": -3595, ""m"": -1674, ""k"": -1921, ""rel_rc"": -3578, ""rel_gc"": 9, ""rel_ev"": -12, ""rel_ochr"": -2, ""rel_jew"": -14, ""rel_onchr"": 2, ""nat_pl"": -3576, ""nat_de"": -15, ""nat_jew"": -4}"
+Biała,I. Miasta,p-019,True,2,0,0,7525,7525,False,True,0,"{""bld"": 6368}"
+Biała,II. Gminy,p-019,True,18,0,1,22329,22329,True,True,0,{}
 Bochnia,I. Miasta,p-020,True,2,0,0,12390,12390,False,False,0,"{""bld"": 2665, ""rel_ochr"": 1, ""rel_onchr"": -1, ""nat_rus"": 7, ""nat_oth"": -7}"
 Bochnia,II. Gminy,p-020,True,56,4,0,33588,33239,False,False,0,"{""bld"": 7171, ""bld_oth"": 3, ""pop"": -349, ""m"": -154, ""k"": -1163, ""rel_rc"": -2161, ""rel_ochr"": 3, ""rel_jew"": -39, ""nat_pl"": -3058, ""nat_jew"": -44, ""nat_oth"": -7}"
 Bochnia,I. Miasta,p-021,True,1,0,0,4071,4071,False,False,0,"{""rel_rc"": -10, ""rel_gc"": 7, ""rel_ochr"": 3}"

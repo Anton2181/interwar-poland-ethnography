@@ -173,7 +173,26 @@ def base_powiat_names(tag=''):
     sel = b[b.voiv.fillna('').map(_ascii).str.contains(key)] if key else b
     if sel.empty:
         sel = b
-    return [re.sub(r'(SKI|CKI|ZKI)$', '', re.sub(r'\s*\(.*\)', '', n)) for n in sel.powiat.dropna()]
+    out = []
+    for n in sel.powiat.dropna():
+        out.append(re.sub(r'(SKI|CKI|ZKI)$', '', re.sub(r'\s*\(.*\)', '', n)))
+        # the nominative in brackets ('BIALSKI (BIAŁA KRAKOWSKA)'): "Biafa", a
+        # misread Biała, matches neither 'BIAL' nor the running heads, and had
+        # been renamed after the next powiat, Bochnia (77,000 people)
+        m = re.search(r'\((.+)\)', n)
+        if m:
+            out += [m.group(1), m.group(1).split()[0]]
+    # the 1921 powiats the geocoder knows for the volume, including those
+    # abolished by 1934 and so absent from the base table: Bohorodczany and
+    # Peczeniżyn (Stanisławów volume, about a page each) had been renamed
+    # after the next powiat once a running head stopped vouching for its own page
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        from geocode_localities import POWIATS_1921
+        out += list((POWIATS_1921.get(tag) or {}).keys())
+    except Exception:
+        pass
+    return out
 
 def same_powiat(a, b):
     from rapidfuzz import fuzz

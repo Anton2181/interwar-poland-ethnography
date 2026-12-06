@@ -301,7 +301,19 @@ A page whose stored result is an error is tried again on the next run.
   missed (Rzeszów, 140,068 people, into Sambor; Tarnów in Kraków); with the
   base table's powiats of all voivodeships, "Rodzin" was taken for Grodzień
   and kept; and p-015's own running head reads "Rodzin" too, so a running
-  head vouches for a name only from another page.
+  head vouches for a name only from another page. The base table's names
+  had only the adjectival form, cut to a stem ('BIALSKI' -> 'BIAL'): Biała
+  (Kraków volume, p-019), whose heading and running head read "Biafa", was
+  renamed after the next powiat, Bochnia, which then held 183,707 people
+  for about 108,000 (found by the overcount check once the town fixes
+  located Biała and Kęty). The nominative in the base table's brackets
+  ('BIAŁA KRAKOWSKA', 'BIAŁA') now counts as a known name, and the fixes
+  table restores "Biała". So do the 1921 powiats the geocoder lists for the
+  volume (`POWIATS_1921`), which include those abolished by 1934: once a
+  running head no longer vouched for its own page, Bohorodczany and
+  Peczeniżyn (Stanisławów volume, about a page each, absent from the 1934
+  base table) were renamed Dolina and Rohatyn; caught in the reassembly log
+  before the downscaling used them.
 * The Kraków volume divides powiats into court districts, each with a total
   row ahead of its two sections (I. Miasta, II. Gminy; no manor-estate
   section). When "1. Okrąg sądowy" and the district's name fall on separate
@@ -457,6 +469,10 @@ badly verified pages at other skews, and assembles and geocodes the volume
   where boundaries did not change (Łęczyca 121,948 against 122,422, Brzeziny
   123,616 against 125,529, Piotrków 196,752 against 197,285), once Łódź city
   is its own unit.
+* Poznań p-105 is a scan of the volume's cover, bound in between book pages
+  83 and 84 (p-104 and p-106, Powiat Środa, follow on without a gap). Its
+  OCR error ("1 column rules") is expected; the progress map leaves the page
+  out of the volume's count (`NOT_TABLE`).
 
 ## Known limits
 

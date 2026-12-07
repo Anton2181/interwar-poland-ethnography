@@ -38,7 +38,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <main>
 <section class="mapwrap" aria-label="Interactive locality map">
 <div id="map" aria-label="Map of geocoded census localities"></div><div id="status" class="status" role="status" aria-live="polite">Loading map and census files…</div>
-<div class="size-switch" role="group" aria-label="Marker size"><strong>Marker size</strong><div><button type="button" data-size="population" aria-pressed="true">Population</button><button type="button" data-size="equal" aria-pressed="false">Equal</button><button type="button" data-size="buildings" aria-pressed="false" title="Inhabited building count, not measured land area">Buildings</button></div><div class="size-slider"><label for="marker-scale">Size multiplier</label><output id="marker-scale-value" for="marker-scale">1.5×</output><input id="marker-scale" type="range" min="0.5" max="5" step="0.1" value="1.5"></div><label class="size-lock"><input id="fixed-size" type="checkbox" checked> Fixed size across zoom levels</label></div>
+<div class="size-switch" role="group" aria-label="Marker size"><strong>Marker size</strong><div><button type="button" data-size="population" aria-pressed="true">Population</button><button type="button" data-size="equal" aria-pressed="false">Equal</button><button type="button" data-size="buildings" aria-pressed="false" title="Inhabited building count, not measured land area">Buildings</button></div><div class="size-slider"><label for="marker-scale">Size multiplier</label><output id="marker-scale-value" for="marker-scale">1.5×</output><input id="marker-scale" type="range" min="0.5" max="5" step="0.1" value="1.5"></div><label class="size-lock"><input id="fixed-size" type="checkbox" checked> Fixed geographic size (km)</label></div>
 <div class="legend"><h3 id="legend-title">Nationality plurality</h3><div id="legend"></div><small id="size-note">One point = one record; larger dots indicate larger populations.</small></div>
 </section>
 <aside>
@@ -49,7 +49,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 </aside>
 </main>
 <footer class="footer"><p><strong>Source:</strong> GUS, <i>Skorowidz miejscowości Rzeczypospolitej Polskiej</i> (1923–26), as transcribed in the repository's <a href="https://github.com/Anton2181/interwar-poland-ethnography/tree/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/data/processed/skorowidz1921">1921 locality files</a>. <a href="https://github.com/Anton2181/interwar-poland-ethnography/blob/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/docs/skorowidz1921.md">Transcription and coverage notes</a>. Locations: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0); historical outlines are the repository’s 1934 powiat boundaries (Kiljański, Interwar Poland database), not exact 1921 borders. The optional OpenStreetMap background shows modern geography.</p>
-<p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted. Markers are drawn as opaque overlapping circles without borders. Their apparent coverage is a visual approximation only, not a census of land area; unverified readings are identifiable by the verification filter and record details. Marker sizing by inhabited buildings uses the two published building-count columns as an approximate measure of settlement size; the data do not contain historical locality land areas or boundaries.</p></footer>
+<p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted. Markers are drawn as opaque overlapping circles without borders. The default geographic size mode uses a fixed ground radius (equal markers have a 1 km radius at 1×); zooming preserves the relative spacing and overlap. Disable geographic sizing for fixed screen-pixel markers. Their apparent coverage is a visual approximation only, not a census of land area; unverified readings are identifiable by the verification filter and record details. Marker sizing by inhabited buildings uses the two published building-count columns as an approximate measure of settlement size; the data do not contain historical locality land areas or boundaries.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
 <script>
@@ -139,15 +139,25 @@ function buildingCount(r){
  const a=num(r.raw.bld),b=num(r.raw.bld_oth);
  return a!==null&&b!==null?a+b:null;
 }
-function markerRadius(r,mode,zoom,fixed=false,scale=1){
- const adjust=fixed?0:(zoom-6)*.25;
+// Relative weights are independent of zoom; the equal-size weight is 3.2.
+function markerWeight(r,mode){
  let base;
- if(mode==='equal')base=3.2+adjust;
+ if(mode==='equal')base=3.2;
  else if(mode==='buildings'){
   const n=buildingCount(r);
-  base=n===null||n===0?2.2+adjust:1.3+Math.log10(n+1)*1.55+adjust;
- }else base=1.3+Math.log10(r.pop+1)*1.25+adjust;
- return Math.max(.5,Math.min(11,Math.max(2.2,base))*scale);
+  base=n===null||n===0?2.2:1.3+Math.log10(n+1)*1.55;
+ }else base=1.3+Math.log10(r.pop+1)*1.25;
+ return Math.min(11,Math.max(2.2,base));
+}
+// At 1x, the equal marker radius is exactly 1000 ground metres.
+// Web Mercator ground resolution changes with latitude and zoom.
+function groundRadiusMetres(r,mode,scale=1){return markerWeight(r,mode)/3.2*1000*scale}
+function metresToPixels(metres,latitude,zoom){
+ const lat=Math.max(-85.05112878,Math.min(85.05112878,latitude));
+ return metres*256*Math.pow(2,zoom)/(2*Math.PI*6378137*Math.cos(lat*Math.PI/180));
+}
+function markerRadius(r,mode,zoom,geographic=true,scale=1){
+ return geographic?metresToPixels(groundRadiusMetres(r,mode,scale),r.lat,zoom):markerWeight(r,mode)*scale;
 }
 function radius(r){return markerRadius(r,$('marker-size').value,map.getZoom(),$('fixed-size').checked,Number($('marker-scale').value))}
 function updateSize(){
@@ -156,8 +166,9 @@ function updateSize(){
  equal:'One point = one record; all markers have the same size at the current zoom.',
  buildings:'Larger dots indicate more inhabited buildings (logarithmic scale); missing or zero counts use the smallest dot. This is a settlement-size proxy, not measured land area.'
  };
- $('marker-scale-value').textContent=Number($('marker-scale').value).toFixed(1)+'×';
- $('size-note').textContent=notes[$('marker-size').value]+($('fixed-size').checked?' Fixed screen size.':' Size varies with zoom.')+' Overlaps are illustrative, not measured boundaries.';
+ const scale=Number($('marker-scale').value),geographic=$('fixed-size').checked,mode=$('marker-size').value;
+ $('marker-scale-value').textContent=geographic&&mode==='equal'?(2*scale).toFixed(1)+' km Ø':scale.toFixed(1)+'×';
+ $('size-note').textContent=notes[mode]+(geographic?(mode==='equal'?' Diameter: '+(2*scale).toFixed(1)+' km.':' Fixed geographic radius; 1× reference radius = 1 km. Magnification scales the markers and gaps together.'):' Fixed screen pixels; geographic coverage varies with zoom.')+' Overlaps are illustrative, not measured boundaries.';
  document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.size===$('marker-size').value)));
  scheduleDraw();
 }
@@ -166,10 +177,15 @@ function draw(){
  const size=map.getSize(),dpr=Math.min(devicePixelRatio||1,2),mode=$('mode').value;
  canvas.width=Math.round(size.x*dpr);canvas.height=Math.round(size.y*dpr);canvas.style.width=size.x+'px';canvas.style.height=size.y+'px';
  ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,size.x,size.y);screenGrid=new Map();maxDrawRadius=0;
- const margin=55+4,points=[];
+ // Bound the viewport using the largest possible radius. The source
+ // covers Poland and adjacent territories, all south of 60 degrees.
+ const modeSize=$('marker-size').value,scale=Number($('marker-scale').value),geographic=$('fixed-size').checked,zoom=map.getZoom();
+ const margin=(geographic?metresToPixels(11/3.2*1000*scale,60,zoom):11*scale)+4,points=[];
  const bounds=L.latLngBounds(map.containerPointToLatLng([-margin,size.y+margin]),map.containerPointToLatLng([size.x+margin,-margin]));
  for(const r of filtered){if(r.lat===null||!bounds.contains([r.lat,r.lon]))continue;
-  const p=map.latLngToContainerPoint([r.lat,r.lon]);points.push({r,x:p.x,y:p.y,rad:radius(r)})}
+  const p=map.latLngToContainerPoint([r.lat,r.lon]),rad=markerRadius(r,modeSize,zoom,geographic,scale);
+  if(p.x+rad<0||p.x-rad>size.x||p.y+rad<0||p.y-rad>size.y)continue;
+  points.push({r,x:p.x,y:p.y,rad})}
  // Larger circles first so smaller localities remain visible where colours overlap.
  points.sort((a,b)=>b.rad-a.rad||b.r.pop-a.r.pop||a.r.id.localeCompare(b.r.id));
  for(const p of points){
@@ -204,10 +220,15 @@ function selectRecord(r,zoom=false){
  scheduleDraw();
 }
 function hits(x,y){
- const out=[],reach=Math.ceil(Math.max(7,maxDrawRadius+3)/24);for(let i=-reach;i<=reach;i++)for(let j=-reach;j<=reach;j++){
-  const key=(Math.floor(x/24)+i)+','+(Math.floor(y/24)+j);
-  for(const p of screenGrid.get(key)||[]){const distance=Math.hypot(x-p.x,y-p.y);if(distance<=Math.max(7,p.rad+3))out.push({...p,distance})}
- }return out.sort((a,b)=>a.distance-b.distance||b.r.pop-a.r.pop)
+ const out=[],reach=Math.ceil(Math.max(7,maxDrawRadius+3)/24);
+ const test=points=>{for(const p of points){const distance=Math.hypot(x-p.x,y-p.y);if(distance<=Math.max(7,p.rad+3))out.push({...p,distance})}};
+ // Large geographic circles at high zoom can span thousands of pixels.
+ // Scan occupied cells instead of iterating millions of empty cells.
+ if((2*reach+1)**2>screenGrid.size){for(const points of screenGrid.values())test(points)}
+ else for(let i=-reach;i<=reach;i++)for(let j=-reach;j<=reach;j++){
+  const key=(Math.floor(x/24)+i)+','+(Math.floor(y/24)+j);test(screenGrid.get(key)||[])
+ }
+ return out.sort((a,b)=>a.distance-b.distance||b.r.pop-a.r.pop)
 }
 function exportCSV(){
  const cols=['volume','powiat','gmina','name','page','row','kind','pop','m','k',...Object.keys(groups.nat),...Object.keys(groups.rel),'nat_plurality','rel_plurality','verified','method','fix','quality','gn_name','geonameid','latitude','longitude'];

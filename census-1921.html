@@ -25,6 +25,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <header><div><div class="eyebrow">Historical census atlas · 30 September 1921</div><h1>Poland, locality by locality</h1><p class="muted">Declared nationality and religion in the digitised locality gazetteer</p></div><a href="https://github.com/Anton2181/interwar-poland-ethnography">Source repository ↗</a></header>
 <section class="controls" aria-label="Map filters">
 <div class="control"><label for="mode">Colour by plurality</label><select id="mode"><option value="nat">Declared nationality</option><option value="rel">Religion</option></select></div>
+<div class="control"><label for="marker-size">Marker size</label><select id="marker-size"><option value="population">Population</option><option value="equal">Equal size</option><option value="buildings">Inhabited buildings (proxy)</option></select></div>
 <div class="control"><label for="region">Gazetteer volume</label><select id="region"><option value="">All volumes</option></select></div>
 <div class="control"><label for="group">Plurality category</label><select id="group"><option value="">All categories</option></select></div>
 <div class="control search"><label for="search">Find a locality, gmina or powiat</label><input id="search" type="search" placeholder="e.g. Augustów, Lwów, Brasław"></div>
@@ -36,7 +37,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <main>
 <section class="mapwrap" aria-label="Interactive locality map">
 <div id="map" aria-label="Map of geocoded census localities"></div><div id="status" class="status" role="status" aria-live="polite">Loading map and census files…</div>
-<div class="legend"><h3 id="legend-title">Nationality plurality</h3><div id="legend"></div><small>One point = one record; larger dots indicate larger populations.</small></div>
+<div class="legend"><h3 id="legend-title">Nationality plurality</h3><div id="legend"></div><small id="size-note">One point = one record; larger dots indicate larger populations.</small></div>
 </section>
 <aside>
 <div class="eyebrow">Current selection</div><div class="stats"><div class="stat"><b id="count">—</b><span>Locality records</span></div><div class="stat"><b id="population">—</b><span>Recorded population</span></div><div class="stat"><b id="located">—</b><span>Mapped records</span></div><div class="stat"><b id="unlocated">—</b><span>Unlocated records</span></div></div>
@@ -46,7 +47,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 </aside>
 </main>
 <footer class="footer"><p><strong>Source:</strong> GUS, <i>Skorowidz miejscowości Rzeczypospolitej Polskiej</i> (1923–26), as transcribed in the repository's <a href="https://github.com/Anton2181/interwar-poland-ethnography/tree/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/data/processed/skorowidz1921">1921 locality files</a>. <a href="https://github.com/Anton2181/interwar-poland-ethnography/blob/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/docs/skorowidz1921.md">Transcription and coverage notes</a>. Locations: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0); the optional modern basemap is not a map of 1921 borders.</p>
-<p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted.</p></footer>
+<p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted. Marker sizing by inhabited buildings uses the two published building-count columns as an approximate measure of settlement size; the data do not contain historical locality land areas or boundaries.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
 <script>
@@ -132,7 +133,30 @@ function renderList(){
  if(!sorted.length)$('results').append(el('p','No records match the filters.','muted'));
  $('more').hidden=shown>=filtered.length;
 }
-function radius(r){return Math.max(2.2,Math.min(11,1.3+Math.log10(r.pop+1)*1.25+(map.getZoom()-6)*.25))}
+function buildingCount(r){
+ const a=num(r.raw.bld),b=num(r.raw.bld_oth);
+ return a!==null&&b!==null?a+b:null;
+}
+function markerRadius(r,mode,zoom){
+ const adjust=(zoom-6)*.25;
+ if(mode==='equal')return Math.max(2.2,Math.min(11,3.2+adjust));
+ if(mode==='buildings'){
+  const n=buildingCount(r);
+  if(n===null||n===0)return Math.max(2.2,Math.min(11,2.2+adjust));
+  return Math.max(2.2,Math.min(11,1.3+Math.log10(n+1)*1.55+adjust));
+ }
+ return Math.max(2.2,Math.min(11,1.3+Math.log10(r.pop+1)*1.25+adjust));
+}
+function radius(r){return markerRadius(r,$('marker-size').value,map.getZoom())}
+function updateSize(){
+ const notes={
+ population:'One point = one record; larger dots indicate larger populations (logarithmic scale).',
+ equal:'One point = one record; all markers have the same size at the current zoom.',
+ buildings:'Larger dots indicate more inhabited buildings (logarithmic scale); missing or zero counts use the smallest dot. This is a settlement-size proxy, not measured land area.'
+ };
+ $('size-note').textContent=notes[$('marker-size').value];
+ scheduleDraw();
+}
 function scheduleDraw(){if(!map)return;cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}
 function draw(){
  const size=map.getSize(),dpr=Math.min(devicePixelRatio||1,2),mode=$('mode').value;
@@ -141,7 +165,7 @@ function draw(){
  const bounds=map.getBounds().pad(.08),points=[];
  for(const r of filtered){if(r.lat===null||!bounds.contains([r.lat,r.lon]))continue;
   const p=map.latLngToContainerPoint([r.lat,r.lon]);points.push({r,x:p.x,y:p.y,rad:radius(r)})}
- points.sort((a,b)=>a.r.pop-b.r.pop);
+ points.sort((a,b)=>a.rad-b.rad||a.r.pop-b.r.pop);
  for(const p of points){
   const {r,x,y,rad}=p;ctx.beginPath();ctx.arc(x,y,rad,0,Math.PI*2);ctx.fillStyle=groupInfo(r[mode].key)[1];ctx.globalAlpha=r.verified?.87:.50;ctx.fill();ctx.globalAlpha=1;
   if(map.getZoom()>=9||rad>=6){ctx.strokeStyle='#fff';ctx.lineWidth=.6;ctx.stroke()}
@@ -166,7 +190,7 @@ function selectRecord(r,zoom=false){
  }
  d.append(el('h3','Record provenance'));
  const m=el('dl',undefined,'meta');
- const vals=[['Men',r.raw.m],['Women',r.raw.k],['Scan page',r.raw.page],['Scan row',r.raw.row],['OCR verified',r.verified?'Yes':'No'],['OCR method',r.raw.method],['Correction',r.raw.fix],['Geocoding',r.raw.quality],['Matched name',r.raw.gn_name],['Coordinates',r.lat===null?'Not mapped':r.lat.toFixed(5)+', '+r.lon.toFixed(5)]];
+ const vals=[['Men',r.raw.m],['Women',r.raw.k],['Residential inhabited buildings',r.raw.bld],['Other inhabited buildings',r.raw.bld_oth],['Scan page',r.raw.page],['Scan row',r.raw.row],['OCR verified',r.verified?'Yes':'No'],['OCR method',r.raw.method],['Correction',r.raw.fix],['Geocoding',r.raw.quality],['Matched name',r.raw.gn_name],['Coordinates',r.lat===null?'Not mapped':r.lat.toFixed(5)+', '+r.lon.toFixed(5)]];
  for(const [k,v] of vals){if(v===undefined||v==='')continue;m.append(el('dt',k),el('dd',v))}
  d.append(m);
  const link=el('a','View source CSV');link.href=root+r.region+'_geocoded.csv';link.target='_blank';link.rel='noopener';d.append(link);
@@ -208,10 +232,10 @@ async function init(){
    for(const p of nearby.slice(1,12)){const b=el('button',p.r.name+' · '+fmt.format(p.r.pop),'result');b.addEventListener('click',()=>selectRecord(p.r));group.append(b)}$('detail').append(group)}
  });
  for(const [tag,name] of Object.entries(V))opt($('region'),tag,name);
- updateLegend();$('mode').addEventListener('change',()=>{updateLegend();apply()});
+ updateLegend();updateSize();$('marker-size').addEventListener('change',updateSize);$('mode').addEventListener('change',()=>{updateLegend();apply()});
  for(const id of ['region','group','minimum','verified','search'])$(id).addEventListener(id==='search'||id==='minimum'?'input':'change',apply);
  $('basemap').addEventListener('change',()=>{$('basemap').checked?tiles.addTo(map):map.removeLayer(tiles)});
- $('reset').addEventListener('click',()=>{$('mode').value='nat';$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=true;tiles.addTo(map);updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});
+ $('reset').addEventListener('click',()=>{$('mode').value='nat';$('marker-size').value='population';updateSize();$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=true;tiles.addTo(map);updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});
  $('more').addEventListener('click',()=>{shown+=60;renderList()});$('export').addEventListener('click',exportCSV);
  const tags=Object.keys(V);let next=0;
  async function worker(){while(next<tags.length){const tag=tags[next++];try{const records=await loadVolume(tag);all.push(...records);loaded++}catch(e){failed.push(tag);console.error(tag,e)}

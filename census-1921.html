@@ -15,6 +15,7 @@ p{margin:6px 0}small,.muted{color:var(--muted);font-size:12px}a{color:var(--acce
 .controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:12px 24px;border-bottom:1px solid var(--line);background:#fff}
 .control{display:grid;gap:3px;min-width:110px}.control label{font-size:11px;color:var(--muted);font-weight:600}.search{flex:1;min-width:200px}.check{display:flex;gap:5px;align-items:center;padding:8px 0;white-space:nowrap}input[type=number]{width:100px}
 main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:640px;height:calc(100dvh - 180px)}.mapwrap{position:relative;min-width:0;min-height:480px;background:#e8ebe4}#map{height:100%;width:100%;background:#e8ebe4}.point-layer{position:absolute;inset:0;pointer-events:none;z-index:450}.legend{position:absolute;bottom:26px;left:12px;z-index:500;max-width:230px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.96);box-shadow:0 2px 8px #0001}.legend h3{margin:0 0 5px}.legend-item{display:flex;align-items:center;gap:7px;font-size:12px;margin:3px 0}.swatch{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}.status{position:absolute;z-index:500;top:10px;left:55px;right:10px;max-width:520px;pointer-events:none;background:#fff;padding:7px 10px;border-radius:6px;box-shadow:0 1px 5px #0002;font-size:12px}.status:empty{display:none}
+.size-switch{position:absolute;top:10px;right:10px;z-index:600;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 8px #0002;padding:8px;max-width:calc(100% - 65px)}.size-switch strong{display:block;font-size:11px;margin-bottom:4px}.size-switch div{display:flex;gap:3px;flex-wrap:wrap}.size-switch button{font-size:11px;padding:5px 8px;white-space:nowrap}.size-switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:white}.status:not(:empty){top:90px}
 aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:18px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.stat{padding:10px;background:#f2f5f0;border-radius:6px}.stat b{display:block;font-size:21px;font-variant-numeric:tabular-nums}.stat span{font-size:11px;color:var(--muted)}
 #detail{border-top:1px solid var(--line);padding-top:16px;margin-top:12px}.badge{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);padding:3px 8px;border-radius:12px;font-size:12px}.breakdown{display:grid;grid-template-columns:1fr auto auto;gap:4px 9px;align-items:center;font-size:12px}.bar{height:4px;background:#ecefeb;border-radius:4px;grid-column:1/-1;margin-bottom:3px;overflow:hidden}.bar i{display:block;height:100%}.meta{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:12px}.meta dt{color:var(--muted)}.meta dd{margin:0;overflow-wrap:anywhere}
 #results{margin-top:7px;display:grid;gap:4px}.result{display:flex;justify-content:space-between;text-align:left;gap:9px;align-items:center;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:7px 3px}.result span:first-child{min-width:0}.result strong{display:block}.result small{display:block}.footer{padding:15px 24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.warn{color:#8b4e17}#coverage{overflow-wrap:anywhere}
@@ -37,6 +38,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <main>
 <section class="mapwrap" aria-label="Interactive locality map">
 <div id="map" aria-label="Map of geocoded census localities"></div><div id="status" class="status" role="status" aria-live="polite">Loading map and census files…</div>
+<div class="size-switch" role="group" aria-label="Marker size"><strong>Marker size</strong><div><button type="button" data-size="population" aria-pressed="true">Population</button><button type="button" data-size="equal" aria-pressed="false">Equal</button><button type="button" data-size="buildings" aria-pressed="false" title="Inhabited building count, not measured land area">Buildings</button></div></div>
 <div class="legend"><h3 id="legend-title">Nationality plurality</h3><div id="legend"></div><small id="size-note">One point = one record; larger dots indicate larger populations.</small></div>
 </section>
 <aside>
@@ -155,6 +157,7 @@ function updateSize(){
  buildings:'Larger dots indicate more inhabited buildings (logarithmic scale); missing or zero counts use the smallest dot. This is a settlement-size proxy, not measured land area.'
  };
  $('size-note').textContent=notes[$('marker-size').value];
+ document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.size===$('marker-size').value)));
  scheduleDraw();
 }
 function scheduleDraw(){if(!map)return;cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}
@@ -232,7 +235,7 @@ async function init(){
    for(const p of nearby.slice(1,12)){const b=el('button',p.r.name+' · '+fmt.format(p.r.pop),'result');b.addEventListener('click',()=>selectRecord(p.r));group.append(b)}$('detail').append(group)}
  });
  for(const [tag,name] of Object.entries(V))opt($('region'),tag,name);
- updateLegend();updateSize();$('marker-size').addEventListener('change',updateSize);$('mode').addEventListener('change',()=>{updateLegend();apply()});
+ updateLegend();updateSize();$('marker-size').addEventListener('change',updateSize);document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.addEventListener('click',()=>{$('marker-size').value=button.dataset.size;updateSize()}));$('mode').addEventListener('change',()=>{updateLegend();apply()});
  for(const id of ['region','group','minimum','verified','search'])$(id).addEventListener(id==='search'||id==='minimum'?'input':'change',apply);
  $('basemap').addEventListener('change',()=>{$('basemap').checked?tiles.addTo(map):map.removeLayer(tiles)});
  $('reset').addEventListener('click',()=>{$('mode').value='nat';$('marker-size').value='population';updateSize();$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=true;tiles.addTo(map);updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});

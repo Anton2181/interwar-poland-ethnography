@@ -32,7 +32,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <div class="control search"><label for="search">Find a locality, gmina or powiat</label><input id="search" type="search" placeholder="e.g. Augustów, Lwów, Brasław"></div>
 <div class="control"><label for="minimum">Minimum population</label><input id="minimum" type="number" min="0" step="1" value="1"></div>
 <label class="check"><input id="verified" type="checkbox" checked> Verified only</label>
-<label class="check"><input id="basemap" type="checkbox" checked> Modern basemap</label>
+<label class="check"><input id="basemap" type="checkbox"> Modern OpenStreetMap</label>
 <button id="reset" type="button">Reset</button><button id="export" type="button" disabled>Export CSV</button>
 </section>
 <main>
@@ -48,7 +48,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <h3>Locality records <span id="list-count" class="muted"></span></h3><p class="muted">Search or filter to narrow the list. Unlocated records remain searchable.</p><div id="results"></div><button id="more" type="button" hidden>Show more</button>
 </aside>
 </main>
-<footer class="footer"><p><strong>Source:</strong> GUS, <i>Skorowidz miejscowości Rzeczypospolitej Polskiej</i> (1923–26), as transcribed in the repository's <a href="https://github.com/Anton2181/interwar-poland-ethnography/tree/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/data/processed/skorowidz1921">1921 locality files</a>. <a href="https://github.com/Anton2181/interwar-poland-ethnography/blob/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/docs/skorowidz1921.md">Transcription and coverage notes</a>. Locations: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0); the optional modern basemap is not a map of 1921 borders.</p>
+<footer class="footer"><p><strong>Source:</strong> GUS, <i>Skorowidz miejscowości Rzeczypospolitej Polskiej</i> (1923–26), as transcribed in the repository's <a href="https://github.com/Anton2181/interwar-poland-ethnography/tree/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/data/processed/skorowidz1921">1921 locality files</a>. <a href="https://github.com/Anton2181/interwar-poland-ethnography/blob/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/docs/skorowidz1921.md">Transcription and coverage notes</a>. Locations: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0); historical outlines are the repository’s 1934 powiat boundaries (Kiljański, Interwar Poland database), not exact 1921 borders. The optional OpenStreetMap background shows modern geography.</p>
 <p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted. Marker sizing by inhabited buildings uses the two published building-count columns as an approximate measure of settlement size; the data do not contain historical locality land areas or boundaries.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
@@ -225,7 +225,24 @@ async function init(){
  if(typeof L==='undefined'||typeof proj4==='undefined'){$('status').textContent='Map libraries could not load. Check the internet connection and reload.';return}
  proj4.defs('EPSG:3035','+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs');
  map=L.map('map',{preferCanvas:true,minZoom:4,maxZoom:17}).setView([52.15,24.0],6);
- tiles=L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OpenStreetMap contributors &copy; CARTO · modern geography',maxZoom:19});tiles.addTo(map);
+ tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · modern geography',maxZoom:19,referrerPolicy:'strict-origin-when-cross-origin'});
+ const historical=L.geoJSON(null,{interactive:false,style:{color:'#7a8984',weight:.85,fillColor:'#f6f3e7',fillOpacity:.75},attribution:'1934 powiat boundaries · Kiljański, Interwar Poland database'}).addTo(map);
+ function background(){
+  if($('basemap').checked&&location.protocol==='file:'){
+   $('basemap').checked=false;
+   alert('The historical background works from a downloaded HTML file. To use OpenStreetMap, serve this file over HTTP (for example: python -m http.server 8000, then open http://localhost:8000/census-1921.html).');
+  }
+  if($('basemap').checked){tiles.addTo(map);historical.setStyle({fillOpacity:0,weight:.8})}
+  else{map.removeLayer(tiles);historical.setStyle({fillOpacity:.75,weight:.85})}
+ }
+ let tileErrors=0;
+ tiles.on('tileload',()=>{tileErrors=0});
+ tiles.on('tileerror',()=>{if(++tileErrors>=3&&$('basemap').checked){$('basemap').checked=false;background();alert('Modern map tiles could not load; switched back to the historical background.')}});
+ fetch('https://raw.githubusercontent.com/Anton2181/interwar-poland-ethnography/57a11e60889cb6ec4f357b243ca5fe6dcb7ce15b/web/powiats-1934.geojson')
+  .then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()})
+  .then(data=>{historical.addData(data);background()})
+  .catch(e=>{console.error('Historical background:',e);const p=el('p','Historical boundaries could not load. The locality points remain available.','warn muted');$('coverage').after(p)});
+ background();
  canvas=el('canvas',undefined,'point-layer');canvas.setAttribute('aria-hidden','true');map.getContainer().append(canvas);ctx=canvas.getContext('2d');
  map.on('movestart zoomstart',()=>{canvas.style.visibility='hidden'});
  map.on('moveend zoomend resize',()=>{canvas.style.visibility='visible';scheduleDraw()});
@@ -237,8 +254,8 @@ async function init(){
  for(const [tag,name] of Object.entries(V))opt($('region'),tag,name);
  updateLegend();updateSize();$('marker-size').addEventListener('change',updateSize);document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.addEventListener('click',()=>{$('marker-size').value=button.dataset.size;updateSize()}));$('mode').addEventListener('change',()=>{updateLegend();apply()});
  for(const id of ['region','group','minimum','verified','search'])$(id).addEventListener(id==='search'||id==='minimum'?'input':'change',apply);
- $('basemap').addEventListener('change',()=>{$('basemap').checked?tiles.addTo(map):map.removeLayer(tiles)});
- $('reset').addEventListener('click',()=>{$('mode').value='nat';$('marker-size').value='population';updateSize();$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=true;tiles.addTo(map);updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});
+ $('basemap').addEventListener('change',background);
+ $('reset').addEventListener('click',()=>{$('mode').value='nat';$('marker-size').value='population';updateSize();$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=false;background();updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});
  $('more').addEventListener('click',()=>{shown+=60;renderList()});$('export').addEventListener('click',exportCSV);
  const tags=Object.keys(V);let next=0;
  async function worker(){while(next<tags.length){const tag=tags[next++];try{const records=await loadVolume(tag);all.push(...records);loaded++}catch(e){failed.push(tag);console.error(tag,e)}

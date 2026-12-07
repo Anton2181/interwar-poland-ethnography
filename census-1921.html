@@ -15,7 +15,7 @@ p{margin:6px 0}small,.muted{color:var(--muted);font-size:12px}a{color:var(--acce
 .controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:12px 24px;border-bottom:1px solid var(--line);background:#fff}
 .control{display:grid;gap:3px;min-width:110px}.control label{font-size:11px;color:var(--muted);font-weight:600}.search{flex:1;min-width:200px}.check{display:flex;gap:5px;align-items:center;padding:8px 0;white-space:nowrap}input[type=number]{width:100px}
 main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:640px;height:calc(100dvh - 180px)}.mapwrap{position:relative;min-width:0;min-height:480px;background:#e8ebe4}#map{height:100%;width:100%;background:#e8ebe4}.point-layer{position:absolute;inset:0;pointer-events:none;z-index:450}.legend{position:absolute;bottom:26px;left:12px;z-index:500;max-width:230px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.96);box-shadow:0 2px 8px #0001}.legend h3{margin:0 0 5px}.legend-item{display:flex;align-items:center;gap:7px;font-size:12px;margin:3px 0}.swatch{width:11px;height:11px;border-radius:50%;display:inline-block;flex:none}.status{position:absolute;z-index:500;top:10px;left:55px;right:10px;max-width:520px;pointer-events:none;background:#fff;padding:7px 10px;border-radius:6px;box-shadow:0 1px 5px #0002;font-size:12px}.status:empty{display:none}
-.size-switch{position:absolute;top:10px;right:10px;z-index:600;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 8px #0002;padding:8px;max-width:calc(100% - 65px)}.size-switch strong{display:block;font-size:11px;margin-bottom:4px}.size-switch div{display:flex;gap:3px;flex-wrap:wrap}.size-switch button{font-size:11px;padding:5px 8px;white-space:nowrap}.size-switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:white}.status:not(:empty){top:90px}
+.size-switch{position:absolute;top:10px;right:10px;z-index:600;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:0 2px 8px #0002;padding:8px;max-width:calc(100% - 65px)}.size-switch strong{display:block;font-size:11px;margin-bottom:4px}.size-switch div{display:flex;gap:3px;flex-wrap:wrap}.size-switch button{font-size:11px;padding:5px 8px;white-space:nowrap}.size-switch button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:white}.size-switch .size-slider{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px;margin-top:8px}.size-slider label,.size-slider output{font-size:11px}.size-slider input{grid-column:1/-1;width:100%;margin:0;padding:0;accent-color:var(--accent);cursor:pointer}.size-switch .size-lock{display:flex;align-items:center;gap:5px;font-size:11px;margin-top:6px;cursor:pointer}.size-lock input{accent-color:var(--accent);margin:0}.status:not(:empty){top:162px}
 aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:18px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.stat{padding:10px;background:#f2f5f0;border-radius:6px}.stat b{display:block;font-size:21px;font-variant-numeric:tabular-nums}.stat span{font-size:11px;color:var(--muted)}
 #detail{border-top:1px solid var(--line);padding-top:16px;margin-top:12px}.badge{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--line);padding:3px 8px;border-radius:12px;font-size:12px}.breakdown{display:grid;grid-template-columns:1fr auto auto;gap:4px 9px;align-items:center;font-size:12px}.bar{height:4px;background:#ecefeb;border-radius:4px;grid-column:1/-1;margin-bottom:3px;overflow:hidden}.bar i{display:block;height:100%}.meta{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:12px}.meta dt{color:var(--muted)}.meta dd{margin:0;overflow-wrap:anywhere}
 #results{margin-top:7px;display:grid;gap:4px}.result{display:flex;justify-content:space-between;text-align:left;gap:9px;align-items:center;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:7px 3px}.result span:first-child{min-width:0}.result strong{display:block}.result small{display:block}.footer{padding:15px 24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.warn{color:#8b4e17}#coverage{overflow-wrap:anywhere}
@@ -38,7 +38,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 <main>
 <section class="mapwrap" aria-label="Interactive locality map">
 <div id="map" aria-label="Map of geocoded census localities"></div><div id="status" class="status" role="status" aria-live="polite">Loading map and census files…</div>
-<div class="size-switch" role="group" aria-label="Marker size"><strong>Marker size</strong><div><button type="button" data-size="population" aria-pressed="true">Population</button><button type="button" data-size="equal" aria-pressed="false">Equal</button><button type="button" data-size="buildings" aria-pressed="false" title="Inhabited building count, not measured land area">Buildings</button></div></div>
+<div class="size-switch" role="group" aria-label="Marker size"><strong>Marker size</strong><div><button type="button" data-size="population" aria-pressed="true">Population</button><button type="button" data-size="equal" aria-pressed="false">Equal</button><button type="button" data-size="buildings" aria-pressed="false" title="Inhabited building count, not measured land area">Buildings</button></div><div class="size-slider"><label for="marker-scale">Size multiplier</label><output id="marker-scale-value" for="marker-scale">1.5×</output><input id="marker-scale" type="range" min="0.5" max="5" step="0.1" value="1.5"></div><label class="size-lock"><input id="fixed-size" type="checkbox" checked> Fixed size across zoom levels</label></div>
 <div class="legend"><h3 id="legend-title">Nationality plurality</h3><div id="legend"></div><small id="size-note">One point = one record; larger dots indicate larger populations.</small></div>
 </section>
 <aside>
@@ -49,7 +49,7 @@ aside{overflow:auto;background:white;border-left:1px solid var(--line);padding:1
 </aside>
 </main>
 <footer class="footer"><p><strong>Source:</strong> GUS, <i>Skorowidz miejscowości Rzeczypospolitej Polskiej</i> (1923–26), as transcribed in the repository's <a href="https://github.com/Anton2181/interwar-poland-ethnography/tree/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/data/processed/skorowidz1921">1921 locality files</a>. <a href="https://github.com/Anton2181/interwar-poland-ethnography/blob/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/docs/skorowidz1921.md">Transcription and coverage notes</a>. Locations: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0); historical outlines are the repository’s 1934 powiat boundaries (Kiljański, Interwar Poland database), not exact 1921 borders. The optional OpenStreetMap background shows modern geography.</p>
-<p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted. Marker sizing by inhabited buildings uses the two published building-count columns as an approximate measure of settlement size; the data do not contain historical locality land areas or boundaries.</p></footer>
+<p>The map represents the census categories as recorded, not reconstructed ethnicity. A plurality is the largest reported category, even below 50%. Ties, unreported and inconsistent distributions receive separate colours. Columns absent from a volume are not invented. Positive-population independent records only; subordinate rows marked part_of are excluded to avoid double counting. Coordinates are plotted only for the repository's accepted geocoding grades. Some matches are approximate; OCR and coverage remain provisional. Upper Silesia and parts of the Wilno region were outside the census coverage; Warsaw city is not separately processed in this snapshot. No 1931 estimates or plebiscite votes are substituted. Markers are drawn as opaque overlapping circles without borders. Their apparent coverage is a visual approximation only, not a census of land area; unverified readings are identifiable by the verification filter and record details. Marker sizing by inhabited buildings uses the two published building-count columns as an approximate measure of settlement size; the data do not contain historical locality land areas or boundaries.</p></footer>
 <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/proj4@2.11.0/dist/proj4.js"></script>
 <script>
@@ -66,7 +66,7 @@ const extra={tie:['Tied plurality','#333d49'],invalid:['Incomplete / inconsisten
 const groupInfo=(key,mode=$('mode').value)=>groups[mode][key]||extra[key];
 const root='https://raw.githubusercontent.com/Anton2181/interwar-poland-ethnography/532a4ccdc0a84c4feac3ab74830b3ec25184cdf2/data/processed/skorowidz1921/';
 const acceptable=new Set(['exact','good','fuzzy','core_name']);
-let all=[],filtered=[],selected=null,shown=60,failed=[],loaded=0,screenGrid=new Map(),map,canvas,ctx,tiles,frame=0;
+let all=[],filtered=[],selected=null,shown=60,failed=[],loaded=0,screenGrid=new Map(),map,canvas,ctx,tiles,frame=0,maxDrawRadius=0;
 function el(tag,txt,cls){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n}
 function opt(select,value,label){const o=el('option',label);o.value=value;select.append(o)}
 function swatch(color){const n=el('span',undefined,'swatch');n.style.background=color;return n}
@@ -139,24 +139,25 @@ function buildingCount(r){
  const a=num(r.raw.bld),b=num(r.raw.bld_oth);
  return a!==null&&b!==null?a+b:null;
 }
-function markerRadius(r,mode,zoom){
- const adjust=(zoom-6)*.25;
- if(mode==='equal')return Math.max(2.2,Math.min(11,3.2+adjust));
- if(mode==='buildings'){
+function markerRadius(r,mode,zoom,fixed=false,scale=1){
+ const adjust=fixed?0:(zoom-6)*.25;
+ let base;
+ if(mode==='equal')base=3.2+adjust;
+ else if(mode==='buildings'){
   const n=buildingCount(r);
-  if(n===null||n===0)return Math.max(2.2,Math.min(11,2.2+adjust));
-  return Math.max(2.2,Math.min(11,1.3+Math.log10(n+1)*1.55+adjust));
- }
- return Math.max(2.2,Math.min(11,1.3+Math.log10(r.pop+1)*1.25+adjust));
+  base=n===null||n===0?2.2+adjust:1.3+Math.log10(n+1)*1.55+adjust;
+ }else base=1.3+Math.log10(r.pop+1)*1.25+adjust;
+ return Math.max(.5,Math.min(11,Math.max(2.2,base))*scale);
 }
-function radius(r){return markerRadius(r,$('marker-size').value,map.getZoom())}
+function radius(r){return markerRadius(r,$('marker-size').value,map.getZoom(),$('fixed-size').checked,Number($('marker-scale').value))}
 function updateSize(){
  const notes={
  population:'One point = one record; larger dots indicate larger populations (logarithmic scale).',
  equal:'One point = one record; all markers have the same size at the current zoom.',
  buildings:'Larger dots indicate more inhabited buildings (logarithmic scale); missing or zero counts use the smallest dot. This is a settlement-size proxy, not measured land area.'
  };
- $('size-note').textContent=notes[$('marker-size').value];
+ $('marker-scale-value').textContent=Number($('marker-scale').value).toFixed(1)+'×';
+ $('size-note').textContent=notes[$('marker-size').value]+($('fixed-size').checked?' Fixed screen size.':' Size varies with zoom.')+' Overlaps are illustrative, not measured boundaries.';
  document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.size===$('marker-size').value)));
  scheduleDraw();
 }
@@ -164,18 +165,19 @@ function scheduleDraw(){if(!map)return;cancelAnimationFrame(frame);frame=request
 function draw(){
  const size=map.getSize(),dpr=Math.min(devicePixelRatio||1,2),mode=$('mode').value;
  canvas.width=Math.round(size.x*dpr);canvas.height=Math.round(size.y*dpr);canvas.style.width=size.x+'px';canvas.style.height=size.y+'px';
- ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,size.x,size.y);screenGrid=new Map();
- const bounds=map.getBounds().pad(.08),points=[];
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,size.x,size.y);screenGrid=new Map();maxDrawRadius=0;
+ const margin=55+4,points=[];
+ const bounds=L.latLngBounds(map.containerPointToLatLng([-margin,size.y+margin]),map.containerPointToLatLng([size.x+margin,-margin]));
  for(const r of filtered){if(r.lat===null||!bounds.contains([r.lat,r.lon]))continue;
   const p=map.latLngToContainerPoint([r.lat,r.lon]);points.push({r,x:p.x,y:p.y,rad:radius(r)})}
- points.sort((a,b)=>a.rad-b.rad||a.r.pop-b.r.pop);
+ // Larger circles first so smaller localities remain visible where colours overlap.
+ points.sort((a,b)=>b.rad-a.rad||b.r.pop-a.r.pop||a.r.id.localeCompare(b.r.id));
  for(const p of points){
-  const {r,x,y,rad}=p;ctx.beginPath();ctx.arc(x,y,rad,0,Math.PI*2);ctx.fillStyle=groupInfo(r[mode].key)[1];ctx.globalAlpha=r.verified?.87:.50;ctx.fill();ctx.globalAlpha=1;
-  if(map.getZoom()>=9||rad>=6){ctx.strokeStyle='#fff';ctx.lineWidth=.6;ctx.stroke()}
+  const {r,x,y,rad}=p;ctx.beginPath();ctx.arc(x,y,rad,0,Math.PI*2);ctx.fillStyle=groupInfo(r[mode].key)[1];ctx.globalAlpha=1;ctx.fill();maxDrawRadius=Math.max(maxDrawRadius,rad);
   const k=Math.floor(x/24)+','+Math.floor(y/24);if(!screenGrid.has(k))screenGrid.set(k,[]);screenGrid.get(k).push(p)
  }
  if(selected&&selected.lat!==null&&bounds.contains([selected.lat,selected.lon])){
-  const p=map.latLngToContainerPoint([selected.lat,selected.lon]);ctx.beginPath();ctx.arc(p.x,p.y,radius(selected)+4,0,Math.PI*2);ctx.strokeStyle='#142c30';ctx.lineWidth=2;ctx.stroke();
+  const p=map.latLngToContainerPoint([selected.lat,selected.lon]);ctx.beginPath();ctx.arc(p.x,p.y,Math.min(2,radius(selected)),0,Math.PI*2);ctx.fillStyle='#142c30';ctx.fill();
  }
 }
 function selectRecord(r,zoom=false){
@@ -202,7 +204,7 @@ function selectRecord(r,zoom=false){
  scheduleDraw();
 }
 function hits(x,y){
- const out=[];for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){
+ const out=[],reach=Math.ceil(Math.max(7,maxDrawRadius+3)/24);for(let i=-reach;i<=reach;i++)for(let j=-reach;j<=reach;j++){
   const key=(Math.floor(x/24)+i)+','+(Math.floor(y/24)+j);
   for(const p of screenGrid.get(key)||[]){const distance=Math.hypot(x-p.x,y-p.y);if(distance<=Math.max(7,p.rad+3))out.push({...p,distance})}
  }return out.sort((a,b)=>a.distance-b.distance||b.r.pop-a.r.pop)
@@ -224,7 +226,7 @@ async function loadVolume(tag){
 async function init(){
  if(typeof L==='undefined'||typeof proj4==='undefined'){$('status').textContent='Map libraries could not load. Check the internet connection and reload.';return}
  proj4.defs('EPSG:3035','+proj=laea +lat_0=52 +lon_0=10 +x_0=4321000 +y_0=3210000 +ellps=GRS80 +units=m +no_defs');
- map=L.map('map',{preferCanvas:true,minZoom:4,maxZoom:17}).setView([52.15,24.0],6);
+ map=L.map('map',{preferCanvas:true,minZoom:4,maxZoom:17,zoomAnimation:false}).setView([52.15,24.0],6);
  tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · modern geography',maxZoom:19,referrerPolicy:'strict-origin-when-cross-origin'});
  const historical=L.geoJSON(null,{interactive:false,style:{color:'#7a8984',weight:.85,fillColor:'#f6f3e7',fillOpacity:.75},attribution:'1934 powiat boundaries · Kiljański, Interwar Poland database'}).addTo(map);
  function background(){
@@ -244,18 +246,17 @@ async function init(){
   .catch(e=>{console.error('Historical background:',e);const p=el('p','Historical boundaries could not load. The locality points remain available.','warn muted');$('coverage').after(p)});
  background();
  canvas=el('canvas',undefined,'point-layer');canvas.setAttribute('aria-hidden','true');map.getContainer().append(canvas);ctx=canvas.getContext('2d');
- map.on('movestart zoomstart',()=>{canvas.style.visibility='hidden'});
- map.on('moveend zoomend resize',()=>{canvas.style.visibility='visible';scheduleDraw()});
+ map.on('move zoom moveend zoomend resize',scheduleDraw);
  map.on('mousemove',e=>{map.getContainer().style.cursor=hits(e.containerPoint.x,e.containerPoint.y).length?'pointer':''});
  map.on('click',e=>{const nearby=hits(e.containerPoint.x,e.containerPoint.y);if(!nearby.length)return;
   selectRecord(nearby[0].r);if(nearby.length>1){const group=el('div');group.append(el('h3','Other nearby records'));
    for(const p of nearby.slice(1,12)){const b=el('button',p.r.name+' · '+fmt.format(p.r.pop),'result');b.addEventListener('click',()=>selectRecord(p.r));group.append(b)}$('detail').append(group)}
  });
  for(const [tag,name] of Object.entries(V))opt($('region'),tag,name);
- updateLegend();updateSize();$('marker-size').addEventListener('change',updateSize);document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.addEventListener('click',()=>{$('marker-size').value=button.dataset.size;updateSize()}));$('mode').addEventListener('change',()=>{updateLegend();apply()});
+ updateLegend();updateSize();$('marker-size').addEventListener('change',updateSize);$('marker-scale').addEventListener('input',updateSize);$('fixed-size').addEventListener('change',updateSize);document.querySelectorAll('.size-switch [data-size]').forEach(button=>button.addEventListener('click',()=>{$('marker-size').value=button.dataset.size;updateSize()}));$('mode').addEventListener('change',()=>{updateLegend();apply()});
  for(const id of ['region','group','minimum','verified','search'])$(id).addEventListener(id==='search'||id==='minimum'?'input':'change',apply);
  $('basemap').addEventListener('change',background);
- $('reset').addEventListener('click',()=>{$('mode').value='nat';$('marker-size').value='population';updateSize();$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=false;background();updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});
+ $('reset').addEventListener('click',()=>{$('mode').value='nat';$('marker-size').value='population';$('marker-scale').value='1.5';$('fixed-size').checked=true;updateSize();$('region').value='';$('search').value='';$('minimum').value=1;$('verified').checked=true;$('basemap').checked=false;background();updateLegend();$('group').value='';selected=null;$('detail').replaceChildren(el('h2','Explore the census'),el('p','Select a point or a locality in the list.'));map.setView([52.15,24.0],6);apply()});
  $('more').addEventListener('click',()=>{shown+=60;renderList()});$('export').addEventListener('click',exportCSV);
  const tags=Object.keys(V);let next=0;
  async function worker(){while(next<tags.length){const tag=tags[next++];try{const records=await loadVolume(tag);all.push(...records);loaded++}catch(e){failed.push(tag);console.error(tag,e)}

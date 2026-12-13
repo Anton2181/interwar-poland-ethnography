@@ -141,6 +141,11 @@ def payload():
                                        origin=f'{r.powiat_1921} · {r.gmina}', **link))
     review = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv').fillna('')
     details = {r.name+'|'+r.qid:[r.ukrainian,r.page,int(r.row),r.evidence] for r in review.itertuples()}
+    for r in pd.read_csv(ROOT/'config/ocr_villages.csv').fillna('').itertuples():
+        reason = 'exact normalised match' if not r.edits else 'one letter changed, added or removed'
+        evidence = (f'Provisional location from the 1921 label “{r.label_ocr}” ({reason}). '
+                    f'{r.agree} of the five nearest reference points agree on municipality and district.')
+        details[r.name+'|'+r.qid] = [r.source_name,r.page,int(r.row),evidence]
     return dict(census=census_payload(frame), review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, positions=positions, paths=paths)
 

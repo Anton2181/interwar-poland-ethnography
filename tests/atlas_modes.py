@@ -53,6 +53,11 @@ with sync_playwright() as pw:
     assert p.locator('#results button').count() == 0
     p.check('#balances')
     assert p.locator('#results button').count() == 15
+    p.fill('#query','Wiczyu')
+    p.locator('#results button').first.click()
+    assert 'Wiczyn' in p.inner_text('#detail')
+    assert 'p-048 · row 17' in p.inner_text('#detail')
+    assert '4 of the five' in p.inner_text('#detail')
     p.fill('#query','Тучин')
     p.locator('#results button').first.click()
     assert 'Tuczyn' in p.inner_text('#detail')

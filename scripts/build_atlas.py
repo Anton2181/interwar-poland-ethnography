@@ -55,6 +55,18 @@ def census_payload(frame):
         values = (cells * 10).round().astype('Int64').to_numpy(dtype=object, na_value=None)
         result[kind] = dict(labels=list(labels.values()),
                             rows=[v if ok else None for v,ok in zip(values.tolist(),valid)])
+    trial = pd.read_csv(ROOT/'outputs/validation/town_population_points.csv')
+    scores = pd.read_csv(ROOT/'outputs/validation/town_population.csv')
+    idx = trial.record.to_numpy() - 1
+    if (not trial.record.is_unique or idx.min() < 0 or
+            not np.array_equal(frame.powiat.iloc[idx], trial.powiat)):
+        raise ValueError('Trial record mismatch')
+    rows = [None] * len(frame)
+    for i, values in zip(idx, np.rint(trial[GROUPS].to_numpy()*10).astype(int).tolist()):
+        rows[i] = values
+    result['trial'] = dict(rows=rows, proxy=scores.loc[scores.has_religion,'powiat'].tolist(),
+        labels=['Polish','Ukrainian (incl. Ruthenian)','Belarusian','Local (tutejszy)',
+                'Yiddish + Hebrew','German','Lithuanian','Russian','Czech','Other'])
     return result
 
 

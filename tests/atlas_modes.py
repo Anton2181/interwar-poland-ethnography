@@ -13,8 +13,8 @@ with sync_playwright() as pw:
     p.wait_for_function("document.querySelector('#status').textContent.includes('locations')")
     p.evaluate("""() => {
       const proto=CanvasRenderingContext2D.prototype, arc=proto.arc,clear=proto.clearRect;
-      proto.clearRect=function(...args){window.radii=new Set();window.arcs=0;clear.apply(this,args)};
-      proto.arc=function(...args){window.radii.add(args[2]);window.arcs++;arc.apply(this,args)};
+      proto.clearRect=function(...args){window.radii=new Set();window.arcs=0;window.wedges=0;clear.apply(this,args)};
+      proto.arc=function(...args){window.radii.add(args[2]);window.arcs++;if(args[4]-args[3]<6.28318)window.wedges++;arc.apply(this,args)};
     }""")
     p.select_option('#dotSize','equal')
     p.wait_for_function("window.radii?.size===1")
@@ -89,5 +89,28 @@ with sync_playwright() as pw:
     p.wait_for_function('window.radii.size>1')
     p.select_option('#displayMode','single')
     assert p.locator('#group').is_visible()
+    p.select_option('#displayMode','plurality')
+    p.wait_for_function('window.arcs>10000 && !window.wedges')
+    assert p.locator('#scale').is_hidden()
+    p.select_option('#basis','trial')
+    p.fill('#query','Kobryń')
+    p.locator('#results button').first.click()
+    assert 'Religious proxy' in p.inner_text('#detail')
+    p.select_option('#layer','areas')
+    p.wait_for_function('window.arcs===0')
+    assert 'Tie' in p.inner_text('#pieKey')
+    p.fill('#query','Augustowski')
+    p.locator('#results button').first.click()
+    assert 'Plurality' in p.inner_text('#detail')
+    for basis in ('nationality','religion'):
+        p.select_option('#areaBasis',basis)
+        assert 'mapped records only' in p.inner_text('#detail')
+        assert '1921' in p.inner_text('#year')
+    p.select_option('#displayMode','multiple')
+    p.wait_for_function('window.wedges>100')
+    p.select_option('#areaBasis','model')
+    p.select_option('#dotSize','equal')
+    p.wait_for_function('window.radii.size===1 && window.wedges>100')
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     assert not errors, errors
     browser.close()

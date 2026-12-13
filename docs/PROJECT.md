@@ -10,6 +10,19 @@ Compare the [literal census](../outputs/maps/v2_group_shares_literal.png)
 and [scenario ranges](../outputs/maps/v2_uncertainty.png). Scenario ranges
 measure sensitivity to assumptions. They do not quantify every source of error.
 
+## Reading the interactive atlas
+
+Open [the offline atlas](../outputs/maps/settlements.html) locally. Settlement points and District estimates share the Display control. Plurality compares every displayed category including grouped residual categories, regardless of earlier pie selections. A 41% / 35% / 24% split gives the first group the whole marker or polygon. Dark grey marks an exact tie at export precision. Select a location for the shares. Multiple groups shows pies with unchecked groups combined in grey. Symbol size can be equal or population-based.
+
+District 1931 values use the full district model. District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
+
+## From census counts to a district colour
+
+1. The model starts with a regional religion by mother tongue table from GUS Table 10. For each district, iterative proportional fitting alternates between scaling rows to match religion totals and columns to match language totals. Separate urban and rural inputs are used where available. This estimates the overlap between the two characteristics. Several different tables could satisfy the same published totals.
+2. [Scenario parameters](../config/scenarios.yaml) assign fractions of each cell to groups. For example, among 1,000 Greek Catholics reporting Polish, the central scenario assigns 500 to Ukrainian and 500 to Polish. The minority maximum assigns 900 to Ukrainian. The language baseline assigns all 1,000 to Polish. [Geographic assumptions](../config/eslav_split.csv) also affect how East Slavic counts split between Ukrainian and Belarusian.
+3. For settlements, the district table supplies a starting pattern. The model fits it to the available 1921 religion and nationality counts, applies the scenario rules and estimates population change using municipal growth where matched or group growth otherwise. It balances the settlement estimates against the covered share of district totals where coverage permits. Sparse coverage uses regional growth factors. See the [downscaling code](../scripts/downscale.py).
+4. The atlas adds records sharing coordinates before ranking groups. Changing the scenario can flip a close plurality. Comparing shares and scenarios shows how strongly that result depends on the assumptions.
+
 ## Coverage
 
 [Polish geographic names register](PRNG.md) adds 382 provisional matches, 13 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.

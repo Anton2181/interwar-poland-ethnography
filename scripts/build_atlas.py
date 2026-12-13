@@ -7,6 +7,7 @@ from pathlib import Path
 import geopandas as gpd
 import numpy as np
 import pandas as pd
+import yaml
 
 from model_v0 import GROUP_NAMES, GROUPS
 from scenario_ranges import ALL
@@ -166,7 +167,8 @@ def payload():
         details[r.name+'|'+r.qid] = [r.source_name,r.page,int(r.row),evidence]
     register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
-    return dict(census=census_payload(frame), registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
+    return dict(params=params, census=census_payload(frame), registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, positions=positions, paths=paths)
 
 

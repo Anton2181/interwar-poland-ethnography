@@ -106,7 +106,13 @@ with sync_playwright() as pw:
     assert 'part of a city' in p.inner_text('#detail')
     p.fill('#query','warszawa')
     p.locator('#results button').first.click()
+    p.click('#method summary')
+    assert p.locator('#rules tr').count() == 11
+    p.select_option('#scenario',value='2')
+    assert p.locator('#rules tr').first.inner_text().endswith('50%')
     p.select_option('#scenario',label='Census baseline')
+    assert p.locator('#rules tr').first.inner_text().endswith('0%')
+    p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','coverage')
     assert p.locator('#pointOptions').is_hidden()

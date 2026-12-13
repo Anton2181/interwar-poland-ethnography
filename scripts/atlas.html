@@ -58,6 +58,15 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 </div>
 <label>Population group<select id="group"></select></label>
 <label>Scenario<select id="scenario"></select></label>
+<details id="method">
+<summary style="cursor:pointer">How the model works</summary>
+<p><b>1 · Estimate the overlap.</b> The regional 1931 census table gives a starting pattern of religion by mother tongue. The model repeatedly scales rows to district religion totals and columns to language totals. It uses separate town and rural figures where available. Several patterns can fit the same totals.</p>
+<p><b>2 · Estimate identity.</b> Each percentage below applies to people in the specified category. For example, the first row gives the estimated Ukrainian count per 100 Polish-speaking Greek Catholics. The rest count as Polish.</p>
+<b id="ruleTitle"></b><table id="rules"></table>
+<p>* Multiply by the district’s zone weight, zero outside the zone. East Slavic allocations split between Ukrainian and Belarusian using district weights. The two split variants change that division while keeping the central rates.</p>
+<p id="localMethod"><b>3 · Locate people.</b> The model fits district patterns to available 1921 settlement religion and nationality counts, applies the identity rules and estimates growth to 1931. It uses municipal growth where matched and group growth elsewhere. Where coverage permits, it balances estimates to the represented share of district totals.</p>
+<p>The scenario range measures sensitivity to these assumptions. It has no statistical confidence level.</p>
+</details>
 <div id="detail">Select a point or search for a place to explore its estimates.</div>
 <footer>Model v2 · Provisional estimates from the 1921 and 1931 censuses. A marker combines records at the same coordinates. Municipality seats, city centres and city remainders represent aggregates. Coverage includes these aggregates even when city remainders are hidden. Locations may be approximate. District layers show 1934 boundaries. White areas lack a district estimate. Coverage measures the population represented by points, including aggregate seats and city centres.<p>Sources · GUS census volumes, Kiljański Interwar Poland database (MIT), <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0), Wikidata via Geomelon (CC0), GUGiK PRNG 2026 via mbroton/polish-geonames and <a href="https://github.com/rkarwacki/atlasnazw">Atlas Nazw Miejscowości</a> (selected coordinates, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Estate and merged village proxies use modern village coordinates.</p></footer>
 </aside><section><canvas id="map" aria-label="Settlement population shares. Search by name for keyboard access."></canvas>
@@ -69,7 +78,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {groups:modelGroups,census,scenarios,meta,counts:modelCounts,positions,paths,areas,references,register,registerOCR,review}=await new Response(stream).json();
+ const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,positions,paths,areas,references,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -264,6 +273,30 @@ async function start(){
   }
  }
  configureChecks();
+ function showRules(){
+  const sc=scenarios[+scenario.value],base=sc.startsWith('best_split')?'best':sc;
+  el('ruleTitle').textContent=titles[sc];
+  const table=el('rules');
+  table.replaceChildren();
+  const labels={
+   gc_polish_to_ukr:'Greek Catholic, Polish → Ukrainian',
+   rc_ukr_to_ukr:'Roman Catholic, Ukrainian or Ruthenian → Ukrainian',
+   orth_polish_to_eslav:'Orthodox, Polish → East Slavic',
+   orth_russian_to_eslav:'Orthodox, Russian → East Slavic',
+   rc_bel_to_bel:'Roman Catholic, Belarusian → Belarusian',
+   rc_polish_to_bel:'Roman Catholic, Polish → Belarusian*',
+   rc_polish_to_lit:'Roman Catholic, Polish → Lithuanian*',
+   tutejszy_to_eslav:'Tutejszy → East Slavic',
+   jew_polish_to_jew:'Jewish religion, Polish → Jewish',
+   silesia_rc_polish_to_de:'Roman Catholic, Polish → German in Silesia*',
+   ev_nonde_to_de_east:'Evangelical, Slavic languages → German in eastern colonist regions'
+  };
+  for(const [key,label] of Object.entries(labels)){
+   const row=add(table,'tr','');
+   add(row,'td',label);
+   add(row,'td',fmt(100*params[key][base])+'%');
+  }
+ }
  function update(){
   el('validationOptions').hidden=!validation();
   const coverage=layer.value==="coverage";
@@ -272,6 +305,9 @@ async function start(){
   basis.parentElement.hidden=district;areaBasis.parentElement.hidden=!district;
   size.parentElement.hidden=district&&!multiple();
   el('trialNote').hidden=source!=='trial';
+  el('method').hidden=!thematic()||source!=='model';
+  el('localMethod').hidden=district;
+  if(!el('method').hidden)showRules();
   const historic=source!=='model';
   el('year').textContent='Interwar Poland · '+(historic&&source!=='trial'?'1921':'1931');
   balances.parentElement.hidden=historic||district;

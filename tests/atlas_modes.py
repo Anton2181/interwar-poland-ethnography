@@ -169,6 +169,12 @@ with sync_playwright() as pw:
     p.select_option('#checkMethod','huber')
     assert '217 districts · Mean absolute error 2.51 pp' in p.inner_text('#status')
     assert 'Huber regression' in p.inner_text('#detail')
+    p.fill('#query','Łukowski')
+    p.locator('#results button').first.click()
+    assert '2.04 pp spread' in p.inner_text('#detail summary')
+    p.locator('#detail summary').click()
+    assert '70.12%' in p.inner_text('#detail details')
+    assert p.locator('#detail details tr').count() == 6
     p.select_option('#checkMethod','ipf')
     assert '46 districts' in p.inner_text('#status')
     for group, n in [('yi_he',169),('de',83),('bel',19),('ukr_rus',48),('ru',18)]:

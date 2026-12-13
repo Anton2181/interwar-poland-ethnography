@@ -279,6 +279,21 @@ async function start(){
    add(tr,'td',opt.text);add(tr,'td',val===undefined?'—':val.toFixed(2)+'%');
    add(tr,'td',val===undefined?'—':(val-row.observed_pct).toFixed(2));
   }
+  if(checkMethod.value==='huber'){
+   const shares=row.thresholds.map(pair=>pair[1]);
+   const spread=Math.max(...shares)-Math.min(...shares);
+   const panel=add(detail,'details','');
+   add(panel,'summary','Huber threshold sensitivity · '+spread.toFixed(2)+' pp spread').style.cursor='pointer';
+   add(panel,'p','Each fit holds out this province. The spread measures sensitivity to the loss threshold. It has no statistical confidence level.');
+   const trial=add(panel,'table',''),header=add(trial,'tr','');
+   for(const label of ['Threshold (pp)','Share','Error (pp)'])add(header,'th',label);
+   for(const [threshold,share] of row.thresholds){
+    const tr=add(trial,'tr','');
+    if(threshold===1)tr.style.background='#dceee6';
+    add(tr,'td',String(threshold));add(tr,'td',share.toFixed(2)+'%');
+    add(tr,'td',(share-row.observed_pct).toFixed(2));
+   }
+  }
  }
  configureChecks();
  function showRules(){

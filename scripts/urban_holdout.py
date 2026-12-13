@@ -18,7 +18,7 @@ def sample():
     return data
 
 
-def fit_other_provinces(features, target, province, *, robust=False):
+def fit_other_provinces(features, target, province, *, robust=False, threshold_pp=1.0):
     """Exclude the entire target province from both fits."""
     predictions = np.empty(len(target))
     design = np.column_stack([np.ones(len(target)), features])
@@ -26,9 +26,9 @@ def fit_other_provinces(features, target, province, *, robust=False):
         test = province == name
         coefficients = np.linalg.lstsq(design[~test], target[~test], rcond=None)[0]
         if robust:
-            # Huber loss becomes linear above one percentage point of error.
+            # Huber loss becomes linear above the chosen threshold.
             fit = least_squares(lambda b: design[~test] @ b - target[~test],
-                                coefficients, loss='huber', f_scale=.01)
+                                coefficients, loss='huber', f_scale=threshold_pp/100)
             if not fit.success:
                 raise RuntimeError(f'Huber fit failed for {name}: {fit.message}')
             coefficients = fit.x
@@ -36,7 +36,9 @@ def fit_other_provinces(features, target, province, *, robust=False):
     return predictions
 
 
-def evaluate(data):
+def evaluate(data, *, threshold_pp=1.0):
+    if not np.isfinite(threshold_pp) or threshold_pp <= 0:
+        raise ValueError("Threshold must be positive and finite")
     u = data.urban_pop
     p = data.lang31_pl / data.pop31
     rc = data.rel31_rc / data.pop31
@@ -47,7 +49,7 @@ def evaluate(data):
     features = np.column_stack([shift, p - rc, jewish_gap, data.rel31_orth / data.pop31,
                                 data.rel31_gc / data.pop31, u / data.pop31])
     learned = fit_other_provinces(features, (observed-p).to_numpy(), data.voiv.to_numpy())
-    huber = fit_other_provinces(features, (observed-p).to_numpy(), data.voiv.to_numpy(), robust=True)
+    huber = fit_other_provinces(features, (observed-p).to_numpy(), data.voiv.to_numpy(), robust=True, threshold_pp=threshold_pp)
     out = data[['powiat','voiv','pages','residual','urban_pop','rural_pop','lang31_pl']].copy()
     out['observed_pct'] = 100 * observed
     # Both implied counts must be feasible and add up to the district total.

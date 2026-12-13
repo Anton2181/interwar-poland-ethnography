@@ -65,6 +65,14 @@ def language_checks():
                 raise ValueError('Duplicate validation record')
             district[group] = {k:v for k,v in row.items() if pd.notna(v)
                                and (k.endswith('_pct') or k in ('pages','urban_pop'))}
+    sensitivity = pd.read_csv(ROOT/'outputs/validation/huber_districts.csv').set_index('powiat')
+    if not sensitivity.index.is_unique or set(sensitivity.index) != {k for k,v in checks.items() if 'pl' in v}:
+        raise ValueError('Inconsistent Huber sensitivity districts')
+    for district, row in sensitivity.iterrows():
+        check = checks[district]['pl']
+        if row.threshold_1_pct != check['huber_pct']:
+            raise ValueError(f'Stale Huber comparison for {district}')
+        check['thresholds'] = [[float(k[10:-4]),v] for k,v in row.items() if k.startswith('threshold_')]
     return checks
 
 

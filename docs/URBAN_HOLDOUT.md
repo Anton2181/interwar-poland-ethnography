@@ -42,6 +42,20 @@ In the 46 districts also covered by the [detailed language benchmark](PROJECT.md
 
 Both regressions remain experimental. They preserve measured returns and leave unchanged the six identity scenarios. The sample excludes districts with unmatched boundaries or no paired return. Predictions for those districts could have different errors.
 
+## Sensitivity to the Huber threshold
+
+The [five fixed thresholds](../outputs/validation/huber_sensitivity.csv) use the same 217 districts and province exclusions. The threshold controls when training loss becomes linear. It never caps the reported prediction error.
+
+| Threshold (pp) | Mean absolute error | Median | 90th percentile | Largest error |
+|---:|---:|---:|---:|---:|
+| 0.25 | 2.51 | 1.34 | 6.13 | 18.36 |
+| 0.50 | 2.50 | 1.31 | 6.03 | 18.17 |
+| 1.00 | 2.51 | 1.36 | 6.19 | 18.01 |
+| 2.00 | 2.54 | 1.40 | 6.32 | 17.88 |
+| 4.00 | 2.58 | 1.55 | 6.28 | 17.81 |
+
+All five fits improve on least squares in mean absolute error and have a larger worst error. The original 1-point setting remains in the map. Selecting the lowest observed error on these same provinces would require independent validation. The largest [district spread](../outputs/validation/huber_districts.csv) is 2.04 points in Łukowski, where predictions range from 68.08% to 70.12%. In the atlas select Huber regression, choose a district and expand **Huber threshold sensitivity**. The spread covers only this modelling choice.
+
 ## Reproduction
 
-Run `python scripts/validate_urban.py`, `python scripts/urban_holdout.py` and `python scripts/map_urban_holdout.py`. The full rebuild also adds the `urban_polish_holdout` table to the GIS package. Join on `powiat`. Fields ending in `_pct` contain percentages and `_error_pp` contains signed percentage-point errors. Missing IPF entries indicate no comparable detailed benchmark.
+Run `python scripts/validate_urban.py`, `python scripts/urban_holdout.py`, `python scripts/huber_sensitivity.py` and `python scripts/map_urban_holdout.py`. The full rebuild also adds the `urban_polish_holdout` table to the GIS package. Join on `powiat`. Fields ending in `_pct` contain percentages and `_error_pp` contains signed percentage-point errors. Missing IPF entries indicate no comparable detailed benchmark.

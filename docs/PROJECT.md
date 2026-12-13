@@ -25,7 +25,11 @@ The **1931 census area** selector switches from harmonised district totals to re
 
 The regional map combines the four Evangelical denominations. Other religions includes other non-Christian, undetermined and unstated responses. Other languages groups Czech, Lithuanian, local declarations, other and unstated responses. Counts use the publication's geography, which may differ from the later district outlines. Compare regional totals with regional subgroups to keep denominators consistent.
 
-The 1931 model scenarios use the full district model. District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
+Under **1931 · Model scenarios**, the **Model population** selector offers full districts, towns and countryside. All six scenarios support separate estimates for 234 districts. The other 27 are grey when either split is selected. Plurality mode compares the two leading groups in the district panel. In the central scenario the leading group differs between towns and countryside in 73 districts.
+
+The [area identity estimates](../outputs/validation/area_identity.csv) apply each scenario’s identity rules to the fitted town and rural religion-by-language cells before rounding. Both areas use the district's scenario weights. Each area counts its own residents once. A full polygon displays the selected population’s shares, without locating individual settlements. The scenarios rely on different kinds of evidence across districts. The panel identifies the available inputs.
+
+District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
 
 ## From census counts to a district colour
 
@@ -760,10 +764,11 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 35 attribute tables.
+The file contains six spatial layers and 36 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| area_identity | 2,808 rows | Join on `powiat` and select one `area` and `scenario` before aggregating. |
 | regional_table11 | 245 rows | Join on `powiat` and filter by area. See [religion source checks](REGIONAL_TABLE11.md). |
 | regional_table12, regional_table12_changes, regional_table12_trial | 192 rows, 30 proposed changes, 100 group estimates | Join on `powiat` and select one area. See [regional source checks](REGIONAL_TABLE12.md). |
 | wilno_table12, wilno_table12_changes, wilno_table12_trial | 20 rows, 13 proposed changes, 80 group estimates | Join on `powiat`. Compare [Wilno language counts and sensitivity](../research/wilno/README.md#table-12-reconstruction) separately from the main scenarios. |

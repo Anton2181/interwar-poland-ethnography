@@ -589,7 +589,7 @@ def main():
     base = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'powiat_base_1931.csv'))
     # Three Warsaw subdivisions have zero population and no margins.
     base = base[base.pop31 > 0]
-    cells_out, ident_out, diagnostics, area_rows = [], [], [], []
+    cells_out, ident_out, diagnostics, area_rows, area_groups = [], [], [], [], []
     for _, row in base.iterrows():
         m, mu, mr = fit_cells(row, cfg, seeds, seeds_u, seeds_r, ptab, town_shares)
         n_split += mu is not None
@@ -635,12 +635,26 @@ def main():
         for sc, psc, ctx in runs:
             p = {k: v[psc] for k, v in cfg['params'].items()}
             g = dict.fromkeys(GROUPS, 0.0)
+            separate = v2 and mu is not None
+            if separate:
+                town = dict.fromkeys(GROUPS, 0.0)
+                rural = dict.fromkeys(GROUPS, 0.0)
             for i, r in enumerate(REL):
                 for j, l in enumerate(LANG):
                     if m[i, j] <= 0:
                         continue
                     for k, s in assign(r, l, p, ctx).items():
                         g[k] += m[i, j] * s
+                        if separate:
+                            town[k] += mu[i,j] * s
+                            rural[k] += mr[i,j] * s
+            if separate:
+                if any(abs(town[k]+rural[k]-g[k]) > .001 for k in GROUPS):
+                    raise ArithmeticError(f'Area group mismatch in {row.powiat} {sc}')
+                for area, values in [('urban',town),('rural',rural)]:
+                    area_groups.append(dict(powiat=row.powiat, voiv=row.voiv, area=area,
+                                            area_method=diagnostics[-1]['area_method'],
+                                            scenario=sc, **values))
             for k in GROUPS:
                 ident_out.append({'powiat': row['powiat'], 'voiv': row['voiv'], 'scenario': sc,
                                   'group': k, 'n': g[k]})
@@ -650,6 +664,7 @@ def main():
             raise ArithmeticError('District census margins changed during reconstruction')
         validation = os.path.join(ROOT, 'outputs', 'validation')
         os.makedirs(validation, exist_ok=True)
+        pd.DataFrame(area_groups).round(6).to_csv(os.path.join(validation,'area_identity.csv'),index=False)
         pd.DataFrame(area_rows).round(6).to_csv(os.path.join(validation,'area_estimates.csv'),index=False)
         report.to_csv(os.path.join(validation, 'district_margins.csv'), index=False)
     cells = pd.DataFrame(cells_out)

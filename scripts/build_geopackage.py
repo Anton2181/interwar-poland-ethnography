@@ -109,6 +109,7 @@ def tables():
         'wilno_table12_trial': ROOT / 'research/wilno/table12_sensitivity.csv',
         'language_holdout': OUT / 'validation/language_holdout.csv',
         'urban_polish_holdout': OUT / 'validation/urban_polish_holdout.csv',
+        'area_identity': OUT / 'validation/area_identity.csv',
         'area_estimates': OUT / 'validation/area_estimates.csv',
         'seat_allocations': OUT / 'coverage/seat_allocations.csv',
         'geocoding_queue': OUT / 'coverage/geocoding_queue.csv',

@@ -79,6 +79,24 @@ class Package(unittest.TestCase):
                                        record.offset_m,delta=.051)
             self.assertTrue(layer[layer.link_status.eq('ambiguous')].candidate_id.isna().all())
 
+    def test_area_identity(self):
+        import sqlite3
+        with sqlite3.connect(FILE) as con:
+            rows = pd.read_sql_query('SELECT * FROM area_identity', con)
+            populations = pd.read_sql_query('SELECT * FROM area_estimates', con)
+        self.assertEqual(len(rows),468*len(ALL))
+        self.assertFalse(rows.duplicated(['powiat','area','scenario']).any())
+        self.assertEqual(set(rows.scenario),set(ALL))
+        self.assertTrue(rows[GROUPS].ge(0).all().all())
+        joined = rows.merge(populations,on=['powiat','area','area_method','voiv'],validate='m:1')
+        self.assertEqual(len(joined),len(rows))
+        np.testing.assert_allclose(joined[GROUPS].sum(axis=1),joined.population,atol=.001,rtol=0)
+        base = pd.read_csv(DATA/'model_v2_identity.csv')
+        for scenario in ALL:
+            totals = rows[rows.scenario.eq(scenario)].groupby('powiat')[GROUPS].sum()
+            original = base.pivot(index='powiat',columns='group',values=scenario)
+            np.testing.assert_allclose(totals,original.loc[totals.index,GROUPS],atol=.50001,rtol=0)
+
     def test_area_estimates(self):
         import sqlite3
         with sqlite3.connect(FILE) as con:

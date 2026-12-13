@@ -173,6 +173,13 @@ def payload():
     checks = language_checks()
     religion = pd.read_csv(ROOT/'outputs/validation/regional_table11_counts.csv',dtype={'short_page':str})
     table11 = {district: rows.fillna('').to_dict('records') for district,rows in religion.groupby('powiat')}
+    splits = {}
+    identity = pd.read_csv(ROOT/'outputs/validation/area_identity.csv')
+    for (district, scope), rows in identity.groupby(['powiat','area']):
+        matrix = rows.set_index('scenario').loc[ALL,GROUPS].to_numpy()
+        if matrix.shape != (len(ALL),len(GROUPS)) or not np.isfinite(matrix).all() or (matrix<0).any():
+            raise ValueError(f'Invalid scenario split for {district}')
+        splits.setdefault(district,{})[scope] = (matrix.ravel()*10).round(5).tolist()
     table12 = source_tables()
     areas = []
     for _, row in districts().sort_values('powiat').iterrows():
@@ -181,13 +188,18 @@ def payload():
                  for poly in getattr(shape, 'geoms', [shape])
                  for ring in (poly.exterior, *poly.interiors)]
         point = shape.representative_point()
-        areas.append(dict(name=row.powiat, region=row.voiv, rings=rings, checks=checks.pop(row.powiat, {}),
+        split = splits.pop(row.powiat,{})
+        if set(split) != (set() if row.area_method=='pooled' else {'urban','rural'}):
+            raise ValueError(f'Missing or unexpected area fits for {row.powiat}')
+        areas.append(dict(name=row.powiat, split=split, region=row.voiv, rings=rings, checks=checks.pop(row.powiat, {}),
                           t11=table11.pop(row.powiat,None), t12=table12.pop(row.powiat,None),
                           x=round(point.x), y=-round(point.y),
                           sums=[int(row[c]) * 10 for c in cols],
                           method=row.area_method, scope=row.area_scope, note=row.area_note, language=bool(row.table12_total),
                           coverage=row.mapped_pct, remainder=row.city_remainder, before=row.before_remainder_pct, mapped=row.mapped, best=row.best_pop,
                           settlements=row.settlements, seats=row.gmina_seats, cities=row.city_centres))
+    if splits:
+        raise ValueError(f'Unmatched model districts {list(splits)}')
     if table11:
         raise ValueError(f'Unmatched Table 11 districts {list(table11)}')
     if table12:

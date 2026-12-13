@@ -18,7 +18,7 @@ normalized name and 1921 population. The index must give a positive
 [short return](../research/short1931/districts.csv). This screens for
 comparable populations but cannot prove identical boundaries.
 
-The average absolute difference in Polish share is 4.74 percentage
+The average absolute difference in Polish share is 4.75 percentage
 points, with a median of 3.08. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.16),
 Krzemieniecki (+5.21), Lubomelski (+2.16) and Rówieński (+2.58).

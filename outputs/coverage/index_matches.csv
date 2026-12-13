@@ -1,17 +1,11 @@
 vol,powiat,gmina,page,row,name,label_ocr,kind,pop,quality,gn_name,dist_gmina_km,section,vk,nk,pop21,unit,name_index,part,page_index,pop31
-stanislawowskie,Nadwórna,II. Gminy,p-023,48,Potok Czarny,24. Potok Czarny,gmina,1520.0,none,,,rural,stanislawowskie,potokczarny,1520.0,nodwornianski,Potok Czarny,3,65,1871.0
 lwowskie,Jaworów,II. Gminy,p-030,29,Trościaniec,56. Trościaniec,gmina,1442.0,none,,,rural,lwowskie,troscianiec,1442.0,jaworowski,Trościaniec,3,41,1601.0
-tarnopolskie,Trembowla,II. Gminy,p-034,59,Podhajczyki Justynowe,27. Podhajczyki Justynowe,gmina,1389.0,none,,,rural,tarnopolskie,podhajczykijustynowe,1389.0,trembowelski,Podhajczyki Justynowe,3,81,1456.0
 krakowskie,Tarnów,II. Gminy,p-051,12,Lęg ad Partyń,21. Lęg ad Partyń,gmina,1368.0,none,,,rural,krakowskie,legadpartyn,1368.0,tarnowski,Łęg ad Partyń,3,32,1507.0
 tarnopolskie,Tarnopol,II. Gminy,p-032,20,Czernielów Mazowiecki,13. Czernielów Mazowiecki,gmina,1319.0,none,,,rural,tarnopolskie,czernielowmazowiecki,1319.0,tarnopolski,Czernielów Mazowiecki,3,80,1334.0
 lwowskie,Jaworów,II. Gminy,p-029,61,Kurniki,"25, Kurniki",gmina,1267.0,none,,,rural,lwowskie,kurniki,1267.0,jaworowski,Kurniki,3,40,1554.0
 krakowskie,Brzesko,II. Gminy,p-022,42,Brzezowiec-Słotwina,3. Brzezowiec-Słotwina,gmina,1255.0,none,,,rural,krakowskie,brzezowiecslotwina,1255.0,brzeski,Brzezowiec Słotwina,3,16,1632.0
 stanislawowskie,Stanisławów,II. Gminy,p-029,65,Wołczków,67. Wołczków,gmina,1106.0,none,,,rural,stanislawowskie,wolczkow,1106.0,stanislawowski,Wołczków,3,68,1154.0
-lwowskie,Strzyżów,II. Gminy,p-062,3,Jawornik Niebylecki,22. Jawornik Niebylecki,gmina,1096.0,none,,,rural,lwowskie,jawornikniebylecki,1096.0,rzeszowski,Jawornik Niebylecki,3,53,1240.0
-lwowskie,Przemyśl,II. Gminy,p-046,18,Śliwnica ad Dubiecko,104. Śliwnica ad Dubiecko,gmina,1054.0,none,,,rural,lwowskie,sliwnicaaddubiecko,1054.0,przemyski,Śliwnica ad Dubiecko,3,50,1165.0
 tarnopolskie,Trembowla,II. Gminy,p-034,65,Słobódka Strusowska,33. Słobódka Strusowska,gmina,1011.0,none,,,rural,tarnopolskie,slobodkastrusowska,1011.0,trembowelski,Słobódka Strusowska,3,81,934.0
-lwowskie,Stary Sambor,II. Gminy,p-061,5,Topolnica Rustykalna,16. Topolnica Rustykalna,gmina,960.0,none,,,rural,lwowskie,topolnicarustykalna,960.0,turczanski,Topolnica Rustykalna,3,60,1184.0
-lwowskie,Lisko,II. Gminy,p-035,22,Smolnik ad Baligród,103. Smolnik ad Baligród,gmina,949.0,none,,,rural,lwowskie,smolnikadbaligrod,949.0,leski,Smolnik ad Baligród,3,44,1116.0
 tarnopolskie,Podhajce,II. Gminy,p-025,38,Chatki,"""9. Chatki",gmina,944.0,none,,,rural,tarnopolskie,chatki,944.0,podhajecki,Chatki,3,77,1029.0
 lwowskie,Mościska,II. Gminy,p-042,38,Sułkowszczyzna,61. Sułkowszczyzna,gmina,942.0,none,,,rural,lwowskie,sulkowszczyzna,942.0,mosciski,Sułkowszczyzna,3,48,1119.0
 stanislawowskie,Stanisławów,II. Gminy,p-029,29,Marjampol Miasto m-ko,33. Marjampol Miasto m-ko,gmina,940.0,none,,,rural,stanislawowskie,marjampolmiasto,940.0,stanislawowski,Marjampol Miasto (m-ko),3,67,1002.0
@@ -19,30 +13,23 @@ krakowskie,Nowy Targ,II. Gminy,p-043,17,Międzyczerwone,7. Międzyczerwone,gmina
 lwowskie,Sambor,II. Gminy,p-054,5,Hordynia Rustykalna,26. Hordynia Rustykalna,gmina,849.0,none,,,rural,lwowskie,hordyniarustykalna,849.0,samborski,Hordynia Rustykalna,3,54,878.0
 tarnopolskie,Podhajce,II. Gminy,p-026,3,Szczepanów,45. Szczepanów,gmina,800.0,none,,,rural,tarnopolskie,szczepanow,800.0,podhajecki,Szczepanów,3,77,950.0
 lwowskie,Sambor,II. Gminy,p-054,36,Ozimina,57. Ozimina,gmina,770.0,none,,,rural,lwowskie,ozimina,770.0,samborski,Ozimina,3,55,813.0
-lwowskie,Drohobycz,II. Gminy,p-023,57,Równe 'Kónigsau,52. Równe 'Kónigsau),gmina,748.0,none,,,rural,lwowskie,rownekonigsau,748.0,drohobycki,Równe (Königsau),3,38,712.0
-lwowskie,Przemyśl,II. Gminy,p-046,19,Śliwnica ad Krasiczyn,_ 105. Śliwnica ad Krasiczyn,gmina,737.0,none,,,rural,lwowskie,sliwnicaadkrasiczyn,737.0,przemyski,Śliwnica ad Krasiczyn,3,50,838.0
 tarnopolskie,Zbaraż,II. Gminy,p-037,35,Kurniki Iwanczańskie,26. Kurniki Iwanczańskie,gmina,734.0,none,,,rural,tarnopolskie,kurnikiiwanczanskie,734.0,zbaraski,Kurniki Iwanczańskie,3,83,794.0
 tarnopolskie,Brody,II. Gminy,p-016,20,Folwarki Wielkie.,13. Folwarki Wielkie.,gmina,727.0,none,,,rural,tarnopolskie,folwarkiwielkie,727.0,brodzki,Folwarki Wielkie,3,73,1132.0
 stanislawowskie,Stryj,II. Gminy,p-030,26,Kawczy Kat,19. Kawczy Kat,gmina,718.0,none,,,rural,stanislawowskie,kawczykat,718.0,stryjski,Kawczy Kąt,3,68,813.0
 stanislawowskie,Tłumacz,II. Gminy,p-033,38,Słobódka ad Odaje,"54, Słobódka ad Odaje",gmina,708.0,none,,,rural,stanislawowskie,slobodkaadodaje,708.0,tlumacki,Słobódka ad Odaje,3,70,787.0
 krakowskie,Myślenice,II. Gminy,p-040,0,Zawada-Szembek,31. Zawada-Szembek,gmina,703.0,none,,,rural,krakowskie,zawadaszembek,703.0,myslenicki,Zawada Szembek,3,27,795.0
-tarnopolskie,Skałat,II. Gminy,p-031,8,Podlesie Grzymałowskie,38. Podlesie Grzymałowskie,gmina,688.0,none,,,rural,tarnopolskie,podlesiegrzymalowskie,688.0,skalacki,Podlesie Grzymałowskie,3,80,710.0
 tarnopolskie,Tarnopol,II. Gminy,p-032,55,Ludwikówka,46. Ludwikówka,gmina,683.0,none,,,rural,tarnopolskie,ludwikowka,683.0,tarnopolski,Ludwikówka,3,81,851.0
 stanislawowskie,Kosów,II. Gminy,p-022,37,Fereskul,9. Fereskul,gmina,680.0,none,,,rural,stanislawowskie,fereskul,680.0,kosowski,Fereskul,3,64,707.0
-lwowskie,Sambor,II. Gminy,p-054,10,Kalinów (Kaisersdorf,31. Kalinów (Kaisersdorf),gmina,660.0,none,,,rural,lwowskie,kalinowkaisersdorf,660.0,samborski,Kalinów (Kaisersdorf),3,54,630.0
 pomorskie,Puck,II. Gminy,p-053,62,Wielkawieś,52. Wielkawieś,gmina,641.0,none,,,rural,pomorskie,wielkawies,641.0,morski,Wielka Wieś,2,81,727.0
 krakowskie,Nowy Sącz,II. Gminy,p-042,63,Świerkla,44 Świerkla,gmina,614.0,none,,,rural,krakowskie,swierkla,614.0,nowosadecki,Świerkla,3,29,635.0
 tarnopolskie,Buczacz,II. Gminy,p-019,45,Huta Stara,"18, Huta Stara",gmina,607.0,none,,,rural,tarnopolskie,hutastara,607.0,buczacki,Huta Stara,3,74,727.0
 stanislawowskie,Stanisławów,II. Gminy,p-028,57,Chorostków Polski,6. Chorostków Polski,gmina,603.0,none,,,rural,stanislawowskie,chorostkowpolski,603.0,stanislawowski,Chorostków Polski,3,67,771.0
 tarnopolskie,Skałat,II. Gminy,p-030,42,Dubkowce,8. Dubkowce,gmina,565.0,none,,,rural,tarnopolskie,dubkowce,565.0,skalacki,Dubkowce,3,79,611.0
 stanislawowskie,Skole,II. Gminy,p-027,17,Felizienthal,3. Felizienthal -,gmina,563.0,none,,,rural,stanislawowskie,felizienthal,563.0,stryjski,Felizienthal,3,68,676.0
-tarnopolskie,Tarnopol,II. Gminy,p-032,52,Kurniki Szlachcinieckie,43. Kurniki Szlachcinieckie,gmina,561.0,none,,,rural,tarnopolskie,kurnikiszlachcinieckie,561.0,tarnopolski,Kurniki Szlachcinieckie,3,81,549.0
 pomorskie,Chojnice,II. Gminy,p-025,58,Nowa Cerkiew-Królewska,59. Nowa Cerkiew-Królewska,gmina,560.0,none,,,rural,pomorskie,nowacerkiewkrolewska,560.0,chojnicki,Nowa CerkiewKrólewska,2,72,581.0
 tarnopolskie,Brody,II. Gminy,p-016,19,Folwarki Male,12. Folwarki Male-,gmina,534.0,none,,,rural,tarnopolskie,folwarkimale,534.0,brodzki,Folwarki Male,3,73,875.0
-lwowskie,Gródek Jagielloński,II. Gminy,p-025,38,Porzecze Lubieńskie,38. Porzecze Lubieńskie,gmina,518.0,none,,,rural,lwowskie,porzeczelubienskie,518.0,grodecki,Porzecze Lubieńskie,3,39,572.0
 tarnopolskie,Brody,II. Gminy,p-016,44,Majdan Pieniacki,35. Majdan Pieniacki,gmina,511.0,none,,,rural,tarnopolskie,majdanpieniacki,511.0,brodzki,Majdan Pieniacki,3,73,551.0
 lwowskie,Nisko,II. Gminy,p-044,7,Nowy Kamien (Steinau,'38. Nowy Kamien (Steinau),gmina,509.0,none,,,rural,lwowskie,nowykamiensteinau,509.0,nizanski,Nowy Kamień (Steinau),3,49,501.0
-lwowskie,Lisko,II. Gminy,p-034,33,Kalnica ad Cisna,"45, Kalnica ad Cisna",gmina,495.0,none,,,rural,lwowskie,kalnicaadcisna,495.0,leski,Kalnica ad Cisną,3,43,643.0
 stanislawowskie,Kałusz,II. Gminy,p-019,5,Babin Zarzeczny,2. Babin Zarzeczny,gmina,494.0,none,,,rural,stanislawowskie,babinzarzeczny,494.0,kaluski,Babin Zarzeczny,3,62,570.0
 stanislawowskie,Śniatyn,II. Gminy,p-031,49,Kułaczyn,15. Kułaczyn,gmina,487.0,none,,,rural,stanislawowskie,kulaczyn,487.0,sniatynski,Kułaczyn,3,69,514.0
 poznanskie,Śrem,III. Obszary dworskie,p-123,9,Mchy,32. Mchy,estate,485.0,none,,,manor,poznanskie,mchy,485.0,sremski,Mchy,2,58,484.0
@@ -57,17 +44,13 @@ pomorskie,Chojnice,III. Obszary dworskie,p-028,44,Twarożnica,"33, Twarożnica",
 lwowskie,Żółkiew,II. Gminy,p-065,25,Wulka Kunińska,67. Wulka Kunińska,gmina,390.0,none,,,rural,lwowskie,wulkakuninska,390.0,zolkiewski,Wulka Kunińska,3,61,419.0
 pomorskie,Kościerzyna,II. Gminy,p-045,65,Podleś,"67, Podleś",gmina,385.0,none,,,rural,pomorskie,podles,385.0,koscierski,Podleś,2,78,433.0
 poznanskie,Wągrowiec,II. Gminy,p-130,62,Panigródz Stąry,84. Panigródz Stąry,gmina,385.0,none,,,rural,poznanskie,panigrodzstary,385.0,wagrowiecki,Panigródz Stary,2,60,412.0
-lwowskie,Gródek Jagielloński,II. Gminy,p-025,37,Porzecze Janowskie,31. Porzecze Janowskie,gmina,384.0,none,,,rural,lwowskie,porzeczejanowskie,384.0,grodecki,Porzecze Janowskie,3,39,453.0
-lwowskie,Rzeszów,II. Gminy,p-053,31,Zarzecze (Zarzycze,80. Zarzecze (Zarzycze),gmina,383.0,none,,,rural,lwowskie,zarzeczezarzycze,383.0,rzeszowski,Zarzecze (Zarzycze),3,54,367.0
 krakowskie,Nowy Sącz,II. Gminy,p-041,23,Lęki ad Kąty,36. Lęki ad Kąty ©,gmina,377.0,none,,,rural,krakowskie,lekiadkaty,377.0,nowosadecki,Łęki ad Kąty,3,28,393.0
 lwowskie,Lwów,II. Gminy,p-038,68,Wulka Hamulecka,115. Wulka Hamulecka,gmina,368.0,none,,,rural,lwowskie,wulkahamulecka,368.0,lwowski,Wulka Hamulecka,3,47,424.0
 pomorskie,Gniew,III. Obszary dworskie,p-032,49,Smętowo,20. Smętowo,estate,365.0,none,,,manor,pomorskie,smetowo,365.0,starogardzki,Smętowo,2,84,451.0
 poznanskie,Śrem,II. Gminy,p-120,70,Mchy,"66. Mchy |,",gmina,363.0,none,,,rural,poznanskie,mchy,363.0,sremski,Mchy,2,57,351.0
 poznanskie,Leszno,III. Obszary dworskie,p-063,65,Osieczna Zamek,28. Osieczna Zamek,estate,360.0,none,,,manor,poznanskie,osiecznazamek,360.0,leszczynski,Osieczna Zamek,2,36,401.0
 tarnopolskie,Borszczów,II. Gminy,p-014,5,Babińce ad Dźwinogród,1. Babińce ad Dźwinogród,gmina,360.0,none,,,rural,tarnopolskie,babinceaddzwinogrod,360.0,borszczowski,Babińce ad Dźwinogród,3,72,416.0
-lwowskie,Sokai,II. Gminy,p-058,10,Horodyszcze Waręskie,22. Horodyszcze Waręskie,gmina,355.0,none,,,rural,lwowskie,horodyszczewareskie,355.0,sokalski,Horodyszcze Waręskie,3,57,371.0
 tarnopolskie,Skałat,II. Gminy,p-031,12,Przekalec,42. Przekalec,gmina,346.0,none,,,rural,tarnopolskie,przekalec,346.0,skalacki,Przekalec,3,80,354.0
-poznanskie,Nowy Tomyśl,II. Gminy,p-072,18,Konin pod Lwówkiem,30. Konin pod Lwówkiem,gmina,343.0,none,,,rural,poznanskie,koninpodlwowkiem,343.0,nowotomyski,Konin pod Lwówkiem,2,41,305.0
 pomorskie,Brodnica,II. Gminy,p-017,47,Nowydwór pod Lidzbarkiem,57. Nowydwór pod Lidzbarkiem,gmina,334.0,none,,,rural,pomorskie,nowydworpodlidzbarkiem,334.0,dzialdowski,Nowydwór pod Lidzbarkiem,2,73,395.0
 poznanskie,Strzelno,III. Obszary dworskie,p-106,29,Kruszwica-Grodztwo,20. Kruszwica-Grodztwo,estate,330.0,none,,,manor,poznanskie,kruszwicagrodztwo,330.0,mogilenski,KruszwicaGrodztwo,2,40,278.0
 tarnopolskie,Kamionka Strumiłowa,II. Gminy,p-024,29,Krzywulanka,23. Krzywulanka,gmina,323.0,none,,,rural,tarnopolskie,krzywulanka,323.0,kamionecki,Krzywulanka,3,76,430.0
@@ -82,7 +65,6 @@ krakowskie,Jasło,II. Gminy,p-033,15,Siedliska ad Żmigród,32. Siedliska ad Żm
 poznanskie,Strzelno,III. Obszary dworskie,p-106,61,Ostrowo nad Gopłem,33. Ostrowo nad Gopłem,estate,248.0,none,,,manor,poznanskie,ostrowonadgoplem,248.0,mogilenski,Ostrowo nad Gopłem,2,40,251.0
 krakowskie,Grybów,II. Gminy,p-030,33,Berdechów ad Bugaj,2. Berdechów ad Bugaj,gmina,247.0,none,,,rural,krakowskie,berdechowadbugaj,247.0,gorlicki,Berdechów ad Bugaj,3,19,285.0
 lwowskie,Jaworów,II. Gminy,p-030,1,Moosberg,30. Moosberg,gmina,247.0,none,,,rural,lwowskie,moosberg,247.0,jaworowski,Moosberg,3,40,220.0
-poznanskie,Szamotuły,II. Gminy,p-108,3,Konin pod Pniewami,30. Konin pod Pniewami,gmina,247.0,none,,,rural,poznanskie,koninpodpniewami,247.0,szamotulski,Konin pod Pniewami,2,51,221.0
 tarnopolskie,Borszczów,II. Gminy,p-014,73,Trójca,59. Trójca,gmina,241.0,none,,,rural,tarnopolskie,trojca,241.0,borszczowski,Trójca,3,72,264.0
 pomorskie,Tczew,III. Obszary dworskie,p-069,30,Nowydwór,18. Nowydwór,estate,238.0,far,Nowe,44.80833240817573,manor,pomorskie,nowydwor,238.0,tczewski,Nowydwór,2,87,203.0
 stanislawowskie,Skole,II. Gminy,p-027,15,Annaberg,1. Annaberg,gmina,237.0,none,,,rural,stanislawowskie,annaberg,237.0,stryjski,Annaberg,3,68,283.0
@@ -91,11 +73,9 @@ pomorskie,Świecie,III. Obszary dworskie,p-066,24,Mieliwo,33. Mieliwo,estate,228
 pomorskie,Chełmno,III. Obszary dworskie,p-022,0,Bocień,*5. Bocień m,estate,219.0,none,,,manor,pomorskie,bocien,219.0,chelminski,Bocień,2,71,226.0
 lwowskie,Gródek Jagielloński,II. Gminy,p-025,45,Schónthał,45. Schónthał -,gmina,209.0,none,,,rural,lwowskie,schonthal,209.0,grodecki,Schönthal,3,39,211.0
 pomorskie,Brodnica,III. Obszary dworskie,p-019,21,Mileszewy,25. Mileszewy +,estate,209.0,none,,,manor,pomorskie,mileszewy,209.0,rrodnicki,Mileszewy,2,69,193.0
-lwowskie,Drohobycz,II. Gminy,p-024,13,Wypuczki (Ugartsberg,"74, Wypuczki (Ugartsberg)",gmina,206.0,none,,,rural,lwowskie,wypuczkiugartsberg,206.0,drohobycki,Wypuczki (Ugartsberg),3,38,190.0
 pomorskie,Chełmno,III. Obszary dworskie,p-023,19,Szynborno,-53. Szynborno,estate,205.0,none,,,manor,pomorskie,szynborno,205.0,chelminski,Szynborno,2,71,192.0
 tarnopolskie,Trembowla,II. Gminy,p-034,56,Pantalicha,34. Pantalicha,gmina,202.0,none,,,rural,tarnopolskie,pantalicha,202.0,trembowelski,Pantalicha,3,81,226.0
 stanislawowskie,Dolina,II. Gminy,p-016,15,Engelsberg,lb. Engelsberg,gmina,200.0,none,,,rural,stanislawowskie,engelsberg,200.0,dolinski,Engelsberg,3,61,232.0
-stanislawowskie,Skole,II. Gminy,p-027,50,Smorze Miasteczko,34. Smorze Miasteczko,gmina,199.0,none,,,rural,stanislawowskie,smorzemiasteczko,199.0,stryjski,Smorze Miasteczko,3,69,275.0
 poznanskie,Szamotuły,III. Obszary dworskie,p-110,29,Konin pod Pniewami,_31. Konin pod Pniewami,estate,193.0,none,,,manor,poznanskie,koninpodpniewami,193.0,szamotulski,Konin pod Pniewami,2,52,229.0
 lwowskie,Lisko,II. Gminy,p-034,40,Krywe ad Cisna,50. Krywe ad Cisna,gmina,191.0,none,,,rural,lwowskie,kryweadcisna,191.0,leski,Krywe ad Cisną,3,43,258.0
 pomorskie,Tuchola,III. Obszary dworskie,p-075,51,Radzimin,14. Radzimin,estate,188.0,none,,,manor,pomorskie,radzimin,188.0,tucholski,Radzimin,2,90,150.0
@@ -117,9 +97,7 @@ poznanskie,Wągrowiec,III. Obszary dworskie,p-133,22,Redgoszcz,47. Redgoszcz,est
 lwowskie,Bóbrka,II. Gminy,p-016,68,Rehfeld,62. Rehfeld,gmina,147.0,none,,,rural,lwowskie,rehfeld,147.0,bobrecki,Rehfeld,3,35,129.0
 poznanskie,Pleszew,II. Gminy,p-091,40,Kuczków-Chrzanów,37. Kuczków-Chrzanów,gmina,147.0,none,,,rural,poznanskie,kuczkowchrzanow,147.0,jarocinski,KuczkówChrzanów,2,26,149.0
 pomorskie,Brodnica,III. Obszary dworskie,p-018,71,Gorzechówko,13. Gorzechówko »,estate,145.0,none,,,manor,pomorskie,gorzechowko,145.0,rrodnicki,Gorzechówko,2,69,103.0
-lwowskie,Mościska,II. Gminy,p-042,9,Lutków,32. Lutków,gmina,144.0,none,,,rural,lwowskie,lutkow,144.0,mosciski,Lutków,3,48,143.0
 poznanskie,Środa,III. Obszary dworskie,p-127,47,Lubrze,"35, Lubrze ,",estate,143.0,none,,,manor,poznanskie,lubrze,143.0,sredzki,Lubrze,2,56,131.0
-poznanskie,Szamotuły,II. Gminy,p-108,63,Rudka pod Pniewami,67. Rudka pod Pniewami,gmina,142.0,none,,,rural,poznanskie,rudkapodpniewami,142.0,szamotulski,Rudka pod Pniewami,2,52,156.0
 tarnopolskie,Podhajce,II. Gminy,p-025,49,Kamienna Góra,20. Kamienna Góra,gmina,142.0,none,,,rural,tarnopolskie,kamiennagora,142.0,podhajecki,Kamienna Góra,3,77,148.0
 poznanskie,Międzychód,III. Obszary dworskie,p-067,71,Sieraków-Stadnina,30. Sieraków-Stadnina,estate,140.0,none,,,manor,poznanskie,sierakowstadnina,140.0,miedzychodzki,Sieraków Stadnina,2,37,158.0
 lwowskie,Gródek Jagielloński,II. Gminy,p-025,54,Walddorf,54. Walddorf,gmina,136.0,none,,,rural,lwowskie,walddorf,136.0,grodecki,Walddorf,3,39,140.0

@@ -31,6 +31,7 @@ STEPS = [
     ('map_wilno.py',),
     ('build_atlas.py',),
     ('build_geopackage.py',),
+    ('coverage_guide.py',),
 ]
 
 

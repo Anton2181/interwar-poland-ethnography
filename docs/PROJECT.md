@@ -31,7 +31,7 @@ The [national area totals](../outputs/validation/area_national.csv) use one row 
 
 The [area identity estimates](../outputs/validation/area_identity.csv) apply each scenario’s identity rules to the fitted town and rural religion-by-language cells before rounding. Both areas use the district's scenario weights. Each area counts its own residents once. A full polygon displays the selected population’s shares, without locating individual settlements. The scenarios rely on different kinds of evidence across districts. The panel identifies the available inputs.
 
-District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
+District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town language trial](TOWN_CALIBRATION.md#town-population-trial) and [identity allocation trial](TOWN_CALIBRATION.md#identity-allocation-trial) are available on points only.
 
 ## From census counts to a district colour
 

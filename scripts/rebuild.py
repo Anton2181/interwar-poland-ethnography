@@ -23,6 +23,7 @@ STEPS = [
     ('language_holdout.py',),
     ('map_urban_holdout.py',),
     ('town_calibration.py',),
+    ('identity_trial.py',),
     ('town_population.py',),
     ('map_town_calibration.py',),
     ('check_short_results.py',),

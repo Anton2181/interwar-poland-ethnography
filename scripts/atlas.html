@@ -46,8 +46,9 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <p id="checkNote"></p>
 </div>
 <div id="pointOptions">
-<label>Population data<select id="basis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option><option value="trial">1931 · Town calibration trial</option></select></label>
+<label>Population data<select id="basis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option><option value="identity">1931 · Identity allocation trial</option><option value="trial">1931 · Town calibration trial</option></select></label>
 <label>Population data<select id="areaBasis"><option value="model">1931 · Model scenarios</option><option value="lang31">1931 · Mother tongue</option><option value="rel31">1931 · Religion</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
+<p hidden id="identityNote">Experimental best estimate in 51 districts. Group counts are adjusted toward modelled town and rural patterns while preserving each settlement population and mapped district group totals. The trial has no independent local validation.</p>
 <p hidden id="trialNote">Experimental language estimates in 51 districts. Urban population and Polish counts constrained. Some districts also use a religious proxy.</p>
 <label hidden>Model population<select id="modelScope"><option value="base">Full district</option><option value="urban">Towns only</option><option value="rural">Countryside only</option></select></label>
 <p id="splitNote" hidden>Each polygon represents the selected population. City-only and rural-only districts contribute their whole population to the applicable view. Grey means the selected area is absent. Select a district to see the evidence.</p>
@@ -131,13 +132,13 @@ async function start(){
  function switchSource(next){
   if(source===next)return;
   for(const a of areas){
-   a.active=census[next]?.rows&&next!=='trial'?a.records.filter(i=>census[next].rows[i]):[];
+   a.active=census[next]?.rows&&!['trial','identity'].includes(next)?a.records.filter(i=>census[next].rows[i]):[];
   }
   saved.set(source,{choice:group.value,checks:boxes.map(b=>b.checked)});
   source=next;
   const data=census[source];
   groups=data?.labels||modelGroups;counts=data?.rows||modelCounts;n=groups.length;
-  for(const a of areas)a.sums=data?.districts?.[a.name]??(data&&source!=='trial'?groupsForPoint(a.active):a.model);
+  for(const a of areas)a.sums=data?.districts?.[a.name]??(data&&!['trial','identity'].includes(source)?groupsForPoint(a.active):a.model);
   short=groups.map(g=>g.split(' (')[0]);
   group.replaceChildren();el('choices').replaceChildren();boxes=makeBoxes();
   groups.forEach((g,i)=>{group.add(new Option(g,i));boxes[i].checked=saved.get(source)?.checks[i]??true});
@@ -331,6 +332,8 @@ async function start(){
   switchSource(thematic()?activeBasis.value:'model');
   basis.parentElement.hidden=district;areaBasis.parentElement.hidden=!district;
   size.parentElement.hidden=district&&!multiple();
+  const experiment=['trial','identity'].includes(source);
+  el('identityNote').hidden=source!=='identity';
   el('trialNote').hidden=source!=='trial';
   el('method').hidden=!thematic()||source!=='model';
   el('localMethod').hidden=district;
@@ -350,9 +353,9 @@ async function start(){
    const data=census[source];
    for(const a of areas)a.sums=regional?(data.regional[a.name]?.[scope.value]??Array(n).fill(0)):data.districts[a.name];
   }
-  el('year').textContent='Interwar Poland · '+(historic&&!direct&&source!=='trial'?'1921':'1931');
+  el('year').textContent='Interwar Poland · '+(historic&&!direct&&!experiment?'1921':'1931');
   balances.parentElement.hidden=historic||district;
-  el('sourceNote').hidden=direct||!historic||source==='trial';
+  el('sourceNote').hidden=direct||!historic||experiment;
   offset=historic?0:(coverage?scenarios.indexOf('best'):Number(scenario.value))*n;
   const pies=multiple(),key=el('pieKey');
   el('pointOptions').hidden=!thematic();el('multi').hidden=!pies;
@@ -547,6 +550,18 @@ async function start(){
   for(const label of ['Group','Count','Share'])add(head,'th',label);
   groups.forEach((g,k)=>{const row=add(table,'tr','');if(plurality()?top.includes(k):multiple()?enabled.includes(k):k===+group.value)row.style.background='#dceee6';
    const cell=add(row,'td','');if(multiple())swatch(cell,enabled.includes(k)?palette[k]:remainder,g);else cell.textContent=g;add(row,'td',sums[k]===null?'—':fmt(sums[k]/10));add(row,'td',sums[k]!==null&&total?(100*sums[k]/total).toFixed(1)+'%':'—')});
+  if(source==='identity'){
+   const baseOffset=scenarios.indexOf('best')*n;
+   const selectedIds=record===null?ids:[record];
+   const header=add(head,'th','Δ people');
+   header.title='Trial minus original best estimate';
+   groups.forEach((_,k)=>{
+    const initial=selectedIds.reduce((v,i)=>v+modelCounts[i][baseOffset+k],0);
+    const change=(sums[k]-initial)/10;
+    add(table.rows[k+1],'td',(change>0?'+':'')+change.toFixed(1));
+   });
+   add(detail,'p','Δ people compares the trial with the original best estimate at this location.');
+  }
   if(plurality()||multiple()||source!=='model')return;
   const range=scenarios.map((_,i)=>values[i*n+Number(group.value)]/10);
   add(detail,'p',groups[group.value]+' across all six scenarios including the census baseline · '+fmt(Math.min(...range))+'–'+fmt(Math.max(...range)));

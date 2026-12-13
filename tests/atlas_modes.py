@@ -53,6 +53,9 @@ with sync_playwright() as pw:
     assert p.locator('#results button').count() == 0
     p.check('#balances')
     assert p.locator('#results button').count() == 15
+    p.fill('#query','places-poland-parts:26954')
+    assert p.locator('#results button').count() == 1
+    assert 'Dziarniki' in p.inner_text('#results')
     p.fill('#query','Dziamniki')
     p.locator('#results button').first.click()
     assert 'Dziarniki' in p.inner_text('#detail')

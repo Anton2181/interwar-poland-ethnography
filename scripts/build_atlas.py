@@ -10,28 +10,10 @@ import pandas as pd
 
 from model_v0 import GROUP_NAMES, GROUPS
 from scenario_ranges import ALL
-from build_geopackage import districts
+from build_geopackage import districts, register_details
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/processed'
-
-
-def register_details(frame):
-    """Attach the printed row and the modern type to each PRNG point."""
-    fixes = pd.read_csv(ROOT/'config/prng_coordinates.csv')
-    moves = pd.read_csv(ROOT/'config/prng_relocations.csv')
-    ocr = pd.read_csv(ROOT/'config/register_ocr.csv')
-    source = pd.concat([fixes,moves[moves.accepted],ocr],ignore_index=True)
-    points = gpd.GeoSeries(gpd.points_from_xy(source.lon,source.lat),crs=4326).to_crs(3035)
-    source['x'],source['y'] = points.x.round(1),points.y.round(1)
-    source['pop21'] = source['pop']
-    keys = ['vol','name','quality','pop21','x','y']
-    subset = frame.loc[frame.quality.str.startswith('PRNG',na=False),keys].reset_index()
-    joined = subset.merge(source,on=keys,validate='1:1')
-    if len(joined) != len(source) or len(joined) != len(subset):
-        raise ValueError('Register and settlement export disagree')
-    return {int(r['index']):[r['record'],r['type'],r['modern'],r['vol'],r['page'],int(r['row'])]
-            for r in joined.to_dict('records')}
 
 
 CENSUS = {

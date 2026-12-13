@@ -102,8 +102,10 @@ async function start(){
  scenario.value=scenarios.indexOf('best');
  const norm=s=>s.toLowerCase().replaceAll('ł','l').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  const reviewed=meta.map(r=>review[r[0]+'|'+r[6]]);
- const alternate=reviewed.map((r,i)=>norm(r?.[0]||registerOCR[register[i]?.[0]]?.[0]||''));
+ const aliases=reviewed.map((r,i)=>r?.[0]||registerOCR[register[i]?.[0]]?.[0]||'');
+ const alternate=aliases.map(norm);
  const names=meta.map(r=>norm(r[0]).replace(/^(miasto|m-to) +/,'')),districts=meta.map(r=>norm(r[1]));
+ const registerKeys=meta.map((_,i)=>register[i]?.[0]||'');
  const locationKeys=meta.map(r=>norm(r[3]||'')),itemKeys=meta.map(r=>norm(r[6]||''));
  const links=[],colors=['#cddad7','#91bfb4','#419888','#116e68','#064252'];
  const points=positions.map(([x,y,ids])=>{
@@ -489,13 +491,13 @@ async function start(){
    return;
   }
   const hits=[[],[],[],[]];
-  names.forEach((s,i)=>{if(!counts[i]||suppressed(links[i]))return;const rank=s===q||alternate[i]===q?0:s.startsWith(q)||alternate[i].startsWith(q)?1:s.includes(q)||alternate[i].includes(q)?2:(districts[i].includes(q)||locationKeys[i]===q||itemKeys[i]===q)?3:-1;if(rank>=0)hits[rank].push(i)});
+  names.forEach((s,i)=>{if(!counts[i]||suppressed(links[i]))return;const rank=s===q||alternate[i]===q||registerKeys[i]===q?0:s.startsWith(q)||alternate[i].startsWith(q)?1:s.includes(q)||alternate[i].includes(q)?2:(districts[i].includes(q)||locationKeys[i]===q||itemKeys[i]===q)?3:-1;if(rank>=0)hits[rank].push(i)});
   const list=hits.flatMap(bucket=>bucket.sort((a,b)=>links[b].total-links[a].total));
   add(results,'small',fmt(list.length)+' results');
   function page(start){
 
   for(const i of list.slice(start,start+50)){
-   const btn=add(results,'button',meta[i][0]+(alternate[i]?' / '+reviewed[i][0]:'')+' · '+meta[i][1]+' · #'+(i+1));
+   const btn=add(results,'button',meta[i][0]+(alternate[i]&&alternate[i]!==names[i]?' / '+aliases[i]:'')+' · '+meta[i][1]+' · #'+(i+1));
    btn.onclick=()=>{const p=links[i];cx=p.x;cy=p.y;z=Math.max(z,.012);choose(p,i);query.value='';results.replaceChildren()};
   }
   if(start+50<list.length){

@@ -23,6 +23,13 @@ class Package(unittest.TestCase):
             cols = [f'{sc}_{g}' for g in GROUPS]
             np.testing.assert_array_equal(points[cols], rows[cols])
 
+    def test_register_links(self):
+        points = gpd.read_file(FILE,layer='settlements',columns=['prng_record','quality'],ignore_geometry=True)
+        self.assertTrue(points.prng_record.notna().equals(points.quality.str.startswith('PRNG',na=False)))
+        self.assertTrue(points.prng_record.dropna().is_unique)
+        matches = gpd.read_file(FILE,layer='register_ocr',ignore_geometry=True)
+        self.assertCountEqual(matches.record,points.loc[points.quality.eq('PRNG OCR'),'prng_record'])
+
     def test_district_estimates(self):
         areas = gpd.read_file(FILE, layer='districts').set_index('powiat')
         source = pd.read_csv(DATA / 'model_v2_identity.csv')

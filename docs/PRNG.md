@@ -141,3 +141,61 @@ remain unapplied. The fields `x_actual` and `y_actual` give the earlier
 EPSG:3035 position. The fields `lat` and `lon` give the proposed PRNG
 position in WGS84. The supporting Wikidata identifier is stored in
 `support_qid`. Source population, page and row remain unchanged.
+
+## Additional village and colony locations from OCR
+
+[Crosswalk](../config/register_ocr.csv) · [Held-out point comparisons](../outputs/validation/register_ocr_offsets.csv)
+
+This pass places 237 village and 62 colony records with 19,988 residents
+in the 1921 census. Of the 299 positions, 138 are now registered as parts
+of villages and 20 as parts of cities. Blizna, for example, has 964 people
+on page 36, row 17 of the Łódź volume. Its modern position is part of a city.
+Search for `PRNG OCR` in the atlas or select that quality in the GIS package.
+The location panel shows the source text and nearby evidence. Searching
+for the OCR spelling Dziamniki also finds modern Dziarniki.
+
+The search uses the 2026 register snapshot above and the same spatial
+checks as the [Wikidata OCR pass](PROJECT.md#village-names-recovered-from-ocr).
+Only previously unplaced records are eligible. Of the villages, 199 have
+an exact normalised name or OCR match and 38 have one edit. We require
+an exact match and agreement from at least four of five neighbouring
+points for colonies because these can share names with parent villages.
+The spatial checks reject a register candidate within 350 m of an
+already placed point. The crosswalk retains both historical text fields
+and modern register identifiers. Village, colony and hamlet labels in
+the two sources describe different dates.
+
+### Comparison with previously located places
+
+Withhold every fifth source index among eligible exact matches. Of 3,937
+villages and 701 colonies in the resulting sample, 943 villages and
+58 colonies pass the search. Earlier coordinates are comparison points
+and can be wrong. The sample is restricted to places that already had
+exact matches. It cannot measure accuracy for unresolved places directly.
+
+| Modern register type | Added | Recovered in check | Within 1 km | Median offset |
+|---|---:|---:|---:|---:|
+| Village | 96 | 929 | 834 | 228 m |
+| Part of village | 138 | 38 | 28 | 496 m |
+| Part of city | 20 | 23 | 19 | 494 m |
+| Hamlet | 38 | 9 | 2 | 1,385 m |
+| Settlement (osada) | 7 | 1 | 1 | 522 m |
+| City | 0 | 1 | 1 | 140 m |
+
+Only two of nine comparable hamlet locations fall within one kilometre
+of the previous coordinates. The atlas marks them with a separate warning.
+The largest offset in the whole check exceeds 42 km. All additions are
+provisional and should be checked against contemporary maps for local use.
+
+Run `python scripts/register_ocr.py DIRECTORY` with both source files
+described above to regenerate the two tables. Run it after the Wikidata
+OCR pass. The standard rebuild uses the frozen register matches.
+
+### GIS links
+
+In the GIS package, `settlements.prng_record` gives the register key for
+all 928 placements based on PRNG. Match it to the `record` column in
+`register_ocr`, `prng_coordinates` or the accepted rows of `prng_relocations`.
+The key includes the snapshot filename and array position. The separate
+numeric `settlements.record` field identifies the row in this atlas build.
+Paste a register key such as `places-poland-parts:26954` into the settlement search to find the corresponding atlas record.

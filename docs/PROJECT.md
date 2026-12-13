@@ -27,19 +27,21 @@ District 1931 values use the full district model. District 1921 values sum only 
 
 [Polish geographic names register](PRNG.md) adds 382 provisional matches, 13 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
 
+The [additional register search](PRNG.md#additional-village-and-colony-locations-from-ocr) places another 237 villages and 62 colonies. Of these, 158 are now listed as parts of larger places.
+
 The [1921 audit](../outputs/coverage/gazetteer.csv) starts with 78,113
 non-component records whose male and female counts sum to the population
 and whose religion or nationality totals pass the downscaling checks.
 Six additional rows pass the index checks described below.
-Of these, <!--coverage:located-->65,764<!--/--> have accepted coordinates before spatial assignment and replacements.
-The [review queue](../outputs/coverage/geocoding_queue.csv) lists <!--coverage:pending-->12,355<!--/-->
-remaining records representing <!--coverage:unplaced-->1,367,835<!--/--> people, largest first. The page and
+Of these, <!--coverage:located-->66,063<!--/--> have accepted coordinates before spatial assignment and replacements.
+The [review queue](../outputs/coverage/geocoding_queue.csv) lists <!--coverage:pending-->12,056<!--/-->
+remaining records representing <!--coverage:unplaced-->1,347,847<!--/--> people, largest first. The page and
 row identify the source within each volume. A distant candidate needs
 independent evidence. The source audit below lists records that failed the checks.
 
 The [1931 comparison](../outputs/coverage/districts.csv) uses the exported
-rounded counts. The <!--coverage:settlements-->65,330<!--/--> settlement records, <!--coverage:seats-->364<!--/--> gmina seats, <!--coverage:cities-->4<!--/-->
-whole-city points and <!--coverage:balances-->15<!--/--> city remainders together represent <!--coverage:mapped-->30,127,410<!--/--> people across <!--coverage:districts-->261<!--/--> powiats.
+rounded counts. The <!--coverage:settlements-->65,629<!--/--> settlement records, <!--coverage:seats-->364<!--/--> gmina seats, <!--coverage:cities-->4<!--/-->
+whole-city points and <!--coverage:balances-->15<!--/--> city remainders together represent <!--coverage:mapped-->30,149,942<!--/--> people across <!--coverage:districts-->261<!--/--> powiats.
 The model estimates <!--coverage:total-->31,915,795<!--/--> nationally. The difference includes deliberate
 coverage adjustments and rounding. It cannot be equated to the 1921 queue.
 Small negative differences are possible because each exported group is rounded.
@@ -557,8 +559,8 @@ in each volume.
 
 | 1921 breakdown | Eligible mapped records | Distinct points | Residents |
 |---|---:|---:|---:|
-| Declared nationality | <!--coverage:nationality-->65,053 | 42,517 | 22,570,214<!--/--> |
-| Religion | <!--coverage:religion-->65,276 | 42,623 | 22,621,082<!--/--> |
+| Declared nationality | <!--coverage:nationality-->65,351 | 42,815 | 22,590,159<!--/--> |
+| Religion | <!--coverage:religion-->65,575 | 42,922 | 22,641,070<!--/--> |
 
 Each breakdown independently requires nonnegative transcribed counts
 summing exactly to the recorded population. The underlying gazetteer
@@ -610,7 +612,7 @@ in the estimated identities. White areas lack a district estimate.
 The atlas uses EPSG:3035 with no external tile service. District geometry
 is simplified by 60 metres for display. Use the GIS package for analysis.
 
-In all, <!--coverage:records-->65,713<!--/--> records occupy <!--coverage:points-->43,023<!--/--> distinct coordinate pairs. Shared points
+In all, <!--coverage:records-->66,012<!--/--> records occupy <!--coverage:points-->43,322<!--/--> distinct coordinate pairs. Shared points
 show summed counts by default. Select an individual record from the
 point menu or the search results to inspect it separately. By default, marker size
 represents population with a cap for legibility. The numbers distinguish
@@ -660,8 +662,8 @@ all other points in `before_remainder_pct`.
 For each group in each scenario, the model subtracts the estimated
 localities from the city total. If localities exceed the total, their
 counts for that group are proportionally reduced to the city limit.
-Largest remainders preserve tenths. The 15 balances contribute <!--coverage:balance_pop-->77,028<!--/-->
-people in the central estimate. Coverage rises from <!--coverage:before-->94.16%<!--/--> to <!--coverage:coverage-->94.40%<!--/-->
+Largest remainders preserve tenths. The 15 balances contribute <!--coverage:balance_pop-->76,616<!--/-->
+people in the central estimate. Coverage rises from <!--coverage:before-->94.23%<!--/--> to <!--coverage:coverage-->94.47%<!--/-->
 with no new evidence about neighbourhoods.
 
 Gdynia illustrates the limit. The short return on page 537 gives
@@ -729,14 +731,15 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 27 attribute tables.
+The file contains six spatial layers and 28 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| register_ocr | 299 provisional locations | Join `settlements.prng_record` to `register_ocr.record` to inspect register evidence. |
 | ocr_villages | 316 provisional matches | Join by `qid` on settlement records with quality `OCR village` to inspect names, distances and reference points. |
 | language_holdout | 337 comparisons | Join by `powiat` and filter on `language` for urban predictions and errors. |
 | urban_polish_holdout | 217 districts | Join by `powiat` for published and predicted urban Polish shares and signed errors. |
-| settlements | <!--coverage:records-->65,713<!--/--> point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
+| settlements | <!--coverage:records-->66,012<!--/--> point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
 | districts | 261 model areas | Join by `powiat`. Compare `best_pop` with `mapped` and `mapped_pct`. Urban benchmark columns are empty outside the evaluation sample. |
 | silesia | 322 municipal seats | Compare 1910 language counts, 1921 votes and 1930 election counts separately. See the [plebiscite](plebiscite1921.md) and [election](sejm_slaski1930.md) notes for definitions. |
 | wilno_reference, wilno_1921_review, wilno_municipalities | Wilno reference points, historical leads and municipal seats | Keep these overlapping layers separate from the population estimates. |

@@ -262,6 +262,12 @@ async function start(){
  }
  function showChecks(a){
   const row=a.checks[checkGroup.value];
+  const conflict=a.t12?.conflicts.find(([area,key])=>area==='urban'&&key===checkGroup.value);
+  if(conflict){
+   const [,,full,short]=conflict;
+   add(detail,'p','Unresolved source difference · Table 12 gives '+fmt(full)+' urban speakers versus '+fmt(short)+' in the abridged return.'+
+    (row?' The map uses the abridged figure. Table 12 gives '+(100*full/a.t12.counts.urban.total).toFixed(2)+'%.':''));
+  }
   if(!row){add(detail,'p','No comparable return for this language.');return}
   add(detail,'p',fmt(row.urban_pop)+' urban residents · GUS abridged returns · pages '+String(row.pages).replaceAll('|',', '));
   add(detail,'b',checkGroup.selectedOptions[0].textContent+' · '+row.observed_pct.toFixed(2)+'% published');

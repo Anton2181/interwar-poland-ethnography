@@ -163,6 +163,9 @@ with sync_playwright() as pw:
     p.select_option('#layer','validation')
     assert '217 districts' in p.inner_text('#status')
     assert p.locator('#scenario').is_hidden()
+    p.fill('#query','Grudziądzki')
+    p.locator('#results button').first.click()
+    assert '3,849 urban speakers versus 3,839' in p.inner_text('#detail')
     p.select_option('#checkMethod','ipf')
     assert '46 districts' in p.inner_text('#status')
     for group, n in [('yi_he',169),('de',83),('bel',19),('ukr_rus',48),('ru',18)]:

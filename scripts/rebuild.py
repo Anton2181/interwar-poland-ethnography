@@ -33,6 +33,7 @@ STEPS = [
     ('wilno.py',),
     ('wilno_table12.py',),
     ('regional_table12.py',),
+    ('urban_source_sensitivity.py',),
     ('map_wilno.py',),
     ('build_atlas.py',),
     ('build_geopackage.py',),

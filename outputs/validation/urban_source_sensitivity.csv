@@ -1,0 +1,4 @@
+method,districts,changed_observations,baseline_mae_pp,trial_mae_pp,max_prediction_shift_pp,max_error_shift_pp
+district,217,1,14.362738275,14.363772685,0.0,0.224466891
+rc_shift,217,1,3.557975424,3.556941014,0.0,0.224466891
+regional_cv,217,1,2.708018918,2.706256355,0.012666245,0.224466891

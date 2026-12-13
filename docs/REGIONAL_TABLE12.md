@@ -40,3 +40,7 @@ The script also compares available fields against [abridged returns](../research
 The ten experimental refits preserve the existing religion margins and district language constraints. The reconstructed Table 12 proportions divide the grouped residual and distribute languages between towns and countryside before fitting. The largest central identity change is in Łuniniecki, with approximately 167 more people assigned Polish, 95 fewer Belarusian and 80 fewer German. The result measures sensitivity to the proposed inputs. The trial stays separate from all main scenarios pending comparison with original scans.
 
 Run `python scripts/regional_table12.py` to regenerate the tables. The full rebuild packages them in the GIS file and atlas.
+
+### Urban Polish validation
+
+[Refitting the 217-district comparison](../outputs/validation/urban_source_sensitivity.csv) with the detailed Grudziądzki split raises its urban Polish share from 86.17% to 86.40%. The regional regression holds out its entire province, so this substitution changes its own observed error without changing its own prediction. Predictions elsewhere move by at most 0.013 percentage points. Mean absolute error falls from 2.708 to 2.706 points. The ordering of the three methods stays the same. The benchmark retains the abridged source pending verification. Run `python scripts/urban_source_sensitivity.py` after regenerating the regional tables.

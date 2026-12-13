@@ -40,6 +40,28 @@ with sync_playwright() as pw:
     p.locator('#results button').first.click()
     assert 'Tuczyn' in p.inner_text('#detail')
     assert 'p-061 · row 64' in p.inner_text('#detail')
+    p.select_option('#basis','nationality')
+    assert p.locator('#scenario').is_hidden() and p.locator('#balances').is_hidden()
+    assert p.locator('#choices input').count() == 8
+    assert '64,736 records' in p.inner_text('#status')
+    assert '2,157' in p.inner_text('#detail') and '2,943' in p.inner_text('#detail')
+    assert '—' in p.inner_text('#detail')
+    p.select_option('#basis','religion')
+    assert '2,159' in p.inner_text('#detail')
+    assert '64,957 records' in p.inner_text('#status')
+    p.select_option('#displayMode','single')
+    p.select_option('#group',label='Greek Catholic')
+    assert 'unavailable' in p.inner_text('#detail')
+    p.fill('#query','Тучин')
+    assert p.locator('#results button').count() == 0
+    p.select_option('#layer','areas')
+    assert '1931' in p.inner_text('#year')
+    p.select_option('#layer','points')
+    assert '1921' in p.inner_text('#year')
+    assert p.locator('#group option:checked').inner_text() == 'Greek Catholic'
+    p.select_option('#displayMode','multiple')
+    p.select_option('#basis','model')
+    assert p.locator('#choices input:checked').count() == 9
     p.fill('#query','Dobrzyń nad Drwęcą')
     p.locator('#results button').first.click()
     assert 'p-167 · row 21' in p.inner_text('#detail')

@@ -7,7 +7,9 @@
 [Project status, coverage reports and rebuild instructions](docs/PROJECT.md)
 [Download the GIS package](outputs/interwar_poland.gpkg) · [Layer guide](docs/PROJECT.md#gis-package)
 
-[Explore settlements, district estimates and coverage offline](outputs/maps/settlements.html) · Download the HTML and open it in a current browser.
+[Explore 1921 census records, 1931 estimates and district coverage offline](outputs/maps/settlements.html) · Download the HTML and open it in a current browser.
+Choose **Population data** to switch between years. Use **Equal size** and
+**Multiple groups** together to compare local shares across settlements.
 
 
 Goal: a detailed ethnographic map of the Second Polish Republic around 1931,

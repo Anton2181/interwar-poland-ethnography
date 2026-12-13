@@ -26,6 +26,17 @@ class Atlas(unittest.TestCase):
         coords = [(i, x, -y) for x, y, ids in data['positions'] for i in ids]
         np.testing.assert_array_equal(sorted(coords), frame[['x', 'y']].reset_index().values)
 
+        for kind, columns in {
+            'nationality': ['nat_pl','nat_rus','nat_bel','nat_tut','nat_jew','nat_de','nat_oth','nat_unk'],
+            'religion': ['rel_rc','rel_gc','rel_orth','rel_jew','rel_ev','rel_ochr','rel_onchr','rel_unk'],
+        }.items():
+            census = data['census'][kind]
+            valid = frame.pop21.gt(0) & frame[columns].sum(axis=1).eq(frame.pop21)
+            self.assertEqual(len(census['labels']),len(columns))
+            np.testing.assert_array_equal([r is not None for r in census['rows']],valid)
+            observed = np.asarray([r for r in census['rows'] if r is not None],dtype=float)/10
+            np.testing.assert_array_equal(observed,frame.loc[valid,columns].values)
+
         expected_register = frame.index[frame.quality.str.startswith('PRNG', na=False)]
         self.assertEqual(set(map(int,data['register'])),set(expected_register))
         for idx, (ref,kind,modern,volume,page,row) in data['register'].items():

@@ -29,12 +29,14 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 @media(max-width:720px){#legend{width:205px}}
 </style>
 <main><aside>
-<strong>Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
+<strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="coverage">District coverage</option><option value="wilno">Central Lithuania · place index</option></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <div id="pointOptions">
+<label>Population data<select id="basis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
+<p id="sourceNote" hidden>1921 census transcriptions at mapped locations. Only totals that reconcile are included. A dash means the volume lacks a separate count. Single-group maps omit those locations. District layers use 1931 estimates.</p>
 <label><input id="balances" type="checkbox" checked style="width:auto;accent-color:#116e68"> Include city remainders (outlined)</label><br>
 <label>Dot size<select id="dotSize"><option value="population">By population</option><option value="equal">Equal size</option></select></label>
 <label>Dot colour<select id="displayMode"><option value="single">Single group share</option><option value="multiple">Multiple groups · pie charts</option></select></label>
@@ -54,23 +56,25 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {groups,scenarios,meta,counts,positions,paths,areas,references,register,review}=await new Response(stream).json();
+ const {groups:modelGroups,census,scenarios,meta,counts:modelCounts,positions,paths,areas,references,register,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
- const group=el('group'),scenario=el('scenario'),n=groups.length,fmt=x=>Math.round(x).toLocaleString('en-US');
+ const basis=el('basis'),saved=new Map();
+ let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
+ const group=el('group'),scenario=el('scenario'),fmt=x=>Math.round(x).toLocaleString('en-US');
  const mode=el('displayMode'),size=el('dotSize');
  const palette=['#177b83','#e5a029','#7961b0','#80ad41','#bd4169','#3f65b5','#ce5526','#63354c','#56bed2','#87694a'];
- const remainder='#d4dbd9',short=groups.map(g=>g.split(' (')[0]);
+ const remainder='#d4dbd9';let short=groups.map(g=>g.split(' (')[0]);
  const multiple=()=>layer.value==='points'&&mode.value==='multiple';
  function swatch(parent,color,label){
   const dot=add(parent,'span','');dot.className='swatch';dot.style.backgroundColor=color;
   add(parent,'span',label);
  }
- const boxes=groups.map((g,i)=>{
+ function makeBoxes(){return groups.map((g,i)=>{
   const label=add(el('choices'),'label','');label.title=g;
   const box=add(label,'input','');box.type='checkbox';box.checked=true;box.onchange=update;
   swatch(label,palette[i],short[i]);return box;
- });
- let enabled=[];
+ })}
+ let boxes=makeBoxes(),enabled=[];
  el('allGroups').onclick=()=>{boxes.forEach(b=>b.checked=true);update()};
  const titles={literal:'Census baseline',best:'Best estimate',polish_max:'Polish maximum',minority_max:'Minority maximum',best_split_low:'Low Ukrainian split',best_split_high:'High Ukrainian split'};
  groups.forEach((g,i)=>group.add(new Option(g,i)));
@@ -84,10 +88,33 @@ async function start(){
  const links=[],colors=['#cddad7','#91bfb4','#419888','#116e68','#064252'];
  const points=positions.map(([x,y,ids])=>{
    const sums=ids.length===1?counts[ids[0]]:counts[ids[0]].map((_,k)=>ids.reduce((v,i)=>v+counts[i][k],0));
-   const p={x,y,ids,sums,balance:meta[ids[0]][3]==='city remainder'};ids.forEach(i=>links[i]=p);return p;
+   const p={x,y,ids,allIds:ids,sums,balance:meta[ids[0]][3]==='city remainder'};ids.forEach(i=>links[i]=p);return p;
  });
  const balances=el('balances');
- const suppressed=p=>p.balance&&!balances.checked;
+ const suppressed=p=>p.hiddenBySource||(p.balance&&!balances.checked);
+ function switchSource(next){
+  if(source===next)return;
+  saved.set(source,{choice:group.value,checks:boxes.map(b=>b.checked)});
+  source=next;
+  const data=census[source];
+  groups=data?.labels||modelGroups;counts=data?.rows||modelCounts;n=groups.length;
+  short=groups.map(g=>g.split(' (')[0]);
+  group.replaceChildren();el('choices').replaceChildren();boxes=makeBoxes();
+  groups.forEach((g,i)=>{group.add(new Option(g,i));boxes[i].checked=saved.get(source)?.checks[i]??true});
+  group.value=saved.get(source)?.choice||'0';
+  for(const p of points){
+   p.ids=p.allIds.filter(i=>counts[i]);
+   p.sums=p.ids.length===1?counts[p.ids[0]]:groupsForPoint(p.ids);
+   p.hiddenBySource=false;
+  }
+ }
+ function groupsForPoint(ids){
+  if(!ids.length)return Array(n).fill(null);
+  return counts[ids[0]].map((_,k)=>{
+   const values=ids.map(i=>counts[i][k]);
+   return values.every(v=>v===null)?null:values.reduce((sum,v)=>sum+(v??0),0);
+  });
+ }
  const layer=el('layer'),byName=new Map();
  for(const a of areas){
   a.ids=[];byName.set(a.name,a);a.path=new Path2D();
@@ -155,11 +182,16 @@ async function start(){
  }
  function update(){
   const coverage=layer.value==="coverage";
-  offset=(coverage?scenarios.indexOf('best'):Number(scenario.value))*n;
+  switchSource(layer.value==='points'?basis.value:'model');
+  const historic=source!=='model';
+  el('year').textContent='Interwar Poland · '+(historic?'1921':'1931');
+  balances.parentElement.hidden=historic;
+  el('sourceNote').hidden=!historic;
+  offset=historic?0:(coverage?scenarios.indexOf('best'):Number(scenario.value))*n;
   const pies=multiple(),key=el('pieKey');
   el('pointOptions').hidden=layer.value!=='points';el('multi').hidden=!pies;
   group.parentElement.hidden=coverage||wilno()||pies;
-  scenario.parentElement.hidden=coverage||wilno();
+  scenario.parentElement.hidden=coverage||wilno()||historic;
   el('scale').hidden=wilno()||pies;el('ticks').style.display=wilno()||pies?'none':'flex';
   key.replaceChildren();
   enabled=boxes.flatMap((b,i)=>b.checked?[i]:[]);
@@ -177,6 +209,7 @@ async function start(){
    render();return;
   }
   for(const p of layer.value==="points"?points:areas){
+   p.hiddenBySource=historic&&(!p.ids.length||(!pies&&p.ids.some(i=>counts[i][+group.value]===null)));
    p.total=p.sums.slice(offset,offset+n).reduce((a,b)=>a+b,0);
    p.bin=Math.min(4,Math.floor(5*p.sums[offset+Number(group.value)]/p.total))||0;
    if(pies){
@@ -195,6 +228,14 @@ async function start(){
   for(const t of coverage?[0,70,85,95,99,100]:[0,20,40,60,80,100])add(el('ticks'),'span',t+'%');
   el('note').textContent=coverage?'Best estimate · unequal intervals':layer.value==='points'?(size.value==='equal'?'Equal-size dots':'Size reflects population'):'District population share';
   el('key').textContent=pies?'Population shares':coverage?'Population represented':groups[group.value]+' · share';
+  if(layer.value==='points'){
+   const shown=points.filter(p=>!suppressed(p)&&p.total);
+   el('status').textContent=fmt(shown.reduce((sum,p)=>sum+p.ids.length,0))+' records · '+fmt(shown.length)+' locations. Drag to pan or scroll to zoom.';
+   if(selected&&(suppressed(selected)||(record!==null&&!counts[record]))){
+    selected=record=null;detail.textContent='This record is unavailable for the selected data.';
+   }
+   if(query.value)query.oninput();
+  }
   if(selected)show();render();
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
@@ -283,12 +324,12 @@ async function start(){
    if(qid){const link=add(detail,'a','Wikidata · '+qid);link.href='https://www.wikidata.org/wiki/'+qid;link.target='_blank';link.rel='noopener'}
   }else add(detail,'h2','Combined location');
   const sums=values.slice(offset,offset+n),total=sums.reduce((a,b)=>a+b,0);
-  add(detail,'b',fmt(total/10)+' people · '+titles[scenarios[scenario.value]]);
+  add(detail,'b',fmt(total/10)+' people · '+(source==='model'?titles[scenarios[scenario.value]]:basis.selectedOptions[0].textContent));
   const table=add(detail,'table',''),head=add(table,'tr','');
   for(const label of ['Group','Count','Share'])add(head,'th',label);
   groups.forEach((g,k)=>{const row=add(table,'tr','');if(multiple()?enabled.includes(k):k===+group.value)row.style.background='#dceee6';
-   const cell=add(row,'td','');if(multiple())swatch(cell,enabled.includes(k)?palette[k]:remainder,g);else cell.textContent=g;add(row,'td',fmt(sums[k]/10));add(row,'td',total?(100*sums[k]/total).toFixed(1)+'%':'—')});
-  if(multiple())return;
+   const cell=add(row,'td','');if(multiple())swatch(cell,enabled.includes(k)?palette[k]:remainder,g);else cell.textContent=g;add(row,'td',sums[k]===null?'—':fmt(sums[k]/10));add(row,'td',sums[k]!==null&&total?(100*sums[k]/total).toFixed(1)+'%':'—')});
+  if(multiple()||source!=='model')return;
   const range=scenarios.map((_,i)=>values[i*n+Number(group.value)]/10);
   add(detail,'p',groups[group.value]+' across all six scenarios including the census baseline · '+fmt(Math.min(...range))+'–'+fmt(Math.max(...range)));
  }
@@ -337,7 +378,7 @@ async function start(){
    return;
   }
   const hits=[[],[],[],[]];
-  names.forEach((s,i)=>{if(suppressed(links[i]))return;const rank=s===q||alternate[i]===q?0:s.startsWith(q)||alternate[i].startsWith(q)?1:s.includes(q)||alternate[i].includes(q)?2:(districts[i].includes(q)||locationKeys[i]===q||itemKeys[i]===q)?3:-1;if(rank>=0)hits[rank].push(i)});
+  names.forEach((s,i)=>{if(!counts[i]||suppressed(links[i]))return;const rank=s===q||alternate[i]===q?0:s.startsWith(q)||alternate[i].startsWith(q)?1:s.includes(q)||alternate[i].includes(q)?2:(districts[i].includes(q)||locationKeys[i]===q||itemKeys[i]===q)?3:-1;if(rank>=0)hits[rank].push(i)});
   const list=hits.flatMap(bucket=>bucket.sort((a,b)=>links[b].total-links[a].total));
   add(results,'small',fmt(list.length)+' results');
   function page(start){
@@ -374,9 +415,9 @@ async function start(){
  el('plus').onclick=()=>zoom(1.7);el('minus').onclick=()=>zoom(1/1.7);el('reset').onclick=fit;
  balances.onchange=()=>{
   if(selected&&suppressed(selected)){selected=record=null;detail.textContent='Select a place on the map or search by name.'}
-  query.oninput();render();
+  query.oninput();update();
  };
- mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
+ basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
 }
 start().catch(e=>el('status').textContent='Unable to load the atlas. Use a current browser. '+e.message);
 </script></html>

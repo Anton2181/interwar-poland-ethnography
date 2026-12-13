@@ -449,6 +449,35 @@ minima or maxima can give a wider range than the heading.
 
 ## Offline atlas
 
+**Population data** switches the settlement layer between 1931 model
+scenarios and two 1921 census breakdowns. All three views use the
+same coordinates. Choosing a different year preserves the map extent.
+Use the [gazetteer guide](skorowidz1921.md) for the categories printed
+in each volume.
+
+| 1921 breakdown | Eligible mapped records | Distinct points | Residents |
+|---|---:|---:|---:|
+| Declared nationality | 64,736 | 42,175 | 22,507,272 |
+| Religion | 64,957 | 42,279 | 22,557,434 |
+
+Each breakdown independently requires nonnegative transcribed counts
+summing exactly to the recorded population. The underlying gazetteer
+includes OCR corrections and some reconstructed cells. The arithmetic
+check cannot establish accuracy. Counts are limited to historical rows
+in the mapped export. City and municipal aggregates created for 1931
+are excluded. No missing population is spread over surviving points.
+
+A dash in a table marks a category without a separate count. Single-group
+views omit points where any eligible record lacks that category. In the
+pie view, read small shares with the original volume definitions in mind.
+Some groups appear under Other in particular volumes. The scenarios
+and district layers apply to 1931 only. A change between 1921 and 1931
+can reflect different questions, geographic coverage and modeling choices.
+
+For example, find **Тучин** and compare the Jewish categories at Tuczyn.
+The 1921 return has 2,157 people by nationality and 2,159 by religion
+among 2,943 residents. The two counts overlap.
+
 Download [settlements.html](../outputs/maps/settlements.html) and open it
 in a current browser supporting gzip DecompressionStream. Search accepts
 unaccented names. Choose a group and scenario to recolor the map by share.

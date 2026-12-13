@@ -33,6 +33,31 @@ def register_details(frame):
             for r in joined.to_dict('records')}
 
 
+CENSUS = {
+    'nationality': {
+        'nat_pl':'Polish', 'nat_rus':'Ruthenian', 'nat_bel':'Belarusian',
+        'nat_tut':'Local (tutejszy)', 'nat_jew':'Jewish', 'nat_de':'German',
+        'nat_oth':'Other', 'nat_unk':'Not stated'},
+    'religion': {
+        'rel_rc':'Roman Catholic', 'rel_gc':'Greek Catholic', 'rel_orth':'Orthodox',
+        'rel_jew':'Jewish', 'rel_ev':'Protestant', 'rel_ochr':'Other Christian',
+        'rel_onchr':'Other non-Christian', 'rel_unk':'Not stated'},
+}
+
+
+def census_payload(frame):
+    """Keep transcribed counts and preserve categories absent from a volume."""
+    result = {}
+    for kind, labels in CENSUS.items():
+        cells = frame[list(labels)]
+        valid = (frame.pop21.gt(0) & cells.sum(axis=1).eq(frame.pop21)
+                 & cells.fillna(0).ge(0).all(axis=1))
+        values = (cells * 10).round().astype('Int64').to_numpy(dtype=object, na_value=None)
+        result[kind] = dict(labels=list(labels.values()),
+                            rows=[v if ok else None for v,ok in zip(values.tolist(),valid)])
+    return result
+
+
 def payload():
     frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
@@ -87,7 +112,7 @@ def payload():
                                        origin=f'{r.powiat_1921} · {r.gmina}', **link))
     review = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv').fillna('')
     details = {r.name+'|'+r.qid:[r.ukrainian,r.page,int(r.row),r.evidence] for r in review.itertuples()}
-    return dict(review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    return dict(census=census_payload(frame), review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, positions=positions, paths=paths)
 
 

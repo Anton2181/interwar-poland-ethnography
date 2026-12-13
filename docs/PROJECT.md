@@ -16,6 +16,15 @@ Open [the offline atlas](../outputs/maps/settlements.html) locally. Settlement p
 
 Under **District estimates**, choose **1931 · Mother tongue** or **1931 · Religion** for [harmonised census counts](../data/processed/powiat_base_1931.csv) in all 261 populated districts. Single-group shares, plurality and pies use the full district population. Other languages includes tutejszy. Unallocated preserves gaps in the source categories, totalling 8,032 people in six districts for language and 22,327 in five for religion. These gaps can overlap. Boundary adjustments produce fractional counts, so the displayed rounded counts can differ slightly from the total.
 
+The **1931 census area** selector switches from harmonised district totals to regional publications. Choose **Full district · regional tables**, **Towns only** or **Countryside only**. Colours and symbols refer to the selected population across the whole 1934 polygon. Grey indicates unavailable figures. Click a district for the ungrouped source counts and notes on provisional links or reconstructed figures.
+
+| Regional source | District totals | Towns | Countryside |
+|---|---:|---:|---:|
+| [Table 11 · religion](REGIONAL_TABLE11.md) | 100 | 73 | 72 |
+| [Table 12 · mother tongue](REGIONAL_TABLE12.md) | 78 | 67 | 67 |
+
+The regional map combines the four Evangelical denominations. Other religions includes other non-Christian, undetermined and unstated responses. Other languages groups Czech, Lithuanian, local declarations, other and unstated responses. Counts use the publication's geography, which may differ from the later district outlines. Compare regional totals with regional subgroups to keep denominators consistent.
+
 The 1931 model scenarios use the full district model. District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
 
 ## From census counts to a district colour

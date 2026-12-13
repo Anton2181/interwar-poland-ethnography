@@ -107,6 +107,26 @@ def source_tables():
     return tables
 
 
+def regional_counts(area, prefix, labels):
+    """Group the regional publication categories without borrowing missing areas."""
+    from model_v0 import T11_REL
+    if prefix == 'rel31':
+        rows = {r['area']: r for r in area['t11'] or []}
+        columns = T11_REL
+    else:
+        rows = (area['t12'] or {}).get('counts', {})
+        columns = {k:[k] for k in labels if k != 'oth'}
+        columns['oth'] = ['cz','lit','tut','other','notgiven']
+    result = {}
+    for scope, row in rows.items():
+        counts = [sum(row.get(field,0) for field in columns[k]) for k in labels]
+        if sum(counts) != row['total'] or min(counts) < 0:
+            raise ValueError(f"Unbalanced {prefix} {scope} for {area['name']}")
+        if row['total'] > 0:
+            result[scope] = [10*int(v) for v in counts] + [0]
+    return result
+
+
 def district_census(areas):
     base = pd.read_csv(DATA/'powiat_base_1931.csv').query('pop31 > 0').set_index('powiat')
     if set(base.index) != {a['name'] for a in areas}:
@@ -124,7 +144,9 @@ def district_census(areas):
             raise ValueError(f'Invalid census totals for {prefix}')
         # Boundary harmonisation produces fractional counts. Keep shares at source precision.
         rows = values.assign(unallocated=gap.clip(lower=0).round(6)) * 10
-        sources[prefix] = dict(labels=[*labels.values(), 'Unallocated'], districts=rows.T.to_dict('list'))
+        regional = {a['name']: regional_counts(a, prefix, labels) for a in areas}
+        sources[prefix] = dict(labels=[*labels.values(), 'Unallocated'], districts=rows.T.to_dict('list'),
+                               regional={k:v for k,v in regional.items() if v})
     return sources
 
 

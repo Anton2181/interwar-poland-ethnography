@@ -57,6 +57,24 @@ class Atlas(unittest.TestCase):
             rows = pd.DataFrame.from_dict(view['districts'], orient='index') / 10
             self.assertEqual(set(rows.index), set(base.index))
             self.assertEqual(view['labels'][-1], 'Unallocated')
+            regional = view['regional']
+            expected = [78,67,67] if prefix == 'lang31' else [100,73,72]
+            self.assertEqual([sum(k in rows for rows in regional.values())
+                              for k in ('total','urban','rural')],expected)
+            for area in areas:
+                if prefix == 'lang31':
+                    raw = (area['t12'] or {}).get('counts',{})
+                else:
+                    raw = {r['area']:r for r in area['t11'] or []}
+                mapped = regional.get(area['name'],{})
+                self.assertEqual(set(mapped),set(raw))
+                for scope, values in mapped.items():
+                    self.assertEqual(len(values),len(view['labels']))
+                    self.assertEqual(sum(values),10*raw[scope]['total'])
+                    self.assertEqual(values[0],10*raw[scope]['pl' if prefix=='lang31' else 'rc'])
+                    self.assertTrue(min(values)>=0)
+                if len(mapped)==3:
+                    np.testing.assert_array_equal(mapped['total'],np.add(mapped['urban'],mapped['rural']))
             self.assertTrue((rows >= 0).all().all())
             np.testing.assert_allclose(rows.sum(axis=1), base.loc[rows.index, 'pop31'])
             np.testing.assert_allclose(rows.iloc[:, :-1], base.loc[rows.index, [

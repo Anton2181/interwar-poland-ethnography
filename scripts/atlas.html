@@ -49,6 +49,8 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <label>Population data<select id="basis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option><option value="trial">1931 · Town calibration trial</option></select></label>
 <label>Population data<select id="areaBasis"><option value="model">1931 · Model scenarios</option><option value="lang31">1931 · Mother tongue</option><option value="rel31">1931 · Religion</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
 <p hidden id="trialNote">Experimental language estimates in 51 districts. Urban population and Polish counts constrained. Some districts also use a religious proxy.</p>
+<label hidden>1931 census area<select id="scope"><option value="base">Full district · harmonised</option><option value="total">Full district · regional tables</option><option value="urban">Towns only</option><option value="rural">Countryside only</option></select></label>
+<p id="regionalNote" hidden>Regional census figures on 1934 district outlines. Colour describes the selected population throughout the polygon. Grey means no usable row. Some figures are reconstructed or linked provisionally. Other includes unspecified responses. Expand the source table for details.</p>
 <p id="districtNote" hidden>1931 census totals harmonised to 1934 districts. Unallocated shows the gap between reported categories and district population. Other languages includes local declarations (tutejszy). Counts are rounded for display.</p>
 <p id="sourceNote" hidden>1921 census transcriptions at mapped locations. Only totals that reconcile are included. A dash means the volume lacks a separate count. Single-group maps omit those locations. District sums cover mapped records only, grouped by 1934 district. Grey indicates unavailable data.</p>
 <label><input id="balances" type="checkbox" checked style="width:auto;accent-color:#116e68"> Include city remainders (outlined)</label>
@@ -87,7 +89,7 @@ async function start(){
  const mode=el('displayMode'),size=el('dotSize');
  const palette=['#177b83','#e5a029','#7961b0','#80ad41','#bd4169','#3f65b5','#ce5526','#63354c','#56bed2','#87694a'];
  const remainder='#d4dbd9';let short=groups.map(g=>g.split(' (')[0]);
- const areaBasis=el('areaBasis'),tie='#353a41';
+ const scope=el('scope'),areaBasis=el('areaBasis'),tie='#353a41';
  const thematic=()=>['points','areas'].includes(layer.value);
  const multiple=()=>thematic()&&mode.value==='multiple';
  const plurality=()=>thematic()&&mode.value==='plurality';
@@ -332,7 +334,14 @@ async function start(){
   el('localMethod').hidden=district;
   if(!el('method').hidden)showRules();
   const historic=source!=='model',direct=!!census[source]?.districts;
-  el('districtNote').hidden=!direct;
+  const regional=direct&&scope.value!=='base';
+  scope.parentElement.hidden=!direct;
+  el('districtNote').hidden=!direct||regional;
+  el('regionalNote').hidden=!regional;
+  if(direct){
+   const data=census[source];
+   for(const a of areas)a.sums=regional?(data.regional[a.name]?.[scope.value]??Array(n).fill(0)):data.districts[a.name];
+  }
   el('year').textContent='Interwar Poland · '+(historic&&!direct&&source!=='trial'?'1921':'1931');
   balances.parentElement.hidden=historic||district;
   el('sourceNote').hidden=direct||!historic||source==='trial';
@@ -394,6 +403,11 @@ async function start(){
    }
    if(query.value)query.oninput();
   }
+  if(district){
+   const shown=areas.filter(a=>!a.hiddenBySource&&a.total>0).length;
+   el('status').textContent=shown+' of '+areas.length+' districts · '+(direct?scope.selectedOptions[0].textContent:areaBasis.selectedOptions[0].textContent);
+   if(regional)el('key').textContent+=' · '+scope.selectedOptions[0].textContent;
+  }
   if(validation())checkMap(key);
   if(selected)show();render();
  }
@@ -444,7 +458,12 @@ async function start(){
    add(detail,'h2',selected.name);add(detail,'small',selected.region);
    if(validation()){showChecks(selected);return}
    if(census[source]?.districts){
-    add(detail,'p','1931 census · full district · 1934 boundaries');
+    add(detail,'p','1931 census · '+scope.selectedOptions[0].textContent+' · 1934 outlines');
+    if(!selected.total){
+     add(detail,'p','No usable regional row for this population.');
+     return;
+    }
+    if(source==='lang31'&&selected.t12)table12Review(selected.t12);
     if(source==='rel31'&&selected.t11)table11Review(selected.t11);
    }else if(source!=='model'){
     add(detail,'p',fmt(selected.active.length)+' mapped records only · 1934 district boundaries');
@@ -597,7 +616,8 @@ async function start(){
     }
     return;
    }
-   const found=areas.filter(a=>norm(a.name+' '+a.region).includes(q));
+   const found=areas.filter(a=>norm(a.name+' '+a.region).includes(q))
+    .sort((a,b)=>Number(norm(b.name)===q)-Number(norm(a.name)===q));
    add(results,'small',found.length+' districts');
    for(const a of found){
     const btn=add(results,'button',a.name+' · '+a.region);
@@ -647,7 +667,7 @@ async function start(){
   query.oninput();update();
  };
  checkGroup.onchange=()=>{configureChecks();update()};
- checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
+ scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
 }
 start().catch(e=>el('status').textContent='Unable to load the atlas. Use a current browser. '+e.message);
 </script></html>

@@ -1,6 +1,7 @@
 """Predict urban Polish mother tongue with entire provinces held out."""
 import numpy as np
 import pandas as pd
+from scipy.optimize import least_squares
 
 from validate_urban import ROOT, OUT
 
@@ -17,13 +18,20 @@ def sample():
     return data
 
 
-def fit_other_provinces(features, target, province):
-    """OLS with one vote per training district and no test-province responses."""
+def fit_other_provinces(features, target, province, *, robust=False):
+    """Exclude the entire target province from both fits."""
     predictions = np.empty(len(target))
     design = np.column_stack([np.ones(len(target)), features])
     for name in np.unique(province):
         test = province == name
         coefficients = np.linalg.lstsq(design[~test], target[~test], rcond=None)[0]
+        if robust:
+            # Huber loss becomes linear above one percentage point of error.
+            fit = least_squares(lambda b: design[~test] @ b - target[~test],
+                                coefficients, loss='huber', f_scale=.01)
+            if not fit.success:
+                raise RuntimeError(f'Huber fit failed for {name}: {fit.message}')
+            coefficients = fit.x
         predictions[test] = design[test] @ coefficients
     return predictions
 
@@ -39,12 +47,14 @@ def evaluate(data):
     features = np.column_stack([shift, p - rc, jewish_gap, data.rel31_orth / data.pop31,
                                 data.rel31_gc / data.pop31, u / data.pop31])
     learned = fit_other_provinces(features, (observed-p).to_numpy(), data.voiv.to_numpy())
+    huber = fit_other_provinces(features, (observed-p).to_numpy(), data.voiv.to_numpy(), robust=True)
     out = data[['powiat','voiv','pages','residual','urban_pop','rural_pop','lang31_pl']].copy()
     out['observed_pct'] = 100 * observed
     # Both implied counts must be feasible and add up to the district total.
     lo = (data.lang31_pl - data.rural_pop).clip(lower=0) / u
     hi = (data.lang31_pl / u).clip(upper=1)
-    for key, raw in [('district', p), ('rc_shift', p+shift), ('regional_cv', p+learned)]:
+    for key, raw in [('district', p), ('rc_shift', p+shift), ('regional_cv', p+learned),
+                     ('huber', p+huber)]:
         share = raw.clip(lower=lo, upper=hi)
         out[key+'_pct'] = 100 * share
         out[key+'_error_pp'] = 100 * (share-observed)
@@ -67,6 +77,11 @@ if __name__ == '__main__':
     print('Common districts', valid.sum(), comparison[valid].mean())
     errors = comparison.drop(columns='ipf_error_pp')
     print(errors.agg(['mean','median','max']))
-    print(errors.groupby(scores.voiv).mean().round(2))
+    provinces = errors.groupby(scores.voiv).mean()
+    provinces.insert(0, 'districts', scores.groupby('voiv').size())
+    provinces['huber_gain_pp'] = provinces.regional_cv_error_pp - provinces.huber_error_pp
+    provinces.rename(columns=lambda c: c.replace('_error_pp','_mae_pp')).round(7).to_csv(
+        OUT/'urban_polish_provinces.csv')
+    print(provinces.round(2))
     print(errors.mul(scores.urban_pop,axis=0).sum()/scores.urban_pop.sum())
     print(errors.idxmin(axis=1).value_counts())

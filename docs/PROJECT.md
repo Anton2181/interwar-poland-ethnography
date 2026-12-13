@@ -181,7 +181,7 @@ language from reconstructed identity.
 
 [Methods and results](URBAN_HOLDOUT.md) · [Map](../outputs/maps/urban_polish_holdout.png) · [District predictions](../outputs/validation/urban_polish_holdout.csv)
 
-Across 217 districts, regression trained on other provinces gives a mean absolute error of 2.71 percentage points. The simpler Roman Catholic adjustment gives 3.56 points and has a lower median error. The experiment leaves all six identity scenarios unchanged.
+Across 217 districts, Huber regression trained on other provinces gives a mean absolute error of 2.51 percentage points. Least squares gives 2.71. Choose **Urban language errors → Polish → Huber regression** for the experimental map. The simpler Roman Catholic adjustment gives 3.56 points and has a lower median error. The experiment leaves all six identity scenarios unchanged.
 
 ## Urban errors for five additional language groups
 

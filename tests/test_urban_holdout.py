@@ -21,6 +21,7 @@ class UrbanHoldout(unittest.TestCase):
             altered.loc[held,'urban_pl'] = 0
             altered.loc[held,'rural_pl'] = altered.loc[held,'lang31_pl']
             result = evaluate(altered)
+            np.testing.assert_array_equal(result.loc[held,'huber_pct'],baseline.loc[held,'huber_pct'])
             np.testing.assert_array_equal(result.loc[held,'regional_cv_pct'],
                                           baseline.loc[held,'regional_cv_pct'])
 
@@ -31,7 +32,7 @@ class UrbanHoldout(unittest.TestCase):
         self.assertEqual(csv.ipf_pct.count(), 46)
         actual = evaluate(sample())
         pd.testing.assert_frame_equal(csv[actual.columns], actual.round(7))
-        for method in ('district','rc_shift','regional_cv','ipf'):
+        for method in ('district','rc_shift','regional_cv','huber','ipf'):
             share = csv[method+'_pct'].dropna()
             self.assertTrue(share.between(0,100).all())
             rural = csv.loc[share.index,'lang31_pl'] - share * csv.loc[share.index,'urban_pop'] / 100

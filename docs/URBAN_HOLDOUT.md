@@ -23,19 +23,24 @@ The response is the urban Polish share minus the district Polish share. The six 
 
 All shares in a district use the same district population denominator except urban shares, which use the town population. The regression includes an intercept. We add its predicted difference to the district share. For a district with P Polish speakers, U urban residents and R rural residents, the implied urban Polish count must lie between max(0, P − R) and min(U, P). We clip predictions to this interval and assign the balance to rural residents.
 
+The Huber trial uses the same district folds, inputs and count constraints. During training it uses quadratic loss up to one percentage point of error and linear loss beyond that. This limits the influence of large residuals. The threshold is an exploratory modelling choice. Evaluation still uses the full errors. The static map shows least squares. In the atlas, select **Urban language errors → Polish → Huber regression** to inspect the trial.
+
 ## Results in percentage points
 
 | Method | Mean absolute error | Median absolute error | Largest absolute error | Mean weighted by urban population |
 |---|---:|---:|---:|---:|
 | District Polish share | 14.36 | 11.80 | 45.98 | 14.39 |
 | District Polish share plus the Roman Catholic share difference | 3.56 | 1.33 | 33.17 | 3.11 |
-| Regression trained on other provinces | 2.71 | 1.82 | 17.52 | 2.49 |
+| Least squares | 2.71 | 1.82 | 17.52 | 2.49 |
+| Huber regression | 2.51 | 1.36 | 18.01 | 2.27 |
 
-The regression reduced absolute error against the Roman Catholic adjustment in 107 of 217 districts. Its lower mean reflects smaller large errors. The simpler adjustment had the lower median. In Lwowski the regression predicted 51.33% against 68.86% published. In Włodawski it overestimated by 12.84 points. Signed errors in the file equal predicted minus published share.
+Huber improves on least squares in 130 districts and nine of the 16 [province averages](../outputs/validation/urban_polish_provinces.csv). Poznańskie gains 0.81 points. Ziemia Wileńska loses 0.49 points across its four eligible districts. Both methods have their largest error in Lwowski, where Huber predicts 50.85% against 68.86% reported. Positive values of `huber_gain_pp` indicate lower mean absolute error with Huber.
 
-In the 46 districts also covered by the [detailed language benchmark](PROJECT.md#urban-language-benchmark), mean absolute errors for Polish alone were 1.87 points for regression, 2.04 for the Roman Catholic adjustment and 2.64 for IPF with separate regional seeds. The IPF model uses more detailed area religion data and regional census tables, and estimates all languages jointly. It has a different information set and training procedure. This comparison cannot establish performance on other languages.
+Least squares reduced absolute error against the Roman Catholic adjustment in 107 of 217 districts. Its lower mean reflects smaller large errors. The simpler adjustment had the lower median. In Lwowski least squares predicted 51.33% against 68.86% published. In Włodawski it overestimated by 12.84 points. Signed errors in the file equal predicted minus published share.
 
-The regression remains experimental. It does not replace measured returns or change the six identity scenarios. The sample excludes districts with unmatched boundaries or no paired return. Predictions for those districts could have different errors.
+In the 46 districts also covered by the [detailed language benchmark](PROJECT.md#urban-language-benchmark), mean absolute errors for Polish alone were 1.45 points for Huber, 1.87 for least squares, 2.04 for the Roman Catholic adjustment and 2.64 for IPF with separate regional seeds. The IPF model uses more detailed area religion data and regional census tables, and estimates all languages jointly. It has a different information set and training procedure. This comparison cannot establish performance on other languages.
+
+Both regressions remain experimental. They preserve measured returns and leave unchanged the six identity scenarios. The sample excludes districts with unmatched boundaries or no paired return. Predictions for those districts could have different errors.
 
 ## Reproduction
 

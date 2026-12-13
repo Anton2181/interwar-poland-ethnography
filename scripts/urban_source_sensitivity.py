@@ -21,7 +21,7 @@ def compare(data, detailed):
             changed.at[district, field] = r.pl
     trial = evaluate(changed.reset_index()).set_index('powiat')
     results = []
-    for method in ('district', 'rc_shift', 'regional_cv'):
+    for method in ('district', 'rc_shift', 'regional_cv', 'huber'):
         pct, err = method+'_pct', method+'_error_pp'
         results.append(dict(method=method, districts=len(data),
                             changed_observations=int((trial.observed_pct != baseline.observed_pct).sum()),

@@ -232,16 +232,16 @@ async function start(){
  const checkGroup=el('checkGroup'),checkMethod=el('checkMethod');
  const validation=()=>layer.value==='validation';
  const checkColors=['#9b3429','#e89764','#f4e4b7','#78bcc7','#24538b'];
- const methods={regional_cv:'Regression',rc_shift:'Roman Catholic adjustment',adjusted:'Adjusted proxy',
+ const methods={regional_cv:'Least squares',huber:'Huber regression',rc_shift:'Roman Catholic adjustment',adjusted:'Adjusted proxy',
    proxy:'Religious proxy',blend:'IPF and proxy blend',ipf:'Iterative proportional fitting',district:'District share'};
  const proxies={yi_he:'Jewish',de:'Evangelical',ukr_rus:'Greek Catholic',bel:'Orthodox',ru:'Orthodox'};
  function configureChecks(){
   const polish=checkGroup.value==='pl';
-  const options=polish?['regional_cv','rc_shift','district','ipf']:['adjusted','proxy','blend','ipf','district'];
+  const options=polish?['regional_cv','huber','rc_shift','district','ipf']:['adjusted','proxy','blend','ipf','district'];
   const previous=checkMethod.value;
   checkMethod.replaceChildren(...options.map(k=>new Option(methods[k],k)));
   if(options.includes(previous))checkMethod.value=previous;
-  el('checkNote').textContent=polish?'Regression trains on other provinces. IPF uses detailed regional census tables where available.':
+  el('checkNote').textContent=polish?'Both regressions train on other provinces. Huber limits the influence of errors above one percentage point. IPF uses detailed regional census tables where available.':
    'Proxy based on the urban fraction of residents reporting '+proxies[checkGroup.value]+' religion. The adjustment and blend use other provinces for training. Each language is tested independently.';
  }
  function checkMap(key){

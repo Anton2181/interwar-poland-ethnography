@@ -1,9 +1,26 @@
 """Optional browser regression check. Run with python tests/atlas_modes.py."""
+import csv
 from pathlib import Path
 from shutil import which
 from playwright.sync_api import sync_playwright
 
 html = Path(__file__).resolve().parents[1] / 'outputs/maps/settlements.html'
+def census_sizes():
+    """Compute eligible records from the source so geocoding updates need no test edits."""
+    totals = {'nat_': 0, 'rel_': 0}
+    with (html.parents[2] / 'data/processed/localities_1931_downscaled.csv').open() as source:
+        rows = csv.DictReader(source)
+        fields = {k: [c for c in rows.fieldnames if c.startswith(k)] for k in totals}
+        for row in rows:
+            pop = float(row['pop21'] or 0)
+            if pop > 0:
+                for k, cols in fields.items():
+                    values = [float(row[c] or 0) for c in cols]
+                    totals[k] += min(values) >= 0 and sum(values) == pop
+    return totals
+
+
+sizes = census_sizes()
 with sync_playwright() as pw:
     browser = pw.chromium.launch(executable_path=which('chromium'))
     p = browser.new_page(viewport={'width': 1200, 'height': 820})
@@ -43,12 +60,12 @@ with sync_playwright() as pw:
     p.select_option('#basis','nationality')
     assert p.locator('#scenario').is_hidden() and p.locator('#balances').is_hidden()
     assert p.locator('#choices input').count() == 8
-    assert '64,717 records' in p.inner_text('#status')
+    assert f"{sizes['nat_']:,} records" in p.inner_text('#status')
     assert '2,157' in p.inner_text('#detail') and '2,943' in p.inner_text('#detail')
     assert '—' in p.inner_text('#detail')
     p.select_option('#basis','religion')
     assert '2,159' in p.inner_text('#detail')
-    assert '64,938 records' in p.inner_text('#status')
+    assert f"{sizes['rel_']:,} records" in p.inner_text('#status')
     p.select_option('#displayMode','single')
     p.select_option('#group',label='Greek Catholic')
     assert 'unavailable' in p.inner_text('#detail')

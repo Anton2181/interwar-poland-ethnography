@@ -16,6 +16,23 @@ class ReviewedCoordinates(unittest.TestCase):
     def setUpClass(cls):
         cls.fixes = pd.read_csv(ROOT / 'config/settlement_coordinates.csv')
 
+    def test_qualified_village_names(self):
+        from gmina_growth import load_index
+        places = pd.read_csv(ROOT / 'config/reviewed_gazetteer.csv')
+        selected = places[places.evidence.str.contains('matches name and ')].copy()
+        self.assertGreaterEqual(len(selected), 22)
+        index = load_index().query("section == 'rural'")
+        modern = pd.read_csv(ROOT / 'data/processed/wikidata_places.csv').set_index('qid')
+        for r in selected.itertuples():
+            place = modern.loc[r.qid]
+            self.assertEqual((r.lat, r.lon, r.unit), (place.lat, place.lon, place.unit))
+            hit = index[(index.vk == r.vol) & (index.nk == key(r.source_name)) &
+                        (index.pop21 == r.pop)]
+            self.assertEqual(len(hit), 1, r.name)
+            entry = hit.iloc[0]
+            self.assertEqual(entry.unit.replace('nodwornianski', 'nadwornianski'), r.unit)
+            self.assertIn(f'part {entry.part} page {entry.page} ', r.evidence)
+
     def test_unique_sources(self):
         self.assertFalse(self.fixes.duplicated(['vol', 'page', 'row']).any())
         self.assertTrue(self.fixes.geonameid.is_unique)

@@ -59,6 +59,23 @@ class ReviewedCoordinates(unittest.TestCase):
         self.assertTrue(leads.collision.eq((leads.queue_rows > 1) | (leads.index_rows > 1)).all())
         self.assertFalse(leads[~leads.collision].duplicated(keys).any())
 
+    def test_dwelling_geography(self):
+        leads = pd.read_csv(ROOT/'outputs/coverage/dwelling_leads.csv').query('not collision')
+        audit = pd.read_csv(ROOT/'outputs/coverage/dwelling_geography.csv')
+        keys = ['vol','page','row']
+        self.assertCountEqual(leads[keys].itertuples(index=False, name=None),
+                              audit[keys].drop_duplicates().itertuples(index=False, name=None))
+        matched = audit[audit.qid.notna()]
+        self.assertTrue(matched.namesakes.eq(matched.groupby(keys).qid.transform('size')).all())
+        self.assertTrue(matched.agree.between(0,5).all())
+        self.assertTrue(matched.gap_m.le(matched.fifth_m).all())
+        supported = matched[matched.status.eq('review location')]
+        self.assertTrue(supported.inside.eq(True).all())
+        self.assertTrue(supported.namesakes.eq(1).all())
+        self.assertTrue(supported.gap_m.gt(350).all())
+        self.assertTrue(supported.agree.ge(3).all())
+        self.assertTrue(supported.fifth_m.le(12000).all())
+
     def test_reviewed_dwelling_counts(self):
         from gmina_growth import load_index
         from match_settlement_index import dwelling_leads

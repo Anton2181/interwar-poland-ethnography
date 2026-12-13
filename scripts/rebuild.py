@@ -13,6 +13,7 @@ STEPS = [
     ('check_town_rows.py',),
     ('check_seat_allocations.py',),
     ('match_settlement_index.py',),
+    ('dwelling_geography.py',),
     ('audit_district_matches.py',),
     ('validate_urban.py',),
     ('urban_holdout.py',),

@@ -57,7 +57,6 @@ tarnopolskie,Borszczów,II. Gminy,p-014,6,Babińce ad Krzywcze,2. Babińce ad Kr
 stanislawowskie,Nadwórna,II. Gminy,p-023,52,Święty Józef,28. Święty Józef,gmina,1397.0,none,,
 krakowskie,Nowy Sącz,II. Gminy,p-041,47,Rożnów ŁYAGLL,57. Rożnów ŁYAGLL,gmina,1374.0,none,,
 krakowskie,Tarnów,II. Gminy,p-051,12,Lęg ad Partyń,21. Lęg ad Partyń,gmina,1368.0,none,,
-cieszynskie,Bielsko,II. Gminy,p-079,68,Dudsica,10 Dudsica,gmina,1355.0,none,,
 poleskie,Sarny,Niemowicze,p-073,35,"Głuszyca I*> vY ""PIRIN","4. Głuszyca I*> vY ""PIRIN"" 2"" 7",wies,1354.0,none,,
 wolynskie,Krzemieniec,Bereżce,p-039,14,Bereżęckie Gaje,"4,Bereżęckie Gaje",wies,1340.0,none,,
 lwowskie,Bóbrka,II. Gminy,p-016,45,Laszki Górne,39. lLaszki Górne,gmina,1334.0,none,,
@@ -591,7 +590,6 @@ kieleckie,Będzin,Niegowa,p-017,36,Mzurów,25. Mzurów,wies,443.0,none,,
 nowogrodzkie,Lida,Orla,p-037,14,Przeciw,29. Przeciw,wies,443.0,none,,
 warszawskie,Rawa,UIN. LUDOCHNIa,p-163,5,Cwoan,4 Cwoan,wies,443.0,none,,
 pomorskie,Kościerzyna,II. Gminy,p-043,59,"M TA Grabowo, pustk.","M TA Grabowo, pustk.",gmina,442.0,none,,
-poznanskie,Odolanów,II. Gminy,p-080,0,"Huta ., POPY PA","0 * Huta ., POPY PA",gmina,442.0,none,,
 kieleckie,Olkusz,Bolesław,p-083,7,Bukowno-Stara Wieś,10. Bukowno-Stara Wieś,wies,441.0,none,,
 tarnopolskie,Zbaraż,II. Gminy,p-037,19,Flołoszyńce,10. Flołoszyńce,gmina,441.0,none,,
 bialostockie,Grodno,Łunna,p-054,26,Strzelce,26. Strzelce,wies,439.0,none,,
@@ -771,7 +769,6 @@ nowogrodzkie,Nieśwież,Horodziej,p-050,49,Użanka Mała,170. Użanka Mała,wies
 pomorskie,Gniew,III. Obszary dworskie,p-032,49,Smętowo,20. Smętowo,estate,365.0,none,,
 warszawskie,Mława,Niechłonin,p-101,6,IU. NNOWa W,IU. NNOWa W 168,wies,365.0,none,,
 nowogrodzkie,Nieśwież,Kleck,p-052,68,Hnsaki Skarbowe,18. Hnsaki Skarbowe,wies,364.0,none,,
-poznanskie,Śrem,II. Gminy,p-120,70,Mchy,"66. Mchy |,",gmina,363.0,none,,
 wolynskie,Krzemieniec,Wiśniowiee,p-045,37,Kuniniec Maty,23. Kuniniec Maty,wies,362.0,none,,
 lodzkie,Wieluń,Skrzynno,p-147,21,Rudlicka Wola,36. Rudlicka Wola,wies,361.0,none,,
 nowogrodzkie,Stołpce,Pierszaje,p-087,23,Pierszaje,48. Pierszaje,wies,361.0,far,Yershi,66.20619659062167
@@ -798,14 +795,12 @@ lwowskie,Przemyśl,II. Gminy,p-046,22,Slwnica ad Krasiczyn.,s „ Slwnica ad Kra
 wolynskie,Dubno,Werba,p-026,26,Redkoduby,[44. Redkoduby,kolonja,354.0,none,,
 warszawskie,Warszawa,Zagoźdź,p-206,62,Jalitówej ny Male,1r Jalitówej ny Male),?mi,353.0,none,,
 lubelskie,Biała Podlaska,Sławatycze,p-024,6,Lack,9. Lack,wies,352.0,none,,
-pomorskie,Sępolno,II. Gminy,p-055,57,Sikorz usa NS oPiĄ LZ,28. Sikorz usa NS oPiĄ LZ 2 z,gmina,352.0,none,,
 kieleckie,Radom,Stromiec,p-128,17,Ksawerowskie Podlesie,17. Ksawerowskie Podlesie,kolonja,351.0,none,,
 lubelskie,Konstantynów,Olszanka,p-063,25,Szydłówka,12. Szydłówka,wies,351.0,none,,
 lubelskie,Radzyń,Szóstka,p-109,73,,<4u. wygnanka,wies,351.0,none,,
 warszawskie,Włocławek,Kowal,p-211,0,Dębniaki Majorackie,3. Dębniaki Majorackie:,wies,351.0,none,,
 wolynskie,Kowel,Turzysk,p-037,68,Rzewnazki,33 Rzewnazki,wies,351.0,none,,
 lubelskie,Lublin,Krzczonów,p-083,47,Stróża Kosarzewska,27. Stróża Kosarzewska,wies,349.0,none,,
-pomorskie,Chojnice,II. Gminy,p-025,53,Mokae = wieś *,sę. Mokae = wieś *),gmina,349.0,none,,
 warszawskie,Radzymin,Kadzymin,p-154,52,Dzhów R,20. Dzhów R,wies,349.0,none,,
 wolynskie,Włodzimierz,Mikulieze,p-078,55,Zirano,53. Zirano,wies,348.0,none,,
 lodzkie,Konin,Rzgów,p-049,17,Rzgów,38. Rzgów,kolonja,347.0,far,Orzechowo,40.80791756731016
@@ -925,7 +920,6 @@ wolynskie,Dubno,Werba,p-025,67,Edwardów,Edwardów ka,kolonja,314.0,none,,
 wolynskie,Łuck,Rożyszcze,p-054,25,Franecuzy,(20. Franecuzy,kolonja,313.0,none,,
 nowogrodzkie,Nieśwież,Mir,p-055,56,Słobódka,[38.Słobódka,wies,312.0,far,Mezhnaya Sloboda,56.972317911365565
 poleskie,Łuniniec,Zaostrowiecze,p-053,24,Mokrany Nowe,31. Mokrany Nowe,wies,312.0,none,,
-pomorskie,Chojnice,II. Gminy,p-025,11,Luboń wicy,45. Luboń wicy,gmina,312.0,none,,
 wolynskie,Dubno,Boremel,p-016,1,Szybenna,27. Szybenna,wies,312.0,far,Syniv,107.28202755559812
 kieleckie,Będzin,Olkusko-Siewierska,p-018,6,Golonóg-Babiałowa,5. Golonóg-Babiałowa,kolonja,311.0,none,,
 kieleckie,Miechów,Pałecznica,p-079,0,,,wies,311.0,none,,
@@ -933,7 +927,6 @@ krakowskie,Tarnów,II. Gminy,p-050,53,KEEEEEEEKEENEMA,KEEEEEEEKEENEMA,gmina,311.
 wolynskie,Dubno,Jarosławieze,p-018,8,Kalniatycze _,19. Kalniatycze _,wies,310.0,far,Kolomie,100.04972041035388
 lodzkie,Turek,Niemystów,p-129,68,A Ponów,1A Ponów,wies,309.0,none,,
 nowogrodzkie,Słonim,Miżewicze,p-079,1,Przewłóka,[25 Przewłóka,wies,309.0,none,,
-pomorskie,Puck,II. Gminy,p-053,21,Pogorze a wart w women,33. Pogorze a wart w women,gmina,309.0,none,,
 poznanskie,Leszno,II. Gminy,p-062,29,Nowawieś,45. Nowawieś,gmina,309.0,none,,
 tarnopolskie,Brody,II. Gminy,p-016,39,"Korolówka, kol.","Korolówka, kol.",gmina,309.0,none,,
 krakowskie,Dąbrowa,II. Gminy,p-026,57,Dalastowska,. . - Dalastowska,gmina,308.0,none,,
@@ -945,7 +938,6 @@ poznanskie,Wyrzysk,II. Gminy,p-144,39,Kunowo tna.,50. Kunowo tna.,gmina,307.0,no
 stanislawowskie,Tłumacz,II. Gminy,p-033,19,Odaje ad Slobódka,38. Odaje ad Slobódka,gmina,307.0,none,,
 kieleckie,Będzin,Niegowa,p-017,25,Hucisko,14. Hucisko,wies,306.0,none,,
 lubelskie,Zamość,Stary Zamość,p-145,30,Monastyrek,15. Monastyrek,wies,306.0,none,,
-lwowskie,Dobromiil,II. Gminy,p-021,63,,"43, l.eszczyny",gmina,306.0,missing name,Nanova,24.96252377583196
 poleskie,Kamień Koszyrski,Soszyczno,p-031,11,Kaczyńska Wólka,5.Kaczyńska Wólka,wies,306.0,none,,
 poznanskie,Wyrzysk,II. Gminy,p-144,21,"Kosowo pod, Nakłem","45. Kosowo pod, Nakłem,",gmina,306.0,none,,
 bialostockie,Wysokie Mazowieckie,Poświętne,p-127,13,Daniłowo,' 13. Daniłowo,wies,305.0,none,,
@@ -2551,7 +2543,6 @@ lubelskie,Włodawa,Soblbór,p-138,39,Uhrusk-Kniażne,32. Uhrusk-Kniażne,folwark
 lwowskie,Tarnobrzeg,II. Gminy,p-062,59,"Musików, przys.","_ Musików, przys.",gmina,128.0,none,,
 nowogrodzkie,Lida,(towns),p-041,30,,71. żałoby,wies,128.0,missing name,Neman,
 nowogrodzkie,Nieśwież,Hrycewicze,p-051,56,Biedniszki,7. Biedniszki,wies,128.0,none,,
-pomorskie,Chełmno,II. Gminy,p-020,37,Dębowiec a za w rtp rraww,-15. Dębowiec a za w rtp rraww,gmina,128.0,none,,
 warszawskie,Ciechanów,Młock,p-030,38,Glinojeck-Poświętne,14. Glinojeck-Poświętne,folwark,128.0,none,,
 warszawskie,Lipno,Dobrzejewice,p-070,16,Dobrzejowice pod Łążynkiem,7. Dobrzejowice pod Łążynkiem,kolonja,128.0,none,,
 warszawskie,Lipno,Oleszno,p-074,14,Kisielewo,7. Kisielewo,folwark,128.0,none,,
@@ -2886,7 +2877,6 @@ lodzkie,Słupca,Dlusk,p-119,58,Tarnowiec-Lasek,32. Tarnowiec-Lasek,wies,112.0,fa
 lodzkie,Turek,Goszczanów,p-127,9,Świnice,30. Świnice,folwark,112.0,far,Świnice Warckie,40.42525765821991
 lubelskie,Chełm,Turka,p-035,48,Mnestawian,: Mnestawian,wies,112.0,none,,
 nowogrodzkie,Nieśwież,Mir,p-055,41,Nowogórki,23. Nowogórki,zascianek,112.0,far,Navasyolki,42.55419371782617
-pomorskie,Sępolno,II. Gminy,p-055,21,Jeleń ZU AZESREENZAZKEĘ UmAPPFU,8. Jeleń ZU AZESREENZAZKEĘ UmAPPFU,gmina,112.0,none,,
 warszawskie,Grójec,Belsk,p-045,69,Zaborówek Duchowny,62. Zaborówek Duchowny,wies,112.0,none,,
 warszawskie,Rawa,Żelechlin,p-167,16,Żelechliński Gaj,46. Żelechliński Gaj i,kolonja,112.0,none,,
 warszawskie,Rypin,Szczutowo,p-174,67,ŻORZOŃ,28. ŻORZOŃ a.,wies,112.0,none,,
@@ -3516,7 +3506,6 @@ poleskie,Kamień Koszyrski,Kamień,p-029,41,Luień,ia Luień ©,kolonja,91.0,far
 poleskie,Kossów,Różana,p-043,11,Gródek,11. Gródek,wies,91.0,none,,
 poleskie,Pińsk,Lubieszów,p-057,1,Mazur-Gaj,26. Mazur-Gaj,kolonja,91.0,none,,
 poznanskie,Mogilno,III. Obszary dworskie,p-070,40,I Baba,I Baba -,estate,91.0,none,,
-poznanskie,Wągrowiec,II. Gminy,p-130,3,RA Techlin me VV AWIIŁGŁ,RA Techlin me VV AWIIŁGŁ,gmina,91.0,none,,
 warszawskie,Grójec,Kąty,p-051,23,Kalwaryjka,23. Kalwaryjka,wies,91.0,none,,
 warszawskie,Mińsk Mazowiecki,Iwowe,p-091,8,GErachormin,1. GErachormin,kolonja,91.0,none,,
 warszawskie,Nieszawa,Piotrków,p-112,10,Białe Błoto,2. Białe Błoto,wies,91.0,far,Białe Błota,44.62764415617273

@@ -80,6 +80,7 @@ def tables():
         'district_base': DATA / 'powiat_base_1931.csv',
         'east_slavic_split': ROOT / 'config/eslav_split.csv',
         'national_estimates': DATA / 'model_v2_national.csv',
+        'language_holdout': OUT / 'validation/language_holdout.csv',
         'urban_polish_holdout': OUT / 'validation/urban_polish_holdout.csv',
         'area_estimates': OUT / 'validation/area_estimates.csv',
         'seat_allocations': OUT / 'coverage/seat_allocations.csv',

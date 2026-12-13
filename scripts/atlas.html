@@ -32,9 +32,19 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <main><aside>
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
-<label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="coverage">District coverage</option><option value="wilno">Central Lithuania · place index</option></select></label>
+<label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="wilno">Central Lithuania · place index</option></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
+<div id="validationOptions" hidden>
+<label>Urban mother tongue<select id="checkGroup">
+<option value="pl">Polish</option><option value="yi_he">Yiddish + Hebrew</option>
+<option value="de">German</option><option value="ukr_rus">Ukrainian + Ruthenian</option>
+<option value="bel">Belarusian</option><option value="ru">Russian</option>
+</select></label>
+<label>Prediction method<select id="checkMethod"></select></label>
+<p>Colour shows predicted minus published share among town residents. Red means too low, blue too high. Grey districts lack a comparison. Select a district to compare methods.</p>
+<p id="checkNote"></p>
+</div>
 <div id="pointOptions">
 <label>Population data<select id="basis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option><option value="trial">1931 · Town calibration trial</option></select></label>
 <label>Population data<select id="areaBasis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
@@ -206,7 +216,54 @@ async function start(){
   const base=size.value==='equal'?5:Math.min(9,2+Math.sqrt(a.total/100000));
   return Math.min(24,base*Math.sqrt(z*1000));
  }
+ const checkGroup=el('checkGroup'),checkMethod=el('checkMethod');
+ const validation=()=>layer.value==='validation';
+ const checkColors=['#9b3429','#e89764','#f4e4b7','#78bcc7','#24538b'];
+ const methods={regional_cv:'Regression',rc_shift:'Roman Catholic adjustment',adjusted:'Adjusted proxy',
+   proxy:'Religious proxy',blend:'IPF and proxy blend',ipf:'Iterative proportional fitting',district:'District share'};
+ const proxies={yi_he:'Jewish',de:'Evangelical',ukr_rus:'Greek Catholic',bel:'Orthodox',ru:'Orthodox'};
+ function configureChecks(){
+  const polish=checkGroup.value==='pl';
+  const options=polish?['regional_cv','rc_shift','district','ipf']:['adjusted','proxy','blend','ipf','district'];
+  const previous=checkMethod.value;
+  checkMethod.replaceChildren(...options.map(k=>new Option(methods[k],k)));
+  if(options.includes(previous))checkMethod.value=previous;
+  el('checkNote').textContent=polish?'Regression trains on other provinces. IPF uses detailed regional census tables where available.':
+   'Proxy based on the urban fraction of residents reporting '+proxies[checkGroup.value]+' religion. The adjustment and blend use other provinces for training. Each language is tested independently.';
+ }
+ function checkMap(key){
+  let count=0,error=0;
+  for(const a of areas){
+   const row=a.checks[checkGroup.value],value=row?.[checkMethod.value+'_pct'];
+   a.color=remainder;
+   if(value===undefined)continue;
+   const diff=value-row.observed_pct;
+   count++;error+=Math.abs(diff);
+   a.color=checkColors[[-5,-1,1,5].filter(t=>diff>=t).length];
+  }
+  el('key').textContent='Error in percentage points';
+  ['Below −5','−5 to −1','−1 to +1','+1 to +5','+5 or more','Unavailable'].forEach((label,i)=>
+    swatch(add(key,'div',''),checkColors[i]||remainder,label));
+  el('note').textContent=checkGroup.selectedOptions[0].textContent;
+  el('status').textContent=count+' districts · Mean absolute error '+(error/count).toFixed(2)+' pp';
+ }
+ function showChecks(a){
+  const row=a.checks[checkGroup.value];
+  if(!row){add(detail,'p','No comparable return for this language.');return}
+  add(detail,'p',fmt(row.urban_pop)+' urban residents · GUS abridged returns · pages '+String(row.pages).replaceAll('|',', '));
+  add(detail,'b',checkGroup.selectedOptions[0].textContent+' · '+row.observed_pct.toFixed(2)+'% published');
+  const table=add(detail,'table',''),head=add(table,'tr','');
+  for(const title of ['Method','Share','Error (pp)'])add(head,'th',title);
+  for(const opt of checkMethod.options){
+   const val=row[opt.value+'_pct'],tr=add(table,'tr','');
+   if(opt.selected)tr.style.background='#dceee6';
+   add(tr,'td',opt.text);add(tr,'td',val===undefined?'—':val.toFixed(2)+'%');
+   add(tr,'td',val===undefined?'—':(val-row.observed_pct).toFixed(2));
+  }
+ }
+ configureChecks();
  function update(){
+  el('validationOptions').hidden=!validation();
   const coverage=layer.value==="coverage";
   const district=layer.value==='areas',activeBasis=district?areaBasis:basis;
   switchSource(thematic()?activeBasis.value:'model');
@@ -220,9 +277,9 @@ async function start(){
   offset=historic?0:(coverage?scenarios.indexOf('best'):Number(scenario.value))*n;
   const pies=multiple(),key=el('pieKey');
   el('pointOptions').hidden=!thematic();el('multi').hidden=!pies;
-  group.parentElement.hidden=coverage||wilno()||pies||plurality();
-  scenario.parentElement.hidden=coverage||wilno()||historic;
-  el('scale').hidden=wilno()||pies||plurality();el('ticks').style.display=wilno()||pies||plurality()?'none':'flex';
+  group.parentElement.hidden=validation()||coverage||wilno()||pies||plurality();
+  scenario.parentElement.hidden=validation()||coverage||wilno()||historic;
+  el('scale').hidden=validation()||wilno()||pies||plurality();el('ticks').style.display=validation()||wilno()||pies||plurality()?'none':'flex';
   key.replaceChildren();
   enabled=boxes.flatMap((b,i)=>b.checked?[i]:[]);
   boxes.forEach(b=>b.disabled=b.checked&&enabled.length===1);
@@ -275,6 +332,7 @@ async function start(){
    }
    if(query.value)query.oninput();
   }
+  if(validation())checkMap(key);
   if(selected)show();render();
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
@@ -322,6 +380,7 @@ async function start(){
   }
   if(selected.path){
    add(detail,'h2',selected.name);add(detail,'small',selected.region);
+   if(validation()){showChecks(selected);return}
    if(source!=='model'){
     add(detail,'p',fmt(selected.active.length)+' mapped records only · 1934 district boundaries');
     if(!selected.active.length||selected.hiddenBySource){add(detail,'p','Data unavailable for this view.');return}
@@ -465,7 +524,8 @@ async function start(){
   if(selected&&suppressed(selected)){selected=record=null;detail.textContent='Select a place on the map or search by name.'}
   query.oninput();update();
  };
- areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
+ checkGroup.onchange=()=>{configureChecks();update()};
+ checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
 }
 start().catch(e=>el('status').textContent='Unable to load the atlas. Use a current browser. '+e.message);
 </script></html>

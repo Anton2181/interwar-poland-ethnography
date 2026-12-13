@@ -77,6 +77,7 @@ python scripts/match_settlement_index.py
 python scripts/audit_district_matches.py
 python scripts/validate_urban.py
 python scripts/urban_holdout.py
+python scripts/language_holdout.py
 python scripts/map_urban_holdout.py
 python scripts/town_calibration.py
 python scripts/town_population.py
@@ -173,6 +174,10 @@ language from reconstructed identity.
 [Methods and results](URBAN_HOLDOUT.md) · [Map](../outputs/maps/urban_polish_holdout.png) · [District predictions](../outputs/validation/urban_polish_holdout.csv)
 
 Across 217 districts, regression trained on other provinces gives a mean absolute error of 2.71 percentage points. The simpler Roman Catholic adjustment gives 3.56 points and has a lower median error. The experiment leaves all six identity scenarios unchanged.
+
+## Urban errors for five additional language groups
+
+The atlas layer **Urban language errors** compares predicted and published town shares. [Methods and results](LANGUAGE_HOLDOUT.md) cover 337 comparisons in 215 districts. The [district file](../outputs/validation/language_holdout.csv) includes the estimated weights and signed errors.
 
 ## Urban language benchmark
 
@@ -686,6 +691,7 @@ The file contains six spatial layers and 24 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| language_holdout | 337 comparisons | Join by `powiat` and filter on `language` for urban predictions and errors. |
 | urban_polish_holdout | 217 districts | Join by `powiat` for published and predicted urban Polish shares and signed errors. |
 | settlements | <!--coverage:records-->65,397<!--/--> point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
 | districts | 261 model areas | Join by `powiat`. Compare `best_pop` with `mapped` and `mapped_pct`. Urban benchmark columns are empty outside the evaluation sample. |

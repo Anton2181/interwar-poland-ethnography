@@ -431,6 +431,14 @@ These records add 7,671 people in 1921. District calibration redistributes
 estimates among points, so the net gain in the rounded 1931 export is
 about 256 people.
 
+## Town calibration experiment
+
+[Results and methods](TOWN_CALIBRATION.md) · [Map of town language differences](../outputs/maps/town_calibration.png)
+
+The experiment compares 115 towns across 51 districts. It preserves mapped
+populations and district language totals. Group errors move in different
+directions, so these experimental counts remain outside the main atlas.
+
 ## Scenario aggregation
 
 The [v2 national table](../data/processed/model_v2_national.csv) sums

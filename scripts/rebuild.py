@@ -15,6 +15,8 @@ STEPS = [
     ('match_settlement_index.py',),
     ('audit_district_matches.py',),
     ('validate_urban.py',),
+    ('town_calibration.py',),
+    ('map_town_calibration.py',),
     ('check_short_results.py',),
     ('check_partial_returns.py',),
     ('check_provisional.py',),

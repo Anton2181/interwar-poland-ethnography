@@ -46,7 +46,7 @@ class ReviewedCoordinates(unittest.TestCase):
 
     def test_grabow_export(self):
         rows = pd.read_csv(ROOT / 'data/processed/localities_1931_downscaled.csv',
-                           usecols=['vol', 'powiat_1921', 'name', 'pop21', 'powiat', 'voiv'])
+                           low_memory=False, usecols=['vol', 'powiat_1921', 'name', 'pop21', 'powiat', 'voiv'])
         town = rows[(rows.vol == 'poznanskie') & (rows.powiat_1921 == 'Ostrzeszów')
                     & (rows.name == 'Grabów')]
         self.assertEqual(town[['pop21', 'powiat', 'voiv']].values.tolist(),

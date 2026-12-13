@@ -18,10 +18,10 @@ normalized name and 1921 population. The index must give a positive
 [short return](../research/short1931/districts.csv). This screens for
 comparable populations but cannot prove identical boundaries.
 
-The average absolute difference in Polish share is 4.75 percentage
+The average absolute difference in Polish share is 4.74 percentage
 points, with a median of 3.08. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.16),
-Krzemieniecki (+5.21), Lubomelski (+2.16) and Rówieński (+2.58).
+Krzemieniecki (+5.27), Lubomelski (+2.14) and Rówieński (+2.59).
 The positive signs mean the published share exceeds the mapped estimate.
 Łucki and Dubieński lack a qualifying comparison.
 
@@ -44,11 +44,11 @@ use other categories, with mean absolute differences in percentage points.
 |---|---:|---:|---:|
 | German | 1.18 | 0.10 | 13 of 15 |
 | Ukrainian and Ruthenian | 0.74 | 0.54 | 9 of 15 |
-| Yiddish and Hebrew | 2.26 | 2.61 | 9 of 15 |
+| Yiddish and Hebrew | 2.25 | 2.61 | 9 of 15 |
 
 In Kobryński, Yiddish and Hebrew together account for 56.04% in the
-detailed return. The original prediction is 27.91% and the trial gives
-23.37%. The model assigns 14,309 people to Kobryń against 10,006 urban
+detailed return. The original prediction is 27.96% and the trial gives
+23.40%. The model assigns 14,275 people to Kobryń against 10,006 urban
 residents in the return. Fixing the share alone leaves this population
 difference intact.
 
@@ -69,10 +69,10 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
-| Yiddish and Hebrew | 2.262 | 2.611 | 2.496 | 0.197 |
-| German | 1.177 | 0.098 | 0.095 | 0.091 |
-| Ukrainian and Ruthenian | 0.739 | 0.542 | 0.516 | 0.146 |
+| Yiddish and Hebrew | 2.252 | 2.606 | 2.483 | 0.197 |
+| German | 1.177 | 0.098 | 0.096 | 0.091 |
+| Ukrainian and Ruthenian | 0.740 | 0.542 | 0.517 | 0.146 |
 
-In Kobryń the original mapped urban population was 14,309 against 10,006 published. Correcting population and Polish gave 24.88% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
+In Kobryń the original mapped urban population was 14,275 against 10,006 published. Correcting population and Polish gave 24.90% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
 
 See `outputs/validation/town_population.csv` for comparisons and `town_population_points.csv` for allocations keyed by one-based record number. The separate atlas trial leaves all six scenarios unchanged.

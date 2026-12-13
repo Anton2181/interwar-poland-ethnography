@@ -72,3 +72,20 @@ class Atlas(unittest.TestCase):
             self.assertNotIn('qid',link)
             self.assertNotIn('pop21',item)
             self.assertNotIn('pop31',item)
+
+
+class TownPopulation(unittest.TestCase):
+    def test_constraints(self):
+        points = pd.read_csv(ROOT/'outputs/validation/town_population_points.csv')
+        source = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv', low_memory=False)
+        self.assertTrue(points.record.is_unique)
+        local = source.iloc[points.record - 1]
+        np.testing.assert_array_equal(local.powiat, points.powiat)
+        groups = list(points.columns[3:])
+        self.assertTrue(points[groups].ge(0).all().all())
+        np.testing.assert_allclose(points.groupby('powiat')[groups].sum(),
+            local.groupby('powiat')[['literal_'+g for g in groups]].sum(), atol=.001)
+        towns = points[points.town].groupby('powiat')[groups].sum()
+        short = pd.read_csv(ROOT/'research/short1931/districts.csv').query("status=='paired'").set_index('powiat').loc[towns.index]
+        np.testing.assert_allclose(towns.sum(axis=1), short.urban_pop, atol=.001)
+        np.testing.assert_allclose(towns.pl, short.urban_pl, atol=.001)

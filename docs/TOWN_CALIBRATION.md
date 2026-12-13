@@ -60,3 +60,19 @@ because performance varies by group and district.
 
 Run `python scripts/town_calibration.py` after urban validation, followed
 by `python scripts/map_town_calibration.py`. Both run in the full rebuild.
+
+## Town population trial
+
+Run `python scripts/town_population.py` after town_calibration.py. The trial keeps each mapped district's baseline language totals fixed. It distributes the published urban population among matched towns in proportion to their 1931 index populations and scales the remaining records proportionately. It fits the published urban Polish count. In 24 of 51 districts it also uses the urban fraction of people reporting Jewish religion in Table 11 to estimate the urban fraction of Yiddish and Hebrew speakers, subject to available totals. These populations overlap imperfectly. The remaining 27 districts use only population and Polish counts as urban constraints. Iterative proportional fitting allocates the remaining counts between urban and other records and then within each set.
+
+The 15 districts with comparison returns all have the proxy. Mean absolute errors in urban shares, in percentage points, are below.
+
+| Languages | Original | Polish share only | Population and Polish | With religious proxy |
+|---|---:|---:|---:|---:|
+| Yiddish and Hebrew | 2.262 | 2.611 | 2.496 | 0.197 |
+| German | 1.177 | 0.098 | 0.095 | 0.091 |
+| Ukrainian and Ruthenian | 0.739 | 0.542 | 0.516 | 0.146 |
+
+In Kobryń the original mapped urban population was 14,309 against 10,006 published. Correcting population and Polish gave 24.88% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
+
+See `outputs/validation/town_population.csv` for comparisons and `town_population_points.csv` for allocations keyed by one-based record number. The separate atlas trial leaves all six scenarios unchanged.

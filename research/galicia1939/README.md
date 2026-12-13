@@ -40,3 +40,23 @@ boundary changes, renamed places and missing namesakes. The map shows
 only pop_ua and pop_latyn separately. No reassignment of the latter to
 either national group is implied. Compare 1931 and 1939 only after aligning
 boundaries, population changes and category definitions.
+
+## Settlement identity trial compared with 1939
+
+[Matched communities](identity_pairs.csv) · [Mean absolute share differences](identity_comparison.csv) · [Comparison script](../../scripts/galicia_trial.py)
+
+**CC BY-NC 4.0.** These comparisons adapt kavryn’s transcription of Kubijovyč cited above. The historical estimates stay outside the main atlas, GIS and model inputs. Run `python scripts/galicia_trial.py` after regenerating the identity trial and community crosswalk. The model rebuild refreshes the two comparison CSVs in this research folder.
+
+We compare the 1931 central estimate and [identity allocation trial](../../docs/TOWN_CALIBRATION.md#identity-allocation-trial) with 1939 shares. The candidate pairs use unique normalised names in the same district, matching town or rural classification and modern reference positions within 2 km. Where both records have Wikidata identifiers they must agree. We use only unflagged community rows inside the author's region. A shared modern reference cannot prove unchanged historical boundaries. The 141 pairs cover Brzozowski, Gorlicki, Podhajecki, Sokalski and Stryjski. Only five are towns.
+
+The stricter sample drops marked rows, limits distance to 1 km and requires the 1939 population to be between 80% and 125% of the modelled 1931 population. The exact subset also requires location quality `exact` in the 1921 geocoder. Both subsets contain only rural communities. These filters change sample composition and do not establish population continuity.
+
+| Sample | Communities | Jewish | Polish | Ukrainian |
+|---|---:|---:|---:|---:|
+| All | 141 | 1.86 → 1.84 | 16.02 → 15.82 | 9.91 → 9.83 |
+| Stricter | 87 | 0.90 → 0.88 | 12.07 → 12.23 | 6.97 → 7.08 |
+| Stricter with exact location match | 65 | 0.86 → 0.85 | 10.89 → 10.85 | 6.75 → 6.82 |
+
+Each entry shows the original and trial mean absolute difference in percentage points. Each community has equal weight. Polish includes the author's Polish colonists and Ukrainian includes Polish-speaking Ukrainians. Latynnyky remain separate in this table. The CSV also tests adding them to each group separately. These alternatives cannot be summed. Including them in the Polish comparison changes the all-community gap to 8.71 → 8.72 points, a larger effect from category definitions than from the allocation method.
+
+The differences span eight years, changes in population and the author's classification choices. The modern gazetteer also contributes to both sides of the geographic comparison. This evidence does not justify replacing the central scenario.

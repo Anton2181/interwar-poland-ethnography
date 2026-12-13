@@ -160,5 +160,12 @@ with sync_playwright() as pw:
     p.select_option('#layer','areas')
     assert p.locator('#checkMethod').is_hidden()
     assert p.locator('#scenario').is_visible()
+    p.select_option('#displayMode','single')
+    for district,expected in [('Oszmiański','80 → 806'),('Wileńsko-Trocki','16,928 rural')]:
+        p.fill('#query',district)
+        p.locator('#results button').first.click()
+        p.locator('#detail summary').click()
+        assert expected in p.inner_text('#detail details')
+        assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     assert not errors, errors
     browser.close()

@@ -88,6 +88,19 @@ def payload():
         for poly in getattr(geom, 'geoms', [geom]):
             paths.append([[round(x), -round(y)] for x, y in poly.exterior.coords])
     checks = language_checks()
+    wilno = ROOT/'research/wilno'
+    source = pd.read_csv(wilno/'table12_reconstruction.csv')
+    trial = pd.read_csv(wilno/'table12_sensitivity.csv')
+    changes = pd.read_csv(wilno/'table12_changes.csv').fillna('blank')
+    table12 = {}
+    for district, rows in source.groupby('powiat'):
+        estimates = trial[trial.powiat.eq(district)].set_index('group')
+        fields = ['total','pl','ukr','rus','bel','ru','cz','lit','de','yi','he','other','notgiven']
+        table12[district] = dict(page=int(rows.short_page.iloc[0]),
+            counts=rows.set_index('area')[fields].astype(int).to_dict('index'),
+            revisions=changes[changes.powiat.eq(district)].to_dict('records'),
+            estimates=estimates.loc[GROUPS,['best','trial']].values.tolist(),
+            conflict=bool(rows.lit_delta.eq(-1).any()))
     areas = []
     for _, row in districts().sort_values('powiat').iterrows():
         shape = row.geometry.simplify(60)
@@ -96,11 +109,14 @@ def payload():
                  for ring in (poly.exterior, *poly.interiors)]
         point = shape.representative_point()
         areas.append(dict(name=row.powiat, region=row.voiv, rings=rings, checks=checks.pop(row.powiat, {}),
+                          t12=table12.pop(row.powiat,None),
                           x=round(point.x), y=-round(point.y),
                           sums=[int(row[c]) * 10 for c in cols],
                           method=row.area_method, scope=row.area_scope, note=row.area_note, language=bool(row.table12_total),
                           coverage=row.mapped_pct, remainder=row.city_remainder, before=row.before_remainder_pct, mapped=row.mapped, best=row.best_pop,
                           settlements=row.settlements, seats=row.gmina_seats, cities=row.city_centres))
+    if table12:
+        raise ValueError(f'Unmatched Table 12 districts {list(table12)}')
     if checks:
         raise ValueError(f'Unmatched validation districts {list(checks)}')
     references = []

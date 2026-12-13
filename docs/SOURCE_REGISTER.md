@@ -74,7 +74,7 @@ in the research notes alone does not count as a collected dataset.
 | Kiljański district database | Harmonised 1921 and 1931 margins and 1934 polygons | Reconcile changing boundaries locally |
 | GUS 1921 gazetteer | Settlement OCR, religion, nationality and coordinates | Resolve rejected OCR and pending locations. Silesian volume XVI still missing |
 | GUS 1931 municipal index | Municipal totals and growth | Reconcile local changes and incomplete retrospective counts |
-| GUS 1931 Tables 10–12 | Partial regional and district fits | No extracted regional pages for Krakowskie, Lubelskie, Warszawskie, Łódzkie or Śląskie. Recover separate Wilno city volume. Oszmiana Table 12 has unverified OCR |
+| GUS 1931 Tables 10–12 | Partial regional and district fits | No extracted regional pages for Krakowskie, Lubelskie, Warszawskie, Łódzkie or Śląskie. Recover separate Wilno city volume. Check the [eight-district Table 12 reconstruction](../research/wilno/README.md#table-12-reconstruction) against scans, especially the Oszmiana sex counts and Wilno-Troki Lithuanian discrepancy |
 | Russian census 1897 | Language by historical district and nine towns in [Vilna governorate](../research/wilno/README.md) | Align units before comparing changing populations |
 | Upper Silesia 1910 language, 1921 plebiscite and 1930 election | Municipal evidence in the Silesian model | Check Polish-speaking Evangelicals in Cieszyn separately |
 | Kubijovyč 1939 | Transcribed settlement tables and [comparison map](../research/galicia1939/README.md) | Check discrepancies against original scans |

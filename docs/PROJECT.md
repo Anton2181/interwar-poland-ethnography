@@ -95,6 +95,7 @@ python scripts/make_maps_v0.py v2
 python scripts/make_locality_map_1931.py
 python scripts/make_silesia_map.py
 python scripts/wilno.py
+python scripts/wilno_table12.py
 python scripts/map_wilno.py
 python scripts/build_atlas.py
 python scripts/build_geopackage.py
@@ -731,10 +732,11 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 28 attribute tables.
+The file contains six spatial layers and 31 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| wilno_table12, wilno_table12_changes, wilno_table12_trial | 20 rows, 13 proposed changes, 80 group estimates | Join on `powiat`. Compare [Wilno language counts and sensitivity](../research/wilno/README.md#table-12-reconstruction) separately from the main scenarios. |
 | register_ocr | 299 provisional locations | Join `settlements.prng_record` to `register_ocr.record` to inspect register evidence. |
 | ocr_villages | 316 provisional matches | Join by `qid` on settlement records with quality `OCR village` to inspect names, distances and reference points. |
 | language_holdout | 337 comparisons | Join by `powiat` and filter on `language` for urban predictions and errors. |

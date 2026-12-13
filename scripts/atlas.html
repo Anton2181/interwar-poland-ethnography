@@ -446,12 +446,36 @@ async function start(){
   const range=scenarios.map((_,i)=>values[i*n+Number(group.value)]/10);
   add(detail,'p',groups[group.value]+' across all six scenarios including the census baseline · '+fmt(Math.min(...range))+'–'+fmt(Math.max(...range)));
  }
+ function table12Review(data){
+  const panel=add(detail,'details','');
+  add(panel,'summary','Wilno · Table 12 reconstruction').style.cursor='pointer';
+  add(panel,'p','Provisional mother-tongue counts · 1931 census boundaries. Compared with abridged page '+data.page+'.');
+  const labels={total:'Population',pl:'Polish',ukr:'Ukrainian',rus:'Ruthenian',bel:'Belarusian',ru:'Russian',cz:'Czech',lit:'Lithuanian',de:'German',yi:'Yiddish',he:'Hebrew',other:'Other',notgiven:'Not stated'};
+  const table=add(panel,'table',''),head=add(table,'tr','');
+  add(head,'th','Language');
+  const cols=Object.keys(data.counts);
+  for(const area of cols)add(head,'th',({total:'All',urban:'Towns',rural:'Rural'})[area]);
+  for(const [code,label] of Object.entries(labels)){
+   const tr=add(table,'tr','');add(tr,'td',label);
+   for(const area of cols)add(tr,'td',fmt(data.counts[area][code]));
+  }
+  if(data.conflict)add(panel,'p','The abridged return gives 16,928 rural Lithuanian speakers. The detailed table reads 16,927. This discrepancy remains open.');
+  for(const r of data.revisions)add(panel,'p',labels[r.field]+' · '+r.area+' · OCR '+r.ocr+' → '+fmt(r.proposed)+'. '+r.evidence);
+  add(panel,'b','Identity estimates · 1934 boundaries');
+  add(panel,'p','The trial uses the reconstructed language counts. Main scenarios remain unchanged. Counts are rounded independently.');
+  const result=add(panel,'table',''),titles=add(result,'tr','');
+  for(const title of ['Group','Best','Trial'])add(titles,'th',title);
+  data.estimates.forEach(([best,trial],i)=>{
+   const row=add(result,'tr','');add(row,'td',modelGroups[i]);add(row,'td',fmt(best));add(row,'td',fmt(trial));
+  });
+ }
  function evidence(a){
   const labels={provisional:'Provisional split from grouped returns',partial:'Selected fields from conflicting short returns',abridged:'Matched short returns',observed:'Religion and language',short:'Religion and grouped languages',joint:'Religion only',language:'Language only',pooled:'District totals only'};
   if(a.remainder)add(detail,'p',fmt(a.remainder)+' people are represented only by a city remainder. Other points cover '+a.before.toFixed(2)+'% of the city estimate.');
   add(detail,'b',a.coverage.toFixed(2)+'% population coverage');
   add(detail,'p',fmt(a.mapped)+' of '+fmt(a.best)+' people represented by points in the best estimate. Rounding can put coverage slightly above 100%.');
   add(detail,'p','Town and rural inputs · '+labels[a.method]+'. Detailed district language totals · '+(a.language?'available':'unavailable')+'.');
+  if(a.t12)table12Review(a.t12);
   if(a.method==='pooled'||a.method==='provisional') add(detail,'p',a.scope==='review'?'Review needed · '+a.note: 'Single area · '+a.note);
  }
  layer.onchange=()=>{

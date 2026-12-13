@@ -1,0 +1,14 @@
+powiat,area,ocr_row,field,ocr,proposed,evidence
+DZIŚNIEŃSKI,urban,5,he,448.0,445,807 district minus 362 rural. Town Jewish languages sum to 8406.
+MOŁODECZAŃSKI,rural,17,he,42.0,426,967 district minus 541 town. Rural Jewish languages sum to 2727.
+MOŁODECZAŃSKI,rural,17,other,755.0,55,57 district minus 2 town.
+OSZMIAŃSKI,total,19,he,1271.0,1277,6721 combined Jewish languages minus 5444 Yiddish. District row balances.
+OSZMIAŃSKI,urban,21,he,80.0,806,4175 combined minus 3369 Yiddish. Also 1277 district minus 471 rural.
+POSTAWSKI,total,27,he,48.0,488,2683 combined minus 2195 Yiddish. Sex rows give 241 plus 247.
+ŚWIĘCIAŃSKI,total,30,he,106.0,1060,519 town plus 541 rural. District base confirms.
+ŚWIĘCIAŃSKI,rural,36,ru,7926.0,7920,8752 district minus 832 town. Abridged page 338 agrees.
+WILEJSKI,total,39,ru,882.0,883,283 town plus 600 rural. District base confirms.
+WILEJSKI,urban,42,ru,28.0,283,883 district minus 600 rural. Abridged page 340 agrees.
+WILEŃSKO-TROCKI,urban,48,ru,23.0,230,3714 district minus 3484 rural. Abridged page 358 agrees.
+WILEŃSKO-TROCKI,urban,48,cz,,0,Blank OCR field. One district Czech speaker minus one rural.
+WILEŃSKO-TROCKI,rural,50,ru,348.0,3484,3714 district minus 230 town. Abridged page 358 agrees.

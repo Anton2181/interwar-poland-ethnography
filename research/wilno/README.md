@@ -91,3 +91,27 @@ share differences) was 0.329 using the constrained fit and 0.488 using
 district proportions within each group. The fit improved 31 of 47 districts.
 This is an easier task than withholding all town language margins. It
 does not measure identity, village location or transcription accuracy.
+
+## Table 12 reconstruction
+
+[Reconstructed counts](table12_reconstruction.csv) · [Proposed changes](table12_changes.csv) · [Identity sensitivity](table12_sensitivity.csv) · [Page OCR](../../data/interim/census1931/Woj_wileńskie/s021R.json)
+
+In the offline atlas, open **District estimates**, select 1931 model scenarios and search for Oszmiański. Expand **Wilno · Table 12 reconstruction**. The first table shows language counts in census geography. The second compares the central identity estimate with a refit on 1934 boundaries. All eight districts in the regional volume have this panel. The separate city volume remains outside this reconstruction.
+
+The [script](../../scripts/wilno_table12.py) reads all-sex rows from the OCR page directly. The earlier block parser attached Dzisna's town and rural lines to Brasław and treated the Wilno-Troki town line as a sex breakdown. Explicit zero-based row indices and vertical coordinates identify each source line. Brasław and Postawy have a rural population only. Six other districts each have three rows. The 20 rows overlap, so sum only district totals for a regional figure.
+
+Thirteen proposed cell changes reconcile every row to its population and every urban and rural pair to its district total. Printed dashes are zero. The one blank Czech town cell for Wilno-Troki is derived by subtraction. Each population agrees with the extracted Table 11 population, including the unverified Mołodeczno transcription. We also compare Polish, Belarusian, Russian, Lithuanian where listed and combined Yiddish and Hebrew against the abridged returns. Six district totals reproduce all the harmonised language categories directly. Oszmiana and Wilno-Troki reproduce them jointly because the harmonisation moves population between the two.
+
+**Oszmiana.** The detailed OCR reads 80 Hebrew speakers in towns. The grouped count on page 334 gives 4,175 minus 3,369 Yiddish speakers, leaving 806. Adding the rural 471 gives 1,277, consistent with the district population balance and the proportional adjustment in the harmonised base. The OCR sex lines give 375 and 423, totalling only 798. Those sex counts remain unresolved.
+
+**Wilno-Troki.** The OCR town and rural Lithuanian counts of 7 and 16,927 sum to the detailed total of 16,934. The abridged rural return gives 16,928. The trial keeps the detailed figure and records the difference in `lit_delta` (detailed minus abridged). The main model keeps the abridged figure.
+
+These are arithmetic proposals pending inspection of the scans. Related publications can share underlying returns. Sex-specific lines and the original source files are unchanged.
+
+### Effect on identity estimates
+
+The trial keeps the current district language totals for the eight separately reported languages and the combined residual. It partitions the residual according to the reconstructed district categories. It applies the reconstructed urban fractions by language, balances them to existing area populations, fits religion and language margins with the existing seeds and reuses the central identity parameters. Values in the sensitivity file precede rounding.
+
+The largest changes are approximately 235 fewer people assigned Lithuanian in Dziśnieński and 210 fewer in Brasławski. Both previously relied on a regional split of the residual. In Oszmiański the largest absolute group change is below one person because the grouped short return already constrains the fit. Across the eight districts the trial reduces the Lithuanian estimate by about 470. This measures sensitivity to the source choice. It does not establish a new national estimate.
+
+Run `python scripts/wilno_table12.py` to recreate these files. The full rebuild includes the comparison in the atlas and GeoPackage.

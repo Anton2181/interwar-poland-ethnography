@@ -33,6 +33,23 @@ class ReviewedCoordinates(unittest.TestCase):
             self.assertEqual(entry.unit.replace('nodwornianski', 'nadwornianski'), r.unit)
             self.assertIn(f'part {entry.part} page {entry.page} ', r.evidence)
 
+    def test_galician_municipalities(self):
+        from gmina_growth import load_index
+        places = pd.read_csv(ROOT / 'config/reviewed_gazetteer.csv')
+        selected = places[places.evidence.str.contains('after OCR review with 1931 index')]
+        self.assertGreaterEqual(len(selected), 14)
+        index = load_index().query("section == 'rural'")
+        modern = pd.read_csv(ROOT / 'data/processed/wikidata_places.csv').set_index('qid')
+        for r in selected.itertuples():
+            place = modern.loc[r.qid]
+            self.assertEqual((r.lat, r.lon, r.unit, r.vol),
+                             (place.lat, place.lon, place.unit, place.vk))
+            matches = index[(index.vk == r.vol) & (index.unit == r.unit) &
+                            (index.pop21 == r.pop)]
+            self.assertEqual(len(matches), 1, r.name)
+            entry = matches.iloc[0]
+            self.assertIn(f'part {entry.part} page {entry.page} {entry["name"]} in {entry.unit}', r.evidence)
+
     def test_unique_sources(self):
         self.assertFalse(self.fixes.duplicated(['vol', 'page', 'row']).any())
         self.assertTrue(self.fixes.geonameid.is_unique)

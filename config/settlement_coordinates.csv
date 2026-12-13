@@ -1,0 +1,19 @@
+vol,page,row,powiat,pop,name,unit,index_pop21,geonameid,gn_name,lat,lon,section
+lodzkie,p-105,66,Sieradz,4904,Złoczew,sieradzki,4913,3080101,Złoczew,51.41719,18.60363,towns
+lodzkie,p-105,63,Sieradz,3058,Szadek,sieradzki,3058,3083904,Szadek,51.69174,18.97549,towns
+lodzkie,p-015,3,Brzeziny,4127,Stryków,brzezinski,4127,3084464,Stryków,51.90224,19.60536,towns
+wolynskie,p-039,6,Krzemieniec,4240,Radziwiłłów,dubienski,4240,710565,Radyvyliv,50.13041,25.25181,towns
+pomorskie,p-048,3,Lubawa,3721,Nowemiasto,lubawski,3721,3090613,Nowe Miasto Lubawskie,53.42079,19.59515,towns
+lwowskie,p-043,36,Nisko,2959,Rudnik,nizanski,2959,760055,Rudnik nad Sanem,50.44152,22.24856,towns
+krakowskie,p-037,12,Mielec,2468,Radomyśl Wielki,mielecki,2468,760769,Radomyśl Wielki,50.19693,21.27693,towns
+pomorskie,p-059,33,Starogard,2169,Zblewo,starogardzki,2169,3080476,Zblewo,53.93366,18.32262,rural
+poznanskie,p-116,67,Śmigiel,481,Bojanowo Stare,koscianski,481,3103008,Bojanowo Stare,51.99302,16.58369,rural
+poznanskie,p-084,69,Ostrzeszów,1730,Grabów,kepinski,1730,3098470,Grabów nad Prosną,51.50596,18.11929,towns
+krakowskie,p-028,42,Gorlice,1802,Rzepiennik Strzyżewski,gorlicki,1802,759751,Rzepiennik Strzyżewski,49.80542,21.03599,rural
+poznanskie,p-044,75,Jarocin,1549,Żerków,jarocinski,1549,3080275,Żerków,52.06877,17.56349,towns
+krakowskie,p-034,56,Kraków,1168,Nowa Wieś Szlachecka,krakowski,1168,3090678,Nowa Wieś Szlachecka,50.02699,19.69728,rural
+krakowskie,p-030,56,Grybów,917,Korzenna,nowosadecki,917,768081,Korzenna,49.68635,20.84355,rural
+krakowskie,p-022,5,Bochnia,757,Lipnica Murowana,bochenski,757,766202,Lipnica Murowana,49.85928,20.52619,rural
+pomorskie,p-023,71,Chojnice,2260,Brusy,chojnicki,2260,3102488,Brusy,53.88446,17.71786,rural
+cieszynskie,p-079,55,Bielsko,1376,Chybie,bielski,1376,3101467,Chybie,49.90249,18.82756,rural
+cieszynskie,p-079,56,Bielsko,1283,Drogomyśl,bielski,1283,3100116,Drogomyśl,49.86964,18.75727,rural

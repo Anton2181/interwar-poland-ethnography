@@ -1,0 +1,8 @@
+powiat,county,towns,municipal_urban,short_urban,short_rural,source_minus_base,source_type,model_urban,model_minus_index,model_polish_pct,model_rc_pct,unchanged_town_polish_pct,unchanged_town_rc_pct,estimated_missing_city,indexed_city
+BIALSKI (BIAŁA PODLASKA),LUB.bialapodlaska,Biała Podlaska | Janów Podlaski | Terespol,23757.0,23638,92628,331.92881,eye,23570.51567,-186.48433,76.41192,54.40218,76.5124,54.42085,,
+RADZYŃSKI,LUB.radzynpodlaski,Radzyń | Międzyrzec,22128.0,22076,77013,426.60172,eye,21980.95757,-147.04243,46.42145,39.45008,46.42145,39.45008,,
+JĘDRZEJOWSKI,KIE.jedrzejow,Jędrzejów,12853.0,12857,95676,-1231.2714,ocr,13002.85846,149.85846,66.13418,65.13585,65.9874,64.99183,,
+MIECHOWSKI,KIE.miechow,Miechów | Proszowice | Słomniki,14879.0,14798,139776,1231.2714,eye,14680.12536,-198.87464,68.84714,67.48885,68.84714,67.48885,,
+NOWOTARSKI,KRA.nowytarg,Nowy Targ | Czarny Dunajec (wieś) | Zakopane (wieś),30892.0,26616,102878,5.0,ocr,26614.97232,-4277.02768,93.58722,88.17423,93.58656,88.17253,,
+BÓBRECKI,LWO.bobrka,Bobrka | Chodorów (m-ko ï,13087.0,12978,84146,0.0,residual,12978.0,-109.0,53.20757,36.65434,52.47342,36.65434,,
+PŁOCKI,WAR.plock,Płock | Wyszogród,37330.0,4572,90574,-32998.0,missing city,37570.0,240.0,74.97205,71.72744,,,32998.0,32777.0

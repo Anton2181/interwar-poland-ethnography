@@ -2,11 +2,9 @@
 
 One panel per group, one hue (as the progress map, so the two can be read
 side by side).  Within a panel:
-  dark dots   people in the group under every scenario (the per-locality
-              minimum over polish_max, best, minority_max and the two
-              Ukrainian / Belarusian splits; literal included),
-  light dots  people in the group under some scenarios but not all
-              (maximum minus minimum): what the scenarios disagree on.
+  Dark dots represent the minimum count across six scenarios, including
+  the literal baseline. Light dots represent the maximum minus the minimum.
+  Combined groups are added within each scenario first.
 The title gives the group's total in the mapped area: best estimate and the
 range over the scenarios.  Cities carried by the model alone (Warsaw, Wilno,
 Katowice, Chorzów) are single points.  The Wilno land and Upper Silesia
@@ -36,7 +34,7 @@ FIRM, SOFT = '#1757ac', '#84b9f3'       # reference blue ramp, steps 650 / 250
 PANELS = [(['pl'], 'Poles'), (['ukr'], 'Ukrainians (incl. Ruthenians)'), (['bel'], 'Belarusians'),
           (['polesian'], 'Polesians ("tutejsi")'), (['jew'], 'Jews'), (['de'], 'Germans'),
           (['lit'], 'Lithuanians'), (['ru', 'cz', 'other'], 'Russians, Czechs and others')]
-SCEN = ['literal', 'polish_max', 'best', 'minority_max', 'best_split_low', 'best_split_high']
+from scenario_ranges import panel_counts
 
 
 def disc_in(x, y, n, r, poly, rng):
@@ -93,8 +91,9 @@ def main():
         covered.plot(ax=ax, color='white', edgecolor='none')
         voivs.plot(ax=ax, color=RULE, linewidth=0.4)
         country.plot(ax=ax, color=INK2, linewidth=0.5)
-        lo = sum(L[f'low_{g}'] for g in gs).to_numpy()
-        hi = sum(L[f'high_{g}'] for g in gs).to_numpy()
+        counts = panel_counts(L, gs)
+        lo = counts.min(axis=1).to_numpy()
+        hi = counts.max(axis=1).to_numpy()
         for vals, col, s in ((hi - lo, SOFT, 0.45), (lo, FIRM, 0.35)):
             xs, ys = [], []
             for x, y, r, v, ar, poly in zip(X, Y, R, vals, AREA, POLY):
@@ -109,7 +108,7 @@ def main():
                     xs.append(a); ys.append(b)
             if xs:
                 ax.scatter(np.concatenate(xs), np.concatenate(ys), s=s, color=col, linewidths=0, alpha=0.85)
-        tots = {sc: sum(L[f'{sc}_{g}'] for g in gs).sum() for sc in SCEN}
+        tots = counts.sum().to_dict()
         best, a, b = tots['best'], min(tots.values()), max(tots.values())
         def k(v):
             return f'{v / 1e6:.2f} M' if v >= 1e6 else f'{v / 1e3:,.0f} k'
@@ -119,9 +118,9 @@ def main():
         ax.set_xlim(xmin - pad, xmax + pad); ax.set_ylim(ymin - pad, ymax + pad)
         ax.set_aspect('equal'); ax.set_axis_off()
     hand = [Line2D([], [], marker='o', linestyle='', markersize=4, color=FIRM,
-                   label='in the group under every scenario'),
+                   label='minimum count across scenarios'),
             Line2D([], [], marker='o', linestyle='', markersize=4, color=SOFT,
-                   label='in the group under some scenarios only')]
+                   label='difference between maximum and minimum')]
     if uncovered:
         hand.append(Line2D([], [], marker='s', linestyle='', markersize=7, color='#ececec',
                            label='no data: ' + ', '.join(p.title() for p in uncovered)))
@@ -129,18 +128,22 @@ def main():
                    handletextpad=0.3, labelcolor=INK)
 
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
-    n_loc, n_pw = len(L), (P.method != 'left out').sum()
-    fig.text(0.01, 1 - 0.12 / H, 'Interwar Poland around 1931: corrected estimate by locality (provisional)',
+    seats = (L.quality == 'gmina seat').sum()
+    cities = (L.quality == 'city centre').sum()
+    balances = (L.quality == 'city remainder').sum()
+    n_loc = len(L) - seats - cities - balances
+    national = pd.read_csv(os.path.join(ROOT, 'data', 'processed', 'model_v2_identity.csv')).best.sum()
+    fig.text(0.01, 1 - 0.12 / H, 'Interwar Poland around 1931 • Estimated population by locality',
              fontsize=16, fontweight='bold', va='top')
     fig.text(0.01, 1 - 0.52 / H,
-             f'{n_loc:,} localities in {n_pw} powiats, {total31 / 1e6:.1f} million people in 1931. Each locality\'s '
-             '1921 religion and declared nationality are re-estimated with the powiat model, which corrects for the '
-             'groups the censuses are known to under-count (religion as the anchor), and scaled to the model\'s 1931 '
-             'powiat totals, each locality growing from 1921 as its own gmina did where the 1931 gmina index has it. '
-             f'One dot = {DOT} people, spread around the locality (positions within it are '
-             'illustrative). Dark: counted in the group under every scenario; light: the people the scenarios '
-             'disagree on. Wilno land and Upper Silesia (no 1921 census): 1931 gminas, each spread over its own '
-             'area, with its powiat\'s composition. Lines: voivodeships, 1934.', fontsize=10, color=INK2, va='top', wrap=True)
+             f'{n_loc:,} settlements, {seats} gmina seats, {cities} city centres and {balances} city remainders in {L.powiat.nunique()} powiats. '
+             f'The map covers {total31 / 1e6:.2f} million people ({100 * total31 / national:.2f}% of the national estimate). '
+             'Panel percentages refer to the mapped population.\n'
+             f'Each dot represents {DOT} people. Dark dots show the minimum across scenarios. Light dots show '
+             'the additional population in the highest estimate. Dot positions are illustrative.\n'
+             'Estimates combine 1921 religion and nationality with 1931 district estimates and local growth where available. '
+             'Parts of Wilno and Upper Silesia use 1931 gmina totals. Lines show 1934 voivodeships.',
+             fontsize=10, color=INK2, va='top')
     fig.text(0.01, 0.06 / H, 'Sources: GUS, Skorowidz miejscowości RP (1921, by locality, OCR checked row by row); '
              'GUS, Skorowidz gmin RP 1931 (gmina growth; Wilno land, Upper Silesia); GUS, 1931 census (powiat religion, '
              'mother tongue);\nKiljański, Interwar Poland database (boundaries); GeoNames (CC BY). '

@@ -1,0 +1,8 @@
+vol,powiat,page,omit,keep,pop,evidence
+krakowskie,Dąbrowa,p-027,37,38,1228,City heading repeats the numbered Żabno row including 189 buildings
+pomorskie,Grudziądz,p-033,50,49,880,Continuation repeats Nowawieś including 113 buildings confirmed in index part 2 page 74
+poznanskie,Jarocin,p-047,80,79,266,Manor component repeats the whole Kretków estate in index part 2 page 27
+poznanskie,Kościan,p-054,76,75,476,Unlabelled continuation has zero buildings following Żelazno
+poznanskie,Ostrzeszów,p-085,70,71,128,Keep the legible village label and its coordinates for the repeated demographic vector
+poznanskie,Pleszew,p-092,63,62,493,Keep Karmin with 24 buildings confirmed in index part 2 page 27
+wolynskie,Równe,p-065,69,70,2368,Keep the manually corrected Symonów village with 434 buildings

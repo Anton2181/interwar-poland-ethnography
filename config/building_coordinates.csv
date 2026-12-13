@@ -1,0 +1,82 @@
+vol,powiat,page,row,source_name,label_ocr,name,pop,bld,previous,quality,section,part,page_index,unit,district,qid,modern,lat,lon,gap_m,similarity
+krakowskie,Dąbrowa,p-027,62,,z lubiczko .,Lubiczko,415.0,76.0,none,building match,rural,3,18,dabrowski,DĄBROWSKI,Q6695246,Lubiczko,50.2333,20.7833,1386.0165685332584,94.11764705882352
+krakowskie,Gorlice,p-028,40,Marciszewski,._ _ Marciszewski,Rzepiennik Marciszewski,852.0,158.0,none,building match,rural,3,20,gorlicki,GORLICKI,Q7385733,Rzepiennik Marciszewski,49.83067,21.00414,1211.846953066795,70.58823529411764
+krakowskie,Jasło,p-031,23,Raczał Doalnv,1 Raczał Doalnv,Bączal Dolny,573.0,114.0,none,building match,rural,3,20,jasielski,JASIELSKI,Q959692,Bączal Dolny,49.75888889,21.38694444,1130.01754486399,78.26086956521739
+krakowskie,Jasło,p-031,59,I hlica,35. I hlica,Łublica,512.0,101.0,none,building match,rural,3,21,jasielski,JASIELSKI,Q2921227,Lublica,49.80276,21.5142,1102.2696370734777,61.53846153846154
+krakowskie,Mielec,p-037,42,Jamv,zo. Jamv,Jamy,770.0,145.0,none,building match,rural,3,25,mielecki,MIELECKI,Q6148354,Jamy,50.23333333,21.2,1078.575983255625,75.0
+krakowskie,Mielec,p-037,60,Gr Partonia,Gr Partonia,Partynia,736.0,148.0,none,building match,rural,3,26,mielecki,MIELECKI,Q7141180,Partynia,50.21666667,21.28333333,1468.9410509906259,77.77777777777779
+krakowskie,Nowy Sącz,p-041,21,LEZ,34. LEZ,Łęg,369.0,57.0,none,building match,rural,3,28,nowosadecki,NOWOSĄDECKI,Q28676433,Łęg,49.54,20.481111111,1638.7841827885854,66.66666666666667
+krakowskie,Nowy Sącz,p-042,56,Romi,37.Romi,Rogi,285.0,43.0,none,building match,rural,3,29,nowosadecki,NOWOSĄDECKI,Q5191457,Rogi,49.581944444,20.547777777,1185.2637199504472,75.0
+krakowskie,Tarnów,p-051,21,Nowadworze,. 28. Nowadworze,Nowodworze,215.0,31.0,none,building match,rural,3,32,tarnowski,TARNOWSKI,Q7066822,Nowodworze,49.9667,20.9833,1033.3501701782716,90.0
+lwowskie,Brzozów,p-018,40,,20. lzdebki,Izdebki,3312.0,664.0,none,building match,rural,3,36,brzozowski,BRZOZOWSKI,Q5191976,Izdebki,49.76666667,22.1,2791.2814064626837,85.71428571428572
+lwowskie,Lisko,p-035,34,BIE Sukowale,BIE Sukowale,Sukowate,401.0,64.0,none,building match,rural,3,44,leski,LESKI,Q9347972,Sukowate,49.341944444,22.203333333,2729.151567676066,73.6842105263158
+lwowskie,Lisko,p-035,49,SU. Weilina,SU. Weilina,Wetlina,805.0,135.0,none,building match,rural,3,44,leski,LESKI,Q2451717,Wetlina,49.14792,22.47734,4157.078924848429,75.0
+lwowskie,Rawa Ruska,p-048,42,Hula Obedyńska,15. Hula Obedyńska,Huta Obedyńska,367.0,60.0,none,building match,rural,3,51,rawski,RAWSKI (RAWA RUSKA),Q4152984,Huta Obedyńska,50.165833333,23.505,2562.5115618380205,92.3076923076923
+lwowskie,Rawa Ruska,p-048,46,J3 Kamienna Góra,J3 Kamienna Góra,Kamienna Góra,738.0,152.0,none,building match,rural,3,51,rawski,RAWSKI (RAWA RUSKA),Q4211114,Kamienna Góra,50.132777777,23.651944444,3402.455567760974,96.0
+lwowskie,Rzeszów,p-053,1,Przewrolhie,50. Przewrolhie,Przewrotne,1950.0,407.0,none,building match,rural,3,54,rzeszowski,RZESZOWSKI,Q967404,Przewrotne,50.21939,21.94412,3838.881770829655,76.19047619047619
+lwowskie,Sambor,p-053,50,Burczyce Now,- 12. Burczyce Now,Burczyce Nowe,211.0,34.0,none,building match,rural,3,54,samborski,SAMBORSKI,Q4326332,Burczyce Nowe,49.631111111,23.287222222,1282.2112545828872,95.65217391304348
+lwowskie,Sanok,p-056,0,Y. Jaćmniecz,2Y. Jaćmniecz mb,Jaćmierz (m-to),620.0,103.0,none,building match,rural,3,56,sanocki,SANOCKI,Q5191507,Jaćmierz,49.61666667,22.01666667,544.0075102554426,77.77777777777779
+lwowskie,Sanok,p-056,28,"Mrzygłód, mi-ti","55. Mrzygłód, mi-ti-",Mrzygłód (m-to),675.0,142.0,none,building match,rural,3,56,sanocki,SANOCKI,Q2031331,Mrzygłód,49.61667,22.26667,1260.2994430234992,80.0
+lwowskie,Sokai,p-058,35,Nuśrnice,46. Nuśrnice,Nuśmice,441.0,97.0,none,building match,rural,3,57,sokalski,SOKALSKI,Q4321529,Nuśmice,50.565555555,24.119444444,1274.385025462505,80.0
+lwowskie,Tarnobrzeg,p-063,17,Jadarhy,10. Jadarhy,Jadachy,967.0,206.0,none,building match,rural,3,58,tarnobrzeski,TARNOBRZESKI,Q2296535,Jadachy,50.49447,21.67429,2202.770003432181,85.71428571428572
+lwowskie,Żółkiew,p-064,7,Kulików miko,2 Kulików miko,Kulików (m-ko),2886.0,533.0,none,building match,towns,3,60,zolkiewski,ŻÓŁKIEWSKI,Q1020037,Kulików,49.979166666,24.076111111,1126.4546073989777,77.77777777777779
+lwowskie,Żółkiew,p-064,34,Firebeńce,19. Firebeńce,Hrebeńce,586.0,115.0,none,building match,rural,3,60,zolkiewski,ŻÓŁKIEWSKI,Q4148271,Hrebeńce,49.976944444,24.114722222,1664.2881850850767,82.35294117647058
+lwowskie,Żółkiew,p-065,15,Sirzemierń,57. Sirzemierń,Strzemień,719.0,122.0,none,building match,rural,3,61,zolkiewski,ŻÓŁKIEWSKI,Q4443850,Strzemień,50.199444444,24.218611111,1050.0965972275658,84.21052631578947
+pomorskie,Chełmno,p-022,49,Livienek,1130. Livienek,Lipienek,231.0,14.0,none,estate proxy,manor,2,71,chelminski,CHEŁMIŃSKI,Q6556413,Lipienek,53.26638889,18.6575,1787.5015396441177,87.5
+pomorskie,Chełmno,p-022,53,Maoszcz,132. Maoszcz,Mgoszcz,274.0,11.0,none,estate proxy,manor,2,71,chelminski,CHEŁMIŃSKI,Q6826845,Mgoszcz,53.30416667,18.73083333,2503.673493593627,85.71428571428572
+pomorskie,Chojnice,p-023,70,,l gorzyskowy,Borzyszkowy,454.0,46.0,none,building match,rural,2,71,chojnicki,CHOJNICKI,Q2845005,Borzyszkowy,54.03222222,17.375,1098.3005853006975,81.81818181818181
+pomorskie,Chojnice,p-024,93,Kurcze WICI,"39, Kurcze WICI",Kurcze,389.0,59.0,none,building match,rural,2,72,chojnicki,CHOJNICKI,Q944380,Kurcze,53.74201,18.00282,2985.082247142192,75.0
+pomorskie,Chojnice,p-027,0,Czemica,6.Czemica,Czernica,146.0,14.0,none,estate proxy,manor,2,72,chojnicki,CHOJNICKI,Q4977223,Czernica,53.84166667,17.64333333,2886.48984671167,80.0
+pomorskie,Grudziądz,p-033,2,Riałvbór,«41. Riałvbór,Białybór,287.0,57.0,none,building match,rural,2,74,grudziadzki,GRUDZIĄDZKI,Q4902895,Biały Bór,53.3957,18.7387,890.2426920869906,75.0
+pomorskie,Kartuzy,p-039,37,Nowawieś,58. Nowawieś,Nowawieś,261.0,32.0,none,building match,rural,2,76,kartuski,KARTUSKI,Q7066191,Nowa Wieś,54.25166667,17.92722222,2263.6270441410716,100.0
+pomorskie,Kartuzy,p-042,36,Małkowo m WRA www.,19. Małkowo m WRA www. p,Małkowo,187.0,15.0,none,estate proxy,manor,2,77,kartuski,KARTUSKI,Q589502,Małkowo,54.371083,18.3328877,1493.2592225920903,66.66666666666667
+pomorskie,Kartuzy,p-043,7,"Warzenko NE""TJ a B ---gor","36. Warzenko NE""TJ a B ---gor--—-",Warzenko,149.0,16.0,none,estate proxy,manor,2,77,kartuski,KARTUSKI,Q4977514,Warzenko,54.42505,18.35896,1828.5139328462496,64.0
+pomorskie,Lubawa,p-049,7,Łekarty 1UWU: A,35. Łekarty 1UWU: A 4,Lekarty,538.0,83.0,none,building match,rural,2,79,lubawski,LUBAWSKI,Q6520569,Lekarty,53.4833,19.5,2592.430015667126,77.77777777777779
+pomorskie,Lubawa,p-050,31,Tylice wicx,85. Tylice wicx,Tylice,679.0,87.0,none,building match,rural,2,79,lubawski,LUBAWSKI,Q1710224,Tylice,53.4333,19.6667,1025.456817368558,75.0
+pomorskie,Lubawa,p-050,43,Balówi,[53 wielkie Balówi,Wielkie Bałówki,445.0,70.0,none,building match,rural,2,79,lubawski,LUBAWSKI,Q7999038,Wielkie Bałówki,53.4167,19.4833,1186.490994186861,96.2962962962963
+pomorskie,Lubawa,p-050,56,Zielkowo WwIES,koo. Zielkowo WwIES | ),Zielkowo,620.0,65.0,none,building match,rural,2,79,lubawski,LUBAWSKI,Q8071568,Zielkowo,53.6,19.7333,2781.4984934690106,76.19047619047619
+pomorskie,Lubawa,p-051,0,X7. Czachówki,X7. Czachówki,Czachówki,217.0,16.0,none,estate proxy,manor,2,80,lubawski,LUBAWSKI,Q5201447,Czachówki,53.5144,19.3808,1445.7008297855882,94.73684210526316
+pomorskie,Świecie,p-061,57,Ciemnik,21. Ciemnik,Ciemniki,445.0,76.0,none,building match,rural,2,84,swiecki,ŚWIECKI,Q5119624,Ciemniki,53.508530555,18.5395,1303.6139142416155,93.33333333333333
+pomorskie,Świecie,p-062,6,Duże Zajączkowo,33. Duże Zajączkowo,Wielkie Zajączkowo,215.0,31.0,none,building match,rural,2,85,swiecki,ŚWIECKI,Q7999055,Wielkie Zajączkowo,53.55,18.75,1736.8827537365003,70.96774193548387
+pomorskie,Świecie,p-064,80,Wielki Konopat Niemiecki,[140. Wielki Konopat Niemiecki,Wielki Konopat,237.0,58.0,none,building match,rural,2,85,swiecki,ŚWIECKI,Q7999028,Wielki Konopat,53.4,18.3667,1537.142304022053,74.28571428571429
+pomorskie,Toruń,p-073,13,Przeczno (Przeczmno,"45, Przeczno (Przeczmno) s",Przeczno,220.0,10.0,none,estate proxy,manor,2,89,torunski,TORUŃSKI,Q739246,Przeczno,53.150555555,18.476944444,1357.0804685016185,64.0
+pomorskie,Toruń,p-073,41,Warszewice A,57. Warszewice A,Warszewice,261.0,12.0,none,estate proxy,manor,2,89,torunski,TORUŃSKI,Q945553,Warszewice,53.171388888,18.534444444,1820.1678617769312,95.23809523809523
+pomorskie,Tuchola,p-075,0,Żelno A,56. Żelno A,Żalno,746.0,91.0,none,building match,rural,2,90,tucholski,TUCHOLSKI,Q8083072,Żalno,53.6,17.7667,3321.812439652711,72.72727272727273
+pomorskie,Wejherowo,p-080,92,Łeżyce FIIWU www,27. Łeżyce FIIWU www py,Łęźyće,457.0,52.0,none,building match,rural,2,80,morski,MORSKI,Q1950696,Łężyce,54.51667,18.36667,3693.2457650138535,60.0
+pomorskie,Wejherowo,p-080,99,"Milwino KOla, osuaa","28. Milwino KOla, osuaa",Milwino,397.0,39.0,none,building match,rural,2,80,morski,MORSKI,Q2683231,Milwino,54.51944,18.13167,2136.1076036684867,60.86956521739131
+pomorskie,Wejherowo,p-081,17,"Pobłocie ik, osada","33, Pobłocie ik, osada)",Pobłocie,559.0,62.0,none,building match,rural,2,81,morski,MORSKI,Q130000,Pobłocie,54.46861111,18.0725,2515.223736790038,88.88888888888889
+pomorskie,Wejherowo,p-081,26,Przetoczyno s m s Z,"34, Przetoczyno s m s Z ,",Przetoczyno,450.0,62.0,none,building match,rural,2,81,morski,MORSKI,Q4978242,Przetoczyno,54.52138889,18.205,3200.7609432420795,84.61538461538461
+pomorskie,Wejherowo,p-082,36,Dargolewo j ma uaa=y *—=n,"7, Dargolewo j ma uaa=y *—=n-- j s",Dargolewo,124.0,10.0,none,estate proxy,manor,2,81,morski,MORSKI,Q5222644,Dargolewo,54.46916667,18.02777778,1520.4073559681685,69.23076923076923
+poznanskie,Gniezno,p-034,61,Bl. Przysieka,Bl. Przysieka,Przysieka,248.0,10.0,none,estate proxy,manor,2,22,gnieznienski,GNIEŹNIEŃSKI,Q7253699,Przysieka,52.65888889,17.5275,1451.3162093363007,90.0
+poznanskie,Międzychód,p-067,18,Mnichv,21. Mnichv,Mnichy,348.0,30.0,none,estate proxy,manor,2,37,miedzychodzki,MIĘDZYCHODZKI,Q6885989,Mnichy,52.5416,15.98229,1698.2450355119752,83.33333333333334
+poznanskie,Mogilno,p-068,36,Gnłahki,17. Gnłahki,Gołąbki,320.0,44.0,none,building match,rural,2,38,mogilenski,MOGILEŃSKI,Q5590383,Gołąbki,52.64111111,17.75055556,508.2704121136533,71.42857142857143
+poznanskie,Poznań,p-094,59,Kieim,"37. Kieim „, .",Kicin,438.0,53.0,none,building match,rural,2,47,poznanski,POZNAŃSKI,Q6404166,Kicin,52.45,17.01666667,2081.2887549509437,60.0
+poznanskie,Strzelno,p-106,80,Siemion,4. Siemion,Siemionki,201.0,13.0,far,estate proxy,manor,2,40,mogilenski,MOGILEŃSKI,Q7510996,Siemionki,52.5868,18.3211,947.805880518696,87.5
+poznanskie,Wągrowiec,p-131,79,Wwsnka,142 Wwsnka,Wysoka,153.0,25.0,none,building match,rural,2,60,wagrowiecki,WĄGROWIECKI,Q9380212,Wysoka,52.6167,17.25,2255.9774309153054,66.66666666666667
+poznanskie,Witkowo,p-135,16,Prymasowskie,. Prymasowskie,Ostrowite Prymasowskie,303.0,35.0,none,building match,rural,2,20,gnieznienski,GNIEŹNIEŃSKI,Q7107820,Ostrowite Prymasowskie,52.51666667,17.86666667,1346.0506383746185,72.72727272727273
+poznanskie,Witkowo,p-135,48,Wieranicagy,73. Wieranicagy,Wierzbiczany,241.0,40.0,none,building match,rural,2,21,gnieznienski,GNIEŹNIEŃSKI,Q9373303,Wierzbiczany,52.5167,17.7,1246.7498367315322,69.56521739130434
+poznanskie,Wolsztyn,p-137,68,Machv,40. Machv,Mochy,1350.0,248.0,none,building match,rural,2,62,wolsztynski,WOLSZTYŃSKI,Q2467240,Mochy,52.0,16.16666667,3142.6151585320163,60.0
+poznanskie,Września,p-140,5,Rahin,1 Rahin,Babin,271.0,34.0,none,building match,rural,2,63,wrzesinski,WRZESIŃSKI,Q4837892,Babin,52.33111111,17.87972222,1550.567798421354,60.0
+poznanskie,Wyrzysk,p-143,55,Tzieoniarnia,24 Tzieoniarnia,Dziegciarnia,319.0,36.0,none,building match,rural,2,64,wyrzyski,WYRZYSKI,Q5319765,Dziegciarnia,53.28333333,17.41666667,2767.845549200876,75.0
+poznanskie,Wyrzysk,p-144,16,Kijaszkowo mtaź,42. Kijaszkowo mtaź a,Kijaszkowo,320.0,38.0,none,building match,rural,2,65,wyrzyski,WYRZYSKI,Q978506,Kijaszkowo,53.21028,17.16982,2418.9060184144773,83.33333333333334
+poznanskie,Wyrzysk,p-144,57,Qlszewka wieś A,66. Qlszewka wieś A,Olszewka,427.0,38.0,none,building match,rural,2,65,wyrzyski,WYRZYSKI,Q7088638,Olszewka,53.15,17.55,1691.5551495355978,66.66666666666667
+poznanskie,Żnin,p-150,69,Szlacheckie,- |... . Szlacheckie,Grochowiska Szlacheckie,347.0,19.0,none,estate proxy,manor,2,68,zninski,ŻNIŃSKI,Q5609965,Grochowiska Szlacheckie,52.735277777,17.694444444,872.2549297434654,66.66666666666667
+stanislawowskie,Dolina,p-016,11,JI. Debelówka,JI. Debelówka,Debelówka,149.0,25.0,none,building match,rural,3,61,dolinski,DOLIŃSKI,Q131378899,Debelówka,49.001666666,23.927222222,1744.8741206271175,90.0
+stanislawowskie,Dolina,p-016,22,,22. llemnia,Ilemnia,1021.0,188.0,none,building match,rural,3,61,dolinski,DOLIŃSKI,Q4199228,Iłemnia,48.850833333,23.989444444,3089.0888119300585,85.71428571428572
+stanislawowskie,Dolina,p-016,42,Miz u ń No,42. Miz u ń No wy,Mizuń Nowy,129.0,20.0,none,building match,rural,3,61,dolinski,DOLIŃSKI,Q4326706,Mizuń Nowy,48.891111111,23.832777777,4604.148588995545,100.0
+stanislawowskie,Dolina,p-016,72,ÓW cej,07. 3 ta ik ÓW cej,Stańkowce,372.0,69.0,none,building match,rural,3,61,dolinski,DOLIŃSKI,Q4439467,Stańkowce,48.997222222,23.798055555,676.1016088490511,77.77777777777779
+stanislawowskie,Kołomyja,p-021,14,,18. lwanowce,Iwanowce,1558.0,313.0,none,building match,rural,3,63,kolomyjski,KOŁOMYJSKI,Q4196782,Iwanowce,48.575833333,24.8425,3295.6094111589096,87.5
+stanislawowskie,Kołomyja,p-021,29,Osiapkowce,33. Osiapkowce,Ostapkowce,954.0,186.0,none,building match,rural,3,64,kolomyjski,KOŁOMYJSKI,Q4338532,Ostapkowce,48.590555555,25.280555555,1041.9127263906953,90.0
+stanislawowskie,Kosów,p-022,33,Chomczyu,5. Chomczyu,Chomczyn,2798.0,629.0,none,building match,rural,3,64,kosowski,KOSOWSKI (KOSÓW HUCULSKI),Q4497783,Chomczyn,48.383888888,25.149722222,4975.7775592214675,87.5
+stanislawowskie,Rohatyn,p-025,40,Martynów Slary,51. Martynów Slary,Martynów Stary,591.0,109.0,none,building match,rural,3,66,rohatynski,ROHATYŃSKI,Q4441099,Martynów Stary,49.206666666,24.566111111,1527.937341321316,92.3076923076923
+stanislawowskie,Stanisławów,p-029,52,,54. $ubotów,Sobotów,430.0,60.0,none,building match,rural,3,68,stanislawowski,STANISŁAWOWSKI,Q4445001,Sobotów,49.186111111,24.575555555,2361.473911830356,76.92307692307692
+tarnopolskie,Czortków,p-021,49,IByczkowce | ama,6. IByczkowce | ama,Byczkowce,1446.0,236.0,none,building match,rural,3,75,czortkowski,CZORTKOWSKI,Q4101330,Byczkowce,49.099722222,25.7125,3486.1843471424277,81.81818181818181
+tarnopolskie,Czortków,p-021,67,O. Romaszówka,O. Romaszówka,Romaszówka,1180.0,222.0,none,building match,rural,3,75,czortkowski,CZORTKOWSKI,Q4397536,Romaszówka,49.086111111,25.592777777,2565.7027392652926,95.23809523809523
+tarnopolskie,Kamionka Strumiłowa,p-024,70,Żuratyn WY BS. LIB I,60. Żuratyn WY BS. LIB I,Żuratyn,569.0,112.0,none,building match,rural,3,76,kamionecki,KAMIONECKI,Q4181864,Żuratyn,49.941666666,24.600833333,1810.244763472399,63.63636363636363
+tarnopolskie,Tarnopol,p-032,39,Dolny,30. lwaczów Dolny,Iwaczów Dolny,814.0,161.0,none,building match,rural,3,80,tarnopolski,TARNOPOLSKI,Q4196988,Iwaczów Dolny,49.645833333,25.548333333,2203.2701103898944,91.66666666666666
+tarnopolskie,Tarnopol,p-033,10,Stlechnikowce,71. Stlechnikowce,Stechnikowce,1237.0,206.0,none,building match,rural,3,81,tarnopolski,TARNOPOLSKI,Q4441477,Stechnikowce,49.648611111,25.657222222,3929.4209122750344,96.0
+tarnopolskie,Tarnopol,p-033,20,G1. Zaslawie,G1. Zaslawie,Zastawie,790.0,148.0,none,building match,rural,3,81,tarnopolski,TARNOPOLSKI,Q4188249,Zastawie,49.446388888,25.704166666,1392.88216066898,82.35294117647058
+tarnopolskie,Trembowla,p-034,40,,10. tłlumniska,Humniska,877.0,194.0,none,building match,rural,3,81,trembowelski,TREMBOWELSKI,Q4152098,Humniska,49.278055555,25.653611111,1189.4367721380072,77.77777777777779
+tarnopolskie,Trembowla,p-035,3,A2. Zubów,A2. Zubów,Zubów,813.0,148.0,none,building match,rural,3,82,trembowelski,TREMBOWELSKI,Q4194386,Zubów,49.302222222,25.625555555,1130.3619304376987,90.9090909090909
+tarnopolskie,Zbaraż,p-037,68,Zbaraż Slary,_59. Zbaraż Slary,Zbaraż Stary,1130.0,214.0,none,building match,rural,3,83,zbaraski,ZBARASKI,Q4441050,Zbaraż Stary,49.651223044,25.746313684,2262.2259171494275,90.9090909090909
+tarnopolskie,Złoczów,p-040,47,K Ćużów,1K Ćużów,Czyżów,668.0,126.0,none,building match,rural,3,84,zloczowski,ZŁOCZOWSKI,Q4515774,Czyżów,49.695555555,24.938611111,2096.425253836422,66.66666666666667

@@ -1,0 +1,664 @@
+volume,table,powiat,ocr_name,match,area,sex,category,n,status,page
+Woj_lwowskie,11,?,,,total,r,total,15486.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,rc,6347.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,gc,5166.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,orth,13.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_aug,7.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_ref,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_unsp,24.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ochr,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,jew,3918.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,undet,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,notgiven,3.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,total,7435.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,rc,2938.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,gc,2618.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,orth,7.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_aug,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_ref,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_uni,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_unsp,15.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ochr,3.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,jew,1849.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,undet,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,notgiven,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,total,8051.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,rc,3409.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,gc,2548.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,orth,6.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_aug,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_ref,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_uni,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_unsp,9.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ochr,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,jew,2069.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,undet,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,notgiven,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,total,69521.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,rc,16061.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,gc,31520.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,orth,14.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_aug,342.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_ref,20.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_uni,7.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ev_unsp,383.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,ochr,66.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,jew,1064.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,onchr,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,undet,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,r,notgiven,43.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,total,34200.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,rc,7416.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,gc,25353.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,orth,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_aug,187.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_ref,11.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ev_unsp,185.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,ochr,35.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,jew,57.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,onchr,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,undet,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,m,notgiven,13.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,total,3532.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,rc,8345.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,gc,25967.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,orth,10.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_aug,185.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_ref,9.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_uni,7.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ev_unsp,198.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,ochr,31.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,jew,547.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,onchr,3.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,undet,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?,,,total,k,notgiven,25.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,total,148028.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,rc,83652.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,gc,52238.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,orth,64.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,ev_aug,34.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,ev_ref,11.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,ev_unsp,48.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,ochr,18.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,jew,11721.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,onchr,1.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,undet,5.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,r,notgiven,236.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,total,70635.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,rc,39045.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,gc,25844.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,orth,39.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,ev_aug,14.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,ev_ref,6.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,ev_unsp,22.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,ochr,7.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,jew,5549.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,undet,4.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,m,notgiven,105.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,total,77393.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,rc,44607.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,gc,26394.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,orth,25.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,ev_aug,20.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,ev_ref,5.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,ev_unsp,26.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,ochr,11.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,jew,6172.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,onchr,1.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,undet,1.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,total,k,notgiven,131.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,total,26382.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,rc,14420.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,gc,3469.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,orth,38.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,ev_aug,22.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,ev_ref,9.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,ev_unsp,37.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,ochr,6.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,jew,8356.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,undet,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,r,notgiven,20.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,total,12.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,rc,6356.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,gc,1573.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,orth,24.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,ev_aug,8.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,ev_ref,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,ev_unsp,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,ochr,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,jew,3906.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,undet,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,m,notgiven,8.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,total,14481.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,rc,64.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,gc,1896.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,orth,14.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,ev_aug,14.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,ev_ref,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,ev_unsp,22.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,ochr,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,jew,4450.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,undet,8001.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban,k,notgiven,12.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,total,22195.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,rc,12594.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,gc,3200.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,orth,38.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,ev_aug,22.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,ev_ref,9.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,ev_unsp,33.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,ochr,2.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,jew,6272.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,undet,5.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,r,notgiven,20.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,total,9978.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,rc,5565.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,gc,1453.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,orth,24.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,ev_aug,8.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,ev_ref,5.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,ev_unsp,13.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,ochr,1.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,jew,2897.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,undet,4.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,m,notgiven,8.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,total,12217.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,rc,7029.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,gc,1747.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,orth,14.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,ev_aug,14.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,ev_ref,4.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,ev_unsp,20.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,ochr,1.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,jew,3375.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,undet,1.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,urban20k,k,notgiven,12.0,ocr,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,total,121646.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,rc,69232.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,gc,48769.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,orth,26.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,ev_aug,12.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,ev_ref,2.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,ev_unsp,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,ochr,12.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,jew,3365.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,onchr,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,undet,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,r,notgiven,210.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,total,58734.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,rc,32689.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,gc,24271.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,orth,15.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,ev_aug,6.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,ev_ref,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,ev_unsp,7.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,ochr,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,jew,1643.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,onchr,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,undet,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,m,notgiven,97.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,total,62912.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,rc,36543.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,gc,24498.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,orth,11.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,ev_aug,6.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,ev_ref,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,ev_uni,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,ev_unsp,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,ochr,7.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,jew,1922.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,onchr,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,undet,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAROSŁAWSKI,Jarosłgw,pop_exact,rural,k,notgiven,11.0,ocr_unverified,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,total,86762.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,rc,18394.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,gc,62783.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,orth,45.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,ev_aug,204.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,ev_ref,21.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,ev_uni,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,ev_unsp,60.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,ochr,30.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,jew,5161.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,r,notgiven,63.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,total,41771.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,rc,8556.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,gc,30511.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,orth,23.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,ev_aug,103.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,ev_ref,9.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,ev_uni,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,ev_unsp,31.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,ochr,18.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,jew,2490.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,m,notgiven,29.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,total,44991.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,rc,9838.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,gc,32272.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,orth,22.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,ev_aug,101.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,ev_ref,12.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,ev_unsp,29.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,ochr,12.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,jew,2671.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,total,k,notgiven,34.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,total,12367.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,rc,2991.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,gc,6049.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,orth,22.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,ev_aug,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,ev_ref,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,ev_uni,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,ev_unsp,5.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,ochr,4.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,jew,3291.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,r,notgiven,3.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,total,5883.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,rc,1346.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,gc,2961.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,orth,7.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,ev_aug,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,ev_ref,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,ev_uni,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,ev_unsp,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,ochr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,jew,1564.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,m,notgiven,3.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,total,6484.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,rc,1645.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,gc,3088.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,orth,15.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,ev_aug,1.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,ev_ref,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,ev_unsp,4.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,ochr,4.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,jew,1727.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,urban,k,notgiven,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,total,74395.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,rc,15403.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,gc,56734.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,orth,23.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,ev_aug,203.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,ev_ref,21.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,ev_unsp,55.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,ochr,26.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,jew,1870.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,r,notgiven,60.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,total,35888.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,rc,7210.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,gc,27550.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,orth,16.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,ev_aug,103.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,ev_ref,9.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,ev_unsp,30.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,ochr,18.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,jew,926.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,m,notgiven,26.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,total,38507.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,rc,8193.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,gc,29184.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,orth,7.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,ev_aug,100.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,ev_ref,12.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,ev_unsp,25.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,ochr,8.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,jew,944.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,JAWOROWSKI,Jaworów .. . . . I,pop_exact,rural,k,notgiven,34.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,total,69565.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,rc,63999.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,gc,87.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,orth,4.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,ev_aug,67.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,ev_ref,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,ev_unsp,10.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,ochr,4.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,jew,5091.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,undet,4.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,r,notgiven,296.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,total,33658.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,rc,30946.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,gc,46.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,orth,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,ev_aug,32.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,ev_ref,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,ev_unsp,7.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,ochr,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,jew,2483.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,undet,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,m,notgiven,140.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,total,35907.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,rc,33053.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,gc,41.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,orth,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,ev_aug,35.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,ev_ref,2.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,ev_unsp,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,ochr,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,jew,2608.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,undet,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,total,k,notgiven,156.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,total,6765.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,rc,3756.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,gc,27.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,orth,2.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,ev_aug,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,ev_ref,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,ev_unsp,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,ochr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,jew,2946.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,r,notgiven,33.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,total,3196.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,rc,1754.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,gc,13.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,orth,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,ev_aug,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,ev_ref,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,ev_unsp,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,ochr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,jew,1411.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,m,notgiven,17.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,total,3569.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,rc,2002.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,gc,14.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,orth,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,ev_aug,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,ev_ref,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,ev_unsp,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,ochr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,jew,1535.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,urban,k,notgiven,16.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,total,62800.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,rc,60243.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,gc,60.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,orth,2.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,ev_aug,67.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,ev_ref,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,ev_unsp,9.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,ochr,4.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,jew,2145.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,undet,4.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,r,notgiven,263.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,total,30462.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,rc,29192.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,gc,33.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,orth,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,ev_aug,32.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,ev_ref,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,ev_unsp,7.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,ochr,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,jew,1072.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,undet,1.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,m,notgiven,123.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,total,32338.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,rc,31051.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,gc,27.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,orth,2.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,ev_aug,35.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,ev_ref,2.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,ev_unsp,2.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,ochr,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,jew,1073.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,undet,3.0,ocr,p068.json
+Woj_lwowskie,11,KOLBUSZOWSKI,' Kolbuszowa,pop_exact,rural,k,notgiven,140.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,total,113387.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,rc,91189.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,gc,10880.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,orth,4252.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,ev_aug,27.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,ev_ref,8.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,ev_unsp,8.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,ochr,182.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,jew,6521.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,onchr,10.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,undet,19.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,r,notgiven,291.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,total,53700.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,rc,43078.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,gc,5149.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,orth,2038.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,ev_aug,13.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,ev_ref,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,ev_unsp,6.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,ochr,92.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,jew,3172.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,onchr,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,undet,13.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,m,notgiven,129.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,total,59687.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,rc,48111.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,gc,5731.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,orth,2214.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,ev_aug,14.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,ev_ref,3.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,ev_unsp,2.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,ochr,90.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,jew,3349.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,onchr,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,undet,6.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,total,k,notgiven,162.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,total,14247.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,rc,10461.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,gc,233.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,orth,16.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,ev_aug,13.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,ev_ref,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,ev_unsp,8.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,ochr,7.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,jew,3484.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,r,notgiven,20.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,total,6601.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,rc,4777.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,gc,99.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,orth,12.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,ev_aug,7.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,ev_ref,3.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,ev_unsp,6.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,ochr,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,jew,1685.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,m,notgiven,7.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,total,7646.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,rc,5684.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,gc,134.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,orth,4.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,ev_aug,6.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,ev_ref,2.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,ev_unsp,2.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,ochr,2.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,jew,1799.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,onchr,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,undet,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,urban,k,notgiven,13.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,total,99140.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,rc,80728.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,gc,10647.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,orth,4236.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,ev_aug,14.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,ev_ref,3.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,ev_unsp,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,ochr,175.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,jew,3037.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,onchr,10.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,undet,19.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,r,notgiven,271.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,total,47099.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,rc,38301.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,gc,5050.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,orth,2026.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,ev_aug,6.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,ev_ref,2.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,ev_unsp,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,ochr,87.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,jew,1487.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,onchr,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,undet,13.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,m,notgiven,122.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,total,52041.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,rc,42427.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,gc,5597.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,orth,2210.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,ev_aug,8.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,ev_ref,1.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,ev_unsp,0.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,ochr,88.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,jew,1550.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,onchr,5.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,undet,6.0,ocr,p068.json
+Woj_lwowskie,11,KROŚNIEŃSKI,"Krosno ..,.. TF",pop_exact,rural,k,notgiven,149.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,total,111575.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,rc,18209.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,gc,81544.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,orth,44.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,ev_aug,590.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,ev_ref,58.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,ev_uni,1.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,ev_unsp,25.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,ochr,89.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,jew,10916.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,onchr,9.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,undet,4.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,r,notgiven,86.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,total,54382.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,rc,8769.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,gc,39881.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,orth,28.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,ev_aug,306.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,ev_ref,29.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,ev_uni,1.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,ev_unsp,10.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,ochr,39.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,jew,5275.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,onchr,3.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,undet,2.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,m,notgiven,39.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,total,57193.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,rc,9440.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,gc,41663.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,orth,16.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,ev_aug,284.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,ev_ref,29.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,ev_uni,0.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,ev_unsp,15.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,ochr,50.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,jew,5641.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,onchr,6.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,undet,2.0,ocr,p068.json
+Woj_lwowskie,11,LESKI,Łesko . ..... 1,pop_exact,total,k,notgiven,47.0,ocr,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,total,7912.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,rc,1775.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,gc,1793.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,orth,3.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,ev_aug,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,ev_ref,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,ev_uni,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,ev_unsp,5.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,ochr,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,jew,4326.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,onchr,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,undet,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,r,notgiven,6.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,total,362.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,rc,78.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,gc,812.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,orth,3.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,ev_aug,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,ev_ref,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,ev_uni,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,ev_unsp,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,ochr,3.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,jew,2922.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,onchr,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,undet,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,m,notgiven,4.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,total,4287.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,rc,994.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,gc,981.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,orth,0.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,ev_aug,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,ev_ref,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,ev_uni,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,ev_unsp,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,ochr,1.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,jew,2304.0,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,onchr,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,undet,,ocr_unverified,p068.json
+Woj_lwowskie,11,?esko,Łesko . ..... 1,,total,k,notgiven,2.0,ocr_unverified,p068.json

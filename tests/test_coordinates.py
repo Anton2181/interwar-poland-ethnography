@@ -1,0 +1,248 @@
+"""Cross-check reviewed coordinates with the 1931 index and 1934 geography."""
+from pathlib import Path
+import sys
+import unittest
+
+import geopandas as gpd
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from gmina_growth import key, unit_of, voiv_key
+
+
+class ReviewedCoordinates(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.fixes = pd.read_csv(ROOT / 'config/settlement_coordinates.csv')
+
+    def test_unique_sources(self):
+        self.assertFalse(self.fixes.duplicated(['vol', 'page', 'row']).any())
+        self.assertTrue(self.fixes.geonameid.is_unique)
+
+    def test_index(self):
+        files = (ROOT / 'data/processed/gmin1931').glob('gminy_cz*.csv')
+        towns = pd.concat(map(pd.read_csv, files))
+        for f in self.fixes.itertuples():
+            rows = towns[(towns.section == f.section) & (towns.unit == f.unit) & (towns.pop21 == f.index_pop21)]
+            self.assertIn(key(f.name), rows.name.map(key).values, f.name)
+
+    def test_grabow_export(self):
+        rows = pd.read_csv(ROOT / 'data/processed/localities_1931_downscaled.csv',
+                           usecols=['vol', 'powiat_1921', 'name', 'pop21', 'powiat', 'voiv'])
+        town = rows[(rows.vol == 'poznanskie') & (rows.powiat_1921 == 'Ostrzeszów')
+                    & (rows.name == 'Grabów')]
+        self.assertEqual(town[['pop21', 'powiat', 'voiv']].values.tolist(),
+                         [[1730, 'KĘPIŃSKI', 'POZNAŃSKIE']])
+
+    def test_district(self):
+        districts = gpd.read_file(ROOT / 'data/processed/powiats_1934.gpkg').to_crs(3035)
+        places = gpd.GeoDataFrame(self.fixes, geometry=gpd.points_from_xy(
+            self.fixes.lon, self.fixes.lat), crs=4326).to_crs(3035)
+        matches = gpd.sjoin(places, districts[['geometry', 'powiat', 'voiv']])
+        self.assertEqual(len(matches), len(places))
+        self.assertTrue(matches.index.is_unique)
+        for f in matches.itertuples():
+            if f.geonameid == 3098470:
+                self.assertEqual(f.powiat_right, 'WIELUŃSKI')
+                target = districts[districts.powiat.map(key) == f.unit]
+                self.assertLess(target.distance(f.geometry).min(), 250)
+                continue
+            self.assertEqual(unit_of(f.powiat_right), f.unit, f.name)
+            region = 'slaskie' if f.vol == 'cieszynskie' else f.vol
+            self.assertEqual(voiv_key(f.voiv), region, f.name)
+
+
+class IndexMatching(unittest.TestCase):
+    def test_require_unique_index_and_same_region(self):
+        from match_settlement_index import crosswalk
+        q = pd.DataFrame([dict(name='Zblewo', gmina='II. Gminy', kind='gmina',
+                               vol='pomorskie', pop=2169, page='p-059')])
+        g = pd.DataFrame([dict(name='Zblewo', nk='zblewo', section='rural',
+                               vk='pomorskie', pop21=2169, pop31=2476,
+                               page=83, part=2, unit='starogardzki')])
+        self.assertEqual(len(crosswalk(q, g)), 1)
+        self.assertTrue(crosswalk(q, pd.concat([g, g])).empty)
+        self.assertTrue(crosswalk(q, g.assign(vk='poznanskie')).empty)
+        self.assertTrue(crosswalk(q.assign(gmina='Other village'), g).empty)
+        from match_settlement_index import damaged_names
+        damaged = q.assign(name=None)
+        self.assertEqual(damaged_names(damaged, g).name.tolist(), ["Zblewo"])
+        self.assertTrue(damaged_names(q, g).empty)
+        self.assertTrue(damaged_names(damaged, pd.concat([g, g])).empty)
+        self.assertTrue(damaged_names(pd.concat([damaged, damaged]), g).empty)
+
+
+class HistoricalDistricts(unittest.TestCase):
+    def test_bedzin_search_area(self):
+        from geocode_localities import stem_powiats
+        targets, _ = stem_powiats('Będzin', 'KIELECKIE')
+        self.assertIn('ZAWIERCIAŃSKI', targets)
+        self.assertIn('BĘDZIŃSKI', targets)
+
+    def test_konstantynow_search_area(self):
+        from geocode_localities import POWIATS_1921
+        self.assertEqual(set(POWIATS_1921['lubelskie']['Konstantynów']),
+                         {'BIALSKI (BIAŁA PODLASKA)', 'SIEDLECKI'})
+
+    def test_reviewed_locations(self):
+        fixes = pd.read_csv(ROOT / 'config/district_coordinates.csv')
+        self.assertFalse(fixes.duplicated(['vol', 'page', 'row']).any())
+        from rapidfuzz.distance import Levenshtein
+        for f in fixes.itertuples():
+            if key(f.source_name) != key(f.gn_name):
+                # One OCR substitution is supported by a matching gmina seat.
+                self.assertEqual(key(f.gmina), key(f.gn_name))
+                self.assertEqual(Levenshtein.distance(key(f.source_name), key(f.gn_name)), 1)
+
+        pw = gpd.read_file(ROOT / 'data/processed/powiats_1934.gpkg')
+        points = gpd.GeoDataFrame(fixes, geometry=gpd.points_from_xy(
+            fixes.lon, fixes.lat), crs=4326).to_crs(pw.crs)
+        joined = gpd.sjoin(points, pw[['geometry', 'powiat']], predicate='within')
+        self.assertEqual(len(joined), len(fixes))
+        self.assertTrue(joined.index.is_unique)
+        self.assertTrue((joined.powiat_right == joined.district).all())
+
+
+class WikidataMatches(unittest.TestCase):
+    def test_reference_and_census(self):
+        import gmina_growth as gg
+        ref = pd.read_csv(ROOT / 'data/processed/wikidata_places.csv')
+        fixes = pd.read_csv(ROOT / 'config/wikidata_coordinates.csv')
+        self.assertFalse(fixes.duplicated(['vol', 'page', 'row']).any())
+        fixes['vk'] = fixes.vol
+        fixes['nk'] = fixes.name_index.map(key)
+        keys = ['vk', 'unit', 'nk']
+        unique = ref.drop_duplicates(keys, keep=False)
+        joined = fixes.merge(unique, on=keys + ['qid', 'modern', 'lon', 'lat'], validate='m:1')
+        self.assertEqual(len(joined), len(fixes))
+        fixes['pop21'] = fixes.index_pop
+        index = gg.load_index()
+        census_keys = keys + ['section', 'pop21']
+        unique_index = index.drop_duplicates(census_keys, keep=False)
+        self.assertEqual(len(fixes.merge(unique_index, on=census_keys, validate='m:1')), len(fixes))
+        proxies = fixes.quality.eq('merged village proxy')
+        self.assertTrue((fixes.loc[~proxies, 'pop'] == fixes.loc[~proxies, 'index_pop']).all())
+        for _, group in fixes[proxies].groupby('qid'):
+            self.assertEqual(group['pop'].sum(), group.index_pop.iloc[0])
+        self.assertTrue((fixes.section.eq('manor') == fixes.quality.eq('estate proxy')).all())
+
+    def test_exported_points(self):
+        data = ROOT / 'data/processed'
+        rows = pd.read_csv(data / 'localities_1931_downscaled.csv', low_memory=False)
+        selected = rows[rows.qid.notna()].copy()
+        fixes = pd.read_csv(ROOT / 'config/wikidata_coordinates.csv')
+        fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/neighbour_coordinates.csv')])
+        fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/building_coordinates.csv')])
+        fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/sequence_coordinates.csv')])
+        fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/reviewed_gazetteer.csv')])
+        selected['unit'] = selected.powiat.map(unit_of)
+        fields = ['vol', 'qid', 'unit', 'name', 'quality', 'pop21']
+        expected = fixes.rename(columns={'pop': 'pop21'})
+        self.assertCountEqual(selected[fields].itertuples(index=False, name=None),
+                              expected[fields].itertuples(index=False, name=None))
+
+    def test_prng_matches(self):
+        fixes = pd.read_csv(ROOT / 'config/prng_coordinates.csv')
+        self.assertTrue(fixes.record.is_unique)
+        self.assertFalse(fixes.duplicated(['vol','page','row']).any())
+        self.assertTrue(fixes.previous.isin(['none','far']).all())
+        auto = fixes[fixes.quality.eq('PRNG match')]
+        self.assertTrue(auto.name.map(key).eq(auto.modern.map(key)).all())
+        self.assertTrue((auto.gap_m > 350).all())
+        self.assertTrue((auto.radius_m <= 12000).all())
+        self.assertTrue((auto.third_m <= 7000).all())
+        manual = fixes[fixes.quality.eq('PRNG reviewed')]
+        self.assertTrue(manual.record.str.startswith(('places-poland-parts:', 'places-poland:')).all())
+        self.assertTrue(manual[manual.powiat.eq('Warszawa')].district.eq('WARSZAWSKI').all())
+        self.assertTrue(all(r.name.endswith(r.modern) for r in manual.itertuples()))
+        rows = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv', low_memory=False)
+        mapped = rows[rows.quality.str.startswith('PRNG', na=False)]
+        self.assertTrue(mapped.qid.isna().all())
+        fields = ['vol','name','quality','pop21','powiat']
+        moves = pd.read_csv(ROOT/'config/prng_relocations.csv')
+        fixes = pd.concat([fixes,moves[moves.accepted]])
+        self.assertTrue(fixes.record.is_unique)
+        points = gpd.GeoSeries(gpd.points_from_xy(fixes.lon, fixes.lat), crs=4326).to_crs(3035)
+        fixes = fixes.assign(x=points.x.to_numpy().round(1),y=points.y.to_numpy().round(1))
+        fields += ['x','y']
+        expected = fixes.rename(columns={'pop':'pop21','powiat':'source','district':'powiat'})
+        self.assertCountEqual(mapped[fields].itertuples(index=False, name=None),
+                              expected[fields].itertuples(index=False, name=None))
+
+    def test_relocation_evidence(self):
+        review = pd.read_csv(ROOT/'config/prng_relocations.csv')
+        self.assertFalse(review.duplicated(['vol','page','row']).any())
+        moves = review[review.accepted]
+        self.assertTrue(moves.support_qid.is_unique)
+        self.assertTrue((moves.n >= 8).all())
+        self.assertTrue((moves.old_radius_m > 15000).all())
+        self.assertTrue((moves.radius_m <= 7000).all())
+        self.assertTrue((moves.third_m <= 7000).all())
+        self.assertTrue((moves.offset_m > 15000).all())
+        self.assertTrue(moves.name.map(key).eq(moves.modern.map(key)).all())
+        ref = pd.read_csv(ROOT/'data/processed/wikidata_places.csv')
+        source = ref.set_index('qid').loc[moves.support_qid]
+        self.assertEqual(source.nk.tolist(),moves.name.map(key).tolist())
+        def points(frame):
+            return gpd.GeoSeries(gpd.points_from_xy(frame.lon,frame.lat),crs=4326).to_crs(3035)
+        distances = points(source).distance(points(moves))
+        self.assertTrue((distances <= 500).all())
+        self.assertTrue(((distances - moves.wiki_m.to_numpy()).abs() < 0.1).all())
+
+    def test_neighbour_matches(self):
+        fixes = pd.read_csv(ROOT / 'config/neighbour_coordinates.csv')
+        self.assertTrue(fixes.qid.is_unique)
+        self.assertFalse(fixes.duplicated(['vol','page','row']).any())
+        self.assertTrue(fixes.quality.eq('neighbour match').all())
+        self.assertTrue(fixes.previous.isin(['none','far']).all())
+        self.assertTrue((fixes.gap_m > 350).all())
+        self.assertTrue((fixes.third_m <= 7000).all())
+        self.assertTrue((fixes.radius_m <= 12000).all())
+        self.assertTrue(fixes.name.map(key).eq(fixes.modern.map(key)).all())
+        ref = pd.read_csv(ROOT/'data/processed/wikidata_places.csv')
+        fields = ['qid','modern','lat','lon','district']
+        joined = fixes.merge(ref.rename(columns={'powiat':'district'}),on=fields,validate='1:1')
+        self.assertEqual(len(fixes),len(joined))
+        self.assertTrue(joined.types.str.contains('village').all())
+
+    def test_building_matches(self):
+        from gmina_growth import load_index
+        fixes = pd.read_csv(ROOT/'config/building_coordinates.csv')
+        self.assertTrue(fixes.qid.is_unique)
+        self.assertFalse(fixes.duplicated(['vol','page','row']).any())
+        self.assertTrue((fixes.similarity>=60).all())
+        self.assertTrue((fixes.gap_m>300).all())
+        self.assertTrue(fixes.section.eq('manor').equals(fixes.quality.eq('estate proxy')))
+        idx = load_index().rename(columns={'vk':'vol','bld21':'bld','pop21':'pop'})
+        unique = idx.drop_duplicates(['vol','pop','bld'],keep=False)
+        joined = fixes.merge(unique,on=['vol','section','name','pop','bld','unit'],validate='1:1')
+        self.assertEqual(len(fixes),len(joined))
+        for volume,group in fixes.groupby('vol'):
+            original = pd.read_csv(ROOT/f'data/processed/skorowidz1921/{volume}_geocoded.csv',low_memory=False)
+            keys = ['powiat','page','row','pop','bld']
+            self.assertEqual(len(group.merge(original,on=keys)),len(group))
+        offsets = pd.read_csv(ROOT/'outputs/validation/building_offsets.csv')
+        self.assertTrue(offsets.offset_m.notna().all())
+        self.assertLess(offsets.offset_m.median(),500)
+
+    def test_population_sequences(self):
+        fixes = pd.read_csv(ROOT/'config/sequence_coordinates.csv')
+        source = pd.read_csv(ROOT/'data/processed/skorowidz1921/krakowskie_geocoded.csv',low_memory=False)
+        index = pd.read_csv(ROOT/'data/processed/gmin1931/gminy_cz3.csv')
+        wiki = pd.read_csv(ROOT/'data/processed/wikidata_places.csv')
+        for page, unit, start, names in [
+                ('p-045','bialski',23,['Babice','Broszkowice','Brzeszcze','Brzezinka',
+                                     'Dwory','Grójec','Harmęże','Jawiszowice']),
+                ('p-026','chrzanowski',20,['Rudawa','Rudno'])]:
+            town = index[(index.unit==unit)&(index.section=='rural')&index.name.isin(names)]
+            self.assertEqual(town.name.tolist(),names)
+            counts = source[source.page.eq(page)&source.row.between(start,start+len(names)-1)]
+            self.assertEqual(counts['pop'].tolist(),town.pop21.tolist())
+            linked = fixes[fixes.page.eq(page)]
+            self.assertEqual(linked.name.tolist(),[n for n in names if n!='Dwory'])
+            for row in linked.itertuples():
+                self.assertEqual(row.name,names[row.row-start])
+                item, = wiki[wiki.qid.eq(row.qid)].itertuples()
+                self.assertEqual((item.unit,item.nk,item.lat,item.lon),
+                                 (unit,key(row.name),row.lat,row.lon))

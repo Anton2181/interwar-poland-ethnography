@@ -141,26 +141,31 @@ rows pass the checks (`load_tabl10_seeds`; a voivodeship whose section is not
 read yet, e.g. Kielce towns, falls back to the v1 seed). Where the
 per-powiat Tabl. 11 / 12 (religion, mother tongue; all areas, towns,
 countryside) have been read and agree with the district dataset, the powiat
-is fitted as two parts: 45 powiats so far.
+is fitted as two parts (47 powiats). Another 22 use a joint fit with
+area religion margins and district language totals. Two also use grouped
+area language counts from the short results. Six more use area
+language margins and district religion totals. Matched short returns add
+145 districts, partial returns add five and seven provisional splits bring the total to 234. See the
+[method map](../outputs/maps/area_methods.png) and [benchmark](PROJECT.md#urban-language-benchmark).
 
-Current national totals (thousands; 6 December, after the Silesian
+Current national totals (thousands; 13 December, after the Silesian
 recalibration of `silesia_rc_polish_to_de`, `docs/sources_and_parameters.md`
 section 4, and the Tabl. 10 seeds of Stanisławów and Tarnopol):
 
 | group | census literal | polish_max | best | minority_max | range |
 |---|---:|---:|---:|---:|---|
-| Poles | 21,999 | 22,189 | 20,778 | 19,944 | 19.9–22.2 M |
-| Ukrainians (incl. Ruthenians) | 4,441 | 4,352 | 4,826 | 5,369 | 4.35–5.38 M |
-| Belarusians | 990 | 890 | 1,315 | 2,172 | 0.9–2.2 M |
-| Polesians (tutejsi) | 708 | 708 | 708 | 0 | 0–0.7 M |
-| Jews | 2,735 | 2,735 | 3,131 | 3,131 | 2.7–3.1 M |
-| Germans | 741 | 741 | 885 | 986 | 0.74–0.99 M |
-| Lithuanians | 73 | 73 | 92 | 168 | 73–168 k |
-| Russians | 139 | 139 | 93 | 56 | 56–139 k |
+| Poles | 21,998 | 22,177 | 20,792 | 19,968 | 20.0–22.2 M |
+| Ukrainians (incl. Ruthenians) | 4,441 | 4,350 | 4,828 | 5,373 | 4.35–5.37 M |
+| Belarusians | 990 | 901 | 1,311 | 2,161 | 0.9–2.2 M |
+| Polesians (tutejsi) | 707 | 707 | 707 | 0 | 0–0.7 M |
+| Jews | 2,734 | 2,734 | 3,128 | 3,128 | 2.7–3.1 M |
+| Germans | 741 | 741 | 874 | 971 | 0.74–0.97 M |
+| Lithuanians | 84 | 84 | 103 | 179 | 84–179 k |
+| Russians | 139 | 139 | 92 | 56 | 56–139 k |
 
 The changes so far:
 
-- **Against v0.** The Ukrainian range shrinks from 4.1–5.9 to 4.35–5.38
+- **Against v0.** The Ukrainian range shrinks from 4.1–5.9 to 4.35–5.37
   million, and the Polish one from 19.7–22.5 to 19.9–22.2 million. The best
   estimates hardly move.
 - **Lwów Tabl. 10.** The first page alone moved both ends of both ranges by
@@ -267,8 +272,10 @@ powiat each group lived.
    for its 1921 powiat's unlocated and unread rows too. The base table's 1921
    figures are areal where powiats were split (Sosnowiec 8,083 for about
    85,000) and are not used for this. Where the gazetteer estimate is under
-   80 % of the powiat's 1931 people over its voivodeship's growth (the 1921
-   census covered only part of it), the latter is used. Under 5 %, the
+   80 % of the powiat's 1931 population divided by regional growth,
+   the model checks the municipal index for a comparable district total
+   (see [coverage decisions](PROJECT.md#district-coverage)). It uses the
+   regional calculation when the checks fail. Under 5 %, the
    located points are taken for geocoding spill and left out; 5–50 % uses the
    voivodeship's pooled factors instead of the powiat's own.
 5. **Cities without 1921 locality data** are one point each, at the city's
@@ -276,8 +283,8 @@ powiat each group lived.
    (not in the voivodeship volumes; the model holds the whole city,
    1,171,898, in its Śródmieście unit), Wilno (outside the 1921 census) and
    the Silesian cities (German until 1922). Their `pop21` is empty.
-6. **The Wilno land** (Wilno-Troki, Oszmiana, Święciany) was outside the
-   1921 census. Its localities are its 44 gminas of 1931
+6. **The Wilno land** has incomplete 1921 census coverage. Its three
+   surrounding districts use the 44 municipal rows of 1931
    (`docs/gmin1931.md`), one point at each seat
    (`config/gmina_seats_wilno.csv`, GeoNames; one seat, Polany, is
    uncertain). Each point carries its printed 1931 population's share of the
@@ -285,10 +292,9 @@ powiat each group lived.
    - Święciany: the model's town and countryside cells, fitted apart from
      Tabl. 11/12;
    - Wilno-Troki and Oszmiana: Tabl. 12 is not verified for their towns, so
-     each religion × language cell is split by its religion's town share in
-     Tabl. 11. This assumes that within a religion the language mix of towns
-     and villages is the same. It likely puts too many Lithuanian and
-     Belarusian speakers in the towns.
+     the joint fit uses Table 11 religion margins and grouped language counts
+     from the short results (pages 334 and 358), with regional urban and
+     rural starting values, constrained by district language totals.
 
    Within a powiat, every rural gmina has the same composition. The 1931
    census has no finer figures, so a Lithuanian-speaking area such as
@@ -300,7 +306,16 @@ powiat each group lived.
    and Tarnowskie Góry powiats) was German until 1922, so the 1921 census
    did not count it. It is drawn the same way, from its 320 gminas of 1931
    (part 2 of the gmina index, `docs/gmin1931.md`). The model's town and
-   countryside cells are fitted apart from Tabl. 11/12 in all six powiats.
+   countryside cells use short returns in five powiats. Rural-only
+   Świętochłowicki retains a single fit.
+   - The municipal index places Siemianowice Śląskie in the rural section.
+     The model associates the two separate Katowicki city returns on
+     pages 586 and 588 with Mysłowice (22,696) and Siemianowice Śląskie
+     (37,790) by their near-matching index populations. The town total
+     is 60,486. Rybnik gets 22,962 from page 596 and the two other
+     towns share 10,547 in proportion to their index counts. The page
+     associations are inferred from the transcription. The municipal
+     keys used for historical voting data retain the original sections.
    - **Seats:** `scripts/geocode_gmina_seats.py` places them by GeoNames,
      with the seats it cannot match in
      `config/gmina_seats_silesia_manual.csv`. Five places that are now city

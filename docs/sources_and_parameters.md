@@ -248,6 +248,8 @@ The table supports three conclusions:
 
 ### Kubijovyč's 1939 estimate (as quoted)
 
+A [settlement-level transcription and independent checks](../research/galicia1939/README.md) are now available. The following records the earlier secondary comparison.
+
 The book itself could not be read from here:
 
 - the national library's copy (irbis-nbuv.gov.ua) is behind a Cloudflare
@@ -355,8 +357,8 @@ about 10,200 Germans to the census's 68,735.
 | Scenario | Value | Germans in the zone | Matches |
 |---|---|---|---|
 | literal, polish_max | 0 | 68,735 | the 1931 census |
-| best | 0.10 | 170,638 (15.1 %) | middle of the Polish researchers' 130–210 thousand |
-| minority_max | 0.18 | 252,454 (22.4 %) | the German historians' estimate |
+| best | 0.10 | 170,644 (15.1 %) | middle of the Polish researchers' 130–210 thousand |
+| minority_max | 0.18 | 252,476 (22.4 %) | the German historians' estimate |
 
 **Not used as the upper bound.** At the May 1930 vote, with every German
 voter counted German, the value would be about 0.32 (about 400 thousand).

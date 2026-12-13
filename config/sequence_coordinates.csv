@@ -1,0 +1,10 @@
+vol,powiat,page,row,source_name,name,pop,previous,quality,section,unit,qid,modern,lat,lon
+krakowskie,Oświęcim,p-045,23,Rahice,Babice,1716.0,fuzzy,index sequence,rural,bialski,Q4837852,Babice,50.053777777,19.201111111
+krakowskie,Oświęcim,p-045,24,Rrnezkawica,Broszkowice,319.0,fuzzy,index sequence,rural,bialski,Q2750306,Broszkowice,50.05638889,19.23305556
+krakowskie,Oświęcim,p-045,25,Rrzeczoze,Brzeszcze,3505.0,fuzzy,index sequence,rural,bialski,Q916514,Brzeszcze,49.9819,19.1473
+krakowskie,Oświęcim,p-045,26,Rrzazinka,Brzezinka,2920.0,good,index sequence,rural,bialski,Q995437,Brzezinka,50.04237,19.1902
+krakowskie,Oświęcim,p-045,28,Wory,Grójec,1159.0,good,index sequence,rural,bialski,Q5610133,Grojec,49.982777777,19.229444444
+krakowskie,Oświęcim,p-045,29,Grojec,Harmęże,353.0,exact,index sequence,rural,bialski,Q2495583,Harmęże,50.01667,19.15
+krakowskie,Oświęcim,p-045,30,Fiarmcże,Jawiszowice,1833.0,fuzzy,index sequence,rural,bialski,Q2152229,Jawiszowice,49.96072,19.13853
+krakowskie,Chrzanów,p-026,20,Dudawa,Rudawa,853.0,fuzzy,index sequence,rural,chrzanowski,Q147874,Rudawa,50.122777777,19.712222222
+krakowskie,Chrzanów,p-026,21,Nudawa,Rudno,716.0,fuzzy,index sequence,rural,chrzanowski,Q147759,Rudno,50.106666666,19.564166666

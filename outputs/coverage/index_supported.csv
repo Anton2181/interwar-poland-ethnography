@@ -1,0 +1,7 @@
+vol,powiat,gmina,name,page,row,pop,m,k,religion_sum,nationality_sum,quality,check
+krakowskie,Chrzanów,II. Gminy,Nowojowa Góra,p-026,9,1459.0,698.0,0.0,14.0,1459.0,exact,index_supported
+krakowskie,Limanowa,II. Gminy,Łososina Górna,p-035,62,546.0,262.0,4.0,546.0,546.0,exact,index_supported
+krakowskie,Pilzno,II. Gminy,Lipiny,p-046,59,740.0,363.0,387.0,73.0,740.0,exact,index_supported
+krakowskie,Pilzno,II. Gminy,Róża,p-047,10,1508.0,734.0,0.0,1508.0,1508.0,exact,index_supported
+lwowskie,Kolbuszowa,II. Gminy,Lipnica,p-031,35,1943.0,62.0,0.0,243.0,1943.0,exact,index_supported
+lwowskie,Rzeszów,II. Gminy,Lecka,p-052,58,1475.0,698.0,0.0,1174.0,1475.0,exact,index_supported

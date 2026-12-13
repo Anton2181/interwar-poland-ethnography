@@ -1,0 +1,45 @@
+unit,section,name,geonameid,geonames_name,lat,lon,note,page,half,y,area,bld21,bld31,pop21,pop31,marks,fix,voiv,powiat,x,candidate_id,match_basis,matched_alias,offset_m,link_status
+oszmianski,rural,Dziewieniszki,599868,Dieveniškės,54.19317,25.62641,,47,1.0,3563913.1,294.3,,2090.0,10188.0,11485.0,,name Dziewieniszkí->Dziewieniszki (scan); ,Woj. wileńskie,OSZMIAŃSKI,5331983.9,Q1224305,historical name,Dziewieniszki,169.4,candidate
+oszmianski,rural,Graużyszki,628090,Hrawzhyshki,54.328,25.8399,,47,1.0,3581616.6,294.8,,1646.0,7525.0,9701.0,,,Woj. wileńskie,OSZMIAŃSKI,5342217.0,Q3917740,historical name,Graużyszki,78.8,candidate
+oszmianski,rural,Holszany,628317,Hal’shany,54.2585,26.0144,,47,1.0,3576534.3,301.8,,2183.0,10001.0,13300.0,,,Woj. wileńskie,OSZMIAŃSKI,5354984.5,Q1572234,historical name,Holszany,305.5,candidate
+oszmianski,rural,Krewo,626548,Kreva,54.3118,26.2916,,47,1.0,3586344.7,247.3,,1911.0,4102.0,10907.0,,pop21 41020->4102; ,Woj. wileńskie,OSZMIAŃSKI,5371179.8,Q2621007,historical name,Krewo,546.5,candidate
+oszmianski,rural,Kucewicze,626308,Kutsavichy,54.3842,26.1186,,47,1.0,3591718.4,233.9,,1598.0,6481.0,9244.0,,pop21 64810->6481; ,Woj. wileńskie,OSZMIAŃSKI,5358429.2,Q6504713,historical name,Kucewicze,375.0,candidate
+oszmianski,rural,Polany,623259,Polyany,54.4836,25.9405,uncertain: five villages Polyany in the area; the one 7 km north of Oszmiana,47,1.0,3599993.9,392.8,,2946.0,14130.0,16308.0,,,Woj. wileńskie,OSZMIAŃSKI,5344716.5,Q20894316,historical name,Polany,72.6,candidate
+oszmianski,rural,Smorgonie,621713,Smarhoń,54.4798,26.3957,,47,1.0,3606141.6,207.4,,1659.0,4001.0,8800.0,,pop21 nan->4001 (scan); ,Woj. wileńskie,OSZMIAŃSKI,5373467.2,Q958617,historical name,Smorgonie,507.8,candidate
+oszmianski,rural,Soły,621641,Soly,54.51301,26.19381,,47,1.0,3606823.3,354.1,,2395.0,10151.0,13464.0,,,Woj. wileńskie,OSZMIAŃSKI,5359925.2,Q2366073,historical name,Soły,870.6,candidate
+oszmianski,towns,Oszmiana,630515,Oshmyany,54.41815,25.93734,,47,1.0,3592820.6,32.2,,982.0,3442.0,7334.0,,,Woj. wileńskie,OSZMIAŃSKI,5346142.9,Q722836,historical name,Oszmiana,765.2,candidate
+oszmianski,towns,Smorgonie,621713,Smarhoń,54.4798,26.3957,,47,1.0,3606141.6,3.8,,810.0,,4090.0,,,Woj. wileńskie,OSZMIAŃSKI,5373467.2,Q958617,historical name,Smorgonie,507.8,candidate
+swiecianski,rural,Daugieliszki,594827,Senasis Daugėliškis,55.3406,26.28006,Daugieliszki Stare,48,0.0,3698100.6,280.9,,2388.0,,12500.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5344260.2,Q8304493,modern seat name,Senasis Daugėliškis,167.1,candidate
+swiecianski,rural,Dukszty,599727,Dūkštas,55.522,26.321,,48,0.0,3718410.7,223.1,,1333.0,,7475.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5342125.1,Q2356406,historical name,Dukszty,654.4,candidate
+swiecianski,rural,Hoduciszki,601224,Adutiškis,55.15923,26.58816,,48,0.0,3682822.1,281.3,,2076.0,,10482.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5367950.1,,,,,ambiguous
+swiecianski,rural,Kiemieliszki,627722,Kyemyelishki,54.8596,25.8896,,48,0.0,3640224.5,306.3,,1769.0,,9271.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5332178.4,Q12660575,historical name,Kiemieliszki,418.9,candidate
+swiecianski,rural,Komaje,627048,Kamai,55.0595,26.607,,48,1.0,3672258.8,234.5,,1416.0,,7608.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5371710.8,Q2987825,historical name,Komaje,311.5,candidate
+swiecianski,rural,Kołtyniany,598515,Kaltanėnai,55.25199,25.99648,,48,1.0,3684449.2,387.3,,1495.0,,8857.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5329010.4,Q2318590,historical name,Kołtyniany,667.0,candidate
+swiecianski,rural,Mielegiany,597026,Mielagėnai,55.25881,26.43973,,48,1.0,3691495.0,220.3,,1583.0,,8635.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5356204.5,Q584733,modern seat name,Mielagėnai,75.2,candidate
+swiecianski,rural,Podbrodzie,596473,Pabradė,54.981,25.761,,48,1.0,3651649.7,510.6,,1419.0,,7736.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5321151.8,Q1004328,historical name,Podbrodzie,445.1,candidate
+swiecianski,rural,Szemetowszczyzna,622097,Szemetowszczyzna,54.8185,26.5663,"two GeoNames points 2 km apart (622097, 622098); the first",48,1.0,3645468.7,138.5,,944.0,,4813.0,,name Szemetowszczy zna->Szemetowszczyzna (scan); ,Woj. wileńskie,ŚWIĘCIAŃSKI,5375437.6,,,,,ambiguous
+swiecianski,rural,Twerecz,593766,Tverečius,55.31337,26.60219,,48,1.0,3699776.7,196.3,,1309.0,,6319.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5364800.6,Q1853799,historical name,Twerecz,402.4,candidate
+swiecianski,rural,Łyntupy,625737,Lyntupy,55.0516,26.3103,,48,1.0,3667100.0,299.0,,1908.0,,10862.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5353520.1,Q2657182,historical name,Łyntupy,443.5,candidate
+swiecianski,rural,Świr,621058,Svir,54.8517,26.395,,48,1.0,3646580.9,291.1,,1841.0,,9345.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5363904.5,Q2659511,historical name,Świr,157.9,candidate
+swiecianski,rural,Święciany,594064,Švenčionys,55.135,26.159,,48,1.0,3674011.6,348.5,,2251.0,,12291.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5342018.0,Q137863,historical name,Święciany,286.9,candidate
+swiecianski,rural,Żukojnie,618760,Zhukoyni,54.8607,26.1654,,48,1.0,3644254.2,287.8,,1510.0,,7792.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5349360.5,Q6490201,historical name,Żukojnie,78.0,candidate
+swiecianski,towns,Nowo-Święciany,594067,Švenčionėliai,55.16163,26.00177,,48,0.0,3674687.3,2.0,,607.0,,3838.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5331607.2,Q392772,modern seat name,Švenčionėliai,574.2,candidate
+swiecianski,towns,Podbrodzie,596473,Pabradė,54.981,25.761,,48,0.0,3651649.7,2.0,,409.0,,2588.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5321151.8,Q1004328,historical name,Podbrodzie,445.1,candidate
+swiecianski,towns,Święciany,594064,Švenčionys,55.135,26.159,,48,0.0,3674011.6,7.7,,826.0,,5893.0,,,Woj. wileńskie,ŚWIĘCIAŃSKI,5342018.0,Q137863,historical name,Święciany,286.9,candidate
+wilenskotrocki,rural,Gierwiaty,628467,Hierviaty,54.69159,26.14094,,49,0.0,3625499.4,355.9,,2622.0,,14164.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5352101.6,Q3917736,historical name,Gierwiaty,102.2,candidate
+wilenskotrocki,rural,Mejszagoła,597300,Maišiagala,54.87268,25.06328,,49,0.0,3630335.8,371.7,,2537.0,,14169.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5280205.0,Q3494848,historical name,Mejszagoła,222.9,candidate
+wilenskotrocki,rural,Mickuny,597031,Mickūnai,54.70338,25.52462,,49,0.0,3618121.5,439.7,,2874.0,,16432.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5313170.0,Q2337369,historical name,Mickuny,870.4,candidate
+wilenskotrocki,rural,Niemenczyn,596664,Nemenčinė,54.84776,25.46992,,49,0.0,3633111.5,452.3,,2494.0,,14171.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5306243.8,Q118910,historical name,Niemenczyn,326.0,candidate
+wilenskotrocki,rural,Olkieniki,593439,Valkininkai,54.36091,24.84082,"the old town, not Naujieji Valkininkai",49,0.0,3571495.7,375.1,,1872.0,,10319.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5278139.8,Q2121733,historical name,Olkieniki,293.0,candidate
+wilenskotrocki,rural,Orany,593406,Varėna,54.21546,24.57538,"Orany: the railway town, today Varėna",49,0.0,3552103.7,534.3,,1749.0,,10066.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5264596.3,Q835843,historical name,Orany,582.8,candidate
+wilenskotrocki,rural,Podbrzezie,596486,Paberžė,54.94249,25.23674,,49,0.0,3640277.1,359.9,,2126.0,,12290.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5289393.4,Q5620453,modern seat name,Paberžė,543.4,candidate
+wilenskotrocki,rural,Rudomino,595174,Rudamina,54.59306,25.35047,the Rudamina near Vilnius,49,0.0,3603701.3,380.7,,2826.0,,16191.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5304883.1,Q2089588,historical name,Rudomino,157.6,candidate
+wilenskotrocki,rural,Rudziszki,595160,Rūdiškės,54.51609,24.83084,,49,0.0,3588314.0,556.5,,1838.0,,10974.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5273917.7,Q58790,historical name,Rudziszki,315.0,candidate
+wilenskotrocki,rural,Rzesza,595287,Riešė,54.807,25.2397,,49,0.0,3625535.4,346.6,,2532.0,,15168.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5292811.2,Q8145890,historical name,Rzesza,154.2,candidate
+wilenskotrocki,rural,Soleczniki,595016,Šalčininkai,54.30864,25.38677,,49,0.0,3573174.6,446.8,,2180.0,,14518.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5313991.4,Q391011,historical name,Soleczniki,489.1,candidate
+wilenskotrocki,rural,Szumsk,594126,Šumskas,54.60766,25.72123,,49,0.0,3610417.9,292.2,,2127.0,,11848.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5327854.2,Q5247177,historical name,Szumsk,389.1,candidate
+wilenskotrocki,rural,Troki,593871,Trakai,54.63783,24.93433,,49,0.0,3602981.1,354.9,,2917.0,,17558.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5277617.8,Q191015,historical name,Troki,506.1,candidate
+wilenskotrocki,rural,Turgiele,593778,Turgeliai,54.45539,25.5087,,49,0.0,3590862.9,324.9,,2403.0,,13521.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5318173.9,Q9362780,historical name,Turgiele,34.9,candidate
+wilenskotrocki,rural,Worniany,620004,Varniany,54.7276,26.0088,,49,0.0,3627534.7,353.2,,2394.0,,12915.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5342922.6,Q82271,historical name,Worniany,147.3,candidate
+wilenskotrocki,towns,Nowa Wilejka,596713,Naujoji Vilnia,54.69515,25.41969,,49,0.0,3615782.6,8.9,,806.0,,6961.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5306782.1,,,,,no nearby name
+wilenskotrocki,towns,Troki,593871,Trakai,54.63783,24.93433,,49,0.0,3602981.1,15.8,,407.0,,2805.0,,,Woj. wileńskie,WILEŃSKO-TROCKI,5277617.8,Q191015,historical name,Troki,506.1,candidate

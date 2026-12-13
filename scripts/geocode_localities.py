@@ -94,11 +94,11 @@ POWIATS_1921 = {
         'Szczuczyn': ['SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE)'], 'Wołkowysk': ['WOŁKOWYSKI'],
         'Wysokie Mazowieckie': ['WYSOKOMAZOWIECKI'], 'Białowieża': ['BIELSKI (BIELSK PODLASKI)', 'PRUŻAŃSKI'],
     },
-    # Konstantynów (abolished 1932: Biała), Nowo-Aleksandria = Puławy
+    # Konstantynów (abolished 1932: Biała and Siedlce), Nowo-Aleksandria = Puławy
     'lubelskie': {
         'Biała': ['BIALSKI (BIAŁA PODLASKA)'], 'Biłgoraj': ['BIŁGORAJSKI'], 'Chełm': ['CHEŁMSKI'],
         'Garwolin': ['GARWOLIŃSKI'], 'Hrubieszów': ['HRUBIESZOWSKI'], 'Janów': ['JANOWSKI'],
-        'Konstantynów': ['BIALSKI (BIAŁA PODLASKA)'], 'Krasnystaw': ['KRASNOSTAWSKI'],
+        'Konstantynów': ['BIALSKI (BIAŁA PODLASKA)', 'SIEDLECKI'], 'Krasnystaw': ['KRASNOSTAWSKI'],
         'Lubartów': ['LUBARTOWSKI'], 'Lublin': ['LUBELSKI', 'LUBLIN (MIASTO)'], 'Łuków': ['ŁUKOWSKI'],
         'Nowo-Aleksandria': ['PUŁAWSKI'], 'Puławy': ['PUŁAWSKI'], 'Radzyń': ['RADZYŃSKI'],
         'Siedlce': ['SIEDLECKI'], 'Sokołów': ['SOKOŁOWSKI'], 'Węgrów': ['WĘGROWSKI'],
@@ -257,7 +257,9 @@ def plain(s):
 # Słupca was abolished in 1932 (Konin, Koło and Września took its gminas).
 STEM_EXCEPTIONS = {
     'WARSZAWSKIE': {'rawa': ['RAWSKI (RAWA MAZOWIECKA)'], 'minsk mazowiecki': ['MIŃSKI'], 'minsk': ['MIŃSKI']},
-    'KIELECKIE': {'konskie': ['KONECKI'], 'ilza': ['IŁŻECKI']},
+    # The pre-split Będzin district included the later Zawiercie district.
+    'KIELECKIE': {'bedzin': ['BĘDZIŃSKI', 'ZAWIERCIAŃSKI', 'SOSNOWIEC'],
+                  'konskie': ['KONECKI'], 'ilza': ['IŁŻECKI']},
     'ŁÓDZKIE': {'kolo': ['KOLSKI'], 'slupca': ['KONIŃSKI', 'KOLSKI', 'WRZESIŃSKI']},
     # Puck and Wejherowo (Gdynia's powiat) made the Morski powiat in 1927; Gniew was abolished in 1932
     # 1921 powiats abolished in 1932 (and seats whose stem the adjective hides:

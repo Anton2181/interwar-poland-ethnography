@@ -1,0 +1,17 @@
+voiv,volume,model_districts,separate_fits,t10_pages,t10_with_blocks,t11_pages,t11_with_blocks,t12_pages,t12_with_blocks,total_seed_rows,urban_seed_rows,rural_seed_rows
+BIAŁOSTOCKIE,Woj_białostockie,13,12,4,4,3,3,2,2,orth ev jew ochr oth,ev jew ochr oth,gc ev jew ochr oth
+KIELECKIE,Woj_kieleckie,20,17,4,3,2,2,0,0,gc orth jew ochr,,
+KRAKOWSKIE,Woj_krakowskie,18,17,0,0,0,0,0,0,,,
+LUBELSKIE,Woj_lubelskie,19,17,0,0,0,0,0,0,,,
+LWOWSKIE,Woj_lwowskie,27,26,4,4,1,1,0,0,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+NOWOGRÓDZKIE,Woj_nowogródzkie,8,7,4,4,2,2,1,1,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+POLESKIE,Woj_poleskie,9,7,4,4,2,2,2,2,gc orth ev jew ochr oth,gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+POMORSKIE,Woj_pomorskie,19,16,4,4,3,3,3,3,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+POZNAŃSKIE,Woj_poznańskie,31,27,4,4,5,5,5,5,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+STANISŁAWOWSKIE,Woj_stanisławowskie,12,12,4,4,0,0,0,0,rc gc ev jew,rc gc orth ev jew ochr oth,rc gc ev jew oth
+TARNOPOLSKIE,Woj_tarnopolskie,17,17,2,2,0,0,0,0,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+WARSZAWSKIE,Woj_warszawskie,23,23,0,0,0,0,0,0,,,
+WOŁYŃSKIE,Woj_wołyńskie,11,11,3,3,2,2,0,0,orth ev jew ochr oth,rc gc orth ev jew ochr oth,orth ev jew ochr oth
+ZIEMIA WILEŃSKA,Woj_wileńskie,9,6,2,2,1,1,1,1,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth,rc gc orth ev jew ochr oth
+ŁÓDZKIE,Woj_łódzkie,13,12,0,0,0,0,0,0,,,
+ŚLĄSKIE,Woj_śląskie,11,7,0,0,0,0,0,0,,,

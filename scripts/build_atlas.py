@@ -1,0 +1,100 @@
+"""Build the offline settlement explorer from the rounded v2 export."""
+import base64
+import gzip
+import json
+from pathlib import Path
+
+import geopandas as gpd
+import numpy as np
+import pandas as pd
+
+from model_v0 import GROUP_NAMES, GROUPS
+from scenario_ranges import ALL
+from build_geopackage import districts
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data/processed'
+
+
+def register_details(frame):
+    """Attach the printed row and the modern type to each PRNG point."""
+    fixes = pd.read_csv(ROOT/'config/prng_coordinates.csv')
+    moves = pd.read_csv(ROOT/'config/prng_relocations.csv')
+    source = pd.concat([fixes,moves[moves.accepted]],ignore_index=True)
+    points = gpd.GeoSeries(gpd.points_from_xy(source.lon,source.lat),crs=4326).to_crs(3035)
+    source['x'],source['y'] = points.x.round(1),points.y.round(1)
+    source['pop21'] = source['pop']
+    keys = ['vol','name','quality','pop21','x','y']
+    subset = frame.loc[frame.quality.str.startswith('PRNG',na=False),keys].reset_index()
+    joined = subset.merge(source,on=keys,validate='1:1')
+    if len(joined) != len(source) or len(joined) != len(subset):
+        raise ValueError('Register and settlement export disagree')
+    return {int(r['index']):[r['record'],r['type'],r['modern'],r['vol'],r['page'],int(r['row'])]
+            for r in joined.to_dict('records')}
+
+
+def payload():
+    frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
+    cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
+    values = frame[cols].to_numpy()
+    if not np.isfinite(values).all() or (values < 0).any():
+        raise ValueError('Missing or negative estimates')
+    frame['name'] = frame.name.fillna('Unnamed record')
+    meta = frame[['name', 'powiat', 'voiv', 'quality', 'kind', 'gmina', 'qid']].fillna('').values.tolist()
+    # Deciperson units preserve the CSV's precision without floating-point labels.
+    counts = np.rint(values * 10).astype(int).tolist()
+    positions = []
+    for (x, y), ids in frame.groupby(['x', 'y'], sort=False).indices.items():
+        if len(ids)>1 and frame.quality.iloc[ids].eq('city remainder').any():
+            raise ValueError('City remainder overlaps another point')
+        positions.append([x, -y, ids.tolist()])
+    boundaries = gpd.read_file(DATA / 'powiats_1934.gpkg').to_crs(3035).dropna(subset=['voiv'])
+    paths = []
+    for geom in boundaries.dissolve(by='voiv').geometry.simplify(300):
+        for poly in getattr(geom, 'geoms', [geom]):
+            paths.append([[round(x), -round(y)] for x, y in poly.exterior.coords])
+    areas = []
+    for _, row in districts().sort_values('powiat').iterrows():
+        shape = row.geometry.simplify(60)
+        rings = [[[round(x), -round(y)] for x, y in ring.coords]
+                 for poly in getattr(shape, 'geoms', [shape])
+                 for ring in (poly.exterior, *poly.interiors)]
+        point = shape.representative_point()
+        areas.append(dict(name=row.powiat, region=row.voiv, rings=rings,
+                          x=round(point.x), y=-round(point.y),
+                          sums=[int(row[c]) * 10 for c in cols],
+                          method=row.area_method, scope=row.area_scope, note=row.area_note, language=bool(row.table12_total),
+                          coverage=row.mapped_pct, remainder=row.city_remainder, before=row.before_remainder_pct, mapped=row.mapped, best=row.best_pop,
+                          settlements=row.settlements, seats=row.gmina_seats, cities=row.city_centres))
+    references = []
+    for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):
+        refs = pd.read_csv(ROOT / 'outputs/coverage' / (layer + '.csv')).fillna('')
+        for r in refs.itertuples():
+            link = {} if layer == 'wilno_reference' else dict(candidate=r.candidate_id,
+                   offset=r.offset_m, basis=r.match_basis, status=r.link_status)
+            if layer == 'wilno_municipalities':
+                references.append(dict(names=list(dict.fromkeys([r.name, r.geonames_name])),
+                                       x=r.x, y=-r.y, district=r.powiat, pop31=r.pop31,
+                                       kind=r.section, note=r.note, page=r.page, **link))
+            elif layer == 'wilno_reference':
+                names = list(dict.fromkeys(filter(None, [r.modern, r.primary_name, r.lt, r.be, r.pl])))
+                references.append(dict(names=names, x=r.x, y=-r.y, district=r.powiat,
+                                       qid=r.qid, kind=r.types, country=r.country.title()))
+            else:
+                references.append(dict(names=[r.name or 'Unnamed record'], x=r.x, y=-r.y,
+                                       district=r.powiat, pop21=r.pop21, quality=r.quality,
+                                       source=f'{r.vol} · {r.page} · row {r.row}',
+                                       origin=f'{r.powiat_1921} · {r.gmina}', **link))
+    review = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv').fillna('')
+    details = {r.name+'|'+r.qid:[r.ukrainian,r.page,int(r.row),r.evidence] for r in review.itertuples()}
+    return dict(review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+                meta=meta, counts=counts, positions=positions, paths=paths)
+
+
+if __name__ == '__main__':
+    data = json.dumps(payload(), ensure_ascii=False, allow_nan=False, separators=(',', ':'))
+    compressed = base64.b64encode(gzip.compress(data.encode(), compresslevel=6, mtime=0))
+    template = Path(__file__).with_name('atlas.html').read_text()
+    out = ROOT / 'outputs/maps/settlements.html'
+    out.write_text(template.replace('__PAYLOAD__', compressed.decode()))
+    print(out, out.stat().st_size)

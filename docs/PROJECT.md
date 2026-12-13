@@ -1,0 +1,685 @@
+# Reconstruction status • 13 December 2026
+
+[Source register and Wilno coverage](SOURCE_REGISTER.md) · [Reference map](../outputs/maps/wilno_reference.png)
+
+## Current outputs
+
+[Settlement estimates](../outputs/maps/localities_1931_estimate.png) and
+[district estimates](../outputs/maps/v2_group_shares_best.png) use model v2.
+Compare the [literal census](../outputs/maps/v2_group_shares_literal.png)
+and [scenario ranges](../outputs/maps/v2_uncertainty.png). Scenario ranges
+measure sensitivity to assumptions. They do not quantify every source of error.
+
+## Coverage
+
+[Polish geographic names register](PRNG.md) adds 382 provisional matches, 13 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
+
+The [1921 audit](../outputs/coverage/gazetteer.csv) starts with 78,113
+non-component records whose male and female counts sum to the population
+and whose religion or nationality totals pass the downscaling checks.
+Six additional rows pass the index checks described below.
+65,445 have accepted coordinates before spatial assignment and replacements.
+The [review queue](../outputs/coverage/geocoding_queue.csv) lists 12,674
+remaining records representing 1,431,483 people, largest first. The page and
+row identify the source within each volume. A distant candidate needs
+independent evidence. The source audit below lists records that failed the checks.
+
+The [1931 comparison](../outputs/coverage/districts.csv) uses the exported
+rounded counts. The 65,011 settlement records, 364 gmina seats, four
+whole-city points and 15 city remainders together represent 30,052,242 people across 261 powiats.
+The model estimates 31,915,795 nationally. The difference includes deliberate
+coverage adjustments and rounding. It cannot be equated to the 1921 queue.
+Small negative differences are possible because each exported group is rounded.
+
+The [seat allocation audit](../outputs/coverage/seat_allocations.csv)
+covers 364 municipal points. The GIS table `seat_allocations` keeps the
+provisional section, model area, individual short-results page when
+available, expected population and the sum of rounded group estimates.
+
+## Work remaining
+
+1. Recover missing scans and complete the source tables listed in
+   [HANDOFF](HANDOFF.md). Start with Lwów pp. 69–76. Check district
+   anchors and preserve unverified readings for inspection.
+2. Resolve high-population rows in the queue, starting with named places
+   and checking unnamed entries against page scans. Track changes in
+   Warszawski and Zawierciański, the largest 1931 coverage gaps.
+3. Evaluate the urban and rural model against withheld district margins.
+   Compare errors with the pooled fit before changing scenario parameters.
+4. Rebuild the estimates and maps, check every district difference and
+   distinguish aggregate proxies from individual settlements throughout.
+
+## Rebuild from processed source tables
+
+Run `python scripts/rebuild.py` from the repository root with project requirements installed. It runs the following steps and the test suite.
+
+```sh
+python scripts/model_v0.py --v2
+python scripts/audit_census_sources.py
+python scripts/downscale_localities.py
+python scripts/audit_settlements.py
+python scripts/check_town_rows.py
+python scripts/check_seat_allocations.py
+python scripts/match_settlement_index.py
+python scripts/audit_district_matches.py
+python scripts/validate_urban.py
+python scripts/check_short_results.py
+python scripts/short_national.py
+python scripts/check_partial_returns.py
+python scripts/check_provisional.py
+python scripts/compare_historiography.py
+python scripts/map_validation.py
+python scripts/map_area_estimates.py
+python scripts/make_maps_v0.py v2
+python scripts/make_locality_map_1931.py
+python scripts/make_silesia_map.py
+python scripts/wilno.py
+python scripts/map_wilno.py
+python scripts/build_atlas.py
+python scripts/build_geopackage.py
+python -m unittest discover -s tests
+```
+
+If the external regions file is absent, district maps derive voivodeship
+outlines by dissolving the archived 1934 district geometry.
+
+## Town and countryside estimates
+
+[Evidence map](../outputs/maps/area_methods.png) · [District checks](../outputs/validation/district_margins.csv)
+
+[Urban and rural estimates](../outputs/validation/area_estimates.csv) cover 234 districts. The [language comparison map](../outputs/maps/area_language_gap.png) shows the estimated Polish mother-tongue share in towns minus the countryside share. Each district has two rows with population, religion and language margins. These overlap the district counts. The GIS table is `area_estimates`.
+
+The GIS district layer and the checks report use eight `area_method` values.
+
+- **observed** covers 47 districts with both religion and language margins
+  for towns and countryside. The model still estimates their cross-tabulation.
+- **joint** covers 22 additional districts. The model applies Table 11 town
+  shares to each religion, stacks town and rural Table 10 starting values,
+  then fits both areas together to the district language totals. Each
+  language can have different urban and rural shares within a religion.
+- **short** covers Oszmiański and Wileńsko-Trocki. Table 11 supplies
+  area religion totals and the short results supply grouped language
+  counts. See the [Wilno reconciliation](../research/wilno/README.md#grouped-language-fit).
+- **language** covers six districts with verified Table 12 town and
+  countryside language counts and incomplete Table 11 religion data.
+  The model fits district religion totals across those language counts
+  using the geometric mean of pooled and area-specific starting values.
+- **abridged** uses [matched short returns](../research/short1931/README.md) in 145 districts.
+- **partial** uses only balanced categories from five [partially matched districts](../research/short1931/README.md#partial-returns).
+- **provisional** covers seven [reconstructions under review](../research/short1931/README.md#provisional-splits). These carry more uncertainty than the matched returns.
+- **pooled** covers the remaining 27 districts. The [scope audit](../research/short1931/pooled.csv) identifies 20 city units and seven rural-only districts.
+
+At the initial 24-district joint fit, compared with pooling, the national best estimate
+rose by 4,556 for Poles and fell by 3,354 for Germans. The largest
+individual shift was a decrease of 1,460 for Germans in Kostopolski.
+These are model sensitivities. Wołyń and Galicia lack complete benchmark
+districts, so local improvements there have yet to be verified.
+
+### Withholding urban religion counts
+
+[District errors](../outputs/validation/urban_religion_errors.csv) ·
+[Religion counts](../outputs/validation/urban_religions.csv)
+
+In 47 districts with both tables, the benchmark hides area religion
+counts and retains area language counts and district religion totals.
+Mean urban share error was 2.80 percentage points for pooled starting
+values, 2.65 for area-specific values and 2.59 for the blend. The blend
+beat pooling in 24 districts. Population-weighted errors were 2.85,
+2.65 and 2.64 points respectively. These comparisons informed the choice
+of blend. Regional totals include the tested districts, and the six new
+districts have no complete independent reference for this outcome.
+
+The six new fits cover Grodzieński, Suwalski, Szczuczyński (Białostockie),
+Wołkowyski, Grudziądzki and Kępiński. Their Table 12 rows also break
+down the district dataset's residual language category. Grodzieński
+records 6,246 Lithuanian speakers and Suwalski 6,782. Relative to the
+71-district revision, the national best Lithuanian identity estimate rose
+by 11,370 to 102,979 before the additional district totals below.
+
+### District language detail
+
+The `table12_total` field in the GIS package and margin audit flags 72
+districts with verified or arithmetically derived language totals. Of
+these, 19 have no complete language split by area. Their district totals
+match all eight separately reported languages, the residual category and
+the overall population in the district dataset. The model uses their
+local breakdown of the residual category into tutejszy, Lithuanian,
+Czech and remaining languages. Four also have Table 11 area margins,
+and 15 retain a pooled fit. This revision reduced the national Lithuanian
+identity estimate by 811 to 102,168. The model distinguishes reported
+language from reconstructed identity.
+
+## Urban language benchmark
+
+[Map](../outputs/maps/urban_validation.png) · [District errors](../outputs/validation/urban_errors.csv) · [Language counts](../outputs/validation/urban_languages.csv)
+
+Run `python scripts/validate_urban.py` followed by `python scripts/map_validation.py`.
+The benchmark hides district urban and rural language counts. It supplies
+the district language totals and the religion counts of each area, fitting
+both areas together by iterative proportional fitting. Regional Table 10
+includes contributions from these districts, so this is a reconstruction
+check with shared aggregate data. Production v2 uses observed area margins
+where available. The test measures neither individual identity nor the
+accuracy of settlement locations.
+
+Mean urban error in percentage points across 47 districts (726,936 urban
+residents), measured as half the sum of absolute language-share errors:
+
+| Starting assumption | Equal district weights | Urban population weights |
+|---|---:|---:|
+| Same language shares throughout district | 14.51 | 14.34 |
+| Generic religion and language relationships | 5.02 | 4.56 |
+| Regional Table 10, all areas | 3.75 | 3.60 |
+| Regional Table 10, separate town and rural | 3.17 | 3.00 |
+| Geometric mean of pooled and separate starting cells | 3.29 | 3.16 |
+
+Separate estimates beat pooled in 30 districts. The mean advantage falls
+from 0.58 to 0.12 points without the sole Wilno-region district. In Polesie
+the mean error rises from 15.20 to 17.17 points. Poznańskie provides 25
+of 47 districts and Galicia has none. The joint method uses the separate starting
+values only where the district language breakdown by area is unavailable. The blend was explored after reviewing the first
+results and needs a fresh sample before any regional adoption.
+
+## Reviewed town locations
+
+[Coordinate corrections](../config/settlement_coordinates.csv) use GeoNames
+(CC BY 4.0, cities500 via geonamescache 3.0.2). The configuration records
+the modern place ID and the 1921 page and row. The downscaler applies it
+after reading the source and retains the original population. Tests compare
+the towns with the 1931 index and the 1934 district containing each point.
+
+Six of the original seven towns match the index's retrospective 1921 population exactly.
+Szadek and Radomyśl Wielki have unreadable source names and are inferred
+from the district, town section and matching population. Złoczew has a
+recognizable OCR name and district but 4,904 residents versus 4,913 in
+the index. These identifications should be checked against the scans.
+The seven rows account for 25,477 people in 1921. After refitting, the
+mapped 1931 estimate increased by about 27,714. This includes changes
+to estimates for other localities within those districts.
+
+Grabów (Ostrzeszów, page 84 row 69) matches the town in the municipal
+index, part 2 page 28, with 1,730 people in 1921 and 1,682 in 1931.
+The GeoNames point for Grabów nad Prosną (3098470) lies 224 metres
+outside Kępiński in the generalized polygons. The export keeps the
+point and assigns the indexed district. The model estimates 1,640
+residents in 1931. Refitting the former Ostrzeszów district increased
+mapped counts by about 1,773 across Kępiński, Ostrowski and Wieluński.
+
+## Rural locations and index matches
+
+Zblewo and Bojanowo Stare add 2,650 recorded residents in 1921 and about
+2,951 to the mapped 1931 estimate after refitting. Both match the rural
+index by normalized name and population. Their GeoNames points fall
+inside the corresponding 1934 districts.
+
+The [index matches](../outputs/coverage/index_matches.csv) identify 257
+remaining records (83,347 people in 1921) with a unique match on both
+sides by normalized name, population, section and voivodeship among
+eligible index rows and unresolved municipal records. These are leads
+for locating settlements. They are excluded from the map pending review.
+Run `python scripts/match_settlement_index.py --places` with optional
+`geonamescache==3.0.2` to check modern names and aliases within each
+indexed district. The cities500 extract omits many smaller localities.
+
+### Recovering damaged names
+
+The optional `--places` search also compares unresolved municipalities
+with unique population counts within the same province and section.
+It prints leads for manual review. Equal populations alone can match
+unrelated places in different districts.
+
+Five reviewed matches account for 6,193 residents in 1921. The source
+rows immediately above Rzepiennik Strzyżewski, Nowa Wieś Szlachecka
+and Lipnica Murowana supply the missing parts of those names. Żerków
+survives in the raw label attached to its row number. Korzenna has an
+extra OCR suffix. All five agree with the retrospective index counts and
+have GeoNames points inside the indexed districts. Refitting increased
+the mapped estimate by 6,953 across 14 districts.
+
+### Wikidata coordinates
+
+The [district gazetteer](../data/processed/wikidata_places.csv) contains
+57,824 rows from the CC0 Wikidata extracts in Geomelon 1.0.0 for Poland,
+Ukraine, Belarus and Lithuania. The [importer](../scripts/wikidata_places.py)
+checks archive hashes and uses Polish translations where available.
+Run `python scripts/wikidata_places.py ARCHIVE_FOLDER data/processed/wikidata_places.csv`
+with the four archives named as documented in the script.
+
+The [crosswalk](../config/wikidata_coordinates.csv) adds 255 records
+representing 85,680 people in 1921 and corrects two existing locations.
+The first 254 additions match by normalized name, province, population and
+section in the municipal index and have a unique modern name match in the
+indexed historical district. These matches are provisional. The extract
+omits some settlements. The 117 estate records use modern village proxies
+and cannot establish the exact historical estate sites.
+
+Klecza Dolna matches 1,014 residents and 163 buildings. Two earlier fuzzy
+matches put Tłuczań Dolna and Górna at Klecza points. The Tłuczań rows
+sum to the index's 1,135 residents and 214 buildings. Both now share
+the modern Tłuczań point, marked as a merged village proxy. The atlas
+links each new record to its Wikidata item. The GIS field `qid` identifies
+the modern place, which can represent multiple census records.
+
+### Village locations inferred from neighbours
+
+The [neighbour crosswalk](../config/neighbour_coordinates.csv) supplies
+224 provisional village locations for 22,168 people recorded in 1921.
+These include 16 in the Wilno volume, outside the three districts where
+municipal seats replace the village geography. They do not fill the
+1921 enumeration gap in Central Lithuania.
+
+Run `python scripts/neighbour_places.py` before rebuilding to regenerate
+the crosswalk and the [held-out comparison](../outputs/validation/neighbour_offsets.csv).
+The script excludes its own additions when selecting anchors. It uses
+village names with at least five normalized characters, unique in the
+eligible historical municipality. Only one modern place can match within
+25 km of the municipality's median anchor location. That place must be a
+village within 12 km of the median and more than 350 m from any already
+accepted point. The three nearest distinct anchor points must be within
+7 km, share the historical municipality and fall in the candidate's 1934
+district. Anchor quality is exact, good or reviewed. No two additions
+share a Wikidata ID.
+
+The comparison withholds every fifth eligible row by source index among
+exact matches. Of the 526 returned matches, 426 fall within 1 km of the
+earlier coordinates. Median separation is 330 m and 15 exceed 5 km.
+Both sources can misplace namesakes. The comparison measures coordinate
+agreement, not historical site accuracy. Coordinates in the comparison
+are EPSG:3035 metres, with the original match labelled x_actual and y_actual.
+The atlas and GIS mark these additions as `neighbour match`. Search for
+that phrase in settlement mode to inspect the full list, or enter a Wikidata ID.
+
+### Recovering damaged names with dwelling counts
+
+The [building crosswalk](../config/building_coordinates.csv) adds 81 records
+representing 51,205 people in 1921. Of these, 68 are labelled
+`building match` and 13 are `estate proxy`. The latter locate a village
+associated with the estate. They do not establish the estate's precise site.
+The [script](../scripts/building_places.py) uses the 1921 population and
+building count printed in the later municipal index. It requires the pair
+to be unique among eligible municipal candidates and within the unfootnoted
+index for that province. It also checks the section, the most common 1934
+district among located records from the original county, and a normalized
+OCR name similarity of at least 60 on a 100-point scale. The modern name
+must be unique in the district and its point over 300 metres from previously
+accepted records. This is a provisional geocoding rule.
+
+Run `python scripts/building_places.py` after regenerating the neighbour
+crosswalk. The [coordinate comparison](../outputs/validation/building_offsets.csv)
+withholds exact locations at every fifth source index. Of 577 matches, 446
+lie within 1 km of the earlier coordinate. Median separation is 379 metres.
+Nine differ by more than 5 km. The earlier positions can be wrong too.
+The test records generally have clearer names than the damaged rows.
+
+### Shifted labels and population sequences
+
+The [town screen](../outputs/coverage/town_row_review.csv) compares
+adjacent labels and counts in the uncorrected 1921 transcription against
+the municipal index. A candidate needs a unique normalized index name in
+the province within the selected sections, an index population of at least
+500, and that count one row away on the same page. This flags six town
+cases. Repeated labels and component rows also trigger this test. Only
+the Janów pair receives a new alignment from the town screen.
+
+In Lublin p-054, labels 11 and 12 are Janów and Kraśnik. The two
+internally balanced numeric rows are 12 and 13, followed by the rural
+section. Janów's 6,426 agrees with the retrospective count on page 40
+of municipal index part 1. Kraśnik's 8,289 differs from 8,903 by 614.
+The model retains 8,289 and keeps both alignments provisional. The
+Brzozówka station of the same name remains separate. Search for
+`shifted label` in the atlas. The original source tables are unchanged.
+
+The [other municipal screen](../outputs/coverage/other_row_review.csv)
+flagged a sequence in Oświęcim p-045. The populations of rows 23–30
+match Babice through Jawiszowice in the same order in the later Bialski
+index (part 3, p. 14). The first four counts are 1,716, 319, 3,505 and
+2,920. The next four are 1,661, 1,159, 353 and 1,833. Dwory (1,661)
+remains unlocated because the available reference is outside the target
+district. The [crosswalk](../config/sequence_coordinates.csv) covers the
+other seven records plus Rudawa and Rudno on Chrzanów p-026, rows 20
+and 21, checked against part 3, p. 18. All nine use modern Wikidata
+coordinates and carry the `index sequence` flag. The index comparison
+supports the identification, but does not verify the exact historical site.
+
+Kamienica Dolna and Kamienica Górna have reversed 1921 population
+counts across the two sources. Their dwelling evidence does not justify
+swapping the rows, so the original gazetteer assignments remain.
+
+### Reviewed Volhynian names and repeated counts
+
+The [crosswalk](../config/reviewed_gazetteer.csv) adds 16 Volhynian
+records for 21,854 people in 1921. Each has a Ukrainian search alias
+from the pinned Geomelon Ukraine 1.0.0 archive (Wikidata, CC0).
+Try Тучин or Залісці in the atlas. The latter returns two places whose
+historical qualifiers distinguish the Wiśniowiec and Szumsk areas.
+Glińsk Czeski and Glińsk Włościański share one modern village point.
+Hoszcza village uses the modern town as a proxy. The original source
+labels and reasons for each proposed identification are in the crosswalk.
+
+The [repeated rows](../config/repeated_rows.csv) list seven adjacent
+pairs with identical populations, sex counts and every transcribed
+religion and nationality cell. The build checks these fields before
+excluding one copy per pair (5,839 people). Five copies had been in
+the location queue. Two appeared on the map, including the Kretków
+estate proxy. The retained Nowa Wieś row now uses the point in
+Grudziądz county supported by part 2, page 74 of the municipal index.
+
+### Municipal totals and component rows
+
+The [excluded totals](../outputs/coverage/excluded_totals.csv) remain
+traceable to the original page and row.
+
+In Lutomiersk, Łódź p-056 ends with a footnote fragment carrying 4,690
+people and 546 buildings. Including it brings that page's municipal
+counts to exactly 5,267 residents and 614 buildings, matching the index
+(part 1, p. 32). Page 057 continues with settlement number eight. Its
+rows account for 4,679 people. The differences of 7 men and 4 women also
+match the differences of 11 Roman Catholics and 11 Poles. The model
+retains those 11 in the county denominator without assigning coordinates.
+
+Białystok p-046 row 64 is a probable municipal heading. It comes after
+Berszty settlement 62 and immediately before the Brzostowica Mała list.
+The row gives zero buildings and 4,020 people. Brzostowica Mała has
+4,021 in the index (part 1, p. 44) and 4,067 in the raw settlement rows,
+which include a 140-person row with both sex counts zero. We exclude
+the probable heading to avoid double counting. The scan still needs
+checking. This decision affects estimated coverage in Grodno county.
+
+Lublin p-086 row 17 is excluded as `municipal_total`. Its 9,415 residents
+and 1,117 buildings match the Piotrowice municipality in part 1, page 41.
+Numbered settlements follow under the same damaged municipal heading.
+The source row remains in the raw gazetteer. Removing the header changes
+the coverage denominator without introducing another mapped settlement.
+
+
+The [reviewed groups](../config/settlement_components.csv) list the
+parent page, row, population and number of following records. For 40
+groups, the components sum to the parent in every population, sex,
+religion and nationality column. The rebuild checks these equalities
+and excludes the component rows from both the fit and its denominator.
+The original gazetteer files retain all rows.
+
+Two further identifications use the municipal index. Brusy (part 2,
+page 71) has 2,260 people, including the 2,248 in the village row.
+Drogomyśl (part 2, page 91) has 1,283 people and 152 buildings.
+The following two rows sum to the parent's Polish nationality count
+but their OCR populations fall nine short. The second row also has
+zero sex counts. The model uses the indexed parent and leaves both
+child transcriptions unchanged. Nearby Chybie matches the same index
+page on 1,376 people and 142 buildings. The municipal points represent
+their full historical units. Separate locations for their component
+villages remain unresolved.
+
+## 1921 source audit
+
+The [volume counts](../outputs/coverage/source_checks.csv) cover 96,239
+records. Components (7,515) are excluded to avoid counting the parent
+twice. Another 1,188 have zero or negative population. The
+[transcription review list](../outputs/coverage/ocr_review.csv) contains
+7,436 missing populations, 1,620 inconsistent sex totals and 351 rows
+without a usable religion or nationality breakdown. These are source
+records and may include OCR fragments. Their population fields are
+unreliable and should not be summed as an estimate of missing residents.
+
+[Six municipalities](../outputs/coverage/index_supported.csv) with unreliable
+sex counts have a printed population matching the 1931 index's 1921 count.
+Each has an exact GeoNames match in the indexed district, an unambiguous
+index match by name, area type, district, region and population, and at
+least one breakdown summing exactly to that population. Only exact
+breakdowns enter these fits. The original sex counts remain unchanged.
+These records add 7,671 people in 1921. District calibration redistributes
+estimates among points, so the net gain in the rounded 1931 export is
+about 256 people.
+
+## Scenario aggregation
+
+The [v2 national table](../data/processed/model_v2_national.csv) sums
+the rounded district estimates within each scenario, then takes the
+lowest and highest national counts across the three identity scenarios
+and the two split variants. The literal baseline is listed separately.
+District rounding explains the difference between 31,915,795 in the
+exported best totals and 31,915,779 before rounding.
+
+The settlement map includes the literal baseline among six comparisons.
+For the combined Russian, Czech and other panel, counts are summed within
+each scenario at each point before taking the local minimum and maximum.
+Panel headings instead compare totals across the entire mapped area.
+Local extremes can occur in different scenarios, so adding the local
+minima or maxima can give a wider range than the heading.
+
+## Offline atlas
+
+Download [settlements.html](../outputs/maps/settlements.html) and open it
+in a current browser supporting gzip DecompressionStream. Search accepts
+unaccented names. Choose a group and scenario to recolor the map by share.
+Single-group settlement points and district estimates use five equal share bands.
+
+On **Settlement points**, choose **Dot size → Equal size** to give every
+location the same radius at the current zoom. Choose **Dot colour →
+Multiple groups · pie charts** to see several groups together. Both
+settings work independently. All ten groups start selected. Uncheck
+groups to combine their shares in grey. Each slice uses the full
+population at that location under the selected scenario. Zoom in to
+read small slices or select a point for the counts and percentages.
+The group choices survive layer switches within the current session.
+
+Run `python tests/atlas_modes.py` with Playwright and Chromium installed
+to check these controls against the generated file.
+
+
+Choose **View district** from an individual record to see the whole
+district, including people without a mapped point. Search the district
+layers by district or region. The panel reports the available census
+margins and whether Table 12 supplies detailed language totals.
+
+**District coverage** compares the best estimate represented by points
+with the district best estimate. The breaks at 70%, 85%, 95% and 99%
+highlight gaps near full coverage. Counts include aggregate seats and
+city centres. Coverage does not measure positional accuracy or confidence
+in the estimated identities. White areas lack a district estimate.
+
+The atlas uses EPSG:3035 with no external tile service. District geometry
+is simplified by 60 metres for display. Use the GIS package for analysis.
+
+65,394 records occupy 42,679 distinct coordinate pairs. Shared points
+show summed counts by default. Select an individual record from the
+point menu or the search results to inspect it separately. By default, marker size
+represents population with a cap for legibility. The numbers distinguish
+rows in this export and may change after a rebuild. The 28 records with
+no name appear as “Unnamed record”. Coincident coordinates can reflect
+geocoding limitations. The atlas cannot resolve those locations further.
+
+## District coverage
+
+The [district denominator audit](../outputs/coverage/denominators.csv)
+records cases where the gazetteer reconstruction fell below 80% of
+the population inferred from regional growth. Rapid growth around
+Warsaw made the regional estimate particularly unreliable.
+
+For these cases, the model uses the 1932 municipal index when the district
+and region match uniquely, both years pass index checks, the municipality
+count agrees, and the 1921 district total equals the sum of its municipalities
+and covers the located population. The 1931 sum must be within 1% of the
+harmonised population. This tolerance is a modelling choice. Similar totals
+do not establish identical 1932 and 1934 boundaries.
+
+| District | Earlier mapped share | Revised share |
+|---|---:|---:|
+| Warszawski | 55.28% | 87.02% |
+| Poznań city | 78.69% | 98.06% |
+| Łódzki | 73.88% | 92.61% |
+| Zawierciański | 55.87% | 56.78% |
+
+Oszmiański also passed this preliminary check, but its final estimates
+come from gmina seats. Only the four districts above changed in the
+export. The mapped best estimate rose by about 182,707 people to 92.82%
+of the national estimate. The number of points stayed constant. A stricter
+0.5% threshold would retain all four districts. Gdynia and Grudziądz
+differ by over 6% and still use regional growth.
+
+## City remainders
+
+The [1931 short returns](../research/short1931/districts.csv) identify
+city-only districts. Where a city's modeled population exceeds its
+mapped points by more than their combined rounding allowance (0.05 per
+exported group cell), a single outlined marker represents the balance.
+The position is an arbitrary interior point of the 1934 polygon. Turn
+off **Include city remainders** to hide these markers and search results.
+District coverage always includes them. The [coverage table](../outputs/coverage/districts.csv)
+reports their population in `city_remainder` and the percentage covered by
+all other points in `before_remainder_pct`.
+
+For each group in each scenario, the model subtracts the estimated
+localities from the city total. If localities exceed the total, their
+counts for that group are proportionally reduced to the city limit.
+Largest remainders preserve tenths. The 15 balances contribute 77,416
+people in the central estimate. Coverage rises from 93.92% to 94.16%
+with no new evidence about neighbourhoods.
+
+Gdynia illustrates the limit. The short return on page 537 gives
+33,217 residents, while the municipal index (part 2, Table 1, page 9)
+gives 30,210. The model retains the short return as its base. Its
+rounded group totals sum to 33,216. The three historical points cover
+8.43%, leaving 30,414 people represented only at city level. The
+discrepancy between publications remains unresolved.
+
+## Będzin district split
+
+The 1921 Będzin search area now includes Zawierciański and Sosnowiec
+alongside Będziński. The previous name-based search missed the northern
+part of the historical district. The [reviewed corrections](../config/district_coordinates.csv)
+retain the previous GeoNames IDs and names. Each replacement matches
+the normalized printed name and lies inside the Zawierciański polygon.
+Coordinates are from GeoNames cities500 (CC BY 4.0 via geonamescache 3.0.2).
+These are settlement reference points, subject to historical name and
+boundary uncertainty.
+
+The 15 corrected records account for 17,177 people in 1921. Seven had
+no coordinates. Eight had other matches, including four in areas where
+gmina aggregates had replaced settlement points. The resulting net gain
+is 11 settlement records. Zawierciański now has 107 points and its mapped
+share rose from 56.78% to 72.19%. The national mapped share reached 92.90%.
+Review the remaining Będzin records with the full GeoNames dump, especially
+Myszków Nowy and Myszków Stary, whose separate locations remain uncertain.
+
+## District assignment review
+
+The [district review list](../outputs/coverage/district_review.csv) compares
+8,504 mapped records matched to the municipal index by region, section,
+normalized name and 1921 population. Of these, 644 district labels differ.
+The list includes spelling differences, administrative changes and possible
+homonyms. Each record number points to the current atlas export.
+
+The Konstantynów search now covers both Biała Podlaska and Siedlce.
+Łosice matches the Siedlce index town with 3,888 residents. Przesmyki
+is inferred from the gmina name and a one-letter OCR discrepancy in
+the village name. Wadowice's Sułkowice matches 2,037 residents in the
+index, while the Myślenice namesake has 3,229. Sucha village and estate
+use the same reference point near Białobrzegi. The historical estate's
+precise location is uncertain. Wysoka remains under review because two
+municipalities in the Rzeszów index carry that name.
+
+### Review priorities
+
+The district review now reports distance in kilometres from each
+point to the polygon corresponding to its index district, using EPSG:3035.
+A point inside that polygon has distance zero. Of 644 disagreements,
+249 are more than 3 km outside and flagged `check_location`. Another
+282 are closer, 111 match regional spelling variants, one is a separate
+city district and one has no unique reference polygon. The 3 km screen
+prioritizes checks. It does not establish a boundary or validate a point.
+
+In Żegocin, Ochodza and Orzeszkowo, village and estate records now share
+a GeoNames reference point inside the index district. Each corrected
+record matched the indexed name and retrospective 1921 population.
+The source populations remain separate. The exact locations of historical
+estate buildings are unknown. Nowydwór in Grudziądz still needs review
+because its candidate point is already assigned to a differently named
+village. No automatic relocation follows from the distance screen.
+
+## GIS package
+
+Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
+All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
+The file contains six spatial layers and 24 attribute tables.
+
+| Layer | Contents | How to use it |
+|---|---|---|
+| settlements | 65,394 point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
+| districts | 261 model areas | Join by `powiat`. Compare `best_pop` with `mapped` and `mapped_pct`. Urban benchmark columns are empty outside the evaluation sample. |
+| silesia | 322 municipal seats | Compare 1910 language counts, 1921 votes and 1930 election counts separately. See the [plebiscite](plebiscite1921.md) and [election](sejm_slaski1930.md) notes for definitions. |
+| wilno_reference, wilno_1921_review, wilno_municipalities | Wilno reference points, historical leads and municipal seats | Keep these overlapping layers separate from the population estimates. |
+
+Use `group_codes` for field suffixes. For example, `best_ukr` is the
+estimated Ukrainian count including Ruthenians. Divide by `best_pop`
+for a share in that scenario. The point and district layers represent
+overlapping populations. Adding them would count people twice.
+The district layer combines four Warsaw polygons under the model key
+ŚRÓDMIEJSKO-WARSZAWSKI. Frysztacki has no model estimate and is excluded
+from that layer. The original 265 rows remain in `district_base`.
+
+The other tables include national results, the 1897 language data and
+East Slavic split assumptions, the municipal index, census tables 10–12,
+three review queues and source notes. Original geographic units and
+verification flags are retained. The 1897 governorate totals overlap
+district records. The 1931 OCR tables include unverified rows, area
+subtotals and both sexes alongside male and female counts. Filter these
+before aggregation. See [model methods](model_v0.md) for scenario definitions.
+
+## District fit checks
+
+The [margin audit](../outputs/validation/district_margins.csv) records the
+largest absolute differences in people between each full-precision fit
+and the harmonised census margins, after scaling each margin to the
+district population. The language check combines the four categories
+reported together in the district source. These numerical checks measure
+consistency with model inputs. They cannot establish historical accuracy.
+
+For the 47 districts with both area margins, the model uses religion counts
+to set the urban population. If the language split implies a different
+urban population, iterative proportional fitting balances the two area
+rows against the district language totals. This preserves the area by
+language odds ratios and replaces separate rescaling of each row. Each
+religion by language fit must then reproduce both margins within 0.001
+person. An unsuccessful fit stops the build. The output CSV rounds
+individual estimates, so those checks apply before export.
+
+## 1931 regional source inventory
+
+The [inventory](../outputs/coverage/census1931_sources.csv) counts OCR
+pages classified as Tables 10–12 and pages containing extracted blocks.
+A block can be incomplete or unverified. The seed columns name the
+religion rows used by the model after filtering. The district counts
+include cities assigned to each model region. Warsaw city has no regional
+volume in this inventory. Five regional volumes have no saved OCR here
+(Kraków, Lublin, Warsaw province, Łódź and Silesia).
+
+For Kielce, page 58 is the whole region. Its heading reads “Mlasta i
+wieś” in OCR and the population of 2,935,697 agrees with the district
+sum. Page 60 is towns over 20,000. The original classification put both
+in the countryside. Pages 59 and 61 still lack usable town and rural
+breakdowns. German and Hebrew counts in the page 58 total row disagree
+with the district data, so that row remains excluded.
+
+Kielce now uses the Greek Catholic, Orthodox, Jewish and other Christian
+rows. The incomplete Protestant and residual religion rows and the
+unusable Roman Catholic breakdown leave too little evidence to infer
+the regional distribution of smaller languages. Those components retain
+their configured defaults. Only Kielce district estimates changed in
+this correction. The largest national best-estimate shift was a decrease
+of 1,146 in the Jewish estimate. The censuses do not directly measure
+the reconstructed identities.
+
+## Wołyń Table 10 correction
+
+The combined Jewish religion row on page 53 sums to 124,030 urban
+residents. Adding 83,762 rural residents gives 207,792, matching the
+district religion totals. The male counts disagree in two columns, so
+the urban and all-area sex breakdowns remain blank. The rural Roman
+Catholic row would exceed the Hebrew language margin and remains excluded.
+
+Relative to the preceding Kielce revision, 67 district and group estimates
+changed, all in Wołyń. The national best estimate for Jewish identity fell
+by 965 and the Polish estimate rose by 598. These changes reflect the
+model's use of the new language breakdown. The district religion totals
+verify the combined count only.

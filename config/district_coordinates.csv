@@ -1,0 +1,24 @@
+vol,powiat,gmina,page,row,source_name,pop,old_id,old_name,geonameid,gn_name,lat,lon,district
+kieleckie,Będzin,Choroń,p-014,43,Choroń,737.0,3102849.0,Borowa Górka,3101635,Choroń,50.68178,19.26058,ZAWIERCIAŃSKI
+kieleckie,Będzin,Choroń,p-014,46,Jastrząb,891.0,,,3097416,Jastrząb,50.67019,19.1817,ZAWIERCIAŃSKI
+kieleckie,Będzin,Choroń,p-014,57,Poraj,789.0,3089125.0,Piekary Śląskie,3088281,Poraj,50.67797,19.21509,ZAWIERCIAŃSKI
+kieleckie,Będzin,Choroń,p-014,58,Przybynów,667.0,,,3087876,Przybynów,50.65322,19.31731,ZAWIERCIAŃSKI
+kieleckie,Będzin,Koziegłowy,p-015,21,Koziegłowy,2476.0,3089968.0,Orzegów,3094898,Koziegłowy,50.60035,19.16299,ZAWIERCIAŃSKI
+kieleckie,Będzin,Niegowa,p-017,19,Dąbrowno _..,591.0,3100762.0,Dąbrówka,3100708,Dąbrowno,50.67161,19.54116,ZAWIERCIAŃSKI
+kieleckie,Będzin,Niegowa,p-017,37,Niegowa |...,497.0,,,3090991,Niegowa,50.64102,19.48417,ZAWIERCIAŃSKI
+kieleckie,Będzin,Rudnik Wielki,p-020,20,Gniazdów *,1111.0,3101619.0,Chorzów,3099134,Gniazdów,50.59621,19.11132,ZAWIERCIAŃSKI
+kieleckie,Będzin,Rudnik Wielki,p-020,29,Rudnik Wielki,454.0,,,3086746,Rudnik Wielki,50.66334,19.08643,ZAWIERCIAŃSKI
+kieleckie,Będzin,Rudnik Wielki,p-020,30,Siedlec Duży,786.0,,,3086077,Siedlec Duży,50.62976,19.13166,ZAWIERCIAŃSKI
+kieleckie,Będzin,Włodowice,p-020,52,Rudniki,664.0,,,3086754,Rudniki,50.52134,19.4313,ZAWIERCIAŃSKI
+kieleckie,Będzin,Włodowice,p-020,55,Włodowice,1193.0,11695725.0,Twardowice,3081733,Włodowice,50.5556,19.45155,ZAWIERCIAŃSKI
+kieleckie,Będzin,Żarki,p-021,46,Jaworznik,1123.0,3081403.0,Wożniki,3097335,Jaworznik,50.60857,19.40761,ZAWIERCIAŃSKI
+kieleckie,Będzin,Żarki,p-021,63,Wysoka Lelowska,792.0,,,3081118,Wysoka Lelowska,50.63564,19.33765,ZAWIERCIAŃSKI
+kieleckie,Będzin,Żarki,p-021,65,Zarki,4406.0,3087813.0,Przymiarki,3080674,Żarki,50.62518,19.36357,ZAWIERCIAŃSKI
+lubelskie,Konstantynów,(towns),p-060,71,Łosice,3888,621011,Sychi,765976,Łosice,52.21129,22.71801,SIEDLECKI
+lubelskie,Konstantynów,Przesmyki,p-063,55,KrZeSmyki,586,,,761145,Przesmyki,52.26816,22.58394,SIEDLECKI
+krakowskie,Wadowice,II. Gminy,p-052,57,Sułkowice,2037,3084194,Sułkowice,3084195,Sułkowice,49.81932,19.35988,WADOWICKI
+kieleckie,Radom,Białobrzegi,p-119,16,Sucha,237,762814,Osuchów,757894,Sucha,51.61999,20.94887,RADOMSKI
+kieleckie,Radom,Białobrzegi,p-119,17,Sucha,479,762814,Osuchów,757894,Sucha,51.61999,20.94887,RADOMSKI
+poznanskie,Pleszew,III. Obszary dworskie,p-093,36,Żegocin,341,3080358,Żegocin,3080357,Żegocin,52.00179,17.78086,JAROCIŃSKI
+poznanskie,Wągrowiec,II. Gminy,p-130,56,Ochodza,305,3087072,Rogoźno,3090346,Ochodza,52.76351,17.23532,WĄGROWIECKI
+poznanskie,Międzychód,III. Obszary dworskie,p-067,33,Orzeszkowo,254,3089960,Orzeszkowo,7576211,Orzeszkowo,52.55172,16.10184,MIĘDZYCHODZKI

@@ -1,0 +1,63 @@
+"""Check the delivered offline atlas against its source CSV."""
+import base64
+import gzip
+import json
+from pathlib import Path
+import re
+import unittest
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class Atlas(unittest.TestCase):
+    def test_export_matches_source(self):
+        html = (ROOT / 'outputs/maps/settlements.html').read_text()
+        blob = re.search(r"atob\('([A-Za-z0-9+/=]+)'\)", html).group(1)
+        data = json.loads(gzip.decompress(base64.b64decode(blob)))
+        frame = pd.read_csv(ROOT / 'data/processed/localities_1931_downscaled.csv',
+                            low_memory=False)
+        groups = ['pl', 'ukr', 'bel', 'polesian', 'jew', 'de', 'lit', 'ru', 'cz', 'other']
+        cols = [f'{s}_{g}' for s in data['scenarios'] for g in groups]
+        np.testing.assert_array_equal(np.array(data['counts']) / 10, frame[cols].values)
+        self.assertEqual([r[0] for r in data['meta']], frame.name.fillna('Unnamed record').tolist())
+        coords = [(i, x, -y) for x, y, ids in data['positions'] for i in ids]
+        np.testing.assert_array_equal(sorted(coords), frame[['x', 'y']].reset_index().values)
+
+        expected_register = frame.index[frame.quality.str.startswith('PRNG', na=False)]
+        self.assertEqual(set(map(int,data['register'])),set(expected_register))
+        for idx, (ref,kind,modern,volume,page,row) in data['register'].items():
+            self.assertTrue(ref.startswith('places-poland'))
+            self.assertEqual(volume,frame.at[int(idx),'vol'])
+            self.assertTrue(page.startswith('p-'))
+            self.assertTrue(modern and kind and isinstance(row,int))
+
+        coverage = pd.read_csv(ROOT / 'outputs/coverage/districts.csv').set_index('powiat')
+        methods = pd.read_csv(ROOT / 'outputs/validation/district_margins.csv').set_index('powiat')
+        estimates = pd.read_csv(ROOT / 'data/processed/model_v2_identity.csv')
+        wide = estimates.pivot(index='powiat', columns='group', values=data['scenarios'])
+        areas = data['areas']
+        self.assertEqual(len(areas), len(coverage))
+        self.assertEqual({a['name'] for a in areas}, set(coverage.index))
+        for area in areas:
+            district = area['name']
+            self.assertTrue(area['rings'])
+            self.assertEqual(area['coverage'], coverage.at[district, 'mapped_pct'])
+            self.assertEqual(area['mapped'], coverage.at[district, 'mapped'])
+            self.assertEqual(area['method'], methods.at[district, 'area_method'])
+            self.assertEqual(area['language'], methods.at[district, 'table12_total'])
+        expected = wide.reindex(index=[a['name'] for a in areas],
+                                columns=pd.MultiIndex.from_product([data['scenarios'], groups]))
+        np.testing.assert_array_equal(np.array([a['sums'] for a in areas]) / 10, expected.values)
+        modern = {r['qid']:r for r in data['references'] if r.get('qid')}
+        links = [r for r in data['references'] if r.get('candidate')]
+        self.assertEqual(len(links),87)
+        for link in links:
+            item = modern[link['candidate']]
+            self.assertEqual(item['district'],link['district'])
+            self.assertLessEqual(link['offset'],2000)
+            self.assertNotIn('qid',link)
+            self.assertNotIn('pop21',item)
+            self.assertNotIn('pop31',item)

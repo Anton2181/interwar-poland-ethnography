@@ -94,9 +94,15 @@ def identify(groups, blocks, base, report):
     used = set()
     pops = base.set_index('powiat').pop31
     vtot = pops.sum()
-    for g in groups:
+    # A page can start with an orphaned rural block (Lwów p. 68).
+    # Reserve exact matches before approximate population or name matches.
+    def population(g):
+        return g['vals']['total'][0][0, 0] if 'total' in g['vals'] else np.nan
+
+    exact = set(pops)
+    for g in sorted(groups, key=lambda g: population(g) not in exact):
         b = blocks[g['T']]
-        t = g['vals']['total'][0][0, 0] if 'total' in g['vals'] else np.nan
+        t = population(g)
         g['powiat'], g['how'] = None, ''
         if not np.isnan(t) and abs(t - vtot) <= 0.002 * vtot:
             g['powiat'], g['how'] = 'VOIVODESHIP', 'pop'
@@ -128,7 +134,8 @@ def complete(g, blocks):
     out = {}
     for k, b in (('total', T), ('urban', U), ('urban20k', U20), ('rural', R)):
         if b is not None:
-            out[k] = (b['v'], 'ocr' if b['ok'] else 'ocr_unverified')
+            valid = b['ok'] and np.isfinite(b['v']).all() and (b['v'] >= 0).all()
+            out[k] = (b['v'], 'ocr' if valid else 'ocr_unverified')
     good = lambda k: k in out and out[k][1] == 'ocr'
     if U is None and R is None and T is not None:
         return out                                  # town powiat or no split printed
@@ -142,6 +149,14 @@ def complete(g, blocks):
             not np.array_equal(out['total'][0], out['urban'][0] + out['rural'][0]):
         for k in ('total', 'urban', 'rural'):
             out[k] = (out[k][0], out[k][1] + '|conflict_t!=u+r')
+    # A verified parent and child can still imply a negative sibling.
+    # Preserve the source readings and flag the whole inconsistent triple.
+    if any(st.startswith('derived_') and (v < 0).any() for v, st in out.values()):
+        for area, block in (('total', T), ('urban', U), ('rural', R)):
+            if block is None:
+                out.pop(area, None)
+            else:
+                out[area] = (block['v'], 'ocr_unverified|conflict_negative')
     return out
 
 def assemble(vol, table):

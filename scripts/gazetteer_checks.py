@@ -1,0 +1,154 @@
+"""Conservative population checks for 1921 gazetteer records."""
+from pathlib import Path
+
+import geopandas as gpd
+import numpy as np
+import pandas as pd
+
+import gmina_growth as gg
+
+DATA = Path(__file__).resolve().parents[1] / 'data/processed'
+
+
+def classify(d, rel_columns, tolerance):
+    pop = d['pop']
+    nat = [c for c in d if c.startswith('nat_')]
+    d['religion_sum'] = d[[c for c in rel_columns if c in d]].sum(axis=1)
+    d['nationality_sum'] = d[nat].sum(axis=1)
+    known = d[[c for c in nat if c != 'nat_unk']].sum(axis=1) > 0
+    tol = np.maximum(0.5, tolerance * pop)
+    d['ok_rel'] = (d.religion_sum - pop).abs() <= tol
+    d['ok_nat'] = ((d.nationality_sum - pop).abs() <= tol) & known
+    d['check'] = np.select(
+        [d.part_of.notna(), pop.isna(), pop <= 0, pop != d.m + d.k,
+         ~(d.ok_rel | d.ok_nat)],
+        ['component', 'missing_population', 'nonpositive', 'sex_mismatch', 'no_margin'],
+        default='standard')
+
+
+def index_evidence():
+    index = gg.load_index()
+    districts = gpd.read_file(DATA / 'powiats_1934.gpkg').to_crs(3035)
+    return index, districts[['geometry', 'powiat', 'voiv']]
+
+
+def corroborate(d, index, districts):
+    """Where sex counts fail, require another population source and exact margins."""
+    sel = ((d.check == 'sex_mismatch') & (d.quality == 'exact') &
+           ((d.religion_sum == d['pop']) | ((d.nationality_sum == d['pop']) & d.ok_nat)) &
+           d.gmina.str.match(r'^I{1,2}\.\s', na=False))
+    q = d[sel].copy()
+    if q.empty:
+        return
+    q['source_row'] = q.index
+    q['section'], _ = gg.section_of(q)
+    q['nk'] = q.name.map(gg.key)
+    q = q[q.nk.ne('') & (q.nk == q.gn_name.map(gg.key))]
+    pts = gpd.GeoDataFrame(q, geometry=gpd.points_from_xy(q.x, q.y), crs=3035)
+    j = gpd.sjoin(pts, districts, predicate='within')
+    j['unit'] = j.powiat_right.map(gg.unit_of)
+    j['vk'] = j.voiv.map(gg.voiv_key)
+    j = j[j.vk == j.vol].copy()
+    j['pop21'] = j['pop']
+    keys = ['unit', 'vk', 'nk', 'pop21', 'section']
+    matched = j.drop_duplicates(keys, keep=False).merge(
+        index.drop_duplicates(keys, keep=False)[keys], on=keys)
+    ids = matched.source_row.drop_duplicates(keep=False)
+    d.loc[ids, 'check'] = 'index_supported'
+    for ok, total in [('ok_rel', 'religion_sum'), ('ok_nat', 'nationality_sum')]:
+        d.loc[ids, ok] &= d.loc[ids, total] == d.loc[ids, 'pop']
+
+
+def reviewed_components(d, volume):
+    """Suppress only reviewed component rows, leaving the source CSV intact."""
+    groups = pd.read_csv(DATA.parents[1] / 'config/settlement_components.csv')
+    fields = ['pop', 'm', 'k'] + [c for c in d if c.startswith(('rel_', 'nat_'))]
+    for g in groups[groups.vol == volume].itertuples():
+        parent, = d.index[(d.page == g.page) & (d.row == g.row) & (d['pop'] == g.pop)]
+        rows = d.loc[parent:parent + g.children]
+        parts = rows.iloc[1:]
+        valid = (len(parts) == g.children and pd.isna(rows.part_of.iloc[0])
+                 and rows.powiat.nunique() == rows.gmina.nunique() == 1
+                 and rows['pop'].gt(0).all())
+        if g.evidence == 'exact':
+            valid &= (rows[fields].notna().all().all() and
+                      parts[fields].sum().eq(rows.iloc[0][fields]).all())
+        elif g.evidence == 'Brusy':
+            valid &= parts['pop'].tolist() == [2248] and parts.name.iloc[0] == 'Brusy, wieś'
+        elif g.evidence == 'Drogomyśl':
+            valid &= (parts['pop'].tolist() == [1104, 170] and
+                      parts.nat_pl.sum() == rows.nat_pl.iloc[0] and rows.bld.iloc[0] == 152)
+        else:
+            valid = False
+        if not valid:
+            raise ValueError(f'Check components for {volume} {g.page} row {g.row}')
+        d.loc[parts.index[parts.part_of.isna()], 'part_of'] = parent
+
+
+def exclude_piotrowice_total(d, index):
+    """The municipal header precedes individually enumerated settlements."""
+    parent = (d.page.eq('p-086') & d.row.eq(17) & d.powiat.eq('Lublin') &
+              d.gmina.eq('Piotrawi-a') & d['pop'].eq(9415) & d.bld.eq(1117))
+    matches = index[(index.unit == 'lubelski') & index.name.eq('Piotrowice') &
+                    index.pop21.eq(9415) & index.bld21.eq(1117)]
+    if parent.sum() != 1 or len(matches) != 1:
+        raise ValueError('Recheck Piotrowice municipal header')
+    d.loc[parent,'check'] = 'municipal_total'
+
+
+def align_janow_towns(d, index):
+    """Align the two town counts with their preceding labels on Lublin p. 054."""
+    towns = d[d.page.eq('p-054') & d.powiat.eq('Janów') & d.gmina.eq('(towns)')].copy()
+    indexed = index[index.unit.eq('janowski') & index.section.eq('towns') & index.vk.eq('lubelskie')]
+    if (towns.row.tolist() != [11,12,13] or towns.name.fillna('').tolist() != ['Janów','Kraśnik','']
+            or not pd.isna(towns['pop'].iloc[0]) or towns['pop'].iloc[1:].tolist() != [6426,8289]
+            or towns.geonameid.iloc[:2].tolist() != [770425,767623]
+            or towns.check.iloc[1:].tolist() != ['standard','standard']
+            or dict(zip(indexed.name,indexed.pop21)) != {'Janów':6426,'Kraśnik':8903}):
+        raise ValueError('Check Lublin p-054 town labels and index before shifting')
+    for i in [0,1]:
+        for field in ('name','gn_name','geonameid','x','y'):
+            d.at[towns.index[i+1],field] = towns[field].iloc[i]
+        d.at[towns.index[i+1],'kind'] = 'miasto'
+        d.at[towns.index[i+1],'quality'] = 'shifted label'
+
+
+def reviewed_subtotals(d, volume, index):
+    """Return missing population to retain in county denominators, by county."""
+    if volume == 'lodzkie':
+        block = d[d.powiat.eq('Łask') & d.gmina.eq('Lutomiersk')]
+        first = block[block.page.eq('p-056')]
+        remaining = block[block.page.eq('p-057')]
+        subtotal = first[first.row.eq(71)]
+        ref = index[index.unit.eq('laski') & index.name.eq('Lutomiersk') & index.vk.eq(volume)]
+        if (len(ref) != 1 or len(subtotal) != 1 or subtotal['pop'].iloc[0] != 4690
+                or first['pop'].sum() != ref.pop21.iloc[0] or first.bld.sum() != ref.bld21.iloc[0]
+                or remaining[['pop','m','k','rel_rc','nat_pl']].sum().tolist() != [4679,2284,2395,3730,3935]):
+            raise ValueError('Recheck Lutomiersk page subtotal')
+        d.loc[subtotal.index,'check'] = 'page_subtotal'
+        return {'Łask': subtotal['pop'].iloc[0] - remaining['pop'].sum()}
+    if volume == 'bialostockie':
+        heading = d[d.page.eq('p-046') & d.row.eq(64) & d.powiat.eq('Grodno')]
+        following = d[d.powiat.eq('Grodno') & d.gmina.eq('Brzostowica Mała')]
+        ref = index[index.unit.eq('grodzienski') & index.name.eq('Brzostowica Mała') & index.vk.eq(volume)]
+        if (len(heading) != 1 or heading['pop'].iloc[0] != 4020 or heading.bld.iloc[0] != 0
+                or len(ref) != 1 or ref.pop21.iloc[0] != 4021 or following['pop'].sum() != 4067
+                or following.index.min() != heading.index[0]+1):
+            raise ValueError('Recheck probable Brzostowica Mała header')
+        d.loc[heading.index,'check'] = 'probable_municipal_total'
+    return {}
+
+
+def repeated_rows(d, volume):
+    """Exclude an explicitly reviewed copy only if all demographic cells agree."""
+    pairs = pd.read_csv(DATA.parents[1]/'config/repeated_rows.csv')
+    fields = ['pop','m','k'] + list(d.filter(regex='^(rel|nat)_'))
+    for pair in pairs[pairs.vol.eq(volume)].itertuples():
+        block = d[d.powiat.eq(pair.powiat) & d.page.eq(pair.page) & d['pop'].eq(pair.pop)]
+        omit, = block.index[block.row.eq(pair.omit)]
+        keep, = block.index[block.row.eq(pair.keep)]
+        if (abs(omit-keep) != 1 or d.at[omit,'gmina'] != d.at[keep,'gmina']
+                or not d.loc[omit,fields].equals(d.loc[keep,fields])
+                or not d.loc[[omit,keep],'check'].eq('standard').all()):
+            raise ValueError(f'Check demographic repetition at {volume} {pair.page} {pair.omit}')
+        d.at[omit,'check'] = 'repeated_row'

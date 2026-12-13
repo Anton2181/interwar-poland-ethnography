@@ -1,0 +1,213 @@
+vol,page,row,powiat_1921,gmina,name,pop21,quality,x,y,powiat,candidate_id,match_basis,matched_alias,offset_m,link_status
+bialostockie,p-046,54,Grodno,Berszty,Szumy,161.0,exact,5271845.272359575,3533279.001465312,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-022,45,Lida,Aleksandrowo,Antoniszki,10.0,good,5283307.150609816,3565630.5439880057,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-022,63,Lida,Aleksandrowo,Jundziliszki,149.0,good,5307521.008786308,3579262.7160971845,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-022,70,Lida,Aleksandrowo,Kurmieliszki,14.0,fuzzy,5323590.845807067,3583078.1503629982,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-023,8,Lida,Aleksandrowo,Morgi —_,9.0,good,5276248.939910748,3534450.247027821,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-024,24,Lida,Bieniakonie,Aleksandrowo,15.0,good,5323501.064141977,3562624.028897101,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-024,33,Lida,Bieniakonie,Biryły,32.0,fuzzy,5319419.798261475,3562224.4843113646,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-024,35,Lida,Bieniakonie,Bogusławy,37.0,fuzzy,5315694.020805934,3574462.7193259355,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-024,60,Lida,Bieniakonie,Kamienna,30.0,good,5319465.44969107,3582021.7873549974,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-025,2,Lida,Bieniakonie,Łenciszki,120.0,exact,5319957.734619336,3567337.0687233023,OSZMIAŃSKI,Q21615570,historical name,Lenciszki,40.6,candidate
+nowogrodzkie,p-025,12,Lida,Bieniakonie,Milwidy,39.0,good,5315098.258661462,3570600.244530816,WILEŃSKO-TROCKI,Q11781328,historical name,Milwidy,57.2,candidate
+nowogrodzkie,p-025,25,Lida,Bieniakonie,Pogaj,12.0,good,5322236.81794801,3564428.2482078075,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-025,26,Lida,Bieniakonie,Pogaj,6.0,good,5322236.81794801,3564428.2482078075,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-025,40,Lida,Bieniakonie,Solcza_,23.0,fuzzy,5299687.874318919,3583321.21430937,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-025,42,Lida,Bieniakonie,Stanisze,108.0,fuzzy,5328368.338802679,3568306.2540308773,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-025,44,Lida,Bieniakonie,Stefanowo,21.0,exact,5323619.902943134,3566182.8697490618,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-027,33,Lida,Ejszyszki,Antoniszki,6.0,good,5283307.150609816,3565630.5439880057,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-027,34,Lida,Ejszyszki,Bandziszki,48.0,fuzzy,5283307.150609816,3565630.5439880057,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-027,45,Lida,Ejszyszki,Burnejki,8.0,fuzzy,5277871.827647726,3560723.3025467554,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-028,14,Lida,Ejszyszki,Jurgiszki,90.0,fuzzy,5273440.099212866,3559736.911941223,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-028,43,Lida,Ejszyszki,Łowkieniki,18.0,fuzzy,5278139.81317692,3571495.7317494266,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-028,61,Lida,Ejszyszki,Noniszki,46.0,exact,5283307.150609816,3565630.5439880057,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-028,71,Lida,Ejszyszki,Płytnica,30.0,good,5267647.446699746,3535282.724327595,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-028,74,Lida,Ejszyszki,Podgajdzie,74.0,fuzzy,5322236.81794801,3564428.2482078075,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-029,43,Lida,Ejszyszki,Wisińcze,12.0,good,5294206.288999554,3571497.588876864,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,30,Lida,Koniawa,Bogacze,51.0,fuzzy,5278606.045165327,3542772.533707542,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,32,Lida,Koniawa,Bortele,431.0,exact,5271192.320131154,3550334.611525496,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,37,Lida,Koniawa,Cybańce,42.0,fuzzy,5311604.951180049,3567860.8657287946,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,38,Lida,Koniawa,Czepieluny,36.0,good,5274545.689894391,3549455.4127999805,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,39,Lida,Koniawa,Dajnowo,219.0,exact,5274345.483691474,3546410.6536863064,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,40,Lida,Koniawa,Dolina,71.0,exact,5274798.593459328,3544280.05446066,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,41,Lida,Koniawa,Drućminy,128.0,exact,5278066.085177176,3537922.406441558,WILEŃSKO-TROCKI,Q13191878,historical name,Drućminy,945.9,candidate
+nowogrodzkie,p-030,50,Lida,Koniawa,Gryszaniszki I_,23.0,fuzzy,5273515.656481505,3544891.2281596498,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,54,Lida,Koniawa,Hołodówka,45.0,fuzzy,5277234.315760498,3546461.533126093,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,61,Lida,Koniawa,Janiszki,20.0,good,5283307.150609816,3565630.5439880057,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,66,Lida,Koniawa,Kaszety,95.0,fuzzy,5268781.68809546,3538883.396372737,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,68,Lida,Koniawa,Kijucie,9.0,fuzzy,5278879.8410403,3551703.189437502,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-030,69,Lida,Koniawa,Kijucie,173.0,fuzzy,5278879.8410403,3551703.189437502,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,1,Lida,Koniawa,Koledańce,61.0,fuzzy,5278879.8410403,3551703.189437502,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,3,Lida,Koniawa,Komaruńce,250.0,good,5274783.772712381,3554094.35510313,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,4,Lida,Koniawa,Koniawa,232.0,exact,5275420.683808014,3540493.610672892,WILEŃSKO-TROCKI,Q5247162,historical name,Koniawa,286.9,candidate
+nowogrodzkie,p-031,5,Lida,Koniawa,Koniawka,48.0,fuzzy,5275420.683808014,3540493.610672892,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,9,Lida,Koniawa,Krakszle,9.0,fuzzy,5271845.272359575,3533279.001465312,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,10,Lida,Koniawa,Krakszle,96.0,fuzzy,5271845.272359575,3533279.001465312,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,16,Lida,Koniawa,Linica,149.0,exact,5267647.446699746,3535282.724327595,WILEŃSKO-TROCKI,Q5764573,historical name,Linica,247.3,candidate
+nowogrodzkie,p-031,19,Lida,Koniawa,Michaleczuny,121.0,fuzzy,5277988.370137356,3545038.87477137,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,26,Lida,Koniawa,Milwidy,16.0,good,5275405.045997889,3545613.193767429,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,27,Lida,Koniawa,Molin,21.0,good,5273984.517678026,3542267.963360676,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,29,Lida,Koniawa,Morgi,11.0,good,5276248.939910748,3534450.247027821,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,34,Lida,Koniawa,Naszkuńce,172.0,good,5271144.085990852,3543264.6920932345,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,37,Lida,Koniawa,Pakuliszki,49.0,fuzzy,5271430.801859154,3542457.484372528,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,41,Lida,Koniawa,Pikiszki,37.0,fuzzy,5279571.45927744,3548658.5060730213,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,42,Lida,Koniawa,Podbaranie,61.0,good,5272970.829000725,3557556.242620142,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,46,Lida,Koniawa,Pokoniawka,36.0,fuzzy,5273230.322643505,3544262.1670028395,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,47,Lida,Koniawa,Ponacza,41.0,good,5278249.921011565,3544008.768968309,WILEŃSKO-TROCKI,Q5247212,historical name,Ponacza,571.4,candidate
+nowogrodzkie,p-031,49,Lida,Koniawa,Powojniki,65.0,fuzzy,5272877.608429015,3552366.0953673744,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,51,Lida,Koniawa,Pozgrynda,9.0,good,5276967.508211436,3556382.185102805,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,52,Lida,Koniawa,Pozgrynda,52.0,good,5276967.508211436,3556382.185102805,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,53,Lida,Koniawa,Pozgrynda,61.0,good,5276967.508211436,3556382.185102805,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,56,Lida,Koniawa,Prawda,23.0,fuzzy,5277637.230142679,3540936.0623240266,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,61,Lida,Koniawa,Romany,46.0,good,5271516.918719394,3548665.4138946594,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,62,Lida,Koniawa,Rozumna,48.0,exact,5280463.248605172,3550770.865274254,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,63,Lida,Koniawa,Rudnia,286.0,exact,5273877.300778996,3537440.4883534308,WILEŃSKO-TROCKI,Q5617110,historical name,Rudnia,129.8,candidate
+nowogrodzkie,p-031,64,Lida,Koniawa,Ryliszki,64.0,good,5276470.587270349,3551518.737690527,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,65,Lida,Koniawa,Sieńkańce,102.0,fuzzy,5274984.582459634,3550880.5388716613,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-031,74,Lida,Koniawa,Staniuńce,81.0,fuzzy,5273670.681910524,3541991.003802112,WILEŃSKO-TROCKI,Q13193870,historical name,Staniuńce,92.2,candidate
+nowogrodzkie,p-032,0,Lida,Koniawa,Ulbiny,63.0,good,5274255.63011112,3548429.532351169,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-032,2,Lida,Koniawa,Wideniańce,256.0,exact,5274984.582459634,3550880.5388716613,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-032,8,Lida,Koniawa,Żukany,10.0,fuzzy,5279352.988821381,3540827.288704321,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-036,34,Lida,Nowy Dwór,Ruczaj,8.0,fuzzy,5270948.498958338,3545423.300678709,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-041,21,Lida,(towns),Utwiany,13.0,fuzzy,5325822.293827197,3563212.575384927,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-044,21,Lida,Wasiliszki,Kandybowo,12.0,fuzzy,5275420.683808014,3540493.610672892,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-048,50,Lida,Żyrmuny,Noniszki,18.0,exact,5283307.150609816,3565630.5439880057,WILEŃSKO-TROCKI,,,,,no nearby name
+nowogrodzkie,p-049,40,Lida,Żyrmuny,Żyżma I_,15.0,good,5331033.969669541,3560916.228391243,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-049,41,Lida,Żyrmuny,Żyżma II,5.0,good,5331033.969669541,3560916.228391243,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-096,28,Wołożyn,Iwje,Podhajsk,32.0,good,5347367.773886343,3573361.7103245216,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-096,34,Wołożyn,Iwje,Sontaki Małe,151.0,fuzzy,5347157.558030298,3577836.956303804,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-096,69,Wołożyn,Juraciszki,"Dorożki  ,  _",9.0,fuzzy,5343706.179894035,3574269.1377993426,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,2,Wołożyn,Juraciszki,Dworzyszcze,17.0,good,5349553.025285984,3572891.3653726727,OSZMIAŃSKI,Q21615222,historical name,Dworzyszcze,206.8,candidate
+nowogrodzkie,p-097,28,Wołożyn,Juraciszki,Korkienięta I,191.0,fuzzy,5359592.221768566,3580284.524016167,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,29,Wołożyn,Juraciszki,Korkienięta IL,129.0,fuzzy,5359592.221768566,3580284.524016167,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,33,Wołożyn,Juraciszki,Kryliszki,13.0,good,5372022.273653835,3583213.8813111293,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,38,Wołożyn,Juraciszki,Ludwinowo,6.0,good,5332065.657233861,3575439.967483991,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,39,Wołożyn,Juraciszki,Łastowszczyzpa,7.0,fuzzy,5346006.521727355,3576192.977758284,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,44,Wołożyn,Juraciszki,Małachy,15.0,exact,5371921.807569459,3580782.869773914,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,45,Wołożyn,Juraciszki,Masłowszczyzna,8.0,good,5356650.543033031,3568401.188644986,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-097,50,Wołożyn,Juraciszki,Niedźwiedziszki,18.0,fuzzy,5331983.883119968,3563913.06658972,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-098,33,Wołożyn,Lipniszki,Kazimierówka,6.0,fuzzy,5337335.887064732,3566191.588488316,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-098,34,Wołożyn,Lipniszki,Kazimierzowo,10.0,fuzzy,5337335.887064732,3566191.588488316,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-098,37,Wołożyn,Lipniszki,Kowale,98.0,fuzzy,5334000.778524568,3562317.978494803,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-099,3,Wołożyn,Lipniszki,Wydziszki,7.0,fuzzy,5342217.012428563,3581616.6326502026,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-099,23,Wołożyn,Ługomowicze,Ciecierniki,24.0,fuzzy,5359068.7442379575,3574849.273816862,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-101,48,Wołożyn,Połoczany,Macowszezyzna,21.0,fuzzy,5360535.889458905,3562575.177807703,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,16,Wołożyn,Połoczany,Świerszczyzna,8.0,fuzzy,5363630.30357701,3576954.4052915247,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,27,Wołożyn,Siedlisko,Andruny,15.0,fuzzy,5361313.825020294,3584687.7300549983,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,28,Wołożyn,Siedlisko,Antonowo,20.0,exact,5360122.764899998,3583648.1305267536,OSZMIAŃSKI,Q6463879,historical name,Antonowo,48.6,candidate
+nowogrodzkie,p-102,29,Wołożyn,Siedlisko,Antonowo,22.0,exact,5360122.764899998,3583648.1305267536,OSZMIAŃSKI,Q6463879,historical name,Antonowo,48.6,candidate
+nowogrodzkie,p-102,46,Wołożyn,Siedlisko,Denajkowszczy zna,18.0,fuzzy,5348528.3615938425,3583069.338504357,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,48,Wołożyn,Siedlisko,Drewieniki,29.0,fuzzy,5331983.883119968,3563913.06658972,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,59,Wołożyn,Siedlisko,Jakubowo,14.0,fuzzy,5376466.600079305,3582303.1203597137,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,62,Wołożyn,Siedlisko,Klewki,50.0,fuzzy,5336914.369577215,3576266.759042075,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,63,Wołożyn,Siedlisko,Kniazikowszczyzna,17.0,fuzzy,5352979.331368548,3570926.924874752,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-102,64,Wołożyn,Siedlisko,Koczany,12.0,exact,5374618.715629871,3577105.203498905,OSZMIAŃSKI,Q21626144,historical name,Koczany,61.1,candidate
+nowogrodzkie,p-103,6,Wołożyn,Siedlisko,Mejłuny,109.0,fuzzy,5335577.401472373,3564993.7924649515,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,8,Wołożyn,Siedlisko,Miedzysargi,7.0,good,5331177.954377756,3559621.262256924,OSZMIAŃSKI,Q11783933,historical name,Międzysargi,132.8,candidate
+nowogrodzkie,p-103,9,Wołożyn,Siedlisko,Miedzysargi,14.0,good,5331177.954377756,3559621.262256924,OSZMIAŃSKI,Q11783933,historical name,Międzysargi,132.8,candidate
+nowogrodzkie,p-103,15,Wołożyn,Siedlisko,Nowosiady _,84.0,exact,5349958.366782763,3579040.2593358257,OSZMIAŃSKI,Q21615240,historical name,Nowosiady,204.6,candidate
+nowogrodzkie,p-103,23,Wołożyn,Siedlisko,Parubiszki Małe,19.0,fuzzy,5347157.558030298,3577836.956303804,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,33,Wołożyn,Siedlisko,Romaszkańce,238.0,fuzzy,5332992.258603037,3569953.7528708884,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,35,Wołożyn,Siedlisko,Sieńkowszezyzna,7.0,fuzzy,5348528.3615938425,3583069.338504357,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,37,Wołożyn,Siedlisko,Skrohowszczyzna,16.0,fuzzy,5360535.889458905,3562575.177807703,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,42,Wołożyn,Siedlisko,Tułanka,91.0,fuzzy,5359864.637812592,3572601.4102199744,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,45,Wołożyn,Siedlisko,Wieneuki,132.0,fuzzy,5370517.396032196,3580803.317393908,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,48,Wołożyn,Siedlisko,Wołociszki,15.0,fuzzy,5350622.305435591,3575101.8110458422,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,56,Wołożyn,Siedlisko,Żyżma J_,18.0,good,5331033.969669541,3560916.228391243,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,57,Wołożyn,Siedlisko,Żyżma II_,16.0,good,5331033.969669541,3560916.228391243,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,58,Wołożyn,Siedlisko,Żyżma III,9.0,good,5331033.969669541,3560916.228391243,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-103,59,Wołożyn,Siedlisko,Żyżma IV,18.0,fuzzy,5331033.969669541,3560916.228391243,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-104,9,Wołożyn,Subotniki,Iłcowszczyzna,6.0,fuzzy,5356650.543033031,3568401.188644986,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-104,10,Wołożyn,Subotniki,Jakuńka,53.0,fuzzy,5335059.535898436,3560192.2054855856,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-104,27,Wołożyn,Subotniki,Nowosiady,49.0,exact,5349958.366782763,3579040.2593358257,OSZMIAŃSKI,Q21615240,historical name,Nowosiady,204.6,candidate
+nowogrodzkie,p-104,31,Wołożyn,Subotniki,Pogawje,8.0,fuzzy,5337822.748866678,3563097.1644822336,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-104,61,Wołożyn,Traby,Borejkowszczyzna,8.0,good,5363512.089412455,3573764.5942521,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-104,62,Wołożyn,Traby,Borejkowszczyzna,7.0,good,5363512.089412455,3573764.5942521,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,6,Wołożyn,Traby,Frankanowo,7.0,fuzzy,5360122.764899998,3583648.1305267536,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,10,Wołożyn,Traby,Hołubickowszczyzna,20.0,fuzzy,5363512.089412455,3573764.5942521,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,15,Wołożyn,Traby,Jachimowszczyzna,94.0,exact,5360535.889458905,3562575.177807703,OSZMIAŃSKI,Q21631129,historical name,Jachimowszczyzna,20.5,candidate
+nowogrodzkie,p-105,16,Wołożyn,Traby,Jachimowszczyzna,19.0,exact,5360535.889458905,3562575.177807703,OSZMIAŃSKI,Q21631129,historical name,Jachimowszczyzna,20.5,candidate
+nowogrodzkie,p-105,17,Wołożyn,Traby,Jachimowszczyzna I,6.0,good,5360535.889458905,3562575.177807703,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,18,Wołożyn,Traby,Jachimowszczyznali,11.0,good,5360535.889458905,3562575.177807703,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,20,Wołożyn,Traby,Jakuńka,27.0,fuzzy,5335059.535898436,3560192.2054855856,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,22,Wołożyn,Traby,Karczew szczyzna,5.0,fuzzy,5358820.558056642,3576511.345772963,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,32,Wołożyn,Traby,Łodzienięta,60.0,fuzzy,5359592.221768566,3580284.524016167,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,48,Wołożyn,Traby,Pojdziszki,8.0,fuzzy,5350607.758367511,3570655.5521983635,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,63,Wołożyn,Traby,Słobódka,68.0,good,5367737.232247027,3578421.8931558505,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-105,70,Wołożyn,Traby,Trakucicha,8.0,fuzzy,5374426.40767562,3583333.3522216063,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-106,15,Wołożyn,Wiszniew,Buciszki,20.0,good,5359138.703348804,3582140.5211679204,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-106,35,Wołożyn,Wiszniew,Ruta,33.0,fuzzy,5363120.014006319,3565952.2580120186,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-106,41,Wołożyn,Wiszniew,Kalinowszczyzna,15.0,fuzzy,5358820.558056642,3576511.345772963,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-106,42,Wołożyn,Wiszniew,Kalwarja,8.0,fuzzy,5334000.778524568,3562317.978494803,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-106,51,Wołożyn,Wiszniew,Kociowszczyzna,118.0,fuzzy,5360535.889458905,3562575.177807703,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-109,4,Wołożyn,Wołożyn,Rusakowce,81.0,good,5374426.40767562,3583333.3522216063,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-109,66,Wołożyn,Zabrzeż,Kucenieta,168.0,fuzzy,5359592.221768566,3580284.524016167,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-109,77,Wołożyn,Zabrzeż,Makarynięta,72.0,fuzzy,5359592.221768566,3580284.524016167,OSZMIAŃSKI,,,,,no nearby name
+nowogrodzkie,p-110,20,Wołożyn,Zabrzeż,Truskowicze,107.0,fuzzy,5375575.678617074,3593654.4368142136,OSZMIAŃSKI,,,,,no nearby name
+wilenskie,p-013,23,Brasław,Dryświaty,Antolin,3.0,fuzzy,5370864.230875351,3692019.8193611214,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-013,38,Brasław,Dryświaty,Degutynie,25.0,fuzzy,5348348.248722982,3695110.436717425,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,21,Brasław,Dukszty,Alejuny,52.0,good,5338719.750043115,3717605.718672756,ŚWIĘCIAŃSKI,Q16443044,historical name,Alejuny,29.7,candidate
+wilenskie,p-015,24,Brasław,Dukszty,Antonowo,14.0,good,5339282.971080693,3719078.934246362,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,25,Brasław,Dukszty,Ażukarklino,81.0,good,5342206.7952516405,3719490.663714552,ŚWIĘCIAŃSKI,Q16444992,historical name,Ażukarklino,365.5,candidate
+wilenskie,p-015,28,Brasław,Dukszty,Biegunowo,20.0,fuzzy,5346003.158656692,3722520.470165815,ŚWIĘCIAŃSKI,Q12651802,historical name,Biegunowo,79.1,candidate
+wilenskie,p-015,29,Brasław,Dukszty,Bikiany,80.0,fuzzy,5344757.839725885,3718608.438711877,ŚWIĘCIAŃSKI,Q16445818,historical name,Bikiany,113.1,candidate
+wilenskie,p-015,34,Brasław,Dukszty,Cymbaliszki,42.0,fuzzy,5337641.989648636,3701369.020623618,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,35,Brasław,Dukszty,Degutele,74.0,fuzzy,5339659.593360895,3717302.511943033,ŚWIĘCIAŃSKI,Q16449517,historical name,Degutele,322.0,candidate
+wilenskie,p-015,37,Brasław,Dukszty,Dryskuny,134.0,good,5344493.166075603,3717275.8046830753,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,38,Brasław,Dukszty,Dukszty,95.0,exact,5342125.142359469,3718410.714366325,ŚWIĘCIAŃSKI,Q2356406,historical name,Dukszty,654.4,candidate
+wilenskie,p-015,39,Brasław,Dukszty,Dukszty,1076.0,exact,5342125.142359469,3718410.714366325,ŚWIĘCIAŃSKI,Q2356406,historical name,Dukszty,654.4,candidate
+wilenskie,p-015,42,Brasław,Dukszty,Gierkany,28.0,good,5344303.6936682565,3723216.617393242,ŚWIĘCIAŃSKI,Q12655302,historical name,Gierkany,56.7,candidate
+wilenskie,p-015,43,Brasław,Dukszty,Gierkany,83.0,good,5344303.6936682565,3723216.617393242,ŚWIĘCIAŃSKI,Q12655302,historical name,Gierkany,56.7,candidate
+wilenskie,p-015,45,Brasław,Dukszty,Gimeinie,7.0,fuzzy,5341007.778967346,3719103.498970522,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,48,Brasław,Dukszty,Gurby,16.0,good,5340392.585528253,3712421.57122378,ŚWIĘCIAŃSKI,Q12656251,historical name,Gurby,153.7,candidate
+wilenskie,p-015,53,Brasław,Dukszty,Kalwiszki,70.0,good,5347141.078814158,3723324.168034277,ŚWIĘCIAŃSKI,Q25500608,historical name,Kalwiszki,154.9,candidate
+wilenskie,p-015,55,Brasław,Dukszty,Karaczunka,11.0,good,5344418.846081337,3724912.701200864,ŚWIĘCIAŃSKI,Q16455338,historical name,Karaczunka,19.8,candidate
+wilenskie,p-015,56,Brasław,Dukszty,Karaczuny,24.0,exact,5344418.846081337,3724912.701200864,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,61,Brasław,Dukszty,Kozaczyzna,34.0,exact,5333426.79123095,3707287.869452387,ŚWIĘCIAŃSKI,Q6381334,historical name,Kozaczyzna,145.3,candidate
+wilenskie,p-015,62,Brasław,Dukszty,Kozaczyzna,74.0,exact,5333426.79123095,3707287.869452387,ŚWIĘCIAŃSKI,Q6381334,historical name,Kozaczyzna,145.3,candidate
+wilenskie,p-015,64,Brasław,Dukszty,Liguny,10.0,good,5338747.656762928,3714915.0201688055,ŚWIĘCIAŃSKI,Q16459065,historical name,Liguny,533.8,candidate
+wilenskie,p-015,65,Brasław,Dukszty,Liguny,166.0,good,5338747.656762928,3714915.0201688055,ŚWIĘCIAŃSKI,Q16459065,historical name,Liguny,533.8,candidate
+wilenskie,p-015,66,Brasław,Dukszty,Łapuszyszki,14.0,good,5347068.511045279,3724968.714069473,ŚWIĘCIAŃSKI,Q12662471,historical name,Łapuszyszki,301.3,candidate
+wilenskie,p-015,67,Brasław,Dukszty,Malakalnia,43.0,fuzzy,5341631.22054189,3715933.3842761554,ŚWIĘCIAŃSKI,Q16464938,historical name,Malakalnia,326.1,candidate
+wilenskie,p-015,68,Brasław,Dukszty,I8. Marjanowo,6.0,fuzzy,5332911.6831380855,3708179.5430422327,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-015,69,Brasław,Dukszty,Mejluny,10.0,good,5336653.280601106,3713017.8248663214,ŚWIĘCIAŃSKI,Q12665070,historical name,Mejłuny,13.9,candidate
+wilenskie,p-016,5,Brasław,Dukszty,Petrykany,20.0,good,5344317.583873927,3713939.336587329,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-016,11,Brasław,Dukszty,Rupiny,118.0,fuzzy,5336669.374078355,3707530.903997118,ŚWIĘCIAŃSKI,Q16471655,historical name,Rupiny,1223.7,candidate
+wilenskie,p-016,12,Brasław,Dukszty,Rupiny,10.0,fuzzy,5336669.374078355,3707530.903997118,ŚWIĘCIAŃSKI,Q16471655,historical name,Rupiny,1223.7,candidate
+wilenskie,p-016,13,Brasław,Dukszty,Saksoniszki,33.0,good,5342343.368907017,3721354.228577869,ŚWIĘCIAŃSKI,Q16471886,historical name,Saksoniszki,770.3,candidate
+wilenskie,p-016,15,Brasław,Dukszty,Ściury,16.0,good,5346170.720429727,3717721.348276407,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-016,17,Brasław,Dukszty,Tabor,4.0,fuzzy,5343361.583488865,3726031.662200726,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-016,18,Brasław,Dukszty,Tarasiszki,33.0,good,5346505.626322386,3720954.512719383,ŚWIĘCIAŃSKI,Q12674594,historical name,Tarasiszki,471.9,candidate
+wilenskie,p-016,20,Brasław,Dukszty,Tiłtelis,11.0,exact,5347108.452110942,3724382.51793651,ŚWIĘCIAŃSKI,Q16474118,historical name,Tiltelis,172.9,candidate
+wilenskie,p-016,23,Brasław,Dukszty,Użdele,68.0,fuzzy,5346032.62993042,3713614.245142637,ŚWIĘCIAŃSKI,Q16474691,historical name,Użdele,1217.8,candidate
+wilenskie,p-016,30,Brasław,Dukszty,Wygódka.,11.0,good,5342878.45400101,3722397.4180602897,ŚWIĘCIAŃSKI,Q12677211,historical name,Wygódka,351.1,candidate
+wilenskie,p-016,31,Brasław,Dukszty,Zakalwiszki,10.0,fuzzy,5347141.078814158,3723324.168034277,ŚWIĘCIAŃSKI,,,,,ambiguous
+wilenskie,p-019,69,Brasław,Rymszany,Kowaliszki Stare,17.0,fuzzy,5344260.24171168,3698100.568855939,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-020,18,Brasław,Rymszany,Opiworda,5.0,fuzzy,5373746.518799095,3700871.569584967,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-020,22,Brasław,Rymszany,Podzisna,18.0,fuzzy,5376144.110654674,3702792.3653828176,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-020,24,Brasław,Rymszany,Posamanie,46.0,good,5340624.735234516,3720832.592160272,ŚWIĘCIAŃSKI,Q12668505,historical name,Posamanie,366.8,candidate
+wilenskie,p-022,57,Brasław,Smołwy,Bogiszka IL.,6.0,fuzzy,5337641.989648636,3701369.020623618,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-023,1,Brasław,Smołwy,Deguciszki,23.0,fuzzy,5347106.787603361,3703474.384398597,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-023,17,Brasław,Smołwy,Grygiańce,61.0,fuzzy,5339056.834253605,3702572.9484565062,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-024,16,Brasław,Smołwy,Pilikalnie,12.0,fuzzy,5340960.681168191,3720701.760389271,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-025,22,Brasław,Widze,Boguszyszki,45.0,fuzzy,5345129.585626729,3699158.478041592,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-025,36,Brasław,Widze,Czerniuszka,1.0,fuzzy,5362622.745159016,3695054.416219874,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-025,49,Brasław,Widze,Dyrwanvy,25.0,good,5335825.413582866,3713551.669615833,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-026,47,Brasław,Widze,Malina,14.0,fuzzy,5352913.124131328,3701913.913314133,ŚWIĘCIAŃSKI,Q16464950,historical name,Malina,63.5,candidate
+wilenskie,p-027,11,Brasław,Widze,Podzisna,95.0,fuzzy,5376144.110654674,3702792.3653828176,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-027,15,Brasław,Widze,Pupenie,86.0,fuzzy,5375846.774810235,3698155.3826256366,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-027,38,Brasław,Widze,Smele,45.0,fuzzy,5352160.048082244,3691943.589145854,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-027,51,Brasław,Widze,Szmele,50.0,fuzzy,5352160.048082244,3691943.589145854,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-028,16,Brasław,Widze,Żwirki,16.0,fuzzy,5358838.2570516,3698583.216258454,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-035,58,Duniłowicze,Mańkowicze,Soroczyn _,23.0,fuzzy,5372794.086925002,3664500.3397310255,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-035,59,Duniłowicze,Mańkowicze,Soroczyn I_,24.0,fuzzy,5363662.833300317,3665834.624193631,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-035,60,Duniłowicze,Mańkowicze,Soroczyn II,29.0,fuzzy,5363662.833300317,3665834.624193631,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-035,62,Duniłowicze,Mańkowicze,Szałkowszczyzna,43.0,good,5366981.226659125,3649695.991688546,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-035,63,Duniłowicze,Mańkowicze,Szczekotowo,25.0,fuzzy,5373773.549017315,3647315.985554938,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-037,72,Duniłowicze,Miadzioł,Rałowce,20.0,fuzzy,5375025.8966657575,3670803.0750347935,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-038,18,Duniłowicze,Miadzioł,Stomy,19.0,fuzzy,5366570.846620773,3651068.897694168,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-038,23,Duniłowicze,Miadzioł,Szałkowszczyzna,85.0,good,5366981.226659125,3649695.991688546,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-042,39,Duniłowicze,Postawy,Bakowicze,47.0,good,5372239.542481877,3676850.296525725,ŚWIĘCIAŃSKI,,,,,no nearby name
+wilenskie,p-099,69,Wilejka,Lebiedziew,Skoworodszczyzna,60.0,fuzzy,5376222.724638184,3586157.5811520587,OSZMIAŃSKI,,,,,no nearby name
+wilenskie,p-104,26,Wilejka,Wilejka,Olszanka,83.0,good,5371149.990435857,3598363.514779919,OSZMIAŃSKI,,,,,no nearby name
+wilenskie,p-104,27,Wilejka,Wilejka,Olszyna,78.0,good,5371149.990435857,3598363.514779919,OSZMIAŃSKI,,,,,no nearby name

@@ -1,0 +1,44 @@
+"""Rebuild v2, maps and audits from the checked-in source tables."""
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+STEPS = [
+    ('model_v0.py', '--v2'),
+    ('audit_census_sources.py',),
+    ('short_national.py',),
+    ('downscale_localities.py',),
+    ('audit_settlements.py',),
+    ('check_town_rows.py',),
+    ('check_seat_allocations.py',),
+    ('match_settlement_index.py',),
+    ('audit_district_matches.py',),
+    ('validate_urban.py',),
+    ('check_short_results.py',),
+    ('check_partial_returns.py',),
+    ('check_provisional.py',),
+    ('compare_historiography.py',),
+    ('map_validation.py',),
+    ('map_area_estimates.py',),
+    ('make_maps_v0.py', 'v2'),
+    ('make_locality_map_1931.py',),
+    ('make_silesia_map.py',),
+    ('wilno.py',),
+    ('map_wilno.py',),
+    ('build_atlas.py',),
+    ('build_geopackage.py',),
+]
+
+
+def main():
+    for script, *args in STEPS:
+        print(f'Building with {script}', flush=True)
+        subprocess.run([sys.executable, str(ROOT / 'scripts' / script), *args],
+                       cwd=ROOT, check=True)
+    subprocess.run([sys.executable, '-m', 'unittest', 'discover', '-s', 'tests'],
+                   cwd=ROOT, check=True)
+
+
+if __name__ == '__main__':
+    main()

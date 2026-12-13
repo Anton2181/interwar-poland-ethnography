@@ -17,6 +17,7 @@ from matplotlib.patches import Patch
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.dirname(__file__))
 from model_v0 import GROUP_NAMES
+from scenario_ranges import national_totals
 
 INK, INK2, GRID = '#191919', '#666666', '#c2c2c2'
 BLUE = ['#e9f2fd', '#b6d5f8', '#84b9f3', '#519ced', '#2370cd', '#1757ac', '#0e3d7e']
@@ -28,8 +29,10 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'text.color': INK, 'axes.edge
 
 def load(tag):
     g = gpd.read_file(os.path.join(ROOT, 'data', 'processed', 'powiats_1934.gpkg')).to_crs(3035)
-    reg = gpd.read_file(os.path.join(ROOT, 'data', 'raw', 'external', 'kiljanski_interwar_db', 'geo',
-                                     'regions.geojson')).to_crs(3035)
+    regions = os.path.join(ROOT, 'data', 'raw', 'external', 'kiljanski_interwar_db',
+                           'geo', 'regions.geojson')
+    reg = (gpd.read_file(regions).to_crs(3035) if os.path.exists(regions)
+           else g.dropna(subset=['voiv']).dissolve(by='voiv'))
     ident = pd.read_csv(os.path.join(ROOT, 'data', 'processed', f'model_{tag}_identity.csv'))
     return g, reg, ident
 
@@ -58,7 +61,7 @@ def shares_map(g, reg, ident, scen, out, title, subtitle, tag):
     sh = w.div(tot, axis=0) * 100
     gg = g.merge(sh, left_on='powiat', right_index=True, how='left')
     cmap, norm = ListedColormap(BLUE), BoundaryNorm(BINS, len(BLUE))
-    nat = ident.groupby('group')[[scen, 'low', 'high']].sum()
+    nat = national_totals(ident)
     fig, axes = panel_grid(title, subtitle)
     for ax, k in zip(axes, PANELS):
         n = nat.loc[k]
@@ -80,8 +83,8 @@ def uncertainty_map(g, reg, ident, out, tag):
     gg = g.merge(pp, left_on='powiat', right_index=True, how='left')
     cmap, norm = ListedColormap(ORANGE), BoundaryNorm(UBINS, len(ORANGE))
     fig, axes = panel_grid(f'How uncertain is each group\'s share? (model {tag}, 1931)',
-                           'Width of the low–high range across the polish_max / best / minority_max '
-                           'scenarios, in percentage points of the powiat population.')
+                           'Width of the range across the three scenarios and both Ukrainian–Belarusian split '
+                           'variants, in percentage points of the powiat population.')
     for ax, k in zip(axes, PANELS):
         draw(ax, gg, reg, k, cmap, norm, GROUP_NAMES[k])
     legend(fig, ORANGE, UBINS, ' pp')
@@ -96,7 +99,7 @@ def main():
     shares_map(g, reg, ident, 'best', os.path.join(od, f'{tag}_group_shares_best.png'),
                f'Interwar Poland, 1931: population share by group, best estimate (model {tag})',
                'Religion-anchored reallocation of the 1931 census (mother tongue × religion). '
-               'Ranges = min/max over polish_max, best and minority_max scenarios.', tag)
+               'Ranges include the three scenarios and both Ukrainian–Belarusian split variants.', tag)
     shares_map(g, reg, ident, 'literal', os.path.join(od, f'{tag}_group_shares_literal.png'),
                'Interwar Poland, 1931: population share by mother tongue, census as published',
                'Jews = Yiddish + Hebrew speakers; "Polesians" = język tutejszy. Baseline for comparison with the model.', tag)

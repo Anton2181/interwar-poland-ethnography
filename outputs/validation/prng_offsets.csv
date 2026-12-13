@@ -1,0 +1,445 @@
+vol,powiat,gmina,page,row,name,pop,quality,nk,kind,record,type,modern,x_actual,y_actual,x,y,offset_m,third_m
+lodzkie,Łódź,Puczniew,p-077,17,Annówka,20.0,exact,annowka,wies,places-poland-parts:37564,village,Annówka,4987671.6,3225093.3,4945696.5,3226893.8,42013.7,2116.9
+warszawskie,Rawa,Lubania,p-162,62,Władysławów,42.0,exact,wladyslawow,kolonja,places-poland:40622,village,Władysławów,5011535.9,3230743.6,5049440.5,3227122.3,38077.2,2346.1
+kieleckie,Częstochowa,Złoty Potok,p-029,51,Okrąglik,79.0,exact,okraglik,wies,places-poland:24280,village,Okrąglik,4954576.6,3099685.4,4983354.8,3115278.9,32731.4,2286.5
+warszawskie,Skierniewice,Dębowa Góra,p-183,51,Rzymiec,47.0,exact,rzymiec,wies,places-poland:30855,village,Rzymiec,5043556.8,3233592.4,5016556.6,3248035.0,30620.2,1824.3
+bialostockie,Białystok,Dolistowo,p-027,38,Szaciły,89.0,exact,szacily,wies,places-poland:34819,village,Szaciły,5185501.1,3426747.5,5172117.0,3453157.0,29607.4,3154.5
+warszawskie,Ciechanów,Zalesie,p-035,62,Nowa Wieś,54.0,exact,nowawies,wies,places-poland:23129,village,Nowa Wieś,5023603.3,3358309.4,5050768.2,3365864.2,28195.9,1974.0
+lodzkie,Słupca,Wilcza Góra,p-125,73,Wacławowo,55.0,exact,waclawowo,wies,places-poland:37418,village,Wacławowo,4866053.4,3265725.5,4871922.3,3292531.0,27440.4,2239.2
+kieleckie,Częstochowa,Popów,p-027,24,Wrzosy,24.0,exact,wrzosy,wies,places-poland:39604,village,Wrzosy,4921976.2,3134304.4,4943863.0,3143436.5,23715.5,1923.0
+lodzkie,Łask,Dzbanki,p-056,2,Augustów,188.0,exact,augustow,wies,places-poland:442,village,Augustów,4954481.3,3190693.1,4952740.8,3170529.6,20238.5,2030.0
+bialostockie,Białystok,Juchnowiec,p-029,40,Wólka,136.0,exact,wolka,wies,places-poland:40162,village,Wólka,5180523.0,3405349.3,5198626.8,3401085.3,18599.2,2111.1
+warszawskie,Nieszawa,"UI, DOBUSZYCĘ",p-107,49,Mniszki,8.0,exact,mniszki,osada,places-poland:62244,przysiolek,Mniszki,4886621.3,3298144.1,4899544.7,3289213.0,15709.2,1942.5
+kieleckie,Radom,Zakrzew,p-130,67,Natalin,169.0,exact,natalin,kolonja,places-poland:22429,village,Natalin,5098400.0,3203675.7,5083420.3,3205006.4,15038.7,2249.9
+lubelskie,Lublin,Piaski,p-085,20,Józefów,196.0,exact,jozefow,wies,places-poland:13087,village,Józefów,5207777.8,3206077.8,5213734.4,3196491.7,11286.1,3613.1
+lodzkie,Łask,Dłutów,p-055,60,Łaziska,230.0,exact,laziska,wies,places-poland:42810,village,Łaziska,4967983.3,3197739.7,4967906.3,3201393.8,3654.8,2757.7
+bialostockie,Sejny,Krasnowo,p-086,50,Reszecie,68.0,exact,reszecie,wies,places-poland-parts:30236,village,Reszecie,5184557.2,3534647.5,5185566.4,3532921.2,1999.6,2637.7
+lodzkie,Słupca,Kleczew,p-122,9,Zberzynek,55.0,exact,zberzynek,wies,places-poland:41862,village,Zberzynek,4871801.9,3289143.8,4873010.5,3287640.9,1928.6,1995.5
+warszawskie,Pułtusk,Zegrze,p-150,59,Karolino,258.0,exact,karolino,wies,places-poland:13844,village,Karolino,5066033.9,3323602.9,5066556.3,3321806.3,1871.0,2070.5
+bialostockie,Łomża,Miastkowo,p-068,17,Sulimy,84.0,exact,sulimy,wies,places-poland:34566,village,Sulimy,5110145.3,3408324.2,5108628.2,3407319.4,1819.7,1668.1
+bialostockie,Kolno,Turośl,p-063,23,Bączki,189.0,exact,baczki,wies,places-poland-parts:26577,village,Bączki,5097577.8,3428807.2,5097678.5,3427065.4,1744.6,2563.1
+lodzkie,Koło,Drzewce,p-037,39,Tomaszew,127.0,exact,tomaszew,kolonja,places-poland:36238,village,Tomaszew,4924759.5,3265970.4,4926462.9,3265986.0,1703.5,2134.3
+bialostockie,Białystok,Goniądz,p-027,45,Downary,360.0,exact,downary,wies,places-poland:6547,village,Downary,5159873.0,3445277.3,5159287.9,3443690.4,1691.3,1737.1
+lodzkie,Konin,Gm Stare Miasto,p-050,28,Lisiec Mały,528.0,exact,lisiecmaly,wies,places-poland:19030,village,Lisiec Mały,4884986.2,3256911.1,4883344.6,3256737.6,1650.7,2341.3
+lubelskie,Garwolin,Ulęż,p-045,4,Białki Dolne,350.0,exact,bialkidolne,wies,places-poland:1132,village,Białki Dolne,5152681.1,3234491.2,5152186.0,3232963.6,1605.8,2459.4
+kieleckie,Końskie,Pijanów,p-060,45,Rytlów,123.0,exact,rytlow,kolonja,places-poland:30688,village,Rytlów,5027695.3,3149098.9,5026331.0,3149686.1,1485.3,2010.9
+lubelskie,Chełm,Cyców,p-030,22,Zagórze,75.0,exact,zagorze,kolonja,places-poland:41032,village,Zagórze,5235100.7,3219825.4,5233955.7,3220706.2,1444.6,1744.7
+kieleckie,Opoczno,Krzczonów,p-102,59,Kraszków,205.0,exact,kraszkow,wies,places-poland:16500,village,Kraszków,5042984.2,3191728.7,5042394.6,3192964.4,1369.2,1855.3
+lubelskie,Chełm,Rejowiec,p-032,51,Felczyn,78.0,exact,felczyn,kolonja,places-poland-parts:9881,village,Felczyn,5244892.1,3197880.9,5245056.5,3199198.4,1327.8,1623.0
+lubelskie,Krasnystaw,Rudka,p-069,56,Złośnica,67.0,exact,zlosnica,wies,places-poland:53438,przysiolek,Złośnica,5253302.0,3184314.9,5253996.6,3183231.3,1287.2,2939.9
+bialostockie,Sejny,Krasnopol,p-085,33,Gremzdy Polskie,137.0,exact,gremzdypolskie,wies,places-poland:9775,village,Gremzdy Polskie,5178643.8,3520603.6,5179613.0,3519761.8,1283.8,1872.6
+kieleckie,Radom,Jedlińsk,p-121,56,Wola Gutowska,209.0,exact,wolagutowska,wies,places-poland:39068,village,Wola Gutowska,5087596.5,3213652.5,5088694.2,3214295.9,1272.4,2585.2
+warszawskie,Ciechanów,Sońsk,p-035,29,Strusin,118.0,exact,strusin,wies,places-poland:34077,village,Strusin,5040164.1,3352441.1,5040390.9,3351191.3,1270.2,1270.2
+warszawskie,Pułtusk,Winnica,p-149,10,Gnaty-Wieśniany,179.0,exact,gnatywiesniany,wies,places-poland:8844,village,Gnaty-Wieśniany,5056847.4,3340055.8,5056103.0,3339048.8,1252.3,2711.9
+kieleckie,Iłża,Wielka Wieś,p-038,13,Wielka Wieś,795.0,exact,wielkawies,wies,places-poland:37913,village,Wielka Wieś,5086337.1,3164210.9,5087510.5,3164510.6,1211.0,2596.6
+warszawskie,Radzymin,Zabrodzie,p-159,12,Wysychy,72.0,exact,wysychy,wies,places-poland:40032,village,Wysychy,5091425.4,3324956.9,5092589.2,3325051.0,1167.5,2385.4
+bialostockie,Suwałki,Wiżajny,p-102,41,Grzybina,118.0,exact,grzybina,wies,places-poland:10089,village,Grzybina,5150512.0,3547189.9,5150004.4,3548222.9,1151.0,2526.1
+lodzkie,Łódź,Nowosolna,p-077,0,Popielarnia,41.0,exact,popielarnia,wies,places-poland-parts:48071,city,Popielarnia,4980595.1,3226465.4,4980793.2,3227577.3,1129.4,1979.2
+kieleckie,Kielce,Samsonów,p-051,27,Jasiów,216.0,exact,jasiow,wies,places-poland:12360,village,Jasiów,5064324.0,3153037.3,5065112.2,3152371.5,1031.8,1944.3
+lubelskie,Puławy,Szczekarków,p-104,34,Majdany,158.0,exact,majdany,wies,places-poland:19741,village,Majdany,5143389.8,3190862.1,5143317.5,3189838.2,1026.5,2324.1
+kieleckie,Radom,Jedlińsk,p-121,9,Bierwiecka Wola,150.0,exact,bierwieckawola,kolonja,places-poland:1465,village,Bierwiecka Wola,5092263.1,3219412.6,5092291.8,3218411.0,1002.0,3169.3
+lubelskie,Hrubieszów,Dziekanów,p-049,6,Dziekanów,529.0,exact,dziekanow,wies,places-poland:7051,village,Dziekanów,5294075.4,3173013.8,5294058.5,3173975.1,961.4,2952.3
+lubelskie,Lublin,Mełgiew,p-083,62,Franciszków,224.0,exact,franciszkow,kolonja,places-poland-parts:42731,city,Franciszków,5205068.8,3201162.5,5204250.7,3200658.0,961.2,2474.8
+kieleckie,Opatów,Rembów,p-098,6,Bardo Górne,311.0,exact,bardogorne,wies,places-poland-parts:8270,village,Bardo Górne,5097270.0,3128034.6,5096336.6,3128250.8,958.2,1617.2
+lubelskie,Włodawa,Uśsclmów,p-139,50,Maśluchy,354.0,exact,masluchy,wies,places-poland:20527,village,Maśluchy,5216068.5,3228386.5,5215998.6,3229329.1,945.3,2604.9
+lodzkie,Brzeziny,Mikolajów,p-021,57,Pogorzałe Ługi,146.0,exact,pogorzalelugi,wies,places-poland:27039,village,Pogorzałe Ługi,4997087.2,3221634.3,4996158.8,3221564.8,931.0,2244.7
+warszawskie,Ciechanów,Gołymin,p-028,64,Gogole Wielkie,263.0,exact,gogolewielkie,wies,places-poland:8969,village,Gogole Wielkie,5047617.0,3356561.2,5046709.2,3356696.3,917.8,2092.7
+kieleckie,Będzin,Poręba,p-019,31,Krawce,150.0,exact,krawce,kolonja,places-poland-parts:40944,city,Krawce,4979771.1,3085770.9,4980284.5,3085022.7,907.4,1760.9
+warszawskie,Płock,Drobin,p-120,0,Niemczewo,36.0,exact,niemczewo,wies,places-poland:22686,village,Niemczewo,4995905.1,3338551.1,4996748.2,3338658.4,849.9,2294.4
+kieleckie,Miechów,Kowala,p-075,30,Przybysławice,137.0,exact,przybyslawice,kolonja,places-poland:28174,village,Przybysławice,5057310.7,3056414.3,5057959.7,3055882.3,839.3,1994.3
+warszawskie,Błonie,Pass,p-023,13,Cegłów,21.0,exact,ceglow,wies,places-poland:4119,village,Cegłów,5038286.7,3280055.6,5037450.0,3280102.6,838.0,1159.6
+warszawskie,Błonie,Grodzisk,p-019,17,Chrzanów Mały,227.0,exact,chrzanowmaly,wies,places-poland:4786,village,Chrzanów Mały,5045802.2,3278689.5,5046252.4,3277987.5,833.9,1239.9
+kieleckie,Kozienice,Grabów nad Pilicą,p-064,66,Brzozówka,460.0,exact,brzozowka,wies,places-poland:3180,village,Brzozówka,5091749.4,3237372.8,5092490.8,3237747.3,830.6,2356.8
+lubelskie,Chełm,Bukowa,p-029,6,Iłowa,36.0,exact,ilowa,kolonja,places-poland:11550,village,Iłowa,5260271.3,3215549.7,5259818.0,3216244.1,829.2,2972.1
+warszawskie,Sierpc,Białyszewo,p-177,23,Węgrzynowo,43.0,exact,wegrzynowo,wies,places-poland:40571,village,Węgrzynowo,4973498.9,3338538.0,4974111.1,3337979.5,828.7,1474.4
+lodzkie,Piotrków,Kamieńsk,p-084,5,Kożniewice,324.0,exact,kozniewice,wies,places-poland:16317,village,Koźniewice,4980422.5,3164905.8,4980713.9,3164130.5,828.2,2438.5
+lodzkie,Sieradz,Złoczew,p-118,35,Wilkołek Unikowski,77.0,exact,wilkolekunikowski,wies,places-poland:38454,village,Wilkołek Unikowski,4914752.2,3181274.5,4914120.3,3180817.6,779.8,2327.1
+lubelskie,Puławy,Karczmiska,p-101,10,Kraczewice Prywatne,447.0,exact,kraczewiceprywatne,wies,places-poland:16340,village,Kraczewice Prywatne,5161543.1,3190832.8,5162289.5,3191047.2,776.6,2041.4
+warszawskie,Ciechanów,Sońsk,p-035,2,Kosmy Wielkie,68.0,exact,kosmywielkie,wies,places-poland-parts:4750,village,Kosmy Wielkie,5037525.2,3347126.2,5036777.8,3347254.4,758.4,2242.2
+warszawskie,Sierpc,Kosemin,p-179,57,Rekowo,117.0,exact,rekowo,wies,places-poland:29461,village,Rekowo,4979395.6,3342777.2,4980010.3,3342333.3,758.2,2253.6
+lubelskie,Włodawa,Romanów,p-138,1,Sapiehów,159.0,exact,sapiehow,kolonja,places-poland:31241,village,Sapiehów,5234547.1,3271073.8,5234404.7,3270332.6,754.7,4394.4
+lodzkie,Sieradz,Kionowa,p-111,32,Kuźnica Błońska,433.0,exact,kuznicablonska,wies,places-poland:17694,village,Kuźnica Błońska,4903974.7,3184202.6,4903445.4,3183714.1,720.2,2010.2
+kieleckie,Iłża,Styków,p-037,22,Krzyżowa Wola,308.0,exact,krzyzowawola,wies,places-poland-parts:48850,city,Krzyżowa Wola,5093016.1,3161559.2,5092414.6,3161930.7,707.0,1915.1
+kieleckie,Pińczów,Czarnocin,p-112,63,Opatkowiczki,184.0,exact,opatkowiczki,wies,places-poland:24579,village,Opatkowiczki,5064811.5,3078952.9,5064188.7,3078642.3,695.9,1990.7
+lubelskie,Garwolin,Wilga,p-046,41,Wólka Gruszczyńska,213.0,exact,wolkagruszczynska,wies,places-poland:40225,village,Wólka Gruszczyńska,5099304.1,3253722.1,5099286.3,3253027.6,694.8,2364.0
+lodzkie,Piotrków,Grabica,p-083,11,Błeszyn,71.0,exact,bleszyn,wies,places-poland:1631,village,Bleszyn,4977358.1,3199122.4,4976941.3,3199675.7,692.7,1901.5
+warszawskie,Sochaczew,Szymanów,p-194,58,Pawłówek,173.0,exact,pawlowek,wies,places-poland:25792,village,Pawłówek,5029149.4,3277632.6,5028754.1,3278187.1,681.0,2608.6
+lodzkie,Piotrków,Golesze,p-082,4,Janów,116.0,exact,janow,wies,places-poland:12117,village,Janów,5006279.4,3199081.8,5005771.1,3198634.4,677.1,1322.9
+warszawskie,Skierniewice,Słupia,p-187,53,Drzewce,701.0,exact,drzewce,wies,places-poland:6731,village,Drzewce,5005573.1,3245100.7,5005564.6,3244426.9,673.9,3640.4
+warszawskie,Grójec,Belsk,p-045,15,Boruty,83.0,exact,boruty,wies,places-poland:2356,village,Boruty,5065070.3,3244340.6,5065049.1,3243677.0,663.9,2807.1
+kieleckie,Włoszczowa,Secemin,p-154,50,Żelisławiczki,195.0,exact,zelislawiczki,wies,places-poland:44355,village,Żelisławiczki,5014939.9,3124075.1,5014297.5,3123913.5,662.4,2298.7
+lodzkie,Łask,Lutomiersk,p-057,12,Kwirynów,22.0,exact,kwirynow,osada,places-poland-parts:5670,village,Kwirynów,4957348.8,3221229.9,4957981.0,3221410.6,657.5,1956.0
+bialostockie,Sokółka,Korycin,p-088,70,Kumiała,332.0,exact,kumiala,wies,places-poland:17472,village,Kumiała,5184933.4,3451381.2,5185414.7,3450948.8,647.0,2451.8
+bialostockie,Ostrów,Komorowo,p-079,9,Brudki Nowe,116.0,exact,brudkinowe,wies,places-poland:2780,village,Brudki Nowe,5104641.9,3366855.9,5104593.2,3366219.8,637.9,3365.2
+bialostockie,Sejny,Krasnowo,p-086,44,Pojeziorki,26.0,exact,pojeziorki,wies,places-poland-parts:38241,village,Pojeziorki,5185969.4,3533019.3,5186519.0,3533330.0,631.4,2593.2
+bialostockie,Sejny,Krasnopol,p-085,23,Babańce,113.0,exact,babance,wies,places-poland:453,village,Babańce,5185006.3,3526178.2,5185618.6,3526036.0,628.6,2139.1
+warszawskie,Włocławek,Dobiegniewo,p-209,22,Ładne,142.0,exact,ladne,wies,places-poland:42624,village,Ładne,4943636.1,3318436.9,4943208.0,3317977.9,627.7,2346.3
+kieleckie,Kozienice,Sarnów,p-069,65,Regów Stary,318.0,exact,regowstary,wies,places-poland:29444,village,Regów Stary,5139003.8,3219797.6,5139161.8,3219190.9,626.9,2475.8
+warszawskie,Kutno,Krzyżanówek,p-061,60,Krzyżanów,233.0,exact,krzyzanow,wies,places-poland:17083,village,Krzyżanów,4965667.8,3272419.3,4965064.4,3272529.1,613.3,1686.9
+lodzkie,Turek,Woła Świn'ecka,p-135,21,Wola Świniecka,260.0,exact,wolaswiniecka,kolonja,places-poland:39342,village,Wola Świniecka,4934476.0,3251147.7,4934077.0,3250704.3,596.5,1250.3
+lodzkie,Kalisz,Koźminek,p-028,15,Tymianek,106.0,exact,tymianek,wies,places-poland:37029,village,Tymianek,4895221.5,3221420.2,4894775.0,3221032.5,591.4,2321.8
+warszawskie,Lipno,Obrowo,p-073,50,Dominikowo,88.0,exact,dominikowo,kolonja,places-poland-parts:35719,village,Dominikowo,4915744.5,3348358.9,4916309.1,3348533.8,591.1,2619.5
+warszawskie,Mława,Zielona,p-105,28,Sadowo,69.0,exact,sadowo,kolonja,places-poland:31098,village,Sadowo,4986318.3,3374074.1,4986346.9,3374650.7,577.3,2519.3
+warszawskie,Maków,O Aim Taaanaciala,p-084,39,Przytuły,249.0,exact,przytuly,wies,places-poland:28331,village,Przytuły,5066254.4,3385628.8,5065694.5,3385740.4,571.0,2870.2
+warszawskie,Rypin,Rogowo,p-172,22,Dziegciary,64.0,exact,dziegciary,kolonja,places-poland-parts:2909,village,Dziegciary,4951286.3,3359069.5,4950732.9,3359109.7,554.9,1429.2
+bialostockie,Bielsk,Narojki,p-039,33,Obniże,209.0,exact,obnize,wies,places-poland:24031,village,Obniże,5171575.3,3340270.3,5171196.6,3339865.2,554.5,2138.6
+kieleckie,Olkusz,Kidów,p-085,3,Sierbowice,447.0,exact,sierbowice,wies,places-poland:31732,village,Sierbowice,5003686.6,3090696.7,5003153.8,3090614.6,539.1,3004.5
+warszawskie,Płock,Majki,p-122,41,Łęg Kościelny,74.0,exact,legkoscielny,wies,places-poland:43486,village,Łęg Kościelny,4986523.0,3334562.2,4986037.5,3334793.7,537.9,1827.3
+kieleckie,Olkusz,Cianowice,p-083,57,Bębło,790.0,exact,beblo,wies,places-poland:3934,village,Bębło,5017759.3,3054186.2,5018048.3,3054627.4,527.4,1865.2
+bialostockie,Wysokie Mazowieckie,Sokoły,p-128,12,Jamiołki-Piotrowięta,168.0,exact,jamiolkipiotrowieta,wies,places-poland:11826,village,Jamiołki-Piotrowięta,5165272.6,3395404.7,5164912.0,3395021.6,526.1,3343.5
+lodzkie,Słupca,Kazimierz Biskupi,p-121,31,Tokarki,78.0,exact,tokarki,wies,places-poland:36207,village,Tokarki,4869733.1,3274429.3,4869740.4,3274947.8,518.6,1473.8
+kieleckie,Opoczno,Machory,p-103,45,Chełsty,262.0,exact,chelsty,wies,places-poland:4320,village,Chełsty,5028446.8,3171971.0,5027928.5,3171974.8,518.3,1977.8
+warszawskie,Płońsk,Sielee,p-131,73,Parlin,177.0,exact,parlin,wies,places-poland:25565,village,Parlin,5020853.8,3306561.4,5020360.7,3306410.9,515.6,2481.1
+kieleckie,Miechów,Jaksice,p-073,67,Sławice Szlacheckie,216.0,exact,slawiceszlacheckie,wies,places-poland:35630,village,Sławice Szlacheckie,5036618.5,3072067.1,5036258.3,3072422.0,505.6,1728.5
+lodzkie,Koło,Kościelec,p-040,47,Police Średnie,269.0,exact,policesrednie,wies,places-poland:27192,village,Police Średnie,4909503.2,3261796.1,4909412.0,3261301.7,502.7,2055.9
+lodzkie,Konin,Gosławice,p-047,15,Międzylesie,326.0,exact,miedzylesie,wies,places-poland-parts:34767,city,Międzylesie,4882693.0,3268559.5,4882871.1,3269027.1,500.4,1834.4
+warszawskie,Pułtusk,Winnica,p-149,35,Skarzyce,101.0,exact,skarzyce,wies,places-poland:31959,village,Skarżyce,5060946.4,3338725.6,5060491.6,3338544.6,489.5,2796.6
+lodzkie,Wieluń,Starzenice,p-147,59,Jodłowiec,78.0,exact,jodlowiec,wies,places-poland:12867,village,Jodłowiec,4926785.0,3161675.4,4927219.3,3161456.0,486.6,3359.4
+warszawskie,Ciechanów,Regimin,p-033,30,Czarnocin,137.0,exact,czarnocin,wies,places-poland:5525,village,Czarnocin,5017010.8,3361039.0,5016609.5,3361297.6,477.4,2065.4
+bialostockie,Suwałki,Kuków,p-100,31,Korkliny,123.0,exact,korkliny,wies,places-poland:15506,village,Korkliny,5154271.7,3519315.1,5153885.0,3519038.2,475.6,2178.0
+warszawskie,Łowicz,Bąków,p-077,64,Rząśno,431.0,exact,rzasno,wies,places-poland:30883,village,Rząśno,4986049.7,3273503.0,4986467.0,3273282.8,471.8,2566.2
+warszawskie,Kutno,Kutno,p-062,42,Dudki.,127.0,exact,dudki,wies,places-poland-parts:21069,village,Dudki,4957106.3,3274446.6,4957101.3,3274900.9,454.3,1885.7
+kieleckie,Częstochowa,Przystajń,p-027,56,Mrówczak,21.0,exact,mrowczak,kolonja,places-poland:21868,village,Mrówczak,4929859.5,3124703.5,4930248.8,3124469.6,454.1,2351.9
+kieleckie,Kielce,Łopuszno,p-048,61,Eustachów,352.0,exact,eustachow,wies,places-poland:8064,village,Eustachów,5040396.5,3141607.0,5039968.2,3141744.4,449.8,3073.9
+lodzkie,Brzeziny,Łazisko,p-020,66,Łagiewniki,93.0,exact,lagiewniki,wies,places-poland:42646,village,Łagiewniki,5005933.3,3205687.1,5006370.3,3205605.2,444.6,2287.1
+lodzkie,Turek,Grzybki,p-127,54,Zielęcin Wielki,81.0,exact,zielecinwielki,wies,places-poland-parts:46451,village,Zielęcin Wielki,4908973.9,3214776.2,4908628.3,3215045.0,437.9,2620.3
+kieleckie,Włoszczowa,Radków,p-153,20,Jakubówka,224.0,exact,jakubowka,wies,places-poland-parts:30794,village,Jakubówka,5023039.5,3115338.4,5023427.3,3115135.3,437.7,2764.0
+kieleckie,Częstochowa,Złoty Potok,p-029,56,Ponik,266.0,exact,ponik,wies,places-poland:27335,village,Ponik,4985415.9,3110973.0,4985705.3,3110646.7,436.2,3484.2
+bialostockie,Łomża,Lubotyń,p-067,33,Gniazdowo,314.0,exact,gniazdowo,wies,places-poland:8849,village,Gniazdowo,5115530.3,3379703.3,5115951.8,3379597.9,434.5,1840.9
+kieleckie,Sandomierz,Osiek,p-137,24,Suchowola,1045.0,exact,suchowola,wies,places-poland:34486,village,Suchowola,5125385.9,3110134.2,5125796.6,3109998.0,432.7,3230.1
+bialostockie,Sokółka,Suchowola,p-093,70,Podostrówek,146.0,exact,podostrowek,wies,places-poland:26926,village,Podostrówek,5182249.8,3469635.4,5182678.1,3469613.0,428.9,3088.3
+bialostockie,Ostrołęka,Dylewo,p-071,37,Strzałki,153.0,exact,strzalki,wies,places-poland:34124,village,Strzałki,5079308.9,3406540.2,5079546.8,3406184.0,428.3,3686.2
+lodzkie,Kalisz,Koźminek,p-028,10,Rogal,151.0,exact,rogal,kolonja,places-poland:29570,village,Rogal,4890753.0,3219110.8,4890913.9,3219507.0,427.6,1833.7
+lodzkie,Turek,Zelgoszcz,p-135,68,Zelgoszcz,88.0,exact,zelgoszcz,wies,places-poland:42057,village,Zelgoszcz,4930239.2,3246723.5,4929827.1,3246718.9,412.1,2233.9
+warszawskie,Lipno,Skępe,p-075,57,Ławiczęk,193.0,exact,lawiczek,kolonja,places-poland:42775,village,Ławiczek,4949054.8,3343452.9,4948656.9,3343349.7,411.1,3707.2
+bialostockie,Augustów,Szczebro-Olszanka,p-021,19,Pijawne Polskie,211.0,exact,pijawnepolskie,wies,places-poland:26244,village,Pijawne Polskie,5163534.5,3507582.3,5163884.5,3507374.7,406.9,2278.3
+kieleckie,Jedrzejów,Prząsław,p-042,16,Prząsław,637.0,exact,przaslaw,wies,places-poland:28381,village,Prząsław,5040947.2,3110824.0,5041352.0,3110860.7,406.5,3035.1
+warszawskie,Skierniewice,Skierniewka,p-187,21,Mokra Prawa,628.0,exact,mokraprawa,wies,places-poland:21537,village,Mokra Prawa,5013181.1,3256773.9,5013531.8,3256578.9,401.3,3405.3
+kieleckie,Opatów,Łagów,p-095,8,Złota Woda,78.0,exact,zlotawoda,wies,places-poland:42523,village,Złota Woda,5096259.4,3133029.5,5096589.9,3132802.6,400.9,2327.9
+warszawskie,Pułtusk,Zegrze,p-150,38,Borowa Góra,127.0,exact,borowagora,wies,places-poland:2243,village,Borowa Góra,5067288.2,3320045.3,5066996.3,3320315.2,397.5,1509.3
+warszawskie,Rypin,Szczutowo,p-174,48,Białasy,176.0,exact,bialasy,wies,places-poland:1083,village,Białasy,4967402.6,3355249.3,4967798.8,3355241.6,396.3,2729.4
+lodzkie,Wieluń,Kiełczygłów,p-138,67,Beresie Małe,68.0,exact,beresiemale,wies,places-poland:945,village,Beresie Małe,4944391.8,3165125.7,4944011.8,3165233.7,395.0,2147.3
+lubelskie,Włodawa,Uśsclmów,p-139,40,Drozdówka,396.0,exact,drozdowka,wies,places-poland:6666,village,Drozdówka,5215542.1,3233736.6,5215660.0,3233364.6,390.2,2673.0
+lubelskie,Chełm,Rejowiec,p-033,15,Wereszcze Małe,172.0,exact,wereszczemale,wies,places-poland:37727,village,Wereszcze Małe,5248556.5,3197218.8,5248175.6,3197166.4,384.5,3088.3
+bialostockie,Białystok,Zawyki,p-033,46,Borowskie Michały,122.0,exact,borowskiemichaly,wies,places-poland:2308,village,Borowskie Michały,5188575.8,3398804.9,5188914.6,3398623.8,384.1,2011.0
+lodzkie,Sieradz,Kionowa,p-111,26,Klonówka,102.0,exact,klonowka,wies,places-poland:14586,village,Klonówka,4901565.5,3182990.1,4901184.5,3183003.3,381.3,1975.1
+warszawskie,Warszawa,Blizne,p-196,14,Latchorzew,200.0,exact,latchorzew,wies,places-poland:18275,village,Latchorzew,5059513.9,3292507.3,5059297.1,3292820.6,381.1,1340.8
+warszawskie,Ciechanów,Nużewo,p-031,45,Kargoszynek,128.0,exact,kargoszynek,wies,places-poland-parts:2796,city,Kargoszynek,5030773.0,3360630.4,5030508.0,3360902.4,379.7,1976.7
+lubelskie,Biała Podlaska,Piszczac,p-022,43,Trojanów,99.0,exact,trojanow,kolonja,places-poland:36414,village,Trojanów,5241169.7,3289077.5,5240792.0,3289074.7,377.7,4008.5
+lubelskie,Węgrów,Ossówno,p-132,47,Świdno,97.0,exact,swidno,wies,places-poland:43803,village,Świdno,5123123.3,3309974.1,5123423.6,3309750.0,374.7,1486.8
+warszawskie,Płońsk,Gm Rładńwira,p-128,23,Wilamy,226.0,exact,wilamy,wies,places-poland:38302,village,Wilamy,5037177.3,3320327.4,5036835.3,3320468.7,370.1,2150.0
+lubelskie,Lublin,Krzczonów,p-083,29,Kosarzew Górny,176.0,exact,kosarzewgorny,kolonja,places-poland:15621,village,Kosarzew Górny,5204228.6,3173568.7,5203943.1,3173803.9,369.9,1955.5
+lodzkie,Łęczyca,Poddębice,p-068,49,Rąkczyn,174.0,exact,rakczyn,wies,places-poland:30996,village,Rąkczyn,4936006.8,3233472.0,4936374.8,3233439.0,369.5,2159.6
+lodzkie,Łęczyca,Gostków,p-064,15,Wierzbowa,169.0,exact,wierzbowa,wies,places-poland:38121,village,Wierzbowa,4943036.8,3246970.1,4942862.6,3247295.1,368.8,1995.4
+warszawskie,Ciechanów,Regimin,p-033,73,Lekowiec,101.0,exact,lekowiec,wies,places-poland:18343,village,Lekówiec,5025682.3,3365704.6,5025902.8,3365409.0,368.8,1937.3
+kieleckie,Opatów,Ćmielów,p-092,2,Krzczonowice,420.0,exact,krzczonowice,wies,places-poland:16830,village,Krzczonowice,5126314.6,3146934.2,5126455.4,3147273.6,367.5,1815.3
+warszawskie,Nieszawa,Straszewo,p-116,67,Zazdromin,58.0,exact,zazdromin,wies,places-poland:41791,village,Zazdromin,4904583.1,3335511.8,4904242.4,3335648.1,367.0,2259.5
+bialostockie,Wysokie Mazowieckie,Piekuty,p-125,68,Kostry-Noski,205.0,exact,kostrynoski,wies,places-poland:15723,village,Kostry-Noski,5168146.6,3377300.2,5168342.6,3376995.0,362.7,1815.4
+kieleckie,Końskie,Niekłań,p-059,62,Nadziejów,359.0,exact,nadziejow,wies,places-poland:22302,village,Nadziejów,5061789.0,3171243.2,5062139.8,3171335.3,362.6,1846.7
+warszawskie,Grójec,Błędów,p-046,58,Wólka Kurdybanowska,168.0,exact,wolkakurdybanowska,wies,places-poland:40270,village,Wólka Kurdybanowska,5053257.3,3239212.8,5053587.3,3239071.2,359.2,2454.1
+bialostockie,Szczuczyn,Bełda,p-104,44,Czarna Wieś,206.0,exact,czarnawies,wies,places-poland:5481,village,Czarna Wieś,5151038.1,3472790.3,5151271.6,3473057.1,354.5,2907.5
+lubelskie,Włodawa,Wyryki,p-141,23,Wyryki-Wola,277.0,exact,wyrykiwola,wies,places-poland:39907,village,Wyryki-Wola,5242095.4,3245984.7,5241741.3,3245990.3,354.2,3535.1
+lodzkie,Łódź,Gospodarz,p-075,13,Guzew,368.0,exact,guzew,wies,places-poland:10361,village,Guzew,4973955.8,3212309.1,4973612.7,3212395.7,353.9,2439.8
+lubelskie,Węgrów,Borze,p-129,17,Filipy,62.0,exact,filipy,wies,places-poland:8186,village,Filipy,5128582.0,3313767.6,5128900.2,3313910.8,349.0,1149.7
+warszawskie,Ciechanów,Opinogóra,p-033,9,Pomorze,198.0,exact,pomorze,wies,places-poland:27303,village,Pomorze,5038709.7,3359800.0,5038363.3,3359766.5,348.0,2247.2
+kieleckie,Częstochowa,Wancerzów,p-028,54,Kobyłczyce,336.0,exact,kobylczyce,wies,places-poland:14789,village,Kobyłczyce,4979662.5,3118489.5,4979329.4,3118401.7,344.5,2611.5
+lubelskie,Zamość,Nielisz,p-144,24,Wólka Nieliska,228.0,exact,wolkanieliska,wies,places-poland:40295,village,Wólka Nieliska,5238353.9,3159398.6,5238215.6,3159707.8,338.8,3138.3
+warszawskie,Błonie,Pass,p-023,3,Basin,114.0,exact,basin,wies,places-poland:834,village,Basin,5037264.8,3277954.9,5037061.8,3278224.9,337.8,2005.3
+bialostockie,Wysokie Mazowieckie,Szepietowo,p-129,66,Święck Wielki,397.0,exact,swieckwielki,wies,places-poland:44024,village,Święck Wielki,5151583.9,3379470.5,5151266.6,3379362.4,335.2,2615.5
+lubelskie,Biała Podlaska,Sidorki,p-023,21,Sidorki,358.0,exact,sidorki,wies,places-poland-parts:16283,city,Sidorki,5219756.7,3294014.6,5220048.0,3293860.5,329.5,3397.6
+kieleckie,Iłża,Rzeczniów,p-035,35,Rzeczniówek,543.0,exact,rzeczniowek,wies,places-poland:30734,village,Rzeczniówek,5116379.0,3175533.3,5116427.7,3175209.2,327.7,2247.0
+bialostockie,Bielsk,Łubin,p-037,33,Łubin Kościelny,211.0,exact,lubinkoscielny,wies,places-poland:43120,village,Łubin Kościelny,5193743.7,3372972.1,5193704.6,3372648.6,325.8,3022.1
+bialostockie,Łomża,Śniadowo,p-070,1,Jastrząbka Młoda,196.0,exact,jastrzabkamloda,wies,places-poland:12387,village,Jastrząbka Młoda,5120460.5,3386679.0,5120205.3,3386482.6,322.0,2740.6
+lodzkie,Konin,Gollna,p-046,35,Wacławów,158.0,exact,waclawow,wies,places-poland:37421,village,Wacławów,4866053.4,3265725.5,4866369.4,3265712.2,316.3,2926.4
+warszawskie,Sochaczew,Łazy,p-192,46,Wola Pasikońska,257.0,exact,wolapasikonska,wies,places-poland:39187,village,Wola Pasikońska,5026617.4,3290055.5,5026926.3,3290071.8,309.4,2334.7
+bialostockie,Suwałki,Sejwy,p-102,1,Orlinek,104.0,exact,orlinek,wies,places-poland:24660,village,Orlinek,5174333.1,3528575.7,5174633.1,3528644.6,307.8,2062.5
+lubelskie,Zamość,Wysokie,p-146,52,Białobrzegi,333.0,exact,bialobrzegi,wies,places-poland:1155,village,Białobrzegi,5243613.0,3156587.4,5243309.8,3156595.6,303.3,2574.1
+bialostockie,Kolno,Jedwabne,p-060,32,Stryjaki,114.0,exact,stryjaki,wies,places-poland:34095,village,Stryjaki,5136836.4,3427022.2,5136541.5,3426960.1,301.4,2084.6
+bialostockie,Ostrów,Jasienica,p-078,63,Króle Małe,136.0,exact,krolemale,wies,places-poland:17125,village,Króle Małe,5131888.4,3369679.1,5131961.5,3369968.5,298.5,2300.9
+warszawskie,Pułtusk,Winnica,p-148,65,Bielany,125.0,exact,bielany,wies,places-poland:1305,village,Bielany,5054580.7,3340171.1,5054842.0,3340307.6,294.9,2180.3
+bialostockie,Kolno,Gawrychy,p-059,51,Zbójna,778.0,exact,zbojna,wies,places-poland:41942,village,Zbójna,5104027.8,3412116.1,5104319.6,3412112.1,291.8,4772.0
+kieleckie,Kielce,Łopuszno,p-049,15,Wielebnów,267.0,exact,wielebnow,wies,places-poland:37872,village,Wielebnów,5039952.0,3144171.4,5039664.1,3144198.2,289.1,2525.7
+kieleckie,Kozienice,Tczów,p-071,35,Brzezinki Stare,733.0,exact,brzezinkistare,wies,places-poland:2959,village,Brzezinki Stare,5117770.5,3196749.5,5117881.3,3197016.5,289.1,3109.9
+lodzkie,Łask,Chociw,p-054,10,Kłęcz,130.0,exact,klecz,wies,places-poland:14640,village,Klęcz,4946881.1,3178978.3,4947165.4,3178929.4,288.4,1739.1
+lubelskie,Lublin,Krzczonów,p-083,50,Walentynów,121.0,exact,walentynow,wies,places-poland:37458,village,Walentynów,5212436.0,3178110.9,5212564.9,3177854.1,287.4,3206.7
+warszawskie,Płońsk,Naruszewo,p-129,48,Michałowo,178.0,exact,michalowo,kolonja,places-poland:20653,village,Michałowo,5016705.6,3321899.6,5016983.3,3321842.5,283.5,2262.0
+kieleckie,Kozienice,Sarnów,p-069,55,Kociołek,138.0,exact,kociolek,wies,places-poland:14849,village,Kociołek,5132694.1,3216762.6,5132971.2,3216703.8,283.3,2104.2
+kieleckie,Częstochowa,Panki,p-026,62,Żerdzina.,154.0,exact,zerdzina,wies,places-poland:44372,village,Żerdzina,4935582.2,3121218.4,4935584.1,3120936.0,282.4,1794.5
+kieleckie,Olkusz,Kroczyce,p-085,26,Pradła,823.0,exact,pradla,wies,places-poland:27746,village,Pradła,5002279.8,3096307.5,5002251.6,3096028.4,280.5,3257.9
+lubelskie,Chełm,Bukowa,p-029,16,Malinówka,173.0,exact,malinowka,kolonja,places-poland:19898,village,Malinówka,5252494.0,3219186.9,5252497.3,3219466.6,279.8,3394.6
+warszawskie,Ciechanów,Grudusk,p-029,52,Garlino-Racibory,165.0,exact,garlinoracibory,wies,places-poland-parts:45598,village,Garlino-Racibory,5025987.1,3383468.8,5025905.4,3383202.2,278.8,2460.8
+warszawskie,Gostynin,Pacyna,p-040,68,Słomków,283.0,exact,slomkow,wies,places-poland:35720,village,Słomków,4980614.8,3289187.1,4980565.8,3288912.9,278.5,1524.3
+kieleckie,Iłża,Chotcza,p-030,37,Baranów,515.0,exact,baranow,wies,places-poland:668,village,Baranów,5137018.9,3188908.6,5136935.0,3188644.2,277.3,3278.1
+bialostockie,Sejny,Giby,p-084,22,Białowierśnie,100.0,exact,bialowiersnie,wies,places-poland:1194,village,Białowierśnie,5187174.5,3518510.3,5187102.2,3518773.7,273.2,2195.6
+lubelskie,Siedlce,Wodynie,p-116,47,Łomnica,208.0,exact,lomnica,wies,places-poland:42980,village,Łomnica,5135231.5,3280497.7,5135053.9,3280290.8,272.6,2555.3
+lubelskie,Krasnystaw,Czajki,p-066,63,Wólka Kraśniczyńska,2.0,exact,wolkakrasniczynska,wies,places-poland:40262,village,Wólka Kraśniczyńska,5255215.4,3177046.4,5254998.8,3176890.5,266.9,3384.1
+lubelskie,Biłgoraj,Sól,p-028,23,Rogale,352.0,exact,rogale,wies,places-poland:29573,village,Rogale,5219283.6,3118912.3,5219535.0,3118843.4,260.6,2560.0
+lodzkie,Kalisz,Opatówek,p-029,2,Tłokinia Mała,185.0,exact,tlokiniamala,wies,places-poland:37104,village,Tłokinia Mała,4885019.8,3215221.7,4884772.2,3215152.3,257.2,1651.7
+lodzkie,Sieradz,Zduńska Wola,p-117,46,Ochraniew,398.0,exact,ochraniew,kolonja,places-poland:24118,village,Ochraniew,4940790.7,3205597.2,4940538.3,3205552.5,256.3,1427.2
+kieleckie,Kozienice,Bobrowniki,p-063,21,Sułków,109.0,exact,sulkow,wies,places-poland:34702,village,Sułków,5092687.6,3225939.9,5092898.5,3225797.8,254.3,2062.6
+lodzkie,Łódź,Górki,p-075,28,Dylew_,121.0,exact,dylew,wies,places-poland:6941,village,Dylew,4976289.5,3205869.8,4976541.7,3205900.6,254.1,2043.4
+lodzkie,Słupca,Wilcza Góra,p-125,68,Nowy Świat,81.0,exact,nowyswiat,wies,places-poland:23956,village,Nowy Świat,4873386.5,3292695.6,4873271.7,3292471.9,251.4,1915.5
+lodzkie,Radomsko,Garnek,p-096,0,Kajetanowice,283.0,exact,kajetanowice,wies,places-poland:13267,village,Kajetanowice,4986657.0,3130094.0,4986866.2,3129961.8,247.4,2579.5
+lodzkie,Łęczyca,Leśmierz,p-065,28,Katarzynów,124.0,exact,katarzynow,wies,places-poland:14014,village,Katarzynów,4964766.5,3246593.9,4965011.1,3246608.8,245.0,2711.6
+lubelskie,Biała Podlaska,Międzyleś,p-022,26,Sajówka,217.0,exact,sajowka,wies,places-poland:31147,village,Sajówka,5244815.9,3272527.5,5244910.5,3272751.9,243.5,3407.3
+kieleckie,Radom,Gębarzew,p-120,48,Zenonów *,104.0,exact,zenonow,wies,places-poland:42082,village,Zenonów,5096516.6,3195854.2,5096297.0,3195749.2,243.5,3230.4
+bialostockie,Białystok,Choroszcz,p-025,59,Niewodnica Kościelna,36.0,exact,niewodnicakoscielna,kolonja,places-poland:22838,village,Niewodnica Kościelna,5190425.8,3408861.8,5190346.4,3408635.2,240.1,2791.0
+warszawskie,Skierniewice,Doleck,p-184,7,Dzwonkowice,162.0,exact,dzwonkowice,wies,places-poland:7256,village,Dzwonkowice,5028221.0,3247358.6,5027982.7,3247374.1,238.8,2286.6
+bialostockie,Suwałki,Kadaryszki,p-099,35,Potopy,195.0,exact,potopy,wies,places-poland:27620,village,Potopy,5158887.9,3546340.0,5158995.1,3546127.1,238.4,2406.6
+kieleckie,Pińczów,Pińczów,p-117,1,Skowronno Górne,257.0,exact,skowronnogorne,wies,places-poland:32105,village,Skowronno Górne,5062681.5,3102149.9,5062447.0,3102190.3,238.0,2987.3
+warszawskie,Rypin,Szczutowo,p-175,1,Jaźwiny,121.0,exact,jazwiny,kolonja,places-poland:12573,village,Jaźwiny,4966268.3,3355182.0,4966115.7,3355359.5,234.1,1642.6
+lubelskie,Janów,Potok,p-057,72,Potok-Stany,761.0,exact,potokstany,kolonja,places-poland:27616,village,Potok-Stany,5177794.5,3149437.2,5177782.6,3149670.4,233.5,2351.5
+warszawskie,Rypin,Szczutowo,p-175,27,Szczutowo,254.0,exact,szczutowo,wies,places-poland:35066,village,Szczutowo,4962556.8,3357016.9,4962664.4,3356809.7,233.4,2431.3
+lodzkie,Piotrków,Belchatówek,p-079,43,Bełchatówek,314.0,exact,belchatowek,wies,places-poland-parts:36714,city,Bełchatówek,4971205.6,3182636.4,4971169.0,3182866.4,232.9,1666.9
+bialostockie,Suwałki,Kadaryszki,p-099,28,Pobondzie,229.0,exact,pobondzie,wies,places-poland:26651,village,Pobondzie,5159349.4,3542914.3,5159378.8,3543145.3,232.9,2354.5
+warszawskie,Sierpc,Lisewo,p-181,26,Załszyn _,108.0,exact,zalszyn,wies,places-poland:41806,village,Załszyn,4967367.4,3336147.9,4967163.3,3336046.5,227.9,2326.6
+lodzkie,Sieradz,Brzeźno,p-107,65,Krzaki,239.0,exact,krzaki,wies,places-poland:16819,village,Krzaki,4916145.8,3191566.5,4915931.6,3191629.7,223.3,2223.0
+lodzkie,Kalisz,Iwanowice,p-026,23,Korzekwin,121.0,exact,korzekwin,wies,places-poland:15581,village,Korzekwin,4895779.7,3206135.6,4895562.5,3206088.2,222.3,2159.2
+kieleckie,Częstochowa,Dzbów,p-022,33,Wygoda,201.0,exact,wygoda,wies,places-poland:39790,village,Wygoda,4956795.9,3108833.4,4956957.7,3108984.8,221.6,3687.5
+lubelskie,Hrubieszów,Miętkie,p-052,5,Adelina,88.0,exact,adelina,wies,places-poland:82,village,Adelina,5288333.8,3152447.9,5288266.0,3152240.8,218.0,3828.6
+bialostockie,Ostrołęka,Dylewo,p-071,22,Jeglijowiec,340.0,exact,jeglijowiec,wies,places-poland:12617,village,Jeglijowiec,5079735.3,3404394.0,5079582.4,3404548.1,217.1,3635.8
+bialostockie,Białystok,Trzcianne,p-032,36,Znoski,97.0,exact,znoski,wies,places-poland:42312,village,Znoski,5166057.8,3437911.4,5166016.2,3437700.0,215.5,2840.9
+warszawskie,Sochaczew,Kozłów Biskupi,p-191,74,Leonów,83.0,exact,leonow,wies,places-poland:18399,village,Leonów,5017109.6,3277756.2,5016899.1,3277712.9,214.9,2624.0
+lodzkie,Sieradz,Bogumiłów,p-107,43,Wiechutki,77.0,exact,wiechutki,kolonja,places-poland:37850,village,Wiechutki,4927734.1,3196596.3,4927521.5,3196582.9,213.1,2079.8
+lodzkie,Wieluń,Galewice,p-138,8,Jeziorna,234.0,exact,jeziorna,wies,places-poland:12788,village,Jeziorna,4892759.6,3172849.8,4892933.2,3172732.7,209.3,2553.8
+kieleckie,Olkusz,Sułoszowa,p-087,53,Jerzmanowice,1770.0,exact,jerzmanowice,wies,places-poland:12710,village,Jerzmanowice,5014413.3,3057348.6,5014599.6,3057441.0,207.9,2276.3
+lubelskie,Hrubieszów,Grabowiec,p-049,40,Grabowiec-Góra,643.0,exact,grabowiecgora,wies,places-poland:9635,village,Grabowiec-Góra,5269899.7,3166161.6,5269710.8,3166081.8,205.1,3193.8
+kieleckie,Jedrzejów,Vęgleszyn,p-044,54,Węgleszyn,1059.0,exact,wegleszyn,wies,places-poland:40524,village,Węgleszyn,5036004.0,3121128.2,5035866.2,3120978.4,203.6,2942.8
+bialostockie,Ostrów,Boguty,p-075,32,Białe Szczepanowice,127.0,exact,bialeszczepanowice,wies,places-poland:1112,village,Białe-Szczepanowice,5151032.0,3365931.6,5151203.4,3365821.9,203.5,1498.1
+warszawskie,Grójec,Komorniki,p-053,4,Grzedy,299.0,exact,grzedy,wies,places-poland:10146,village,Grzędy,5062875.0,3266463.0,5062678.2,3266421.0,201.2,2439.0
+lodzkie,Konin,Brzeźno,p-044,42,Brzezińskie Holendry,267.0,exact,brzezinskieholendry,wies,places-poland:2997,village,Brzezińskie Holendry,4890241.6,3264966.8,4890073.4,3264863.3,197.5,2698.1
+warszawskie,Lipno,Szpetal,p-077,10,Zbytkowo ||.,381.0,exact,zbytkowo,kolonja,places-poland:41936,village,Zbytkowo,4937517.4,3331300.9,4937643.2,3331151.7,195.1,2513.7
+kieleckie,Włoszczowa,Irządze,p-150,24,Wilków,526.0,exact,wilkow,wies,places-poland:38465,village,Wilków,5002174.0,3100402.4,5002359.7,3100454.0,192.8,2628.5
+bialostockie,Bielsk,Narojki,p-039,27,Minczewo,255.0,exact,minczewo,wies,places-poland:21086,village,Minczewo,5173468.0,3332458.5,5173304.7,3332356.2,192.6,2631.9
+kieleckie,Opatów,Gęsice,p-092,23,Melonek_,206.0,exact,melonek,wies,places-poland:20562,village,Melonek,5104092.9,3129524.8,5104234.5,3129395.5,191.7,2046.0
+warszawskie,Rypin,Skrwilno,p-172,61,Czarnia Duża,147.0,exact,czarniaduza,wies,places-poland:5507,village,Czarnia Duża,4967624.8,3362295.7,4967484.7,3362165.6,191.2,1657.9
+lodzkie,Słupca,Kleczew,p-121,65,Miłaczew,169.0,exact,milaczew,wies,places-poland:21271,village,Miłaczew,4871210.7,3284371.4,4871365.0,3284265.4,187.2,2902.4
+kieleckie,Radom,Wolanów,p-129,59,Franciszków,150.0,exact,franciszkow,kolonja,places-poland:8262,village,Franciszków,5084240.3,3197939.9,5084392.2,3197833.4,185.5,2273.2
+bialostockie,Ostrów,Orło,p-080,51,Małkinia Dolna,163.0,exact,malkiniadolna,wies,places-poland:20443,village,Małkinia Dolna,5127880.6,3356153.2,5127709.0,3356091.7,182.3,2715.5
+warszawskie,Mińsk Mazowiecki,Glinianka,p-090,8,Celinów,314.0,exact,celinow,wies,places-poland:4152,village,Celinów,5101332.1,3288837.6,5101510.3,3288873.9,181.9,2924.1
+bialostockie,Szczuczyn,Bełda,p-104,49,Kołaki,133.0,exact,kolaki,wies,places-poland:16163,village,Kołaki,5145650.9,3471530.0,5145474.5,3471573.8,181.7,1595.5
+warszawskie,Włocławek,Przedecz,p-214,12,Holenderki,80.0,exact,holenderki,wies,places-poland:11112,village,Holenderki,4930594.0,3286934.6,4930414.4,3286917.9,180.4,2058.5
+warszawskie,Błonie,Radziejowice,p-025,39,Słabomierz,181.0,exact,slabomierz,wies,places-poland:35608,village,Słabomierz,5039444.7,3262558.1,5039625.1,3262556.2,180.4,2804.8
+bialostockie,Szczuczyn,Bełda,p-105,14,Turczyn,135.0,exact,turczyn,wies,places-poland:36824,village,Turczyn,5148186.3,3470353.1,5148034.0,3470257.2,180.0,2393.6
+bialostockie,Wysokie Mazowieckie,Poświętne,p-127,42,Łapy-Kołpaki,86.0,exact,lapykolpaki,wies,places-poland:42733,village,Łapy-Kołpaki,5179878.3,3394444.0,5180047.4,3394503.9,179.3,2011.2
+kieleckie,Stopnica,Oględów,p-144,30,Święcica,352.0,exact,swiecica,wies,places-poland:44013,village,Święcica,5108253.6,3103847.8,5108095.0,3103769.3,176.9,1578.3
+kieleckie,Kozienice,Góra Puławska,p-064,42,Tomaszów,211.0,exact,tomaszow,kolonja,places-poland:36258,village,Tomaszów,5144435.2,3209085.7,5144512.4,3208932.3,171.7,2856.0
+lubelskie,Konstantynów,Huszlew,p-062,23,Harachwosty,97.0,exact,harachwosty,wies,places-poland:10973,village,Harachwosty,5191147.8,3298615.2,5190992.7,3298542.3,171.3,1744.2
+warszawskie,Maków,Sielce,p-086,38,Napiórki Ciężkie,139.0,exact,napiorkiciezkie,wies,places-poland:22360,village,Napiórki Ciężkie,5085158.0,3362348.6,5084991.0,3362310.8,171.2,1816.1
+warszawskie,Rawa,Wałowice,p-165,73,Janolin,59.0,exact,janolin,wies,places-poland:11975,village,Janolin,5021959.8,3237874.5,5022037.5,3238019.4,164.4,2531.7
+warszawskie,Radzymin,Kadzymin,p-155,14,Siwek,133.0,exact,siwek,wies,places-poland-parts:43955,village,Siwek,5072088.9,3319878.7,5071925.1,3319886.2,164.0,1761.6
+lubelskie,Tomaszów,Majdan Górny,p-126,44,Nedeżów,682.0,exact,nedezow,wies,places-poland:22469,village,Nedeżów,5278115.7,3128644.6,5277970.8,3128571.9,162.2,2014.6
+kieleckie,Stopnica,Łubnice,p-143,33,Grabowa,191.0,exact,grabowa,wies,places-poland:9608,village,Grabowa,5112783.7,3095183.8,5112652.3,3095090.2,161.3,1720.8
+warszawskie,Rawa,Regnów,p-164,58,Regnów,434.0,exact,regnow,wies,places-poland:29437,village,Regnów,5035555.1,3233022.5,5035399.6,3232979.9,161.2,3332.5
+lubelskie,Radzyń,Misie,p-108,9,Jelnica,341.0,exact,jelnica,wies,places-poland:12666,village,Jelnica,5188660.4,3283143.5,5188506.6,3283096.0,161.0,3200.8
+bialostockie,Białystok,Juchnowiec,p-029,7,Juraszki,86.0,exact,juraszki,wies,places-poland:12956,village,Juraszki,5192027.7,3402687.9,5191893.2,3402775.6,160.6,2094.5
+bialostockie,Bielsk,Narojki,p-039,49,Stadniki,310.0,exact,stadniki,wies,places-poland:32879,village,Stadniki,5178963.5,3343721.1,5179112.2,3343665.9,158.6,2718.2
+kieleckie,Jedrzejów,Mierzwin,p-039,49,Dzierszyn,200.0,exact,dzierszyn,wies,places-poland:7085,village,Dzierszyn,5056267.8,3105689.0,5056132.2,3105607.6,158.1,1973.5
+bialostockie,Szczuczyn,Bełda,p-105,0,Przestrzele,56.0,exact,przestrzele,wies,places-poland:28049,village,Przestrzele,5146667.9,3473791.7,5146813.3,3473730.1,157.9,2586.4
+kieleckie,Stopnica,Pęczelice,p-145,49,Szczaworyż,300.0,exact,szczaworyz,wies,places-poland:34928,village,Szczaworyż,5085191.2,3094301.2,5085036.9,3094303.0,154.4,2530.3
+warszawskie,Płońsk,Szumlin,p-134,43,Popielżyn Górny,106.0,exact,popielzyngorny,wies,places-poland:27379,village,Popielżyn Górny,5036250.7,3328841.1,5036244.7,3328687.0,154.2,1612.7
+bialostockie,Ostrołęka,Piski,p-073,5,Choromany-Witnice,171.0,exact,choromanywitnice,wies,places-poland:4598,village,Choromany-Witnice,5114453.6,3383391.9,5114321.3,3383468.3,152.8,2909.0
+bialostockie,Sokółka,Sokolany,p-092,12,Sokolany,377.0,exact,sokolany,wies,places-poland:32547,village,Sokolany,5209983.7,3456013.3,5209839.5,3456062.2,152.2,1818.4
+lubelskie,Zamość,Osada,p-147,33,Wólka Horyszowska,174.0,exact,wolkahoryszowska,wies,places-poland:40229,village,Wólka Horyszowska,5261368.5,3156104.9,5261247.8,3156017.8,148.9,3275.6
+warszawskie,Lipno,Dobrzejewice,p-070,33,Mierzynek,173.0,exact,mierzynek,wies,places-poland:20900,village,Mierzynek,4909983.5,3361365.9,4910112.0,3361441.1,148.9,2355.9
+bialostockie,Ostrołęka,Nakły,p-072,35,Stępna Stara,147.0,exact,stepnastara,wies,places-poland:33837,village,Stepna Stara,5086210.2,3386750.3,5086074.5,3386700.4,144.6,3182.5
+kieleckie,Opatów,Czyżów Szlachecki,p-091,48,Suchodółka,332.0,exact,suchodolka,kolonja,places-poland:34467,village,Suchodółka,5143590.8,3148332.7,5143449.2,3148359.4,144.2,1720.7
+kieleckie,Olkusz,Pilica,p-086,9,Gulzów,150.0,exact,gulzow,wies,places-poland:10296,village,Gulzów,5001758.6,3086326.5,5001802.8,3086190.8,142.7,2706.6
+bialostockie,Szczuczyn,Grabowo,p-107,12,Wiszowate,231.0,exact,wiszowate,wies,places-poland:38583,village,Wiszowate,5119624.4,3438334.9,5119674.4,3438203.1,141.0,3497.4
+lubelskie,Hrubieszów,Werbkowice,p-053,61,Łysa Góra,95.0,exact,lysagora,kolonja,places-poland:43310,village,Łysa Góra,5286630.2,3159137.5,5286500.2,3159188.7,139.8,3373.8
+kieleckie,Sandomierz,Samborzec,p-138,44,Szewce,197.0,exact,szewce,wies,places-poland:35175,village,Szewce,5140103.6,3123493.0,5140087.7,3123354.9,138.9,1909.8
+bialostockie,Suwałki,Wólka,p-103,33,Nieszki,183.0,exact,nieszki,wies,places-poland:22789,village,Nieszki,5146162.3,3509213.5,5146300.0,3509219.8,137.8,2463.5
+bialostockie,Białystok,Białostoczek,p-025,35,Sielachowskie,51.0,exact,sielachowskie,wies,places-poland:31575,village,Sielachowskie,5193901.3,3420730.1,5194037.9,3420721.1,136.9,2909.1
+kieleckie,Opoczno,Owczary,p-106,1,Strzelce,449.0,exact,strzelce,wies,places-poland:34169,village,Strzelce,5010865.7,3186189.7,5010771.6,3186092.5,135.3,2739.3
+kieleckie,Olkusz,Kidów,p-084,68,Kidów,485.0,exact,kidow,wies,places-poland:14195,village,Kidów,5006889.6,3089433.3,5006892.9,3089300.1,133.3,2332.8
+lubelskie,Hrubieszów,Białopole,p-048,8,Grobelki,75.0,exact,grobelki,wies,places-poland:9776,village,Grobelki,5282230.3,3190126.2,5282275.3,3190249.5,131.3,2722.4
+warszawskie,Płock,Bielino,p-117,21,Mirosław,183.0,exact,miroslaw,wies,places-poland:21143,village,Mirosław,4984062.9,3314484.8,4984190.2,3314453.8,131.1,2468.7
+warszawskie,Radzymin,Klembów,p-152,45,Pieczyska,74.0,exact,pieczyska,wies,places-poland-parts:12992,village,Pieczyska,5086197.3,3316532.4,5086070.0,3316506.7,129.8,2237.0
+warszawskie,Warszawa,Jabłonna,p-199,29,Płudy,364.0,exact,pludy,wies,places-poland-parts:27047,city,Płudy,5065863.8,3304391.3,5065760.4,3304464.6,126.8,1757.3
+kieleckie,Opoczno,Klwów,p-102,34,Sulgostów,487.0,exact,sulgostow,wies,places-poland:34553,village,Sulgostów,5055253.2,3208134.6,5055126.9,3208145.3,126.7,2675.2
+lodzkie,Łask,Wygielzów,p-060,40,Walewice,172.0,exact,walewice,kolonja,places-poland:37475,village,Walewice,4954017.8,3185410.7,4953978.2,3185291.2,125.9,2410.5
+kieleckie,Radom,Gębarzew,p-120,43,Sołtyków,236.0,exact,soltykow,wies,places-poland:32776,village,Sołtyków,5096202.6,3197086.8,5096080.4,3197057.7,125.6,2580.0
+lubelskie,Zamość,Osada,p-147,13,Janówka,152.0,exact,janowka,wies,places-poland:12147,village,Janówka,5260011.5,3158481.9,5260135.9,3158498.2,125.4,3251.4
+lubelskie,Chełm,Bukowa,p-029,1,Bukowa Wielka,690.0,exact,bukowawielka,wies,places-poland:3569,village,Bukowa Wielka,5256906.8,3220564.4,5256886.1,3220686.5,123.8,2385.5
+kieleckie,Kozienice,Oblasy,p-068,12,Mszadła Nowa,419.0,exact,mszadlanowa,kolonja,places-poland:21881,village,Mszadla Nowa,5137370.6,3201290.9,5137489.1,3201256.0,123.4,3300.5
+lubelskie,Puławy,Żyrzyn,p-105,45,Wola Osińska,513.0,exact,wolaosinska,wies,places-poland:39177,village,Wola Osińska,5157476.8,3220846.6,5157599.4,3220844.6,122.7,4242.9
+bialostockie,Wysokie Mazowieckie,Klukowo,p-125,11,Wyszonki-Włosty,37.0,exact,wyszonkiwlosty,wies,places-poland:40067,village,Wyszonki-Włosty,5167594.0,3368226.1,5167687.7,3368148.6,121.6,905.5
+lubelskie,Sokołów,Sterdyń,p-122,45,Dziecioły Bliższe,274.0,exact,dzieciolyblizsze,wies,places-poland:7240,village,Dzięcioły Bliższe,5149402.7,3346408.9,5149411.5,3346289.4,119.9,2065.9
+warszawskie,Płońsk,Stróżęcin,p-134,12,Szapsk,348.0,exact,szapsk,wies,places-poland:34864,village,Szapsk,5003631.6,3336543.1,5003516.5,3336576.5,119.8,2655.7
+bialostockie,Ostrów,Komorowo,p-079,60,Sulęcin Szlachecki,389.0,exact,sulecinszlachecki,wies,places-poland:34615,village,Sulęcin Szlachecki,5116765.1,3373627.9,5116652.0,3373591.1,118.9,3307.8
+lodzkie,Wieluń,Siemkowice,p-145,39,Marchewki,73.0,exact,marchewki,wies,places-poland:19956,village,Marchewki,4944163.8,3157753.8,4944167.6,3157872.1,118.4,3653.1
+kieleckie,Stopnica,Oleśnica,p-144,37,Borzymów,582.0,exact,borzymow,wies,places-poland:2398,village,Borzymów,5106751.6,3096596.4,5106696.2,3096493.2,117.1,3370.4
+lodzkie,Piotrków,Bujny Szlacheckie,p-081,40,Zabłoty,229.0,exact,zabloty,wies,places-poland:40868,village,Zabłoty,4962485.3,3197721.8,4962438.2,3197614.7,117.0,3310.6
+kieleckie,Pińczów,Sancygniów,p-117,24,Niewiatrowice,278.0,exact,niewiatrowice,wies,places-poland:22817,village,Niewiatrowice,5053338.0,3081764.2,5053305.9,3081875.5,115.9,1731.2
+kieleckie,Kozienice,Sarnów,p-069,60,Oleksów,448.0,exact,oleksow,wies,places-poland:24348,village,Oleksów,5136683.6,3219309.0,5136779.8,3219244.5,115.8,2566.6
+kieleckie,Iłża,Lipsko,p-032,36,Drezno,93.0,exact,drezno,kolonja,places-poland:6607,village,Drezno,5129877.3,3186129.5,5129763.3,3186140.5,114.6,2276.4
+warszawskie,Przasnysz,Chojnowo,p-138,11,Smoleń-Poluby.,90.0,exact,smolenpoluby,wies,places-poland:32347,village,Smoleń-Poluby,5040510.6,3383147.9,5040624.4,3383160.4,114.5,2535.4
+lodzkie,Kalisz,Opatówek,p-028,58,Borów,291.0,exact,borow,wies,places-poland:2436,village,Borów,4888006.2,3215085.7,4888112.5,3215048.4,112.6,2709.4
+kieleckie,Jedrzejów,Nawarzyca,p-041,40,Wola. Lubecka,173.0,exact,wolalubecka,wies,places-poland:39132,village,Wola Lubecka,5052217.5,3093913.3,5052326.9,3093939.0,112.4,2131.5
+bialostockie,Łomża,Puchały,p-068,30,Bacze Suche,376.0,exact,baczesuche,wies,places-poland:539,village,Bacze Suche,5128777.5,3396469.4,5128857.4,3396394.6,109.4,3132.9
+lubelskie,Biłgoraj,Sól,p-028,13,Dereźnia-Zagrody,274.0,exact,derezniazagrody,wies,places-poland:6164,village,Dereźnia-Zagrody,5215742.2,3121836.9,5215652.4,3121899.2,109.3,2571.3
+bialostockie,Kolno,Stawiski,p-063,6,Rogale,203.0,exact,rogale,wies,places-poland:29574,village,Rogale,5128143.5,3432606.5,5128137.7,3432715.2,108.9,2844.1
+lodzkie,Brzeziny,Dobra,p-019,22,Wódka,86.0,exact,wodka,kolonja,places-poland:40116,village,Wódka,4977673.6,3233616.5,4977648.0,3233510.8,108.7,1509.3
+kieleckie,Jedrzejów,Sędziszów,p-043,50,Sosnowiec,282.0,exact,sosnowiec,wies,places-poland:32718,village,Sosnowiec,5030529.8,3101998.5,5030637.4,3101989.8,107.9,2678.0
+bialostockie,Ostrołęka,Piski,p-073,25,Tyszki-Nadbory,188.0,exact,tyszkinadbory,wies,places-poland:37071,village,Tyszki-Nadbory,5115882.6,3385181.6,5115837.7,3385083.7,107.7,2481.8
+kieleckie,Opatów,Jaljanów,p-093,62,Potok,475.0,exact,potok,wies,places-poland:27602,village,Potok,5135772.2,3157831.5,5135873.9,3157861.5,106.1,2654.5
+bialostockie,Ostrołęka,Piski,p-073,15,Mieczki-Poziemaki,123.0,exact,mieczkipoziemaki,wies,places-poland:20757,village,Mieczki-Poziemaki,5113454.7,3388422.5,5113352.9,3388393.2,105.8,2142.6
+bialostockie,Łomża,Bożejewo,p-063,62,Bronowo,992.0,exact,bronowo,wies,places-poland:2750,village,Bronowo,5140103.1,3407924.1,5140200.8,3407884.3,105.5,4659.2
+lubelskie,Zamość,Goraj,p-142,16,Wólka Abramowska,373.0,exact,wolkaabramowska,wies,places-poland:40177,village,Wólka Abramowska,5212197.6,3143782.7,5212097.1,3143751.5,105.2,2169.5
+bialostockie,Kolno,Rogienice,p-062,17,Karwowo,174.0,exact,karwowo,wies,places-poland:13950,village,Karwowo,5125861.7,3424092.9,5125871.5,3424197.5,105.1,2152.2
+warszawskie,Maków,Płoniawy,p-085,23,Bobino Wielkie,391.0,exact,bobinowielkie,wies,places-poland:1669,village,Bobino Wielkie,5059922.4,3382218.1,5059896.0,3382318.9,104.2,2086.0
+bialostockie,Bielsk,Kleszczele,p-036,18,Dasze,307.0,exact,dasze,wies,places-poland:6114,village,Dasze,5213849.2,3352992.5,5213851.3,3352888.5,104.0,2944.8
+bialostockie,Bielsk,Siemiatycze,p-042,65,Wiercień Mały,56.0,exact,wiercienmaly,wies,places-poland:38037,village,Wiercień Mały,5189903.9,3342370.9,5189800.0,3342367.0,104.0,3156.7
+bialostockie,Białystok,Krypno,p-030,58,Zygmunty,62.0,exact,zygmunty,wies,places-poland:42456,village,Zygmunty,5172287.8,3424304.3,5172360.4,3424378.5,103.8,4524.7
+bialostockie,Bielsk,Topczewo,p-044,4,Budlewo,35.0,exact,budlewo,wies,places-poland:3334,village,Budlewo,5186493.5,3381576.8,5186391.6,3381592.5,103.1,1870.4
+kieleckie,Kozienice,Grabów nad Wisłą,p-066,19,Zielonka Nowa,322.0,exact,zielonkanowa,kolonja,places-poland:42209,village,Zielonka Nowa,5127957.0,3201871.8,5128047.9,3201823.2,103.0,2397.5
+bialostockie,Białystok,Michałowo,p-031,10,Nowa Wola,224.0,exact,nowawola,wies,places-poland:23271,village,Nowa Wola,5229612.3,3407093.3,5229706.8,3407134.0,102.9,3856.0
+kieleckie,Opoczno,Machory,p-103,61,Malenie,69.0,exact,malenie,wies,places-poland:19852,village,Malenie,5025742.3,3169541.5,5025656.8,3169486.8,101.4,2443.4
+kieleckie,Radom,Kozłów,p-122,72,Wólka Lesiowska,196.0,exact,wolkalesiowska,wies,places-poland:40274,village,Wólka Lesiowska,5098524.7,3213042.7,5098610.6,3212995.1,98.2,2335.9
+warszawskie,Kutno,Krzyżanówek,p-062,0,Psurze,120.0,exact,psurze,wies,places-poland:28469,village,Psurze,4964320.4,3274991.5,4964371.5,3275074.6,97.5,2105.0
+lodzkie,Radomsko,Konary,p-098,17,Widzówek,141.0,exact,widzowek,wies,places-poland:37837,village,Widzówek,4978050.3,3139168.2,4978141.5,3139201.4,97.0,2724.6
+bialostockie,Szczuczyn,Grabowo,p-107,7,Świdry Podleśne,98.0,exact,swidrypodlesne,wies,places-poland:43812,village,Świdry Podleśne,5126507.2,3441469.1,5126489.6,3441563.5,95.9,2556.2
+lodzkie,Piotrków,Kleszczów,p-084,45,Kleszczów,596.0,exact,kleszczow,wies,places-poland:14488,village,Kleszczów,4968967.5,3164945.5,4969028.3,3164871.3,95.9,2980.4
+lodzkie,Łęczyca,Grabów,p-064,42,Celinów,73.0,exact,celinow,wies,places-poland:4154,village,Celinów,4933465.9,3261628.0,4933558.0,3261602.4,95.6,2237.5
+bialostockie,Szczuczyn,Bogusze,p-106,0,Kacprowo,189.0,exact,kacprowo,wies,places-poland:13188,village,Kacprowo,5142353.3,3458877.6,5142367.7,3458783.9,94.8,2908.3
+lubelskie,Janów,Kawęczyn,p-056,30,Flisy,293.0,exact,flisy,wies,places-poland:8206,village,Flisy,5199102.9,3135397.3,5199047.6,3135473.8,94.3,5719.5
+warszawskie,Przasnysz,Duczymin,p-138,61,Zdziwój Stary,290.0,exact,zdziwojstary,wies,places-poland:42031,village,Zdziwój Stary,5035591.7,3407342.9,5035604.4,3407250.1,93.6,2705.6
+lodzkie,Łask,Zapolice,p-061,19,Beleń,314.0,exact,belen,kolonja,places-poland:920,village,Beleń,4933120.2,3198151.8,4933040.7,3198105.0,92.2,2886.4
+lubelskie,Sokołów,Uw,p-122,16,Niewiadoma,132.0,exact,niewiadoma,wies,places-poland:22810,village,Niewiadoma,5152953.5,3332941.9,5152869.9,3332903.8,91.9,2636.7
+kieleckie,Częstochowa,Kamienica Polska,p-023,60,Wanaty,438.0,exact,wanaty,wies,places-poland:37500,village,Wanaty,4965223.1,3104552.4,4965209.5,3104462.0,91.4,2382.7
+lodzkie,Wieluń,Mierzyce,p-141,55,Ogroble,194.0,exact,ogroble,wies,places-poland:24194,village,Ogroble,4930607.4,3149732.6,4930546.3,3149665.8,90.5,2927.5
+bialostockie,Szczuczyn,Bełda,p-104,36,Bełda,227.0,exact,belda,wies,places-poland:1001,village,Bełda,5150184.5,3469715.7,5150095.4,3469701.1,90.3,2818.3
+warszawskie,Sierpc,Rościszewo,p-182,10,Polik,412.0,exact,polik,wies,places-poland:27212,village,Polik,4976457.2,3357550.0,4976413.3,3357628.4,89.8,2137.4
+lubelskie,Radzyń,Misie,p-108,15,Sawki,131.0,exact,sawki,wies,places-poland:31321,village,Sawki,5188285.3,3283680.9,5188323.1,3283762.3,89.8,2792.0
+warszawskie,Pułtusk,Somianka,p-148,53,Struga,10.0,exact,struga,osada,places-poland-parts:45782,village,Struga,5084837.8,3333137.0,5084877.1,3333217.6,89.8,2770.8
+bialostockie,Wysokie Mazowieckie,Piekuty,p-126,7,Łopienie-Szelągi,154.0,exact,lopienieszelagi,wies,places-poland:43007,village,Łopienie-Szelągi,5172195.8,3383840.4,5172275.9,3383877.3,88.1,1321.1
+bialostockie,Grodno,Hołynka,p-048,44,Rudaki,83.0,exact,rudaki,wies,places-poland:30163,village,Rudaki,5243100.6,3429391.4,5243116.4,3429306.9,85.9,3203.5
+warszawskie,Maków,Sielce,p-086,18,Dzbądz,383.0,exact,dzbadz,wies,places-poland:6979,village,Dzbądz,5087930.8,3364519.6,5087882.3,3364588.7,84.4,2769.5
+lubelskie,Tomaszów,Pasieki,p-127,22,Zawadki,188.0,exact,zawadki,wies,places-poland:41680,village,Zawadki,5259129.7,3121855.9,5259076.7,3121790.6,84.1,2803.7
+bialostockie,Sokółka,Sidra,p-091,55,Siekierka,268.0,exact,siekierka,wies,places-poland:31555,village,Siekierka,5204597.6,3463303.5,5204542.1,3463365.7,83.4,2781.6
+lubelskie,Puławy,Szczekarków,p-104,64,Zastów. Karczmiski,672.0,exact,zastowkarczmiski,wies,places-poland:41599,village,Zastów Karczmiski,5144649.1,3195684.6,5144631.2,3195764.1,81.5,1551.2
+warszawskie,Ciechanów,Bartołdy,p-028,43,Sosnowo,66.0,exact,sosnowo,wies,places-poland:32726,village,Sosnowo,5042220.5,3367681.3,5042235.9,3367601.3,81.4,1908.9
+bialostockie,Sokółka,Sokółka,p-092,24,Bohoniki,208.0,exact,bohoniki,wies,places-poland:1948,village,Bohoniki,5219260.4,3449430.3,5219217.4,3449362.0,80.8,2541.1
+kieleckie,Częstochowa,Lipie,p-024,59,Napoleon,188.0,exact,napoleon,wies,places-poland:22363,village,Napoleon,4934108.5,3139133.1,4934181.7,3139099.3,80.6,2748.9
+bialostockie,Kolno,Mały Płock,p-061,0,Krukówka,59.0,exact,krukowka,wies,places-poland:16683,village,Krukówka,5116276.4,3424040.8,5116324.4,3423976.5,80.2,2502.8
+kieleckie,Końskie,Pijanów,p-060,21,Huta Jabłonowa,102.0,exact,hutajablonowa,wies,places-poland:11306,village,Huta Jabłonowa,5035852.6,3147568.5,5035790.3,3147518.0,80.2,2267.2
+bialostockie,Grodno,Hołynka,p-048,31,Łosiniany,144.0,exact,losiniany,wies,places-poland:43043,village,Łosiniany,5241103.1,3430029.7,5241150.4,3429965.0,80.1,3168.0
+warszawskie,Ciechanów,Bartołdy,p-028,6,Brzozowo Małe,71.0,exact,brzozowomale,wies,places-poland:3142,village,Brzozowo Małe,5047902.6,3370311.3,5047981.7,3370317.7,79.4,1830.5
+bialostockie,Bielsk,Topczewo,p-044,15,Kożuszki,64.0,exact,kozuszki,wies,places-poland:16332,village,Kożuszki,5189011.8,3378530.1,5189085.1,3378559.3,78.9,2140.4
+warszawskie,Płońsk,Sarnowo,p-131,39,Skołatowo _,36.0,exact,skolatowo,wies,places-poland:32108,village,Skołatowo,5009230.5,3327010.0,5009270.0,3326943.5,77.3,2925.0
+kieleckie,Włoszczowa,Moskarzew,p-152,42,Przybyszów,169.0,exact,przybyszow,wies,places-poland:28171,village,Przybyszów,5019934.4,3104592.9,5019924.0,3104517.3,76.3,2838.8
+bialostockie,Ostrołęka,Piski,p-073,20,Piski,308.0,exact,piski,wies,places-poland:26422,village,Piski,5113341.8,3385520.5,5113400.2,3385471.4,76.3,1896.2
+bialostockie,Szczuczyn,Bełda,p-105,7,Skrodzkie,139.0,exact,skrodzkie,wies,places-poland:32123,village,Skrodzkie,5148544.0,3473155.1,5148618.0,3473137.5,76.1,2241.8
+lubelskie,Garwolin,Górzno,p-037,64,Reducin,442.0,exact,reducin,wies,places-poland:29419,village,Reducin,5122724.6,3258919.3,5122664.8,3258966.0,75.9,2932.2
+kieleckie,Jedrzejów,Złotniki,p-045,52,Rembieszyce,334.0,exact,rembieszyce,wies,places-poland:29474,village,Rembieszyce,5044981.2,3122857.1,5044905.8,3122856.5,75.3,2153.0
+lubelskie,Siedlce,Tarków,p-115,48,Koryciany.,120.0,exact,koryciany,wies,places-poland:15540,village,Koryciany,5169040.0,3313560.4,5169086.8,3313501.8,75.0,1989.8
+bialostockie,Ostrów,Poręba,p-081,13,Kacpury,76.0,exact,kacpury,wies,places-poland:13191,village,Kacpury,5120507.3,3360376.8,5120525.4,3360448.7,74.2,1750.9
+bialostockie,Sejny,Berżniki,p-083,57,Kukle,134.0,exact,kukle,wies,places-poland:17419,village,Kukle,5193753.5,3519261.5,5193744.1,3519188.2,73.9,2789.1
+kieleckie,Częstochowa,Panki,p-026,52,Kawki,238.0,exact,kawki,wies,places-poland:14035,village,Kawki,4938122.2,3121168.3,4938060.3,3121129.4,73.1,2491.5
+warszawskie,Pułtusk,Obryte,p-147,29,Bielino,129.0,exact,bielino,wies,places-poland:1389,village,Bielino,5084115.6,3354836.4,5084079.3,3354773.1,73.0,2310.1
+bialostockie,Łomża,Bożejewo,p-064,1,Kokoszki,102.0,exact,kokoszki,wies,places-poland:14909,village,Kokoszki,5137296.3,3416666.1,5137366.9,3416648.8,72.7,1833.8
+lodzkie,Brzeziny,Łazisko,p-020,61,Godaszewice,241.0,exact,godaszewice,wies,places-poland:8912,village,Godaszewice,5005912.8,3203415.0,5005842.5,3203432.4,72.3,2295.1
+bialostockie,Białystok,Zabłudów,p-033,30,Zwierki *,203.0,exact,zwierki,wies,places-poland:42404,village,Zwierki,5206379.5,3408495.3,5206388.0,3408424.2,71.6,3060.6
+bialostockie,Białystok,Zabłudów,p-032,47,Folwarki Małe,356.0,exact,folwarkimale,wies,places-poland:8241,village,Folwarki Małe,5213347.1,3408031.4,5213364.2,3407962.0,71.5,3291.1
+bialostockie,Augustów,Bargłów,p-017,26,Popowo,159.0,exact,popowo,wies,places-poland:27408,village,Popowo,5155177.5,3482715.1,5155139.8,3482657.4,68.9,2282.8
+warszawskie,Sochaczew,Młodzieszyn,p-193,16,Młodzieszynek,147.0,exact,mlodzieszynek,wies,places-poland:22169,village,Młodzieszynek,5013771.8,3296953.3,5013828.8,3296915.2,68.5,4017.3
+bialostockie,Bielsk,Topczewo,p-044,37,Szpaki,96.0,exact,szpaki,wies,places-poland:35285,village,Szpaki,5190065.2,3378220.8,5190123.0,3378184.8,68.1,2566.2
+bialostockie,Suwałki,Wiżajny,p-103,9,Wiłkupie,60.0,exact,wilkupie,wies,places-poland:38748,village,Wiłkupie,5152674.9,3550902.9,5152731.8,3550865.6,68.1,2839.9
+bialostockie,Białystok,Juchnowiec,p-028,60,Bronczany,164.0,exact,bronczany,wies,places-poland:2768,village,Brończany,5194714.8,3406094.1,5194660.5,3406134.1,67.4,2271.1
+kieleckie,Kielce,Zajączków,p-053,41,Fanisławice,352.0,exact,fanislawice,wies,places-poland:8125,village,Fanisławice,5044211.2,3137566.5,5044277.7,3137558.0,67.0,3175.6
+kieleckie,Końskie,Chlewiska,p-055,35,Skłoby,1076.0,exact,skloby,wies,places-poland:32262,village,Skłoby,5064299.0,3181266.9,5064350.2,3181224.9,66.3,3009.0
+bialostockie,Bielsk,Siemiatycze,p-042,42,Laskowszczyzna,46.0,exact,laskowszczyzna,wies,places-poland:18232,village,Laskowszczyzna,5190940.2,3339165.0,5190992.2,3339124.5,66.0,2568.4
+kieleckie,Stopnica,Gnojno,p-141,54,Gorzakiew _,333.0,exact,gorzakiew,wies,places-poland:9150,village,Gorzakiew,5087837.3,3113883.3,5087824.6,3113819.4,65.1,2800.7
+warszawskie,Przasnysz,Baranowo,p-136,63,Bakuła,174.0,exact,bakula,wies,places-poland:598,village,Bakuła,5069674.7,3402666.7,5069691.9,3402729.2,64.8,2629.7
+bialostockie,Białystok,Kalinówka,p-029,56,Kalinówka Królewska,333.0,exact,kalinowkakrolewska,wies,places-poland:13368,village,Kalinówka Królewska,5177603.4,3443399.9,5177607.7,3443336.0,64.0,3227.1
+lodzkie,Piotrków,Ręczno,p-088,41,Dorszyn,144.0,exact,dorszyn,wies,places-poland:6541,village,Dorszyn,5004036.5,3169787.3,5004098.4,3169772.0,63.7,2885.6
+bialostockie,Bielsk,Narojki,p-039,22,Milewo,114.0,exact,milewo,wies,places-poland-parts:32740,village,Milewo,5173562.6,3332609.9,5173523.2,3332559.9,63.7,2756.5
+kieleckie,Opatów,Sadowie,p-099,31,Sadowie,392.0,exact,sadowie,wies,places-poland:31093,village,Sadowie,5117900.7,3144448.4,5117864.9,3144500.3,63.1,2206.5
+kieleckie,Kozienice,Policzna,p-068,63,Ponikwa,239.0,exact,ponikwa,kolonja,places-poland:27343,village,Ponikwa,5122624.8,3216561.8,5122661.6,3216511.2,62.5,3838.0
+bialostockie,Łomża,Długobórz,p-065,19,Krajewo Borowe,120.0,exact,krajewoborowe,wies,places-poland:16353,village,Krajewo Borowe,5133242.1,3386687.8,5133284.9,3386732.4,61.7,3383.4
+bialostockie,Bielsk,Orla,p-040,28,Stary Kornin,245.0,exact,starykornin,wies,places-poland:33573,village,Stary Kornin,5224109.4,3372417.5,5224127.4,3372358.5,61.7,2978.7
+bialostockie,Bielsk,Skórzec,p-043,33,Moczydły-Kukiełki,88.0,exact,moczydlykukielki,wies,places-poland:21424,village,Moczydły-Kukiełki,5172000.7,3350515.7,5171948.9,3350482.8,61.4,1013.2
+kieleckie,Końskie,Blizin,p-054,33,Ubyszów,421.0,exact,ubyszow,wies,places-poland:37132,village,Ubyszów,5071554.7,3168732.0,5071584.5,3168679.0,60.8,2579.6
+kieleckie,Końskie,Grodzisko,p-058,6,Lewoszów,285.0,exact,lewoszow,wies,places-poland:18536,village,Lewoszów,5036423.9,3153294.0,5036420.3,3153233.9,60.3,1866.3
+lubelskie,Tomaszów,Komarów,p-124,41,Kozia Wola,179.0,exact,koziawola,wies,places-poland:16024,village,Kozia Wola,5275019.0,3139956.4,5275057.5,3139911.5,59.2,2565.1
+bialostockie,Sokółka,Dąbrowa,p-087,63,Zwierzyniec Mały,141.0,exact,zwierzyniecmaly,wies,places-poland:42425,village,Zwierzyniec Mały,5189227.8,3474485.2,5189241.3,3474427.6,59.2,1367.9
+bialostockie,Białystok,Trzcianne,p-031,70,Chojnowo,331.0,exact,chojnowo,wies,places-poland:4548,village,Chojnowo,5158342.4,3435077.5,5158355.4,3435019.8,59.2,2902.6
+bialostockie,Bielsk,Pasynki,p-040,50,Krzywa,316.0,exact,krzywa,wies,places-poland:16993,village,Krzywa,5215932.0,3377906.1,5215990.9,3377905.7,59.0,3479.9
+lubelskie,Garwolin,Wilga,p-046,25,Nieciecz,136.0,exact,nieciecz,wies,places-poland:22533,village,Nieciecz,5096558.6,3256706.4,5096502.4,3256723.5,58.8,2027.6
+kieleckie,Opoczno,Stuźno,p-108,30,Sołtysy,222.0,exact,soltysy,wies,places-poland:32778,village,Sołtysy,5046072.4,3189072.2,5046110.9,3189029.3,57.6,2186.3
+bialostockie,Ostrołęka,Wach,p-075,18,Zalesie,466.0,exact,zalesie,wies,places-poland:41318,village,Zalesie,5074260.9,3415944.7,5074207.7,3415965.7,57.2,3353.3
+bialostockie,Suwałki,Wólka,p-103,60,Żabiniec,54.0,exact,zabiniec,wies,places-poland-parts:17953,village,Żabiniec,5143417.6,3513589.4,5143411.5,3513646.1,57.0,1740.7
+warszawskie,Radzymin,Klembów,p-152,52,Roszczep,349.0,exact,roszczep,wies,places-poland:29893,village,Roszczep,5086631.5,3318959.1,5086664.8,3319005.0,56.7,3744.3
+bialostockie,Łomża,Śniadowo,p-070,28,Zalesie-Wypychy,60.0,exact,zalesiewypychy,wies,places-poland:41345,village,Zalesie-Wypychy,5118435.9,3392839.8,5118484.9,3392867.2,56.1,2104.8
+bialostockie,Suwałki,Jeleniewo,p-098,43,Prudziszki,293.0,exact,prudziszki,wies,places-poland:27847,village,Prudziszki,5160467.5,3526857.0,5160471.6,3526802.2,55.0,2930.6
+bialostockie,Sejny,Giby,p-084,32,Frącki,116.0,exact,fracki,wies,places-poland:8298,village,Frącki,5188147.3,3510299.0,5188133.3,3510352.0,54.8,3578.7
+lodzkie,Piotrków,Kiuki,p-085,44,Wierzchy Kluckie,87.0,exact,wierzchykluckie,wies,places-poland:38198,village,Wierzchy Kluckie,4963697.1,3180547.7,4963751.4,3180540.0,54.8,1746.3
+lubelskie,Węgrów,Wyszków,p-135,27,Oszczerze,201.0,exact,oszczerze,wies,places-poland:25210,village,Oszczerze,5135790.5,3310570.4,5135845.0,3310570.5,54.5,1867.9
+bialostockie,Szczuczyn,Radziłów,p-107,49,Borawskie-Awissa,232.0,exact,borawskieawissa,wies,places-poland:2086,village,Borawskie-Awissa,5142504.8,3440854.6,5142523.1,3440803.5,54.3,1834.4
+lubelskie,Siedlce,Skupie,p-114,34,Podnieśno,341.0,exact,podniesno,wies,places-poland:26893,village,Podnieśno,5151308.6,3312208.7,5151340.8,3312165.5,53.9,2856.2
+lodzkie,Konin,Gm Stare Miasto,p-050,33,Modła Księża,180.0,exact,modlaksieza,wies,places-poland:21497,village,Modła Księża,4881769.5,3257762.7,4881760.8,3257815.6,53.5,2822.8
+warszawskie,Pułtusk,Winnica,p-149,15,Górki- Witowice,105.0,exact,gorkiwitowice,wies,places-poland:10556,village,Górki-Witowice,5053549.8,3337467.4,5053543.5,3337414.6,53.2,2132.5
+bialostockie,Białowieża,Białowieża,p-023,25,Łozice *,43.0,exact,lozice,wies,places-poland:43090,village,Łozice,5233237.7,3369802.5,5233234.7,3369749.7,52.9,5515.5
+kieleckie,Opatów,Iwaniska,p-092,65,Borków,117.0,exact,borkow,wies,places-poland:2216,village,Borków,5121118.3,3129300.3,5121113.7,3129352.6,52.5,1545.4
+kieleckie,Radom,Wieniawa,p-129,15,Brudnów,315.0,exact,brudnow,wies,places-poland:2786,village,Brudnów,5070757.1,3198956.5,5070766.9,3198905.0,52.4,3360.0
+bialostockie,Białystok,Zawyki,p-034,3,Zimnochy-Świechy,107.0,exact,zimnochyswiechy,wies,places-poland:42272,village,Zimnochy-Świechy,5194741.2,3394200.6,5194756.2,3394248.8,50.4,2131.3
+lubelskie,Sokołów,Sterdyń,p-122,55,Lebiedzie,456.0,exact,lebiedzie,wies,places-poland:18291,village,Lebiedzie,5149454.4,3345142.6,5149493.5,3345110.9,50.4,1915.6
+lubelskie,Siedlce,Skórzec,p-114,13,Skórzec,439.0,exact,skorzec,wies,places-poland:32241,village,Skórzec,5147670.8,3291002.5,5147640.8,3290962.4,50.1,2963.3
+bialostockie,Bielsk,Dubiażyn,p-034,56,Mokre,170.0,exact,mokre,wies,places-poland:21549,village,Mokre,5205594.4,3368382.1,5205643.2,3368374.1,49.4,2798.8
+lubelskie,Siedlce,Niwiski,p-113,43,Wyłazy,261.0,exact,wylazy,wies,places-poland:40092,village,Wyłazy,5149662.5,3302752.5,5149614.4,3302754.5,48.1,2823.1
+lubelskie,Radzyń,"Je WIT, DIAA",p-106,51,Sitno,298.0,exact,sitno,wies,places-poland:31873,village,Sitno,5182077.0,3255966.0,5182113.7,3255996.2,47.5,3953.2
+bialostockie,Łomża,Długobórz,p-065,49,Zagroby-Zakrzewo,130.0,exact,zagrobyzakrzewo,wies,places-poland:40974,village,Zagroby-Zakrzewo,5132035.8,3390010.2,5132057.1,3389968.6,46.8,2234.1
+warszawskie,Ciechanów,Sońsk,p-034,54,Bieńki-Skrzekoty,99.0,exact,bienkiskrzekoty,wies,places-poland-parts:7902,village,Bieńki-Skrzekoty,5038052.1,3351880.6,5038033.9,3351838.4,45.9,1924.2
+bialostockie,Bielsk,Dubiażyn,p-034,40,Dydule,139.0,exact,dydule,wies,places-poland:6937,village,Dydule,5208813.9,3364169.8,5208788.9,3364208.3,45.9,3090.4
+kieleckie,Sandomierz,Lipnik,p-135,16,Męczennice,230.0,exact,meczennice,wies,places-poland:22115,village,Męczennice,5130966.0,3136432.1,5130977.3,3136387.6,45.9,2210.2
+bialostockie,Ostrów,Komorowo,p-079,66,Wąsewo,809.0,exact,wasewo,wies,places-poland:40474,village,Wąsewo,5103104.5,3370298.7,5103141.7,3370275.4,43.9,2908.6
+lodzkie,Łódź,Babice,p-073,23,Zdziechów Nowy,56.0,exact,zdziechownowy,wies,places-poland:42019,village,Zdziechów Nowy,4953589.4,3226493.2,4953565.6,3226456.5,43.8,1630.1
+warszawskie,Łowicz,Bielawy,p-078,60,Rulice,199.0,exact,rulice,wies,places-poland:30322,village,Rulice,4983683.7,3260860.4,4983706.0,3260822.9,43.6,2902.9
+lodzkie,Radomsko,Koniecpol,p-098,53,Zagacie,78.0,exact,zagacie,wies,places-poland:40928,village,Zagacie,4997563.5,3119096.3,4997606.1,3119090.7,43.0,2636.0
+lodzkie,Kalisz,Brudzew,p-024,51,Korab,347.0,exact,korab,wies,places-poland:15477,village,Korab,4868298.6,3233036.8,4868260.7,3233017.0,42.8,2271.6
+warszawskie,Rawa,Gortatowice,p-161,22,Mroczkowice,235.0,exact,mroczkowice,wies,places-poland:21839,village,Mroczkowice,5033364.7,3222421.6,5033387.7,3222456.4,41.7,1828.9
+kieleckie,Opatów,Iwaniska,p-093,27,Tęcza,95.0,exact,tecza,wies,places-poland:37094,village,Tęcza,5116266.5,3130421.4,5116277.0,3130381.3,41.4,1958.4
+warszawskie,Rawa,Gortatowice,p-161,27,Sanborz,102.0,exact,sanborz,wies,places-poland:31325,village,Sańbórz,5039259.6,3224010.8,5039292.4,3224034.7,40.6,1793.7
+lubelskie,Zamość,Suchowola,p-145,57,Feliksówka,382.0,exact,feliksowka,wies,places-poland:8159,village,Feliksówka,5253273.6,3140984.8,5253302.3,3140957.2,39.8,2468.8
+bialostockie,Bielsk,Wyszki,p-045,14,Haćki,243.0,exact,hacki,wies,places-poland:10990,village,Haćki,5204292.9,3383465.4,5204321.2,3383437.8,39.6,2782.7
+bialostockie,Wołkowysk,Tarnopol,p-122,41,Suszcza,152.0,exact,suszcza,wies,places-poland:34669,village,Suszcza,5233911.2,3400289.3,5233875.3,3400273.4,39.2,2841.2
+warszawskie,Ciechanów,Regimin,p-033,49,Kalisz,139.0,exact,kalisz,wies,places-poland:13387,village,Kalisz,5033735.3,3367311.8,5033725.1,3367348.6,38.2,2547.8
+lubelskie,Węgrów,Sadowne,p-133,56,Szynkarzyzna,466.0,exact,szynkarzyzna,wies,places-poland:35476,village,Szynkarzyzna,5113387.8,3343312.9,5113399.8,3343277.5,37.3,3725.2
+bialostockie,Ostrów,Zaręby Kościelne,p-083,1,Nienałty-Brewki,137.0,exact,nienaltybrewki,wies,places-poland:22739,village,Nienałty-Brewki,5134589.8,3362991.8,5134615.5,3362965.6,36.6,1568.3
+bialostockie,Bielsk,Łubin,p-037,23,Hawryłki,123.0,exact,hawrylki,wies,places-poland:10988,village,Hawryłki,5198601.6,3365916.7,5198569.4,3365901.7,35.5,1934.7
+warszawskie,Przasnysz,Zaręby,p-142,70,Rawki,77.0,exact,rawki,wies,places-poland:29371,village,Rawki,5062502.2,3408673.6,5062473.6,3408654.5,34.5,3221.7
+kieleckie,Jedrzejów,Mstyczów,p-040,20,Czekaj,131.0,exact,czekaj,wies,places-poland:5675,village,Czekaj,5025377.5,3097314.1,5025375.1,3097347.5,33.5,1691.6
+bialostockie,Kolno,Czerwone,p-058,61,Kolimagi,163.0,exact,kolimagi,wies,places-poland:14941,village,Kolimagi,5105143.7,3427009.3,5105171.0,3426991.2,32.7,3420.7
+kieleckie,Jedrzejów,Raków,p-042,52,Gozna,310.0,exact,gozna,wies,places-poland:9335,village,Gozna,5053878.9,3113136.6,5053846.4,3113134.2,32.6,2338.7
+bialostockie,Bielsk,Orla,p-040,7,Koszele,228.0,exact,koszele,wies,places-poland:15765,village,Koszele,5215790.1,3370264.7,5215817.0,3370249.3,31.0,2618.7
+kieleckie,Stopnica,Pęczelice,p-145,39,Konary,179.0,exact,konary,wies,places-poland:15210,village,Konary,5087498.1,3092719.0,5087503.7,3092749.2,30.6,2804.1
+lubelskie,Garwolin,Żelechów,p-047,52,Woła Żelechowska,580.0,exact,wolazelechowska,wies,places-poland:39343,village,Wola Żelechowska,5134559.2,3254601.8,5134566.9,3254631.3,30.5,2422.6
+bialostockie,Białystok,Zabłudów,p-033,16,Tatarowce,56.0,exact,tatarowce,wies,places-poland:36066,village,Tatarowce,5211780.9,3415966.8,5211777.6,3415937.8,29.2,4602.5
+warszawskie,Ciechanów,Sońsk,p-034,67,Drążewo,209.0,exact,drazewo,wies,places-poland:6779,village,Drążewo,5035949.3,3350793.9,5035924.1,3350780.0,28.7,2855.3
+lubelskie,Tomaszów,Jarczów,p-124,12,Jurów,224.0,exact,jurow,wies,places-poland:12992,village,Jurów,5283112.7,3124576.7,5283084.8,3124579.4,28.0,3288.1
+bialostockie,Sokółka,Janów,p-088,17,Kumiałką,175.0,exact,kumialka,wies,places-poland:17473,village,Kumiałka,5198327.1,3452231.1,5198335.3,3452205.3,27.0,2419.7
+bialostockie,Kolno,Rogienice,p-062,22,Kołaki-Wietrzychowo,131.0,exact,kolakiwietrzychowo,wies,places-poland:16169,village,Kołaki-Wietrzychowo,5121875.6,3422606.9,5121901.7,3422607.9,26.2,2646.6
+lubelskie,Siedlce,Domanice,p-111,61,Domanice,358.0,exact,domanice,wies,places-poland:6454,village,Domanice,5152062.7,3283842.0,5152036.8,3283843.3,25.9,2661.8
+lodzkie,Wieluń,Mierzyce,p-141,36,Jajczaki,219.0,exact,jajczaki,wies,places-poland:11742,village,Jajczaki,4925060.8,3152591.6,4925040.1,3152606.0,25.2,2332.8
+kieleckie,Stopnica,Radzanów,p-146,20,Kawczyce,151.0,exact,kawczyce,wies,places-poland:14026,village,Kawczyce,5080346.7,3090768.7,5080334.9,3090790.6,24.9,1949.1
+bialostockie,Wołkowysk,Jałówka,p-111,60,Szymki,600.0,exact,szymki,wies,places-poland:35466,village,Szymki,5244645.8,3406024.3,5244669.2,3406026.5,23.6,2900.9
+bialostockie,Bielsk,Wyszki,p-045,50,Tworki.,55.0,exact,tworki,wies,places-poland:36969,village,Tworki,5192403.6,3379658.4,5192413.8,3379639.9,21.2,2820.4
+bialostockie,Wysokie Mazowieckie,Sokoły,p-128,7,Idźki Średnie,68.0,exact,idzkisrednie,wies,places-poland:11381,village,Idźki Średnie,5168701.4,3396600.6,5168717.6,3396612.6,20.2,1477.6
+bialostockie,Sokółka,Zalesie,p-095,31,Achrymowce,153.0,exact,achrymowce,wies,places-poland:5,village,Achrymowce,5213716.9,3462218.0,5213721.8,3462199.6,19.0,1620.0
+bialostockie,Łomża,Kossaki-Rutki,p-066,63,Podłatki Małe,57.0,exact,podlatkimale,wies,places-poland:27009,village,Podłatki Małe,5142572.1,3394550.2,5142589.1,3394557.6,18.6,2111.1
+bialostockie,Sejny,Giby,p-085,10,Studziany Las,81.0,exact,studzianylas,wies,places-poland:34329,village,Studziany Las,5182752.6,3513834.8,5182763.4,3513819.8,18.5,2180.4
+lubelskie,Lublin,Wólka,p-087,32,Łysaków,383.0,exact,lysakow,wies,places-poland:43315,village,Łysaków,5198971.9,3207779.7,5198980.9,3207764.3,17.9,1600.3
+warszawskie,Sierpc,Kosemin,p-179,76,Żytowo,102.0,exact,zytowo,wies,places-poland:44615,village,Żytowo,4979261.2,3345464.7,4979266.4,3345481.1,17.3,2170.7
+bialostockie,Białystok,Juchnowiec,p-029,17,Lubejki —.,105.0,exact,lubejki,wies,places-poland:19170,village,Lubejki,5194202.7,3402265.5,5194185.6,3402265.8,17.1,2174.5
+bialostockie,Bielsk,Widźgowo,p-044,64,Puchały Nowe,110.0,exact,puchalynowe,wies,places-poland:28506,village,Puchały Nowe,5184000.0,3361575.7,5184015.4,3361581.9,16.5,2222.6
+warszawskie,Rawa,Boguszyce,p-159,54,Podkonice Małe,72.0,exact,podkonicemale,wies,places-poland:26802,village,Podkonice Małe,5022980.4,3226527.7,5022993.1,3226517.1,16.5,2044.8
+lubelskie,Lubartów,Wielkie,p-078,34,Abramów,697.0,exact,abramow,wies,places-poland:4,village,Abramów,5172305.2,3221580.5,5172317.1,3221576.9,12.4,2630.6
+lubelskie,Zamość,Stary Zamość,p-145,41,Wisłowiec,379.0,exact,wislowiec,wies,places-poland:38590,village,Wisłowiec,5248868.6,3162380.6,5248859.1,3162385.7,10.8,3848.4
+lodzkie,Brzeziny,Będków,p-015,11,Brzustów,167.0,exact,brzustow,wies,places-poland:3198,village,Brzustów,4998191.3,3211208.4,4998191.4,3211218.6,10.1,2067.4
+lodzkie,Brzeziny,Popień,p-022,67,Kosiska,122.0,exact,kosiska,wies,places-poland:15664,village,Kosiska,5005597.8,3234237.5,5005603.0,3234245.0,9.1,2008.4
+kieleckie,Opoczno,Klwów,p-102,15,Borowa Wola,180.0,exact,borowawola,wies,places-poland:2244,village,Borowa Wola,5054277.0,3210281.1,5054271.0,3210274.6,8.9,2392.0
+warszawskie,Skierniewice,Korabiewice,p-186,21,Zator,340.0,exact,zator,wies,places-poland:41615,village,Zator,5031409.3,3256824.6,5031407.0,3256816.4,8.5,2366.9
+lubelskie,Puławy,Gm Garbów,p-098,26,Garbów,865.0,exact,garbow,wies,places-poland:8461,village,Garbów,5175164.8,3210610.9,5175165.5,3210603.1,7.8,2919.3
+kieleckie,Końskie,Niekłań,p-060,5,Wielka Wieś,582.0,exact,wielkawies,wies,places-poland:37921,village,Wielka Wieś,5058497.4,3173329.5,5058495.0,3173326.9,3.6,2862.6
+bialostockie,Sokółka,Suchowola,p-093,57,Leśniki,113.0,exact,lesniki,wies,places-poland:18587,village,Leśniki,5185834.5,3468287.6,5185837.3,3468287.0,2.9,2199.5
+bialostockie,Sokółka,Sokółka,p-093,11,Szyszki,110.0,exact,szyszki,wies,places-poland:35495,village,Szyszki,5216051.3,3449889.1,5216049.5,3449887.6,2.3,2833.0

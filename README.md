@@ -1,5 +1,15 @@
 # Interwar Poland ethnographic map: reconstruction from biased censuses
 
+[Vilna language evidence](research/wilno/README.md) · [Kubijovyč’s Galicia estimates (noncommercial)](research/galicia1939/README.md)
+
+[Source register and Central Lithuania](docs/SOURCE_REGISTER.md) · [Wilno reference map](outputs/maps/wilno_reference.png)
+
+[Project status, coverage reports and rebuild instructions](docs/PROJECT.md)
+[Download the GIS package](outputs/interwar_poland.gpkg) · [Layer guide](docs/PROJECT.md#gis-package)
+
+[Explore settlements, district estimates and coverage offline](outputs/maps/settlements.html) · Download the HTML and open it in a current browser.
+
+
 Goal: a detailed ethnographic map of the Second Polish Republic around 1931,
 with explicit uncertainty. The official censuses (1921 nationality, 1931 mother
 tongue) are known to under-count minorities in contested areas. This project:

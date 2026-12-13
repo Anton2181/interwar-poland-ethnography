@@ -1,0 +1,35 @@
+powiat,scope,reason,county,pages,pop31,pop_delta,pl_delta,rc_delta
+BIALSKI (BIAŁA PODLASKA),review,Boundary harmonisation,LUB.bialapodlaska,235,115934.0712,331.9288,332.2118,192.5392
+BIAŁYSTOK (MIASTO),city,city only,BIA.bialystok@289,289,91101.0,0.0,0.0,0.0
+BIELSKO (MIASTO),city,city only,SLA.bielsko@574,574,22332.0,0.0,0.0,0.0
+BRASŁAWSKI,rural,rural only,WIL.braslaw,328,143161.0,0.0,0.0,0.0
+BYDGOSZCZ (MIASTO),city,city only,POZ.bydgoszcz@448,448,117200.0,0.0,0.0,0.0
+BÓBRECKI,review,Derived by subtraction,LWO.bobrka,,97124.0,0.0,0.0,0.0
+CHORZÓW,city,city only,SLA.swietochlowice@578,578,101977.0,0.0,0.0,0.0
+CZĘSTOCHOWA (MIASTO),city,city only,KIE.czestochowa@187,187,117179.0,0.0,0.0,0.0
+DROHICKI,rural,rural only,POL.drohiczyn,391,97040.0,0.0,0.0,0.0
+GDYNIA (MIASTO),city,city only,POM.wejherowo@537,537,33217.0,0.0,0.0,0.0
+GNIEZNO (MIASTO),city,city only,POZ.gniezno@456,456,30675.0,0.0,0.0,0.0
+GRUDZIĄDZ (MIASTO),city,city only,POM.grudziadz@539,539,54014.0,0.0,0.0,0.0
+INOWROCŁAW (MIASTO),city,city only,POZ.inowroclaw@462,462,34364.0,0.0,0.0,0.0
+JĘDRZEJOWSKI,review,Boundary harmonisation,KIE.jedrzejow,193,109764.2714,-1231.2714,-1176.8187,-1169.8488
+KATOWICE (MIASTO),city,city only,SLA.katowice@582,582,126058.0,0.0,0.0,0.0
+KOSZYRSKI,rural,rural only,POL.kamienkoszyrsk,393,94988.0,0.0,0.0,0.0
+KRAKÓW (MIASTO),city,city only,KRA.krakow@623,623,219286.0,0.0,0.0,0.0
+LUBELSKI,rural,rural only,LUB.lublin,257,163502.0,0.0,0.0,0.0
+LUBLIN (MIASTO),city,city only,LUB.lublin@255,255,112285.0,0.0,0.0,0.0
+LWÓW (MIASTO),city,city only,LWO.lwow@693,693,312231.0,0.0,0.0,0.0
+MIECHOWSKI,review,Boundary harmonisation,KIE.miechow,203,153342.7286,1231.2714,1176.8187,1169.8488
+NOWOTARSKI,review,Population discrepancy,KRA.nowytarg,651,129489.0,5.0,0.0,0.0
+POSTAWSKI,rural,rural only,WIL.postawy,336,99907.0,0.0,0.0,0.0
+POZNAŃ (MIASTO),city,city only,POZ.poznan@488,488,246470.0,0.0,0.0,0.0
+PŁOCKI,review,Missing city page,WAR.plock,66,128144.0,-32998.0,-26282.0,-25153.0
+RADOM (MIASTO),city,city only,KIE.radom@215,215,77902.0,0.0,0.0,0.0
+RADZYŃSKI,review,Boundary harmonisation,LUB.radzynpodlaski,263,98662.3983,426.6017,362.3891,346.6578
+SOSNOWIEC,city,city only,KIE.bedzin@221,221,108959.0,0.0,0.0,0.0
+SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),rural,rural only,NOW.szczuczyn,378,107203.0,0.0,0.0,0.0
+TORUŃ (MIASTO),city,city only,POM.torun@561,561,53993.0,0.0,0.0,0.0
+WILNO (MIASTO),city,city only,WIL.wilno@346,346,195071.0,0.0,0.0,0.0
+ŁÓDŹ (MIASTO),city,city only,LOD.lodz@120,120,604629.0,0.0,0.0,0.0
+ŚRÓDMIEJSKO-WARSZAWSKI,city,city only,,,1171898.0,,,
+ŚWIĘTOCHŁOWICKI,rural,rural only,SLA.swietochlowice,598,201176.0,0.0,0.0,0.0

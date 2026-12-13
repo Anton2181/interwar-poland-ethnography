@@ -1,0 +1,19 @@
+vol,page,row,powiat,gmina,name,pop,withdrawn_method,withdrawn_record,withdrawn_label,restored_quality
+bialostockie,p-031,5,Białystok,Michałowo,Majdan,28.0,PRNG match,places-poland:19675,Majdan,none
+kieleckie,p-044,55,Jedrzejów,Vęgleszyn,Węgleszyn-Ogrody,210.0,PRNG match,places-poland:40526,Węgleszyn-Ogrody,none
+kieleckie,p-066,1,Kozienice,Grabów nad Wisłą,Stefanów,54.0,PRNG match,places-poland:33797,Stefanów,far
+kieleckie,p-056,32,Końskie,Duraczów,Czerwony Most,235.0,PRNG match,places-poland:5841,Czerwony Most,none
+kieleckie,p-106,35,Opoczno,Radonia,Jawór,187.0,PRNG match,places-poland:12469,Jawor,none
+kieleckie,p-110,12,Opoczno,Wielka Woła,Podgaj,62.0,PRNG match,places-poland:26735,Podgaj,far
+lodzkie,p-109,27,Sieradz,Godynice,Ciupki,43.0,PRNG match,places-poland:5277,Ciupki,none
+lubelskie,p-071,57,Krasnystaw,Zakrzew,Karolin,58.0,PRNG match,places-poland:13830,Karolin,none
+lubelskie,p-105,33,Puławy,Żyrzyn,Cezaryn,123.0,PRNG match,places-poland:4190,Cezaryn,none
+kieleckie,p-084,8,Olkusz,Cianowice,Niebyła,91.0,PRNG relocation,places-poland:22517,Niebyła,fuzzy
+lodzkie,p-064,39,Łęczyca,Grabów,Bugaj,45.0,PRNG relocation,places-poland:3515,Bugaj,exact
+kieleckie,p-066,36,Kozienice,Jedlnia,Kolonka,60.0,PRNG relocation,places-poland:15097,Kolonka,good
+kieleckie,p-103,54,Opoczno,Machory,Kamieniec,40.0,PRNG relocation,places-poland:13453,Kamieniec,fuzzy
+warszawskie,p-147,55,Pułtusk,Obryte,Osiny,77.0,PRNG relocation,places-poland:24877,Osiny,exact
+lodzkie,p-117,32,Sieradz,Zduńska Wola,Karolew,111.0,PRNG relocation,places-poland:13816,Karolew,fuzzy
+warszawskie,p-143,21,Pułtusk,Gołębie,Dziarno,27.0,PRNG relocation,places-poland:7002,Dziarno,exact
+lodzkie,p-122,38,Słupca,Młodojewo,Michałowo,37.0,PRNG relocation,places-poland:20647,Michałowo,good
+warszawskie,p-210,25,Włocławek,Kłóbka,Chojny,40.0,PRNG relocation,places-poland:4555,Chojny,fuzzy

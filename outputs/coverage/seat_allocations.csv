@@ -1,0 +1,365 @@
+powiat,name,section,model_area,pop31,city_page,expected,estimate,delta
+WILEŃSKO-TROCKI,Gierwiaty,rural,rural,14164.0,,14233.073,14233.0,-0.073
+WILEŃSKO-TROCKI,Mejszagoła,rural,rural,14169.0,,14238.097,14238.1,0.003
+WILEŃSKO-TROCKI,Mickuny,rural,rural,16432.0,,16512.133,16512.0,-0.133
+WILEŃSKO-TROCKI,Niemenczyn,rural,rural,14171.0,,14240.107,14239.9,-0.207
+WILEŃSKO-TROCKI,Nowa Wilejka,towns,urban,6961.0,,6817.858,6817.7,-0.158
+WILEŃSKO-TROCKI,Olkieniki,rural,rural,10319.0,,10369.322,10369.3,-0.022
+WILEŃSKO-TROCKI,Orany,rural,rural,10066.0,,10115.088,10115.1,0.012
+WILEŃSKO-TROCKI,Podbrzezie,rural,rural,12290.0,,12349.934,12349.8,-0.134
+WILEŃSKO-TROCKI,Rudomino,rural,rural,16191.0,,16269.958,16269.9,-0.058
+WILEŃSKO-TROCKI,Rudziszki,rural,rural,10974.0,,11027.516,11027.5,-0.016
+WILEŃSKO-TROCKI,Rzesza,rural,rural,15168.0,,15241.969,15241.9,-0.069
+WILEŃSKO-TROCKI,Soleczniki,rural,rural,14518.0,,14588.799,14588.7,-0.099
+WILEŃSKO-TROCKI,Szumsk,rural,rural,11848.0,,11905.778,11905.6,-0.178
+WILEŃSKO-TROCKI,Troki,rural,rural,17558.0,,17643.624,17643.5,-0.124
+WILEŃSKO-TROCKI,Troki,towns,urban,2805.0,,2747.32,2747.4,0.08
+WILEŃSKO-TROCKI,Turgiele,rural,rural,13521.0,,13586.937,13586.9,-0.037
+WILEŃSKO-TROCKI,Worniany,rural,rural,12915.0,,12977.982,12978.0,0.018
+OSZMIAŃSKI,Dziewieniszki,rural,rural,11485.0,,11440.449,11440.5,0.051
+OSZMIAŃSKI,Graużyszki,rural,rural,9701.0,,9663.369,9663.4,0.031
+OSZMIAŃSKI,Holszany,rural,rural,13300.0,,13248.409,13248.5,0.091
+OSZMIAŃSKI,Krewo,rural,rural,10907.0,,10864.691,10864.7,0.009
+OSZMIAŃSKI,Kucewicze,rural,rural,9244.0,,9208.142,9208.1,-0.042
+OSZMIAŃSKI,Oszmiana,towns,urban,7334.0,,7300.018,7299.8,-0.218
+OSZMIAŃSKI,Polany,rural,rural,16308.0,,16244.74,16244.8,0.06
+OSZMIAŃSKI,Smorgonie,rural,rural,8800.0,,8765.864,8765.9,0.036
+OSZMIAŃSKI,Smorgonie,towns,urban,4090.0,,4071.049,4070.8,-0.249
+OSZMIAŃSKI,Soły,rural,rural,13464.0,,13411.773,13411.6,-0.173
+ŚWIĘCIAŃSKI,Daugieliszki,rural,rural,12500.0,,12519.458,12519.6,0.142
+ŚWIĘCIAŃSKI,Dukszty,rural,rural,7475.0,,7486.636,7486.8,0.164
+ŚWIĘCIAŃSKI,Hoduciszki,rural,rural,10482.0,,10498.317,10498.3,-0.017
+ŚWIĘCIAŃSKI,Kiemieliszki,rural,rural,9271.0,,9285.431,9285.5,0.069
+ŚWIĘCIAŃSKI,Komaje,rural,rural,7608.0,,7619.843,7619.9,0.057
+ŚWIĘCIAŃSKI,Kołtyniany,rural,rural,8857.0,,8870.787,8870.8,0.013
+ŚWIĘCIAŃSKI,Mielegiany,rural,rural,8635.0,,8648.441,8648.5,0.059
+ŚWIĘCIAŃSKI,Nowo-Święciany,towns,urban,3838.0,,3830.834,3830.9,0.066
+ŚWIĘCIAŃSKI,Podbrodzie,rural,rural,7736.0,,7748.042,7748.1,0.058
+ŚWIĘCIAŃSKI,Podbrodzie,towns,urban,2588.0,,2583.168,2583.1,-0.068
+ŚWIĘCIAŃSKI,Szemetowszczyzna,rural,rural,4813.0,,4820.492,4820.4,-0.092
+ŚWIĘCIAŃSKI,Twerecz,rural,rural,6319.0,,6328.836,6328.9,0.064
+ŚWIĘCIAŃSKI,Łyntupy,rural,rural,10862.0,,10878.908,10878.9,-0.008
+ŚWIĘCIAŃSKI,Świr,rural,rural,9345.0,,9359.547,9359.7,0.153
+ŚWIĘCIAŃSKI,Święciany,rural,rural,12291.0,,12310.133,12310.2,0.067
+ŚWIĘCIAŃSKI,Święciany,towns,urban,5893.0,,5881.998,5882.3,0.302
+ŚWIĘCIAŃSKI,Żukojnie,rural,rural,7792.0,,7804.129,7804.2,0.071
+KATOWICKI,Bańgów,rural,rural,996.0,,996.606,996.5,-0.106
+KATOWICKI,Bielszowice,rural,rural,14659.0,,14667.915,14667.8,-0.115
+KATOWICKI,Brzezinka,rural,rural,6579.0,,6583.001,6583.1,0.099
+KATOWICKI,Brzęczkowice,rural,rural,3803.0,,3805.313,3805.3,-0.013
+KATOWICKI,Bykowina,rural,rural,2667.0,,2668.622,2668.5,-0.122
+KATOWICKI,Bytków,rural,rural,4550.0,,4552.767,4552.8,0.033
+KATOWICKI,Dąbrówka Mała,rural,rural,10152.0,,10158.174,10158.0,-0.174
+KATOWICKI,Halemba,rural,rural,2570.0,,2571.563,2571.5,-0.063
+KATOWICKI,Janów,rural,rural,17649.0,,17659.733,17659.8,0.067
+KATOWICKI,Kochłowice,rural,rural,11786.0,,11793.168,11793.2,0.032
+KATOWICKI,Kończyce,rural,rural,5324.0,,5327.238,5327.2,-0.038
+KATOWICKI,Kłodnica,rural,rural,752.0,,752.457,752.4,-0.057
+KATOWICKI,Makoszowy,rural,rural,3185.0,,3186.937,3187.0,0.063
+KATOWICKI,Michałkowice,rural,rural,7858.0,,7862.779,7862.8,0.021
+KATOWICKI,Mysłowice,towns,urban,22943.0,586.0,22696.0,22696.1,0.1
+KATOWICKI,Nowa Wieś,rural,rural,21288.0,,21300.946,21301.0,0.054
+KATOWICKI,Pawłów,rural,rural,5656.0,,5659.44,5659.5,0.06
+KATOWICKI,Przełajka,rural,rural,1201.0,,1201.73,1201.7,-0.03
+KATOWICKI,Rozdzień-Szopienice,rural,rural,23694.0,,23708.41,23708.5,0.09
+KATOWICKI,Siemianowice Śląskie,rural,urban,37888.0,588.0,37790.0,37790.2,0.2
+KATOWICKI,Wełnowiec,rural,rural,10196.0,,10202.201,10202.1,-0.101
+LUBLINIECKI,Babienica,rural,rural,875.0,,914.493,914.5,0.007
+LUBLINIECKI,Boronów,rural,rural,2073.0,,2166.564,2166.5,-0.064
+LUBLINIECKI,Brusiek,rural,rural,343.0,,358.481,358.4,-0.081
+LUBLINIECKI,Chwostek,rural,rural,430.0,,449.408,449.5,0.092
+LUBLINIECKI,Cieszowa,rural,rural,445.0,,465.085,465.0,-0.085
+LUBLINIECKI,Dralin,rural,rural,344.0,,359.526,359.5,-0.026
+LUBLINIECKI,Droniowice,rural,rural,444.0,,464.04,464.0,-0.04
+LUBLINIECKI,Droniowiczki,rural,rural,1173.0,,1225.943,1225.9,-0.043
+LUBLINIECKI,Drutarnia,rural,rural,446.0,,466.13,466.1,-0.03
+LUBLINIECKI,Dębowa Góra,rural,rural,139.0,,145.274,145.3,0.026
+LUBLINIECKI,Glinica,rural,rural,900.0,,940.621,940.7,0.079
+LUBLINIECKI,Hadra,rural,rural,425.0,,444.182,444.3,0.118
+LUBLINIECKI,Harbułtowice,rural,rural,274.0,,286.367,286.3,-0.067
+LUBLINIECKI,Jawornica,rural,rural,426.0,,445.227,445.2,-0.027
+LUBLINIECKI,Kalety,rural,rural,1889.0,,1974.259,1974.3,0.041
+LUBLINIECKI,Kalina,rural,rural,723.0,,755.632,755.6,-0.032
+LUBLINIECKI,Kamienica,rural,rural,1120.0,,1170.551,1170.5,-0.051
+LUBLINIECKI,Kochanowice,rural,rural,1385.0,,1447.511,1447.5,-0.011
+LUBLINIECKI,Kochcice,rural,rural,1643.0,,1717.156,1717.1,-0.056
+LUBLINIECKI,Kokotek,rural,rural,267.0,,279.051,279.0,-0.051
+LUBLINIECKI,Koszęcin,rural,rural,2608.0,,2725.711,2725.6,-0.111
+LUBLINIECKI,Kośmidry,rural,rural,884.0,,923.899,923.8,-0.099
+LUBLINIECKI,Ligota Woźnicka,rural,rural,1040.0,,1086.94,1086.9,-0.04
+LUBLINIECKI,Lisowice,rural,rural,671.0,,701.285,701.4,0.115
+LUBLINIECKI,Lisów,rural,rural,927.0,,968.84,968.7,-0.14
+LUBLINIECKI,Lubliniec,towns,urban,8512.0,,8402.203,8402.3,0.097
+LUBLINIECKI,Lubsza,rural,rural,873.0,,912.402,912.4,-0.002
+LUBLINIECKI,Olszyna,rural,rural,718.0,,750.407,750.4,-0.007
+LUBLINIECKI,Pawonków,rural,rural,978.0,,1022.142,1022.1,-0.042
+LUBLINIECKI,Piasek,rural,rural,556.0,,581.095,581.0,-0.095
+LUBLINIECKI,Psary,rural,rural,710.0,,742.046,742.0,-0.046
+LUBLINIECKI,Pusta Kuźnica,rural,rural,217.0,,226.794,226.8,0.006
+LUBLINIECKI,Rusinowice,rural,rural,523.0,,546.605,546.5,-0.105
+LUBLINIECKI,Sadów,rural,rural,864.0,,902.996,903.1,0.104
+LUBLINIECKI,Solarnia,rural,rural,508.0,,530.928,531.0,0.072
+LUBLINIECKI,Steblów,rural,rural,490.0,,512.116,512.1,-0.016
+LUBLINIECKI,Strzebiń,rural,rural,1253.0,,1309.554,1309.5,-0.054
+LUBLINIECKI,Strzebińska Kolonja,rural,rural,302.0,,315.631,315.6,-0.031
+LUBLINIECKI,Wierzbie,rural,rural,421.0,,440.002,440.0,-0.002
+LUBLINIECKI,Woźniki,towns,urban,2264.0,,2234.797,2234.7,-0.097
+LUBLINIECKI,Wymyślacz,rural,rural,216.0,,225.749,225.8,0.051
+LUBLINIECKI,Zielona,rural,rural,1084.0,,1132.926,1132.9,-0.026
+LUBLINIECKI,Łagiewniki Wielkie,rural,rural,670.0,,700.24,700.3,0.06
+LUBLINIECKI,Łubecko,rural,rural,824.0,,861.191,861.1,-0.091
+PSZCZYŃSKI,Bieruń Nowy,rural,rural,1703.0,,1704.955,1704.9,-0.055
+PSZCZYŃSKI,Bieruń Stary,towns,urban,3059.0,,3040.305,3040.3,-0.005
+PSZCZYŃSKI,Bijasowice,rural,rural,830.0,,830.953,831.0,0.047
+PSZCZYŃSKI,Bojszowy,rural,rural,646.0,,646.742,646.7,-0.042
+PSZCZYŃSKI,Bojszowy Nowe,rural,rural,563.0,,563.646,563.6,-0.046
+PSZCZYŃSKI,Borowa Wieś,rural,rural,1343.0,,1344.542,1344.6,0.058
+PSZCZYŃSKI,Borynia,rural,rural,828.0,,828.951,829.0,0.049
+PSZCZYŃSKI,Brzeźce,rural,rural,637.0,,637.731,637.7,-0.031
+PSZCZYŃSKI,Bzie Dolne,rural,rural,402.0,,402.462,402.4,-0.062
+PSZCZYŃSKI,Bzie Górne,rural,rural,765.0,,765.878,765.9,0.022
+PSZCZYŃSKI,Bzie Zameckie,rural,rural,618.0,,618.71,618.7,-0.01
+PSZCZYŃSKI,Chełm,rural,rural,3317.0,,3320.808,3320.8,-0.008
+PSZCZYŃSKI,Cielmice,rural,rural,1029.0,,1030.181,1030.1,-0.081
+PSZCZYŃSKI,Czarków,rural,rural,1083.0,,1084.243,1084.3,0.057
+PSZCZYŃSKI,Czarnuchowice,rural,rural,209.0,,209.24,209.3,0.06
+PSZCZYŃSKI,Dziećkowice,rural,rural,1333.0,,1334.53,1334.6,0.07
+PSZCZYŃSKI,Frydek,rural,rural,561.0,,561.644,561.5,-0.144
+PSZCZYŃSKI,Gardawice,rural,rural,1358.0,,1359.559,1359.6,0.041
+PSZCZYŃSKI,Gać,rural,rural,289.0,,289.332,289.3,-0.032
+PSZCZYŃSKI,Gilowice,rural,rural,416.0,,416.478,416.4,-0.078
+PSZCZYŃSKI,Goczałkowice Górne,rural,rural,1134.0,,1135.302,1135.3,-0.002
+PSZCZYŃSKI,Goczałkowice Zdrój,rural,rural,1060.0,,1061.217,1061.1,-0.117
+PSZCZYŃSKI,Golasowice,rural,rural,914.0,,915.049,915.0,-0.049
+PSZCZYŃSKI,Gostyń,rural,rural,1703.0,,1704.955,1704.9,-0.055
+PSZCZYŃSKI,Goławiec,rural,rural,669.0,,669.768,669.7,-0.068
+PSZCZYŃSKI,Grzawa,rural,rural,430.0,,430.494,430.4,-0.094
+PSZCZYŃSKI,Góra,rural,rural,878.0,,879.008,879.1,0.092
+PSZCZYŃSKI,Górki,rural,rural,457.0,,457.525,457.4,-0.125
+PSZCZYŃSKI,Hołdunów,rural,rural,758.0,,758.87,758.9,0.03
+PSZCZYŃSKI,Imielin,rural,rural,5214.0,,5219.986,5220.0,0.014
+PSZCZYŃSKI,Jankowice,rural,rural,1284.0,,1285.474,1285.4,-0.074
+PSZCZYŃSKI,Jaroszowice,rural,rural,825.0,,825.947,826.0,0.053
+PSZCZYŃSKI,Jarząbkowice,rural,rural,717.0,,717.823,717.8,-0.023
+PSZCZYŃSKI,Jedlina,rural,rural,1158.0,,1159.33,1159.3,-0.03
+PSZCZYŃSKI,Kamionka,rural,rural,574.0,,574.659,574.6,-0.059
+PSZCZYŃSKI,Kobielice,rural,rural,990.0,,991.137,991.2,0.063
+PSZCZYŃSKI,Kobiór,rural,rural,2446.0,,2448.808,2448.9,0.092
+PSZCZYŃSKI,Kopciowice,rural,rural,570.0,,570.654,570.7,0.046
+PSZCZYŃSKI,Kosztowy,rural,rural,2211.0,,2213.539,2213.7,0.161
+PSZCZYŃSKI,Krasowy,rural,rural,1765.0,,1767.026,1767.0,-0.026
+PSZCZYŃSKI,Kryry,rural,rural,1141.0,,1142.31,1142.4,0.09
+PSZCZYŃSKI,Krzyżowiec,rural,rural,924.0,,925.061,925.1,0.039
+PSZCZYŃSKI,Królówka,rural,rural,271.0,,271.311,271.3,-0.011
+PSZCZYŃSKI,Lędziny,rural,rural,3457.0,,3460.969,3461.0,0.031
+PSZCZYŃSKI,Miedźna,rural,rural,987.0,,988.133,988.2,0.067
+PSZCZYŃSKI,Mikołów,towns,urban,11463.0,,11392.943,11393.0,0.057
+PSZCZYŃSKI,Mizerów,rural,rural,688.0,,688.79,688.7,-0.09
+PSZCZYŃSKI,Międzyrzecze,rural,rural,630.0,,630.723,630.7,-0.023
+PSZCZYŃSKI,Mokre,rural,rural,2420.0,,2422.779,2422.7,-0.079
+PSZCZYŃSKI,Murcki,rural,rural,3307.0,,3310.797,3310.6,-0.197
+PSZCZYŃSKI,Ornontowice,rural,rural,2953.0,,2956.391,2956.4,0.009
+PSZCZYŃSKI,Orzesze,rural,rural,5154.0,,5159.918,5160.0,0.082
+PSZCZYŃSKI,Panewnik,rural,rural,2321.0,,2323.665,2323.8,0.135
+PSZCZYŃSKI,Paniowy,rural,rural,1150.0,,1151.32,1151.3,-0.02
+PSZCZYŃSKI,Paprocany,rural,rural,902.0,,903.036,903.1,0.064
+PSZCZYŃSKI,Pawłowice,rural,rural,1552.0,,1553.782,1553.8,0.018
+PSZCZYŃSKI,Piasek,rural,rural,1407.0,,1408.615,1408.6,-0.015
+PSZCZYŃSKI,Pielgrzymowice,rural,rural,1589.0,,1590.824,1590.9,0.076
+PSZCZYŃSKI,Piotrowice,rural,rural,8066.0,,8075.261,8075.3,0.039
+PSZCZYŃSKI,Pniówek,rural,rural,305.0,,305.35,305.3,-0.05
+PSZCZYŃSKI,Podlesie,rural,rural,4336.0,,4340.978,4341.1,0.122
+PSZCZYŃSKI,Poręba,rural,rural,746.0,,746.857,747.0,0.143
+PSZCZYŃSKI,Pszczyna,towns,urban,7240.0,,7195.752,7195.8,0.048
+PSZCZYŃSKI,Radostowice,rural,rural,691.0,,691.793,691.8,0.007
+PSZCZYŃSKI,Rudołtowice,rural,rural,885.0,,886.016,886.1,0.084
+PSZCZYŃSKI,Rudziczka,rural,rural,375.0,,375.431,375.4,-0.031
+PSZCZYŃSKI,Smardzowice,rural,rural,387.0,,387.444,387.3,-0.144
+PSZCZYŃSKI,Stara Kuźnia,rural,rural,1353.0,,1354.553,1354.6,0.047
+PSZCZYŃSKI,Stara Wieś,rural,rural,2249.0,,2251.582,2251.6,0.018
+PSZCZYŃSKI,Studzienice,rural,rural,699.0,,699.803,699.8,-0.003
+PSZCZYŃSKI,Studzionka,rural,rural,1795.0,,1797.061,1797.0,-0.061
+PSZCZYŃSKI,Suszec,rural,rural,1422.0,,1423.633,1423.6,-0.033
+PSZCZYŃSKI,Szeroka,rural,rural,1244.0,,1245.428,1245.4,-0.028
+PSZCZYŃSKI,Tychy,rural,rural,9163.0,,9173.521,9173.6,0.079
+PSZCZYŃSKI,Urbanowice,rural,rural,1398.0,,1399.605,1399.5,-0.105
+PSZCZYŃSKI,Warszowice,rural,rural,1142.0,,1143.311,1143.4,0.089
+PSZCZYŃSKI,Wesoła,rural,rural,1624.0,,1625.865,1625.8,-0.065
+PSZCZYŃSKI,Wilkowyje,rural,rural,774.0,,774.889,774.9,0.011
+PSZCZYŃSKI,Wisła Mała,rural,rural,803.0,,803.922,803.9,-0.022
+PSZCZYŃSKI,Wisła Wielka,rural,rural,1324.0,,1325.52,1325.6,0.08
+PSZCZYŃSKI,Wola,rural,rural,902.0,,903.036,903.1,0.064
+PSZCZYŃSKI,Woszczyce,rural,rural,602.0,,602.691,602.7,0.009
+PSZCZYŃSKI,Wyry,rural,rural,3056.0,,3059.509,3059.4,-0.109
+PSZCZYŃSKI,Zarzecze,rural,rural,839.0,,839.963,840.0,0.037
+PSZCZYŃSKI,Zawada,rural,rural,955.0,,956.096,956.1,0.004
+PSZCZYŃSKI,Zawadka,rural,rural,245.0,,245.281,245.3,0.019
+PSZCZYŃSKI,Zawiść,rural,rural,925.0,,926.062,926.1,0.038
+PSZCZYŃSKI,Zazdrość,rural,rural,589.0,,589.676,589.7,0.024
+PSZCZYŃSKI,Zgoń,rural,rural,749.0,,749.86,750.0,0.14
+PSZCZYŃSKI,Ćwiklice,rural,rural,1336.0,,1337.534,1337.6,0.066
+PSZCZYŃSKI,Łaziska Dolne,rural,rural,1866.0,,1868.142,1868.2,0.058
+PSZCZYŃSKI,Łaziska Górne,rural,rural,5392.0,,5398.191,5398.3,0.109
+PSZCZYŃSKI,Łaziska Średnie,rural,rural,3583.0,,3587.114,3587.2,0.086
+PSZCZYŃSKI,Łąka,rural,rural,2066.0,,2068.372,2068.2,-0.172
+PSZCZYŃSKI,Ściernie,rural,rural,469.0,,469.538,469.5,-0.038
+PSZCZYŃSKI,Śmiłowice,rural,rural,727.0,,727.835,727.9,0.065
+PSZCZYŃSKI,Świerczyniec,rural,rural,603.0,,603.692,603.7,0.008
+RYBNICKI,Adamowice,rural,rural,666.0,,665.651,665.6,-0.051
+RYBNICKI,Baranowice,rural,rural,757.0,,756.603,756.6,-0.003
+RYBNICKI,Bełk,rural,rural,2032.0,,2030.935,2031.0,0.065
+RYBNICKI,Bełsznica,rural,rural,762.0,,761.601,761.7,0.099
+RYBNICKI,Biertułtowy,rural,rural,4583.0,,4580.599,4580.6,0.001
+RYBNICKI,Bluszczów,rural,rural,578.0,,577.697,577.6,-0.097
+RYBNICKI,Bogunice,rural,rural,391.0,,390.795,390.7,-0.095
+RYBNICKI,Boguszowice,rural,rural,2559.0,,2557.659,2557.6,-0.059
+RYBNICKI,Brzezie,rural,rural,2393.0,,2391.746,2391.7,-0.046
+RYBNICKI,Bujaków,rural,rural,1590.0,,1589.167,1589.2,0.033
+RYBNICKI,Buków,rural,rural,363.0,,362.81,362.8,-0.01
+RYBNICKI,Chudów,rural,rural,979.0,,978.487,978.4,-0.087
+RYBNICKI,Chwalowice,rural,rural,4451.0,,4448.668,4448.7,0.032
+RYBNICKI,Chwałęcice,rural,rural,688.0,,687.64,687.5,-0.14
+RYBNICKI,Ciuchów,rural,rural,2525.0,,2523.677,2523.6,-0.077
+RYBNICKI,Ctsówka,rural,rural,353.0,,352.815,352.8,-0.015
+RYBNICKI,Czernica,rural,rural,1637.0,,1636.142,1636.0,-0.142
+RYBNICKI,Czerwionka,rural,rural,5099.0,,5096.328,5096.3,-0.028
+RYBNICKI,Czyżowice,rural,rural,1385.0,,1384.274,1384.3,0.026
+RYBNICKI,Dzimierz,rural,rural,442.0,,441.768,441.8,0.032
+RYBNICKI,Dębieńsko Stare,rural,rural,1510.0,,1509.209,1509.2,-0.009
+RYBNICKI,Dębieńsko Wielkie,rural,rural,1381.0,,1380.276,1380.3,0.024
+RYBNICKI,Folwarki,rural,rural,226.0,,225.882,225.8,-0.082
+RYBNICKI,Gaszowice,rural,rural,1350.0,,1349.293,1349.3,0.007
+RYBNICKI,Gierałtowice,rural,rural,2459.0,,2457.712,2457.7,-0.012
+RYBNICKI,Godów,rural,rural,1062.0,,1061.444,1061.4,-0.044
+RYBNICKI,Gogołowa,rural,rural,630.0,,629.67,629.8,0.13
+RYBNICKI,Golejów,rural,rural,1296.0,,1295.321,1295.4,0.079
+RYBNICKI,Gorzyce,rural,rural,1879.0,,1878.016,1878.0,-0.016
+RYBNICKI,Gorzyczki,rural,rural,1406.0,,1405.263,1405.2,-0.063
+RYBNICKI,Gotartowice,rural,rural,1365.0,,1364.285,1364.3,0.015
+RYBNICKI,Jankowice Rybnickie,rural,rural,2275.0,,2273.808,2273.8,-0.008
+RYBNICKI,Jastrzębie Dolne,rural,rural,790.0,,789.586,789.6,0.014
+RYBNICKI,Jastrzębie Górne,rural,rural,2092.0,,2090.904,2090.9,-0.004
+RYBNICKI,Jastrzębie Zdrój,rural,rural,359.0,,358.812,358.7,-0.112
+RYBNICKI,Jedłownik,rural,rural,983.0,,982.485,982.5,0.015
+RYBNICKI,Jejkowice,rural,rural,1473.0,,1472.228,1472.2,-0.028
+RYBNICKI,Kamień,rural,rural,1285.0,,1284.327,1284.4,0.073
+RYBNICKI,Kamień nad Odrą,rural,rural,311.0,,310.837,310.9,0.063
+RYBNICKI,Kleszczów,rural,rural,744.0,,743.61,743.7,0.09
+RYBNICKI,Knurów,rural,rural,8686.0,,8681.449,8681.5,0.051
+RYBNICKI,Kobyla,rural,rural,745.0,,744.61,744.7,0.09
+RYBNICKI,Kokoszyce,rural,rural,1191.0,,1190.376,1190.4,0.024
+RYBNICKI,Kornowacz,rural,rural,745.0,,744.61,744.7,0.09
+RYBNICKI,Krostoszowice,rural,rural,732.0,,731.616,731.7,0.084
+RYBNICKI,Krzyżkowice,rural,rural,1747.0,,1746.085,1746.1,0.015
+RYBNICKI,Książenice,rural,rural,1305.0,,1304.316,1304.3,-0.016
+RYBNICKI,Kłokocin,rural,rural,749.0,,748.608,748.7,0.092
+RYBNICKI,Leszczyny,rural,rural,2341.0,,2339.773,2339.8,0.027
+RYBNICKI,Ligota Tworkowska,rural,rural,220.0,,219.885,219.8,-0.085
+RYBNICKI,Liski,rural,rural,1138.0,,1137.404,1137.3,-0.104
+RYBNICKI,Lubomia,rural,rural,2422.0,,2420.731,2420.7,-0.031
+RYBNICKI,Marklowice Dolne,rural,rural,2378.0,,2376.754,2376.7,-0.054
+RYBNICKI,Marklowice Górne,rural,rural,699.0,,698.634,698.6,-0.034
+RYBNICKI,Marusze,rural,rural,262.0,,261.863,261.9,0.037
+RYBNICKI,Moszczenica,rural,rural,1911.0,,1909.999,1910.1,0.101
+RYBNICKI,Mszana,rural,rural,2352.0,,2350.768,2350.8,0.032
+RYBNICKI,Nieboczowy,rural,rural,725.0,,724.62,724.6,-0.02
+RYBNICKI,Niedobczyce,rural,rural,5984.0,,5980.865,5980.9,0.035
+RYBNICKI,Niewiadom Górny,rural,rural,3071.0,,3069.391,3069.4,0.009
+RYBNICKI,Nowa Wieś,rural,rural,282.0,,281.852,281.8,-0.052
+RYBNICKI,Ochojec,rural,rural,711.0,,710.627,710.6,-0.027
+RYBNICKI,Odra,rural,rural,339.0,,338.822,338.9,0.078
+RYBNICKI,Olza,rural,rural,1174.0,,1173.385,1173.3,-0.085
+RYBNICKI,Orzepowice,rural,rural,1206.0,,1205.368,1205.3,-0.068
+RYBNICKI,Osiny,rural,rural,599.0,,598.686,598.6,-0.086
+RYBNICKI,Palowice,rural,rural,728.0,,727.619,727.7,0.081
+RYBNICKI,Paniówki,rural,rural,1492.0,,1491.218,1491.2,-0.018
+RYBNICKI,Piece,rural,rural,938.0,,937.509,937.5,-0.009
+RYBNICKI,Pietrzkowice,rural,rural,440.0,,439.769,439.7,-0.069
+RYBNICKI,Podbucze,rural,rural,207.0,,206.892,206.9,0.008
+RYBNICKI,Pogrzebień,rural,rural,748.0,,747.608,747.6,-0.008
+RYBNICKI,Popielów,rural,rural,3285.0,,3283.279,3283.3,0.021
+RYBNICKI,Połomia,rural,rural,1453.0,,1452.239,1452.2,-0.039
+RYBNICKI,Przegędza,rural,rural,884.0,,883.537,883.5,-0.037
+RYBNICKI,Przyszowice,rural,rural,2760.0,,2758.554,2758.5,-0.054
+RYBNICKI,Pstrążna,rural,rural,559.0,,558.707,558.6,-0.107
+RYBNICKI,Pszów,rural,rural,6873.0,,6869.399,6869.5,0.101
+RYBNICKI,Radlin,rural,rural,8876.0,,8871.35,8871.3,-0.05
+RYBNICKI,Raszczyce,rural,rural,933.0,,932.511,932.6,0.089
+RYBNICKI,Rogoźna,rural,rural,789.0,,788.587,788.6,0.013
+RYBNICKI,Rogów,rural,rural,1382.0,,1381.276,1381.3,0.024
+RYBNICKI,Rowień,rural,rural,916.0,,915.52,915.5,-0.02
+RYBNICKI,Ruptawa,rural,rural,1378.0,,1377.278,1377.3,0.022
+RYBNICKI,Rybnik,towns,urban,23046.0,596.0,22962.0,22962.1,0.1
+RYBNICKI,Rydułtowy,rural,rural,13154.0,,13147.108,13147.0,-0.108
+RYBNICKI,Rzuchów,rural,rural,600.0,,599.686,599.5,-0.186
+RYBNICKI,Rój,rural,rural,932.0,,931.512,931.5,-0.012
+RYBNICKI,Skrbeńsko,rural,rural,2290.0,,2288.8,2288.7,-0.1
+RYBNICKI,Skrzeczkowice,rural,rural,212.0,,211.889,211.9,0.011
+RYBNICKI,Skrzyszów,rural,rural,1601.0,,1600.161,1600.1,-0.061
+RYBNICKI,Stanowice,rural,rural,825.0,,824.568,824.6,0.032
+RYBNICKI,Sumina,rural,rural,671.0,,670.648,670.6,-0.048
+RYBNICKI,Syrynia,rural,rural,2058.0,,2056.922,2056.9,-0.022
+RYBNICKI,Szczejkowice,rural,rural,719.0,,718.623,718.6,-0.023
+RYBNICKI,Szczerbice,rural,rural,810.0,,809.576,809.6,0.024
+RYBNICKI,Szczygłowice,rural,rural,1922.0,,1920.993,1921.0,0.007
+RYBNICKI,Turza,rural,rural,1177.0,,1176.383,1176.4,0.017
+RYBNICKI,Turzyczka,rural,rural,379.0,,378.801,378.8,-0.001
+RYBNICKI,Uchylsko,rural,rural,247.0,,246.871,246.9,0.029
+RYBNICKI,Wielopole,rural,rural,1790.0,,1789.062,1789.0,-0.062
+RYBNICKI,Wilchwy,rural,rural,1421.0,,1420.255,1420.3,0.045
+RYBNICKI,Wilcza Dolna,rural,rural,789.0,,788.587,788.6,0.013
+RYBNICKI,Wilcza Górna,rural,rural,899.0,,898.529,898.6,0.071
+RYBNICKI,Wodzisław,towns,urban,4942.0,,4821.318,4821.4,0.082
+RYBNICKI,Zamysłów,rural,rural,1236.0,,1235.352,1235.4,0.048
+RYBNICKI,Zawada,rural,rural,1151.0,,1150.397,1150.3,-0.097
+RYBNICKI,Zebrzydowice,rural,rural,1032.0,,1031.459,1031.5,0.041
+RYBNICKI,Zofjówka,rural,rural,87.0,,86.954,87.0,0.046
+RYBNICKI,Zwonowce,rural,rural,753.0,,752.605,752.7,0.095
+RYBNICKI,Łaziska,rural,rural,997.0,,996.478,996.5,0.022
+RYBNICKI,Łańce,rural,rural,318.0,,317.833,317.8,-0.033
+RYBNICKI,Łuków,rural,rural,504.0,,503.736,503.6,-0.136
+RYBNICKI,Świerklany Dolne,rural,rural,1498.0,,1497.215,1497.1,-0.115
+RYBNICKI,Świerklany Górne,rural,rural,1369.0,,1368.283,1368.4,0.117
+RYBNICKI,Żory,towns,urban,5869.0,,5725.682,5725.6,-0.082
+RYBNICKI,Żytna,rural,rural,509.0,,508.733,508.7,-0.033
+ŚWIĘTOCHŁOWICKI,Brzeziny Śląskie,rural,rural,6447.0,,6438.017,6437.9,-0.117
+ŚWIĘTOCHŁOWICKI,Brzozowiec,rural,rural,3312.0,,3307.385,3307.5,0.115
+ŚWIĘTOCHŁOWICKI,Bytom Nowy,rural,rural,16571.0,,16547.911,16547.9,-0.011
+ŚWIĘTOCHŁOWICKI,Chropaczów,rural,rural,12044.0,,12027.218,12027.1,-0.118
+ŚWIĘTOCHŁOWICKI,Dąbrówka Wielka,rural,rural,6013.0,,6004.622,6004.7,0.078
+ŚWIĘTOCHŁOWICKI,Godula,rural,rural,8310.0,,8298.421,8298.5,0.079
+ŚWIĘTOCHŁOWICKI,Hajduki Wielkie,rural,rural,28385.0,,28345.45,28345.4,-0.05
+ŚWIĘTOCHŁOWICKI,Kamień,rural,rural,2875.0,,2870.994,2871.2,0.206
+ŚWIĘTOCHŁOWICKI,Lipiny,rural,rural,17934.0,,17909.012,17909.0,-0.012
+ŚWIĘTOCHŁOWICKI,Orzegów,rural,rural,9871.0,,9857.246,9857.3,0.054
+ŚWIĘTOCHŁOWICKI,Piekary Wielkie,rural,rural,11882.0,,11865.444,11865.4,-0.044
+ŚWIĘTOCHŁOWICKI,Ruda,rural,rural,22201.0,,22170.066,22169.9,-0.166
+ŚWIĘTOCHŁOWICKI,Szarlej,rural,rural,11980.0,,11963.308,11963.3,-0.008
+ŚWIĘTOCHŁOWICKI,Łagiewniki,rural,rural,13915.0,,13895.612,13895.6,-0.012
+ŚWIĘTOCHŁOWICKI,Świętochłowice,rural,rural,29717.0,,29675.594,29675.6,0.006
+TARNOGÓRSKI,Bobrowniki,rural,rural,1961.0,,1907.623,1907.5,-0.123
+TARNOGÓRSKI,Boruszowice,rural,rural,777.0,,755.851,755.7,-0.151
+TARNOGÓRSKI,Brynica,rural,rural,510.0,,496.118,496.1,-0.018
+TARNOGÓRSKI,Jędrysek,rural,rural,1258.0,,1223.758,1223.8,0.042
+TARNOGÓRSKI,Kozłowa Góra,rural,rural,2030.0,,1974.745,1974.7,-0.045
+TARNOGÓRSKI,Lasowice,rural,rural,2596.0,,2525.339,2525.3,-0.039
+TARNOGÓRSKI,Miasteczko,towns,urban,2408.0,,2373.034,2373.0,-0.034
+TARNOGÓRSKI,Mikoleska,rural,rural,222.0,,215.957,215.9,-0.057
+TARNOGÓRSKI,Nakło,rural,rural,2808.0,,2731.569,2731.5,-0.069
+TARNOGÓRSKI,Opatowiec,rural,rural,720.0,,700.402,700.5,0.098
+TARNOGÓRSKI,Orzech,rural,rural,1439.0,,1399.832,1399.9,0.068
+TARNOGÓRSKI,Piaseczna,rural,rural,2208.0,,2147.9,2147.9,-0.0
+TARNOGÓRSKI,Piekary Rudne,rural,rural,1754.0,,1706.258,1706.2,-0.058
+TARNOGÓRSKI,Pniowiec,rural,rural,1091.0,,1061.304,1061.3,-0.004
+TARNOGÓRSKI,Radzianków,rural,rural,15359.0,,14940.942,14941.2,0.258
+TARNOGÓRSKI,Repty Nowe,rural,rural,1564.0,,1521.429,1521.4,-0.029
+TARNOGÓRSKI,Repty Stare,rural,rural,782.0,,760.715,760.6,-0.115
+TARNOGÓRSKI,Rybna,rural,rural,1779.0,,1730.577,1730.6,0.023
+TARNOGÓRSKI,Sowice,rural,rural,1313.0,,1277.261,1277.2,-0.061
+TARNOGÓRSKI,Sucha Góra,rural,rural,1998.0,,1943.616,1943.5,-0.116
+TARNOGÓRSKI,Tarnowice Stare,rural,rural,1255.0,,1220.84,1220.9,0.06
+TARNOGÓRSKI,Tarnowskie Góry,towns,urban,15773.0,,15543.966,15543.6,-0.366
+TARNOGÓRSKI,Truszczyce,rural,rural,208.0,,202.338,202.4,0.062
+TARNOGÓRSKI,Świerklaniec,rural,rural,2985.0,,2903.751,2903.9,0.149
+TARNOGÓRSKI,Żyglin,rural,rural,757.0,,736.395,736.3,-0.095
+TARNOGÓRSKI,Żyglinek,rural,rural,607.0,,590.478,590.6,0.122

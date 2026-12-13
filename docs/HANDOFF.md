@@ -45,14 +45,14 @@ National totals in thousands, from model v2 (`docs/model_v0.md`):
 
 | Group | Census literal | polish_max | best | minority_max |
 |---|---:|---:|---:|---:|
-| Poles | 21,999 | 22,189 | 20,778 | 19,944 |
-| Ukrainians (with Ruthenians) | 4,441 | 4,352 | 4,826 | 5,369 |
-| Belarusians | 990 | 890 | 1,315 | 2,172 |
-| Polesians (tutejsi) | 708 | 708 | 708 | 0 |
-| Jews | 2,735 | 2,735 | 3,131 | 3,131 |
-| Germans | 741 | 741 | 885 | 986 |
-| Lithuanians | 73 | 73 | 92 | 168 |
-| Russians | 139 | 139 | 93 | 56 |
+| Poles | 21,998 | 22,175 | 20,784 | 19,960 |
+| Ukrainians (with Ruthenians) | 4,441 | 4,354 | 4,827 | 5,369 |
+| Belarusians | 990 | 900 | 1,312 | 2,163 |
+| Polesians (tutejsi) | 707 | 707 | 707 | 0 |
+| Jews | 2,734 | 2,734 | 3,129 | 3,129 |
+| Germans | 741 | 741 | 881 | 982 |
+| Lithuanians | 84 | 84 | 103 | 179 |
+| Russians | 139 | 139 | 92 | 55 |
 
 The main maps are in `outputs/maps/`:
 
@@ -109,7 +109,7 @@ not read at all.
 | Voivodeship | All areas | Towns | Towns > 20k | Countryside |
 |---|---|---|---|---|
 | Białostockie | 390/507 | 390/507 | 390/507 | 351/468 |
-| Kieleckie | – | – | – | 351/507 |
+| Kieleckie | 234/468 | – | 195/468 | – |
 | Lwowskie (without the city) | 312/507 | 429/507 | 351/507 | 351/507 |
 | Nowogródzkie | 390/507 | 468/507 | 507/507 | 468/507 |
 | Poleskie | 429/507 | 429/507 | 390/507 | 429/507 |
@@ -118,7 +118,7 @@ not read at all.
 | Stanisławowskie | 39/234 | 507/507 (by hand) | 39/39 | 195/390 |
 | Tarnopolskie | 507/507 (by hand) | 507/507 (by hand) | – | 507/507 (all areas − towns) |
 | Wileńskie (without the city) | 507/507 | 390/507 | – | 468/507 |
-| Wołyńskie | 0/195 | 273/507 | 312/507 | 351/507 |
+| Wołyńskie | 208/234 (towns + countryside, partial) | 286/507 | 312/507 | 351/507 |
 | Lubelskie, Krakowskie, Warszawskie, Łódzkie, Śląskie | – | – | – | – |
 
 Tarnopol was finished on 6 December. Its towns page (p. 58) was read by
@@ -169,7 +169,7 @@ also check that each column of the religion rows adds up to the section's
 1. **Tabl. 11 and 12 for the Galician powiats** (Lwów, Stanisławów,
    Tarnopol). Model v2 fits a powiat's towns and countryside apart only
    where these per-powiat tables are read (`docs/model_v0.md`, v2). They
-   are read for 45 powiats so far, none of them in Galicia. Until then
+   are read for 47 powiats so far, none of them in Galicia. Until then
    the Galician towns and countryside seeds of Tabl. 10 have no effect. This
    is where the Polish-speaking Greek Catholics are concentrated in towns,
    at 1.7–2.5 times the rural share. Use `assemble_powiat_tables.py`.
@@ -185,8 +185,9 @@ also check that each column of the religion rows adds up to the section's
      Jews.
 3. **Wołyń "all areas" and the Stanisławów countryside.** The OCR failed
    on most of their cells.
-   - Wołyń's all-areas section can be rebuilt as towns plus countryside,
-     as was done for Stanisławów.
+   - Six Wołyń all-areas blocks already come from towns plus countryside
+     (total, ev_uni, ochr, orth, undet, jew). Seven religion blocks remain
+     missing. Check the component rows before deriving any more.
    - Otherwise, read the *razem* rows by hand.
 4. **Kielce towns, Wilno towns over 20k.**
 
@@ -214,8 +215,8 @@ also check that each column of the religion rows adds up to the section's
 - **Other leads not yet followed:**
   - minority-school statistics;
   - Polish-speaking Evangelicals in Cieszyn Silesia;
-  - Tabl. 12 for Oszmiana powiat;
-  - a single `make`-style run script.
+  - verify the available but inconsistent Oszmiana Table 12 transcription;
+  - the build is now automated in `scripts/rebuild.py`.
 
 ## Pitfalls met so far
 
@@ -239,3 +240,33 @@ also check that each column of the religion rows adds up to the section's
   handled: see `docs/skorowidz1921.md` and `config/skorowidz1921_fixes.csv`.
 - **The Silesian gmina index** uses three sources (1910, 1921, 1930). The
   1930 Lubliniec figures are by polling district, not by gmina.
+
+## 12 December 2026 update
+
+Lwów Tabl. 11 p. 68 is assembled. Five powiats match all 35 district
+checks. The unnamed 69,521 block remains unidentified. Kolbuszowa is
+the 69,565 block (6,765 urban plus 62,800 rural). The assembler now
+assigns exact populations before approximate matches across the volume.
+
+Rebuilding Tabl. 12 improved district checks for Białostockie from
+91/108 to 99/99 (11 instead of 12 matches) and Pomorskie from 127/153
+to 152/153. Review the remaining discrepancy and unmatched groups.
+Before the joint model extension, v2 fitted 47 powiats separately. Only Tucholski and Świecki
+changed in the rounded identity table. All v2 powiat map color bins and
+rounded national labels are unchanged, so the existing images still apply.
+
+Next recover the Commons source list (data/raw/census1931/urls.tsv is
+absent from this checkout) and fetch Lwów pp. 69–76. Reassemble the
+whole volume so the final Lesko blocks on p. 68 can join the next page.
+
+### Checks on individual districts
+
+* Morski, Tabl. 12, Pomorskie page 66. Russian totals read 4 overall,
+  1 urban and 6 rural. The district dataset gives 7. The all-area
+  language counts exceed the population by 697 and the rural German
+  count alone exceeds the district German total. Keep these rows
+  unverified until the scan can be checked.
+* Ostrów Mazowiecka, Tabl. 11, Białostockie p. 58. The ev_uni column
+  reads 1 overall and 4 rural, implying −3 urban. The assembler flags
+  all three blocks as conflicting. The raw figures remain for review.
+  This district was already outside the 47 separate fits.

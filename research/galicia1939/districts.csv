@@ -1,0 +1,68 @@
+level,povit_id,povit_ua,povit_pl,hromada_id,hromada_type,hromada_ua,hromada_pl,part_id,part_ua,part_pl,pop_total,pop_ua,pop_ua_lang_pl,pop_pl,pop_pl_kol,pop_latyn,pop_jews,pop_germans_etc,marks,page,scope,powiat,nr,flag
+povit,1,Березів,Brzozów,,,,,,,,7580,5965,0,1135,0,215,265,0,povit_partially_ua,3,within,BRZOZOWSKI,2,False
+povit,2,Бережани,Brzeżany,,,,,,,,112540,72335,0,11755,4550,16345,7475,80,,5,within,BRZEŻAŃSKI,11,False
+povit,3,Бібрка,Bóbrka,,,,,,,,106070,73895,0,11575,1945,9965,8205,485,,8,within,BÓBRECKI,116,False
+povit,4,Борщів,Borszchów,,,,,,,,109940,76240,0,4690,1730,18060,9220,0,,10,within,BORSZCZOWSKI,211,False
+povit,5,Броди,Brody,,,,,,,,98040,64240,0,8895,2440,11225,10770,470,,13,within,BRODZKI,283,False
+povit,6,Бучач,Buczacz,,,,,,,,150435,89105,10,18915,3490,28200,10695,20,,15,within,BUCZACKI,375,False
+povit,7,Чортків,Czortków,,,,,,,,90140,54035,0,10095,1205,16395,8200,210,,17,within,CZORTKOWSKI,475,True
+povit,8,Добромиль,Dobromil,,,,,,,,102230,68325,335,17070,690,7030,7680,1100,,20,within,DOBROMILSKI,530,False
+povit,9,Долина,Dolina,,,,,,,,128125,98920,0,10730,0,2985,11025,4465,,22,within,DOLIŃSKI,640,False
+povit,10,Дрогобич,Drohobycz,,,,,,,,207310,124145,0,41570,260,7400,30590,3345,,24,within,DROHOBYCKI,723,False
+povit,11,Горлиці,Gorlice,,,,,,,,29060,27240,0,1250,0,220,350,0,povit_partially_ua,25,within,GORLICKI,800,False
+povit,12,Городенка,Horodenka,,,,,,,,98840,78120,0,3540,1870,7720,7530,60,,26,within,HORODEŃSKI,854,False
+povit,13,Городок,Gródek Jagielloński,,,,,,,,92610,63400,0,15430,325,6510,5190,1755,,28,within,GRÓDECKI,907,False
+povit,14,Ярослав,Jarosław,,,,,,,,65140,46345,260,13340,1375,2520,1280,20,povit_partially_ua,29,within,JAROSŁAWSKI,978,False
+povit,15,Ясло,Jasło,,,,,,,,8710,8045,0,605,0,0,60,0,povit_partially_ua,30,within,JASIELSKI,1029,False
+povit,16,Яворів,Jaworów,,,,,,,,92960,73945,0,6545,1060,5255,5185,970,,32,within,JAWOROWSKI,1048,False
+povit,17,Калуш,Kałusz,,,,,,,,109990,87990,0,8640,1670,3680,6610,1400,,33,within,KAŁUSKI,1119,False
+povit,18,Камʼянка Струмилова,Kamionka Strumiłowa,,,,,,,,89240,52215,20,14490,1440,12515,7005,1555,,35,within,KAMIONECKI,1197,False
+povit,19,Коломия,Kołomyja,,,,,,,,184690,132565,0,16845,1255,9370,21720,2935,,38,within,KOŁOMYJSKI,1272,False
+povit,20,Копичинці,Kopyczyńce,,,,,,,,94110,57250,0,5515,1120,22655,7545,25,,39,within,KOPYCZYNIECKI,1369,False
+povit,21,Коросно,Krosno,,,,,,,,9400,8740,0,540,0,0,60,60,povit_partially_ua,40,within,KROŚNIEŃSKI,1425,False
+povit,22,Косів,Kosów,,,,,,,,98490,85200,0,2680,0,2010,8125,475,,41,within,KOSOWSKI (KOSÓW HUCULSKI),1440,False
+povit,23,Ланцут,Lańcut,,,,,,,,3840,3120,0,380,0,230,110,0,povit_partially_ua,41,within,ŁAŃCUCKI,1484,False
+povit,24,Лісько,Lesko,,,,,,,,124780,92245,810,13910,50,6105,10995,665,,45,within,LESKI,1490,False
+povit,25,Любачів,Lubaczów,,,,,,,,93200,49155,405,20265,240,13555,9235,345,,47,within,LUBACZOWSKI,1647,False
+povit,26,Львів місто,Lwów miasto,,,,,,,,320300,41900,9200,163200,0,0,102200,3800,,47,within,LWÓW (MIASTO),1714,False
+povit,27,Львів повіт,Lwów powiat,,,,,,,,156730,77535,745,56795,1295,12965,5150,2245,,50,within,LWOWSKI,1716,False
+povit,28,Мостиська,Mościska,,,,,,,,97045,59740,185,24470,810,6385,5440,15,,52,within,MOŚCISKI,1844,False
+povit,29,Надвірна,Nadwórna,,,,,,,,152510,123500,0,13355,420,2555,11835,845,,53,within,NADWÓRNIAŃSKI,1923,False
+povit,30,Новий Санч,Nowy Sącz,,,,,,,,38500,27280,45,8550,0,5,2620,0,povit_partially_ua,55,within,NOWOSĄDECKI,1985,False
+povit,31,Новий Торг,Nowy Targ,,,,,,,,2250,2155,0,80,0,0,15,0,povit_partially_ua,55,within,NOWOTARSKI,2027,False
+povit,32,Перемишль,Przemyśl,,,,,,,,157370,77925,2200,47745,3860,4475,21065,100,povit_partially_ua,58,within,PRZEMYSKI,2032,False
+povit,33,Перемишляни,Przemyślany,,,,,,,,98800,60975,0,8170,1640,19555,7125,1335,,59,within,PRZEMYŚLAŃSKI,2150,False
+povit,34,Підгайці,Podhajce,,,,,,,,104890,65400,0,3250,4290,26610,4815,525,,62,within,PODHAJECKI,2228,False
+povit,35,Радехів,Radziechów,,,,,,,,75040,50745,0,3795,2795,9540,6665,1500,,64,within,RADZIECHOWSKI,2340,False
+povit,36,Рава Руська,Rawa Ruska,,,,,,,,130820,93670,0,12935,1300,7815,13740,1360,,66,within,RAWSKI (RAWA RUSKA),2396,False
+povit,37,Рогатин,Rohatyn,,,,,,,,138720,101280,0,15025,3400,9240,9685,90,,69,within,ROHATYŃSKI,2471,False
+povit,38,Рудки,Rudki,,,,,,,,85870,55050,40,13670,1040,10145,5655,270,,71,within,RUDECKI,2602,False
+povit,39,Самбір,Sambor,,,,,,,,143420,89605,15,36200,1055,3545,11445,1555,,73,within,SAMBORSKI,2675,False
+povit,40,Сянік,Sanok,,,,,,,,104220,62420,835,32000,55,1100,7740,70,povit_partially_ua,76,within,SANOCKI,2780,False
+povit,41,Скалат,Skałat,,,,,,,,94670,46295,0,12105,2180,25350,8740,0,,78,within,SKAŁACKI,2893,False
+povit,42,Снятин,Śniatyn,,,,,,,,80250,65575,0,4955,100,1965,7195,460,,79,within,ŚNIATYŃSKI,2964,False
+povit,43,Сокаль,Sokal,,,,,,,,116880,76675,0,10185,2870,13145,13735,270,,82,within,SOKALSKI,3004,False
+povit,44,Станиславів,Stanisławów,,,,,,,,211860,133720,0,33070,1850,9245,31430,2545,,85,within,STANISŁAWOWSKI,3110,True
+povit,45,Стрий,Stryj,,,,,,,,163860,116285,0,20555,900,2030,18055,6035,,88,within,STRYJSKI,3221,False
+povit,46,Теребовля,Trembowla,,,,,,,,89130,48735,20,5750,1330,28340,4955,0,,89,within,TREMBOWELSKI,3342,False
+povit,47,Тернопіль,Tarnopol,,,,,,,,150240,74940,1260,25800,3230,26325,18395,290,,92,within,TARNOPOLSKI,3402,False
+povit,48,Товмач,Tłumacz,,,,,,,,123960,91600,0,9810,1560,13230,6965,795,,94,within,TŁUMACKI,3497,False
+povit,49,Турка,Turka,,,,,,,,126680,110145,0,4550,0,840,10790,355,,97,within,TURCZAŃSKI,3597,False
+povit,50,Заліщики,Zaleszczyki,,,,,,,,76155,55490,0,2955,2295,9500,5865,50,,98,within,ZALESZCZYCKI,3696,True
+povit,51,Збараж,Zbaraż,,,,,,,,69940,42600,20,10320,605,12540,3855,0,,100,within,ZBARASKI,3762,False
+povit,52,Зборів,Zborów,,,,,,,,87970,60005,0,6150,2635,13815,5365,0,,102,within,ZBOROWSKI,3834,False
+povit,53,Золочів,Złoczów,,,,,,,,126230,78695,0,14700,2035,19715,10625,460,,104,within,ZŁOCZOWSKI,3909,True
+povit,54,Жовква,Żółkiew,,,,,,,,101970,75885,0,7455,1220,8400,7420,1590,,106,within,ŻÓŁKIEWSKI,4015,False
+povit,55,Жидачів,Żydaczów,,,,,,,,90330,69030,0,6265,765,6595,5635,2040,,108,within,ŻYDACZOWSKI,4087,False
+povit,1,Березів,Brzozów,,,,,,,,19840,6370,910,11940,100,160,360,0,povit_partially_ua,108,beyond,BRZOZOWSKI,2,False
+povit,11,Горлиці,Gorlice,,,,,,,,2650,430,0,2220,0,0,0,0,povit_partially_ua,109,beyond,GORLICKI,16,False
+povit,14,Ярослав,Jarosław,,,,,,,,68710,5415,8825,43420,375,0,10575,100,povit_partially_ua,110,beyond,JAROSŁAWSKI,18,False
+povit,15,Ясло,Jasło,,,,,,,,340,110,0,230,0,0,0,0,povit_partially_ua,110,beyond,JASIELSKI,57,False
+povit,21,Коросно,Krosno,,,,,,,,8080,6725,0,1255,0,30,65,5,,110,beyond,KROŚNIEŃSKI,59,False
+povit,23,Ланцут,Łańcut,,,,,,,,12990,870,1300,8710,0,0,2110,0,povit_partially_ua,110,beyond,ŁAŃCUCKI,68,False
+povit,30,Новий Санч,Nowy Sącz,,,,,,,,820,20,145,655,0,0,0,0,povit_partially_ua,111,beyond,NOWOSĄDECKI,77,False
+povit,32,Перемишль,Przemyśl,,,,,,,,9970,990,600,6950,280,0,1150,0,povit_partially_ua,111,beyond,PRZEMYSKI,81,False
+povit,40,Сянік,Sianok,,,,,,,,8370,1015,110,5480,0,40,1715,10,povit_partially_ua,111,beyond,SANOCKI,88,False
+povit,56,Ніско,Nisko,,,,,,,,3510,10,800,2615,0,0,85,0,povit_partially_ua,111,beyond,NIŻAŃSKI,95,False
+povit,57,Переворськ,Przeworsk,,,,,,,,19470,1115,2245,14730,0,0,1380,0,povit_partially_ua,112,beyond,PRZEWORSKI,101,False
+povit,58,Ряшів,Rzeszów,,,,,,,,9750,1715,1420,6465,0,5,145,0,povit_partially_ua,112,beyond,RZESZOWSKI,117,False

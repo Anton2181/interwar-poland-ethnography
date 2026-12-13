@@ -1,0 +1,744 @@
+vol,powiat,gmina,page,row,source_name,pop,record,modern,offset_m,section,index_name,index_page,part,bld,bld21,similarity,unit,agree,fifth_m
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,11,Dąbrówka,45.0,places-poland-parts:17948,Dąbrówka,32317.78191402461,manor,Dąbrówka,62,2,3.0,3.0,100.0,wolsztynski,4,4848.448277892824
+poznanskie,Mogilno,III. Obszary dworskie,p-070,73,Marcinkowo,318.0,places-poland:19974,Marcinkowo,31961.06188641092,manor,Marcinkowo,40,2,11.0,11.0,100.0,mogilenski,4,2792.0576258418973
+pomorskie,Grudziądz,II. Gminy,p-033,56,Nowydwór,187.0,places-poland:23760,Nowy Dwór,29933.81347622318,rural,Nowydwór,74,2,20.0,20.0,100.0,grudziadzki,5,3931.192804777767
+poznanskie,Grodzisk,III. Obszary dworskie,p-040,30,Wielkawieś,113.0,places-poland:37917,Wielka Wieś,29738.045273755895,manor,Wielkawieś,43,2,6.0,6.0,100.0,nowotomyski,4,3717.474296691876
+poznanskie,Szubin,II. Gminy,p-112,4,Annowo,272.0,places-poland:298,Annowo,24356.455198918506,rural,Annowo,53,2,41.0,41.0,100.0,szubinski,5,3806.791673592
+poznanskie,Śrem,II. Gminy,p-119,68,Borzowo,108.0,places-poland:2131,Borgowo,23136.980771979495,rural,Borgowo,57,2,15.0,15.0,85.71428571428572,sremski,4,2667.4222303969314
+poznanskie,Pleszew,III. Obszary dworskie,p-092,27,Chorzew,129.0,places-poland:4617,Chorzew,21132.45651453672,manor,Chorzew,27,2,0.0,6.0,100.0,jarocinski,5,2442.0679134260945
+poznanskie,Wągrowiec,II. Gminy,p-131,45,Smołary,148.0,places-poland-parts:34588,Smolary,14731.046852747444,rural,Smolary,60,2,19.0,19.0,100.0,wagrowiecki,4,2500.96878594608
+pomorskie,Kartuzy,II. Gminy,p-041,5,Szopa,312.0,places-poland:35266,Szopa,13771.037376606051,rural,Szopa,76,2,42.0,42.0,100.0,kartuski,5,3796.1126229253596
+krakowskie,Podgórze,II. Gminy,p-048,13,Samborek,363.0,places-poland-parts:19843,Samborek,12110.571298979436,rural,Samborek,24,3,62.0,62.0,100.0,krakowski,3,3098.5937592690457
+poznanskie,Pleszew,II. Gminy,p-091,71,Strzydzew,163.0,places-poland:34238,Strzydzew,10986.815790018649,rural,Strzydzew,27,2,22.0,22.0,100.0,jarocinski,3,2764.9285045880165
+poznanskie,Rawicz,II. Gminy,p-101,40,Sierakowo,661.0,places-poland:31709,Sierakowo,10275.08822878435,rural,Sierakowo,50,2,91.0,91.0,100.0,rawicki,5,3625.9491355686714
+poznanskie,Pleszew,III. Obszary dworskie,p-093,19,Sowina,192.0,places-poland:32749,Sowina,6031.5582850228475,manor,Sowina,28,2,14.0,14.0,100.0,jarocinski,4,2506.6796738220064
+pomorskie,Wąbrzeźno,II. Gminy,p-076,61,Jarantowicee,895.0,places-poland:12169,Jarantowice,3315.675793005102,rural,Jarantowice,90,2,134.0,134.0,95.65217391304348,wabrzeski,4,3504.7094950807427
+krakowskie,Nowy Sącz,II. Gminy,p-040,38,Bącza,408.0,places-poland-parts:26879,Bącza,2272.2061821746343,rural,Bącza,27,3,76.0,76.0,100.0,nowosadecki,5,4065.73831522417
+poznanskie,Poznań,II. Gminy,p-093,65,Bociniec,111.0,places-poland:1758,Bociniec,2237.7822120862184,rural,Bociniec,47,2,18.0,18.0,100.0,poznanski,5,2657.183197424285
+pomorskie,Świecie,II. Gminy,p-064,68,Wętfie,456.0,places-poland:40584,Wętfie,2018.7524951957532,rural,Wętfie,85,2,653.0,65.0,100.0,swiecki,5,3135.8374658667535
+krakowskie,Jasło,II. Gminy,p-032,25,Śowina.,932.0,places-poland:32750,Sowina,2010.5632037887906,rural,Sowina,22,3,161.0,161.0,100.0,jasielski,3,3779.19651664748
+poznanskie,Poznań,II. Gminy,p-098,9,Krzyżowniki,828.0,places-poland-parts:27052,Krzyżowniki,1985.4444736799182,rural,Krzyźowniki,47,2,85.0,85.0,100.0,poznanski,5,4706.45837592006
+poznanskie,Bydgoszcz,III. Obszary dworskie,p-025,67,Krąpiewo,193.0,places-poland:17170,Krąpiewo,1964.3889850299204,manor,Krąpiewo,17,2,10.0,10.0,100.0,bydgoski,4,4210.98995016167
+krakowskie,Jasło,II. Gminy,p-032,2,Lubno Szlacheckie,297.0,places-poland:43143,Łubno Szlacheckie,1923.5377112171975,rural,Lubno Szlachec kie,21,3,58.0,58.0,100.0,jasielski,4,3084.0233279105146
+poznanskie,Chodzież,III. Obszary dworskie,p-029,41,Nowie _,60.0,places-poland:44936,Nowie,1838.209954797514,manor,Nowie,18,2,5.0,5.0,100.0,chodzieski,4,7194.666904640444
+pomorskie,Świecie,II. Gminy,p-063,40,Nowe Marzy,218.0,places-poland:23438,Nowe Marzy,1775.8564396683591,rural,Nowe Marzy,85,2,40.0,40.0,100.0,swiecki,5,3593.552234680962
+krakowskie,Żywiec,II. Gminy,p-056,58,Pewelka,352.0,places-poland:25881,Pewelka,1771.4147467490648,rural,Pewelka,34,3,80.0,60.0,100.0,zywiecki,5,5183.658325727004
+pomorskie,Tczew,III. Obszary dworskie,p-069,5,Damaszka,109.0,places-poland:6029,Damaszka,1755.8801637104877,manor,Damaszka,87,2,8.0,8.0,100.0,tczewski,4,3843.2863868599634
+pomorskie,Świecie,II. Gminy,p-064,31,Topolno,642.0,places-poland:36334,Topolno,1735.6866543205817,rural,Topolno,85,2,101.0,101.0,100.0,swiecki,5,3744.5824579105965
+krakowskie,Mielec,II. Gminy,p-038,48,Złotniki,848.0,places-poland:42544,Złotniki,1637.4711094754853,rural,Złotniki,26,3,148.0,148.0,100.0,mielecki,5,3794.8112282854318
+krakowskie,Wieliczka,II. Gminy,p-054,61,Węglówka,1048.0,places-poland:40544,Węglówka,1578.4129222176573,rural,Weglówka,27,3,127.0,177.0,100.0,myslenicki,3,5081.323199315182
+lwowskie,Nisko,II. Gminy,p-043,56,Jeżowe,4818.0,places-poland:12840,Jeżowe,1512.2226672757313,rural,Jeżowe,48,3,828.0,828.0,100.0,nizanski,5,5928.639089860682
+krakowskie,Pilzno,II. Gminy,p-047,1,Lęki Dolne,1392.0,places-poland:43542,Łęki Dolne,1499.169188316102,rural,Łęki Dolne,31,3,251.0,251.0,100.0,ropczycki,5,5635.649858679773
+poznanskie,Śrem,III. Obszary dworskie,p-124,27,Zawory,171.0,places-poland:41784,Zawory,1498.7923527731662,manor,Zawory,59,2,12.0,12.0,100.0,sremski,5,2765.007647385206
+krakowskie,Dąbrowa,II. Gminy,p-026,42,Brzezówka,570.0,places-poland:3004,Brzezówka,1422.3308715154126,rural,Brzezówka,18,3,73.0,73.0,100.0,dabrowski,5,3936.0384519912
+pomorskie,Chełmno,II. Gminy,p-020,55,Granica,359.0,places-poland-parts:23801,Granica,1382.2308924028885,rural,Granica,70,2,60.0,60.0,100.0,chelminski,3,3545.6589521865044
+poznanskie,Września,II. Gminy,p-141,41,Zajezierze,189.0,places-poland-parts:14195,Zajezierze,1379.8888094110825,rural,Zajezierze,63,2,26.0,26.0,100.0,wrzesinski,3,3135.4843151571795
+krakowskie,Żywiec,II. Gminy,p-057,17,Koszarawa,2472.0,places-poland:15756,Koszarawa,1363.049396152058,rural,Koszarawa,34,3,494.0,494.0,100.0,zywiecki,5,7575.933532406107
+poznanskie,Oborniki,II. Gminy,p-077,8,Wiardunki,264.0,places-poland:37776,Wiardunki,1346.448971561631,rural,Wiardunki,44,2,29.0,29.0,100.0,obornicki,5,4559.85280914254
+lwowskie,Jarosław,II. Gminy,p-027,56,Rączyna,1716.0,places-poland:30994,Rączyna,1342.60782674853,rural,Rączyna,40,3,314.0,314.0,100.0,jaroslawski,3,4238.563838082483
+poznanskie,Szubin,II. Gminy,p-113,51,Niedźwiady,163.0,places-poland:22604,Niedźwiady,1333.2044041370848,rural,Niedźwiady,53,2,25.0,25.0,100.0,szubinski,5,3985.0788407708187
+poznanskie,Nowy Tomyśl,II. Gminy,p-072,6,Grońsko,452.0,places-poland:9962,Grońsko,1302.701766806546,rural,Grońsko,41,2,65.0,65.0,100.0,nowotomyski,5,4593.397592628716
+pomorskie,Świecie,II. Gminy,p-063,15,Mątawy,387.0,places-poland:22098,Mątawy,1290.0536671781229,rural,Mątawy,85,2,57.0,57.0,100.0,swiecki,3,3484.7076202759217
+krakowskie,Nowy Targ,II. Gminy,p-044,52,Maruszyna,1203.0,places-poland:20177,Maruszyna,1272.3370268175374,rural,Maruszyna,30,3,2473.0,247.0,100.0,nowotarski,5,4667.23697661113
+lwowskie,Rzeszów,II. Gminy,p-053,3,Racławówka,739.0,places-poland:28945,Racławówka,1255.7727598494926,rural,Racławówka,54,3,134.0,134.0,100.0,rzeszowski,5,4009.3999808655317
+krakowskie,Wadowice,II. Gminy,p-052,55,Roczyny,2003.0,places-poland:29554,Roczyny,1255.681402030734,rural,Roczyny,33,3,296.0,296.0,100.0,wadowicki,4,6313.090314482888
+poznanskie,Ostrów,II. Gminy,p-082,52,Kwiatków,138.0,places-poland:17763,Kwiatków,1237.265404890472,rural,Kwiatków,45,2,18.0,18.0,100.0,ostrowski,5,3298.678625927601
+lwowskie,Przeworsk,II. Gminy,p-048,19,Żagóze,985.0,places-poland:41012,Zagórze,1233.4850115984996,rural,Zagórze,51,3,159.0,159.0,92.3076923076923,przeworski,4,3729.0944773117517
+krakowskie,Kraków,II. Gminy,p-034,9,Bronowice Wielkie,998.0,places-poland-parts:47205,Bronowice Wielkie,1209.8972876744608,rural,Bronowice Wielkie,22,3,2014.0,201.0,100.0,krakowski,3,2953.475037464387
+lwowskie,Krosno,II. Gminy,p-033,10,Równe,1310.0,places-poland:30911,Równe,1193.5017744844245,rural,Równe,42,3,2.0,248.0,100.0,krosnienski,5,3856.3825817890693
+pomorskie,Tczew,III. Obszary dworskie,p-069,27,Małżewko,198.0,places-poland:20519,Małżewko,1177.7569553852086,manor,Małżewko,87,2,8.0,8.0,100.0,tczewski,4,3571.3518438036745
+poznanskie,Inowrocław,II. Gminy,p-040,71,Dablin,149.0,places-poland:7309,Dąblin,1155.8165154784035,rural,Dąblin,24,2,17.0,17.0,100.0,inowroclawski,5,3097.0816383279393
+krakowskie,Myślenice,II. Gminy,p-039,20,Juszczyn,1617.0,places-poland:13001,Juszczyn,1152.6305663136773,rural,Juszczyn,33,3,314.0,314.0,100.0,wadowicki,4,4667.635647847277
+poznanskie,Oborniki,III. Obszary dworskie,p-078,56,Wargowo,454.0,places-poland:37556,Wargowo,1149.5029148175754,manor,Wargowo,44,2,23.0,23.0,100.0,obornicki,4,4123.8771715201765
+krakowskie,Nowy Sącz,II. Gminy,p-042,20,Brzyna,1100.0,places-poland:3211,Brzyna,1138.5615447945231,rural,Brzyna,27,3,1823.0,182.0,100.0,nowosadecki,5,3882.719048714986
+lodzkie,Łódź,(towns),p-073,6,Tuszyn,3451.0,places-poland:36931,Tuszyn,1126.3459962537434,towns,Tuszyn,32,1,3753.0,375.0,100.0,lodzki,5,3725.2501859944687
+krakowskie,Gorlice,II. Gminy,p-029,31,Przysłóp,196.0,places-poland:54076,Przysłop,1116.916361859857,rural,Przysłóp,20,3,40.0,40.0,100.0,gorlicki,5,5294.263695355547
+krakowskie,Limanowa,II. Gminy,p-037,5,Wola Skrzydlańska,367.0,places-poland:39253,Wola Skrzydlańska,1108.6387165059743,rural,Wola Skrzydlańska,25,3,1.0,71.0,100.0,limanowski,4,4316.504622248499
+poznanskie,Ostrów,III. Obszary dworskie,p-084,57,Wegry,207.0,places-poland:40562,Węgry,1097.0074587425515,manor,Węgry,46,2,9.0,9.0,100.0,ostrowski,3,2232.277525540434
+lubelskie,Chełm,(towns),p-028,49,Chelm,23221.0,places-poland:4282,Chełm,1066.7370806998663,towns,Chełm ,39,1,1370.0,1370.0,100.0,chelmski,5,4228.064136858836
+poznanskie,Oborniki,II. Gminy,p-076,72,Sycyn,240.0,places-poland:34776,Sycyn,1042.1773884312734,rural,Sycyn,44,2,28.0,28.0,100.0,obornicki,4,3708.008727978915
+pomorskie,Wejherowo,II. Gminy,p-080,103,Miłoszewo,447.0,places-poland:21331,Miłoszewo,1039.6975868357233,rural,Miłoszewo,80,2,30.0,50.0,100.0,morski,3,4272.61570828786
+lwowskie,Kolbuszowa,II. Gminy,p-031,48,Poręby Dymarskie,984.0,places-poland:27526,Poręby Dymarskie,1023.7140295461786,rural,Poręby Dymarskie,41,3,183.0,183.0,100.0,kolbuszowski,5,4959.331269610501
+krakowskie,Wieliczka,II. Gminy,p-055,11,Bieńkowice,382.0,places-poland:1510,Bieńkowice,1010.3005372674747,rural,Bieńkowice,26,3,722.0,72.0,100.0,myslenicki,3,2823.435897475307
+krakowskie,Tarnów,II. Gminy,p-051,15,Lowczówek,487.0,places-poland:43068,Łowczówek,1003.2004198292108,rural,Łowczówek,32,3,4.0,74.0,100.0,tarnowski,5,2381.485885057251
+krakowskie,Tarnów,II. Gminy,p-052,5,Dąbrówka Tuchowska,487.0,places-poland:7603,Dąbrówka Tuchowska,994.3280982803064,rural,Dąbrówka Tuchowska,32,3,89.0,89.0,100.0,tarnowski,5,3988.796001996253
+krakowskie,Wieliczka,II. Gminy,p-055,23,Czechówka,626.0,places-poland:5667,Czechówka,989.5712117691008,rural,Czechówka,26,3,117.0,117.0,100.0,myslenicki,3,3328.8748639508694
+krakowskie,Myślenice,II. Gminy,p-039,54,Tenczyn,1403.0,places-poland:36110,Tenczyn,986.1024816036718,rural,Tenczyn,27,3,266.0,266.0,100.0,myslenicki,4,6274.924018825237
+krakowskie,Pilzno,II. Gminy,p-046,45,Czarna,728.0,places-poland:5455,Czarna,954.2003622346753,rural,Czarna,31,3,1494.0,149.0,100.0,ropczycki,5,5945.190970992853
+krakowskie,Bochnia,II. Gminy,p-021,59,Królówka,2511.0,places-poland:17159,Królówka,949.1317942457897,rural,Królówka,15,3,436.0,436.0,100.0,bochenski,4,2998.1526266977417
+poznanskie,Rawicz,II. Gminy,p-101,25,Piskornia,83.0,places-poland-parts:51529,Piskornia,946.6194237173539,rural,Piskornia,50,2,10.0,10.0,100.0,rawicki,3,4960.748734505958
+pomorskie,Grudziądz,III. Obszary dworskie,p-035,36,Gruta ||.,372.0,places-poland:10024,Gruta,937.1865075988885,manor,Gruta,75,2,20.0,20.0,100.0,grudziadzki,5,5545.576095486478
+lwowskie,Łańcut,II. Gminy,p-040,39,Biedaczów,712.0,places-poland:1267,Biedaczów,931.0484820539818,rural,Biedaczów,47,3,160.0,160.0,100.0,lancucki,5,5909.493021120501
+krakowskie,Wadowice,II. Gminy,p-053,23,Leńcze Górne,819.0,places-poland-parts:34809,Leńcze Górne,911.0915540714934,rural,Leńcze Górne,33,3,171.0,171.0,100.0,wadowicki,5,4189.186608475043
+krakowskie,Żywiec,II. Gminy,p-057,65,Świnna,1125.0,places-poland:43970,Świnna,894.4945414453031,rural,Świnna,34,3,180.0,180.0,100.0,zywiecki,5,3045.6419800648314
+pomorskie,Wejherowo,III. Obszary dworskie,p-082,19,Chwarzno,128.0,places-poland-parts:30349,Chwarzno,894.3568054898319,manor,Chwarzno,81,2,6.0,6.0,100.0,morski,3,5709.488454874962
+poznanskie,Gniezno,III. Obszary dworskie,p-034,25,Działyń,288.0,places-poland:7021,Działyń,872.8509775339209,manor,Działyń,21,2,17.0,17.0,100.0,gnieznienski,5,3644.8076701248783
+pomorskie,Świecie,III. Obszary dworskie,p-066,32,Niewieścin,245.0,places-poland:22826,Niewieścin,867.3004702545331,manor,Niewieścin,86,2,19.0,19.0,100.0,swiecki,4,3611.3427222560376
+krakowskie,Ropczyce,II. Gminy,p-049,17,Cierpisz,258.0,places-poland:5131,Cierpisz,866.1824808455406,rural,Cierpisz,31,3,51.0,51.0,100.0,ropczycki,3,4145.834011768497
+poznanskie,Poznań,II. Gminy,p-094,6,Bugaj,117.0,places-poland:3524,Bugaj,864.9341322225054,rural,Bugaj,47,2,17.0,17.0,100.0,poznanski,5,3737.6319808635076
+poznanskie,Wągrowiec,II. Gminy,p-130,28,Miączynek,253.0,places-poland:59554,Miączynek,859.8097939078391,rural,Miączynek,60,2,25.0,25.0,100.0,wagrowiecki,3,2622.2838260864646
+krakowskie,Biała,II. Gminy,p-019,46,Bulowice,2463.0,places-poland:3661,Bulowice,859.2320149476528,rural,Bulowice,14,3,393.0,393.0,100.0,bialski,4,5021.495960736109
+krakowskie,Nowy Sącz,II. Gminy,p-042,39,Łomnica,1212.0,places-poland:42981,Łomnica-Zdrój,836.9473067540856,rural,Łomnica Zdrój,28,3,230.0,230.0,73.6842105263158,nowosadecki,5,5066.690070480277
+warszawskie,Błonie,(towns),p-019,5,Żyrardów,21336.0,places-poland:44599,Żyrardów,827.0011527310655,towns,Żyrardów,26,1,801.0,801.0,100.0,blonski,5,3042.195304287576
+krakowskie,Bochnia,II. Gminy,p-022,24,Ubrzeż,214.0,places-poland:37131,Ubrzeż,813.9804228558239,rural,Ubrzeż,15,3,41.0,41.0,100.0,bochenski,5,2584.756383867279
+poznanskie,Ostrów,III. Obszary dworskie,p-084,42,Sieroszewice.,177.0,places-poland:31745,Sieroszewice,811.2251385371176,manor,Sieroszewice,46,2,9.0,9.0,100.0,ostrowski,5,3324.9732574398395
+poznanskie,Międzychód,II. Gminy,p-065,78,Radgoszcz,302.0,places-poland:28965,Radgoszcz,806.004656709674,rural,Radgoszcz,37,2,53.0,53.0,100.0,miedzychodzki,5,4409.292658295208
+lwowskie,Dobromiil,II. Gminy,p-021,50,Korzeniec,767.0,places-poland:15584,Korzeniec,804.9067008226858,rural,Korzeniec,37,3,146.0,146.0,100.0,dobromilski,5,3167.4871318227792
+poznanskie,Gniezno,II. Gminy,p-032,25,Dębnica,252.0,places-poland:7752,Dębnica,789.882399162344,rural,Dębnica,20,2,48.0,45.0,100.0,gnieznienski,5,3528.414924713443
+krakowskie,Chrzanów,II. Gminy,p-025,62,Groiec,1108.0,places-poland:9902,Grojec,786.1220945201711,rural,Grójec,17,3,196.0,196.0,83.33333333333334,chrzanowski,4,3476.1464058476936
+pomorskie,Puck,III. Obszary dworskie,p-053,79,Cetniewo,63.0,places-poland-parts:8990,Cetniewo,785.3267450072126,manor,Cetniewo,81,2,3.0,3.0,100.0,morski,5,4950.399611608057
+poznanskie,Inowrocław,II. Gminy,p-042,52,Zawiszyn,181.0,places-poland:41771,Zawiszyn,782.8435553509397,rural,Zawiszyn,24,2,0.0,32.0,100.0,inowroclawski,5,3855.294779213731
+krakowskie,Jasło,II. Gminy,p-033,20,Świerzowa Ruska,365.0,places-poland:43914,Świerzowa Ruska,776.8299502485123,rural,Świerzowa Ruska,22,3,64.0,64.0,100.0,jasielski,3,5182.763557682648
+krakowskie,Bochnia,II. Gminy,p-022,29,Wola Nieszkowska,391.0,places-poland:39168,Wola Nieszkowska,771.0714170292911,rural,Wola Nieszkowska,16,3,73.0,73.0,100.0,bochenski,5,4367.605870909817
+lwowskie,Tarnobrzeg,II. Gminy,p-063,16,Grębów,5080.0,places-poland:10260,Grębów,767.1917055926282,rural,Grębów,58,3,3.0,31.0,100.0,tarnobrzeski,3,5758.057708026149
+krakowskie,Nowy Sącz,II. Gminy,p-041,20,Labowiec,263.0,places-poland:42597,Łabowiec,764.0757779331683,rural,Łabowiec,28,3,44.0,44.0,100.0,nowosadecki,5,4303.01019246492
+krakowskie,Mielec,II. Gminy,p-037,31,Dulcza Wielka,1466.0,places-poland:6849,Dulcza Wielka,760.6893187737603,rural,Dulcza Wielka,25,3,0.0,299.0,100.0,mielecki,5,4600.372197690308
+krakowskie,Wieliczka,II. Gminy,p-054,46,Łipnik,1136.0,places-poland:18912,Lipnik,756.3726246985275,rural,Lipnik,26,3,215.0,215.0,100.0,myslenicki,5,3673.0644501048437
+krakowskie,Mielec,II. Gminy,p-037,46,Kębłów,488.0,places-poland:17897,Kębłów,755.9411299189594,rural,Kębłów,25,3,91.0,91.0,100.0,mielecki,3,3881.552051621562
+krakowskie,Wieliczka,II. Gminy,p-054,36,Kawec,221.0,places-poland:14030,Kawec,750.5566753716688,rural,Kawec,26,3,40.0,40.0,100.0,myslenicki,4,3119.928154565687
+krakowskie,Chrzanów,II. Gminy,p-024,56,Chełmek,1314.0,places-poland:4295,Chełmek,746.8979369560888,rural,Chełmek,17,3,230.0,230.0,100.0,chrzanowski,4,4587.631093911214
+poznanskie,Witkowo,III. Obszary dworskie,p-136,47,Odrowąż,180.0,places-poland:24158,Odrowąż,735.2280795343145,manor,Odrowąż,21,2,10.0,10.0,100.0,gnieznienski,5,2660.047720010227
+pomorskie,Świecie,III. Obszary dworskie,p-067,81,Wątrobowo,128.0,places-poland-parts:28255,Wątrobowo,730.7896431349333,manor,Wątrobowo,86,2,18.0,18.0,100.0,swiecki,4,4837.215940818533
+poznanskie,Środa,II. Gminy,p-124,69,Gięrłatowo,296.0,places-poland:8668,Gierłatowo,726.9529086934652,rural,Gierłatowo,55,2,54.0,54.0,100.0,sredzki,5,2839.126798165207
+lwowskie,Kolbuszowa,II. Gminy,p-031,22,Hucisko,396.0,places-poland:11234,Hucisko,707.7000678605654,rural,Hucisko,41,3,76.0,76.0,100.0,kolbuszowski,5,4212.020768076525
+krakowskie,Nowy Sącz,II. Gminy,p-041,55,Składziste,257.0,places-poland:32260,Składziste,706.9312888452282,rural,Składziste,29,3,43.0,43.0,100.0,nowosadecki,5,2877.098699473749
+poznanskie,Poznań,II. Gminy,p-094,54,Jerzykowo,217.0,places-poland:12718,Jerzykowo,694.6602900818663,rural,Jerzykowo,47,2,1.0,31.0,100.0,poznanski,4,2673.8423195056866
+krakowskie,Nowy Targ,II. Gminy,p-044,58,Niwa,280.0,places-poland-parts:35374,Niwa,691.6208264829701,rural,Niwa,30,3,49.0,49.0,100.0,nowotarski,5,5207.310224134095
+poznanskie,Kępno,II. Gminy,p-049,48,Krążkowy -.,662.0,places-poland:17176,Krążkowy,686.6620943781849,rural,Krążkowy,29,2,81.0,81.0,100.0,kepinski,4,3356.0880470532366
+lwowskie,Dobromiil,II. Gminy,p-021,55,Krościenko,1486.0,places-poland:16641,Krościenko,684.4806848542963,rural,Krościenko,37,3,239.0,239.0,100.0,dobromilski,4,5471.951328158579
+lwowskie,Brzozów,II. Gminy,p-018,54,Nozdrzec,1428.0,places-poland:23974,Nozdrzec,653.5395777085108,rural,Nozdrzec,36,3,261.0,261.0,100.0,brzozowski,5,4901.679926546683
+lwowskie,Lisko,II. Gminy,p-034,0,Bukowiec,553.0,places-poland:3594,Bukowiec,651.849748407632,rural,Bukowiec,43,3,3.0,91.0,100.0,leski,5,3009.8176782896853
+lwowskie,Jarosław,II. Gminy,p-026,58,Cetula,1251.0,places-poland:4184,Cetula,650.253644203321,rural,Cetula,39,3,236.0,236.0,100.0,jaroslawski,4,5161.263717567741
+krakowskie,Brzesko,II. Gminy,p-022,46,Dębno,930.0,places-poland:7760,Dębno,649.8195379894927,rural,Dębno,16,3,151.0,151.0,100.0,brzeski,5,3615.90445291541
+poznanskie,Nowy Tomyśl,II. Gminy,p-072,64,Przyłęk,842.0,places-poland:28373,Przyłęk,644.2634845588526,rural,Przyłęk,41,2,164.0,164.0,100.0,nowotomyski,5,5894.938417956469
+poznanskie,Jarocin,II. Gminy,p-045,21,Dobieszczyzna,734.0,places-poland:6205,Dobieszczyzna,640.8291304970197,rural,Dobieszczyzna,26,2,105.0,105.0,100.0,jarocinski,4,3459.947883749427
+krakowskie,Ropczyce,II. Gminy,p-048,38,Grabiny,611.0,places-poland:9565,Grabiny,638.0187423912239,rural,Grabiny,31,3,120.0,120.0,100.0,ropczycki,3,3724.304423078992
+poznanskie,Wągrowiec,II. Gminy,p-129,10,Bukowiec,163.0,places-poland:3588,Bukowiec,636.8229830733231,rural,Bukowiec,59,2,20.0,20.0,100.0,wagrowiecki,5,3557.500935507234
+poznanskie,Witkowo,II. Gminy,p-135,65,Żydowo,481.0,places-poland:44588,Żydowo,635.5771739574733,rural,Żydowo,21,2,38.0,38.0,100.0,gnieznienski,5,2925.899197215288
+poznanskie,Wągrowiec,II. Gminy,p-131,54,Szczodrochowo,100.0,places-poland:35027,Szczodrochowo,632.2184892947355,rural,Szczodrochowo,60,2,141.0,14.0,100.0,wagrowiecki,3,3731.5392321108466
+krakowskie,Limanowa,II. Gminy,p-035,50,Kamionka Mała,938.0,places-poland:13611,Kamionka Mała,631.9972913932864,rural,Kamionka Mała,24,3,152.0,152.0,100.0,limanowski,3,4263.452281904165
+krakowskie,Jasło,II. Gminy,p-032,14,Pusta. Wola,226.0,places-poland:28542,Pusta Wola,624.8377727852803,rural,Pusta Wola,22,3,38.0,38.0,100.0,jasielski,5,2243.416458080675
+krakowskie,Wadowice,II. Gminy,p-054,4,Radocza,1020.0,places-poland:28986,Radocza,621.2732838288757,rural,Radocza,33,3,168.0,168.0,100.0,wadowicki,4,4359.434141754349
+krakowskie,Oświęcim,II. Gminy,p-046,5,Ryczów,1379.0,places-poland:30598,Ryczów,614.8451159766066,rural,Ryczów,33,3,271.0,271.0,100.0,wadowicki,3,3976.602824016732
+poznanskie,Środa,II. Gminy,p-126,31,Trzek,437.0,places-poland:36650,Trzek,614.7010750718788,rural,Trzek,56,2,57.0,57.0,100.0,sredzki,5,3315.8122983831695
+poznanskie,Jarocin,III. Obszary dworskie,p-048,66,Wola Książęca,161.0,places-poland:39116,Wola Książęca,614.3650395212997,manor,Wola Książęca,28,2,8.0,8.0,100.0,jarocinski,5,3721.7942361242167
+bialostockie,Bielsk,(towns),p-034,15,Siemiatycze,5694.0,places-poland:31615,Siemiatycze,612.5200813740013,towns,Siemiatycze,44,1,768.0,766.0,100.0,bielski,5,3706.4076747072004
+poznanskie,Żnin,II. Gminy,p-150,12,Tonowo,344.0,places-poland:36306,Tonowo,611.272775399841,rural,Tonowo,68,2,52.0,52.0,100.0,zninski,5,4081.4524186097365
+krakowskie,Pilzno,II. Gminy,p-046,17,Bączałka,390.0,places-poland:3878,Bączałka,609.6735893552619,rural,Bączałka,20,3,16.0,76.0,100.0,jasielski,5,3292.801794851606
+lwowskie,Sanok,II. Gminy,p-056,74,Surowica,453.0,places-poland:34656,Surowica,607.5225119128798,rural,Surowica,56,3,81.0,81.0,100.0,sanocki,5,5882.309122999409
+krakowskie,Gorlice,II. Gminy,p-029,11,Kobylanka,1502.0,places-poland:14723,Kobylanka,600.3989210898226,rural,Kobylanka,20,3,262.0,252.0,100.0,gorlicki,5,3387.518359990318
+pomorskie,Wąbrzeźno,II. Gminy,p-077,46,Ostrowite,970.0,places-poland:25032,Ostrowite,600.2590215501025,rural,Ostrowite,90,2,152.0,152.0,100.0,wabrzeski,5,3712.673808304186
+krakowskie,Chrzanów,II. Gminy,p-025,4,Góry Luszowskie,964.0,places-poland-parts:1718,Góry Luszowskie,596.9056144213565,rural,Góry Luszowskie,17,3,139.0,139.0,100.0,chrzanowski,4,4383.4955466309075
+poznanskie,Śrem,II. Gminy,p-119,61,Blażejewko,39.0,places-poland-parts:36140,Błażejewko,595.0479642641413,rural,Błażejewko,57,2,6.0,6.0,100.0,sremski,3,2996.7918339205085
+krakowskie,Brzesko,II. Gminy,p-023,59,Grabno,1055.0,places-poland:9590,Grabno,592.0772526610845,rural,Grabno,16,3,202.0,202.0,100.0,brzeski,5,4205.919949726551
+poznanskie,Szubin,III. Obszary dworskie,p-116,51,Żurczyn,222.0,places-poland:44550,Żurczyn,590.8928693584331,manor,Żurczyn,55,2,25.0,25.0,100.0,szubinski,5,3618.5555731326995
+krakowskie,Ropczyce,II. Gminy,p-048,43,Lubzina,216.0,places-poland:19389,Lubzina,590.3321281539405,rural,Lubzina,31,3,45.0,45.0,100.0,ropczycki,5,4005.5757654757567
+poznanskie,Wągrowiec,II. Gminy,p-129,19,Czekanowo,155.0,places-poland:5677,Czekanowo,584.2483167875587,rural,Czekanowo,59,2,20.0,20.0,100.0,wagrowiecki,5,2557.00481100983
+krakowskie,Oświęcim,II. Gminy,p-045,54,Gierałtowice,922.0,places-poland:8650,Gierałtowice,577.4585972491242,rural,Gierałtowice,33,3,100.0,150.0,100.0,wadowicki,4,4450.345900269479
+lwowskie,Przeworsk,II. Gminy,p-047,50,Gorliczyna,2016.0,places-poland:9134,Gorliczyna,569.9293592166323,rural,Gorliczyna,51,3,365.0,365.0,100.0,przeworski,5,3368.051276293006
+poznanskie,Gniezno,II. Gminy,p-032,13,Bojanice,201.0,places-poland:1956,Bojanice,564.9521187046729,rural,Bojanice,19,2,27.0,27.0,100.0,gnieznienski,5,2598.2274660355647
+pomorskie,Puck,III. Obszary dworskie,p-054,43,Połczyno,120.0,places-poland:27690,Połczyno,563.1436628293919,manor,Połczyno,81,2,6.0,6.0,100.0,morski,5,3619.231693634788
+pomorskie,Tuchola,II. Gminy,p-074,26,Nowa Tuchola,502.0,places-poland:23090,Nowa Tuchola,560.0726335010033,rural,Nowa Tuchola,89,2,63.0,63.0,100.0,tucholski,5,5696.0548598685455
+krakowskie,Żywiec,II. Gminy,p-056,39,Szare,1899.0,places-poland:34872,Szare,553.9958511601868,rural,Szare,34,3,344.0,344.0,100.0,zywiecki,4,7387.2227495046245
+krakowskie,Tarnów,II. Gminy,p-051,40,Skrzyszów,2344.0,places-poland:32198,Skrzyszów,546.9516100397889,rural,Skrzyszów,32,3,488.0,488.0,100.0,tarnowski,5,5135.987862169873
+krakowskie,Mielec,II. Gminy,p-037,41,Izbiska,601.0,places-poland:11521,Izbiska,544.3914670578893,rural,Izbiska,25,3,120.0,120.0,100.0,mielecki,3,3924.746754346497
+poznanskie,Koźmin,II. Gminy,p-056,70,Głuchów,323.0,places-poland:10849,Głuchów,543.1047035144959,rural,Głuchów,34,2,48.0,48.0,100.0,krotoszynski,5,3053.096312695892
+poznanskie,Kościan,III. Obszary dworskie,p-056,30,Zadory,356.0,places-poland:40905,Zadory,542.4263093907915,manor,Zadory,33,2,15.0,15.0,100.0,koscianski,5,3159.462224956056
+poznanskie,Wolsztyn,II. Gminy,p-138,37,Stodolsko,253.0,places-poland:33886,Stodolsko,539.4694802710627,rural,Stodolsko,62,2,42.0,42.0,100.0,wolsztynski,5,4376.637035551348
+poznanskie,Ostrzeszów,III. Obszary dworskie,p-088,16,Przytocznica,256.0,places-poland:28319,Przytocznica,533.2929027089017,manor,Przytocznica,30,2,15.0,15.0,100.0,kepinski,3,3878.657261375949
+krakowskie,Ropczyce,II. Gminy,p-048,29,Braciejowa,686.0,places-poland:2526,Braciejowa,532.4345766798107,rural,Braciejowa,30,3,117.0,117.0,100.0,ropczycki,3,5166.678612897208
+pomorskie,Grudziądz,II. Gminy,p-033,25,Jankowice.,332.0,places-poland:11936,Jankowice,526.2894188602145,rural,Jankowice,74,2,50.0,50.0,100.0,grudziadzki,5,3967.2929919963863
+krakowskie,Spisz,II. Gminy,p-050,5,Orawka,657.0,places-poland:24632,Orawka,525.3798035793599,rural,Orawka,30,3,146.0,146.0,100.0,nowotarski,5,6116.098170098009
+poznanskie,Wyrzysk,II. Gminy,p-145,40,Wiktorówko,581.0,places-poland:38291,Wiktorówko,523.1953320844458,rural,Wiktorówko,65,2,89.0,82.0,100.0,wyrzyski,5,4860.930070490633
+krakowskie,Dąbrowa,II. Gminy,p-028,10,Wola Gręboszowska,509.0,places-poland:39067,Wola Gręboszowska,518.7442435699588,rural,Wolá Gręboszowska,19,3,0.0,99.0,100.0,dabrowski,5,2548.500233088679
+krakowskie,Ropczyce,II. Gminy,p-048,52,Pustków,1725.0,places-poland:28560,Pustków,517.1805415970983,rural,Pustków,31,3,335.0,335.0,100.0,ropczycki,3,4750.0947948604435
+krakowskie,Bochnia,II. Gminy,p-021,20,Marszowice,609.0,places-poland:20162,Marszowice,514.5696141221783,rural,Marszowice,15,3,124.0,124.0,100.0,bochenski,3,3003.7671960554885
+krakowskie,Bochnia,II. Gminy,p-021,44,Boczów,311.0,places-poland:1771,Boczów,513.6472038045255,rural,Boczów,14,3,51.0,51.0,100.0,bochenski,5,2326.5839198274557
+poznanskie,Poznań,I. Miasta,p-093,53,Swarzędz,3364.0,places-poland:34735,Swarzędz,511.3289475774961,towns,Swarzędz,47,2,3294.0,329.0,100.0,poznanski,5,2563.6234867489948
+krakowskie,Żywiec,II. Gminy,p-057,51,Radziechowy,3418.0,places-poland:29128,Radziechowy,508.88252847774714,rural,Radziechowy,34,3,664.0,664.0,100.0,zywiecki,5,4306.481540617361
+poznanskie,Chodzież,II. Gminy,p-027,52,Laskowo,303.0,places-poland:18226,Laskowo,506.25807726380117,rural,Laskowo,18,2,56.0,56.0,100.0,chodzieski,4,2236.8383542897186
+krakowskie,Bochnia,II. Gminy,p-020,16,Buczków,923.0,places-poland:3290,Buczków,501.031025532367,rural,Buczków,14,3,187.0,187.0,100.0,bochenski,5,3894.0609952616455
+poznanskie,Kościan,III. Obszary dworskie,p-055,58,Mikoszki,221.0,places-poland:20961,Mikoszki,500.0974382301227,manor,Mikoszki,33,2,10.0,10.0,100.0,koscianski,4,3177.680491790766
+poznanskie,Leszno,II. Gminy,p-062,30,Ogrody,51.0,places-poland:24212,Ogrody,500.066075785078,rural,Ogrody,36,2,10.0,10.0,100.0,leszczynski,5,3755.310118136555
+lwowskie,Krosno,II. Gminy,p-033,4,Polanka,1091.0,places-poland-parts:22266,Polanka,492.26378438611516,rural,Polanka,42,3,183.0,183.0,100.0,krosnienski,5,3608.3386548214257
+poznanskie,Kościan,II. Gminy,p-054,49,Śpytkówki,146.0,places-poland:32821,Spytkówki,487.6622437370148,rural,Spytkówki,32,2,14.0,14.0,100.0,koscianski,5,3337.8157645941624
+poznanskie,Krotoszyn,II. Gminy,p-059,42,Konarzew,580.0,places-poland:15227,Konarzew,485.43960313477487,rural,Konarzew,34,2,80.0,80.0,100.0,krotoszynski,5,4214.706893717244
+poznanskie,Nowy Tomyśl,II. Gminy,p-071,51,Albertowsko,596.0,places-poland:99,Albertowsko,485.3715318393259,rural,Albertowsko,41,2,124.0,124.0,100.0,nowotomyski,3,3928.97554094758
+krakowskie,Pilzno,II. Gminy,p-046,56,Jaworze Dolne,238.0,places-poland:12511,Jaworze Dolne,482.48688099190633,rural,Jaworze Dolne,31,3,45.0,45.0,100.0,ropczycki,5,2914.1328146450087
+poznanskie,Grodzisk,II. Gminy,p-039,13,Ptaszkowo,387.0,places-poland:28494,Ptaszkowo,480.0657323593993,rural,Ptaszkowo,42,2,0.0,48.0,100.0,nowotomyski,5,3731.1530394873557
+lwowskie,Brzozów,II. Gminy,p-018,22,Blizne,2575.0,places-poland:1647,Blizne,476.2788636757752,rural,Bliznę,36,3,535.0,535.0,100.0,brzozowski,5,5544.169403811663
+lwowskie,Sanok,II. Gminy,p-057,28,Zawadka Morochowska,228.0,places-poland:41675,Zawadka Morochowska,472.1976030583727,rural,Zawadka Morochowska,57,3,40.0,40.0,100.0,sanocki,5,3652.4150484506895
+pomorskie,Sępolno,II. Gminy,p-055,66,Szynwałd,445.0,places-poland:35481,Szynwałd,469.08648057896113,rural,Szynwałd,82,2,72.0,72.0,100.0,sepolenski,4,4749.312640476184
+poznanskie,Środa,II. Gminy,p-125,55,Opatówko,27.0,places-poland:24589,Opatówko,466.67773732142916,rural,Opatówko,55,2,4.0,4.0,100.0,sredzki,4,2585.0322423385046
+krakowskie,Wadowice,II. Gminy,p-053,15,Izdebnik,2063.0,places-poland:11534,Izdebnik,461.09512694813435,rural,Izdebnik,33,3,389.0,389.0,100.0,wadowicki,3,2998.4218774339884
+pomorskie,Działdowo,II. Gminy,p-029,0,Bursz,120.0,places-poland:3681,Bursz,453.1793439266064,rural,Bursz,73,2,6.0,6.0,100.0,dzialdowski,4,4709.525641856593
+pomorskie,Chojnice,II. Gminy,p-025,4,Lichnowy,786.0,places-poland:18646,Lichnowy,451.0509194339967,rural,Lichnowy,72,2,117.0,117.0,100.0,chojnicki,5,5679.200082084559
+krakowskie,Tarnów,II. Gminy,p-052,38,Zaląsowa,2259.0,places-poland:41224,Zalasowa,450.1546918149849,rural,Zalasowa,33,3,443.0,443.0,100.0,tarnowski,5,4613.460251995293
+krakowskie,Brzesko,II. Gminy,p-022,61,Maszkienice,949.0,places-poland:20264,Maszkienice,448.19531035967844,rural,Maszkienice,16,3,219.0,219.0,100.0,brzeski,4,4186.5395580780905
+poznanskie,Śrem,III. Obszary dworskie,p-122,42,Gadki,222.0,places-poland:10672,Gądki,448.1820063403646,manor,Gądki,58,2,14.0,14.0,100.0,sremski,4,3635.2654222241395
+krakowskie,Tarnów,II. Gminy,p-052,19,Lubaszowa,463.0,places-poland:19150,Lubaszowa,447.19604234509126,rural,Lubaszowa,32,3,83.0,83.0,100.0,tarnowski,4,4388.882398316474
+lwowskie,Lisko,II. Gminy,p-034,28,Jablonki,409.0,places-poland:46765,Jabłonki,443.10018838675836,rural,Jabłonki,43,3,63.0,63.0,100.0,leski,5,5769.89551837774
+lwowskie,Przemyśl,II. Gminy,p-045,6,Chyrzyna,568.0,places-poland:4932,Chyrzyna,431.59095916403385,rural,Chyrzyna,49,3,0.0,111.0,100.0,przemyski,5,3699.0060092586223
+krakowskie,Ropczyce,II. Gminy,p-049,22,Iwierzyce,1043.0,places-poland:11482,Iwierzyce,427.2828701723448,rural,Iwierzyce,31,3,203.0,203.0,100.0,ropczycki,5,3725.6190948111644
+poznanskie,Chodzież,II. Gminy,p-027,28,Cisze,61.0,places-poland:55545,Cisze,426.247335009665,rural,Cisze,17,2,10.0,10.0,100.0,chodzieski,4,5163.235574096777
+lwowskie,Krosno,II. Gminy,p-033,15,Szczepańcowa,593.0,places-poland:34993,Szczepańcowa,425.193406938238,rural,Szczepańcowa,42,3,132.0,132.0,100.0,krosnienski,4,3907.739610574039
+poznanskie,Chodzież,I. Miasta,p-027,2,Chodzież,5646.0,places-poland:4498,Chodzież,424.78049775089966,towns,Chodzież,17,2,591.0,591.0,100.0,chodzieski,5,4069.922098388244
+poznanskie,Chodzież,II. Gminy,p-027,64,Nałęcza,163.0,places-poland:22463,Nałęcza,424.4329612884926,rural,Nałęcza,18,2,34.0,34.0,100.0,chodzieski,4,2146.3885499268245
+krakowskie,Jasło,II. Gminy,p-031,46,Jabłonica,495.0,places-poland:11572,Jabłonica,421.7070364673803,rural,Jabłonica,21,3,97.0,97.0,100.0,jasielski,5,3986.0057669806256
+krakowskie,Bochnia,II. Gminy,p-020,59,Stanisławice,831.0,places-poland:32909,Stanisławice,421.2647472766127,rural,Stanisławice,15,3,120.0,120.0,100.0,bochenski,5,3636.773838079924
+krakowskie,Limanowa,II. Gminy,p-036,69,Przenosza,334.0,places-poland:28022,Przenosza,420.09412058922436,rural,Przenoszą,25,3,64.0,64.0,100.0,limanowski,4,4110.115687076358
+lwowskie,Tarnobrzeg,II. Gminy,p-063,33,Mokrzyszów,1839.0,places-poland-parts:23721,Mokrzyszów,419.43009383330906,rural,Mokrzyszów,58,3,357.0,367.0,100.0,tarnobrzeski,4,4075.2698711508897
+krakowskie,Limanowa,II. Gminy,p-036,58,Lubomierz,1160.0,places-poland:19318,Lubomierz,417.50617840712704,rural,Lubomierz,24,3,209.0,209.0,100.0,limanowski,5,7949.423838236327
+poznanskie,Środa,II. Gminy,p-126,16,Sulęcinek,614.0,places-poland:34618,Sulęcinek,416.187089665802,rural,Sulęcinek,56,2,76.0,76.0,100.0,sredzki,5,3285.480913070412
+poznanskie,Wągrowiec,II. Gminy,p-130,74,Podłesie Wysokie,116.0,places-poland:26863,Podlesie Wysokie,415.4278926295106,rural,Podlesie Wysokie,60,2,19.0,19.0,100.0,wagrowiecki,5,3018.946972443727
+lwowskie,Sanok,II. Gminy,p-056,12,Królik Wołoski,232.0,places-poland:17142,Królik Wołoski,414.3611366641654,rural,Królik Wołoski,56,3,3.0,43.0,100.0,sanocki,5,5365.306848494156
+krakowskie,Żywiec,II. Gminy,p-057,44,Pewel Ślemieńska,1048.0,places-poland:25880,Pewel Ślemieńska,414.05790921087225,rural,Pewel Ślemieńska,34,3,2201.0,220.0,100.0,zywiecki,5,4362.977876915825
+krakowskie,Podgórze,II. Gminy,p-048,8,Opatkowice,661.0,places-poland-parts:43574,Opatkowice,413.57265562990017,rural,Opatkowice,23,3,2.0,92.0,100.0,krakowski,5,2836.9819836827696
+lodzkie,Łask,(towns),p-052,36,Łask,4890.0,places-poland:42742,Łask,413.19554510830284,towns,Łask,32,1,423.0,423.0,100.0,laski,4,2383.1005464395075
+krakowskie,Nowy Targ,II. Gminy,p-043,51,Maniowy,1300.0,places-poland:19933,Maniowy,411.03058987359935,rural,Maniowy,30,3,299.0,299.0,100.0,nowotarski,4,4613.681148006083
+pomorskie,Wejherowo,III. Obszary dworskie,p-082,47,Gniewowo,85.0,places-poland:8876,Gniewowo,408.49528572989595,manor,Gniewowo,81,2,10.0,10.0,100.0,morski,5,5136.890207232769
+bialostockie,Kolno,(towns),p-058,46,Kolno,4494.0,places-poland:14957,Kolno,406.2122464513796,towns,Kolno,45,1,459.0,459.0,100.0,lomzynski,4,5423.236750544675
+lwowskie,Przeworsk,II. Gminy,p-047,55,Jagielła,1045.0,places-poland:11710,Jagiełła,406.0769128211685,rural,Jagiełłą,51,3,229.0,229.0,100.0,przeworski,3,4001.7136555058682
+poznanskie,Wolsztyn,II. Gminy,p-137,18,Błońsko,415.0,places-poland:4059,Błońsko,404.22817693262004,rural,Błońsko,61,2,74.0,74.0,100.0,wolsztynski,5,4966.587667222439
+poznanskie,Kępno,II. Gminy,p-049,39,Janówka,373.0,places-poland:12148,Janówka,402.89858796401484,rural,Janówka,28,2,64.0,64.0,100.0,kepinski,4,4147.513394863602
+pomorskie,Grudziądz,II. Gminy,p-034,32,Skarszewy,182.0,places-poland:31953,Skarszewy,402.59065295803634,rural,Skarszewy,74,2,23.0,23.0,100.0,grudziadzki,5,4048.680637763993
+poznanskie,Śrem,II. Gminy,p-120,31,Gogolewko,79.0,places-poland:8971,Gogolewko,397.0314400131545,rural,Gogolewko,57,2,9.0,9.0,100.0,sremski,3,3619.5938558797166
+krakowskie,Tarnów,II. Gminy,p-051,10,Krzyż,1490.0,places-poland-parts:29942,Krzyż,396.76479323917664,rural,Krzyż,32,3,278.0,278.0,100.0,tarnowski,5,4596.821814518129
+lwowskie,Sanok,II. Gminy,p-056,53,Przybyszów,360.0,places-poland:28169,Przybyszów,395.067961208816,rural,Przybyszów,56,3,59.0,59.0,100.0,sanocki,5,5593.686038788134
+lwowskie,Dobromiil,II. Gminy,p-022,46,Żohatyn,1013.0,places-poland:44445,Żohatyn,389.2023227134693,rural,Žohatyn,37,3,189.0,189.0,100.0,dobromilski,5,5574.00098781466
+poznanskie,Wągrowiec,II. Gminy,p-131,61,Wapno,125.0,places-poland:37531,Wapno,387.51384816308587,rural,Wapno,60,2,12.0,12.0,100.0,wagrowiecki,3,3133.598330656654
+poznanskie,Środa,II. Gminy,p-125,15,Jeziory Wielkie,170.0,places-poland:12806,Jeziory Wielkie,386.8995358198821,rural,Jeziory Wielkie,55,2,207.0,20.0,100.0,sredzki,4,3347.408859059361
+lwowskie,Sanok,II. Gminy,p-055,56,Deszno,422.0,places-poland-parts:7585,Deszno,386.68349448300836,rural,Deszno,56,3,0.0,79.0,100.0,sanocki,5,4928.62350676335
+krakowskie,Grybów,II. Gminy,p-030,13,Kąśna Dolna.,476.0,places-poland:17886,Kąśna Dolna,383.5541640544819,rural,Kąśna Dolna,32,3,4.0,74.0,100.0,tarnowski,5,3057.4573833579816
+lwowskie,Sanok,II. Gminy,p-057,12,Wola Sękowa.,1003.0,places-poland:39274,Wola Sękowa,381.53654180934586,rural,Wolą Sękowa,56,3,202.0,202.0,100.0,sanocki,5,4865.478692302226
+krakowskie,Kraków,II. Gminy,p-035,5,Sulechów,183.0,places-poland:34540,Sulechów,380.22396289070997,rural,Sulechów,24,3,27.0,27.0,100.0,krakowski,3,2865.3634587543074
+pomorskie,Chełmno,II. Gminy,p-021,46,Unisław,406.0,places-poland:37299,Unisław,377.4079929201567,rural,Unisław,70,2,54.0,54.0,100.0,chelminski,5,3610.6763563529566
+krakowskie,Spisz,II. Gminy,p-050,10,Zubrzyca Dolna,884.0,places-poland:42378,Zubrzyca Dolna,376.81144942180873,rural,Zubrzyca Dolna,30,3,1979.0,197.0,100.0,nowotarski,5,6666.439295390333
+poznanskie,Poznań,II. Gminy,p-098,2,Komorniki,840.0,places-poland:15134,Komorniki,375.33411319315616,rural,Komorniki,47,2,94.0,94.0,100.0,poznanski,5,3794.492951158356
+krakowskie,Nowy Sącz,II. Gminy,p-042,64,Wola Kosnowa.,477.0,places-poland:39103,Wola Kosnowa,373.4249715352699,rural,Wola Kosnowa,29,3,76.0,76.0,100.0,nowosadecki,3,3759.491447386338
+poznanskie,Śrem,II. Gminy,p-121,56,Studzianna,328.0,places-poland:34327,Studzianna,372.4790190657639,rural,Studzianna,58,2,48.0,48.0,100.0,sremski,3,3699.4540883820077
+poznanskie,Poznań,III. Obszary dworskie,p-099,4,Bytkowo,178.0,places-poland:3824,Bytkowo,370.4074293305519,manor,Bytkowo,49,2,9.0,9.0,100.0,poznanski,4,2803.3132134067596
+poznanskie,Krotoszyn,III. Obszary dworskie,p-061,24,Wyki,114.0,places-poland:39820,Wyki,367.48995293502196,manor,Wyki,35,2,6.0,6.0,100.0,krotoszynski,4,4435.8062502880975
+poznanskie,Wągrowiec,II. Gminy,p-131,28,Runowo,289.0,places-poland:30352,Runowo,366.8879724050304,rural,Runowo,60,2,32.0,32.0,100.0,wagrowiecki,3,3807.193866233087
+krakowskie,Bochnia,II. Gminy,p-020,64,Wieniec,301.0,places-poland:38016,Wieniec,366.1688273565216,rural,Wieniec,15,3,51.0,51.0,100.0,bochenski,5,3308.717535164508
+poznanskie,Środa,III. Obszary dworskie,p-128,2,Płaczki,151.0,places-poland:28731,Płaczki,364.530367023367,manor,Płaczki,56,2,8.0,8.0,100.0,sredzki,5,2996.4893649481055
+lwowskie,Strzyżów,II. Gminy,p-062,39,Wiśniowa,907.0,places-poland:38781,Wiśniowa,363.85039706035013,rural,Wiśniowa,43,3,148.0,148.0,100.0,krosnienski,5,3498.0810989959277
+poznanskie,Oborniki,II. Gminy,p-076,83,Trojanowo,194.0,places-poland:36409,Trojanowo,363.4003929874097,rural,Trojanowo,44,2,17.0,17.0,100.0,obornicki,5,3424.9005897988313
+pomorskie,Działdowo,III. Obszary dworskie,p-030,56,Żabiny,185.0,places-poland:44121,Żabiny,360.55350022549976,manor,Żabiny,74,2,10.0,10.0,100.0,dzialdowski,5,3462.771137149753
+krakowskie,Bochnia,II. Gminy,p-021,49,Cichawka,429.0,places-poland:4985,Cichawka,359.6115960753823,rural,Cichawka,15,3,76.0,76.0,100.0,bochenski,5,4087.543712895532
+poznanskie,Jarocin,II. Gminy,p-046,42,Twardów,231.0,places-poland:36958,Twardów,357.56235779166366,rural,Twardów,27,2,33.0,33.0,100.0,jarocinski,5,3272.9378044780624
+poznanskie,Kępno,III. Obszary dworskie,p-053,8,Trzcinica,101.0,places-poland:36533,Trzcinica,354.5027823926487,manor,Trzcinica,30,2,7.0,7.0,100.0,kepinski,4,3019.588589036671
+krakowskie,Kraków,II. Gminy,p-035,0,Rączna,1230.0,places-poland:30993,Rączna,353.5594069940965,rural,Rączna,23,3,2414.0,241.0,100.0,krakowski,4,3380.2127018426295
+krakowskie,Mielec,II. Gminy,p-038,43,Zachwiejów,206.0,places-poland:40886,Zachwiejów,353.40067616438455,rural,Zachwiejów,26,3,41.0,41.0,100.0,mielecki,3,3741.3566101835936
+krakowskie,Kraków,II. Gminy,p-034,49,Mników,1018.0,places-poland:21376,Mników,351.0419549823132,rural,Mników,23,3,184.0,184.0,100.0,krakowski,5,3078.611147769774
+poznanskie,Mogilno,II. Gminy,p-069,43,Parlinek,389.0,places-poland:25567,Parlinek,349.9219845920848,rural,Parlinek,39,2,33.0,33.0,100.0,mogilenski,4,4902.685682545612
+pomorskie,Wejherowo,II. Gminy,p-081,66,Wielki Kack,975.0,places-poland-parts:21632,Wielki Kack,347.06450604006136,rural,Wielki Kack,81,2,114.0,114.0,100.0,morski,3,6188.3012157357125
+pomorskie,Świecie,II. Gminy,p-063,58,Osiny,368.0,places-poland:24879,Osiny,346.57089385202823,rural,Osiny,85,2,65.0,65.0,100.0,swiecki,3,4444.316070284993
+krakowskie,Ropczyce,II. Gminy,p-049,30,Kozodrza,814.0,places-poland:16086,Kozodrza,345.0930066773568,rural,Kozodrza,31,3,17.0,177.0,100.0,ropczycki,5,3497.6047887293093
+poznanskie,Wyrzysk,II. Gminy,p-144,0,Grabowno,484.0,places-poland:9726,Grabówno,343.47739443599374,rural,Grabowno,65,2,8.0,78.0,100.0,wyrzyski,3,3558.8569165918443
+pomorskie,Świecie,III. Obszary dworskie,p-065,51,Dólsk,94.0,places-poland:7263,Dólsk,342.6175077269511,manor,Dólsk,85,2,8.0,8.0,100.0,swiecki,5,4063.885591682402
+krakowskie,Chrzanów,II. Gminy,p-025,22,Piła Kościęlecka,237.0,places-poland:26513,Piła Kościelecka,341.15957907602996,rural,Piła Kościelecka,18,3,44.0,44.0,100.0,chrzanowski,4,3898.4508558894686
+krakowskie,Wieliczka,II. Gminy,p-054,31,Fałkowice,451.0,places-poland:8135,Fałkowice,340.77633382361523,rural,Fałkowice,26,3,81.0,81.0,100.0,myslenicki,5,2720.705749207659
+lwowskie,Lisko,II. Gminy,p-034,55,Maniów,392.0,places-poland:49802,Maniów,339.1792494584979,rural,Maniów,44,3,68.0,68.0,100.0,leski,5,5814.246738403057
+poznanskie,Oborniki,II. Gminy,p-076,45,Rakownia,176.0,places-poland:29251,Rakownia,338.9762286362584,rural,Rakownia,44,2,38.0,28.0,100.0,obornicki,5,3512.0745641288913
+poznanskie,Jarocin,II. Gminy,p-045,66,Michałów,185.0,places-poland:20683,Michałów,338.84168767503724,rural,Michałów,26,2,24.0,24.0,100.0,jarocinski,5,2961.3714140261336
+poznanskie,Poznań,II. Gminy,p-095,11,Miękowo,102.0,places-poland:21261,Miękowo,338.39848424290915,rural,Miękowo,48,2,17.0,17.0,100.0,poznanski,4,4509.983196885022
+pomorskie,Puck,II. Gminy,p-053,27,Rewa,433.0,places-poland:29518,Rewa,337.0690018862046,rural,Rewa,81,2,78.0,78.0,100.0,morski,5,5028.138453450789
+poznanskie,Rawicz,II. Gminy,p-101,47,Sowy.,567.0,places-poland:32765,Sowy,333.9505045388704,rural,Sowy,50,2,0.0,93.0,100.0,rawicki,5,3370.2947177537544
+poznanskie,Strzelno,III. Obszary dworskie,p-104,68,Bożeiewice,427.0,places-poland:2495,Bożejewice,332.440042505342,manor,Bożejewice,39,2,18.0,18.0,90.0,mogilenski,4,3195.9447073933547
+poznanskie,Poznań,III. Obszary dworskie,p-097,0,Strzeszyn,329.0,places-poland-parts:42423,Strzeszyn,331.7130090914139,manor,Strzeszyn,49,2,17.0,17.0,100.0,poznanski,5,4747.249307388354
+poznanskie,Szubin,II. Gminy,p-112,44,Drogosław,115.0,places-poland:6636,Drogosław,331.17599943861836,rural,Drogosław,53,2,24.0,24.0,100.0,szubinski,5,3726.257078457589
+krakowskie,Nowy Targ,II. Gminy,p-044,9,Szczawnica Wyżna,1671.0,places-poland-parts:35652,Szczawnica Wyżna,331.14771836696207,rural,Szczawnica Wyżna,30,3,4359.0,435.0,100.0,nowotarski,5,5945.7987308397915
+krakowskie,Kraków,II. Gminy,p-034,54,Mydlniki,580.0,places-poland-parts:49333,Mydlniki,330.5711353637344,rural,Mydlniki,23,3,740.0,74.0,100.0,krakowski,4,2334.0056212236177
+poznanskie,Wyrzysk,II. Gminy,p-145,48,Wyrza *,43.0,places-poland:39908,Wyrza,329.547528506482,rural,Wyrza,65,2,6.0,6.0,100.0,wyrzyski,5,4154.704565398334
+poznanskie,Szamotuły,II. Gminy,p-108,52,Podpniewki,162.0,places-poland:26928,Podpniewki,329.3806468256767,rural,Podpniewki,52,2,2.0,21.0,100.0,szamotulski,5,3089.2084624353147
+krakowskie,Jasło,II. Gminy,p-033,6,Ożenna,320.0,places-poland:48306,Ożenna,328.56174868610174,rural,Ożenna,21,3,54.0,54.0,100.0,jasielski,3,6300.25716136975
+poznanskie,Grodzisk,III. Obszary dworskie,p-039,77,Grablewo,366.0,places-poland:10193,Grąblewo,328.55725641222523,manor,Grąblewo,42,2,17.0,17.0,100.0,nowotomyski,5,3155.6441914529964
+lwowskie,Brzozów,II. Gminy,p-018,32,Grabówka,723.0,places-poland:9706,Grabówka,325.59040226224454,rural,Grabówka,36,3,122.0,122.0,100.0,brzozowski,3,4446.442332657486
+poznanskie,Śrem,III. Obszary dworskie,p-122,17,Błociszewo.,265.0,places-poland:4009,Błociszewo,325.1658544776962,manor,Błociszewo,58,2,16.0,16.0,100.0,sremski,4,4199.319201717208
+pomorskie,Starogard,II. Gminy,p-058,30,Okole,105.0,places-poland:24254,Okole,322.7826713279067,rural,Okolę,83,2,10.0,10.0,100.0,starogardzki,4,3271.339844301871
+poznanskie,Szubin,I. Miasta,p-111,77,Szubin,2744.0,places-poland:35326,Szubin,322.216297061212,towns,Szubin,53,2,845.0,304.0,100.0,szubinski,4,4130.61787378845
+pomorskie,Chojnice,II. Gminy,p-024,30,Czyczkowy,1037.0,places-poland:5912,Czyczkowy,320.85481682634736,rural,Czyczkowy,71,2,125.0,125.0,100.0,chojnicki,5,4045.1302051685166
+poznanskie,Kościan,II. Gminy,p-053,50,Darnowo,144.0,places-poland:6096,Darnowo,320.6303802583998,rural,Darnowo,31,2,15.0,15.0,100.0,koscianski,5,3347.4179243710514
+poznanskie,Czarnków,II. Gminy,p-031,4,Wrzeszczyna,861.0,places-poland:39587,Wrzeszczyna,320.1546741344443,rural,Wrzeszczyna,19,2,138.0,138.0,100.0,czarnkowski,5,7024.243864382561
+poznanskie,Poznań,III. Obszary dworskie,p-096,54,Owińska.,711.0,places-poland:25307,Owińska,319.63342037037256,manor,Owińska,49,2,51.0,51.0,100.0,poznanski,4,5102.57954550835
+poznanskie,Poznań,II. Gminy,p-096,5,Zegrze,1684.0,places-poland-parts:42803,Żegrze,319.06982013150474,rural,: Zegrze,48,2,91.0,91.0,100.0,poznanski,4,3168.8769072697532
+krakowskie,Kraków,II. Gminy,p-033,58,Balice,1091.0,places-poland:610,Balice,319.04636512060387,rural,Balice,22,3,136.0,136.0,100.0,krakowski,5,3048.72674769238
+pomorskie,Kartuzy,II. Gminy,p-040,43,Sławki,322.0,places-poland:35640,Sławki,318.05932132124093,rural,Sławki,76,2,42.0,42.0,100.0,kartuski,5,2987.7871994533634
+pomorskie,Chełmno,III. Obszary dworskie,p-021,63,Bajerze,220.0,places-poland:590,Bajerze,317.57642678559483,manor,Bajerze,71,2,11.0,11.0,100.0,chelminski,5,2903.659829041527
+poznanskie,Szamotuły,III. Obszary dworskie,p-111,9,Sarbia,184.0,places-poland:31249,Sarbia,316.9165949694924,manor,Sarbia,53,2,12.0,12.0,100.0,szamotulski,5,3558.364627062803
+pomorskie,Świecie,III. Obszary dworskie,p-067,55,Święte,189.0,places-poland:44041,Święte,316.4702341151056,manor,Święte,86,2,24.0,24.0,100.0,swiecki,5,3626.335738426542
+warszawskie,Rypin,(towns),p-167,20,"Rypin ,  _ _",7234.0,places-poland:30669,Rypin,316.01696832345067,towns,Rypin,29,1,459.0,459.0,100.0,rypinski,4,3645.9179529438243
+pomorskie,Wejherowo,II. Gminy,p-080,19,Gościcino,1074.0,places-poland:9437,Gościcino,314.2031666045901,rural,Gościcino,80,2,100.0,100.0,100.0,morski,4,5221.5345144947305
+poznanskie,Inowrocław,II. Gminy,p-041,19,Godzięba,271.0,places-poland:8963,Godzięba,313.5376867653603,rural,Godzięba,24,2,35.0,35.0,100.0,inowroclawski,5,2877.122533132552
+krakowskie,Oświęcim,II. Gminy,p-045,39,Przecieszyn,431.0,places-poland:27937,Przecieszyn,312.49274532289115,rural,Przecieszyn,14,3,609.0,60.0,100.0,bialski,5,3917.9673458699413
+poznanskie,Kościan,III. Obszary dworskie,p-055,49,Kurowo,180.0,places-poland:17576,Kurowo,308.1227004572112,manor,Kurowo,33,2,10.0,10.0,100.0,koscianski,4,3105.534576282781
+poznanskie,Inowrocław,II. Gminy,p-042,45,Wielowieś,290.0,places-poland:37998,Wielowieś,308.05411416520775,rural,Wielowieś,24,2,27.0,27.0,100.0,inowroclawski,4,3240.115051427321
+poznanskie,Śrem,II. Gminy,p-121,43,Robakowo,305.0,places-poland:29534,Robakowo,307.9726010089028,rural,Robakowo,58,2,4.0,41.0,100.0,sremski,3,3587.28647327661
+krakowskie,Nowy Sącz,II. Gminy,p-042,59,Skrudzina,337.0,places-poland:32132,Skrudzina,307.9493871947089,rural,Skrudzina,29,3,62.0,62.0,100.0,nowosadecki,5,3353.423451802716
+pomorskie,Lubawa,II. Gminy,p-048,39,Jamielnik,491.0,places-poland:11820,Jamielnik,307.74866880318353,rural,Jamielnik,79,2,64.0,64.0,100.0,lubawski,5,6898.956503027293
+poznanskie,Śrem,II. Gminy,p-120,6,Brzostownia,46.0,places-poland:3228,Brzóstownia,307.7218333564384,rural,Brzostownia,57,2,5.0,5.0,100.0,sremski,5,2570.8101759673314
+krakowskie,Żywiec,II. Gminy,p-057,57,Sienna,518.0,places-poland:31668,Sienna,302.31021647792227,rural,Sienna,34,3,11.0,111.0,100.0,zywiecki,5,4048.492182509264
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,20,Jażyniec,55.0,places-poland:12583,Jażyniec,301.5317210517172,manor,Jażyniec,62,2,5.0,5.0,100.0,wolsztynski,5,3960.1307462174072
+poznanskie,Bydgoszcz,III. Obszary dworskie,p-025,85,Osowiec,170.0,places-poland:25220,Osówiec,300.91024897530696,manor,Osowiec,17,2,18.0,13.0,100.0,bydgoski,5,3055.250409268167
+lwowskie,Przeworsk,II. Gminy,p-047,65,Niżatyce,560.0,places-poland:22936,Niżatyce,300.507096077366,rural,Niżatyce,51,3,11.0,111.0,100.0,przeworski,5,3042.7455291099864
+lwowskie,Kolbuszowa,II. Gminy,p-031,27,Kolbuszowa Dolna,1321.0,places-poland:14923,Kolbuszowa Dolna,299.73368525114563,rural,Kolbuszowa Dolna,41,3,255.0,255.0,100.0,kolbuszowski,5,5815.464818350978
+krakowskie,Kraków,II. Gminy,p-034,29,Grębałów,327.0,places-poland-parts:48294,Grębałów,299.59288844487867,rural,Grębałów,23,3,60.0,60.0,100.0,krakowski,4,2874.784976637939
+krakowskie,Bochnia,II. Gminy,p-020,42,Lapczyca,1606.0,places-poland:42714,Łapczyca,299.1103760151675,rural,Łapczyca,15,3,74.0,274.0,100.0,bochenski,5,2888.0600066767947
+pomorskie,Świecie,II. Gminy,p-064,20,Sulnówko,415.0,places-poland:34610,Sulnówko,298.82949975108016,rural,Sulnówko,85,2,59.0,59.0,100.0,swiecki,5,3445.472373493
+krakowskie,Spisz,II. Gminy,p-050,24,Lapszę Wyźne,602.0,places-poland:42728,Łapsze Wyżne,297.4602086726293,rural,Łapsze Wyżne,30,3,1305.0,130.0,100.0,nowotarski,5,4947.710807054003
+krakowskie,Gorlice,II. Gminy,p-029,48,Sokół,723.0,places-poland-parts:22894,Sokół,297.38862301136254,rural,Sokół,20,3,129.0,129.0,100.0,gorlicki,5,3722.223724642975
+poznanskie,Inowrocław,III. Obszary dworskie,p-044,21,Rucewo,279.0,places-poland:30075,Rucewo,296.4451701750494,manor,Rucewo,25,2,13.0,13.0,100.0,inowroclawski,5,3186.4838435910347
+lwowskie,Krosno,II. Gminy,p-032,30,Głowienka,1421.0,places-poland:10827,Głowienka,295.7914643712527,rural,Głowienka,42,3,273.0,273.0,100.0,krosnienski,5,4540.228538293582
+poznanskie,Oborniki,III. Obszary dworskie,p-077,42,Gorzewo,452.0,places-poland:9170,Gorzewo,295.6019833798292,manor,Gorzewo,44,2,18.0,18.0,100.0,obornicki,5,5129.415386351513
+krakowskie,Limanowa,II. Gminy,p-036,6,Piekiełko,457.0,places-poland:26071,Piekiełko,295.1021866183867,rural,Piekiełko,25,3,851.0,85.0,100.0,limanowski,5,2706.1157115061956
+poznanskie,Rawicz,II. Gminy,p-101,18,Ostrobudki,231.0,places-poland:24999,Ostrobudki,294.6539481923025,rural,Ostrobudki,50,2,31.0,31.0,100.0,rawicki,5,2693.761301137995
+poznanskie,Rawicz,II. Gminy,p-101,76,Wydawy,492.0,places-poland:39727,Wydawy,293.2082285911375,rural,Wydawy,50,2,77.0,77.0,100.0,rawicki,5,3996.688553857258
+krakowskie,Grybów,II. Gminy,p-031,6,Siolkowa,1305.0,places-poland:31857,Siołkowa,292.7667785618465,rural,Siołkowa,29,3,240.0,240.0,100.0,nowosadecki,5,3535.5176710221094
+poznanskie,Kościan,II. Gminy,p-054,1,Katarzynin,108.0,places-poland:14006,Katarzynin,292.0739018250953,rural,Katarzynin,31,2,13.0,13.0,100.0,koscianski,5,4437.96756240365
+poznanskie,Witkowo,II. Gminy,p-134,51,Kąpiel __,89.0,places-poland:17823,Kąpiel,291.92572616853596,rural,Kąpiel,20,2,9.0,9.0,100.0,gnieznienski,5,3849.542571694225
+krakowskie,Wadowice,II. Gminy,p-053,33,Stanisław Górny,818.0,places-poland:32905,Stanisław Górny,290.49039862427884,rural,Stanisław Górny,34,3,159.0,159.0,100.0,wadowicki,5,3666.1079796531612
+pomorskie,Sępolno,III. Obszary dworskie,p-056,49,Karolewo,124.0,places-poland:49389,Karolewo,289.4845112242252,manor,Karolewo,82,2,13.0,13.0,100.0,sepolenski,5,4515.702724798327
+krakowskie,Jasło,II. Gminy,p-031,31,Brzyszczki,585.0,places-poland-parts:50257,Brzyszczki,287.54537997439905,rural,brzyszczki,21,3,113.0,113.0,100.0,jasielski,5,3080.3760381942593
+pomorskie,Tuchola,II. Gminy,p-073,65,Brzozie,243.0,places-poland:3109,Brzozie,283.5225335756307,rural,Brzozie,89,2,36.0,36.0,100.0,tucholski,3,4860.573801619045
+poznanskie,Oborniki,II. Gminy,p-075,13,Długa Goślina,479.0,places-poland:7881,Długa Goślina,280.0534291350619,rural,Długa Goślina,43,2,67.0,67.0,100.0,obornicki,5,4415.299842386367
+pomorskie,Tczew,III. Obszary dworskie,p-069,58,Waćmierz,303.0,places-poland:37660,Waćmierz,278.05033827598743,manor,Waćmierz,87,2,17.0,17.0,100.0,tczewski,5,4652.31516791436
+krakowskie,Dąbrowa,II. Gminy,p-027,6,Samocice,1067.0,places-poland:31184,Samocice,277.6387171332825,rural,Samocice,19,3,22.0,221.0,100.0,dabrowski,3,3042.62092166968
+poznanskie,Żnin,II. Gminy,p-149,16,Kaczkowo ©.,240.0,places-poland:13208,Kaczkowo,277.2365483202637,rural,Kaczkowo,67,2,30.0,30.0,100.0,zninski,4,3825.5410680774844
+bialostockie,Białystok,(towns),p-025,6,Choroszcz,2405.0,places-poland:4599,Choroszcz,275.75996541917533,towns,Choroszcz,43,1,0.0,342.0,100.0,bialostocki,5,3043.437319563296
+lwowskie,Rzeszów,II. Gminy,p-052,36,Budziwój,1866.0,places-poland-parts:27957,Budziwój,274.37255085335863,rural,Budziwój,53,3,358.0,358.0,100.0,rzeszowski,5,5159.166995164623
+krakowskie,Nowy Sącz,II. Gminy,p-042,1,Wronowice,396.0,places-poland:39557,Wronowice,273.8885445812721,rural,Wronowice,29,3,58.0,58.0,100.0,nowosadecki,3,2864.323347059284
+poznanskie,Środa,I. Miasta,p-124,38,Zaniemyśl,1291.0,places-poland:41437,Zaniemyśl,271.95142888805174,towns,Zaniemyśl,55,2,135.0,135.0,100.0,sredzki,4,3667.447074426907
+lwowskie,Tarnobrzeg,II. Gminy,p-063,55,Sobów,1369.0,places-poland-parts:49806,Sobów,271.4600891538322,rural,Sobów,59,3,286.0,286.0,100.0,tarnobrzeski,5,4900.441723170862
+krakowskie,Podgórze,II. Gminy,p-048,3,Kulerzów,184.0,places-poland:17443,Kulerzów,271.0634033360384,rural,Kulerzów,23,3,36.0,36.0,100.0,krakowski,5,3770.6440188899633
+poznanskie,Mogilno,II. Gminy,p-069,33,Ostrowite,240.0,places-poland:25034,Ostrowite,267.8351789774723,rural,Ostrowite,39,2,31.0,31.0,100.0,mogilenski,4,3685.1477645712357
+poznanskie,Wyrzysk,I. Miasta,p-143,13,Wysoka,1328.0,places-poland:39968,Wysoka,267.3079879552964,towns,Wysoka,64,2,174.0,174.0,100.0,wyrzyski,5,3846.1119536624005
+lwowskie,Strzyżów,II. Gminy,p-061,47,Brzeżanka,599.0,places-poland:3080,Brzeżanka,267.2625467594352,rural,Brzeżanka,53,3,12.0,112.0,100.0,rzeszowski,4,5152.764752499032
+lwowskie,Kolbuszowa,II. Gminy,p-031,68,Wola Domatkowska,220.0,places-poland:63273,Wola Domatkowska,267.195840041546,rural,Wola Domatkowska,41,3,45.0,45.0,100.0,kolbuszowski,5,2757.4260437853877
+krakowskie,Wieliczka,II. Gminy,p-055,45,Ochmanów,243.0,places-poland:24106,Ochmanów,266.7894370382095,rural,Ochmanów,23,3,38.0,38.0,100.0,krakowski,5,2488.2336790829063
+krakowskie,Tarnów,II. Gminy,p-050,43,Chyszów,500.0,places-poland-parts:35810,Chyszów,265.37738919259994,rural,Chyszów,32,3,66.0,66.0,100.0,tarnowski,5,4395.246503865308
+krakowskie,Gorlice,II. Gminy,p-029,16,Kwiatoń,261.0,places-poland:17771,Kwiatoń,265.16167936167466,rural,Kwiatoń,20,3,4.0,47.0,100.0,gorlicki,5,5485.944787184929
+lwowskie,Cieszanów,II. Gminy,p-019,31,Borowa Góra,890.0,places-poland:2242,Borowa Góra,265.06689156309005,rural,Borowa Góra,45,3,17.0,157.0,100.0,lubaczowski,5,4477.613815120371
+pomorskie,Świecie,III. Obszary dworskie,p-067,19,Sulnowo,194.0,places-poland:34609,Sulnowo,264.49924045983437,manor,Sulnowo,86,2,8.0,8.0,100.0,swiecki,5,4354.046725547567
+krakowskie,Wieliczka,II. Gminy,p-056,2,Trąbki,583.0,places-poland:36729,Trąbki,263.7899312984564,rural,Trąbki,24,3,103.0,103.0,100.0,krakowski,5,2059.089506046789
+poznanskie,Gostyń,II. Gminy,p-036,51,Żytowiecko,509.0,places-poland:44614,Żytowiecko,258.67187814931077,rural,Żytowiecko,23,2,70.0,70.0,100.0,gostynski,5,3543.8439200002026
+poznanskie,Szamotuły,III. Obszary dworskie,p-111,26,Szczuczyn,347.0,places-poland:35043,Szczuczyn,258.56063006668853,manor,Szczuczyn,53,2,15.0,15.0,100.0,szamotulski,3,4350.984122315222
+poznanskie,Inowrocław,II. Gminy,p-041,78,Modliborzyce,321.0,places-poland:21437,Modliborzyce,258.04703209399395,rural,Modliborzyce,24,2,47.0,47.0,100.0,inowroclawski,5,4227.520135289977
+pomorskie,Toruń,III. Obszary dworskie,p-072,75,Nawra,535.0,places-poland:22456,Nawra,257.59186560095526,manor,Nawra,89,2,24.0,24.0,100.0,torunski,3,3959.2021761508945
+krakowskie,Biała,II. Gminy,p-019,12,Bystra,1152.0,places-poland:3772,Bystra,255.66477604533853,rural,Bystra,14,3,161.0,151.0,100.0,bialski,4,4734.01028760197
+krakowskie,Myślenice,II. Gminy,p-039,44,Krzywaczka,1097.0,places-poland:17003,Krzywaczka,253.89384459087884,rural,Krzywaczka,26,3,199.0,199.0,100.0,myslenicki,4,3452.0347065769042
+krakowskie,Kraków,II. Gminy,p-034,14,Chełm,402.0,places-poland-parts:1181,Chełm,252.374643514291,rural,Chełm,22,3,80.0,80.0,100.0,krakowski,5,3050.505274409266
+poznanskie,Wągrowiec,I. Miasta,p-128,66,Mieścisko,1317.0,places-poland:20941,Mieścisko,250.50006893397824,towns,Mieścisko,59,2,103.0,103.0,100.0,wagrowiecki,5,4193.117004343293
+krakowskie,Pilzno,II. Gminy,p-046,32,Przeczyca.,653.0,places-poland:27948,Przeczyca,249.09313171840782,rural,Przeczyca,22,3,118.0,118.0,100.0,jasielski,5,4247.728849407905
+poznanskie,Mogilno,II. Gminy,p-069,0,Lubiń,257.0,places-poland:19270,Lubiń,248.18286750096692,rural,Lubiń,38,2,26.0,26.0,100.0,mogilenski,5,4185.576341125051
+poznanskie,Odolanów,III. Obszary dworskie,p-082,6,Zacharzew,112.0,places-poland:40872,Zacharzew,244.44232852997317,manor,Zacharzew,46,2,0.0,5.0,100.0,ostrowski,4,3135.1018406875733
+poznanskie,Szamotuły,III. Obszary dworskie,p-110,19,Kikowo,219.0,places-poland:14359,Kikowo,243.5997908352056,manor,Kikowo,52,2,9.0,9.0,100.0,szamotulski,3,4283.726206351203
+krakowskie,Mielec,II. Gminy,p-038,24,Tuszów Narodowy,955.0,places-poland:36938,Tuszów Narodowy,243.52411766272212,rural,TuszówNarodowy,26,3,201.0,201.0,100.0,mielecki,5,3627.594744099678
+krakowskie,Jasło,II. Gminy,p-032,58,Dzielec,222.0,places-poland:7060,Dzielec,242.76498259607285,rural,Dzielec,21,3,445.0,44.0,100.0,jasielski,5,4762.016617373662
+krakowskie,Brzesko,II. Gminy,p-024,17,Bieśńik,271.0,places-poland:1516,Bieśnik,242.44458031364465,rural,Bieśnik,16,3,50.0,50.0,100.0,brzeski,5,3285.985338381701
+krakowskie,Gorlice,II. Gminy,p-028,47,Wójtowa,1338.0,places-poland:40137,Wójtowa,238.01536149874875,rural,Wójtowa,20,3,256.0,256.0,100.0,gorlicki,3,4861.875482954
+pomorskie,Chełmno,II. Gminy,p-020,24,Borówno,197.0,places-poland:2454,Borówno,235.35764899006062,rural,Borówno,70,2,22.0,22.0,100.0,chelminski,3,3456.367811820917
+lwowskie,Rzeszów,II. Gminy,p-052,24,Biala,1216.0,places-poland-parts:31348,Biała,232.06182264187498,rural,Biała,53,3,218.0,248.0,100.0,rzeszowski,5,5330.103284158411
+krakowskie,Podgórze,II. Gminy,p-047,53,Chorowice,463.0,places-poland:4602,Chorowice,231.94351658026272,rural,Choro wice,22,3,76.0,76.0,100.0,krakowski,5,2973.956879686124
+pomorskie,Lubawa,II. Gminy,p-049,11,Lipinki,1029.0,places-poland:18816,Lipinki,230.70825667848214,rural,Lipinki,79,2,123.0,123.0,100.0,lubawski,4,5058.952883657796
+krakowskie,Nowy Targ,II. Gminy,p-044,45,Krauszów,382.0,places-poland:16510,Krauszów,230.0803749382665,rural,Krauszów,30,3,98.0,98.0,100.0,nowotarski,5,4044.267002786616
+poznanskie,Leszno,II. Gminy,p-062,19,Lasocice,615.0,places-poland:18241,Lasocice,228.78195276491218,rural,Lasocice,36,2,102.0,102.0,100.0,leszczynski,5,3778.6377310762878
+poznanskie,Kościan,I. Miasta,p-053,27,Czempiń,2054.0,places-poland:5697,Czempiń,228.19015661823732,towns,Czempiń,30,2,173.0,172.0,100.0,koscianski,5,4208.738433451127
+krakowskie,Limanowa,II. Gminy,p-035,55,Koszary,545.0,places-poland:15761,Koszary,227.13824228045118,rural,Koszary,24,3,93.0,93.0,100.0,limanowski,5,2943.316060267861
+krakowskie,Dąbrowa,II. Gminy,p-026,55,Kuzie,124.0,places-poland:17658,Kuzie,223.99418154357946,rural,Kuzie,18,3,24.0,24.0,100.0,dabrowski,5,3342.6945907771897
+bialostockie,Łomża,(towns),p-063,55,Zambrów,6160.0,places-poland:41380,Zambrów,223.72609500981773,towns,Zambrów,45,1,487.0,487.0,100.0,lomzynski,5,3653.0369295415458
+pomorskie,Lubawa,II. Gminy,p-050,41,Wery,74.0,places-poland:37741,Wery,223.35390145694154,rural,Wery,73,2,0.0,11.0,100.0,dzialdowski,4,2590.240156101424
+krakowskie,Pilzno,II. Gminy,p-046,22,Głobikówka,317.0,places-poland:10777,Głobikówka,223.26838717367326,rural,Głobikówka,21,3,56.0,56.0,100.0,jasielski,4,3426.437984520733
+poznanskie,Strzelno,III. Obszary dworskie,p-106,31,Lachmirowice,375.0,places-poland:18117,Lachmirowice,222.12784415839212,manor,Lachmirowice,40,2,22.0,22.0,100.0,mogilenski,3,2901.3397528006694
+lwowskie,Brzozów,II. Gminy,p-019,13,Wydrna,904.0,places-poland:39734,Wydrna,221.1268040228748,rural,Wydrna,36,3,173.0,173.0,100.0,brzozowski,5,4737.538804467219
+krakowskie,Gorlice,II. Gminy,p-029,26,Mszanka,786.0,places-poland:21889,Mszanka,219.77423801995414,rural,Mszanka,20,3,143.0,143.0,100.0,gorlicki,5,4348.66760866425
+poznanskie,Kępno,III. Obszary dworskie,p-052,28,Myjomice,198.0,places-poland:21972,Myjomice,218.20317156817978,manor,Myjomice,30,2,11.0,11.0,100.0,kepinski,4,3833.975276290237
+lwowskie,Cieszanów,II. Gminy,p-020,11,Nowiny Horynieckie,542.0,places-poland:23628,Nowiny Horynieckie,218.06741137265965,rural,Nowiny Horynieckie,45,3,113.0,113.0,100.0,lubaczowski,4,6201.8595783619285
+lwowskie,Krosno,II. Gminy,p-032,58,Miejsce Piastowe,1341.0,places-poland:20806,Miejsce Piastowe,215.81729219861944,rural,Miejsce Piastowe,42,3,229.0,229.0,100.0,krosnienski,5,5319.261643564415
+krakowskie,Chrzanów,II. Gminy,p-025,15,Mętków,762.0,places-poland:22127,Mętków,215.64775949930376,rural,Mętków,18,3,1585.0,153.0,100.0,chrzanowski,4,5254.186068946106
+lwowskie,Tarnobrzeg,I. Miasta,p-062,52,"Rozwadów, m-ko",2700.0,places-poland-parts:39828,Rozwadów,212.48496998476745,towns,Rozwadów (m-ko),58,3,3051.0,305.0,100.0,tarnobrzeski,3,3710.5974423404405
+poznanskie,Września,II. Gminy,p-141,7,Psary Małe,108.0,places-poland:28446,Psary Małe,211.54866192847274,rural,Psary Małe,63,2,13.0,13.0,100.0,wrzesinski,3,2743.734075260345
+poznanskie,Leszno,II. Gminy,p-062,64,Woalkowo,36.0,places-poland:39414,Wolkowo,210.64135985108078,rural,Wolkowo,36,2,6.0,6.0,93.33333333333333,leszczynski,5,2928.3516218153823
+poznanskie,Gniezno,III. Obszary dworskie,p-034,54,Myszki,188.0,places-poland:21998,Myszki,209.64537848755177,manor,Myszki,21,2,13.0,13.0,100.0,gnieznienski,5,2906.4627934100927
+krakowskie,Bochnia,II. Gminy,p-020,21,Chrostowa,522.0,places-poland:4709,Chrostowa,208.58763768405368,rural,Chrostowa,15,3,93.0,93.0,100.0,bochenski,5,2452.675953802024
+lwowskie,Dobromiil,II. Gminy,p-021,65,Liskowate,1541.0,places-poland:19049,Liskowate,207.30761452239256,rural,Liskowate,37,3,255.0,255.0,100.0,dobromilski,4,6458.398912137
+krakowskie,Bochnia,II. Gminy,p-022,14,Pogwizdów,755.0,places-poland:27083,Pogwizdów,206.1738536908298,rural,Pogwizdów,15,3,136.0,136.0,100.0,bochenski,5,3461.131937772996
+lwowskie,Krosno,II. Gminy,p-032,63,Niżna Łąka,292.0,places-poland:22937,Niżna Łąka,204.00869910473472,rural,Niżna Łąka,42,3,6.0,61.0,100.0,krosnienski,5,4676.0553690717215
+poznanskie,Inowrocław,III. Obszary dworskie,p-044,63,Wybranowo,309.0,places-poland:39692,Wybranowo,203.95785033735575,manor,Wybranowo,25,2,12.0,12.0,100.0,inowroclawski,5,2616.0378486139202
+krakowskie,Brzesko,II. Gminy,p-023,14,Wokowice,624.0,places-poland:38984,Wokowice,203.6793961535186,rural,Wokowice,17,3,1386.0,138.0,100.0,brzeski,4,3256.4136933619056
+poznanskie,Środa,II. Gminy,p-126,6,Starczanowo,170.0,places-poland:33181,Starczanowo,201.85212961589505,rural,Starczanowo,55,2,24.0,24.0,100.0,sredzki,5,3667.619933856043
+krakowskie,Nowy Targ,II. Gminy,p-045,3,Skrzypne,505.0,places-poland:32192,Skrzypne,200.8854862012168,rural,Skrzypnę,30,3,108.0,108.0,100.0,nowotarski,5,5490.309667566712
+poznanskie,Bydgoszcz,III. Obszary dworskie,p-026,58,Strzelewo,516.0,places-poland:34188,Strzelewo,200.59975834499625,manor,Strzelewo,17,2,26.0,26.0,100.0,bydgoski,3,4013.576912896331
+poznanskie,Pleszew,II. Gminy,p-091,27,Karsy _,456.0,places-poland:13896,Karsy,199.29662835118725,rural,Karsy,26,2,62.0,62.0,100.0,jarocinski,4,2914.8942129859606
+lwowskie,Sanok,II. Gminy,p-056,64,Sanoczek,615.0,places-poland:31233,Sanoczek,197.9093890310199,rural,Sanoczek,56,3,3.0,113.0,100.0,sanocki,5,3119.5803618157374
+krakowskie,Kraków,II. Gminy,p-034,24,Dojazdów,388.0,places-poland:6412,Dojazdów,197.4443896323832,rural,Dojazdów,23,3,55.0,55.0,100.0,krakowski,3,2826.2284462994285
+poznanskie,Nowy Tomyśl,II. Gminy,p-073,27,Wymyślanka,106.0,places-poland:39883,Wymyślanka,196.5285902348217,rural,Wymyślanka,42,2,14.0,14.0,100.0,nowotomyski,5,5379.75949696785
+krakowskie,Kraków,II. Gminy,p-034,39,Koćmyrzów,431.0,places-poland:14861,Kocmyrzów,194.0922152611208,rural,Koćmyrzów,23,3,62.0,62.0,100.0,krakowski,3,2755.115401273364
+pomorskie,Chełmno,III. Obszary dworskie,p-023,6,Stablewice,322.0,places-poland:32865,Stablewice,193.9065830441551,manor,Stablewice,71,2,19.0,19.0,100.0,chelminski,5,3275.8446699187325
+krakowskie,Nowy Sącz,II. Gminy,p-040,19,Muszynka,552.0,places-poland:21956,Muszynka,192.62826899190705,rural,Muszynka,28,3,102.0,102.0,100.0,nowosadecki,3,8828.948097160779
+poznanskie,Szamotuły,III. Obszary dworskie,p-109,80,Gaj Mały,223.0,places-poland:8368,Gaj Mały,191.6712810243488,manor,Gaj Mały,52,2,13.0,13.0,100.0,szamotulski,3,4013.216215563938
+krakowskie,Limanowa,II. Gminy,p-036,26,Szczawa,845.0,places-poland:34910,Szczawa,191.13453978680084,rural,Szczawa,25,3,160.0,160.0,100.0,limanowski,4,6651.946278772003
+poznanskie,Poznań,II. Gminy,p-097,58,Fabjanowo,837.0,places-poland-parts:13780,Fabianowo,190.45814368876816,rural,Fabianowo,47,2,69.0,69.0,88.88888888888889,poznanski,5,2773.2897375709695
+krakowskie,Kraków,II. Gminy,p-034,67,Przeginia Narodowa,567.0,places-poland:27991,Przeginia Narodowa,189.7152854647224,rural,Przeginia Narodowa,23,3,136.0,136.0,100.0,krakowski,5,3256.135858650811
+pomorskie,Sępolno,II. Gminy,p-055,28,Mała Cerkwica,801.0,places-poland:20357,Mała Cerkwica,185.59807769692313,rural,Mała Cerkwica,82,2,116.0,116.0,100.0,sepolenski,4,5147.530612601195
+krakowskie,Nowy Sącz,II. Gminy,p-042,32,Kadcza,594.0,places-poland:13235,Kadcza,184.74335786765718,rural,Kadcza,28,3,105.0,105.0,100.0,nowosadecki,5,2574.7046504322966
+lwowskie,Nisko,II. Gminy,p-043,46,Dąbrowica,447.0,places-poland:7478,Dąbrowica,183.35897086256682,rural,Dąbrowica,48,3,64.0,64.0,100.0,nizanski,4,4759.880003009255
+poznanskie,Szubin,III. Obszary dworskie,p-115,23,Kołaczkowo,128.0,places-poland:16158,Kołaczkowo,183.04948540636084,manor,Kołaczkowo,54,2,12.0,12.0,100.0,szubinski,4,4021.6373823092576
+krakowskie,Nowy Sącz,II. Gminy,p-042,44,Moszczenica Niżna,558.0,places-poland:21739,Moszczenica Niżna,182.29820288488708,rural,Moszczenica Niżna,28,3,96.0,96.0,100.0,nowosadecki,5,3144.6658823599337
+poznanskie,Wyrzysk,II. Gminy,p-145,33,Tuszkowo,56.0,places-poland:36927,Tuszkowo,180.59153072802292,rural,Tuszkowo,65,2,2.0,7.0,100.0,wyrzyski,4,3957.485355420385
+poznanskie,Szubin,II. Gminy,p-114,29,Szaradowo,217.0,places-poland:34865,Szaradowo,179.8575508937971,rural,Szaradowo,54,2,21.0,21.0,100.0,szubinski,5,4019.660995496648
+poznanskie,Żnin,III. Obszary dworskie,p-151,30,Uścikowo,201.0,places-poland:47724,Uścikowo,177.14222424114647,manor,Uścikowo,68,2,10.0,10.0,100.0,zninski,4,3885.690164017252
+poznanskie,Żnin,III. Obszary dworskie,p-151,15,Śielec,348.0,places-poland:31587,Sielec,177.03673671630708,manor,Sielec,68,2,19.0,19.0,100.0,zninski,5,3493.8613723705316
+krakowskie,Tarnów,I. Miasta,p-050,33,"Tarnów, m-to",35347.0,places-poland:36024,Tarnów,176.02427270497648,towns,Tarnów,32,3,2184.0,2184.0,100.0,tarnowski,5,4686.034579419454
+poznanskie,Odolanów,II. Gminy,p-080,22,Kałkowskie *,461.0,places-poland:14139,Kałkowskie,175.89336926972715,rural,Kałkowskie,45,2,75.0,75.0,100.0,ostrowski,5,5046.84655048197
+krakowskie,Oświęcim,II. Gminy,p-046,0,Podolsze,965.0,places-poland:26917,Podolsze,174.94062183778462,rural,Podolsze,33,3,185.0,185.0,100.0,wadowicki,4,4020.527113219272
+poznanskie,Wyrzysk,III. Obszary dworskie,p-147,48,Śmielin,388.0,places-poland:43706,Śmielin,172.9857795040065,manor,Smielin,66,2,13.0,13.0,100.0,wyrzyski,5,3648.7529144382374
+poznanskie,Środa,III. Obszary dworskie,p-127,20,Iwno,772.0,places-poland:11490,Iwno,172.7077288840862,manor,Iwno,56,2,41.0,41.0,100.0,sredzki,5,3057.261113745817
+pomorskie,Lubawa,II. Gminy,p-050,59,Zwiniarz,488.0,places-poland:42431,Zwiniarz,172.29947483753264,rural,Zwiniarz,79,2,37.0,57.0,100.0,lubawski,3,4367.744644108882
+pomorskie,Kartuzy,II. Gminy,p-039,21,Mściszewice,941.0,places-poland:22246,Mściszewice,171.4081656503288,rural,Mściszewice,76,2,98.0,98.0,100.0,kartuski,5,5808.189594638676
+krakowskie,Nowy Sącz,II. Gminy,p-040,24,"Tylicz, m-ko",1255.0,places-poland:37018,Tylicz,170.33935771308438,rural,Tylicz,29,3,264.0,264.0,100.0,nowosadecki,5,6328.930401654501
+lwowskie,Kolbuszowa,II. Gminy,p-031,37,Markowizna,402.0,places-poland:20135,Markowizna,169.05190633205578,rural,Markowizna,41,3,79.0,79.0,100.0,kolbuszowski,4,5955.637032932628
+krakowskie,Bochnia,I. Miasta,p-020,4,"Bochnia, m-to",11014.0,places-poland:1751,Bochnia,168.97304261991323,towns,Bochnia,14,3,1305.0,1305.0,100.0,bochenski,5,3078.6864778005465
+krakowskie,Bochnia,II. Gminy,p-021,30,Szczytniki,598.0,places-poland:35090,Szczytniki,168.45703696435737,rural,Szczytniki,15,3,108.0,103.0,100.0,bochenski,3,2406.816107466371
+krakowskie,Oświęcim,II. Gminy,p-045,46,Włosienica,695.0,places-poland:40687,Włosienica,168.047909087398,rural,Włosienica,14,3,119.0,119.0,100.0,bialski,3,4874.797962054915
+poznanskie,Wolsztyn,II. Gminy,p-138,69,Wroniawy,647.0,places-poland:39542,Wroniawy,164.12113218077747,rural,Wroniawy,62,2,111.0,111.0,100.0,wolsztynski,5,3353.033426208461
+krakowskie,Kraków,II. Gminy,p-034,4,Bolechowice,819.0,places-poland:1988,Bolechowice,163.80182341677607,rural,Bolechowice,22,3,133.0,133.0,100.0,krakowski,4,2762.6895559954887
+poznanskie,Rawicz,II. Gminy,p-102,2,Zawady,281.0,places-poland:41689,Zawady,163.70452775711618,rural,Zawady,50,2,43.0,43.0,100.0,rawicki,5,2293.167278550884
+krakowskie,Jasło,II. Gminy,p-033,1,Mrukowa,391.0,places-poland:21865,Mrukowa,163.61746557288944,rural,Mrukowa,21,3,834.0,83.0,100.0,jasielski,5,3435.727367721277
+pomorskie,Chojnice,II. Gminy,p-026,51,Windorp,170.0,places-poland:38508,Windorp,163.37012912630644,rural,Windorp,72,2,17.0,17.0,100.0,chojnicki,3,4782.171458252821
+krakowskie,Chrzanów,II. Gminy,p-026,24,Siedlec,561.0,places-poland:31470,Siedlec,162.4045669126648,rural,Siedlec,18,3,80.0,80.0,100.0,chrzanowski,5,3766.379213592438
+lwowskie,Lisko,II. Gminy,p-035,63,Zawoż,460.0,places-poland:41790,Zawóz,160.86168351995505,rural,Zawóz,44,3,69.0,69.0,100.0,leski,5,3897.4850527595872
+pomorskie,Gniew,II. Gminy,p-031,40,Polskie Gronowo,275.0,places-poland:27245,Polskie Gronowo,160.82572600725214,rural,Polskie Gronowo,87,2,8.0,48.0,100.0,tczewski,5,5121.752031241849
+poznanskie,Koźmin,II. Gminy,p-057,37,Polskie Olędry,648.0,places-poland:27246,Polskie Olędry,160.7520373750092,rural,Polskie Olędry,34,2,89.0,89.0,100.0,krotoszynski,5,3891.2714548028152
+lwowskie,Dobromiil,II. Gminy,p-021,60,Leszczawa Dolna,1067.0,places-poland:18440,Leszczawa Dolna,160.50952742131727,rural,Leszczawa Dolna,37,3,223.0,223.0,100.0,dobromilski,5,4440.767258350115
+pomorskie,Wejherowo,II. Gminy,p-079,50,Bolszewo,661.0,places-poland:2043,Bolszewo,159.7309478704104,rural,Bolszewo,80,2,62.0,62.0,100.0,morski,4,5341.845075197714
+pomorskie,Tczew,II. Gminy,p-068,5,Brzusce,476.0,places-poland:3203,Brzuśce,158.36129135686483,rural,Brzusce,86,2,48.0,48.0,100.0,tczewski,5,4294.356807197509
+poznanskie,Poznań,II. Gminy,p-098,45,Ślupia,244.0,places-poland:35829,Słupia,158.27503520207847,rural,Słupia,48,2,36.0,35.0,100.0,poznanski,4,3775.801630976931
+pomorskie,Świecie,II. Gminy,p-061,29,Bratwin,280.0,places-poland:2577,Bratwin,157.45735085865002,rural,Bratwin,84,2,36.0,36.0,100.0,swiecki,5,3870.300101076927
+krakowskie,Tarnów,II. Gminy,p-051,22,Ostrów,233.0,places-poland:25123,Ostrów,157.19954710924512,rural,Ostrów,32,3,47.0,47.0,100.0,tarnowski,4,3035.7191253871824
+pomorskie,Tuchola,III. Obszary dworskie,p-075,46,Łyskowo,146.0,places-poland:43335,Łyskowo,157.15793003501926,manor,Łyskowo,90,2,4.0,11.0,100.0,tucholski,5,6074.720279786454
+poznanskie,Września,II. Gminy,p-140,41,Graboszewo,317.0,places-poland:9599,Graboszewo,157.0547386903059,rural,Graboszewo,63,2,37.0,37.0,100.0,wrzesinski,3,3419.8705619601524
+lwowskie,Lisko,II. Gminy,p-035,27,Solinka,521.0,places-poland:32667,Solinka,156.77519280444577,rural,Solinka,44,3,9.0,90.0,100.0,leski,5,5791.638657744381
+poznanskie,Kościan,II. Gminy,p-054,32,Nacław,404.0,places-poland:22266,Nacław,156.53032138196855,rural,Nacław,31,2,52.0,52.0,100.0,koscianski,4,3623.616963432826
+krakowskie,Ropczyce,II. Gminy,p-049,57,Wolica Piaskowa,701.0,places-poland-parts:24218,Wolica Piaskowa,156.0410281023939,rural,Wolica Piaskowa,31,3,141.0,141.0,100.0,ropczycki,5,3141.3120418743697
+poznanskie,Bydgoszcz,II. Gminy,p-023,2,Kruszyn,219.0,places-poland:16741,Kruszyn,155.8162308904581,rural,Kruszyn,16,2,324.0,32.0,100.0,bydgoski,5,3894.6965744996646
+krakowskie,Limanowa,II. Gminy,p-036,63,Niedźwiedź,676.0,places-poland:22625,Niedźwiedź,154.98238782434234,rural,Niedźwiedź,25,3,122.0,122.0,100.0,limanowski,5,4697.174878811536
+krakowskie,Nowy Sącz,II. Gminy,p-042,54,Popowice,326.0,places-poland:27392,Popowice,154.74455335418486,rural,Popowice,28,3,53.0,53.0,100.0,nowosadecki,5,3185.217787296745
+pomorskie,Gniew,II. Gminy,p-030,69,Cieple,188.0,places-poland:5115,Ciepłe,150.69906276093704,rural,Ciepłe,86,2,22.0,22.0,100.0,tczewski,5,3634.2071571497736
+pomorskie,Wąbrzeźno,II. Gminy,p-077,59,Pływaczewo,602.0,places-poland:28855,Pływaczewo,150.43682008888618,rural,Pływaczewo,91,2,86.0,86.0,100.0,wabrzeski,5,4657.498294987555
+krakowskie,Brzesko,II. Gminy,p-022,56,Jurków,731.0,places-poland:12976,Jurków,149.90372980788536,rural,Jurków,16,3,1463.0,146.0,100.0,brzeski,5,3342.0252410623452
+pomorskie,Chełmno,II. Gminy,p-021,13,Małe Łunawy,262.0,places-poland:20431,Małe Łunawy,147.53988909061587,rural,Małe Łunawy,70,2,55.0,55.0,100.0,chelminski,5,4251.737666718796
+lwowskie,Brzozów,II. Gminy,p-019,1,Turze Pole,565.0,places-poland:36901,Turze Pole,147.38701752315308,rural,Turze Pole,36,3,116.0,116.0,100.0,brzozowski,5,3747.1305439189
+krakowskie,Jasło,II. Gminy,p-032,30,Tarnowiec,732.0,places-poland:36002,Tarnowiec,146.71746716975946,rural,Tarnowiec,22,3,144.0,144.0,100.0,jasielski,5,2527.4720783686116
+lwowskie,Sanok,II. Gminy,p-055,66,Głębokie,721.0,places-poland:10939,Głębokie,146.4291969466849,rural,Głębokie,56,3,134.0,134.0,100.0,sanocki,5,4168.643979252894
+poznanskie,Koźmin,II. Gminy,p-057,5,Kaczagórka,169.0,places-poland:13193,Kaczagórka,145.75076214531217,rural,Kaczagórka,34,2,22.0,22.0,100.0,krotoszynski,4,3666.0512635708824
+lwowskie,Strzyżów,II. Gminy,p-062,20,Oparówka,428.0,places-poland:24570,Oparówka,145.5527364802889,rural,Oparówka,42,3,992.0,99.0,100.0,krosnienski,3,4831.650612579073
+poznanskie,Wągrowiec,II. Gminy,p-130,0,Kiuszewo,184.0,places-poland:17645,Kuszewo,145.49298673525212,rural,Kuszewo,60,2,23.0,23.0,93.33333333333333,wagrowiecki,5,3324.639476737519
+poznanskie,Gniezno,II. Gminy,p-033,23,"Popowo ""Tomkowe",342.0,places-poland:27417,Popowo Tomkowe,144.89987678731788,rural,Popowo Tomkowe,20,2,50.0,50.0,100.0,gnieznienski,4,3343.005794641098
+krakowskie,Nowy Sącz,II. Gminy,p-040,14,Leluchów,358.0,places-poland:18356,Leluchów,144.53558957693232,rural,Leluchów,28,3,66.0,69.0,100.0,nowosadecki,5,9269.22140680013
+lwowskie,Krosno,II. Gminy,p-032,20,Cergowa,866.0,places-poland:4171,Cergowa,143.89144265436533,rural,Cergowa,42,3,194.0,194.0,100.0,krosnienski,5,2241.61327117585
+poznanskie,Śmigiel,III. Obszary dworskie,p-118,49,Jezierzyce,221.0,places-poland:12744,Jezierzyce,142.7534572371406,manor,Jezierzyce,33,2,12.0,12.0,100.0,koscianski,3,4807.25036938518
+pomorskie,Kościerzyna,II. Gminy,p-043,64,Grabówko,438.0,places-poland:9724,Grabówko,142.53078072192056,rural,Grabówko,77,2,70.0,70.0,100.0,koscierski,4,4548.121328836962
+krakowskie,Dąbrowa,II. Gminy,p-027,18,"Szczucin, m-ko",1358.0,places-poland:35039,Szczucin,142.43142699832865,rural,Szczucin (m-ko),19,3,190.0,190.0,100.0,dabrowski,3,2405.3228654122536
+lwowskie,Brzozów,II. Gminy,p-018,68,Przysietnica,2267.0,places-poland:28287,Przysietnica,142.35688476932546,rural,Przysietnica,36,3,479.0,479.0,100.0,brzozowski,5,6096.850002834811
+poznanskie,Mogilno,III. Obszary dworskie,p-070,64,Kunowo,253.0,places-poland:17502,Kunowo,141.9983687341677,manor,Kunowo,40,2,13.0,13.0,100.0,mogilenski,4,2975.0714907550373
+lwowskie,Nisko,II. Gminy,p-044,17,Stróża,556.0,places-poland-parts:24851,Stróża,140.8823690783036,rural,Stróża,49,3,78.0,78.0,100.0,nizanski,4,4665.145759733993
+poznanskie,Oborniki,II. Gminy,p-076,25,Podlesie,150.0,places-poland:26838,Podlesie,140.42735426231678,rural,Podlesie,43,2,29.0,29.0,100.0,obornicki,3,6225.980545283331
+poznanskie,Grodzisk,II. Gminy,p-038,54,Dobra,98.0,places-poland:6244,Dobra,140.16149168647115,rural,Dobra,41,2,14.0,14.0,100.0,nowotomyski,3,3513.500171869191
+pomorskie,Świecie,II. Gminy,p-061,22,Biechowo,123.0,places-poland:1256,Biechowo,138.97656710173246,rural,Biechowo,84,2,225.0,22.0,100.0,swiecki,5,3807.440235286838
+poznanskie,Inowrocław,II. Gminy,p-042,34,Szpital,248.0,places-poland:35294,Szpital,138.73855256125944,rural,Szpital,24,2,33.0,33.0,100.0,inowroclawski,5,4514.004845221542
+krakowskie,Żywiec,II. Gminy,p-057,29,Lękawica,1139.0,places-poland:43532,Łękawica,138.17389121648458,rural,Łękawica,34,3,202.0,202.0,100.0,zywiecki,5,3287.448799131392
+poznanskie,Śrem,II. Gminy,p-120,26,Dziećmierowo,225.0,places-poland:7190,Dziećmierowo,138.06149785276804,rural,Dziećmierowo,57,2,30.0,30.0,100.0,sremski,3,3502.7370923126778
+pomorskie,Puck,II. Gminy,p-053,61,Werbłinia,445.0,places-poland:37719,Werblinia,137.8927712504619,rural,Werblinia,81,2,60.0,60.0,100.0,morski,5,4783.893402808774
+pomorskie,Chojnice,II. Gminy,p-026,8,Rolbik,167.0,places-poland:29753,Rolbik,136.41403300328534,rural,Rolbik,72,2,18.0,18.0,100.0,chojnicki,5,6773.992914187419
+krakowskie,Spisz,II. Gminy,p-050,19,Jurgów,648.0,places-poland:12964,Jurgów,136.10039749085007,rural,Jurgów,30,3,136.0,136.0,100.0,nowotarski,3,7094.937989469425
+poznanskie,Śrem,II. Gminy,p-120,69,Masłowo,396.0,places-poland:20288,Masłowo,135.70786824539906,rural,Masłowo,57,2,4.0,47.0,100.0,sremski,5,2729.7172795276856
+poznanskie,Gniezno,II. Gminy,p-033,81,Węgorzewo,293.0,places-poland:40549,Węgorzewo,135.5858061065648,rural,Węgorzewo,21,2,39.0,39.0,100.0,gnieznienski,4,3069.275276137734
+pomorskie,Chełmno,III. Obszary dworskie,p-022,12,Falęcin,391.0,places-poland:8118,Falęcin,135.39743832767218,manor,Falęcin,71,2,20.0,20.0,100.0,chelminski,3,4408.92634620999
+poznanskie,Poznań,III. Obszary dworskie,p-096,36,Kobylepole,748.0,places-poland-parts:31419,Kobyle Pole,134.2340554311425,manor,Kobylepole,49,2,35.0,35.0,100.0,poznanski,5,4026.382454510721
+krakowskie,Nowy Sącz,II. Gminy,p-041,44,Rdziostów,272.0,places-poland:29383,Rdziostów,133.61651699634078,rural,Rdziostów,29,3,458.0,45.0,100.0,nowosadecki,5,2638.5668251004004
+poznanskie,Inowrocław,III. Obszary dworskie,p-043,45,Kościelec,668.0,places-poland:16250,Kościelec,133.48299135113297,manor,Kościelec,25,2,42.0,42.0,100.0,inowroclawski,4,3463.360351743089
+krakowskie,Wieliczka,II. Gminy,p-055,54,Przewóz,575.0,places-poland-parts:23381,Przewóz,132.020835394213,rural,Przewóz,23,3,100.0,100.0,100.0,krakowski,3,3922.750619698669
+pomorskie,Grudziądz,II. Gminy,p-033,11,Bursztynowo,558.0,places-poland:3683,Bursztynowo,131.44485972550703,rural,Bursztynowo,74,2,7.0,71.0,100.0,grudziadzki,5,3756.3356077710255
+krakowskie,Gorlice,II. Gminy,p-029,1,Bodaki,99.0,places-poland:1776,Bodaki,128.29209210846926,rural,Bodaki,19,3,19.0,19.0,100.0,gorlicki,5,4231.706450033188
+pomorskie,Puck,III. Obszary dworskie,p-054,68,Tyłowo,179.0,places-poland:37080,Tyłowo,128.2531481316582,manor,Tyłowo,82,2,17.0,17.0,100.0,morski,5,5212.405237923741
+krakowskie,Grybów,II. Gminy,p-030,44,Cieniawa,682.0,places-poland:5094,Cieniawa,128.05897794028925,rural,Cieniawa,27,3,106.0,106.0,100.0,nowosadecki,5,4368.756125165838
+poznanskie,Chodzież,II. Gminy,p-028,58,Zacharzyn,639.0,places-poland:40875,Zacharzyn,127.66809119834856,rural,Zacharzyn,18,2,126.0,125.0,100.0,chodzieski,5,4000.657485958989
+poznanskie,Odolanów,II. Gminy,p-079,69,Gorzyce Małe,332.0,places-poland:9205,Gorzyce Małe,127.09473002143842,rural,Gorzyce Małe,45,2,49.0,49.0,100.0,ostrowski,4,3466.4451527961555
+pomorskie,Puck,III. Obszary dworskie,p-054,6,Kłanino ||.,166.0,places-poland:18007,Kłanino,127.0388688602393,manor,Kłanino,81,2,12.0,12.0,100.0,morski,5,3395.9206904664975
+lwowskie,Rzeszów,II. Gminy,p-052,62,Łąka,1286.0,places-poland:43398,Łąka,126.23730964180126,rural,Łąka,53,3,27.0,277.0,100.0,rzeszowski,4,3742.953913990895
+lwowskie,Kolbuszowa,II. Gminy,p-032,4,Zarębki,782.0,places-poland:41534,Zarębki,126.23042009849264,rural,Zarębki,42,3,134.0,134.0,100.0,kolbuszowski,5,5888.464565624896
+krakowskie,Wieliczka,II. Gminy,p-055,64,Stojowice,356.0,places-poland:33906,Stojowice,126.21738317502783,rural,Stojowice,27,3,63.0,63.0,100.0,myslenicki,4,3546.2134668907647
+pomorskie,Świecie,II. Gminy,p-064,43,Tuszyny,423.0,places-poland:36935,Tuszyny,125.0550149063118,rural,Tuszyny,85,2,58.0,58.0,100.0,swiecki,5,3908.7199200794707
+poznanskie,Września,II. Gminy,p-141,0,Ostrowo Kościelne,187.0,places-poland:25060,Ostrowo Kościelne,124.68663890288663,rural,Ostrowo Kościelne,63,2,29.0,29.0,100.0,wrzesinski,3,3440.686330637294
+krakowskie,Nowy Targ,II. Gminy,p-043,43,Huba,129.0,places-poland:11207,Huba,124.09093188257073,rural,Huba,30,3,22.0,22.0,100.0,nowotarski,4,4699.403071627541
+poznanskie,Grodzisk,II. Gminy,p-039,31,Terespotockie,345.0,places-poland:36177,Terespotockie,123.95035249195999,rural,Terespotockie,42,2,48.0,48.0,100.0,nowotomyski,5,3560.101479351798
+pomorskie,Sępolno,II. Gminy,p-055,37,Obodowo,188.0,places-poland:24032,Obodowo,123.9048776791111,rural,Obodowo,82,2,24.0,24.0,100.0,sepolenski,3,3744.2130499565674
+lwowskie,Nisko,II. Gminy,p-043,51,Groble,504.0,places-poland:9786,Groble,123.84737339200743,rural,Groble,48,3,92.0,92.0,100.0,nizanski,4,7195.046588985594
+pomorskie,Puck,II. Gminy,p-053,37,Starzyno,648.0,places-poland:33682,Starzyno,122.85925448994149,rural,Starzyno,81,2,73.0,73.0,100.0,morski,5,3530.31132303849
+lwowskie,Sanok,II. Gminy,p-056,18,Lipowiec,572.0,places-poland:46014,Lipowiec,120.39414207981045,rural,Lipowiec,56,3,113.0,113.0,100.0,sanocki,4,5735.41712025147
+krakowskie,Grybów,II. Gminy,p-031,1,Piorunka,397.0,places-poland:26292,Piorunka,119.48150101801045,rural,Piorunka,28,3,79.0,79.0,100.0,nowosadecki,3,4563.827516749493
+poznanskie,Szamotuły,II. Gminy,p-108,25,Nojewo,330.0,places-poland:22948,Nojewo,119.18548814960313,rural,Nojewo,51,2,46.0,46.0,100.0,szamotulski,5,3716.8940176440133
+krakowskie,Kraków,II. Gminy,p-035,10,Trojanowice,402.0,places-poland:36408,Trojanowice,118.57880514986124,rural,Trojanowice,24,3,66.0,66.0,100.0,krakowski,3,2330.9518671037044
+krakowskie,Gorlice,II. Gminy,p-028,30,Korczyna,265.0,places-poland:15496,Korczyna,118.47670214384615,rural,Korczyna,20,3,38.0,38.0,100.0,gorlicki,5,4557.546375772773
+poznanskie,Pleszew,III. Obszary dworskie,p-092,62,Karmin,493.0,places-poland:13777,Karmin,118.29714522253018,manor,Karmin,27,2,24.0,24.0,100.0,jarocinski,3,3208.8924560533683
+poznanskie,Oborniki,I. Miasta,p-074,49,Ryczywół,1228.0,places-poland:30596,Ryczywół,118.08590186782858,towns,Ryczywół,43,2,135.0,135.0,100.0,obornicki,5,6503.614624942368
+poznanskie,Września,II. Gminy,p-140,22,Budziłowo,352.0,places-poland:3498,Budziłowo,117.95772119461093,rural,Budziłowo,63,2,41.0,41.0,100.0,wrzesinski,3,3388.3866742392165
+poznanskie,Chodzież,II. Gminy,p-027,18,Brodna,505.0,places-poland:2614,Brodna,117.79337500833981,rural,Bródna,17,2,83.0,83.0,100.0,chodzieski,4,5301.604829332946
+krakowskie,Jasło,II. Gminy,p-032,53,Cieklin,1067.0,places-poland:5043,Cieklin,117.54798012317133,rural,Cieklin,21,3,213.0,213.0,100.0,jasielski,5,3413.3971297842236
+pomorskie,Świecie,II. Gminy,p-061,66,Czersk Świecki,567.0,places-poland:5787,Czersk Świecki,116.99247123683116,rural,Czersk Świecki,84,2,94.0,94.0,100.0,swiecki,4,6351.882371845765
+lwowskie,Kolbuszowa,II. Gminy,p-031,63,Turza,731.0,places-poland:36881,Turza,115.70703731599889,rural,Turza,41,3,146.0,146.0,100.0,kolbuszowski,4,5034.813459290381
+poznanskie,Międzychód,II. Gminy,p-066,22,Zatom Nowy,303.0,places-poland:41611,Zatom Nowy,115.08684719906412,rural,Zatom Nowy,37,2,50.0,50.0,100.0,miedzychodzki,5,4031.9089013188727
+krakowskie,Mielec,II. Gminy,p-037,21,Brzyście,724.0,places-poland:3219,Brzyście,114.86155299557862,rural,Brzyście,25,3,1243.0,124.0,100.0,mielecki,5,3415.5747137970075
+lodzkie,Konin,(towns),p-044,35,Tuliszków,2358.0,places-poland:36793,Tuliszków,114.38717737888919,towns,Tuliszków,31,1,287.0,287.0,100.0,koninski,5,3897.918157788269
+krakowskie,Wieliczka,II. Gminy,p-055,59,Rzeszotary,1412.0,places-poland:30811,Rzeszotary,113.34633228802699,rural,Rzeszotary,24,3,2765.0,276.0,100.0,krakowski,3,2773.4622457080714
+krakowskie,Jasło,II. Gminy,p-032,9,Ołpiny,2674.0,places-poland:25342,Ołpiny,112.87073399838583,rural,Ołpiny,21,3,478.0,478.0,100.0,jasielski,3,5249.967384888434
+poznanskie,Bydgoszcz,II. Gminy,p-022,38,Dobrcz,359.0,places-poland:6266,Dobrcz,112.2594524785541,rural,Dobrcz ,16,2,44.0,44.0,100.0,bydgoski,3,3041.7595407435447
+lwowskie,Nisko,II. Gminy,p-043,66,Laski,428.0,places-poland:18195,Laski,111.49624529734012,rural,Laski,49,3,80.0,80.0,100.0,nizanski,5,4472.909068900202
+poznanskie,Wyrzysk,III. Obszary dworskie,p-146,68,Lubaszcz,125.0,places-poland:19149,Lubaszcz,111.2781863927258,manor,Lubaszcz,66,2,6.0,6.0,100.0,wyrzyski,4,3792.8435888917434
+lwowskie,Krosno,II. Gminy,p-032,25,Długie,605.0,places-poland:7899,Długie,110.76301667011286,rural,Długie,42,3,116.0,116.0,100.0,krosnienski,5,2915.049902994966
+pomorskie,Starogard,III. Obszary dworskie,p-060,60,Radziejewo,245.0,places-poland:29132,Radziejewo,110.34275685174478,manor,Radziejewo,84,2,12.0,12.0,100.0,starogardzki,5,4197.1683979457575
+poznanskie,Żnin,II. Gminy,p-150,26,Zalesie,122.0,places-poland:41277,Zalesie,110.15463204950754,rural,Zalesie,68,2,15.0,15.0,100.0,zninski,5,3203.049171251491
+pomorskie,Gniew,II. Gminy,p-031,60,Wielkie Walichnowy,586.0,places-poland:37961,Wielkie Walichnowy,109.70793470516217,rural,Wielkie Walichnowy,87,2,51.0,51.0,100.0,tczewski,5,4891.71972982923
+pomorskie,Chełmno,II. Gminy,p-021,37,Sztynwag,164.0,places-poland:35324,Sztynwag,108.899805451379,rural,Sztynwag,70,2,33.0,33.0,100.0,chelminski,3,2633.0547429978265
+bialostockie,Augustów,(towns),p-016,4,Augustów,8762.0,places-poland:440,Augustów,108.69734673272757,towns,Augustów,43,1,1170.0,1170.0,100.0,augustowski,4,5964.815165284148
+poznanskie,Gniezno,II. Gminy,p-033,38,Róża,462.0,places-poland-parts:40547,Róża,105.07747269004506,rural,Róża,20,2,44.0,44.0,100.0,gnieznienski,5,2825.7064736861903
+poznanskie,Rawicz,II. Gminy,p-101,64,Szymanowo,538.0,places-poland:35435,Szymanowo,104.8175302587167,rural,Szymanowo,50,2,99.0,99.0,100.0,rawicki,5,3154.0407135591413
+lwowskie,Jarosław,II. Gminy,p-027,11,Dobcza,975.0,places-poland:6193,Dobcza,103.93308284042311,rural,Dobcza,39,3,144.0,174.0,100.0,jaroslawski,4,6423.696493375186
+poznanskie,Śmigiel,II. Gminy,p-118,0,Wołkowo,334.0,places-poland:39415,Wolkowo,103.88261262062058,rural,Wolkowo,32,2,60.0,60.0,100.0,koscianski,4,2987.4933483966165
+poznanskie,Żnin,II. Gminy,p-150,0,Skórki,341.0,places-poland:32236,Skórki,103.04894954817651,rural,Skórki,67,2,62.0,62.0,100.0,zninski,5,4025.202345548292
+poznanskie,Witkowo,II. Gminy,p-135,23,Potrzymowo _,105.0,places-poland:27626,Potrzymowo,102.68306634328229,rural,Potrzymowo,20,2,13.0,13.0,100.0,gnieznienski,5,3140.9265126154487
+pomorskie,Wąbrzeźno,II. Gminy,p-078,8,Wielkie 'Radowiska,813.0,places-poland:37958,Wielkie Radowiska,101.97436426668976,rural,Wielkie Radowiska,91,2,119.0,119.0,100.0,wabrzeski,5,3374.692170775676
+krakowskie,Bochnia,II. Gminy,p-021,15,Kłaj,1955.0,places-poland:18003,Kłaj,101.62377610645387,rural,Kłaj,15,3,334.0,334.0,100.0,bochenski,4,3115.760503141044
+poznanskie,Międzychód,III. Obszary dworskie,p-067,72,Śródka,186.0,places-poland:43777,Śródka,101.30886550138449,manor,Śródka,37,2,10.0,10.0,100.0,miedzychodzki,5,3712.212119982889
+krakowskie,Nowy Sącz,II. Gminy,p-041,74,Wielopole,423.0,places-poland:37982,Wielopole,100.92520660036837,rural,Wielopole,29,3,647.0,64.0,100.0,nowosadecki,5,3266.7609314598844
+pomorskie,Kościerzyna,II. Gminy,p-046,29,Wąglikowice,449.0,places-poland:40458,Wąglikowice,100.73564876301961,rural,Wąglikowice,78,2,47.0,47.0,100.0,koscierski,5,3985.065477075103
+poznanskie,Gostyń,I. Miasta,p-035,4,Piaski,1638.0,places-poland:25963,Piaski,100.65550120478996,towns,Piaski,22,2,166.0,166.0,100.0,gostynski,5,3261.815296296479
+bialostockie,Białystok,(towns),p-025,12,Wasilków,3903.0,places-poland:37627,Wasilków,100.62975761453131,towns,Wasilków,44,1,713.0,713.0,100.0,bialostocki,5,4575.864327335023
+pomorskie,Chojnice,III. Obszary dworskie,p-028,56,Wielkie Chełmy,242.0,places-poland:37950,Wielkie Chełmy,100.21924218946677,manor,Wielkie Chełmy,72,2,14.0,14.0,100.0,chojnicki,5,4485.509074301272
+pomorskie,Kartuzy,II. Gminy,p-040,85,Suleczyno,615.0,places-poland:34619,Sulęczyno,99.71278829678383,rural,Sulęczyno,76,2,69.0,69.0,100.0,kartuski,5,4604.510179987739
+poznanskie,Śmigiel,II. Gminy,p-117,20,Karśnice,289.0,places-poland:13974,Karśnice,97.9861051085075,rural,Karśnice,31,2,43.0,43.0,100.0,koscianski,4,3235.1914398184795
+poznanskie,Grodzisk,II. Gminy,p-039,24,Snowidowo,150.0,places-poland:32429,Snowidowo,97.90116781797546,rural,Snowidowo,42,2,22.0,22.0,100.0,nowotomyski,5,3574.103715795265
+poznanskie,Oborniki,II. Gminy,p-076,54,Skrzetusz,675.0,places-poland:32152,Skrzetusz,97.5507553378564,rural,Skrzetusz,44,2,407.0,107.0,100.0,obornicki,5,4778.557222288093
+lwowskie,Sanok,II. Gminy,p-056,43,Pobiedno,501.0,places-poland:26646,Pobiedno,97.201952826026,rural,Pobiedno,56,3,93.0,93.0,100.0,sanocki,5,2583.1103789703207
+krakowskie,Żywiec,II. Gminy,p-056,29,Nieledwia .__,1380.0,places-poland:22672,Nieledwia,96.74860978934198,rural,Nieledwia,34,3,2799.0,279.0,100.0,zywiecki,5,6579.001875812186
+pomorskie,Chełmno,II. Gminy,p-020,61,Kiełp,282.0,places-poland:14306,Kiełp,96.5939465800426,rural,Kiełp,70,2,422.0,42.0,100.0,chelminski,5,3024.755896342387
+poznanskie,Rawicz,II. Gminy,p-100,66,Jeziora,257.0,places-poland:12752,Jeziora,95.81372810763146,rural,Jeziora,50,2,41.0,41.0,100.0,rawicki,5,5325.775235846493
+krakowskie,Nowy Sącz,II. Gminy,p-041,25,Lyczana.,387.0,places-poland:43295,Łyczana,95.50603044259601,rural,Łyczana,28,3,50.0,50.0,100.0,nowosadecki,4,2662.7472526857964
+krakowskie,Kraków,II. Gminy,p-034,44,Liszki,1322.0,places-poland:19072,Liszki,95.20304120723516,rural,Liszki,23,3,214.0,214.0,100.0,krakowski,5,3427.6230499013345
+krakowskie,Mielec,II. Gminy,p-038,29,Wojków,521.0,places-poland:38903,Wojków,94.02570645264854,rural,Wojków,26,3,1288.0,123.0,100.0,mielecki,3,3185.564193797416
+poznanskie,Poznań,II. Gminy,p-098,38,Rosnówko,240.0,places-poland:29831,Rosnówko,93.58809153270664,rural,Rosnówko,48,2,32.0,32.0,100.0,poznanski,5,3727.806977461158
+pomorskie,Kościerzyna,II. Gminy,p-044,9,Jaroszewy,749.0,places-poland:12226,Jaroszewy,93.03394738055722,rural,Jaroszewy,77,2,107.0,107.0,100.0,koscierski,4,4242.008296007725
+pomorskie,Działdowo,II. Gminy,p-029,52,Płośnica,975.0,places-poland:28843,Płośnica,91.98492862602446,rural,Płośnica,73,2,148.0,148.0,100.0,dzialdowski,5,4571.601144153667
+poznanskie,Środa,II. Gminy,p-125,31,Lubonieczek,456.0,places-poland:19334,Lubonieczek,91.92326880774593,rural,Lubonieczek,55,2,7.0,71.0,100.0,sredzki,4,3428.5979509751023
+poznanskie,Międzychód,II. Gminy,p-064,70,Daleszynek,184.0,places-poland:6011,Daleszynek,91.69053043160748,rural,Daleszynek,37,2,23.0,23.0,100.0,miedzychodzki,5,4314.730730364756
+poznanskie,Wolsztyn,II. Gminy,p-138,27,Siedlec,899.0,places-poland:31473,Siedlec,90.67037277219829,rural,Siedlec,62,2,138.0,138.0,100.0,wolsztynski,5,3395.9770301728195
+poznanskie,Wolsztyn,II. Gminy,p-137,27,Cegielsko,171.0,places-poland:4116,Cegielsko,90.58607352163745,rural,Cegielsko,61,2,28.0,28.0,100.0,wolsztynski,5,4390.664677944951
+poznanskie,Mogilno,II. Gminy,p-069,7,Mijanowo,137.0,places-poland:20944,Mijanowo,90.3828489346867,rural,Mijanowo,38,2,12.0,17.0,100.0,mogilenski,5,3233.8517038900823
+poznanskie,Środa,III. Obszary dworskie,p-128,13,Połażejewo,130.0,places-poland:27685,Połażejewo,90.22555735768486,manor,Połażejewo,56,2,9.0,9.0,100.0,sredzki,5,4378.851934213518
+lwowskie,Sanok,II. Gminy,p-057,2,Trepcza,733.0,places-poland:36395,Trepcza,89.60522906285794,rural,Trepcza,56,3,132.0,132.0,100.0,sanocki,5,2740.835619660586
+lwowskie,Krosno,II. Gminy,p-032,15,Barwinek,474.0,places-poland:809,Barwinek,89.12777658052515,rural,Barwinek,42,3,94.0,94.0,100.0,krosnienski,4,7110.033756899915
+krakowskie,Wadowice,II. Gminy,p-053,62,Kaczyna,287.0,places-poland:13230,Kaczyna,88.83498841604428,rural,Kaczyna,33,3,48.0,48.0,100.0,wadowicki,5,4785.674499109576
+lwowskie,Sanok,II. Gminy,p-056,7,Karlików,380.0,places-poland:13771,Karlików,88.53111861782367,rural,Karlików,56,3,40.0,60.0,100.0,sanocki,5,5013.668958489119
+pomorskie,Puck,I. Miasta,p-052,8,Puck,2792.0,places-poland:28514,Puck,88.03964872985416,towns,Puck,80,2,219.0,219.0,100.0,morski,5,4840.794311457633
+poznanskie,Poznań,II. Gminy,p-095,70,Strzeszynek,99.0,places-poland-parts:18542,Strzeszynek,87.05182601316464,rural,Strzeszynek,48,2,9.0,9.0,100.0,poznanski,5,4090.5168729860925
+poznanskie,Śrem,II. Gminy,p-120,64,Luciny,151.0,places-poland:19404,Luciny,86.90851841163865,rural,Lučiny,57,2,19.0,19.0,100.0,sremski,4,4967.0988661849715
+poznanskie,Bydgoszcz,II. Gminy,p-023,72,Opławiec,230.0,places-poland-parts:39698,Opławiec,86.43134851604756,rural,Opławiec,16,2,43.0,43.0,100.0,bydgoski,4,4754.713122056776
+pomorskie,Chełmno,III. Obszary dworskie,p-022,35,Jeleniec,218.0,places-poland:12638,Jeleniec,86.35199273600088,manor,Jeleniec,71,2,9.0,9.0,100.0,chelminski,5,3883.7713536705437
+poznanskie,Września,I. Miasta,p-140,2,Września,6627.0,places-poland:39593,Września,86.33254695880831,towns,Września,62,2,3361.0,336.0,100.0,wrzesinski,5,3021.792579889135
+lwowskie,Strzyżów,II. Gminy,p-062,27,Pstrągowa,2969.0,places-poland:28464,Pstrągowa,85.47905945793795,rural,Pstrągowa,54,3,515.0,515.0,100.0,rzeszowski,4,5089.269458183845
+poznanskie,Grodzisk,II. Gminy,p-039,4,Lęczyce,276.0,places-poland:43466,Łęczyce,85.34146341559955,rural,Łęczyce,41,2,13.0,42.0,100.0,nowotomyski,3,3441.2258207832806
+pomorskie,Tuchola,II. Gminy,p-074,38,Ostrowo,271.0,places-poland:25059,Ostrowo,84.60152131524924,rural,Ostrowo,89,2,39.0,39.0,100.0,tucholski,5,4534.15927958864
+poznanskie,Czarnków,II. Gminy,p-030,56,Marylin,205.0,places-poland:20186,Marylin,84.46017681610059,rural,Marylin,19,2,36.0,35.0,100.0,czarnkowski,5,7720.209344758304
+poznanskie,Kościan,II. Gminy,p-053,70,Januszewo,194.0,places-poland:12062,Januszewo,84.45132629759968,rural,Januszewo,31,2,29.0,29.0,100.0,koscianski,5,4468.059372291752
+pomorskie,Świecie,II. Gminy,p-063,10,Małociechowo,361.0,places-poland:20460,Małociechowo,83.52312360897596,rural,Małociechowo,84,2,60.0,6.0,100.0,swiecki,5,3100.450739251587
+pomorskie,Toruń,III. Obszary dworskie,p-073,33,Świerczynki,50.0,places-poland:43877,Świerczynki,82.90203723047995,manor,Swierczynki,89,2,3.0,3.0,100.0,torunski,5,4537.337090683829
+poznanskie,Strzelno,II. Gminy,p-104,26,Rusinowo,169.0,places-poland:30378,Rusinowo,82.56171937332088,rural,Rusinowo,39,2,23.0,23.0,100.0,mogilenski,3,4137.240281743419
+pomorskie,Chojnice,II. Gminy,p-025,38,Małe Gliśno,253.0,places-poland:20419,Małe Gliśno,82.50679594649478,rural,Małe Gliśno,72,2,33.0,33.0,100.0,chojnicki,5,5317.925395440223
+lwowskie,Przemyśl,II. Gminy,p-045,47,Krzywcza,928.0,places-poland:17008,Krzywcza,81.42706337308536,rural,Krzywcza (m-ko),50,3,174.0,174.0,100.0,przemyski,5,4063.5463327135844
+poznanskie,Rawicz,II. Gminy,p-101,33,Roszkowo,401.0,places-poland:29908,Roszkowo,81.24065074298554,rural,Roszkowo,50,2,62.0,62.0,100.0,rawicki,3,4087.6944477059155
+krakowskie,Dąbrowa,II. Gminy,p-027,73,Pierszyce,213.0,places-poland:26119,Pierszyce,80.00093345688173,rural,Pierszyce,19,3,39.0,39.0,100.0,dabrowski,5,2458.2887457986253
+poznanskie,Gostyń,II. Gminy,p-036,35,Sułkowice,687.0,places-poland:34690,Sułkowice,79.24443953947493,rural,Sułkowice,23,2,104.0,104.0,100.0,gostynski,5,3386.6537443502416
+pomorskie,Chojnice,II. Gminy,p-025,56,Moszczenica,224.0,places-poland:21735,Moszczenica,78.91489949883818,rural,Moszczenica,72,2,37.0,37.0,100.0,chojnicki,5,4394.345515961091
+krakowskie,Limanowa,II. Gminy,p-036,11,Roztoka,799.0,places-poland:29986,Roztoka,78.72990161708779,rural,Roztoka,25,3,138.0,138.0,100.0,limanowski,5,3612.5872572172175
+lwowskie,Przeworsk,II. Gminy,p-047,60,Manasterz,1849.0,places-poland:19929,Manasterz,78.66331605516987,rural,Manasterz,51,3,343.0,343.0,100.0,przeworski,4,4188.948432952036
+poznanskie,Środa,II. Gminy,p-124,45,Brzezie,318.0,places-poland:2907,Brzezie,78.13638016067507,rural,Brzezie,55,2,32.0,32.0,100.0,sredzki,3,4656.7799449232925
+poznanskie,Szubin,III. Obszary dworskie,p-116,17,Szubin-Wieś,195.0,places-poland:35327,Szubin-Wieś,77.68395112830117,manor,Szubin-Wieś,54,2,13.0,13.0,100.0,szubinski,4,3479.86048632368
+poznanskie,Poznań,III. Obszary dworskie,p-097,10,Wierzenica,327.0,places-poland:38205,Wierzenica,77.05850522566156,manor,Wierzenica,49,2,24.0,24.0,100.0,poznanski,5,3856.3966313323594
+poznanskie,Wyrzysk,I. Miasta,p-143,8,Wyrzysk,1305.0,places-poland:39913,Wyrzysk,76.92807399530801,towns,Wyrzysk,64,2,159.0,159.0,100.0,wyrzyski,5,3708.1849876289816
+pomorskie,Kościerzyna,II. Gminy,p-045,77,Rekownica,302.0,places-poland:29460,Rekownica,76.29981013705766,rural,Rekownica,78,2,36.0,36.0,100.0,koscierski,4,5663.904509162834
+krakowskie,Chrzanów,II. Gminy,p-025,57,Czatkowice,669.0,places-poland-parts:5459,Czatkowice,75.33499988630247,rural,Czatkowice,17,3,100.0,100.0,100.0,chrzanowski,5,3907.066887152339
+krakowskie,Żywiec,II. Gminy,p-057,39,Mutne,370.0,places-poland:21957,Mutne,75.17558258701757,rural,Mutne,34,3,66.0,66.0,100.0,zywiecki,5,5102.60558005276
+krakowskie,Wadowice,I. Miasta,p-053,49,"Wadowice, m-to",6862.0,places-poland:37426,Wadowice,74.94524093368375,towns,Wadowice,33,3,710.0,710.0,100.0,wadowicki,4,3046.692686619337
+lwowskie,Jarosław,II. Gminy,p-027,16,Grabowiec,451.0,places-poland:9626,Grabowiec,74.94229240082953,rural,Grabowiec,39,3,79.0,79.0,100.0,jaroslawski,4,4114.31677840314
+poznanskie,Inowrocław,III. Obszary dworskie,p-043,6,Dobrogościce,160.0,places-poland:6295,Dobrogościce,74.48061204961436,manor,Dobrogościce,25,2,11.0,11.0,100.0,inowroclawski,5,3662.6011145285124
+krakowskie,Limanowa,I. Miasta,p-035,36,"Limanowa, m-ko",2143.0,places-poland:18706,Limanowa,73.69978714175052,towns,Limanowa (m-ko,24,3,2664.0,266.0,100.0,limanowski,5,5313.711835959038
+poznanskie,Chodzież,II. Gminy,p-028,0,Ostrówki,417.0,places-poland:25194,Ostrówki,73.30372962392595,rural,Ostrówki,18,2,8.0,57.0,100.0,chodzieski,5,4125.644768578006
+krakowskie,Brzesko,II. Gminy,p-024,8,Rudka,214.0,places-poland:30183,Rudka,72.93529167147211,rural,Rudka,17,3,374.0,37.0,100.0,brzeski,5,4259.012991794562
+poznanskie,Poznań,II. Gminy,p-096,0,Wiórek.,321.0,places-poland:38708,Wiórek,72.4570396425532,rural,Wiórek,48,2,32.0,32.0,100.0,poznanski,4,3387.5374033158632
+poznanskie,Września,II. Gminy,p-140,51,Katarzynowo,146.0,places-poland:14011,Katarzynowo,72.44165534074406,rural,Katarzynowo,63,2,24.0,24.0,100.0,wrzesinski,4,2489.6161893544504
+pomorskie,Działdowo,III. Obszary dworskie,p-030,38,Szczupliny,179.0,places-poland:47831,Szczupliny,72.15394507629571,manor,Szczupliny,74,2,6.0,6.0,100.0,dzialdowski,3,4367.331049766448
+krakowskie,Chrzanów,II. Gminy,p-026,12,Paczółtowice,996.0,places-poland:25410,Paczółtowice,71.78337740042245,rural,Paczołtowice,18,3,196.0,196.0,100.0,chrzanowski,3,4165.668010845955
+krakowskie,Dąbrowa,II. Gminy,p-028,4,Sieradza,679.0,places-poland:31698,Sieradza,71.37872996791779,rural,Sieradza,19,3,143.0,143.0,100.0,dabrowski,4,3922.6713625529023
+krakowskie,Wadowice,II. Gminy,p-053,40,Zachełmna.,483.0,places-poland:40879,Zachełmna,71.19464422660634,rural,Zachełmna,34,3,97.0,97.0,100.0,wadowicki,4,4046.1671737445345
+krakowskie,Nowy Targ,II. Gminy,p-043,21,Podczerwone,865.0,places-poland:26719,Podczerwone,71.07249731155795,rural,Podczerwone,30,3,201.0,201.0,100.0,nowotarski,5,6880.616723163119
+poznanskie,Śrem,II. Gminy,p-122,7,Żabinko,276.0,places-poland:44120,Żabinko,70.95932490122641,rural,Żabinko,58,2,40.0,40.0,100.0,sremski,4,3790.1725966790277
+poznanskie,Żnin,II. Gminy,p-150,20,Wiewiórczyn,228.0,places-poland:38242,Wiewiórczyn,70.67579906754294,rural,Wiewiórczyn,68,2,34.0,34.0,100.0,zninski,5,3967.0853540650332
+pomorskie,Chojnice,III. Obszary dworskie,p-028,76,Żukowo,139.0,places-poland:44483,Żukowo,70.56716901033634,manor,Żukowo,72,2,15.0,15.0,100.0,chojnicki,3,7282.940833079267
+lodzkie,Turek,(towns),p-126,16,Turek,9948.0,places-poland:36825,Turek,70.03360474591341,towns,Turek,33,1,690.0,690.0,100.0,turecki,3,3012.827847811017
+poznanskie,Chodzież,II. Gminy,p-028,38,Swoboda,188.0,places-poland:34739,Swoboda,70.01424592587024,rural,Swoboda,18,2,21.0,21.0,100.0,chodzieski,4,5138.054681621839
+krakowskie,Bochnia,II. Gminy,p-021,25,Pierzchów,465.0,places-poland:26142,Pierzchów,69.05558251157164,rural,Pierzchów,15,3,71.0,71.0,100.0,bochenski,5,2216.5173735934104
+poznanskie,Żnin,III. Obszary dworskie,p-150,74,Jadowniki Bielskie,133.0,places-poland:11682,Jadowniki Bielskie,68.15833793098652,manor,Jadowniki Bielskie,68,2,7.0,7.0,100.0,zninski,3,3525.380440958366
+poznanskie,Poznań,III. Obszary dworskie,p-096,48,Krześlice,297.0,places-poland:16943,Krześlice,68.12246725163212,manor,Krześlice,49,2,14.0,14.0,100.0,poznanski,3,3719.064395531703
+krakowskie,Myślenice,II. Gminy,p-039,59,Zasań,441.0,places-poland:41563,Zasań,67.74398625645215,rural,Zasań,27,3,71.0,71.0,100.0,myslenicki,3,4123.564694727644
+krakowskie,Wieliczka,II. Gminy,p-055,30,Grajów,656.0,places-poland:9742,Grajów,67.31592078955242,rural,Grajów,23,3,131.0,131.0,100.0,krakowski,3,2428.7546888770644
+krakowskie,Ropczyce,II. Gminy,p-048,59,Stasiówka,760.0,places-poland:33703,Stasiówka,67.29415135272095,rural,Stasiówka,31,3,1398.0,139.0,100.0,ropczycki,4,4916.49031657143
+poznanskie,Żnin,III. Obszary dworskie,p-151,8,Paryż,119.0,places-poland:25603,Paryż,67.18984861461054,manor,Paryż,68,2,8.0,8.0,100.0,zninski,3,3695.228479296096
+poznanskie,Wągrowiec,III. Obszary dworskie,p-132,59,Łaziska,187.0,places-poland:42816,Łaziska,66.32951892984664,manor,Łaziska,61,2,13.0,13.0,100.0,wagrowiecki,5,4120.45291464697
+pomorskie,Starogard,II. Gminy,p-058,71,Skórcz,2946.0,places-poland:32233,Skórcz,65.94468167650196,rural,Skórcz,83,2,350.0,350.0,100.0,starogardzki,4,4814.789625294393
+krakowskie,Brzesko,II. Gminy,p-023,40,Rząchowa,180.0,places-poland:30869,Rząchowa,65.65112710965808,rural,Rząchowa,17,3,39.0,39.0,100.0,brzeski,3,3279.4698176312586
+poznanskie,Środa,III. Obszary dworskie,p-126,50,Babin,240.0,places-poland:46440,Babin,65.02593444372383,manor,Babin,56,2,14.0,14.0,100.0,sredzki,5,3740.3069914490716
+poznanskie,Rawicz,II. Gminy,p-101,6,Konarzewo,23.0,places-poland:48153,Konarzewo,64.80590240082445,rural,Konarzewo,50,2,5.0,5.0,100.0,rawicki,5,3063.4130697137407
+poznanskie,Żnin,II. Gminy,p-148,64,Głowy,75.0,places-poland:10832,Głowy,63.7749124658086,rural,Głowy,67,2,7.0,7.0,100.0,zninski,4,5336.664461013939
+poznanskie,Leszno,II. Gminy,p-062,1,Karchowo,226.0,places-poland:13719,Karchowo,62.44598529150918,rural,Karchowo,35,2,35.0,35.0,100.0,leszczynski,5,3405.7345942151496
+poznanskie,Szubin,II. Gminy,p-112,32,Dąbrówka Słupska,247.0,places-poland:7601,Dąbrówka Słupska,62.283663862362005,rural,Dąbrówka Słupska,53,2,19.0,19.0,100.0,szubinski,5,4108.292265023957
+poznanskie,Gniezno,II. Gminy,p-033,67,Turostowo,235.0,places-poland:36849,Turostowo,62.05524171196732,rural,Turostowo,21,2,34.0,34.0,100.0,gnieznienski,3,2941.902200892978
+poznanskie,Śrem,III. Obszary dworskie,p-122,33,Chaławy,165.0,places-poland:4243,Chaławy,61.89836843129632,manor,Chaławy,58,2,8.0,8.0,100.0,sremski,4,4809.722002119889
+krakowskie,Nowy Targ,II. Gminy,p-044,66,Pyzówka,432.0,places-poland:28622,Pyzówka,61.52152944000597,rural,Pyzówka,30,3,81.0,81.0,100.0,nowotarski,5,4564.759876302092
+krakowskie,Limanowa,II. Gminy,p-036,53,Gruszowiec,297.0,places-poland:10016,Gruszowiec,60.17162532477753,rural,Gruszowiec,24,3,57.0,57.0,100.0,limanowski,5,4730.815648063518
+lwowskie,Lisko,II. Gminy,p-035,68,Żernica Wyżna,888.0,places-poland:47655,Żernica Wyżna,59.91552613964447,rural,Žernica Wyżna,44,3,152.0,152.0,100.0,leski,5,3971.934303354594
+pomorskie,Wąbrzeźno,II. Gminy,p-076,32,Bielsk,467.0,places-poland:1408,Bielsk,59.59816780201718,rural,Bielsk,90,2,63.0,63.0,100.0,wabrzeski,5,3710.5764779666365
+krakowskie,Kraków,II. Gminy,p-035,21,Wołowice,1203.0,places-poland:39485,Wołowice,59.40793462279826,rural,Wołowice,24,3,289.0,289.0,100.0,krakowski,3,2681.01695500848
+poznanskie,Środa,III. Obszary dworskie,p-128,49,Ulejno,220.0,places-poland:37241,Ulejno,59.201586012680714,manor,Ulejno,56,2,13.0,13.0,100.0,sredzki,5,3401.1848899029114
+pomorskie,Kartuzy,II. Gminy,p-037,18,Borucino,470.0,places-poland:2346,Borucino,59.09842038700088,rural,Borucino,75,2,49.0,49.0,100.0,kartuski,5,3729.7191006590865
+pomorskie,Świecie,II. Gminy,p-061,46,Buśnia,348.0,places-poland:3725,Buśnia,58.44114257190831,rural,Buśnia,84,2,44.0,44.0,100.0,swiecki,5,5245.641847535316
+pomorskie,Starogard,II. Gminy,p-057,33,Iwiczno,616.0,places-poland:11480,Iwiczno,57.89574578935224,rural,Iwiczno,83,2,1.0,75.0,100.0,starogardzki,5,5825.398772174066
+pomorskie,Gniew,II. Gminy,p-031,24,Małe Gronowo,96.0,places-poland-parts:21618,Małe Gronowo,57.34870515890736,rural,"Małe, Gronowo",86,2,7.0,7.0,100.0,tczewski,5,4899.112051846788
+poznanskie,Grodzisk,III. Obszary dworskie,p-039,56,Bielawy,426.0,places-poland:1341,Bielawy,57.012518744046055,manor,Bielawy,42,2,16.0,16.0,100.0,nowotomyski,3,4702.723481226041
+krakowskie,Wadowice,II. Gminy,p-053,9,Brody,2006.0,places-poland:2645,Brody,56.792027456145284,rural,Brody,33,3,353.0,353.0,100.0,wadowicki,5,3122.1551646680655
+krakowskie,Nowy Sącz,II. Gminy,p-040,29,Zubrzyk,312.0,places-poland:42383,Zubrzyk,56.646045041661026,rural,Zubrzyk,29,3,60.0,60.0,100.0,nowosadecki,5,6644.115901758813
+poznanskie,Koźmin,II. Gminy,p-057,62,Wyganów,244.0,places-poland:39746,Wyganów,56.5368853024631,rural,Wyganów,35,2,31.0,31.0,100.0,krotoszynski,5,3035.991519128403
+pomorskie,Lubawa,II. Gminy,p-048,32,Groszki,180.0,places-poland:9943,Groszki,56.173200529588335,rural,Groszki,73,2,30.0,30.0,100.0,dzialdowski,3,5264.637915386625
+krakowskie,Nowy Sącz,I. Miasta,p-042,14,"Stary Sącz, m-to",4770.0,places-poland:33633,Stary Sącz,55.754160080799416,towns,Stary Sącz (m-ko),27,3,80615.0,806.0,100.0,nowosadecki,5,3939.107493036906
+pomorskie,Starogard,II. Gminy,p-059,42,Zimne Zdroje,295.0,places-poland:42263,Zimne Zdroje,55.3672039071493,rural,Zimne Zdroje,83,2,43.0,43.0,100.0,starogardzki,5,4893.396428927738
+lwowskie,Nisko,II. Gminy,p-044,27,Zdziary,329.0,places-poland:42008,Zdziary,54.966340317951094,rural,Zdziary,49,3,6.0,60.0,100.0,nizanski,3,4213.612335568187
+krakowskie,Nowy Targ,II. Gminy,p-043,38,Grywałd,712.0,places-poland:10037,Grywałd,54.20373200061318,rural,Grywałd,29,3,124.0,124.0,100.0,nowotarski,5,4934.389361354125
+poznanskie,Wolsztyn,II. Gminy,p-138,42,Tłoki,505.0,places-poland:37102,Tłoki,53.948068928177015,rural,Tłoki,62,2,76.0,76.0,100.0,wolsztynski,5,3568.320340275135
+krakowskie,Pilzno,II. Gminy,p-047,12,Strzegocice,284.0,places-poland:34146,Strzegocice,53.493532085660874,rural,Strzegocice,31,3,54.0,54.0,100.0,ropczycki,5,3265.2366080925776
+poznanskie,Śmigiel,II. Gminy,p-116,78,Bucz,438.0,places-poland:3274,Bucz,53.22522404502252,rural,Bucz,31,2,66.0,66.0,100.0,koscianski,5,3660.733692273257
+pomorskie,Świecie,II. Gminy,p-061,76,Drozdowo,114.0,places-poland:6657,Drozdowo,51.991933997402555,rural,Drozdowo,84,2,20.0,20.0,100.0,swiecki,3,3574.851401556911
+poznanskie,Żnin,II. Gminy,p-148,15,Biskupin,384.0,places-poland:1603,Biskupin,51.91524165002393,rural,Biskupin,67,2,86.0,36.0,100.0,zninski,4,3221.4061636613883
+pomorskie,Chełmno,II. Gminy,p-020,38,Dolne Wymiary,313.0,places-poland:6441,Dolne Wymiary,50.920107941019666,rural,Dolne Wymiary,70,2,66.0,66.0,100.0,chelminski,4,3407.9164375273954
+poznanskie,Strzelno,II. Gminy,p-103,63,Krusza Duchowna,405.0,places-poland:16703,Krusza Duchowna,50.70876902815032,rural,Kruszą Duchowna,38,2,37.0,37.0,100.0,mogilenski,4,3208.5381914925515
+krakowskie,Tarnów,II. Gminy,p-051,65,Zawada,611.0,places-poland:41642,Zawada,50.21982779150696,rural,Zawada,33,3,114.0,114.0,100.0,tarnowski,5,3245.498601772976
+poznanskie,Wolsztyn,II. Gminy,p-137,72,Nialek: Wielki,585.0,places-poland:22487,Niałek Wielki,49.83053758590245,rural,Niałek Wielki,62,2,80.0,80.0,100.0,wolsztynski,5,4326.386428504255
+pomorskie,Puck,II. Gminy,p-053,3,Nadole,248.0,places-poland:22279,Nadole,49.82254352021511,rural,Nadole,80,2,29.0,29.0,100.0,morski,5,5626.8506563463725
+lwowskie,Przemyśl,II. Gminy,p-045,20,"Fredropol, m-ko",302.0,places-poland:8283,Fredropol,48.98775046004222,rural,Fredropol (m-ko),49,3,36.0,36.0,100.0,przemyski,5,2722.6520196674956
+poznanskie,Wyrzysk,II. Gminy,p-145,28,Tonin,255.0,places-poland:36302,Tonin,48.62399663201577,rural,Tonin,65,2,40.0,40.0,100.0,wyrzyski,3,3297.3690881887173
+krakowskie,Bochnia,II. Gminy,p-020,29,Dziewin,1183.0,places-poland:7168,Dziewin,48.51870878523791,rural,Dziewin,15,3,235.0,235.0,100.0,bochenski,5,2786.285493436426
+poznanskie,Nowy Tomyśl,II. Gminy,p-072,77,Sękowo,467.0,places-poland:35587,Sękowo,48.461572188435795,rural,Sękowo,42,2,76.0,76.0,100.0,nowotomyski,5,3705.7597301176847
+lwowskie,Sanok,I. Miasta,p-055,39,"Rymanów, m-to",3546.0,places-poland:30646,Rymanów,47.984697777421246,towns,Rymanów,55,3,425.0,425.0,100.0,sanocki,5,4156.809530100238
+krakowskie,Żywiec,II. Gminy,p-057,9,Jeleśnia,2805.0,places-poland:12657,Jeleśnia,47.57495216057999,rural,Jeleśnia,34,3,5074.0,507.0,100.0,zywiecki,5,5051.799086380511
+poznanskie,Chodzież,II. Gminy,p-027,8,Adolfowo,148.0,places-poland:87,Adolfowo,47.455366917073874,rural,Adolfowo,17,2,23.0,23.0,100.0,chodzieski,5,4124.789847567476
+pomorskie,Lubawa,II. Gminy,p-048,46,Kielpiny,517.0,places-poland:14321,Kiełpiny,47.39071828225318,rural,Kiełpiny,73,2,64.0,64.0,100.0,dzialdowski,4,4241.977814760939
+krakowskie,Grybów,II. Gminy,p-030,54,Kaclowa,1128.0,places-poland:17809,Kąclowa,47.35025778841441,rural,Kąclowa,28,3,202.0,202.0,100.0,nowosadecki,5,5444.0651166946445
+poznanskie,Żnin,II. Gminy,p-149,27,Laskowo,278.0,places-poland:18225,Laskowo,47.28458283452981,rural,Laskowo,67,2,47.0,47.0,100.0,zninski,3,3399.6571278576685
+poznanskie,Inowrocław,II. Gminy,p-042,5,Pieranie.,316.0,places-poland:26106,Pieranie,46.78621246320755,rural,Pieranie,24,2,37.0,37.0,100.0,inowroclawski,5,3443.9681718401516
+poznanskie,Śrem,II. Gminy,p-120,54,Krajkowo.,378.0,places-poland:16361,Krajkowo,46.62370667831362,rural,Krajkowo,57,2,56.0,56.0,100.0,sremski,5,3357.2183074380255
+poznanskie,Inowrocław,II. Gminy,p-042,19,Sielec,192.0,places-poland:31586,Sielec,46.52646055594686,rural,Sielec,24,2,25.0,25.0,100.0,inowroclawski,3,2921.2228470471296
+pomorskie,Kartuzy,II. Gminy,p-039,0,Kośy,130.0,places-poland:15746,Kosy,46.39701590268273,rural,Kosy,76,2,21.0,21.0,100.0,kartuski,5,3756.182885245569
+pomorskie,Puck,II. Gminy,p-052,32,Karlikowo,242.0,places-poland:13769,Karlikowo,46.17391371268444,rural,Karlikowo,80,2,35.0,35.0,100.0,morski,5,3543.236147909276
+pomorskie,Chełmno,II. Gminy,p-020,31,Czarze,682.0,places-poland:5630,Czarże,45.96942132731682,rural,Czarze,70,2,116.0,116.0,100.0,chelminski,3,3399.42091630626
+poznanskie,Mogilno,II. Gminy,p-070,15,Wólka Orchowska,115.0,places-poland:40304,Wólka Orchowska,45.77858466030848,rural,Wólka Orchowska,39,2,16.0,16.0,100.0,mogilenski,4,2817.066576583224
+krakowskie,Wieliczka,II. Gminy,p-055,0,Zalesiany,111.0,places-poland:41232,Zalesiany,45.63094930907583,rural,Zalesiany,27,3,19.0,19.0,100.0,myslenicki,5,2364.7804602361944
+poznanskie,Jarocin,II. Gminy,p-046,8,Prusy,267.0,places-poland:27884,Prusy,45.43053796943983,rural,Prusy,27,2,31.0,31.0,100.0,jarocinski,5,3689.375884576734
+lwowskie,Rzeszów,II. Gminy,p-053,18,Trzciana,1685.0,places-poland:36495,Trzciana,45.38435766560534,rural,Trzciana,54,3,325.0,325.0,100.0,rzeszowski,4,4234.021279033618
+pomorskie,Świecie,II. Gminy,p-063,74,Pruszcz,640.0,places-poland:27894,Pruszcz,45.33185018354901,rural,Pruszcz,85,2,88.0,88.0,100.0,swiecki,3,3248.005601326649
+pomorskie,Gniew,II. Gminy,p-031,55,Stary Międzyłęż,220.0,places-poland:56274,Stary Międzyłęż,45.10117181137262,rural,Stary Międzyłęż,87,2,25.0,25.0,100.0,tczewski,4,4925.7353672121035
+pomorskie,Wejherowo,II. Gminy,p-081,47,Strzepcz,623.0,places-poland:34214,Strzepcz,44.94788799638225,rural,Strzepcz,81,2,73.0,73.0,100.0,morski,5,3496.6310346335486
+pomorskie,Puck,II. Gminy,p-053,17,Ostrowo,259.0,places-poland:25054,Ostrowo,44.74998918173681,rural,Ostrowo,81,2,405.0,40.0,100.0,morski,5,5253.340100256696
+poznanskie,Międzychód,II. Gminy,p-065,47,Łowyń,774.0,places-poland:43084,Łowyń,44.05436099309561,rural,Łowyń,37,2,118.0,118.0,100.0,miedzychodzki,3,4971.7412371221035
+poznanskie,Szamotuły,II. Gminy,p-107,45,Dobrogostowo,145.0,places-poland:6289,Dobrogostowo,44.021484830622974,rural,Dobrogostowo,51,2,19.0,19.0,100.0,szamotulski,4,3632.798675462871
+poznanskie,Wągrowiec,II. Gminy,p-129,63,Jeziorki,88.0,places-poland:47560,Jeziorki,44.02063601140908,rural,Jeziorki,59,2,9.0,9.0,100.0,wagrowiecki,4,5204.12077640144
+poznanskie,Czarnków,II. Gminy,p-030,47,Kruteczek,210.0,places-poland:16766,Kruteczek,43.28845151408681,rural,Kruteczek,19,2,33.0,33.0,100.0,czarnkowski,5,6258.145419359222
+poznanskie,Jarocin,III. Obszary dworskie,p-047,58,Kamień,133.0,places-poland:13513,Kamień,43.268646019194065,manor,Kamień,27,2,7.0,7.0,100.0,jarocinski,3,3672.1879002112064
+lwowskie,Sokai,II. Gminy,p-058,37,Oserdów,487.0,places-poland:24771,Oserdów,43.12665281147235,rural,Oserdów,57,3,85.0,85.0,100.0,sokalski,5,3187.612821743971
+lwowskie,Przeworsk,II. Gminy,p-047,45,Dębów,947.0,places-poland:7860,Dębów,42.888183904630814,rural,Dębów,50,3,170.0,170.0,100.0,przeworski,5,4147.47065542392
+pomorskie,Lubawa,II. Gminy,p-049,67,Otręba,354.0,places-poland:25278,Otręba,42.55063366750874,rural,Otręba,79,2,63.0,63.0,100.0,lubawski,5,3807.8335613706336
+pomorskie,Sępolno,II. Gminy,p-055,50,Płosków,73.0,places-poland:28818,Płosków,42.471065000335884,rural,Płosków,82,2,8.0,8.0,100.0,sepolenski,3,3873.664147587247
+krakowskie,Nowy Sącz,II. Gminy,p-041,10,Jelna,739.0,places-poland:12663,Jelna,42.013987407999636,rural,Jelna,28,3,97.0,97.0,100.0,nowosadecki,5,3385.0916277481588
+lwowskie,Kolbuszowa,II. Gminy,p-031,17,Cmolas,2256.0,places-poland:5300,Cmolas,41.41098766850267,rural,Cmolas,41,3,435.0,435.0,100.0,kolbuszowski,5,6278.389279254591
+krakowskie,Podgórze,II. Gminy,p-047,58,Konary,548.0,places-poland:15203,Konary,40.951530521255094,rural,Konary,23,3,96.0,96.0,100.0,krakowski,5,2521.799384701986
+krakowskie,Dąbrowa,II. Gminy,p-027,50,Gorzyce,742.0,places-poland:9197,Gorzyce,40.86708027322426,rural,Gorzyce,18,3,160.0,160.0,100.0,dabrowski,5,3407.805492679805
+krakowskie,Podgórze,II. Gminy,p-047,39,Soboniowice,491.0,places-poland-parts:43906,Soboniowice,39.97187018647505,rural,Soboniowice,24,3,71.0,71.0,100.0,krakowski,3,2603.066051207908
+pomorskie,Wejherowo,III. Obszary dworskie,p-083,34,Tępcz,420.0,places-poland:37099,Tępcz,38.30280540785688,manor,Tępcz,82,2,47.0,47.0,100.0,morski,5,4950.9475090024125
+pomorskie,Kartuzy,II. Gminy,p-041,35,Załakowo,595.0,places-poland:41796,Załakowo,37.95650892135922,rural,Załakowo,76,2,77.0,77.0,100.0,kartuski,5,5363.605001628919
+krakowskie,Nowy Targ,I. Miasta,p-044,23,Nowy Targ,8071.0,places-poland:23925,Nowy Targ,37.46558940768874,towns,Nowy Targ,29,3,2737.0,1273.0,100.0,nowotarski,5,5086.226220444075
+krakowskie,Nowy Sącz,II. Gminy,p-040,9,Dubne,285.0,places-poland:6813,Dubne,37.15446032924906,rural,Dubne,28,3,62.0,62.0,100.0,nowosadecki,5,9317.650867784256
+krakowskie,Grybów,II. Gminy,p-030,39,Binczarowa,643.0,places-poland:1546,Binczarowa,37.07744377144923,rural,Binczarowa,27,3,1.0,111.0,100.0,nowosadecki,5,5198.270979426363
+poznanskie,Września,III. Obszary dworskie,p-142,23,Kębłowo,364.0,places-poland:17893,Kębłowo,36.88914712324337,manor,Kębłowo,64,2,13.0,13.0,100.0,wrzesinski,4,2564.0535586407086
+krakowskie,Mielec,II. Gminy,p-038,36,Wola Pławska,351.0,places-poland:39218,Wola Pławska,36.83775603997959,rural,Wola Pławska,26,3,70.0,70.0,100.0,mielecki,5,4505.8414192211385
+poznanskie,Gostyń,II. Gminy,p-036,46,Wymysłowo,186.0,places-poland:39846,Wymysłowo,36.80760304166873,rural,Wymysłowo,23,2,2.0,25.0,100.0,gostynski,5,3226.6599475715684
+lwowskie,Sanok,II. Gminy,p-057,23,Zagórz,2691.0,places-poland:41008,Zagórz,34.828074760080256,rural,Zagórz,57,3,326.0,326.0,100.0,sanocki,5,3445.8321710859714
+krakowskie,Biała,II. Gminy,p-019,5,Bestwina,2102.0,places-poland:974,Bestwina,34.79982227929096,rural,Bestwina,14,3,249.0,249.0,100.0,bialski,3,4207.2321036909325
+krakowskie,Mielec,II. Gminy,p-037,51,Łaczki Brzeskie,1021.0,places-poland:43376,Łączki Brzeskie,33.70830685922386,rural,Łączki Brzeskie,25,3,235.0,235.0,100.0,mielecki,4,5961.8587500299
+poznanskie,Leszno,II. Gminy,p-061,61,Grotniki,539.0,places-poland:9951,Grotniki,33.49942973230912,rural,Grotniki,35,2,84.0,84.0,100.0,leszczynski,3,4135.327094245041
+poznanskie,Mogilno,II. Gminy,p-068,16,Debowo,312.0,places-poland:7829,Dębowo,33.47795844459781,rural,Dębowo,38,2,37.0,37.0,100.0,mogilenski,5,5140.183238682342
+pomorskie,Tczew,II. Gminy,p-068,28,Mieszczyn,218.0,places-poland:20938,Mieścin,33.27102011653272,rural,Mieścin,87,2,22.0,22.0,75.0,tczewski,5,2273.136486607147
+poznanskie,Rawicz,II. Gminy,p-101,12,Nadstawem,142.0,places-poland:22267,Nad Stawem,33.074873166534154,rural,Nadstawem,50,2,25.0,25.0,100.0,rawicki,4,4943.8979686693665
+poznanskie,Międzychód,II. Gminy,p-066,6,Sowiagóra,111.0,places-poland:32743,Sowia Góra,33.06960569581549,rural,Sowiagóra,37,2,20.0,20.0,100.0,miedzychodzki,5,8049.754738574273
+poznanskie,Odolanów,II. Gminy,p-080,31,Kuźnica Kącka,154.0,places-poland:17706,Kuźnica Kącka,32.65834497207568,rural,Kuźnica Kącka,45,2,25.0,25.0,100.0,ostrowski,3,4041.5326543876445
+poznanskie,Krotoszyn,II. Gminy,p-059,24,Długołeka,303.0,places-poland:7946,Długołęka,32.641243932648,rural,Długołęka,34,2,55.0,55.0,100.0,krotoszynski,3,4106.4612889547
+poznanskie,Wągrowiec,III. Obszary dworskie,p-132,38,Grylewo,397.0,places-poland:10034,Grylewo,32.52684121388958,manor,Grylewo,61,2,26.0,26.0,100.0,wagrowiecki,5,3530.6179696137706
+lwowskie,Tarnobrzeg,II. Gminy,p-063,66,Woła Rzeczycka,559.0,places-poland:39240,Wola Rzeczycka,31.479092609127925,rural,Wola Rzeczycka,59,3,0.0,111.0,100.0,tarnobrzeski,4,4067.6988702793087
+pomorskie,Kartuzy,II. Gminy,p-040,0,Reskowo,443.0,places-poland:29499,Reskowo,31.478461951523265,rural,Reskowo,76,2,55.0,55.0,100.0,kartuski,5,2808.6834150099967
+krakowskie,Tarnów,I. Miasta,p-051,73,"Tuchów, m-ko",2443.0,places-poland:36767,Tuchów,31.400355662345486,towns,Tuchów (m-ko),32,3,402.0,402.0,100.0,tarnowski,5,3771.716360604563
+poznanskie,Szubin,II. Gminy,p-114,40,Wąsosz,386.0,places-poland:40484,Wąsosz,31.078524189095056,rural,Wąsosz,54,2,52.0,52.0,100.0,szubinski,4,3126.7048680809016
+poznanskie,Szubin,II. Gminy,p-114,58,Zabłocie,66.0,places-poland:40844,Zabłocie,30.25501914980801,rural,Zabłocie,54,2,7.0,7.0,100.0,szubinski,5,4592.914163888749
+pomorskie,Świecie,II. Gminy,p-062,62,Krusze,207.0,places-poland:16709,Krusze,30.13453479448323,rural,Kruszę,84,2,40.0,40.0,100.0,swiecki,5,4549.74042035904
+krakowskie,Bochnia,II. Gminy,p-020,48,Niedary,464.0,places-poland:22566,Niedary,30.016169942146107,rural,Niedary,15,3,869.0,86.0,100.0,bochenski,4,3749.143842066539
+pomorskie,Kościerzyna,II. Gminy,p-044,87,Lubań,450.0,places-poland:19157,Lubań,29.77493741642867,rural,Lubań,78,2,40.0,40.0,100.0,koscierski,5,5078.623512827793
+poznanskie,Kościan,II. Gminy,p-054,61,Wławie,200.0,places-poland:40653,Wławie,29.692997367684725,rural,Wławie,32,2,26.0,26.0,100.0,koscianski,5,4025.1814879505887
+lwowskie,Kolbuszowa,II. Gminy,p-031,58,Świerczów,263.0,places-poland:43881,Świerczów,29.592526930300828,rural,Świerczów,41,3,55.0,55.0,100.0,kolbuszowski,5,5660.302691339789
+pomorskie,Chełmno,II. Gminy,p-020,46,Dubielno,450.0,places-poland:6807,Dubielno,28.720549809296706,rural,Dubielno,70,2,754.0,75.0,100.0,chelminski,3,3051.282892644221
+pomorskie,Kościerzyna,II. Gminy,p-043,40,Dębogóry,165.0,places-poland:7784,Dębogóry,28.53949469929403,rural,Dębogóry,77,2,26.0,26.0,100.0,koscierski,5,3203.90688772075
+poznanskie,Oborniki,II. Gminy,p-076,8,Nowołoskoniec.,327.0,places-poland:23703,Nowołoskoniec,27.960229070032586,rural,Nowołoskoniec,43,2,56.0,56.0,100.0,obornicki,4,3154.496453592995
+krakowskie,Biała,II. Gminy,p-019,57,Pisarzowice,1904.0,places-poland:26416,Pisarzowice,26.861424803828374,rural,Pisarzowice,14,3,229.0,229.0,100.0,bialski,5,4967.958224638285
+krakowskie,Dąbrowa,II. Gminy,p-027,66,Nowopole,230.0,places-poland:23669,Nowopole,26.642549047704872,rural,Nowopole,19,3,38.0,38.0,100.0,dabrowski,3,1915.6118137313592
+poznanskie,Gniezno,II. Gminy,p-032,65,Maczniki,138.0,places-poland:22075,Mączniki,26.290466123912303,rural,Mączniki,20,2,14.0,14.0,100.0,gnieznienski,5,2853.3880642291033
+pomorskie,Kartuzy,II. Gminy,p-040,17,Sianowska | Huta,330.0,places-poland:31411,Sianowska Huta,26.12998139797679,rural,Sianowska Huta,76,2,44.0,44.0,100.0,kartuski,4,4103.213148423771
+lwowskie,Nisko,II. Gminy,p-044,22,Wólka Bielińska,236.0,places-poland:40185,Wólka Bielińska,26.01450958023398,rural,Wólka Bielińska,49,3,6.0,46.0,100.0,nizanski,5,3436.284996471386
+poznanskie,Żnin,II. Gminy,p-148,73,Gościeszynek,183.0,places-poland:9451,Gościeszynek,25.871743198916306,rural,Gościeszynek,67,2,21.0,21.0,100.0,zninski,3,3047.7202027136996
+pomorskie,Kartuzy,II. Gminy,p-039,52,Pierszczewo,234.0,places-poland:26118,Pierszczewo,25.66076754231799,rural,Pierszczewo,76,2,35.0,35.0,100.0,kartuski,5,4219.006301987907
+lwowskie,Jarosław,II. Gminy,p-028,15,Wylewa,914.0,places-poland:39834,Wylewa,25.637837066313246,rural,Wylewa,40,3,10.0,190.0,100.0,jaroslawski,4,4513.101375687749
+lwowskie,Tarnobrzeg,II. Gminy,p-063,43,Pniów,792.0,places-poland:26636,Pniów,24.462597494944095,rural,Pniów,58,3,61.0,161.0,100.0,tarnobrzeski,4,4696.901446406161
+poznanskie,Kościan,III. Obszary dworskie,p-056,20,Szczodrowo,196.0,places-poland:35031,Szczodrowo,23.822457455112083,manor,Szczodrowo,33,2,10.0,10.0,100.0,koscianski,5,3314.262021170823
+krakowskie,Jasło,II. Gminy,p-032,44,Zarzecze,877.0,places-poland:41499,Zarzecze,23.79432507804058,rural,Zarzecze,22,3,153.0,153.0,100.0,jasielski,5,3707.7809337296253
+krakowskie,Żywiec,II. Gminy,p-056,51,Krzeszów,2569.0,places-poland:16915,Krzeszów,23.706574352020642,rural,Krzeszów,34,3,439.0,43.0,100.0,zywiecki,3,4959.0656124628285
+krakowskie,Kraków,II. Gminy,p-035,15,Więckowice,337.0,places-poland:38731,Więckowice,22.95331037694191,rural,Więckowice,24,3,49.0,49.0,100.0,krakowski,3,3343.078299815145
+poznanskie,Gniezno,I. Miasta,p-032,3,Kłecko,1685.0,places-poland:18011,Kłecko,22.427132029488973,towns,Kłecko,19,2,199.0,199.0,100.0,gnieznienski,5,3834.269088251499
+pomorskie,Starogard,II. Gminy,p-057,12,Bytonia,578.0,places-poland:3833,Bytonia,22.316737709117277,rural,Bytonia,83,2,109.0,109.0,100.0,starogardzki,5,5771.915616482211
+pomorskie,Chełmno,II. Gminy,p-021,26,Podwiesk,388.0,places-poland:26976,Podwiesk,21.335503633022,rural,Podwiesk,70,2,78.0,78.0,100.0,chelminski,4,3811.510134910709
+poznanskie,Czarnków,II. Gminy,p-030,39,Kamiennik,346.0,places-poland:13489,Kamiennik,20.61263980766211,rural,Kamiennik,19,2,53.0,53.0,100.0,czarnkowski,5,6809.816631011667
+pomorskie,Kościerzyna,II. Gminy,p-043,29,Będominek,78.0,places-poland:3955,Będominek,20.300063538072735,rural,Będominek,77,2,12.0,12.0,100.0,koscierski,4,5688.028594838339
+poznanskie,Pleszew,I. Miasta,p-088,62,Pleszew,7638.0,places-poland:26563,Pleszew,19.3101545845588,towns,Pleszew,25,2,566.0,566.0,100.0,jarocinski,5,3739.986893605938
+poznanskie,Kościan,II. Gminy,p-053,59,Gorzyce,112.0,places-poland:9203,Gorzyce,18.002062505816067,rural,Gorzyce,31,2,12.0,12.0,100.0,koscianski,5,4813.920687641125
+poznanskie,Bydgoszcz,II. Gminy,p-023,20,Ląsko Wielkie,444.0,places-poland:43433,Łąsko Wielkie,17.347349997756325,rural,Łąsko Wielkie,16,2,47.0,47.0,100.0,bydgoski,4,4775.433494059895
+poznanskie,Międzychód,II. Gminy,p-065,25,Krzyżkówko,212.0,places-poland:17097,Krzyżkówko,16.84343665753282,rural,Krzyżkówko,37,2,32.0,32.0,100.0,miedzychodzki,4,6365.636898610543
+pomorskie,Kościerzyna,II. Gminy,p-045,88,Stara Kiszewa,1155.0,places-poland:33060,Stara Kiszewa,16.720119433160743,rural,Stara Kiszewa,78,2,124.0,124.0,100.0,koscierski,5,4383.4227759019
+pomorskie,Kartuzy,II. Gminy,p-038,60,Kaplica,408.0,places-poland:13699,Kaplica,16.45283026631523,rural,Kaplica,76,2,62.0,62.0,100.0,kartuski,3,3138.088984946865
+lubelskie,Zamość,(towns),p-141,30,Szczebrzeszyn,6350.0,places-poland:34933,Szczebrzeszyn,15.676675119380919,towns,Szczebrzeszyn,43,1,626.0,626.0,100.0,zamojski,5,4940.015593283688
+lwowskie,Jarosław,II. Gminy,p-026,53,Bobrówka,710.0,places-poland:1735,Bobrówka,15.642845006483668,rural,Bobrówka,39,3,123.0,123.0,100.0,jaroslawski,4,5322.117870788218
+poznanskie,Bydgoszcz,III. Obszary dworskie,p-025,47,Gądecz,235.0,places-poland:10671,Gądecz,14.982585800423045,manor,Gądecz,17,2,12.0,12.0,100.0,bydgoski,5,2517.4390327235383
+pomorskie,Świecie,II. Gminy,p-062,14,Gołuszyce,380.0,places-poland:9397,Gołuszyce,14.540982247825735,rural,Gołuszyce,84,2,54.0,54.0,100.0,swiecki,5,3964.0626727159047
+lwowskie,Przeworsk,I. Miasta,p-047,39,"Kańczuga, m-ko",2396.0,places-poland:14166,Kańczuga,13.45473163809913,towns,Kańczuga (m-ko),50,3,305.0,305.0,100.0,przeworski,5,3788.867476741154
+poznanskie,Leszno,II. Gminy,p-062,75,Żakowo,108.0,places-poland:44159,Żakowo,12.417949785272697,rural,Żakowo,36,2,18.0,18.0,100.0,leszczynski,3,3001.5270773714537
+poznanskie,Gostyń,III. Obszary dworskie,p-036,74,Dąbrówka,145.0,places-poland:7522,Dąbrówka,12.332899676092195,manor,Dąbrówka,23,2,7.0,7.0,100.0,gostynski,5,3065.130297157441
+krakowskie,Bochnia,II. Gminy,p-020,10,Bieńkowice,272.0,places-poland:1508,Bieńkowice,11.916354313258676,rural,Bieńkowice,14,3,46.0,46.0,100.0,bochenski,5,2513.1770413515096
+pomorskie,Chojnice,II. Gminy,p-025,25,Łąkie,720.0,places-poland:43412,Łąkie,11.465784216671638,rural,Łąkie,72,2,84.0,84.0,100.0,chojnicki,5,6374.60320847658
+pomorskie,Starogard,II. Gminy,p-057,21,Gąsiorki,562.0,places-poland:10694,Gąsiorki,11.091014323138646,rural,Gąsiorki,86,2,67.0,67.0,100.0,tczewski,4,4301.888742023819
+krakowskie,Mielec,II. Gminy,p-037,26,Czermin,969.0,places-poland:5718,Czermin,10.076780108516763,rural,Czermin,25,3,184.0,184.0,100.0,mielecki,4,3737.898293484554
+lwowskie,Przeworsk,II. Gminy,p-048,4,Pantalowice,1520.0,places-poland:25495,Pantalowice,8.42559181743,rural,Pantalowice,51,3,278.0,278.0,100.0,przeworski,3,3632.471331109142
+lwowskie,Dobromiil,II. Gminy,p-022,36,Trójca,625.0,places-poland:52297,Trójca,8.009448154969686,rural,Trójca,37,3,103.0,103.0,100.0,dobromilski,5,4451.5615998374615
+poznanskie,Szubin,III. Obszary dworskie,p-115,69,Pszczółczyn,108.0,places-poland:28477,Pszczółczyn,6.183298122912553,manor,Pszczółczyn,54,2,8.0,8.0,100.0,szubinski,5,3879.2161530862177
+poznanskie,Koźmin,II. Gminy,p-057,57,Unisław,126.0,places-poland:37300,Unisław,4.911483914390908,rural,Unisław,35,2,16.0,16.0,100.0,krotoszynski,3,3159.074018256843

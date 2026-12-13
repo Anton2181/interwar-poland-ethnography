@@ -75,12 +75,25 @@ def load_blocks(vol):
     files = sorted(glob.glob(os.path.join(ROOT, 'data', 'interim', 'census1931', vol, '*.json')))
     out = []
     for f in files:
-        d = json.load(open(f))
+        with open(f, encoding='utf-8') as source:
+            d = json.load(source)
         if d.get('table') != 10 or 'blocks' not in d:
             continue
-        for b in d['blocks']:
-            out.append({'page': os.path.basename(f), 'name': b['name'], 'rel': canon(b['name']),
-                        'section_ocr': b.get('section'), 'r': b['r'], 'm': b['m'], 'k': b['k'],
+        for i, b in enumerate(d['blocks']):
+            section, rel = b.get('section'), canon(b['name'])
+            # Kielce p. 58 reads 'Mlasta i wieś'. The total and district
+            # population agree exactly. Do not propagate 'rural' to p. 60.
+            if (section == 'rural' and len(d.get('section_heads', [])) == 1
+                    and re.search(r'\bm[iIl1]asta\s+i\s+wieś\b', d['section_heads'][0][2], re.I)):
+                section = 'total'
+            # The first block under the large-town heading precedes Roman
+            # Catholics and has a blank label, but the total is legible.
+            if (vol == 'Woj_kieleckie' and os.path.basename(f) == 'p060.json'
+                    and i == 0 and not b['name'] and section == 'urban20k'
+                    and b['r'][0] == 526598):
+                rel = 'total'
+            out.append({'page': os.path.basename(f), 'name': b['name'], 'rel': rel,
+                        'section_ocr': section, 'r': b['r'], 'm': b['m'], 'k': b['k'],
                         'verified': b['verified'], 'method': b['method']})
     return out
 
@@ -187,10 +200,10 @@ def sum_checks(tab, report):
                 pass
             elif O['verified'] and 'anchor_ok' not in O['status']:
                 O['verified'] = False
-            report.append(f'{s}: Ogółem - sum(religions) r-row = {diff[0].astype(int).tolist()} missing {missing}')
+            report.append(f'{s}: Ogółem - sum(religions) r-row = {[int(x) if np.isfinite(x) else None for x in diff[0]]} missing {missing}')
 
 def area_checks(tab):
-    rels = {r for _, r in tab}
+    rels = dict.fromkeys(r for _, r in tab)
     good = lambda e: e is not None and e['verified']
     for r in rels:
         T, U, R = (tab.get((s, r)) for s in ('total', 'urban', 'rural'))
@@ -254,6 +267,40 @@ def parent_bounds(tab, report):
             e['status'] += '|exceeds_parent'
             report.append(f'{s}/{r}: {int(over.sum())} cells exceed the {PARENT[s]} section, block flagged')
 
+def recover_volhynia_combined(vol, tab, lang, report):
+    """Check the p. 53 combined row separately from its damaged male counts."""
+    if vol != 'Woj_wołyńskie' or lang != LANG13:
+        return
+    urban = tab.get(('urban', 'jew'))
+    rural = tab.get(('rural', 'jew'))
+    if not urban or urban['status'] != 'ocr_unverified' or urban['page'] != 'p053.json':
+        return
+    if not rural or not rural['verified'] or ('total', 'jew') in tab:
+        return
+    r, male, female = urban['v']
+    if not np.isfinite(urban['v']).all() or (urban['v'] < 0).any():
+        return
+    if r.sum() != 2*r[0] or female.sum() != 2*female[0] or (r < female).any():
+        return
+    # The only discrepancies are the total and Polish columns of the male row.
+    if not np.array_equal(r - male - female, [-100, 20] + [0]*(len(lang)-2)):
+        return
+    for area, entry in [('urban', urban), ('rural', rural)]:
+        total = tab.get((area, 'total'))
+        if not total or not total['verified'] or not (entry['v'][0] <= total['v'][0]).all():
+            return
+    combined = r + rural['v'][0]
+    anchor = anchor_totals(vol)
+    if not np.isclose(combined[0], anchor.rel31_jew, rtol=0, atol=.01):
+        return
+    for k in ('pl', 'ukr', 'rus', 'bel', 'ru', 'de', 'yi', 'he'):
+        if combined[lang.index(k)] > anchor['lang31_' + k] + .01:
+            return
+    urban['v'][1:] = np.nan
+    urban.update(verified=True, status='anchor_ok|combined_only')
+    report.append('urban/jew: accepted combined row only against rural and district totals')
+
+
 def manual_blocks(vol, lang):
     """Blocks read from the scan by hand (config/tabl10_manual.csv): the r row
     only, checked to add up; m and k rows are NaN."""
@@ -301,6 +348,7 @@ def main():
     report = []
     anchor_check(vol, tab, lang, report)
     parent_bounds(tab, report)
+    recover_volhynia_combined(vol, tab, lang, report)
     for _ in range(3):
         sum_checks(tab, report)
         area_checks(tab)

@@ -1,8 +1,8 @@
 """Locality-level identity estimates for 1931: the powiat model (model_v0.py
 --v2) downscaled to the 1921 gazetteer's localities.
 
-For each locality with verified figures (pop = men + women = sum of
-religions = sum of nationalities) and a geocoded point:
+For each locality passing the population and margin checks in
+gazetteer_checks.py with an accepted geocoded point:
 
 1. Its religion x language table is fitted by IPF to its two 1921 margins
    (religion; nationality, mapped onto the model's 1931 language categories),
@@ -49,12 +49,14 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.join(ROOT, 'scripts'))
 import model_v0 as M
 import gmina_growth as GG
+import gazetteer_checks as checks
+import wikidata_places
 
 REL1921 = {'rel_rc': 'rc', 'rel_gc': 'gc', 'rel_orth': 'orth', 'rel_ev': 'ev', 'rel_jew': 'jew',
            'rel_ochr': 'ochr', 'rel_onchr': 'oth', 'rel_unk': 'oth'}
 NAT1921 = {'nat_pl': ['pl'], 'nat_rus': ['ukr', 'rus'], 'nat_bel': ['bel'], 'nat_tut': ['tut'],
            'nat_de': ['de'], 'nat_jew': ['yi', 'he'], 'nat_lit': ['lit'], 'nat_cz': ['cz'], 'nat_ru': ['ru']}
-GOODQ = ('exact', 'good', 'fuzzy', 'core_name')
+GOODQ = ('exact', 'good', 'fuzzy', 'core_name', 'reviewed', 'shifted label', 'index sequence', 'Wikidata village', 'reviewed gazetteer', 'shared place proxy', 'PRNG index', 'PRNG estate proxy', 'PRNG relocation', 'PRNG match', 'PRNG reviewed', 'neighbour match', 'building match', 'estate proxy', 'merged village proxy')
 TOL = 0.01           # a margin this close to the population is used, scaled to it
 MIN_COVER = 0.5      # below: the voivodeship's factors
 DROP_COVER = 0.05    # below: located points taken for geocoding spill
@@ -96,8 +98,27 @@ def rake(G, tgt, gg=None, iters=300):
     return M.ipf(seed, rows, tgt, iters)
 
 
-def load_localities():
-    """Rows whose population is consistent (pop = men + women), with at least
+def apply_coordinates(d, fixes):
+    """Apply reviewed places only to their original gazetteer records."""
+    for f in fixes.itertuples():
+        match = ((d.page == f.page) & (d.row == f.row) &
+                 (d.powiat == f.powiat) & (d['pop'] == f.pop))
+        if hasattr(f, 'source_name'):
+            match &= (d.name == f.source_name) & (d.gmina == f.gmina)
+            if match.sum() == 1 and d.loc[match, 'geonameid'].iloc[0] == f.geonameid:
+                continue
+            match &= d.geonameid.isna() if pd.isna(f.old_id) else (d.geonameid == f.old_id)
+        elif d.loc[match, 'quality'].isin(GOODQ).any():
+            raise ValueError(f'Coordinate already assigned for {f.vol} {f.page} row {f.row}')
+        if match.sum() != 1:
+            raise ValueError(f'Check settlement correction {f.vol} {f.page} row {f.row}')
+        for field in ('name', 'geonameid', 'gn_name', 'x', 'y'):
+            d.loc[match, field] = getattr(f, field)
+        d.loc[match, 'quality'] = 'reviewed'
+
+
+def load_localities(audit=None, *, neighbours=True, building_matches=True, prng=True):
+    """Rows with population supported by sex counts or the municipal index and at least
     one of the two margins adding up to it within TOL (verified rows have
     both exactly; Łuck's religions are 108 over its 21 157 people, Bielsko's
     as printed 36 short of 19 785; Łuck's "other nationality" 16 224 for
@@ -105,19 +126,49 @@ def load_localities():
     population in the fit.  Returns the rows per volume and the consistent
     population per (volume, 1921 powiat)."""
     out, tot = [], {}
+    evidence = checks.index_evidence()
+    wiki = pd.read_csv(os.path.join(ROOT, 'config', 'wikidata_coordinates.csv'))
+    wiki = pd.concat([wiki, pd.read_csv(os.path.join(ROOT,'config','sequence_coordinates.csv'))],ignore_index=True)
+    if building_matches:
+        wiki = pd.concat([wiki, pd.read_csv(os.path.join(ROOT, "config", "building_coordinates.csv"))], ignore_index=True)
+    if neighbours:
+        wiki = pd.concat([wiki, pd.read_csv(os.path.join(ROOT, "config", "neighbour_coordinates.csv"))], ignore_index=True)
+    if prng and neighbours and building_matches:
+        extra = pd.read_csv(os.path.join(ROOT, 'config', 'prng_coordinates.csv'))
+        moves = pd.read_csv(os.path.join(ROOT, 'config', 'prng_relocations.csv'))
+        reviewed = pd.read_csv(os.path.join(ROOT, 'config', 'reviewed_gazetteer.csv'))
+        wiki = pd.concat([wiki, reviewed, extra.assign(qid=''), moves[moves.accepted].assign(qid='')], ignore_index=True)
+    coords = gpd.GeoSeries(gpd.points_from_xy(wiki.lon, wiki.lat), crs=4326).to_crs(3035)
+    wiki['x'], wiki['y'] = coords.x, coords.y
+    fixes = pd.read_csv(os.path.join(ROOT, 'config', 'settlement_coordinates.csv'))
+    points = gpd.GeoSeries(gpd.points_from_xy(fixes.lon, fixes.lat), crs=4326).to_crs(3035)
+    fixes['x'], fixes['y'] = points.x, points.y
+    corrections = pd.read_csv(os.path.join(ROOT, 'config', 'district_coordinates.csv'))
+    corrections['name'] = corrections.gn_name
+    points = gpd.GeoSeries(gpd.points_from_xy(corrections.lon, corrections.lat), crs=4326).to_crs(3035)
+    corrections['x'], corrections['y'] = points.x, points.y
     for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'processed', 'skorowidz1921', '*_geocoded.csv'))):
         vol = os.path.basename(f)[:-len('_geocoded.csv')]
         d = pd.read_csv(f, low_memory=False)
-        d = d[d.part_of.isna() & (d['pop'] > 0) & (d['pop'] == d.m + d.k)].copy()
         d['vol'] = vol
-        relc = [c for c in REL1921 if c in d]
-        natc = [c for c in d.columns if c.startswith('nat_')]
-        tol = np.maximum(0.5, TOL * d['pop'])
-        d['ok_rel'] = (d[relc].fillna(0).sum(axis=1) - d['pop']).abs() <= tol
-        d['ok_nat'] = ((d[natc].fillna(0).sum(axis=1) - d['pop']).abs() <= tol) & \
-                      (d[[c for c in natc if c != 'nat_unk']].fillna(0).sum(axis=1) > 0)
+        checks.reviewed_components(d, vol)
+        checks.classify(d, REL1921, TOL)
+        checks.repeated_rows(d, vol)
+        if vol == "lubelskie":
+            checks.exclude_piotrowice_total(d, evidence[0])
+            checks.align_janow_towns(d, evidence[0])
+        residual = checks.reviewed_subtotals(d, vol, evidence[0])
+        checks.corroborate(d, *evidence)
+        if audit is not None:
+            audit.append(d[['vol', 'powiat', 'gmina', 'name', 'page', 'row', 'pop', 'm', 'k',
+                            'religion_sum', 'nationality_sum', 'quality', 'check']].copy())
+        d = d[d.check.isin(['standard', 'no_margin', 'index_supported'])].copy()
+        apply_coordinates(d, fixes[fixes.vol == vol])
+        apply_coordinates(d, corrections[corrections.vol == vol])
+        d['qid'] = ''
+        wikidata_places.apply(d, wiki[wiki.vol == vol])
         for p, v in d.groupby('powiat')['pop'].sum().items():
-            tot[(vol, p)] = v
+            tot[(vol, p)] = v + residual.get(p, 0)
         out.append(d[d.ok_rel | d.ok_nat])
     return out, tot
 
@@ -266,6 +317,38 @@ def tilt(G, x, mask, w, i_pl=M.GROUPS.index('pl'), i_de=M.GROUPS.index('de')):
     return G
 
 
+# Urban pages of the short results. Keep the original index section for
+# joining municipal returns, elections and seat coordinates.
+CITY_PAGES = {
+    'KATOWICKI': {'Mysłowice':586, 'Siemianowice Śląskie':588},
+    'RYBNICKI': {'Rybnik':596},
+}
+
+
+def seat_weights(district, gm):
+    town = gm.section.eq('towns').to_numpy(copy=True)
+    w = gm.pop31.to_numpy(float,copy=True)
+    if district in CITY_PAGES:
+        source = M.national_returns()[district]
+        if set(source.loc[source.stratum.eq('C'),'page']) != set(CITY_PAGES[district].values()):
+            raise ValueError(f'Check city pages for {district}')
+        separate = np.zeros(len(gm),dtype=bool)
+        for name, page in CITY_PAGES[district].items():
+            idx, = np.flatnonzero(gm.name.eq(name))
+            city, = source[(source.page == page) & source.stratum.eq('C')].itertuples()
+            if abs(w[idx]-city.pop) > .02*city.pop:
+                raise ValueError(f'Check city population for {name}')
+            town[idx] = separate[idx] = True
+            w[idx] = city.pop
+        others = town & ~separate
+        total = source.loc[source.stratum.eq('T'),'pop'].sum()
+        if bool(total) != bool(others.any()):
+            raise ValueError(f'Check smaller towns for {district}')
+        if total:
+            w[others] *= total/w[others].sum()
+    return town, w
+
+
 def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
     """The localities of the powiats outside the 1921 census: the Wilno land
     (Wilno-Troki, Oszmiana, Święciany) and Upper Silesia.  Their 1931 gminas
@@ -275,9 +358,10 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
     1932 unit, not to the polygon its seat falls in: the 1934 boundaries are
     coarse at this scale (Dziećkowice falls just inside Chrzanów).  The powiat's
     1931 cells (model_v0.fit_cells) are split into towns and countryside:
-    fitted apart where Tabl. 11 and 12 allow (Święciany); else each cell by
-    its religion's town share in Tabl. 11 (Wilno-Troki, Oszmiana: assumes
-    the language mix within a religion is the same in towns and villages).
+    fitted apart where Tabl. 11 and 12 allow (Święciany); jointly with Table 11
+    religion margins and separate area seeds where Table 12 is missing,
+    or with Table 12 languages when Table 11 is missing. Otherwise use
+    each religion’s town share when available.
     Within each part, people are shared out by the gminas' 1931 populations,
     so the composition is uniform across a powiat's rural gminas: the 1931
     census has no finer figures here.  In Upper Silesia, the part's Polish
@@ -288,7 +372,7 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
     1921 localities of these powiats (parts counted in 1921, and geocoding
     spill) are replaced."""
     seeds, su, sr = M.load_tabl10_seeds(), M.load_tabl10_seeds('urban'), M.load_tabl10_seeds('rural')
-    ptab, t11 = M.load_powiat_tables(), M.town_shares_t11()
+    ptab, t11 = M.load_powiat_tables(include_language_only=True, include_totals=True), M.town_shares_t11()
     pleb = plebiscite_index()
     loc = loc[~loc.powiat34.isin(list(GMINA_LAND))].reset_index(drop=True)
     recs = []
@@ -298,8 +382,8 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
         g = g[(g.unit == u) & ~pd.Series(list(zip(g.unit, g.name)), index=g.index).isin(MERGED_1934)]
         row = base.loc[P].copy()
         row['powiat'] = P
-        m, mu, mr = M.fit_cells(row, cfg, seeds, su, sr, ptab)
-        how = 'towns and countryside fitted apart'
+        m, mu, mr = M.fit_cells(row, cfg, seeds, su, sr, ptab, t11)
+        how = 'district proportions' if mu is None else 'towns and countryside fitted apart'
         if mu is None and P in t11:
             mu = m * t11[P][:, None]
             mr = m - mu
@@ -308,8 +392,9 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
         if gm.lat.isna().any():
             raise ValueError(f'gminas without a seat: {gm[gm.lat.isna()].name.tolist()}')
         xy = gpd.GeoSeries(gpd.points_from_xy(gm.lon, gm.lat), crs=4326).to_crs(3035)
-        town = (gm.section == 'towns').to_numpy()
-        w = gm.pop31.to_numpy(float)
+        town, w = seat_weights(P, gm)
+        if mu is not None and (not town.any() or town.all()):
+            raise ValueError(f'Area split has no matching seats for {P}')
         voiv = pw.loc[pw.powiat34 == P, 'voiv34'].iloc[0]
         # Upper Silesia: how German each gmina was in 1910, 1921 and 1930
         x = np.array([pleb.get((u, r.section, r.name), np.nan) for r in gm.itertuples()]) \
@@ -340,7 +425,7 @@ def gmina_points(loc, diag, base, cfg, tensor, scen, target, pw):
         diag.loc[len(diag)] = {'powiat': P, 'voiv': voiv, 'n_localities': len(gm), 'method': 'gmina points (1931)'}
         if x is not None:
             how += f'; Polish and German shared by the 1910/1921 index, {np.isfinite(x).sum()} of {len(x)} gminas'
-        print(f'{P}: {len(gm)} gminas, {int(w.sum()):,} people in 1931 ({how})')
+        print(f'{P}: {len(gm)} gminas, {int(gm.pop31.sum()):,} people in 1931 ({how})')
     return pd.concat([loc, pd.DataFrame(recs)], ignore_index=True), diag
 
 
@@ -393,6 +478,11 @@ def main():
         d['powiat34'] = j['powiat34'].values
         d['voiv34'] = j['voiv34'].values
         d = city_counties(d, pw)
+        # Grabów, municipal index part 2 p.28. The mapped boundary
+        # misses the town by 224 m. Preserve the actual point.
+        grabow = (d.geonameid == 3098470) & (d.vol == 'poznanskie') & (d.page == 'p-084') & (d.row == 69)
+        if grabow.any():
+            d.loc[grabow, ['powiat34', 'voiv34']] = ['KĘPIŃSKI', 'POZNAŃSKIE']
         lost = d.powiat34.isna() | ~d.powiat34.isin(list(seeds))
         if lost.any():
             print(f'{vol}: {lost.sum()} localities ({int(d[lost]["pop"].sum()):,} people) outside the modelled powiats: left out')
@@ -429,7 +519,7 @@ def main():
                 for k, gname in enumerate(M.GROUPS):
                     d.loc[idx, f'{sc}_{gname}'] = g[:, k]
         recs.append(d)
-    loc = pd.concat(recs, ignore_index=True)
+    loc = pd.concat(recs, ignore_index=True).copy()
     # each locality's 1932 gmina and its growth 1921-1931 (gmina_growth.py)
     gm = GG.match(loc)
     use = GG.usable(gm)
@@ -447,7 +537,7 @@ def main():
     # areal where powiats were split (Sosnowiec 8 083 for ~85 000).  Where
     # that estimate is under 80 % of the powiat's 1931 people over its
     # voivodeship's growth, the 1921 census covered only part of the powiat
-    # (Wilno land, Silesia): the latter is used.
+    # (or growth was unusually high). Prefer checked district totals here.
     both = base[(base.pop21 > 0) & (base.pop31 > 0)]
     growth_v = both.groupby('voiv').pop31.sum() / both.groupby('voiv').pop21.sum()
     growth = both.pop31.sum() / both.pop21.sum()
@@ -455,7 +545,11 @@ def main():
     located = loc.groupby('powiat34')['pop'].sum()
     est = (loc['pop'] * loc['weight']).groupby(loc.powiat34).sum()
     d31 = from1931.reindex(located.index)
-    pop21 = est.where(est >= 0.8 * d31, d31)
+    from coverage_model import district_index, denominators
+    pop21, review = denominators(located, est, d31, base, district_index())
+    audit_dir = os.path.join(ROOT, 'outputs', 'coverage')
+    os.makedirs(audit_dir, exist_ok=True)
+    review.round(4).to_csv(os.path.join(audit_dir, 'denominators.csv'), index=False)
     cover = located / pop21
     diag = pd.DataFrame({'powiat': located.index, 'voiv': loc.groupby('powiat34').voiv34.first().values,
                          'n_localities': loc.groupby('powiat34').size().values,
@@ -529,11 +623,14 @@ def main():
         loc = pd.concat([loc, pd.DataFrame(add)], ignore_index=True)
         print('cities added as one point with the model\'s 1931 estimate: ' +
               ', '.join(f"{r['name']} {sum(r[f'best_{g}'] for g in M.GROUPS):,.0f}" for r in add))
+    from city_balance import add_city_balances
+    returns = pd.read_csv(os.path.join(ROOT, 'research', 'short1931', 'districts.csv'))
+    loc = add_city_balances(loc, pw, returns, cols, target)
     for g in M.GROUPS:
         allsc = loc[[f'{sc}_{g}' for sc in scen]]
         loc[f'low_{g}'] = allsc.min(axis=1)
         loc[f'high_{g}'] = allsc.max(axis=1)
-    keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'pop', 'pop31_gmina', 'area_km2',
+    keep = ['vol', 'powiat', 'gmina', 'name', 'kind', 'x', 'y', 'quality', 'qid', 'pop', 'pop31_gmina', 'area_km2',
             'powiat34', 'voiv34', 'gmina_1932', 'growth_gmina', 'pleb_logodds_de'] + \
            [c for c in loc.columns if c.startswith('nat_') or c.startswith('rel_')] + \
            [c for sc in scen + ['low', 'high'] for c in [f'{sc}_{g}' for g in M.GROUPS]]

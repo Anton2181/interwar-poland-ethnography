@@ -1,0 +1,546 @@
+vol,powiat,page,row,pop,gmina,section,label_ocr,bld,queue_rows,unit,name_index,part,page_index,pop31,index_rows,collision
+pomorskie,Działdowo,p-029,13,2237.0,II. Gminy,rural,,146.0,1,dzialdowski,Iłowo,2,73,2480.0,1.0,False
+tarnopolskie,Zbaraż,p-037,15,2103.0,II. Gminy,rural,Ś pokrowody,380.0,1,zbaraski,Dobrowody,3,82,2101.0,1.0,False
+krakowskie,Oświęcim,p-045,27,1661.0,II. Gminy,rural,BTZCZNKA,301.0,1,bialski,Dwory,3,14,1925.0,1.0,False
+krakowskie,Chrzanów,p-026,27,1596.0,II. Gminy,rural,l da Ma KIIIDUOWSKAU,275.0,1,chrzanowski,Zalas,3,18,1816.0,1.0,False
+stanislawowskie,Nadwórna,p-023,52,1397.0,II. Gminy,rural,28. Święty Józef,276.0,1,kolomyjski,Św. Józef,3,64,1236.0,1.0,False
+cieszynskie,Bielsko,p-079,68,1355.0,II. Gminy,rural,10 Dudsica,179.0,1,bielski,Rudzica,2,92,1419.0,1.0,False
+pomorskie,Świecie,p-064,76,1306.0,II. Gminy,rural,[139. Wielki Komorsk Ketnerski,205.0,1,swiecki,Wielki Komorsk,2,85,1436.0,1.0,False
+lwowskie,Jaworów,p-029,61,1267.0,II. Gminy,rural,"25, Kurniki",229.0,1,jaworowski,Kurniki,3,40,1554.0,1.0,False
+lwowskie,Drohobycz,p-023,24,1259.0,II. Gminy,rural,19. Kolpi,224.0,1,drohobycki,Kołpiec,3,38,1381.0,1.0,False
+krakowskie,Brzesko,p-022,42,1255.0,II. Gminy,rural,3. Brzezowiec-Słotwina,206.0,1,brzeski,Brzezowiec Słotwina,3,16,1632.0,1.0,False
+lwowskie,Tarnobrzeg,p-063,45,1221.0,II. Gminy,rural,A ; j 'n-ko,249.0,1,tarnobrzeski,Radomyśl nad Sanem (m-ko),3,58,1158.0,1.0,False
+poznanskie,Ostrzeszów,p-085,45,1147.0,II. Gminy,rural,0 Qlobockie,158.0,1,kepinski,Kaliszkowice Ołobockie,2,28,1045.0,1.0,False
+tarnopolskie,Zaleszczyki,p-036,14,1146.0,II. Gminy,rural,wiecka,221.0,1,zaleszczycki,Słobódka Koszyłowiecka,3,82,1312.0,1.0,False
+stanislawowskie,Stanisławów,p-029,65,1106.0,II. Gminy,rural,67. Wołczków,227.0,1,stanislawowski,Wołczków,3,68,1154.0,1.0,False
+lwowskie,Przemyśl,p-044,48,1105.0,II. Gminy,rural,"2, Babice nad Sanem, mko",194.0,1,przemyski,Babice nad Sanem (m-ko),3,49,1116.0,1.0,False
+stanislawowskie,Stanisławów,p-029,36,1052.0,II. Gminy,rural,40. Pa cykó w,218.0,1,stanislawowski,Pacyków,3,67,1403.0,1.0,False
+pomorskie,Grudziądz,p-033,20,1043.0,II. Gminy,rural,"113, ryt 904% osada f i",119.0,1,grudziadzki,Gruta,2,74,1103.0,1.0,False
+lwowskie,Sambor,p-054,21,999.0,II. Gminy,rural,42. Łąka Rustykalna,193.0,1,samborski,Łąka Rusfykalna,3,55,936.0,1.0,False
+lwowskie,Rzeszów,p-052,51,991.0,II. Gminy,rural,"_ _nik Szklarski), mko_",180.0,1,rzeszowski,Szklarski)(m-ko),3,53,998.0,1.0,False
+pomorskie,Wejherowo,p-081,69,983.0,II. Gminy,rural,"(7 eS ópruęcksches Bruch, osada *)",116.0,1,morski,Zagórze ‘,2,81,1763.0,1.0,False
+tarnopolskie,Podhajce,p-025,38,944.0,II. Gminy,rural,"""9. Chatki",160.0,1,podhajecki,Chatki,3,77,1029.0,1.0,False
+lwowskie,Mościska,p-042,38,942.0,II. Gminy,rural,61. Sułkowszczyzna,164.0,1,mosciski,Sułkowszczyzna,3,48,1119.0,1.0,False
+stanislawowskie,Stanisławów,p-029,29,940.0,II. Gminy,rural,33. Marjampol Miasto m-ko,155.0,1,stanislawowski,Marjampol Miasto (m-ko),3,67,1002.0,1.0,False
+krakowskie,Nowy Targ,p-043,17,935.0,II. Gminy,rural,7. Międzyczerwone,219.0,1,nowotarski,Między czerwone,3,30,1046.0,1.0,False
+lwowskie,Rudki,p-051,21,932.0,II. Gminy,rural,J2. porzecze,181.0,1,rudecki,Porzecze,3,52,1111.0,1.0,False
+pomorskie,Brodnica,p-017,23,908.0,II. Gminy,rural,4% Lembhra,136.0,1,rrodnicki,Lembarg,2,69,928.0,1.0,False
+lwowskie,Sokai,p-057,55,902.0,II. Gminy,rural,,148.0,1,sokalski,Cebłów /,3,57,882.0,1.0,False
+pomorskie,Starogard,p-058,51,895.0,II. Gminy,rural,;47. Pączewo Nea ns,124.0,1,starogardzki,Pączewo,2,83,924.0,1.0,False
+poznanskie,Jarocin,p-047,61,850.0,III. Obszary dworskie,manor,"18. Klęka s O,",50.0,1,jarocinski,Klęka,2,27,1149.0,1.0,False
+lwowskie,Sambor,p-054,5,849.0,II. Gminy,rural,26. Hordynia Rustykalna,184.0,1,samborski,Hordynia Rustykalna,3,54,878.0,1.0,False
+poznanskie,Śmigiel,p-117,73,846.0,II. Gminy,rural,CE Rt INUWE,118.0,1,koscianski,Śniaty,2,32,743.0,1.0,False
+tarnopolskie,Borszczów,p-014,64,844.0,II. Gminy,rural,ka,182.0,1,borszczowski,Słobódka Muszkatowiecka,3,72,1020.0,1.0,False
+pomorskie,Chojnice,p-027,13,807.0,III. Obszary dworskie,manor,7. Czersk (Cis),113.0,1,chojnicki,Cis,2,72,1141.0,1.0,False
+tarnopolskie,Podhajce,p-026,3,800.0,II. Gminy,rural,45. Szczepanów,135.0,1,podhajecki,Szczepanów,3,77,950.0,1.0,False
+tarnopolskie,Zbaraż,p-037,25,800.0,II. Gminy,rural,16. Jacowca,155.0,1,zbaraski,Jacowce,3,83,855.0,1.0,False
+tarnopolskie,Tarnopol,p-033,2,798.0,II. Gminy,rural,G3. Proniatyn,139.0,1,tarnopolski,Proniatyn,3,81,1028.0,1.0,False
+lwowskie,Lisko,p-035,28,796.0,II. Gminy,rural,"100, słańkowa",137.0,1,leski,Stuposiany,3,44,1231.0,1.0,False
+lwowskie,Dobromiil,p-021,36,788.0,II. Gminy,rural,16. liujsko,136.0,1,dobromilski,Hujsko,3,36,844.0,1.0,False
+lwowskie,Sambor,p-054,36,770.0,II. Gminy,rural,57. Ozimina,156.0,1,samborski,Ozimina,3,55,813.0,1.0,False
+tarnopolskie,Złoczów,p-040,56,751.0,II. Gminy,rural,3. TIUIA WĘTCIIUDUŁKA,146.0,1,zloczowski,Jasionówce,3,84,826.0,1.0,False
+tarnopolskie,Zbaraż,p-037,35,734.0,II. Gminy,rural,26. Kurniki Iwanczańskie,122.0,1,zbaraski,Kurniki Iwanczańskie,3,83,794.0,1.0,False
+pomorskie,Wejherowo,p-081,63,728.0,II. Gminy,rural,16. Wc eolino. szkoła 4,102.0,1,morski,Wiczlino *,2,81,740.0,1.0,False
+tarnopolskie,Brody,p-016,20,727.0,II. Gminy,rural,13. Folwarki Wielkie.,126.0,1,brodzki,Folwarki Wielkie,3,73,1132.0,1.0,False
+tarnopolskie,Złoczów,p-040,70,727.0,II. Gminy,rural,37 Lackie Mate,149.0,1,zloczowski,Lackie Małe,3,84,785.0,1.0,False
+lwowskie,Lwów,p-038,60,718.0,II. Gminy,rural,109. We in berge n,124.0,1,lwowski,Weinbergen,3,46,1102.0,1.0,False
+stanislawowskie,Stryj,p-030,26,718.0,II. Gminy,rural,19. Kawczy Kat,129.0,1,stryjski,Kawczy Kąt,3,68,813.0,1.0,False
+poznanskie,Poznań,p-096,62,713.0,III. Obszary dworskie,manor,- Psychiatryczny,16.0,1,poznanski,Owińska-Zakład Psychiatryczny,2,49,1223.0,1.0,False
+cieszynskie,Bielsko,p-079,60,708.0,II. Gminy,rural,R Trawmica,106.0,1,bielski,Iłownica,2,91,813.0,1.0,False
+stanislawowskie,Tłumacz,p-033,38,708.0,II. Gminy,rural,"54, Słobódka ad Odaje",130.0,1,tlumacki,Słobódka ad Odaje,3,70,787.0,1.0,False
+krakowskie,Myślenice,p-040,0,703.0,II. Gminy,rural,31. Zawada-Szembek,118.0,1,myslenicki,Zawada Szembek,3,27,795.0,1.0,False
+tarnopolskie,Tarnopol,p-032,55,683.0,II. Gminy,rural,46. Ludwikówka,140.0,1,tarnopolski,Ludwikówka,3,81,851.0,1.0,False
+stanislawowskie,Kosów,p-022,37,680.0,II. Gminy,rural,9. Fereskul,152.0,1,kosowski,Fereskul,3,64,707.0,1.0,False
+lwowskie,Bóbrka,p-017,19,653.0,II. Gminy,rural,,109.0,1,bobrecki,Wołczatycze,3,35,902.0,1.0,False
+poznanskie,Czarnków,p-030,28,646.0,II. Gminy,rural,13. Góra nad Notecią,88.0,1,czarnkowski,Góra,2,19,587.0,1.0,False
+lwowskie,Rzeszów,p-052,71,643.0,II. Gminy,rural,m Żaczerska),142.0,1,rzeszowski,Nowa Wieś (Noczerska),3,53,689.0,1.0,False
+lwowskie,Sambor,p-053,41,642.0,II. Gminy,rural,"- 3, Bereżnica Ruslykalna",118.0,1,samborski,Bereźnica Rustykalna,3,54,711.0,1.0,False
+pomorskie,Puck,p-053,62,641.0,II. Gminy,rural,52. Wielkawieś,71.0,1,morski,Wielka Wieś,2,81,727.0,1.0,False
+lwowskie,Sambor,p-054,17,638.0,II. Gminy,rural,38. Kulczyce Rustykalne,126.0,1,samborski,Kulczyce Rnstykalne,3,55,662.0,1.0,False
+tarnopolskie,Skałat,p-031,1,622.0,II. Gminy,rural,a lowska,124.0,1,skalacki,Nowosiółka Grzymałowska,3,80,819.0,1.0,False
+krakowskie,Nowy Sącz,p-042,63,614.0,II. Gminy,rural,44 Świerkla,109.0,1,nowosadecki,Świerkla,3,29,635.0,1.0,False
+lwowskie,Sambor,p-054,46,612.0,II. Gminy,rural,67. Siekierczyce,123.0,1,samborski,Siékierezyce,3,55,603.0,1.0,False
+tarnopolskie,Buczacz,p-020,35,610.0,II. Gminy,rural,76. Zalesie,90.0,1,buczacki,Zalesie-Koropieckie,3,75,696.0,1.0,False
+tarnopolskie,Buczacz,p-019,45,607.0,II. Gminy,rural,"18, Huta Stara",132.0,1,buczacki,Huta Stara,3,74,727.0,1.0,False
+stanislawowskie,Stanisławów,p-028,57,603.0,II. Gminy,rural,6. Chorostków Polski,129.0,1,stanislawowski,Chorostków Polski,3,67,771.0,1.0,False
+krakowskie,Tarnów,p-050,47,567.0,II. Gminy,rural,"Dzbęówka Bzezcpanówaka,",104.0,1,bochenski,Buczyna,3,14,642.0,1.0,False
+stanislawowskie,Skole,p-027,17,563.0,II. Gminy,rural,3. Felizienthal -,98.0,1,stryjski,Felizienthal,3,68,676.0,1.0,False
+poznanskie,Poznań,p-100,19,561.0,III. Obszary dworskie,manor,R _ pod Stęszewem,25.0,1,poznanski,Wroczyn pod Stęszewem,2,49,665.0,1.0,False
+pomorskie,Chojnice,p-025,58,560.0,II. Gminy,rural,59. Nowa Cerkiew-Królewska,95.0,1,chojnicki,Nowa CerkiewKrólewska,2,72,581.0,1.0,False
+lwowskie,Tarnobrzeg,p-063,75,557.0,II. Gminy,rural,03. Zaki LO w s,98.0,1,tarnobrzeski,Zakrzów,3,59,505.0,1.0,False
+pomorskie,Świecie,p-065,75,556.0,III. Obszary dworskie,manor,17. Grupa-Piac Ćwiczeń,21.0,1,swiecki,Grupa-Plac Ćwiczeń,2,86,238.0,1.0,False
+lwowskie,Przeworsk,p-048,3,548.0,II. Gminy,rural,"- Walica, wież",106.0,1,przeworski,Woïica,3,51,536.0,1.0,False
+pomorskie,Puck,p-052,29,536.0,II. Gminy,rural,"12 Hel Goszczyńskimłyn, os. mł.",106.0,1,morski,Hel,2,80,1071.0,1.0,False
+tarnopolskie,Brody,p-016,19,534.0,II. Gminy,rural,12. Folwarki Male-,114.0,1,brodzki,Folwarki Male,3,73,875.0,1.0,False
+poznanskie,Strzelno,p-104,14,533.0,II. Gminy,rural,00 pod Gębicami,67.0,1,mogilenski,O trowo pod Gębicami,2,39,550.0,1.0,False
+lwowskie,Lisko,p-034,36,531.0,II. Gminy,rural,46. Kalnica ad Lisko,88.0,1,jaworowski,Semerówka,3,41,581.0,2.0,True
+lwowskie,Lisko,p-034,36,531.0,II. Gminy,rural,46. Kalnica ad Lisko,88.0,1,leski,Kalnica ad Lesko,3,43,579.0,2.0,True
+pomorskie,Wąbrzeźno,p-076,58,513.0,II. Gminy,rural,16. Golub-Zamek A,77.0,1,wabrzeski,Golub Zamek,2,90,474.0,1.0,False
+lwowskie,Nisko,p-044,7,509.0,II. Gminy,rural,'38. Nowy Kamien (Steinau),84.0,1,nizanski,Nowy Kamień (Steinau),3,49,501.0,1.0,False
+poznanskie,Jarocin,p-045,41,498.0,II. Gminy,rural,... wem -,64.0,1,jarocinski,Komorzy pod Żerkowem,2,26,389.0,1.0,False
+stanislawowskie,Kałusz,p-019,5,494.0,II. Gminy,rural,2. Babin Zarzeczny,89.0,1,kaluski,Babin Zarzeczny,3,62,570.0,1.0,False
+poznanskie,Gniezno,p-034,0,491.0,II. Gminy,rural,85. Winiary pod Gnieznem,23.0,1,gnieznienski,Winiary,2,21,465.0,1.0,False
+stanislawowskie,Śniatyn,p-031,49,487.0,II. Gminy,rural,15. Kułaczyn,105.0,1,sniatynski,Kułaczyn,3,69,514.0,1.0,False
+poznanskie,Śrem,p-123,9,485.0,III. Obszary dworskie,manor,32. Mchy,26.0,1,sremski,Mchy,2,58,484.0,1.0,False
+lwowskie,Gródek Jagielloński,p-025,4,484.0,II. Gminy,rural,4. Białogóra (Weissenberg),88.0,1,grodecki,Białogóra (Weissenberg),3,38,664.0,2.0,True
+lwowskie,Gródek Jagielloński,p-025,4,484.0,II. Gminy,rural,4. Białogóra (Weissenberg),88.0,1,kolbuszowski,Poręby Kupieńskie,3,41,491.0,2.0,True
+lwowskie,Mościska,p-042,32,480.0,II. Gminy,rural,55. Słomianka,88.0,1,mosciski,Słomianka,3,48,520.0,1.0,False
+lwowskie,Rzeszów,p-052,47,478.0,II. Gminy,rural,23. Hucisko ad Przewrołne,95.0,1,rzeszowski,Hucisko ad Przewrotne,3,53,472.0,1.0,False
+lwowskie,Stary Sambor,p-060,42,478.0,II. Gminy,rural,(0 słeczko. m:ko,81.0,1,samborski,(m-ko),3,55,554.0,1.0,False
+poznanskie,Środa,p-127,72,472.0,III. Obszary dworskie,manor,45. Nekla © 1ULw.,23.0,1,sredzki,Nekla,2,56,421.0,1.0,False
+poznanskie,Nowy Tomyśl,p-073,64,470.0,III. Obszary dworskie,manor,w... _.„ Lwówkiem,19.0,1,nowotomyski,Konin pod Lwówkiem,2,42,496.0,1.0,False
+krakowskie,Dąbrowa,p-027,23,460.0,II. Gminy,rural,48. Tonie (Tonia),93.0,1,dabrowski,Tonie (Tonią],3,19,459.0,1.0,False
+poznanskie,Śmigiel,p-117,75,460.0,II. Gminy,rural,00: PaTEOWISKO,62.0,1,koscianski,Trzcinica,2,32,394.0,1.0,False
+tarnopolskie,Przemyślany,p-027,1,457.0,II. Gminy,rural,t. Alfredówka,86.0,1,przemyslanski,Allredówka,3,78,513.0,1.0,False
+lwowskie,Cieszanów,p-019,30,456.0,II. Gminy,rural,4. rsorchów,82.0,1,brzozowski,Hroszówka,3,36,491.0,2.0,True
+lwowskie,Cieszanów,p-019,30,456.0,II. Gminy,rural,4. rsorchów,82.0,1,lubaczowski,Borchów,3,45,498.0,2.0,True
+poznanskie,Krotoszyn,p-060,35,447.0,III. Obszary dworskie,manor,7. Dobrzyca Zamek,22.0,1,krotoszynski,DobrzycaZamek,2,35,485.0,1.0,False
+poznanskie,Śmigiel,p-119,24,444.0,III. Obszary dworskie,manor,Ś3. Gaz wo. folw.,20.0,1,koscianski,Ujazd,2,33,428.0,1.0,False
+poznanskie,Odolanów,p-080,0,442.0,II. Gminy,rural,"0 * Huta ., POPY PA",69.0,1,ostrowski,Huta,2,45,443.0,1.0,False
+lwowskie,Sambor,p-054,63,435.0,II. Gminy,rural,BA. Wolica Polska,72.0,1,samborski,Wplica Polska,3,55,435.0,1.0,False
+pomorskie,Chełmno,p-021,0,432.0,II. Gminy,rural,SSS,84.0,1,chelminski,Kolno,2,70,439.0,1.0,False
+stanislawowskie,Dolina,p-016,45,426.0,II. Gminy,rural,a. Niagryn_,86.0,1,dolinski,Niagryn,3,61,563.0,1.0,False
+lwowskie,Rudki,p-050,32,425.0,II. Gminy,rural,3. Blozew Dolna,76.0,1,rudecki,Błozew Dolna,3,52,522.0,1.0,False
+krakowskie,Myślenice,p-039,46,420.0,II. Gminy,rural,17. Łęki z Buliną,83.0,1,jasielski,Duląbka,3,21,450.0,2.0,True
+krakowskie,Myślenice,p-039,46,420.0,II. Gminy,rural,17. Łęki z Buliną,83.0,1,myslenicki,Łęki >,3,26,491.0,2.0,True
+pomorskie,Lubawa,p-050,46,417.0,II. Gminy,rural,ros. Wonna ; NE Luw o .,53.0,2,lubawski,Wonna,2,79,417.0,1.0,True
+pomorskie,Lubawa,p-050,48,417.0,II. Gminy,rural,Paa osada J,53.0,2,lubawski,Wonna,2,79,417.0,1.0,True
+pomorskie,Chojnice,p-028,44,414.0,III. Obszary dworskie,manor,"33, Twarożnica",53.0,1,chojnicki,Twarożnica,2,72,424.0,1.0,False
+lwowskie,Drohobycz,p-023,45,405.0,II. Gminy,rural,"46, Nowa Wieś (Nencorf)",51.0,1,drohobycki,Nowa Wieś (Neudorf),3,38,484.0,1.0,False
+lwowskie,Jaworów,p-030,40,405.0,II. Gminy,rural,67. Zbadyń,66.0,1,grodecki,Zbadyń (ZbadyńKutenberg),3,39,404.0,1.0,False
+poznanskie,Śmigiel,p-119,39,400.0,III. Obszary dworskie,manor,"'Gnierowo, tolw.",29.0,1,koscianski,Wonieść,2,33,391.0,1.0,False
+krakowskie,Biała,p-019,49,399.0,II. Gminy,rural,6. Kańczuga,68.0,1,jasielski,Klecie,3,21,444.0,1.0,False
+pomorskie,Chełmno,p-022,14,398.0,III. Obszary dworskie,manor,12. auchzić Piska: tle.,23.0,1,chelminski,Głuchowo,2,71,345.0,1.0,False
+pomorskie,Lubawa,p-048,42,397.0,II. Gminy,rural,+23. Jeglia wzuuw gy .,57.0,1,dzialdowski,Jeglja,2,73,372.0,1.0,False
+pomorskie,Wejherowo,p-083,15,392.0,III. Obszary dworskie,manor,21. Pętkowice,35.0,1,morski,Pętkowiec,2,81,376.0,1.0,False
+pomorskie,Brodnica,p-017,28,389.0,II. Gminy,rural,46. Mala I mźna,55.0,1,rrodnicki,Małe Łeźno,2,69,371.0,1.0,False
+pomorskie,Kościerzyna,p-045,65,385.0,II. Gminy,rural,"67, Podleś",55.0,1,koscierski,Podleś,2,78,433.0,1.0,False
+poznanskie,Wągrowiec,p-130,62,385.0,II. Gminy,rural,84. Panigródz Stąry,45.0,1,wagrowiecki,Panigródz Stary,2,60,412.0,1.0,False
+krakowskie,Nowy Sącz,p-041,23,377.0,II. Gminy,rural,36. Lęki ad Kąty ©,63.0,1,nowosadecki,Łęki ad Kąty,3,28,393.0,1.0,False
+poznanskie,Jarocin,p-047,72,371.0,III. Obszary dworskie,manor,19. Komorze p. Żerkowem,19.0,1,jarocinski,Komorze pod Żerkowem,2,27,312.0,1.0,False
+poznanskie,Wyrzysk,p-144,43,370.0,II. Gminy,rural,ST. Ino O pnstk. ),69.0,1,wyrzyski,Luchowo,2,65,371.0,1.0,False
+lwowskie,Kolbuszowa,p-031,53,369.0,II. Gminy,rural,-39. Ranischau,65.0,1,kolbuszowski,Raniscbau,3,41,403.0,1.0,False
+poznanskie,Wolsztyn,p-139,46,366.0,III. Obszary dworskie,manor,prozaika leka,36.0,1,wolsztynski,Powodowo,2,62,355.0,1.0,False
+pomorskie,Gniew,p-032,49,365.0,III. Obszary dworskie,manor,20. Smętowo,29.0,1,starogardzki,Smętowo,2,84,451.0,1.0,False
+poznanskie,Śrem,p-120,70,363.0,II. Gminy,rural,"66. Mchy |,",52.0,1,sremski,Mchy,2,57,351.0,1.0,False
+poznanskie,Leszno,p-063,65,360.0,III. Obszary dworskie,manor,28. Osieczna Zamek,20.0,1,leszczynski,Osieczna Zamek,2,36,401.0,1.0,False
+tarnopolskie,Borszczów,p-014,5,360.0,II. Gminy,rural,1. Babińce ad Dźwinogród,82.0,1,borszczowski,Babińce ad Dźwinogród,3,72,416.0,1.0,False
+pomorskie,Sępolno,p-055,57,352.0,II. Gminy,rural,28. Sikorz usa NS oPiĄ LZ 2 z,45.0,1,sepolenski,Sikorz,2,82,399.0,1.0,False
+pomorskie,Chojnice,p-025,53,349.0,II. Gminy,rural,sę. Mokae = wieś *),48.0,1,chojnicki,Mokre,2,72,367.0,1.0,False
+poznanskie,Września,p-143,3,343.0,III. Obszary dworskie,manor,"Zieliniec, folw. (O",14.0,1,nowotomyski,Ptaszkowo,2,42,326.0,2.0,True
+poznanskie,Września,p-143,3,343.0,III. Obszary dworskie,manor,"Zieliniec, folw. (O",14.0,1,wrzesinski,Zieliniec,2,64,295.0,2.0,True
+stanislawowskie,Żydaczów,p-036,19,342.0,II. Gminy,rural,0 . trzańska,72.0,1,horodenski,Unii,3,62,475.0,2.0,True
+stanislawowskie,Żydaczów,p-036,19,342.0,II. Gminy,rural,0 . trzańska,72.0,1,zydaczowski,Demenka Poddniestrzańska,3,71,386.0,2.0,True
+lwowskie,Sokai,p-058,42,341.0,II. Gminy,rural,53. Piecz ygó ry,61.0,1,sokalski,Rieczygóry,3,57,465.0,1.0,False
+poznanskie,Poznań,p-094,63,341.0,II. Gminy,rural,AR Kahwinica,42.0,1,poznanski,Kobylnica,2,47,408.0,1.0,False
+poznanskie,Września,p-142,79,338.0,III. Obszary dworskie,manor,0% Bota lon,21.0,1,wrzesinski,Zawodzie,2,64,468.0,1.0,False
+poznanskie,Jarocin,p-045,37,336.0,II. Gminy,rural,miastem nad Wartą,39.0,1,jarocinski,Nowemmiastem,2,26,270.0,1.0,False
+lwowskie,Jaworów,p-030,21,335.0,II. Gminy,rural,48. Schuralau,56.0,1,jaworowski,Ożomla Mała,3,41,322.0,1.0,False
+krakowskie,Chrzanów,p-026,13,334.0,II. Gminy,rural,5% Diearu,37.0,1,chrzanowski,Pisary,3,18,287.0,1.0,False
+pomorskie,Brodnica,p-017,47,334.0,II. Gminy,rural,57. Nowydwór pod Lidzbarkiem,58.0,1,dzialdowski,Nowydwór pod Lidzbarkiem,2,73,395.0,1.0,False
+poznanskie,Szubin,p-112,58,333.0,II. Gminy,rural,2% DYMO osada 1,48.0,1,szubinski,Iwno,2,53,352.0,1.0,False
+poznanskie,Strzelno,p-106,29,330.0,III. Obszary dworskie,manor,20. Kruszwica-Grodztwo,13.0,1,mogilenski,KruszwicaGrodztwo,2,40,278.0,1.0,False
+poznanskie,Śmigiel,p-118,14,330.0,III. Obszary dworskie,manor,2 Riałcz Śtary,19.0,1,koscianski,Białcz Stary,2,32,323.0,1.0,False
+poznanskie,Poznań,p-098,70,325.0,II. Gminy,rural,b e VYAUJAWZYY AL Stęszewem,42.0,1,mogilenski,Wronowy,2,39,311.0,2.0,True
+poznanskie,Poznań,p-098,70,325.0,II. Gminy,rural,b e VYAUJAWZYY AL Stęszewem,42.0,1,poznanski,Wroczyn pod Stęszewem,2,48,261.0,2.0,True
+tarnopolskie,Kamionka Strumiłowa,p-024,29,323.0,II. Gminy,rural,23. Krzywulanka,43.0,1,kamionecki,Krzywulanka,3,76,430.0,1.0,False
+lwowskie,Lwów,p-037,37,321.0,II. Gminy,rural,24. Elnsiedel,56.0,1,lwowski,Einsiedel,3,46,295.0,1.0,False
+poznanskie,Rawicz,p-102,28,318.0,III. Obszary dworskie,manor,10. Golina Wietka,23.0,1,rawicki,Golina Wielka,2,50,296.0,1.0,False
+pomorskie,Kościerzyna,p-044,18,316.0,II. Gminy,rural,26. Juszki Po,40.0,1,koscierski,Juszki,2,77,319.0,2.0,True
+pomorskie,Kościerzyna,p-044,18,316.0,II. Gminy,rural,26. Juszki Po,40.0,1,koscierski,Wilczebłoto,2,78,319.0,2.0,True
+poznanskie,Mogilno,p-069,79,316.0,II. Gminy,rural,No Chałupska,39.0,1,mogilenski,SucharzewoChałupska,2,39,310.0,1.0,False
+poznanskie,Szubin,p-114,60,314.0,II. Gminy,rural,"107. Zalesie, - Jat=wvo .",30.0,1,szubinski,Zalesie,2,54,306.0,1.0,False
+pomorskie,Chojnice,p-025,11,312.0,II. Gminy,rural,45. Luboń wicy,32.0,1,chojnicki,Luboń,2,72,266.0,1.0,False
+krakowskie,Tarnów,p-050,53,311.0,II. Gminy,rural,KEEEEEEEKEENEMA,56.0,1,limanowski,Owieczka,3,25,327.0,1.0,False
+pomorskie,Puck,p-053,21,309.0,II. Gminy,rural,33. Pogorze a wart w women,29.0,1,morski,Pogórze,2,81,735.0,1.0,False
+krakowskie,Dąbrowa,p-026,57,308.0,II. Gminy,rural,. . - Dalastowska,52.0,1,dabrowski,Laskówka Dalastowska,3,18,306.0,1.0,False
+pomorskie,Grudziądz,p-036,19,307.0,III. Obszary dworskie,manor,44. Rządz 0 pa...,25.0,1,grudziadzki,Rządz,2,75,538.0,1.0,False
+poznanskie,Wyrzysk,p-144,39,307.0,II. Gminy,rural,50. Kunowo tna.,46.0,1,wyrzyski,K udowo,2,65,273.0,1.0,False
+lwowskie,Dobromiil,p-021,63,306.0,II. Gminy,rural,"43, l.eszczyny",43.0,1,dobromilski,Leszczyny,3,37,330.0,1.0,False
+poznanskie,Wyrzysk,p-144,21,306.0,II. Gminy,rural,"45. Kosowo pod, Nakłem,",21.0,1,wyrzyski,Kosowo,2,65,388.0,1.0,False
+tarnopolskie,Zbaraż,p-037,41,305.0,II. Gminy,rural,32. Nelreba,52.0,1,zbaraski,Netřeba,3,83,265.0,1.0,False
+tarnopolskie,Tarnopol,p-033,5,303.0,II. Gminy,rural,606. Rusianówka,54.0,1,tarnopolski,Rusianówka,3,81,317.0,1.0,False
+pomorskie,Grudziądz,p-035,26,301.0,III. Obszary dworskie,manor,11. Fijewo pod Radzynem,17.0,1,grudziadzki,Fijewo,2,75,268.0,1.0,False
+cieszynskie,Bielsko,p-079,61,299.0,II. Gminy,rural,Z r owdak,39.0,1,bielski,Landek,2,91,326.0,1.0,False
+poznanskie,Pleszew,p-091,50,298.0,II. Gminy,rural,_ 45. Nowawieś,31.0,1,jarocinski,Nowawieś,2,26,267.0,1.0,False
+pomorskie,Działdowo,p-029,62,296.0,II. Gminy,rural,27. Pryoma,40.0,1,dzialdowski,Pryoma,2,73,301.0,1.0,False
+pomorskie,Wejherowo,p-081,78,294.0,II. Gminy,rural,51. Zelewo awa. osada A,35.0,1,morski,Zelowo,2,81,307.0,1.0,False
+tarnopolskie,Buczacz,p-020,18,294.0,II. Gminy,rural,"59, Sawałuski",57.0,1,buczacki,Sawałuski,3,75,284.0,1.0,False
+pomorskie,Toruń,p-073,51,293.0,III. Obszary dworskie,manor,61. Wytrębowice,16.0,1,torunski,Wytrembowice,2,89,233.0,1.0,False
+lwowskie,Przemyśl,p-046,31,279.0,II. Gminy,rural,MA. Wielunice,52.0,1,przemyski,Wielunie,3,50,294.0,1.0,False
+poznanskie,Pleszew,p-091,34,274.0,II. Gminy,rural,33. Kowalewiec,28.0,1,mogilenski,Rzepowo,2,39,284.0,1.0,False
+poznanskie,Rawicz,p-102,45,274.0,III. Obszary dworskie,manor,io Paszczvn,18.0,1,rawicki,Łaszczyn,2,50,231.0,1.0,False
+krakowskie,Ropczyce,p-049,59,271.0,II. Gminy,rural,49. Zdziary (Żdżary),58.0,1,ropczycki,Zdziary (Źdżary),3,31,315.0,1.0,False
+lwowskie,Cieszanów,p-019,44,271.0,II. Gminy,rural,16. Freileld,53.0,1,lubaczowski,Frpífpld,3,45,220.0,1.0,False
+lwowskie,Sanok,p-057,30,271.0,II. Gminy,rural,128. Zawoje iC Aożtońtkindkidnóśia,47.0,1,sanocki,Zawoje,3,57,275.0,1.0,False
+poznanskie,Inowrocław,p-041,34,270.0,II. Gminy,rural,0 Kujawskie -,50.0,1,inowroclawski,Januszkowo Kujawskie,2,24,288.0,1.0,False
+krakowskie,Nowy Sącz,p-042,57,269.0,II. Gminy,rural,38. Rostoka Ryterska,44.0,1,nowosadecki,Rostoka Ryterska,3,29,309.0,1.0,False
+pomorskie,Starogard,p-057,16,265.0,II. Gminy,rural,9sCzane,33.0,1,starogardzki,Czarne,2,83,251.0,1.0,False
+pomorskie,Chełmno,p-022,24,262.0,III. Obszary dworskie,manor,17. Grupę chowo. st. kol.,18.0,1,chelminski,Grubno,2,71,289.0,1.0,False
+pomorskie,Brodnica,p-019,88,261.0,III. Obszary dworskie,manor,33. Zamek .,15.0,1,rrodnicki,Brodnica-Zamek,2,69,255.0,1.0,False
+poznanskie,Bydgoszcz,p-024,64,261.0,II. Gminy,rural,7 Kraiński,39.0,1,bydgoski,Wierzchucinek,2,17,237.0,1.0,False
+tarnopolskie,Radzie,p-029,27,260.0,II. Gminy,rural,A | wiccka,13.0,1,radziecbowski,Romanówka Szczurowiecka,3,79,299.0,1.0,False
+krakowskie,Jasło,p-033,15,259.0,II. Gminy,rural,32. Siedliska ad Żmigród,53.0,1,jasielski,Siedliska ad Żmigród,3,22,256.0,1.0,False
+pomorskie,Puck,p-054,46,259.0,III. Obszary dworskie,manor,4. Rekowo prz. k. :,17.0,1,morski,Rekowo,2,82,250.0,1.0,False
+poznanskie,Wolsztyn,p-139,56,257.0,III. Obszary dworskie,manor,10 Buzhacice,17.0,1,wolsztynski,Ruchocice,2,62,236.0,1.0,False
+poznanskie,Śmigiel,p-119,28,255.0,III. Obszary dworskie,manor,"0% ""Bora, tede",13.0,1,gnieznienski,Kołaczkowo . *,2,21,122.0,2.0,True
+poznanskie,Śmigiel,p-119,28,255.0,III. Obszary dworskie,manor,"0% ""Bora, tede",13.0,1,koscianski,Wielichowo,2,33,226.0,2.0,True
+krakowskie,Mielec,p-038,8,252.0,II. Gminy,rural,58. Reichsheim,48.0,1,mielecki,Hyki Kolon ja,3,25,272.0,1.0,False
+pomorskie,Grudziądz,p-035,35,252.0,III. Obszary dworskie,manor,16. Grudziądz Forteca R,18.0,1,grudziadzki,Grudziądz Forteca,2,75,599.0,1.0,False
+pomorskie,Działdowo,p-030,27,251.0,III. Obszary dworskie,manor,11. Myslęta. A,13.0,1,dzialdowski,Myilęta,2,74,278.0,1.0,False
+poznanskie,Szamotuły,p-108,62,251.0,II. Gminy,rural,66. Roszczkhi,24.0,1,szamotulski,Roszczki,2,52,215.0,1.0,False
+poznanskie,Poznań,p-099,64,248.0,III. Obszary dworskie,manor,25 SATZYN kol.,14.0,1,poznanski,Skrzynki,2,49,239.0,2.0,True
+poznanskie,Poznań,p-099,64,248.0,III. Obszary dworskie,manor,25 SATZYN kol.,14.0,1,szubinski,Jeżewo,2,54,222.0,2.0,True
+poznanskie,Strzelno,p-106,61,248.0,III. Obszary dworskie,manor,33. Ostrowo nad Gopłem,18.0,1,mogilenski,Ostrowo nad Gopłem,2,40,251.0,1.0,False
+krakowskie,Grybów,p-030,33,247.0,II. Gminy,rural,2. Berdechów ad Bugaj,43.0,1,gorlicki,Berdechów ad Bugaj,3,19,285.0,1.0,False
+lwowskie,Jaworów,p-030,1,247.0,II. Gminy,rural,30. Moosberg,36.0,1,jaworowski,Moosberg,3,40,220.0,1.0,False
+poznanskie,Poznań,p-095,77,242.0,II. Gminy,rural,88. Wagowo Aanala,28.0,1,poznanski,Wagowo,2,48,233.0,1.0,False
+tarnopolskie,Borszczów,p-014,73,241.0,II. Gminy,rural,59. Trójca,54.0,1,borszczowski,Trójca,3,72,264.0,1.0,False
+pomorskie,Kościerzyna,p-045,38,238.0,II. Gminy,rural,59. Ópuch,26.0,1,koscierski,Olpuch,2,78,237.0,1.0,False
+pomorskie,Tczew,p-069,30,238.0,III. Obszary dworskie,manor,18. Nowydwór,11.0,1,rrodnicki,Dąbrówka,2,69,319.0,2.0,True
+pomorskie,Tczew,p-069,30,238.0,III. Obszary dworskie,manor,18. Nowydwór,11.0,1,tczewski,Nowydwór,2,87,203.0,2.0,True
+lwowskie,Rudki,p-051,1,237.0,II. Gminy,rural,NSE | i kupnowice),38.0,1,rudecki,Kupnowice Nowe (Neukupnowice),3,52,250.0,1.0,False
+stanislawowskie,Skole,p-027,15,237.0,II. Gminy,rural,1. Annaberg,42.0,1,stryjski,Annaberg,3,68,283.0,1.0,False
+poznanskie,Śrem,p-122,9,235.0,II. Gminy,rural,128. Żabno-Kolonia —,32.0,1,sremski,Żabno-Kolonja,2,58,304.0,1.0,False
+lwowskie,Lwów,p-038,39,231.0,II. Gminy,rural,883. Reichenbach,37.0,1,lwowski,Reichenbach,3,46,232.0,1.0,False
+poznanskie,Strzelno,p-104,15,230.0,II. Gminy,rural,35. Papros NASA,14.0,1,mogilenski,Papros,2,39,251.0,1.0,False
+pomorskie,Chełmno,p-023,45,229.0,III. Obszary dworskie,manor,[64 zygląd,9.0,1,chelminski,Żygląd,2,71,162.0,1.0,False
+poznanskie,Wolsztyn,p-139,8,229.0,III. Obszary dworskie,manor,"""_ Błocko, folw. -",12.0,1,mogilenski,Dąbrowa,2,40,118.0,2.0,True
+poznanskie,Wolsztyn,p-139,8,229.0,III. Obszary dworskie,manor,"""_ Błocko, folw. -",12.0,1,obornicki,Młynkowo,2,44,245.0,2.0,True
+pomorskie,Świecie,p-066,24,228.0,III. Obszary dworskie,manor,33. Mieliwo,22.0,1,swiecki,Mieliwo,2,86,268.0,1.0,False
+pomorskie,Kościerzyna,p-047,65,223.0,III. Obszary dworskie,manor,elk Barta a,26.0,1,koscierski,Wielki Bartel,2,79,249.0,1.0,False
+pomorskie,Chełmno,p-022,0,219.0,III. Obszary dworskie,manor,*5. Bocień m,13.0,1,chelminski,Bocień,2,71,226.0,1.0,False
+pomorskie,Sępolno,p-055,12,218.0,II. Gminy,rural,"5, Iłowo PSWYYW WY LAF",40.0,1,sepolenski,Iłowo,2,82,235.0,2.0,True
+pomorskie,Sępolno,p-055,12,218.0,II. Gminy,rural,"5, Iłowo PSWYYW WY LAF",40.0,1,swiecki,Nowe Marzy,2,85,239.0,2.0,True
+pomorskie,Wejherowo,p-081,77,216.0,II. Gminy,rural,"Zbychowo, wieś J",25.0,1,morski,Zbycbowo,2,81,239.0,1.0,False
+lwowskie,Gródek Jagielloński,p-025,45,209.0,II. Gminy,rural,45. Schónthał -,32.0,1,grodecki,Schönthal,3,39,211.0,1.0,False
+pomorskie,Brodnica,p-019,21,209.0,III. Obszary dworskie,manor,25. Mileszewy +,10.0,1,rrodnicki,Mileszewy,2,69,193.0,1.0,False
+poznanskie,Oborniki,p-076,19,209.0,II. Gminy,rural,67. Piła o ;,26.0,1,obornicki,Piła,2,43,188.0,1.0,False
+poznanskie,Wyrzysk,p-147,56,208.0,III. Obszary dworskie,manor,60 Tnezkowa,12.0,1,rawicki,Kàwcze,2,50,145.0,2.0,True
+poznanskie,Wyrzysk,p-147,56,208.0,III. Obszary dworskie,manor,60 Tnezkowa,12.0,1,wyrzyski,Tuszkowo,2,66,242.0,2.0,True
+stanislawowskie,Tłumacz,p-033,15,208.0,II. Gminy,rural,35. Neudorf,24.0,1,tlumacki,Tłumacka,3,70,192.0,1.0,False
+krakowskie,Mielec,p-037,44,207.0,II. Gminy,rural,l 31. Józefów (Josefsdorf),40.0,1,mielecki,Józefów,3,25,199.0,1.0,False
+poznanskie,Śrem,p-123,69,206.0,III. Obszary dworskie,manor,PAECESCJE,11.0,1,sremski,Przylepki,2,59,182.0,1.0,False
+poznanskie,Wyrzysk,p-143,62,203.0,II. Gminy,rural,"sa pizglotówa, tt.",29.0,1,szamotulski,Ceradz Dolny,2,51,199.0,1.0,False
+poznanskie,Szubin,p-112,29,202.0,II. Gminy,rural,0. Dzówk naa,22.0,1,szubinski,Dąbrówka Barcińska,2,53,175.0,2.0,True
+poznanskie,Szubin,p-112,29,202.0,II. Gminy,rural,0. Dzówk naa,22.0,1,wrzesinski,Węgierki,2,63,205.0,2.0,True
+pomorskie,Chełmno,p-023,17,201.0,III. Obszary dworskie,manor,51. Storlus,9.0,1,chelminski,Storluz,2,71,165.0,1.0,False
+poznanskie,Śmigiel,p-118,19,199.0,III. Obszary dworskie,manor,a Rnenszyn,12.0,1,koscianski,Boguszyn,2,32,172.0,1.0,False
+pomorskie,Świecie,p-067,22,197.0,III. Obszary dworskie,manor,59. Szarłała 0”,27.0,1,swiecki,Szarłata,2,86,214.0,1.0,False
+poznanskie,Mogilno,p-070,69,196.0,III. Obszary dworskie,manor,19. Ludwiniec,7.0,1,mogilenski,Ludwinie,2,40,212.0,1.0,False
+pomorskie,Grudziądz,p-035,9,193.0,III. Obszary dworskie,manor,4 Białobłoty,13.0,1,grudziadzki,Białobioty,2,75,239.0,1.0,False
+poznanskie,Szamotuły,p-110,29,193.0,III. Obszary dworskie,manor,_31. Konin pod Pniewami,12.0,1,koscianski,Sokołowice,2,33,176.0,3.0,True
+poznanskie,Szamotuły,p-110,29,193.0,III. Obszary dworskie,manor,_31. Konin pod Pniewami,12.0,1,szamotulski,Konin pod Pniewami,2,52,229.0,3.0,True
+poznanskie,Szamotuły,p-110,29,193.0,III. Obszary dworskie,manor,_31. Konin pod Pniewami,12.0,1,sredzki,Polwica,2,56,198.0,3.0,True
+pomorskie,Kościerzyna,p-047,50,192.0,III. Obszary dworskie,manor,28. Płociczno (Tuszkowska Huta),20.0,1,koscierski,Tuszkowska Huta,2,79,203.0,1.0,False
+lwowskie,Lisko,p-034,40,191.0,II. Gminy,rural,50. Krywe ad Cisna,36.0,1,leski,Krywe ad Cisną,3,43,258.0,1.0,False
+pomorskie,Chojnice,p-026,3,190.0,II. Gminy,rural,""" ""E RE",17.0,1,chojnicki,Prądzonka,2,72,140.0,1.0,False
+pomorskie,Sępolno,p-056,22,188.0,II. Gminy,rural,"45. Wysoka, ||.",23.0,1,sepolenski,Wysoka,2,82,197.0,1.0,False
+pomorskie,Tuchola,p-075,51,188.0,III. Obszary dworskie,manor,14. Radzimin,10.0,1,tucholski,Radzimin,2,90,150.0,1.0,False
+poznanskie,Bydgoszcz,p-024,68,188.0,II. Gminy,rural,© Szlachecki,30.0,1,bydgoski,Wierzchucice,2,17,213.0,1.0,False
+poznanskie,Inowrocław,p-043,76,188.0,III. Obszary dworskie,manor,48. Nowydwór,22.0,1,wrzesinski,Rudy,2,64,169.0,1.0,False
+pomorskie,Kartuzy,p-039,68,187.0,II. Gminy,rural,"©. POŁ szyn, osada *)",31.0,1,kartuski,Patuły,2,76,240.0,1.0,False
+poznanskie,Witkowo,p-136,15,187.0,III. Obszary dworskie,manor,11. Grzybowo-Rabieżyce,12.0,1,wrzesinski,Grzybowo Rabieźyce,2,64,164.0,1.0,False
+poznanskie,Śrem,p-124,15,186.0,III. Obszary dworskie,manor,56. Świączm,15.0,1,sremski,Świączyn,2,59,183.0,1.0,False
+pomorskie,Starogard,p-060,70,183.0,III. Obszary dworskie,manor,"33, Starogard - Stadnina",13.0,1,starogardzki,Starogard-Stadnina,2,84,235.0,1.0,False
+poznanskie,Rawicz,p-102,73,181.0,III. Obszary dworskie,manor,czem,8.0,1,rawicki,Sobiałkowo,2,51,194.0,1.0,False
+poznanskie,Odolanów,p-081,31,180.0,III. Obszary dworskie,manor,l.Baby _ .,10.0,1,gnieznienski,Odrowąż,2,21,171.0,4.0,True
+poznanskie,Odolanów,p-081,31,180.0,III. Obszary dworskie,manor,l.Baby _ .,10.0,1,inowroclawski,Płonkowo,2,25,110.0,4.0,True
+poznanskie,Odolanów,p-081,31,180.0,III. Obszary dworskie,manor,l.Baby _ .,10.0,1,koscianski,Kurowo,2,33,181.0,4.0,True
+poznanskie,Odolanów,p-081,31,180.0,III. Obszary dworskie,manor,l.Baby _ .,10.0,1,ostrowski,Baby,2,46,187.0,4.0,True
+krakowskie,Oświęcim,p-045,34,179.0,II. Gminy,rural,I azv,34.0,1,bialski,Łazy,3,14,188.0,1.0,False
+poznanskie,Inowrocław,p-044,60,179.0,III. Obszary dworskie,manor,92. Wójtostwo,9.0,1,inowroclawski,Wójtostwo,2,25,133.0,2.0,True
+poznanskie,Inowrocław,p-044,60,179.0,III. Obszary dworskie,manor,92. Wójtostwo,9.0,1,mogilenski,Żerniki,2,40,153.0,2.0,True
+pomorskie,Grudziądz,p-035,40,178.0,III. Obszary dworskie,manor,19. Hansfeld,9.0,1,grudziadzki,Hansfeld,2,75,125.0,1.0,False
+pomorskie,Wąbrzeźno,p-078,5,177.0,II. Gminy,rural,63. Trzeiane,26.0,1,swiecki,Głogówko Królewskie,2,84,196.0,2.0,True
+pomorskie,Wąbrzeźno,p-078,5,177.0,II. Gminy,rural,63. Trzeiane,26.0,1,wabrzeski,Trzciano,2,91,199.0,2.0,True
+lwowskie,Gródek Jagielloński,p-025,6,176.0,II. Gminy,rural,6. Brundorf,30.0,1,grodecki,Brunndorf,3,38,168.0,1.0,False
+pomorskie,Gniew,p-032,63,176.0,III. Obszary dworskie,manor,25.Wyręby,13.0,1,tczewski,Wielkie Wyręby,2,87,195.0,1.0,False
+lwowskie,Lwów,p-037,24,175.0,II. Gminy,rural,Ii. Chrusno Nowe,25.0,1,lwowski,Chrusno Nowe,3,46,134.0,1.0,False
+lwowskie,Gródek Jagielloński,p-025,16,174.0,II. Gminy,rural,16. Ebenau,28.0,1,grodecki,Ebenau,3,38,158.0,1.0,False
+lwowskie,Sokai,p-058,9,174.0,II. Gminy,rural,8 j skie,31.0,1,sokalski,Bendiuchy,3,57,216.0,2.0,True
+lwowskie,Sokai,p-058,9,174.0,II. Gminy,rural,8 j skie,31.0,1,sokalski,Horodyszcze Bazyljańskie,3,57,172.0,2.0,True
+poznanskie,Gniezno,p-034,27,173.0,III. Obszary dworskie,manor,10. Dziećmiarki,5.0,1,gnieznienski,Dziectuiaiki,2,21,196.0,2.0,True
+poznanskie,Gniezno,p-034,27,173.0,III. Obszary dworskie,manor,10. Dziećmiarki,5.0,1,inowroclawski,Latkowo,2,25,151.0,2.0,True
+poznanskie,Środa,p-125,73,173.0,II. Gminy,rural,"a r mica,_wieś",19.0,1,sredzki,Romanowo,2,55,144.0,1.0,False
+poznanskie,Poznań,p-094,62,172.0,II. Gminy,rural,20 Knhvlenole,10.0,1,poznanski,Kobylepole,2,47,181.0,1.0,False
+lwowskie,Jaworów,p-030,16,170.0,II. Gminy,rural,43. Rehberq,31.0,1,jaworowski,Pyszówka,3,41,193.0,1.0,False
+lwowskie,Sambor,p-054,32,170.0,II. Gminy,rural,53. Neudorf,26.0,1,samborski,Zadniestrze,3,55,175.0,1.0,False
+poznanskie,Rawicz,p-102,58,170.0,III. Obszary dworskie,manor,ść pziopuaka,8.0,1,rawicki,Piaski,2,50,183.0,2.0,True
+poznanskie,Rawicz,p-102,58,170.0,III. Obszary dworskie,manor,ść pziopuaka,8.0,1,szubinski,Załachowo,2,55,147.0,2.0,True
+pomorskie,Brodnica,p-018,51,169.0,III. Obszary dworskie,manor,2. Buczek ma,10.0,1,rrodnicki,Buczek,2,69,147.0,1.0,False
+pomorskie,Brodnica,p-019,35,166.0,III. Obszary dworskie,manor,32. Piecewo,11.0,1,rrodnicki,Piecewo,2,69,160.0,2.0,True
+pomorskie,Brodnica,p-019,35,166.0,III. Obszary dworskie,manor,32. Piecewo,11.0,1,wabrzeski,Bartoszewice,2,91,159.0,2.0,True
+pomorskie,Tuchola,p-075,56,166.0,III. Obszary dworskie,manor,16. Świt,25.0,1,tucholski,Świt,2,90,171.0,1.0,False
+lwowskie,Dobromiil,p-022,25,164.0,II. Gminy,rural,74. Rudawka pod Nanową,29.0,1,dobromilski,Rudawka pod Nanowa,3,37,207.0,1.0,False
+poznanskie,Ostrów,p-083,70,164.0,III. Obszary dworskie,manor,12. Kocięba-Ludwików,7.0,1,mogilenski,Kuśnierz,2,40,138.0,2.0,True
+poznanskie,Ostrów,p-083,70,164.0,III. Obszary dworskie,manor,12. Kocięba-Ludwików,7.0,1,ostrowski,Kocięba Ludwików,2,46,142.0,2.0,True
+poznanskie,Szamotuły,p-107,27,164.0,II. Gminy,rural,Aa APAWAKĄ TV pod Wronkami,28.0,1,szamotulski,Bielawy pod Wronkami,2,51,176.0,1.0,False
+poznanskie,Śmigiel,p-119,36,164.0,III. Obszary dworskie,manor,30. Wyre folw.,8.0,1,koscianski,Witosław,2,33,171.0,1.0,False
+pomorskie,Toruń,p-070,3,158.0,II. Gminy,rural,4. Bogusławki,24.0,1,torunski,Bogutławki,2,87,160.0,1.0,False
+poznanskie,Wyrzysk,p-147,70,155.0,III. Obszary dworskie,manor,"Wyrza, folw.",10.0,1,leszczynski,Gołaniee,2,36,136.0,1.0,False
+tarnopolskie,Trembowla,p-034,54,155.0,II. Gminy,rural,22. Nowy Tyczyn,21.0,1,trembowelski,Nowy Tyczyn,3,81,196.0,1.0,False
+poznanskie,Śmigiel,p-118,30,151.0,III. Obszary dworskie,manor,7 Rucz,9.0,1,koscianski,Bucz,2,32,145.0,2.0,True
+poznanskie,Śmigiel,p-118,30,151.0,III. Obszary dworskie,manor,7 Rucz,9.0,1,sremski,Wieszczyczyn,2,59,183.0,2.0,True
+poznanskie,Wągrowiec,p-133,22,150.0,III. Obszary dworskie,manor,47. Redgoszcz,7.0,1,mogilenski,Czerniak,2,40,130.0,3.0,True
+poznanskie,Wągrowiec,p-133,22,150.0,III. Obszary dworskie,manor,47. Redgoszcz,7.0,1,szubinski,Oporowo,2,54,105.0,3.0,True
+poznanskie,Wągrowiec,p-133,22,150.0,III. Obszary dworskie,manor,47. Redgoszcz,7.0,1,wagrowiecki,Redgoszcz,2,61,139.0,3.0,True
+poznanskie,Inowrocław,p-044,69,148.0,III. Obszary dworskie,manor,97. Żelechlin,4.0,1,inowroclawski,Branno,2,24,140.0,2.0,True
+poznanskie,Inowrocław,p-044,69,148.0,III. Obszary dworskie,manor,97. Żelechlin,4.0,1,inowroclawski,Żelecblin,2,25,134.0,2.0,True
+lwowskie,Bóbrka,p-016,68,147.0,II. Gminy,rural,62. Rehfeld,23.0,1,bobrecki,Rehfeld,3,35,129.0,1.0,False
+poznanskie,Śrem,p-122,76,147.0,III. Obszary dworskie,manor,NIEE pod Książem,7.0,1,chodzieski,Prosną,2,18,216.0,4.0,True
+poznanskie,Śrem,p-122,76,147.0,III. Obszary dworskie,manor,NIEE pod Książem,7.0,1,gnieznienski,Nidom,2,21,138.0,4.0,True
+poznanskie,Śrem,p-122,76,147.0,III. Obszary dworskie,manor,NIEE pod Książem,7.0,1,mogilenski,Golejewo,2,40,147.0,4.0,True
+poznanskie,Śrem,p-122,76,147.0,III. Obszary dworskie,manor,NIEE pod Książem,7.0,1,sremski,Konarskie ( pod Książem,2,58,104.0,4.0,True
+pomorskie,Chełmno,p-023,18,146.0,III. Obszary dworskie,manor,[-52. Szerokopaś,6.0,1,chelminski,Szerokopai,2,71,148.0,1.0,False
+pomorskie,Świecie,p-066,29,146.0,III. Obszary dworskie,manor,"34, Morsk 7 mae NNNWE awe",11.0,1,swiecki,Morsk,2,86,119.0,2.0,True
+pomorskie,Świecie,p-066,29,146.0,III. Obszary dworskie,manor,"34, Morsk 7 mae NNNWE awe",11.0,1,tucholski,Łyskowo,2,90,224.0,2.0,True
+pomorskie,Chojnice,p-023,55,143.0,II. Gminy,rural,[ > Bąk SE,19.0,1,chojnicki,Bąk,2,71,171.0,2.0,True
+pomorskie,Chojnice,p-023,55,143.0,II. Gminy,rural,[ > Bąk SE,19.0,1,morski,Kowalewo,2,80,142.0,2.0,True
+poznanskie,Środa,p-127,47,143.0,III. Obszary dworskie,manor,"35, Lubrze ,",8.0,1,gostynski,Szurkowo,2,23,144.0,3.0,True
+poznanskie,Środa,p-127,47,143.0,III. Obszary dworskie,manor,"35, Lubrze ,",8.0,1,sredzki,Lubrze,2,56,131.0,3.0,True
+poznanskie,Środa,p-127,47,143.0,III. Obszary dworskie,manor,"35, Lubrze ,",8.0,1,sredzki,Mączniki,2,56,125.0,3.0,True
+poznanskie,Poznań,p-096,67,142.0,III. Obszary dworskie,manor,Zaborze,9.0,1,poznanski,Puszczykowo Zaborze,2,49,107.0,1.0,False
+poznanskie,Wyrzysk,p-144,33,142.0,II. Gminy,rural,52 KUROWO kolw. ),16.0,1,szubinski,Wieszki,2,54,149.0,1.0,False
+tarnopolskie,Podhajce,p-025,49,142.0,II. Gminy,rural,20. Kamienna Góra,31.0,1,podhajecki,Kamienna Góra,3,77,148.0,1.0,False
+poznanskie,Witkowo,p-136,16,141.0,III. Obszary dworskie,manor,12. Gulczewko,6.0,1,wrzesinski,Guleczkowo,2,64,138.0,1.0,False
+poznanskie,Międzychód,p-067,71,140.0,III. Obszary dworskie,manor,30. Sieraków-Stadnina,10.0,1,miedzychodzki,Sieraków Stadnina,2,37,158.0,1.0,False
+poznanskie,Środa,p-127,66,140.0,III. Obszary dworskie,manor,42 Mydła” ©,8.0,1,sredzki,Mystki,2,56,163.0,1.0,False
+poznanskie,Śrem,p-122,41,138.0,III. Obszary dworskie,manor,12. Gaj pod Błociszewem,6.0,1,sremski,Gaj,2,58,118.0,1.0,False
+pomorskie,Kościerzyna,p-047,17,137.0,III. Obszary dworskie,manor,16. Kiszewski Zamek,9.0,1,grudziadzki,Szarnoś,2,75,174.0,2.0,True
+pomorskie,Kościerzyna,p-047,17,137.0,III. Obszary dworskie,manor,16. Kiszewski Zamek,9.0,1,koscierski,Kiszewski Zainek,2,78,149.0,2.0,True
+poznanskie,Szamotuły,p-111,67,137.0,III. Obszary dworskie,manor,71 Jielnnaońra,20.0,1,szamotulski,Zielon agora,2,53,127.0,1.0,False
+lwowskie,Gródek Jagielloński,p-025,54,136.0,II. Gminy,rural,54. Walddorf,22.0,1,grodecki,Walddorf,3,39,140.0,1.0,False
+pomorskie,Wąbrzeźno,p-078,37,135.0,III. Obszary dworskie,manor,12. Konsta ncjewo,17.0,1,wabrzeski,Kónstancjewo,2,91,118.0,1.0,False
+poznanskie,Żnin,p-149,66,134.0,II. Gminy,rural,62 Padczvca,21.0,1,zninski,Redczyce,2,67,120.0,1.0,False
+poznanskie,Kościan,p-055,17,133.0,III. Obszary dworskie,manor,6. Dalabuszki Starć,8.0,1,inowroclawski,Sławęcin,2,25,88.0,2.0,True
+poznanskie,Kościan,p-055,17,133.0,III. Obszary dworskie,manor,6. Dalabuszki Starć,8.0,1,koscianski,Dalabuszki,2,32,112.0,2.0,True
+poznanskie,Kępno,p-051,38,131.0,III. Obszary dworskie,manor,1. Aniołka I,5.0,1,jarocinski,Gałązki Małe,2,27,172.0,3.0,True
+poznanskie,Kępno,p-051,38,131.0,III. Obszary dworskie,manor,1. Aniołka I,5.0,1,kepinski,Aniołka,2,30,133.0,3.0,True
+poznanskie,Kępno,p-051,38,131.0,III. Obszary dworskie,manor,1. Aniołka I,5.0,1,ostrowski,Młynów,2,46,99.0,3.0,True
+poznanskie,Szamotuły,p-109,75,131.0,III. Obszary dworskie,manor,"Nosalewo, fólw.",6.0,1,inowroclawski,Marulewy,2,25,133.0,2.0,True
+poznanskie,Szamotuły,p-109,75,131.0,III. Obszary dworskie,manor,"Nosalewo, fólw.",6.0,1,poznanski,Węglewo,2,49,164.0,2.0,True
+pomorskie,Brodnica,p-018,76,129.0,III. Obszary dworskie,manor,16. Jaguszewice -,11.0,1,rrodnicki,Jagaszewice,2,69,125.0,1.0,False
+poznanskie,Wyrzysk,p-143,35,129.0,II. Gminy,rural,12. Badano Kraidakie st. kol.,14.0,1,gnieznienski,Skiereszewo,2,20,108.0,2.0,True
+poznanskie,Wyrzysk,p-143,35,129.0,II. Gminy,rural,12. Badano Kraidakie st. kol.,14.0,1,wyrzyski,Broniewo,2,64,175.0,2.0,True
+pomorskie,Chełmno,p-020,37,128.0,II. Gminy,rural,-15. Dębowiec a za w rtp rraww,18.0,1,chelminski,Dębowiec,2,70,134.0,1.0,False
+pomorskie,Brodnica,p-019,33,125.0,III. Obszary dworskie,manor,30. Opalenica .,4.0,1,rrodnicki,Opalenica,2,69,72.0,1.0,False
+pomorskie,Brodnica,p-018,52,124.0,III. Obszary dworskie,manor,SChelsty  .,7.0,1,dzialdowski,Chełsty,2,73,101.0,2.0,True
+pomorskie,Brodnica,p-018,52,124.0,III. Obszary dworskie,manor,SChelsty  .,7.0,1,kartuski,Lniska,2,77,184.0,2.0,True
+poznanskie,Gostyń,p-038,34,124.0,III. Obszary dworskie,manor,GT. 7iemiin,6.0,1,gostynski,Ziemlin,2,23,90.0,1.0,False
+pomorskie,Brodnica,p-019,17,123.0,III. Obszary dworskie,manor,"24, Kulig 7 7 sava",9.0,1,rrodnicki,Kuligi,2,69,98.0,1.0,False
+poznanskie,Wolsztyn,p-139,27,123.0,III. Obszary dworskie,manor,12. KŚ aka,14.0,1,wolsztynski,Kuźnica ZbąskaDwór,2,62,143.0,1.0,False
+poznanskie,Poznań,p-096,47,121.0,III. Obszary dworskie,manor,15. Kruszewnia,6.0,2,koscianski,Zielęcin,2,33,106.0,2.0,True
+poznanskie,Poznań,p-096,47,121.0,III. Obszary dworskie,manor,15. Kruszewnia,6.0,2,poznanski,Kruszewnia,2,49,125.0,2.0,True
+poznanskie,Śmigiel,p-119,42,121.0,III. Obszary dworskie,manor,20 Zianain.,6.0,2,koscianski,Zielęcin,2,33,106.0,2.0,True
+poznanskie,Śmigiel,p-119,42,121.0,III. Obszary dworskie,manor,20 Zianain.,6.0,2,poznanski,Kruszewnia,2,49,125.0,2.0,True
+poznanskie,Szubin,p-113,46,119.0,II. Gminy,rural,56. Nadkanale,20.0,1,szubinski,Nadkanale,2,53,123.0,1.0,False
+pomorskie,Brodnica,p-017,26,118.0,II. Gminy,rural,44. Lipowiec-Bartniki ”,15.0,1,rrodnicki,Bartniki,2,68,127.0,1.0,False
+pomorskie,Kościerzyna,p-044,85,118.0,II. Gminy,rural,44. Loryniec (Wawrzynowo),17.0,1,koscierski,Loryniec,2,78,130.0,1.0,False
+poznanskie,Września,p-141,72,117.0,III. Obszary dworskie,manor,15 Chwalihasawa NN,5.0,1,wrzesinski,Chwalibogo wö,2,64,97.0,1.0,False
+pomorskie,Kartuzy,p-043,1,115.0,III. Obszary dworskie,manor,34. Tuchomko,10.0,1,kartuski,Tuchomek,2,77,134.0,1.0,False
+poznanskie,Rawicz,p-102,43,115.0,III. Obszary dworskie,manor,,8.0,1,rawicki,Konarzewo,2,50,113.0,1.0,False
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,gnieznienski,Dębłowo Szlche'ckie,2,21,92.0,7.0,True
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,koscianski,Sepno I,2,33,134.0,7.0,True
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,krotoszynski,Wyki,2,35,131.0,7.0,True
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,mogilenski,Skrzeszewo,2,40,130.0,7.0,True
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,nowotomyski,Zgierzynka,2,43,95.0,7.0,True
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,wagrowiecki,Krzyżanki,2,61,118.0,7.0,True
+poznanskie,Gniezno,p-034,19,114.0,III. Obszary dworskie,manor,6. Dębłowo Szlacheckie,6.0,2,wrzesinski,Białężyce,2,63,109.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,gnieznienski,Dębłowo Szlche'ckie,2,21,92.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,koscianski,Sepno I,2,33,134.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,krotoszynski,Wyki,2,35,131.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,mogilenski,Skrzeszewo,2,40,130.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,nowotomyski,Zgierzynka,2,43,95.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,wagrowiecki,Krzyżanki,2,61,118.0,7.0,True
+poznanskie,Kościan,p-056,12,114.0,III. Obszary dworskie,manor,42. Sepnó I,6.0,2,wrzesinski,Białężyce,2,63,109.0,7.0,True
+poznanskie,Wolsztyn,p-139,19,113.0,III. Obszary dworskie,manor,8. Grólec,6.0,1,koscianski,Rogaczewo Wielkie,2,33,97.0,4.0,True
+poznanskie,Wolsztyn,p-139,19,113.0,III. Obszary dworskie,manor,8. Grólec,6.0,1,nowotomyski,Wielkawieś,2,43,97.0,4.0,True
+poznanskie,Wolsztyn,p-139,19,113.0,III. Obszary dworskie,manor,8. Grólec,6.0,1,wolsztynski,Grójec,2,62,112.0,4.0,True
+poznanskie,Wolsztyn,p-139,19,113.0,III. Obszary dworskie,manor,8. Grólec,6.0,1,zninski,Kaczkówko,2,68,107.0,4.0,True
+pomorskie,Sępolno,p-055,21,112.0,II. Gminy,rural,8. Jeleń ZU AZESREENZAZKEĘ UmAPPFU,21.0,1,sepolenski,Jeleń,2,82,108.0,1.0,False
+lwowskie,Tarnobrzeg,p-063,41,111.0,II. Gminy,rural,2 LA OS ł i OWEK,22.0,1,tarnobrzeski,Ostrówek,3,58,108.0,1.0,False
+poznanskie,Śmigiel,p-118,11,111.0,III. Obszary dworskie,manor,1 Rarchlin,7.0,1,koscianski,Barchlin,2,32,90.0,1.0,False
+poznanskie,Szubin,p-116,26,110.0,III. Obszary dworskie,manor,"49, Tupadły",8.0,1,szubinski,Zamość,2,55,135.0,1.0,False
+krakowskie,Nowy Sącz,p-041,2,109.0,II. Gminy,rural,17. Gaj (Hutweide),16.0,1,nowosadecki,Gaj (Hutweide),3,28,108.0,1.0,False
+poznanskie,Śmigiel,p-117,72,109.0,II. Gminy,rural,64 Szezenankowa Nawe,16.0,1,koscianski,Szczepankowo Nowe,2,32,101.0,1.0,False
+poznanskie,Środa,p-127,33,109.0,III. Obszary dworskie,manor,"26.Kijego ,_,",6.0,1,leszczynski,Jeziorki,2,36,93.0,2.0,True
+poznanskie,Środa,p-127,33,109.0,III. Obszary dworskie,manor,"26.Kijego ,_,",6.0,1,sredzki,Kijewo,2,56,114.0,2.0,True
+pomorskie,Kościerzyna,p-047,61,107.0,III. Obszary dworskie,manor,"07 Vpralewo, osada 1",8.0,1,koscierski,Stary Wiec,2,79,132.0,1.0,False
+poznanskie,Odolanów,p-082,7,107.0,III. Obszary dworskie,manor,29. Zalesie,3.0,1,ostrowski,Zalesie,2,46,106.0,1.0,False
+pomorskie,Brodnica,p-018,70,106.0,III. Obszary dworskie,manor,12. Gorlatawo « -,8.0,1,rrodnicki,Gortatowo,2,69,129.0,1.0,False
+pomorskie,Tuchola,p-075,10,104.0,III. Obszary dworskie,manor,4. Brzuchowo,8.0,1,tucholski,Brzuchowe,2,90,98.0,1.0,False
+poznanskie,Kępno,p-051,39,104.0,III. Obszary dworskie,manor,2. Aniołka II,5.0,1,gnieznienski,MałachowoSzemborowice,2,21,104.0,3.0,True
+poznanskie,Kępno,p-051,39,104.0,III. Obszary dworskie,manor,2. Aniołka II,5.0,1,gostynski,Lipie,2,23,105.0,3.0,True
+poznanskie,Kępno,p-051,39,104.0,III. Obszary dworskie,manor,2. Aniołka II,5.0,1,kepinski,Aniołka,2,30,103.0,3.0,True
+poznanskie,Wolsztyn,p-139,68,104.0,III. Obszary dworskie,manor,"777 Rgokgckimiym, 08. mł.",7.0,1,sremski,Lipówka,2,58,79.0,1.0,False
+poznanskie,Kościan,p-055,40,103.0,III. Obszary dworskie,manor,Ponin; folw.,6.0,1,sredzki,Opatówko,2,56,110.0,2.0,True
+poznanskie,Kościan,p-055,40,103.0,III. Obszary dworskie,manor,Ponin; folw.,6.0,1,sredzki,Pigłowice,2,56,157.0,2.0,True
+stanislawowskie,Dolina,p-017,2,103.0,II. Gminy,rural,74. Teresówka,19.0,1,dolinski,Teresówka,3,62,162.0,1.0,False
+pomorskie,Puck,p-054,10,101.0,III. Obszary dworskie,manor,8. Koźlinki-Szarydwór,7.0,1,morski,Koźlinki Szarydwór,2,81,49.0,2.0,True
+pomorskie,Puck,p-054,10,101.0,III. Obszary dworskie,manor,8. Koźlinki-Szarydwór,7.0,1,swiecki,Grabowo,2,86,76.0,2.0,True
+poznanskie,Mogilno,p-068,32,101.0,II. Gminy,rural,1K (łahanzak ©,14.0,1,gostynski,Czajkowo,2,22,100.0,3.0,True
+poznanskie,Mogilno,p-068,32,101.0,II. Gminy,rural,1K (łahanzak ©,14.0,1,mogilenski,Głęboczek Mały,2,38,136.0,3.0,True
+poznanskie,Mogilno,p-068,32,101.0,II. Gminy,rural,1K (łahanzak ©,14.0,1,sredzki,Siedlec,2,55,82.0,3.0,True
+poznanskie,Szubin,p-116,36,101.0,III. Obszary dworskie,manor,56. Wrzosy,4.0,2,sredzki,Patacby (Potachy),2,56,237.0,1.0,True
+poznanskie,Środa,p-127,40,101.0,III. Obszary dworskie,manor,30. Konstantynowo,4.0,2,sredzki,Patacby (Potachy),2,56,237.0,1.0,True
+pomorskie,Chojnice,p-027,32,100.0,III. Obszary dworskie,manor,9. Hohenkamp,10.0,1,chojnicki,Łukomie,2,72,92.0,1.0,False
+pomorskie,Świecie,p-067,86,100.0,III. Obszary dworskie,manor,70. Wierzchlas,19.0,1,tucholski,Wierzcblas,2,90,118.0,1.0,False
+tarnopolskie,Zaleszczyki,p-036,20,100.0,II. Gminy,rural,46. Teklów ka,16.0,1,zaleszczycki,Teklówka,3,82,113.0,1.0,False
+pomorskie,Świecie,p-061,53,99.0,II. Gminy,rural,17 Bzówko,15.0,1,swiecki,Bzówko,2,84,92.0,1.0,False
+pomorskie,Chojnice,p-026,76,96.0,III. Obszary dworskie,manor,- 1. Bachorz,10.0,1,chojnicki,Bachorze,2,72,271.0,1.0,False
+poznanskie,Mogilno,p-069,48,95.0,II. Gminy,rural,70. Powiadacze,12.0,1,mogilenski,Powladacze,2,39,69.0,1.0,False
+poznanskie,Inowrocław,p-042,66,93.0,III. Obszary dworskie,manor,7. Cierpiszewo,17.0,1,inowroclawski,Ci erpiszewo,2,24,98.0,1.0,False
+poznanskie,Rawicz,p-101,65,92.0,II. Gminy,rural,64. $zymonki,19.0,1,rawicki,Szymonki,2,50,91.0,1.0,False
+poznanskie,Mogilno,p-070,40,91.0,III. Obszary dworskie,manor,I Baba -,5.0,1,gnieznienski,Charbin,2,21,60.0,3.0,True
+poznanskie,Mogilno,p-070,40,91.0,III. Obszary dworskie,manor,I Baba -,5.0,1,mogilenski,Baba,2,39,68.0,3.0,True
+poznanskie,Mogilno,p-070,40,91.0,III. Obszary dworskie,manor,I Baba -,5.0,1,wolsztynski,Zakrzewo,2,62,82.0,3.0,True
+poznanskie,Wągrowiec,p-130,3,91.0,II. Gminy,rural,RA Techlin me VV AWIIŁGŁ,12.0,1,wagrowiecki,Lechlin,2,60,93.0,1.0,False
+lwowskie,Gródek Jagielloński,p-025,35,90.0,II. Gminy,rural,35. Neuhof,14.0,1,grodecki,Neuhof,3,39,119.0,1.0,False
+poznanskie,Śrem,p-121,59,88.0,II. Gminy,rural,"109, Szczodrochowo",12.0,1,sremski,Szczodrochowo,2,58,72.0,1.0,False
+lwowskie,Rawa Ruska,p-048,45,87.0,II. Gminy,rural,o dorT),13.0,1,rawski,Józefówka (Josefinendorf),3,51,84.0,1.0,False
+poznanskie,Gniezno,p-034,9,86.0,II. Gminy,rural,90. Żylice i,11.0,1,sredzki,Marjanowo,2,55,86.0,1.0,False
+poznanskie,Września,p-141,56,86.0,III. Obszary dworskie,manor,R Rarknun,5.0,1,wrzesinski,Borkowo,2,63,84.0,1.0,False
+poznanskie,Środa,p-125,41,86.0,II. Gminy,rural,46. Mieczystawowo,10.0,1,mogilenski,Gozdanin,2,38,91.0,3.0,True
+poznanskie,Środa,p-125,41,86.0,II. Gminy,rural,46. Mieczystawowo,10.0,1,sredzki,Mieczysławo wo,2,55,83.0,3.0,True
+poznanskie,Środa,p-125,41,86.0,II. Gminy,rural,46. Mieczystawowo,10.0,1,sremski,Esterpole,2,57,53.0,3.0,True
+pomorskie,Gniew,p-031,44,85.0,II. Gminy,rural,37. Rozgarty przy Walichnowach,16.0,1,tczewski,Rozgarty,2,87,95.0,1.0,False
+pomorskie,Tczew,p-069,63,85.0,III. Obszary dworskie,manor,33. Wola,6.0,1,tczewski,Woła,2,87,95.0,1.0,False
+poznanskie,Pleszew,p-093,29,85.0,III. Obszary dworskie,manor,41. Turowy,7.0,1,jarocinski,Turowy,2,28,62.0,2.0,True
+poznanskie,Pleszew,p-093,29,85.0,III. Obszary dworskie,manor,41. Turowy,7.0,1,koscianski,Łuszkowo,2,33,87.0,2.0,True
+pomorskie,Lubawa,p-048,47,84.0,II. Gminy,rural,"(28, Koń | |.",14.0,1,lubawski,Koń,2,79,73.0,1.0,False
+pomorskie,Brodnica,p-017,16,83.0,II. Gminy,rural,2 w... onolady. wieś,10.0,1,dzialdowski,Koty,2,73,91.0,1.0,False
+pomorskie,Puck,p-054,65,83.0,III. Obszary dworskie,manor,"29. Stefanowo ""a",4.0,1,morski,Steianowo,2,82,99.0,2.0,True
+pomorskie,Puck,p-054,65,83.0,III. Obszary dworskie,manor,"29. Stefanowo ""a",4.0,1,wabrzeski,Gziki,2,91,70.0,2.0,True
+pomorskie,Wąbrzeźno,p-076,56,83.0,II. Gminy,rural,"14,Gaj",14.0,1,wabrzeski,Gaj,2,90,88.0,1.0,False
+pomorskie,Kartuzy,p-041,60,82.0,III. Obszary dworskie,manor,1. Babidół (przy Żukowie),12.0,1,kartuski,Babidół,2,77,124.0,1.0,False
+poznanskie,Września,p-142,16,82.0,III. Obszary dworskie,manor,26. Grzymystawice,4.0,1,kepinski,Zbyczyna,2,30,60.0,2.0,True
+poznanskie,Września,p-142,16,82.0,III. Obszary dworskie,manor,26. Grzymystawice,4.0,1,wrzesinski,Grzymysławice,2,64,73.0,2.0,True
+pomorskie,Starogard,p-060,71,80.0,III. Obszary dworskie,manor,v34. Starylas,9.0,1,starogardzki,Starylas,2,84,78.0,1.0,False
+pomorskie,Tczew,p-069,42,80.0,III. Obszary dworskie,manor,22. Ropuchy =,4.0,1,tczewski,Ropuchy,2,87,82.0,1.0,False
+poznanskie,Śmigiel,p-117,57,80.0,II. Gminy,rural,KA Batowice,14.0,1,koscianski,Ratowice,2,32,76.0,1.0,False
+pomorskie,Chojnice,p-027,89,79.0,III. Obszary dworskie,manor,22. Nowa Cerkiew-Szlachecka,4.0,1,chojnicki,Nowa CerkiewSzlachecka,2,72,93.0,1.0,False
+poznanskie,Wolsztyn,p-139,42,78.0,III. Obszary dworskie,manor,IR Niakirom,4.0,1,wolsztynski,Nieborza,2,62,101.0,1.0,False
+pomorskie,Brodnica,p-019,8,75.0,III. Obszary dworskie,manor,21. Koziróa »,6.0,1,rrodnicki,Koziróg,2,69,94.0,2.0,True
+pomorskie,Brodnica,p-019,8,75.0,III. Obszary dworskie,manor,21. Koziróa »,6.0,1,koscierski,Dolne Maliki,2,78,81.0,2.0,True
+pomorskie,Wąbrzeźno,p-079,19,74.0,III. Obszary dworskie,manor,39. Zawada,5.0,1,wabrzeski,Zawada,2,91,59.0,1.0,False
+pomorskie,Sępolno,p-055,54,72.0,II. Gminy,rural,27. Rostoki *,8.0,1,sepolenski,R es toki,2,82,65.0,1.0,False
+pomorskie,Wejherowo,p-083,14,71.0,III. Obszary dworskie,manor,20. Nowydwór,5.0,1,koscierski,Malary,2,78,89.0,2.0,True
+pomorskie,Wejherowo,p-083,14,71.0,III. Obszary dworskie,manor,20. Nowydwór,5.0,1,morski,Nowydwór,2,81,67.0,2.0,True
+pomorskie,Kościerzyna,p-047,42,70.0,III. Obszary dworskie,manor,25. Nowydwór,4.0,1,koscierski,Nowy Dworzec,2,78,69.0,2.0,True
+pomorskie,Kościerzyna,p-047,42,70.0,III. Obszary dworskie,manor,25. Nowydwór,4.0,1,tczewski,Liniewko,2,87,53.0,2.0,True
+poznanskie,Poznań,p-096,71,69.0,III. Obszary dworskie,manor,28. Rybitwy,4.0,1,poznanski,Rybitwy,2,49,65.0,2.0,True
+poznanskie,Poznań,p-096,71,69.0,III. Obszary dworskie,manor,28. Rybitwy,4.0,1,wagrowiecki,Gręziny,2,61,65.0,2.0,True
+pomorskie,Grudziądz,p-036,15,68.0,III. Obszary dworskie,manor,"42. Ramutki _ ,",3.0,1,grudziadzki,Ramutki,2,75,28.0,1.0,False
+poznanskie,Krotoszyn,p-059,61,68.0,II. Gminy,rural,- 32. Nowyfolwark,8.0,1,gnieznienski,Gorzuchowo,2,20,52.0,2.0,True
+poznanskie,Krotoszyn,p-059,61,68.0,II. Gminy,rural,- 32. Nowyfolwark,8.0,1,gostynski,Pi janowice,2,22,55.0,2.0,True
+pomorskie,Brodnica,p-019,23,67.0,III. Obszary dworskie,manor,27. Mszano Leśnictwo,7.0,1,rrodnicki,MszanoLeśnictwo,2,69,79.0,1.0,False
+poznanskie,Oborniki,p-075,36,67.0,II. Gminy,rural,— |... (Kotarki),10.0,1,obornicki,Gościejewo Leśne,2,43,55.0,1.0,False
+poznanskie,Wągrowiec,p-129,64,67.0,II. Gminy,rural,35. Józefowo nad Rudką,9.0,1,sremski,Góra,2,57,62.0,2.0,True
+poznanskie,Wągrowiec,p-129,64,67.0,II. Gminy,rural,35. Józefowo nad Rudką,9.0,1,wagrowiecki,Józefowo,2,59,68.0,2.0,True
+poznanskie,Chodzież,p-028,66,66.0,III. Obszary dworskie,manor,1 Rwvezki,4.0,1,chodzieski,Byszki,2,18,61.0,3.0,True
+poznanskie,Chodzież,p-028,66,66.0,III. Obszary dworskie,manor,1 Rwvezki,4.0,1,gostynski,Raszewy,2,23,110.0,3.0,True
+poznanskie,Chodzież,p-028,66,66.0,III. Obszary dworskie,manor,1 Rwvezki,4.0,1,wagrowiecki,Bobrowniki,2,61,73.0,3.0,True
+pomorskie,Kartuzy,p-042,55,64.0,III. Obszary dworskie,manor,24. Nowydwór (przy Sule- zynie),10.0,1,kartuski,Nowy Dwór,2,77,52.0,1.0,False
+poznanskie,Bydgoszcz,p-026,41,62.0,III. Obszary dworskie,manor,"30. Solec .,",8.0,1,bydgoski,?,2,17,54.0,1.0,False
+pomorskie,Chełmno,p-022,55,61.0,III. Obszary dworskie,manor,53 Miygygo szkoła,4.0,1,chelminski,Mfyńsk,2,71,54.0,1.0,False
+poznanskie,Nowy Tomyśl,p-074,35,61.0,III. Obszary dworskie,manor,23. Tomaszewo,3.0,1,sremski,Szczytniki,2,59,73.0,1.0,False
+pomorskie,Brodnica,p-019,77,60.0,III. Obszary dworskie,manor,40. Wapna  :;,4.0,1,rrodnicki,Wapno,2,70,53.0,2.0,True
+pomorskie,Brodnica,p-019,77,60.0,III. Obszary dworskie,manor,40. Wapna  :;,4.0,1,wabrzeski,Owieczkowo,2,91,77.0,2.0,True
+poznanskie,Oborniki,p-078,28,60.0,III. Obszary dworskie,manor,_ -_— Nadleśnictwo,9.0,1,obornicki,Boruszynek,2,44,67.0,1.0,False
+pomorskie,Kartuzy,p-041,81,58.0,III. Obszary dworskie,manor,6. Chośnica A,6.0,1,kartuski,Chośnica,2,77,65.0,1.0,False
+poznanskie,Rawicz,p-102,66,58.0,III. Obszary dworskie,manor,"a ne epniewo, tolw.",3.0,1,rawicki,Rzyczkowo,2,51,59.0,1.0,False
+pomorskie,Starogard,p-060,5,57.0,III. Obszary dworskie,manor,+12. Jawornik m e,8.0,1,morski,Wejherowo,2,82,91.0,2.0,True
+pomorskie,Starogard,p-060,5,57.0,III. Obszary dworskie,manor,+12. Jawornik m e,8.0,1,starogardzki,Jawornik,2,83,65.0,2.0,True
+pomorskie,Świecie,p-066,76,57.0,III. Obszary dworskie,manor,"46, Pólko.",6.0,1,swiecki,Udzierz,2,86,40.0,1.0,False
+poznanskie,Witkowo,p-134,59,57.0,II. Gminy,rural,31. Leśniewko,9.0,1,gnieznienski,Leániewko,2,20,48.0,1.0,False
+pomorskie,Świecie,p-064,19,56.0,II. Gminy,rural,119 Suchom,7.0,1,tucholski,Suchom,2,89,46.0,1.0,False
+poznanskie,Szubin,p-113,45,56.0,II. Gminy,rural,55. Mycielewo,6.0,1,szamotulski,Piersko,2,51,51.0,2.0,True
+poznanskie,Szubin,p-113,45,56.0,II. Gminy,rural,55. Mycielewo,6.0,1,szubinski,Mycielewo,2,53,46.0,2.0,True
+pomorskie,Brodnica,p-017,39,54.0,II. Gminy,rural,151. Miłostaiki,8.0,1,dzialdowski,Miłostajki,2,73,60.0,1.0,False
+pomorskie,Puck,p-054,2,54.0,III. Obszary dworskie,manor,6. Hel NS,4.0,1,morski,Hel,2,81,88.0,1.0,False
+poznanskie,Międzychód,p-066,11,54.0,II. Gminy,rural,58. Śrem-Wieś,10.0,1,miedzychodzki,Śrem-Wieś,2,37,62.0,1.0,False
+poznanskie,Oborniki,p-077,12,54.0,II. Gminy,rural,106. Władyszyn,6.0,1,obornicki,Władyszyn,2,44,52.0,2.0,True
+poznanskie,Oborniki,p-077,12,54.0,II. Gminy,rural,106. Władyszyn,6.0,1,wagrowiecki,Brzeskowo,2,59,52.0,2.0,True
+poznanskie,Wyrzysk,p-146,48,53.0,III. Obszary dworskie,manor,28. Józefinin,4.0,1,bydgoski,Łącznica,2,17,60.0,2.0,True
+poznanskie,Wyrzysk,p-146,48,53.0,III. Obszary dworskie,manor,28. Józefinin,4.0,1,wyrzyski,Józefinin,2,66,58.0,2.0,True
+pomorskie,Grudziądz,p-036,45,52.0,III. Obszary dworskie,manor,"""53. Szynwałd-Plebanka",5.0,1,grudziadzki,Szynwałd-Plebanka,2,75,54.0,1.0,False
+pomorskie,Świecie,p-063,13,52.0,II. Gminy,rural,78. Mały Konopat Niemiecki,10.0,1,swiecki,Mały Konopat,2,85,45.0,1.0,False
+poznanskie,Szamotuły,p-111,52,52.0,III. Obszary dworskie,manor,"Babo rdrówem, tolw.",2.0,1,kepinski,Buczek Mały,2,30,45.0,1.0,False
+poznanskie,Śrem,p-124,0,52.0,III. Obszary dworskie,manor,52. Szczodrochowo,8.0,1,sremski,Szczodrochowo,2,59,56.0,1.0,False
+pomorskie,Wąbrzeźno,p-078,32,51.0,III. Obszary dworskie,manor,"""qTGapa",3.0,1,wabrzeski,Gapa,2,91,63.0,1.0,False
+poznanskie,Poznań,p-095,60,51.0,II. Gminy,rural,71. Staragórka,5.0,1,poznanski,Staragórka,2,48,43.0,1.0,False
+poznanskie,Śrem,p-120,68,51.0,II. Gminy,rural,64. Marjahowo Śremskie,8.0,1,sremski,Marjanowo,2,57,46.0,2.0,True
+poznanskie,Śrem,p-120,68,51.0,II. Gminy,rural,64. Marjahowo Śremskie,8.0,1,wagrowiecki,Brzezinko,2,59,38.0,2.0,True
+pomorskie,Gniew,p-031,25,47.0,II. Gminy,rural,25. Małe Pólko,6.0,1,tczewski,Małe Pólko,2,86,53.0,1.0,False
+pomorskie,Wąbrzeźno,p-078,34,47.0,III. Obszary dworskie,manor,9. Hamer,5.0,1,wabrzeski,Hamer,2,91,163.0,1.0,False
+poznanskie,Szubin,p-115,52,47.0,III. Obszary dworskie,manor,25. Mechnacz,4.0,1,szubinski,Mecbnacz,2,54,57.0,1.0,False
+poznanskie,Wolsztyn,p-139,18,47.0,III. Obszary dworskie,manor,"Zdrogowo, folw.",3.0,1,gostynski,Siemowo,2,23,40.0,1.0,False
+poznanskie,Bydgoszcz,p-022,37,45.0,II. Gminy,rural,pp Dabrówczyn awaaazw,6.0,1,koscianski,Żydowo,2,32,40.0,3.0,True
+poznanskie,Bydgoszcz,p-022,37,45.0,II. Gminy,rural,pp Dabrówczyn awaaazw,6.0,1,szamotulski,GorgoszeWo,2,51,54.0,3.0,True
+poznanskie,Bydgoszcz,p-022,37,45.0,II. Gminy,rural,pp Dabrówczyn awaaazw,6.0,1,wrzesinski,Pospólno,2,63,41.0,3.0,True
+pomorskie,Kościerzyna,p-047,64,42.0,III. Obszary dworskie,manor,35. Wętwie,3.0,1,koscierski,Wętfie,2,79,42.0,1.0,False
+lwowskie,Dobromiil,p-022,19,41.0,II. Gminy,rural,68. Prinzenthał,8.0,1,dobromilski,Prinzenthal,3,37,60.0,1.0,False
+pomorskie,Grudziądz,p-035,60,41.0,III. Obszary dworskie,manor,28. Ludwikowo,2.0,1,grudziadzki,Ludwichowo,2,75,46.0,1.0,False
+poznanskie,Pleszew,p-092,71,41.0,III. Obszary dworskie,manor,27. Kucharkę pa,3.0,1,jarocinski,Kucharki,2,27,38.0,1.0,False
+pomorskie,Chełmno,p-023,30,40.0,III. Obszary dworskie,manor,pssuść,7.0,1,dzialdowski,Kostkowo,2,73,47.0,2.0,True
+pomorskie,Chełmno,p-023,30,40.0,III. Obszary dworskie,manor,pssuść,7.0,1,tucholski,Zamrzenica,2,90,59.0,2.0,True
+poznanskie,Wyrzysk,p-146,72,40.0,III. Obszary dworskie,manor,37. Łobżonka,3.0,1,wyrzyski,Łobżonka,2,66,60.0,1.0,False
+pomorskie,Tczew,p-068,21,37.0,II. Gminy,rural,8. Lądy wia oji ee -,5.0,1,tczewski,Lady,2,86,63.0,1.0,False
+poznanskie,Wągrowiec,p-131,35,37.0,II. Gminy,rural,116. Runówko,4.0,1,wagrowiecki,Runówko,2,60,31.0,1.0,False
+pomorskie,Chojnice,p-027,84,36.0,III. Obszary dworskie,manor,20. Nieżórawa,7.0,1,chojnicki,Nieżórawa,2,72,38.0,1.0,False
+poznanskie,Wolsztyn,p-139,36,36.0,III. Obszary dworskie,manor,"J Machu Leśnictwo, folw.",6.0,1,obornicki,Dołęga,2,44,34.0,1.0,False
+poznanskie,Wyrzysk,p-146,84,36.0,III. Obszary dworskie,manor,41. Orzelskimtyn,2.0,1,wyrzyski,Orzelski Młyn,2,66,35.0,1.0,False
+pomorskie,Chełmno,p-022,30,35.0,III. Obszary dworskie,manor,119. Guilin .,2.0,1,chelminski,Gutlin,2,71,30.0,1.0,False
+poznanskie,Rawicz,p-103,12,34.0,III. Obszary dworskie,manor,40. Wielkibór,6.0,1,rawicki,Wielkibór,2,51,31.0,1.0,False
+pomorskie,Starogard,p-059,29,33.0,II. Gminy,rural,"__ ..._ Wymysłowo, osada",4.0,2,wabrzeski,Buczek,2,90,31.0,1.0,True
+pomorskie,Wąbrzeźno,p-076,36,33.0,II. Gminy,rural,5. Buczek,4.0,2,wabrzeski,Buczek,2,90,31.0,1.0,True
+poznanskie,Kępno,p-052,42,33.0,III. Obszary dworskie,manor,32. Olszowa Podmiejska,2.0,1,kepinski,Olszowa Pod* miejska,2,30,47.0,1.0,False
+pomorskie,Grudziądz,p-036,76,32.0,III. Obszary dworskie,manor,68. Zielona Góra,3.0,1,grudziadzki,Zielona Góra,2,75,39.0,1.0,False
+pomorskie,Wąbrzeźno,p-078,36,32.0,III. Obszary dworskie,manor,1L Kolat,5.0,1,morski,Darzlubie,2,81,25.0,2.0,True
+pomorskie,Wąbrzeźno,p-078,36,32.0,III. Obszary dworskie,manor,1L Kolat,5.0,1,wabrzeski,Kołat,2,91,23.0,2.0,True
+poznanskie,Środa,p-125,67,32.0,II. Gminy,rural,A1 Płanoli,5.0,1,sredzki,Płaczki,2,55,39.0,1.0,False
+pomorskie,Grudziądz,p-036,50,31.0,III. Obszary dworskie,manor,"__ _ Święte, prob.",4.0,1,dzialdowski,W esołowo,2,74,46.0,1.0,False
+pomorskie,Kartuzy,p-043,16,31.0,III. Obszary dworskie,manor,39. Zdroje,3.0,1,kartuski,Zdroje,2,77,37.0,1.0,False
+pomorskie,Wąbrzeźno,p-078,66,30.0,III. Obszary dworskie,manor,21. Nowymłyn,3.0,1,wabrzeski,Nowymłyn,2,91,27.0,1.0,False
+poznanskie,Rawicz,p-102,57,29.0,III. Obszary dworskie,manor,o Oawałuaki ©,2.0,1,bydgoski,Zamczysko,2,17,46.0,4.0,True
+poznanskie,Rawicz,p-102,57,29.0,III. Obszary dworskie,manor,o Oawałuaki ©,2.0,1,czarnkowski,Maciejowo,2,19,25.0,4.0,True
+poznanskie,Rawicz,p-102,57,29.0,III. Obszary dworskie,manor,o Oawałuaki ©,2.0,1,rawicki,Ostrobudki,2,50,37.0,4.0,True
+poznanskie,Rawicz,p-102,57,29.0,III. Obszary dworskie,manor,o Oawałuaki ©,2.0,1,wyrzyski,Chwałka-Młyn,2,66,27.0,4.0,True
+poznanskie,Gniezno,p-032,14,26.0,II. Gminy,rural,6. Bolesławice,4.0,1,koscianski,Gurostwo,2,31,29.0,2.0,True
+poznanskie,Gniezno,p-032,14,26.0,II. Gminy,rural,6. Bolesławice,4.0,1,miedzychodzki,Białokoszek,2,36,34.0,2.0,True
+pomorskie,Kartuzy,p-043,4,25.0,III. Obszary dworskie,manor,35. Uniradze,6.0,1,kartuski,Uniradze (Zielony Dwór),2,77,42.0,1.0,False
+pomorskie,Tczew,p-068,70,25.0,III. Obszary dworskie,manor,oma,2.0,1,tczewski,Bojary,2,87,57.0,1.0,False
+poznanskie,Wolsztyn,p-139,30,25.0,III. Obszary dworskie,manor,ate odka,4.0,1,rawicki,Stwolno,2,51,57.0,1.0,False
+pomorskie,Toruń,p-072,14,21.0,III. Obszary dworskie,manor,12. Elsneroda,4.0,1,torunski,Elsneroda,2,88,67.0,1.0,False
+poznanskie,Międzychód,p-066,41,19.0,III. Obszary dworskie,manor,5 Nahrówka,2.0,1,miedzychodzki,Dąbrówka,2,37,18.0,1.0,False
+poznanskie,Krotoszyn,p-060,42,15.0,III. Obszary dworskie,manor,11. Felenopol,2.0,2,chodzieski,Strzelecki Gaj,2,18,14.0,2.0,True
+poznanskie,Krotoszyn,p-060,42,15.0,III. Obszary dworskie,manor,11. Felenopol,2.0,2,krotoszynski,Helenopol,2,35,23.0,2.0,True
+poznanskie,Śrem,p-122,67,15.0,III. Obszary dworskie,manor,"Jaszkowo, prob.",2.0,2,chodzieski,Strzelecki Gaj,2,18,14.0,2.0,True
+poznanskie,Śrem,p-122,67,15.0,III. Obszary dworskie,manor,"Jaszkowo, prob.",2.0,2,krotoszynski,Helenopol,2,35,23.0,2.0,True
+pomorskie,Brodnica,p-018,77,14.0,III. Obszary dworskie,manor,17. Kantyla — .,2.0,1,rrodnicki,Kantyła,2,69,20.0,4.0,True
+pomorskie,Brodnica,p-018,77,14.0,III. Obszary dworskie,manor,17. Kantyla — .,2.0,1,chojnicki,Kamionka,2,72,19.0,4.0,True
+pomorskie,Brodnica,p-018,77,14.0,III. Obszary dworskie,manor,17. Kantyla — .,2.0,1,swiecki,Żurowo,2,86,12.0,4.0,True
+pomorskie,Brodnica,p-018,77,14.0,III. Obszary dworskie,manor,17. Kantyla — .,2.0,1,wabrzeski,Buk,2,91,17.0,4.0,True
+poznanskie,Wyrzysk,p-147,26,13.0,III. Obszary dworskie,manor,50. Runowskimłyn,3.0,1,chodzieski,Zielony Gaj,2,18,44.0,2.0,True
+poznanskie,Wyrzysk,p-147,26,13.0,III. Obszary dworskie,manor,50. Runowskimłyn,3.0,1,wyrzyski,Runowski Młyn,2,66,8.0,2.0,True
+poznanskie,Szubin,p-116,29,10.0,III. Obszary dworskie,manor,52. Ustronie,1.0,1,szubinski,Studzienki,2,54,4.0,2.0,True
+poznanskie,Szubin,p-116,29,10.0,III. Obszary dworskie,manor,52. Ustronie,1.0,1,szubinski,Ustronie,2,54,9.0,2.0,True
+pomorskie,Chojnice,p-028,34,8.0,III. Obszary dworskie,manor,"Muehihof, leśn.",1.0,2,swiecki,Huta,2,86,11.0,1.0,True
+pomorskie,Świecie,p-065,79,8.0,III. Obszary dworskie,manor,"18, Huta",1.0,2,swiecki,Huta,2,86,11.0,1.0,True
+poznanskie,Śmigiel,p-118,76,7.0,III. Obszary dworskie,manor,... l-two,1.0,1,ostrowski,Gliśnica,2,46,12.0,2.0,True
+poznanskie,Śmigiel,p-118,76,7.0,III. Obszary dworskie,manor,... l-two,1.0,1,wyrzyski,Białośliwice,2,66,6.0,2.0,True
+pomorskie,Kościerzyna,p-047,63,6.0,III. Obszary dworskie,manor,34. Tiloshain,1.0,1,koscierski,Tylosbajn (Mestwinowo),2,79,8.0,4.0,True
+pomorskie,Kościerzyna,p-047,63,6.0,III. Obszary dworskie,manor,34. Tiloshain,1.0,1,lubawski,Gierłoż,2,80,30.0,4.0,True
+pomorskie,Kościerzyna,p-047,63,6.0,III. Obszary dworskie,manor,34. Tiloshain,1.0,1,swiecki,Dzikowo,2,85,2.0,4.0,True
+pomorskie,Kościerzyna,p-047,63,6.0,III. Obszary dworskie,manor,34. Tiloshain,1.0,1,torunski,Gutowo,2,88,11.0,4.0,True
+poznanskie,Wolsztyn,p-139,31,6.0,III. Obszary dworskie,manor,"Szarki Leśne, folw.",1.0,1,zninski,Dziewierzewo,2,68,8.0,1.0,False
+pomorskie,Kościerzyna,p-047,57,5.0,III. Obszary dworskie,manor,31. Ryła -,1.0,1,koscierski,Ryła,2,78,8.0,1.0,False
+poznanskie,Krotoszyn,p-060,74,4.0,III. Obszary dworskie,manor,24. Rabierz,1.0,2,krotoszynski,Rąbież,2,35,7.0,1.0,True
+poznanskie,Wolsztyn,p-139,34,4.0,III. Obszary dworskie,manor,"Krzewina, len",1.0,2,krotoszynski,Rąbież,2,35,7.0,1.0,True
+pomorskie,Kościerzyna,p-046,80,3.0,III. Obszary dworskie,manor,5Gis,1.0,1,koscierski,Cis,2,78,5.0,2.0,True
+pomorskie,Kościerzyna,p-046,80,3.0,III. Obszary dworskie,manor,5Gis,1.0,1,swiecki,Pólko (obszar leśny},2,86,6.0,2.0,True
+poznanskie,Grodzisk,p-039,88,3.0,III. Obszary dworskie,manor,"Zwierzyniec, leśn.",1.0,2,ostrowski,Sobczyna,2,46,16.0,2.0,True
+poznanskie,Grodzisk,p-039,88,3.0,III. Obszary dworskie,manor,"Zwierzyniec, leśn.",1.0,2,poznanski,SwarzędzLeśnictwo,2,49,6.0,2.0,True
+poznanskie,Kępno,p-053,13,3.0,III. Obszary dworskie,manor,53. Wesoła,1.0,2,ostrowski,Sobczyna,2,46,16.0,2.0,True
+poznanskie,Kępno,p-053,13,3.0,III. Obszary dworskie,manor,53. Wesoła,1.0,2,poznanski,SwarzędzLeśnictwo,2,49,6.0,2.0,True

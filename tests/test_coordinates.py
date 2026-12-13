@@ -50,6 +50,33 @@ class ReviewedCoordinates(unittest.TestCase):
             entry = matches.iloc[0]
             self.assertIn(f'part {entry.part} page {entry.page} {entry["name"]} in {entry.unit}', r.evidence)
 
+    def test_dwelling_leads_stay_in_queue(self):
+        leads = pd.read_csv(ROOT/'outputs/coverage/dwelling_leads.csv')
+        queue = pd.read_csv(ROOT/'outputs/coverage/geocoding_queue.csv')
+        keys = ['vol','powiat','page','row','pop']
+        self.assertEqual(len(leads.merge(queue, on=keys, validate='m:1')), len(leads))
+        self.assertTrue(leads.bld.gt(0).all())
+        self.assertTrue(leads.collision.eq((leads.queue_rows > 1) | (leads.index_rows > 1)).all())
+        self.assertFalse(leads[~leads.collision].duplicated(keys).any())
+
+    def test_reviewed_dwelling_counts(self):
+        from gmina_growth import load_index
+        from match_settlement_index import dwelling_leads
+        reviewed = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        selected = reviewed[reviewed.evidence.str.contains('dwellings and population in index')].copy()
+        self.assertGreaterEqual(len(selected), 8)
+        selected['kind'] = 'gmina'
+        selected['label_ocr'] = selected.source_name
+        leads = dwelling_leads(selected, load_index())
+        self.assertFalse(leads.collision.any())
+        self.assertEqual(len(selected), len(leads))
+        for r in leads.itertuples():
+            fix = selected[(selected.vol == r.vol) & (selected.page == r.page) &
+                           (selected.row == r.row)].iloc[0]
+            self.assertEqual(fix['name'], r.name_index)
+            self.assertEqual(fix.unit, r.unit.replace('nodwornianski', 'nadwornianski'))
+            self.assertIn(f'{int(r.bld)} dwellings and population in index part {r.part} page {r.page_index}', fix.evidence)
+
     def test_unique_sources(self):
         self.assertFalse(self.fixes.duplicated(['vol', 'page', 'row']).any())
         self.assertTrue(self.fixes.geonameid.is_unique)

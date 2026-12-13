@@ -15,6 +15,29 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'outputs/coverage'
 
 
+def dwelling_leads(queue, index):
+    """Match both figures within province and section, retaining collisions."""
+    q = queue[queue.gmina.str.match(r'^I{1,3}\.\s', na=False)].copy()
+    q['section'] = gg.section_of(q)[0]
+    q['vk'] = q.vol.replace({'cieszynskie': 'slaskie'})
+    source = ['vol', 'powiat', 'page', 'row', 'pop']
+    counts = pd.concat([
+        pd.read_csv(ROOT/'data/processed/skorowidz1921'/f'{v}_geocoded.csv',
+                    usecols=source[1:]+['bld']).assign(vol=v)
+        for v in q.vol.unique()
+    ])
+    q = q[source+['gmina','section','label_ocr','vk']].merge(counts, on=source, how='left', validate='1:1')
+    q = q[q.bld.gt(0)].copy()
+    keys = ['vk', 'section', 'pop', 'bld']
+    q['queue_rows'] = q.groupby(keys).row.transform('size')
+    idx = index.rename(columns={'pop21':'pop','bld21':'bld','page':'page_index','name':'name_index'}).copy()
+    idx['index_rows'] = idx.groupby(keys).unit.transform('size')
+    fields = ['unit','name_index','part','page_index','pop31','index_rows']
+    leads = q.merge(idx[keys+fields], on=keys)
+    leads['collision'] = (leads.queue_rows > 1) | (leads.index_rows > 1)
+    return leads[source+['gmina','section','label_ocr','bld','queue_rows']+fields+['collision']]
+
+
 def crosswalk(queue, index):
     q = queue.copy()
     q['section'], _ = gg.section_of(q)
@@ -75,6 +98,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     queue = pd.read_csv(OUT / 'geocoding_queue.csv')
     index = gg.load_index()
+    dwelling_leads(queue, index).to_csv(OUT/'dwelling_leads.csv', index=False)
     matches = crosswalk(queue, index)
     matches.to_csv(OUT / 'index_matches.csv', index=False)
     print(len(matches), matches['pop'].sum())

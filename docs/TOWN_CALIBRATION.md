@@ -18,7 +18,7 @@ normalized name and 1921 population. The index must give a positive
 [short return](../research/short1931/districts.csv). This screens for
 comparable populations but cannot prove identical boundaries.
 
-The average absolute difference in Polish share is 4.74 percentage
+The average absolute difference in Polish share is 4.73 percentage
 points, with a median of 3.08. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.16),
 Krzemieniecki (+5.27), Lubomelski (+2.14) and Rówieński (+2.59).
@@ -42,7 +42,7 @@ use other categories, with mean absolute differences in percentage points.
 
 | Mother tongue | Original | Trial | Districts with lower error |
 |---|---:|---:|---:|
-| German | 1.18 | 0.10 | 13 of 15 |
+| German | 1.16 | 0.10 | 13 of 15 |
 | Ukrainian and Ruthenian | 0.74 | 0.54 | 9 of 15 |
 | Yiddish and Hebrew | 2.25 | 2.61 | 9 of 15 |
 
@@ -69,8 +69,8 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
-| Yiddish and Hebrew | 2.251 | 2.606 | 2.482 | 0.197 |
-| German | 1.177 | 0.098 | 0.095 | 0.091 |
+| Yiddish and Hebrew | 2.251 | 2.605 | 2.482 | 0.197 |
+| German | 1.158 | 0.098 | 0.096 | 0.091 |
 | Ukrainian and Ruthenian | 0.740 | 0.542 | 0.517 | 0.146 |
 
 In Kobryń the original mapped urban population was 14,275 against 10,006 published. Correcting population and Polish gave 24.90% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.

@@ -59,6 +59,27 @@ class ReviewedCoordinates(unittest.TestCase):
         self.assertTrue(leads.collision.eq((leads.queue_rows > 1) | (leads.index_rows > 1)).all())
         self.assertFalse(leads[~leads.collision].duplicated(keys).any())
 
+    def test_reviewed_sequences(self):
+        from dwelling_sequence import audit
+        from gmina_growth import load_index
+        from match_settlement_index import dwelling_leads
+        reviewed = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        selected = reviewed[reviewed.evidence.str.contains('Adjacent matches')].copy()
+        self.assertGreaterEqual(len(selected), 8)
+        selected['kind'] = 'gmina'
+        selected['label_ocr'] = selected.source_name
+        rows = audit(dwelling_leads(selected,load_index()))
+        self.assertEqual(len(selected),len(rows))
+        self.assertTrue((rows.before_match | rows.after_match).all())
+        for r in rows.itertuples():
+            fix = selected[(selected.vol == r.vol) & (selected.page == r.page) &
+                           (selected.row == r.row)].iloc[0]
+            for side in ['before','after']:
+                if getattr(r,side+'_match'):
+                    pop = int(getattr(r,side+'_pop_source'))
+                    bld = int(getattr(r,side+'_bld_source'))
+                    self.assertIn(f'{side} {pop} people, {bld} dwellings',fix.evidence)
+
     def test_dwelling_geography(self):
         leads = pd.read_csv(ROOT/'outputs/coverage/dwelling_leads.csv').query('not collision')
         audit = pd.read_csv(ROOT/'outputs/coverage/dwelling_geography.csv')

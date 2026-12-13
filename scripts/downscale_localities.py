@@ -167,6 +167,10 @@ def load_localities(audit=None, *, neighbours=True, building_matches=True, prng=
         apply_coordinates(d, corrections[corrections.vol == vol])
         d['qid'] = ''
         wikidata_places.apply(d, wiki[wiki.vol == vol])
+        # Empty names were fuzzy-matched as the string "nan" (e.g. Nanova).
+        missing = d.name.fillna("").str.strip().eq("") & d.quality.eq("fuzzy")
+        d.loc[missing, "quality"] = "missing name"
+        d.loc[missing, ["x", "y"]] = np.nan
         for p, v in d.groupby('powiat')['pop'].sum().items():
             tot[(vol, p)] = v + residual.get(p, 0)
         out.append(d[d.ok_rel | d.ok_nat])

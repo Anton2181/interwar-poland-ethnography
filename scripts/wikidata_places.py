@@ -50,8 +50,12 @@ def gazetteer(folder):
 def apply(d, matches):
     """Keep estate and merged-unit proxies distinct from village matches."""
     for r in matches.itertuples():
+        # Older geocoded volumes sometimes matched a blank name to "nan".
+        previous = [r.previous]
+        if pd.isna(r.source_name) and r.previous == 'fuzzy':
+            previous.append('none')
         mask = ((d.page == r.page) & (d.row == r.row) & (d.powiat == r.powiat) &
-                (d['pop'] == r.pop) & (d.name.fillna('') == (r.source_name if pd.notna(r.source_name) else '')) & (d.quality == r.previous))
+                (d['pop'] == r.pop) & (d.name.fillna('') == (r.source_name if pd.notna(r.source_name) else '')) & d.quality.isin(previous))
         if r.quality == 'PRNG relocation':
             mask &= (d.gmina == r.gmina) & ((d.x-r.x_actual).abs() < 0.1) & ((d.y-r.y_actual).abs() < 0.1)
         if mask.sum() != 1:

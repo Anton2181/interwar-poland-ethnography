@@ -321,9 +321,9 @@ def main():
         keys = places.key.tolist()
         res = []
         for r in sub.itertuples():
-            k = key_pl(base_name(str(r.name)))
+            k = "" if pd.isna(r.name) else key_pl(base_name(str(r.name)))
             if len(k) < 3:
-                res.append((r.Index, None, None, None, None, 0, 0)); continue
+                res.append((r.Index, None, None, None, None, 0, 0, "")); continue
             m = process.extract(k, keys, scorer=fuzz.ratio, limit=8)
             cands = [(sc, places.iloc[i]) for _, sc, i in m if sc >= 75]
             via = ''
@@ -355,7 +355,7 @@ def main():
                 continue
             cx, cy = conf.x.median(), conf.y.median()
             for idx, r in gs.iterrows():
-                if is_town(r['kind'], gm):
+                if pd.isna(r['name']) or is_town(r['kind'], gm):
                     continue
                 k = key_pl(core_name(str(r['name'])) if r.get('via') == 'core_name' else base_name(str(r['name'])))
                 if len(k) < 3:

@@ -69,7 +69,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {groups:modelGroups,census,scenarios,meta,counts:modelCounts,positions,paths,areas,references,register,review}=await new Response(stream).json();
+ const {groups:modelGroups,census,scenarios,meta,counts:modelCounts,positions,paths,areas,references,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -102,7 +102,7 @@ async function start(){
  scenario.value=scenarios.indexOf('best');
  const norm=s=>s.toLowerCase().replaceAll('ł','l').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  const reviewed=meta.map(r=>review[r[0]+'|'+r[6]]);
- const alternate=reviewed.map(r=>norm(r?.[0]||''));
+ const alternate=reviewed.map((r,i)=>norm(r?.[0]||registerOCR[register[i]?.[0]]?.[0]||''));
  const names=meta.map(r=>norm(r[0]).replace(/^(miasto|m-to) +/,'')),districts=meta.map(r=>norm(r[1]));
  const locationKeys=meta.map(r=>norm(r[3]||'')),itemKeys=meta.map(r=>norm(r[6]||''));
  const links=[],colors=['#cddad7','#91bfb4','#419888','#116e68','#064252'];
@@ -412,6 +412,11 @@ async function start(){
     const label={city:'city',village:'village',osada:'settlement',przysiolek:'hamlet'}[type];
     add(detail,'p','1921 · '+volume+' · '+page+' · row '+row);
     add(detail,'p','PRNG 2026 · '+modern+' · '+(part?'part of a ':'')+label+' · '+ref);
+    if(registerOCR[ref]){
+     const [,labelOCR,edits,agree]=registerOCR[ref];
+     add(detail,'p','Provisional location from the 1921 label “'+labelOCR+'”. '+(edits?'One letter differs after normalisation. ':'The normalised names match. ')+agree+' of the five nearest reference points agree on municipality and district.');
+    }
+    if(type==='przysiolek'&&registerOCR[ref])add(detail,'p','Hamlet location has limited support. Only two of nine comparable matches were within 1 km of the previous point.');
     if(part)add(detail,'p','This modern place is part of a larger locality. Its position may differ from the historical centre.');
    }
    if(quality==='PRNG relocation') add(detail,'p','Provisional relocation from a distant name match. The Polish register and Wikidata agree within 500 metres near three settlements in the historical municipality.');

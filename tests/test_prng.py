@@ -51,3 +51,27 @@ class Register(unittest.TestCase):
         normal = matches[~boundary]
         self.assertTrue(normal.modern.map(key).eq(normal.index_name.map(key)).all())
         self.assertTrue((normal.agree.ge(3) & normal.fifth_m.le(14000) & normal.gap_m.gt(300)).all())
+
+    def test_register_ocr(self):
+        import pandas as pd
+        import numpy as np
+        from gmina_growth import key
+        from rapidfuzz.distance import Levenshtein
+        for file in ('config/register_ocr.csv','outputs/validation/register_ocr_offsets.csv'):
+            records = pd.read_csv(prng_places.ROOT/file)
+            self.assertTrue(records.record.is_unique)
+            self.assertFalse(records.duplicated(['vol','page','row']).any())
+            self.assertTrue(records.kind.isin(['wies','kolonja']).all())
+            self.assertTrue(records.edits.isin([0,1]).all())
+            self.assertTrue((records.agree>=3+records.edits).all())
+            colonies = records[records.kind.eq('kolonja')]
+            self.assertTrue((colonies.agree.ge(4)&colonies.edits.eq(0)).all())
+            self.assertTrue((records.n.ge(4)&records.radius_m.lt(11000)&
+                             records.gap_m.gt(350)&records.third_m.lt(7000)).all())
+            if 'offset_m' in records:
+                np.testing.assert_allclose(records.offset_m,np.hypot(records.x-records.x_actual,
+                                            records.y-records.y_actual),atol=.001)
+            for r in records.fillna('').itertuples():
+                labels = [key(v) for v in [getattr(r,'source_name',r.name),r.label_ocr] if len(key(v))>=5]
+                self.assertEqual(key(r.modern),r.nk)
+                self.assertEqual(min(Levenshtein.distance(v,r.nk) for v in labels),r.edits)

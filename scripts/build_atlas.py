@@ -20,7 +20,8 @@ def register_details(frame):
     """Attach the printed row and the modern type to each PRNG point."""
     fixes = pd.read_csv(ROOT/'config/prng_coordinates.csv')
     moves = pd.read_csv(ROOT/'config/prng_relocations.csv')
-    source = pd.concat([fixes,moves[moves.accepted]],ignore_index=True)
+    ocr = pd.read_csv(ROOT/'config/register_ocr.csv')
+    source = pd.concat([fixes,moves[moves.accepted],ocr],ignore_index=True)
     points = gpd.GeoSeries(gpd.points_from_xy(source.lon,source.lat),crs=4326).to_crs(3035)
     source['x'],source['y'] = points.x.round(1),points.y.round(1)
     source['pop21'] = source['pop']
@@ -146,7 +147,9 @@ def payload():
         evidence = (f'Provisional location from the 1921 label “{r.label_ocr}” ({reason}). '
                     f'{r.agree} of the five nearest reference points agree on municipality and district.')
         details[r.name+'|'+r.qid] = [r.source_name,r.page,int(r.row),evidence]
-    return dict(census=census_payload(frame), review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
+                    for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
+    return dict(census=census_payload(frame), registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, positions=positions, paths=paths)
 
 

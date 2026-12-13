@@ -19,7 +19,7 @@ def references():
     return ref
 
 
-def candidates(targets, known, ref):
+def candidates(targets, known, ref, id_col='qid'):
     anchor = known[known.quality.isin(['exact','good','reviewed'])].drop_duplicates(['x','y'])
     occupied = known.loc[known.kind.eq('wies'),GROUP+['name']].copy()
     occupied['nk'] = occupied.name.fillna('').map(key)
@@ -43,7 +43,7 @@ def candidates(targets, known, ref):
         if edits and len(names[j])<6:
             continue
         records.append(dict(**row._asdict(),**ref.iloc[j].to_dict(),edits=edits))
-    a = pd.DataFrame(records).drop_duplicates('qid',keep=False).copy()
+    a = pd.DataFrame(records).drop_duplicates(id_col,keep=False).copy()
     a = a.merge(occupied[GROUP+['nk']].drop_duplicates(),on=GROUP+['nk'],how='left',indicator=True)
     a = a[a._merge.eq('left_only')].drop(columns='_merge')
     a['radius_m'] = np.hypot(a.x-a.cx,a.y-a.cy)

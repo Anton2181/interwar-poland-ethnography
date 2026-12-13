@@ -92,6 +92,7 @@ def tables():
         'prng_coordinates': ROOT / 'config/prng_coordinates.csv',
         'neighbour_coordinates': ROOT / 'config/neighbour_coordinates.csv',
         'building_coordinates': ROOT / 'config/building_coordinates.csv',
+        'register_ocr': ROOT / 'config/register_ocr.csv',
         'ocr_villages': ROOT / 'config/ocr_villages.csv',
         'reviewed_gazetteer': ROOT / 'config/reviewed_gazetteer.csv',
         'repeated_rows': ROOT / 'config/repeated_rows.csv',

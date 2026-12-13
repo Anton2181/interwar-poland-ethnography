@@ -182,7 +182,7 @@ class WikidataMatches(unittest.TestCase):
         self.assertTrue(mapped.qid.isna().all())
         fields = ['vol','name','quality','pop21','powiat']
         moves = pd.read_csv(ROOT/'config/prng_relocations.csv')
-        fixes = pd.concat([fixes,moves[moves.accepted]])
+        fixes = pd.concat([fixes,moves[moves.accepted],pd.read_csv(ROOT/'config/register_ocr.csv')])
         self.assertTrue(fixes.record.is_unique)
         points = gpd.GeoSeries(gpd.points_from_xy(fixes.lon, fixes.lat), crs=4326).to_crs(3035)
         fixes = fixes.assign(x=points.x.to_numpy().round(1),y=points.y.to_numpy().round(1))

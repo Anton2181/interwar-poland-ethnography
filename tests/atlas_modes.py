@@ -53,6 +53,12 @@ with sync_playwright() as pw:
     assert p.locator('#results button').count() == 0
     p.check('#balances')
     assert p.locator('#results button').count() == 15
+    p.fill('#query','Dziamniki')
+    p.locator('#results button').first.click()
+    assert 'Dziarniki' in p.inner_text('#detail')
+    assert '12. Dziamniki' in p.inner_text('#detail')
+    assert 'part of a village' in p.inner_text('#detail')
+    assert 'One letter differs' in p.inner_text('#detail')
     p.fill('#query','Wiczyu')
     p.locator('#results button').first.click()
     assert 'Wiczyn' in p.inner_text('#detail')

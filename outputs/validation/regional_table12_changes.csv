@@ -1,0 +1,31 @@
+powiat,area,field,ocr,proposed,evidence
+KOŚCIERSKI,urban,pl,860.0,9860,Abridged page 545.
+KOŚCIERSKI,urban,notgiven,1.0,11,59 district minus 48 rural.
+LUBAWSKI,urban,pl,9872.0,9572,Abridged page 547.
+LUBAWSKI,rural,ru,,8,Eight district and none urban.
+LUBAWSKI,rural,yi,,1,62 district minus 61 urban.
+MORSKI,total,ru,4.0,7,District base and both area rows.
+MORSKI,total,notgiven,987.0,287,281 rural plus 6 urban.
+MORSKI,rural,de,37904.0,3794,Abridged page 549.
+MORSKI,rural,other,,4,Nine district minus five urban.
+NOWOTOMYSKI,urban,total,23521.0,24521,Abridged page 480 and 87331 district minus 62810 rural.
+NOWOTOMYSKI,urban,de,708.0,1708,Abridged page 480 and 16289 district minus 14581 rural.
+OSTROWSKI (OSTRÓW MAZOWIECKA),rural,bel,0.0,10,Male and female rows give 7 plus 3.
+OSTROWSKI (OSTRÓW MAZOWIECKA),urban,bel,,11,21 district minus 10 rural.
+OSTROWSKI (OSTRÓW MAZOWIECKA),urban,lit,,0,One district and one rural.
+OSTROWSKI (OSTRÓW MAZOWIECKA),urban,ru,43.0,13,39 district minus 26 rural. Sex rows give 7 plus 6.
+OSTROWSKI (OSTRÓW MAZOWIECKA),urban,he,712.0,1712,7491 combined minus 5779 Yiddish on page 305.
+PIŃSKI,rural,ukr,98.0,981,1063 district minus 82 urban.
+PIŃSKI,rural,ru,1483.0,1481,Abridged page 401.
+PIŃSKI,rural,de,2.0,82,127 district minus 45 urban.
+PIŃSKI,rural,he,237.0,287,4591 combined minus 4304 Yiddish.
+PIŃSKI,rural,tut,187933.0,117933,Abridged page 401 and the district balance.
+SOKÓLSKI,urban,bel,8.0,81,Abridged page 307.
+SOKÓLSKI,urban,he,51.0,851,5757 combined minus 4906 Yiddish.
+SOKÓLSKI,rural,bel,525.0,1525,Abridged page 307.
+SOKÓLSKI,rural,he,7.0,701,2376 combined minus 1675 Yiddish.
+SOKÓLSKI,rural,lit,1695.0,1,One district speaker and none in towns. Check original column alignment.
+WĄBRZESKI,urban,bel,700.0,0,All three district speakers are rural.
+WĄBRZESKI,urban,de,417.0,1117,Abridged page 567 and 7051 district minus 5934 rural.
+ŁUNINIECKI,rural,cz,51.0,1,Two district minus one urban.
+ŁUNINIECKI,rural,notgiven,4.0,54,27 male plus 27 female. None in towns.

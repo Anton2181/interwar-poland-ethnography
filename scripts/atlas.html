@@ -448,19 +448,24 @@ async function start(){
  }
  function table12Review(data){
   const panel=add(detail,'details','');
-  add(panel,'summary','Wilno · Table 12 reconstruction').style.cursor='pointer';
-  add(panel,'p','Provisional mother-tongue counts · 1931 census boundaries. Compared with abridged page '+data.page+'.');
-  const labels={total:'Population',pl:'Polish',ukr:'Ukrainian',rus:'Ruthenian',bel:'Belarusian',ru:'Russian',cz:'Czech',lit:'Lithuanian',de:'German',yi:'Yiddish',he:'Hebrew',other:'Other',notgiven:'Not stated'};
+  add(panel,'summary',data.region+' · Table 12 '+(data.estimates?'reconstruction':'counts')).style.cursor='pointer';
+  add(panel,'p',(data.estimates?'Provisional reconstruction':'Detailed mother-tongue counts')+' · 1931 census boundaries. Abridged return pages '+data.page+'.');
+  const labels={total:'Population',pl:'Polish',ukr:'Ukrainian',rus:'Ruthenian',bel:'Belarusian',ru:'Russian',cz:'Czech',lit:'Lithuanian',de:'German',yi:'Yiddish',he:'Hebrew',tut:'Local (tutejszy)',other:'Other',notgiven:'Not stated'};
   const table=add(panel,'table',''),head=add(table,'tr','');
   add(head,'th','Language');
   const cols=Object.keys(data.counts);
   for(const area of cols)add(head,'th',({total:'All',urban:'Towns',rural:'Rural'})[area]);
   for(const [code,label] of Object.entries(labels)){
+   if(!(code in data.counts.total))continue;
    const tr=add(table,'tr','');add(tr,'td',label);
    for(const area of cols)add(tr,'td',fmt(data.counts[area][code]));
   }
-  if(data.conflict)add(panel,'p','The abridged return gives 16,928 rural Lithuanian speakers. The detailed table reads 16,927. This discrepancy remains open.');
-  for(const r of data.revisions)add(panel,'p',labels[r.field]+' · '+r.area+' · OCR '+r.ocr+' → '+fmt(r.proposed)+'. '+r.evidence);
+  for(const [area,field,value,abridged] of data.conflicts){
+   const language=field==='yi_he'?'Yiddish and Hebrew':labels[field];
+   add(panel,'p','The abridged return gives '+fmt(abridged)+' '+area+' '+language+' speakers. The detailed table reads '+fmt(value)+'. This discrepancy remains open.');
+  }
+  if(!data.estimates)return;
+  for(const r of data.revisions)add(panel,'p',labels[r.field]+' · '+r.area+' · Transcription '+r.ocr+' → '+fmt(r.proposed)+'. '+r.evidence);
   add(panel,'b','Identity estimates · 1934 boundaries');
   add(panel,'p','The trial uses the reconstructed language counts. Main scenarios remain unchanged. Counts are rounded independently.');
   const result=add(panel,'table',''),titles=add(result,'tr','');

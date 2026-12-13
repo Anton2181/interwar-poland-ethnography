@@ -23,6 +23,8 @@ District 1931 values use the full district model. District 1921 values sum only 
 3. For settlements, the district table supplies a starting pattern. The model fits it to the available 1921 religion and nationality counts, applies the scenario rules and estimates population change using municipal growth where matched or group growth otherwise. It balances the settlement estimates against the covered share of district totals where coverage permits. Sparse coverage uses regional growth factors. See the [downscaling code](../scripts/downscale_localities.py).
 4. The atlas adds records sharing coordinates before ranking groups. Changing the scenario can flip a close plurality. Comparing shares and scenarios shows how strongly that result depends on the assumptions.
 
+The **District estimates** panel includes [detailed 1931 mother-tongue counts](REGIONAL_TABLE12.md) for 78 districts. Select a district under 1931 model scenarios and expand Table 12. Proposed corrections and trial estimates appear separately.
+
 ## Coverage
 
 [Polish geographic names register](PRNG.md) adds 382 provisional matches, 13 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
@@ -96,6 +98,7 @@ python scripts/make_locality_map_1931.py
 python scripts/make_silesia_map.py
 python scripts/wilno.py
 python scripts/wilno_table12.py
+python scripts/regional_table12.py
 python scripts/map_wilno.py
 python scripts/build_atlas.py
 python scripts/build_geopackage.py
@@ -732,10 +735,11 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 31 attribute tables.
+The file contains six spatial layers and 34 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| regional_table12, regional_table12_changes, regional_table12_trial | 192 rows, 30 proposed changes, 100 group estimates | Join on `powiat` and select one area. See [regional source checks](REGIONAL_TABLE12.md). |
 | wilno_table12, wilno_table12_changes, wilno_table12_trial | 20 rows, 13 proposed changes, 80 group estimates | Join on `powiat`. Compare [Wilno language counts and sensitivity](../research/wilno/README.md#table-12-reconstruction) separately from the main scenarios. |
 | register_ocr | 299 provisional locations | Join `settlements.prng_record` to `register_ocr.record` to inspect register evidence. |
 | ocr_villages | 316 provisional matches | Join by `qid` on settlement records with quality `OCR village` to inspect names, distances and reference points. |

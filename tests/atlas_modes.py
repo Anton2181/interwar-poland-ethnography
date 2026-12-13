@@ -161,7 +161,7 @@ with sync_playwright() as pw:
     assert p.locator('#checkMethod').is_hidden()
     assert p.locator('#scenario').is_visible()
     p.select_option('#displayMode','single')
-    for district,expected in [('Oszmiański','80 → 806'),('Wileńsko-Trocki','16,928 rural')]:
+    for district,expected in [('Oszmiański','80 → 806'),('Wileńsko-Trocki','16,928 rural'), ('Kobryński','607 urban Russian'), ('Łuniniecki','Local (tutejszy)'), ('Wąbrzeski','417 → 1,117')]:
         p.fill('#query',district)
         p.locator('#results button').first.click()
         p.locator('#detail summary').click()

@@ -100,7 +100,7 @@ def sensitivity(rows):
         row = base.loc[district]
         baseline,town,country = m.fit_cells(row,cfg,*seeds,ptab,shares)
         raw = group.set_index('area')[FIELDS].copy()
-        raw['tut'] = 0
+        raw['tut'] = group.set_index('area')['tut'] if 'tut' in group else 0
         raw['other'] += raw.notgiven
         raw = raw[m.LANG]
         lm = baseline.sum(axis=0)

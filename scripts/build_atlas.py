@@ -67,6 +67,37 @@ def language_checks():
     return checks
 
 
+def source_tables():
+    """Retain publication-specific categories and expose discrepancies in the atlas."""
+    tables = {}
+    wilno = ROOT/'research/wilno'
+    other = ROOT/'outputs/validation'
+    for folder,files in [(wilno,('table12_reconstruction','table12_changes','table12_sensitivity')),
+                         (other,('regional_table12_counts','regional_table12_changes','regional_table12_trial'))]:
+        source,changes,trial = [pd.read_csv(folder/(f+'.csv')) for f in files]
+        changes = changes.fillna('blank')
+        for district,rows in source.groupby('powiat'):
+            if district in tables:
+                raise ValueError(f'Duplicate district source {district}')
+            estimates = trial[trial.powiat.eq(district)].set_index('group')
+            fields = ['total','pl','ukr','rus','bel','ru','cz','lit','de','yi','he','tut','other','notgiven']
+            counts = rows.set_index('area').reindex(columns=fields).dropna(axis=1,how='all')
+            conflicts = []
+            for _,r in rows.iterrows():
+                for col in rows.filter(like='_delta'):
+                    if pd.notna(r[col]) and r[col]:
+                        field = col.removesuffix('_delta')
+                        value = r.yi+r.he if field=='yi_he' else r[field]
+                        conflicts.append([r.area,field,int(value),int(value-r[col])])
+            tables[district] = dict(page=str(rows.short_page.iloc[0]).replace('|',', '),
+                region='Wilno' if folder==wilno else rows.voiv.iloc[0],
+                counts=counts.astype(int).to_dict('index'),
+                revisions=changes[changes.powiat.eq(district)].to_dict('records'),
+                estimates=None if estimates.empty else estimates.loc[GROUPS,['best','trial']].values.tolist(),
+                conflicts=conflicts)
+    return tables
+
+
 def payload():
     frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
@@ -88,19 +119,7 @@ def payload():
         for poly in getattr(geom, 'geoms', [geom]):
             paths.append([[round(x), -round(y)] for x, y in poly.exterior.coords])
     checks = language_checks()
-    wilno = ROOT/'research/wilno'
-    source = pd.read_csv(wilno/'table12_reconstruction.csv')
-    trial = pd.read_csv(wilno/'table12_sensitivity.csv')
-    changes = pd.read_csv(wilno/'table12_changes.csv').fillna('blank')
-    table12 = {}
-    for district, rows in source.groupby('powiat'):
-        estimates = trial[trial.powiat.eq(district)].set_index('group')
-        fields = ['total','pl','ukr','rus','bel','ru','cz','lit','de','yi','he','other','notgiven']
-        table12[district] = dict(page=int(rows.short_page.iloc[0]),
-            counts=rows.set_index('area')[fields].astype(int).to_dict('index'),
-            revisions=changes[changes.powiat.eq(district)].to_dict('records'),
-            estimates=estimates.loc[GROUPS,['best','trial']].values.tolist(),
-            conflict=bool(rows.lit_delta.eq(-1).any()))
+    table12 = source_tables()
     areas = []
     for _, row in districts().sort_values('powiat').iterrows():
         shape = row.geometry.simplify(60)

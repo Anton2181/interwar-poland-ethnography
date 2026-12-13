@@ -64,6 +64,8 @@ the historical spelling finds no nearby match. These comparisons depend
 on the initial geocoding. They cannot establish a historical administrative
 transfer or independent population count. None changes the model.
 
+The [regional Table 12 audit](REGIONAL_TABLE12.md) reconciles 70 districts outside Wilno. Ten have provisional changes or new row links. Grudziądzki and Kobryński retain discrepancies between detailed and abridged returns.
+
 ## Proposed sources by collection status
 
 This inventory describes files and evidence in the project. A reference

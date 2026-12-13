@@ -3,17 +3,20 @@ import geopandas as gpd
 import pandas as pd
 from scipy.spatial import cKDTree
 
+from audit_district_matches import ALIASES
 from gmina_growth import key, unit_of, voiv_key
 from match_settlement_index import ROOT, OUT
 
 DATA = ROOT/'data/processed'
 
 
-def screen():
-    leads = pd.read_csv(OUT/'dwelling_leads.csv').query('not collision').copy()
+def screen(leads=None):
+    if leads is None:
+        leads = pd.read_csv(OUT/'dwelling_leads.csv').query('not collision')
+    leads = leads.copy()
     leads['nk'] = leads.name_index.map(key)
-    leads['district_key'] = leads.unit.replace({'nodwornianski':'nadwornianski'})
     leads['vk'] = leads.vol.replace({'cieszynskie':'slaskie'})
+    leads['district_key'] = [ALIASES.get((v,u),u) for v,u in zip(leads.vk,leads.unit)]
     places = pd.read_csv(DATA/'wikidata_places.csv')
     places = places[places.types.str.contains('village|town|city|human settlement', na=False)]
     places = places.rename(columns={'unit':'district_key'})
@@ -55,7 +58,7 @@ def screen():
         else:
             status = 'review location'
         audit.at[i,'status'] = status
-    return audit.drop(columns=['vk','district_key','nk'])
+    return audit.drop(columns=['vk','nk'])
 
 
 if __name__ == '__main__':

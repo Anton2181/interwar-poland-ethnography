@@ -24,8 +24,8 @@ def pairs():
     return result.sort_values(['powiat','record'])
 
 
-def compare(data):
-    samples = [('all',data),('strict',data[data.strict]),
+def compare(data, overall_only=False):
+    samples = [('all',data)] if overall_only else [('all',data),('strict',data[data.strict]),
                ('strict_exact',data[data.strict & data.quality.eq('exact')]),
                ('town',data[data.town]),('rural',data[~data.town])]
     results = []
@@ -47,7 +47,7 @@ def compare(data):
     return pd.DataFrame(results)
 
 
-def map_gaps(data):
+def map_gaps(data, filename='scenario_gaps.png'):
     import geopandas as gpd
     import matplotlib.pyplot as plt
     from matplotlib.colors import LinearSegmentedColormap
@@ -78,7 +78,7 @@ def map_gaps(data):
     fig.text(.5,.088,'Gap in percentage points from the nearest edge of the 1939 range. Zero includes shares inside the range.',ha='center')
     fig.text(.5,.063,'Each range allows none to all Latynnyky in the named group. Empty areas have no matched point.',ha='center')
     fig.text(.5,.021,'Kubijovyč (1983) via kavryn  ·  CC BY-NC 4.0   /   Wikidata via Geomelon   /   Kiljański 1934 boundaries',ha='center',size=9)
-    fig.savefig(OUT/'scenario_gaps.png',dpi=150)
+    fig.savefig(OUT/filename,dpi=150)
     plt.close(fig)
 
 

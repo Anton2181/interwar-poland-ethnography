@@ -83,3 +83,23 @@ For each named group the lower share excludes Latynnyky. The upper share include
 All units are percentage points with equal weight per matched community. The CSV also reports the absolute gap at each endpoint, mean signed outside gap, mean of district averages and a mean weighted by 1939 population. The central scenario's signed gaps are +8.46 for Polish and −8.99 for Ukrainian. On the stricter sample its mean absolute gaps are 8.51 and 9.03, versus 5.23 and 5.77 for minority maximum. These comparisons describe agreement with one later account. They cannot determine which scenario best represents 1931.
 
 Run `python scripts/galicia_scenarios.py` after updating the source crosswalk or the settlement model. All derived files stay in this noncommercial research directory.
+
+## Coverage and estate sensitivity
+
+[Community audit](coverage.csv) · [Coverage by district](coverage_summary.csv) · [Additional pairs](estate_pairs.csv) · [Scenario results](estate_comparison.csv) · [Script](../../scripts/galicia_coverage.py)
+
+![Galicia comparison including village and estate pairs](expanded_gaps.png)
+
+The original 1,373 pairs cover 2,092,945 people, or 35.94% of the population in the 3,754 community rows. Each unmatched row has one reason, the first failed check. Several checks can fail at once. The matched communities have a higher Ukrainian share in the 1939 source than the unmatched ones (66.56% versus 63.01%) and a lower Polish share (14.55% versus 17.21%). These population-weighted figures count Latynnyky separately.
+
+Of 933 cases with multiple mapped records sharing a name, 721 qualify for a separate aggregation across 44 districts. Each has one village municipality and one estate. Both must agree with the normalised municipal index name, lie within 2 km of the reference location and have no conflicting Wikidata identifier. Their summed 1921 population must match a unique rural index entry for that district, province and name. For example, Hroszówka's village and estate entries contain 446 and 10 people. The index lists 456 on its later boundaries. This improves comparability without proving the 1939 community kept those boundaries.
+
+In `estate_pairs.csv`, `pop21` is the combined count and `pop21_estate` is the estate component. The script sums the two model records before calculating shares. The original sample and added pairs are disjoint. The expanded 2,094 communities cover 3,150,135 people, or 54.09% of the community population. All 721 additions are rural. The 45-town sample still omits major cities including Lwów.
+
+| Sample | Central Polish gap | Central Ukrainian gap | Central Jewish gap |
+|---|---:|---:|---:|
+| Original pairs | 9.06 | 9.53 | 1.10 |
+| Village and estate pairs | 10.14 | 10.94 | 1.13 |
+| Expanded | 9.43 | 10.02 | 1.11 |
+
+Values are mean absolute outside gaps in percentage points as defined above. The wider sample shows slightly larger differences. Minority maximum still has smaller mean gaps for Polish (5.72) and Ukrainian (6.29). Results describe the matched communities only. Run `python scripts/galicia_coverage.py` after the six-scenario comparison. These derived outputs retain the same CC BY-NC 4.0 terms.

@@ -40,6 +40,27 @@ class HistoricalSources(unittest.TestCase):
         self.assertTrue(jewish.gap_excluding_pp.eq(jewish.gap_including_pp).all())
         pd.testing.assert_frame_equal(report.round(6),pd.read_csv(OUT/'scenario_comparison.csv'))
 
+    def test_galicia_coverage(self):
+        from galicia_coverage import audit, estate_pairs, OUT
+        data = audit()
+        self.assertEqual(len(data),3754)
+        self.assertEqual(data.pop_total.sum(),5824015)
+        base = pd.read_csv(OUT/'scenario_pairs.csv')
+        keys = ['povit_id','hromada_id']
+        self.assertCountEqual(data[data.matched][keys].itertuples(index=False,name=None),
+                              base[keys].itertuples(index=False,name=None))
+        extra = estate_pairs(data)
+        pd.testing.assert_frame_equal(extra.round(6),pd.read_csv(OUT/'estate_pairs.csv'))
+        combined = pd.concat([base,extra])
+        self.assertFalse(combined.duplicated(keys).any())
+        self.assertTrue(pd.concat([combined.record,extra.record_estate]).is_unique)
+        source = pd.read_csv(galicia1939.DATA/'localities_1931_downscaled.csv',usecols=['pop21','kind'])
+        for r in extra.itertuples():
+            a,b = source.iloc[r.record-1],source.iloc[r.record_estate-1]
+            self.assertEqual((a.kind,b.kind),('gmina','estate'))
+            self.assertEqual(a.pop21+b.pop21,r.pop21)
+            self.assertLessEqual(max(r.distance,r.distance_estate),2000)
+
     def test_galicia_trial(self):
         from galicia_trial import matched, scores, OUT
         pairs = matched()

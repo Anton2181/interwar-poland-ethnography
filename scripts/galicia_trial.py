@@ -7,7 +7,7 @@ from galicia1939 import DATA, OUT, ROOT, gg
 from model_v0 import GROUPS
 
 
-def matched():
+def crosswalk(trial_only):
     h = pd.read_csv(OUT/'communities.csv')
     h = h[h.scope.eq('within') & ~h.flag & ~h.ambiguous & h.qid.notna() & h.pop_total.gt(0)]
     source = pd.read_csv(DATA/'localities_1931_downscaled.csv',low_memory=False)
@@ -15,8 +15,12 @@ def matched():
     source['nk'] = source.name.fillna('').map(gg.key)
     keys = ['powiat','nk']
     source = source.drop_duplicates(keys, keep=False)
-    trial = pd.read_csv(ROOT/'outputs/validation/identity_trial_points.csv')
-    d = trial.merge(source,on=['powiat','record'],validate='1:1')
+    if trial_only:
+        trial = pd.read_csv(ROOT/'outputs/validation/identity_trial_points.csv')
+        d = trial.merge(source,on=['powiat','record'],validate='1:1')
+    else:
+        d = source[source.pop21.gt(0) & source.gmina.str.match(r'^I{1,2}\.\s',na=False)].copy()
+        d['town'] = gg.section_of(d)[0].eq('towns')
     d = d.merge(h.drop_duplicates(keys,keep=False),on=keys,validate='1:1',suffixes=('','_ref'))
     x,y = Transformer.from_crs(4326,3035,always_xy=True).transform(d.lon,d.lat)
     d['distance_m'] = np.hypot(x-d.x,y-d.y)
@@ -30,6 +34,11 @@ def matched():
     d['ref_pl'] = 100*(d.pop_pl+d.pop_pl_kol)/d.pop_total
     d['ref_ukr'] = 100*(d.pop_ua+d.pop_ua_lang_pl)/d.pop_total
     d['latyn'] = 100*d.pop_latyn/d.pop_total
+    return d
+
+
+def matched():
+    d = crosswalk(True)
     fields = ['powiat','record','name','town','quality','hromada_pl','povit_id','hromada_id',
               'page','marks','qid_ref','distance_m','model_pop','pop_total','pop_ratio','strict','latyn']
     for g in ['jew','pl','ukr']:

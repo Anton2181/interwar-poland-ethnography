@@ -25,6 +25,7 @@ STEPS = [
     ('town_calibration.py',),
     ('identity_trial.py',),
     ('galicia_trial.py',),  # Separate noncommercial research outputs only.
+    ('galicia_scenarios.py',),
     ('town_population.py',),
     ('map_town_calibration.py',),
     ('check_short_results.py',),

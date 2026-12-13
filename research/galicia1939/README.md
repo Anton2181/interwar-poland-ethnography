@@ -60,3 +60,26 @@ The stricter sample drops marked rows, limits distance to 1 km and requires the 
 Each entry shows the original and trial mean absolute difference in percentage points. Each community has equal weight. Polish includes the author's Polish colonists and Ukrainian includes Polish-speaking Ukrainians. Latynnyky remain separate in this table. The CSV also tests adding them to each group separately. These alternatives cannot be summed. Including them in the Polish comparison changes the all-community gap to 8.71 → 8.72 points, a larger effect from category definitions than from the allocation method.
 
 The differences span eight years, changes in population and the author's classification choices. The modern gazetteer also contributes to both sides of the geographic comparison. This evidence does not justify replacing the central scenario.
+
+## Six scenarios across Galicia
+
+[Community pairs](scenario_pairs.csv) · [All scenarios and samples](scenario_comparison.csv) · [Comparison script](../../scripts/galicia_scenarios.py)
+
+![Polish and Ukrainian share differences in the central and minority-maximum scenarios](scenario_gaps.png)
+
+This extension uses the same source and CC BY-NC 4.0 terms as the identity trial comparison. It includes 1,373 candidate pairs in 54 districts, of which 45 are towns. The matching criteria above apply, with town status taken from the historical gazetteer section and type. We require a positive 1921 population and a town or rural municipality entry. The stricter sample has 912 records, including 680 with exact location matches. Modern identifiers and names can be shared across historical sources and do not guarantee identical boundaries.
+
+For each named group the lower share excludes Latynnyky. The upper share includes them for Polish or Ukrainian only, evaluated separately. A model share inside this interval has zero outside gap. Otherwise the gap is its distance to the nearer endpoint. For example, a 40% model estimate against a 1939 interval of 20–32% has a positive gap of eight percentage points. The two upper endpoints cannot be used together as a population breakdown. The Jewish comparison uses a single share.
+
+| Scenario | Polish mean absolute outside gap | Ukrainian | Jewish |
+|---|---:|---:|---:|
+| Census baseline | 14.44 | 13.60 | 2.04 |
+| Polish maximum | 15.81 | 15.22 | 2.24 |
+| Central | 9.06 | 9.53 | 1.10 |
+| Minority maximum | 5.56 | 6.04 | 1.08 |
+| Low Ukrainian split | 9.06 | 9.53 | 1.10 |
+| High Ukrainian split | 9.06 | 9.53 | 1.10 |
+
+All units are percentage points with equal weight per matched community. The CSV also reports the absolute gap at each endpoint, mean signed outside gap, mean of district averages and a mean weighted by 1939 population. The central scenario's signed gaps are +8.46 for Polish and −8.99 for Ukrainian. On the stricter sample its mean absolute gaps are 8.51 and 9.03, versus 5.23 and 5.77 for minority maximum. These comparisons describe agreement with one later account. They cannot determine which scenario best represents 1931.
+
+Run `python scripts/galicia_scenarios.py` after updating the source crosswalk or the settlement model. All derived files stay in this noncommercial research directory.

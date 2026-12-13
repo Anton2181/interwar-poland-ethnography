@@ -23,6 +23,23 @@ class HistoricalSources(unittest.TestCase):
         self.assertEqual(city.at['pl', 'literal'], 128628)
         self.assertEqual(city.literal.sum(), 195071)
 
+    def test_galicia_scenarios(self):
+        from galicia_scenarios import pairs, compare, OUT, ALL
+        data = pairs()
+        self.assertTrue(data.record.is_unique)
+        self.assertFalse(data.duplicated(['povit_id','hromada_id']).any())
+        self.assertTrue(data.distance_m.le(2000).all())
+        self.assertTrue(data.model_pop.gt(0).all())
+        pd.testing.assert_frame_equal(data.reset_index(drop=True).round(6),
+                                      pd.read_csv(OUT/'scenario_pairs.csv'))
+        report = compare(data)
+        self.assertEqual(set(report.scenario),set(ALL))
+        self.assertTrue(report.outside_pp.le(report.gap_including_pp+1e-8).all())
+        self.assertTrue(report.outside_pp.le(report.gap_excluding_pp+1e-8).all())
+        jewish = report[report.group.eq('jew')]
+        self.assertTrue(jewish.gap_excluding_pp.eq(jewish.gap_including_pp).all())
+        pd.testing.assert_frame_equal(report.round(6),pd.read_csv(OUT/'scenario_comparison.csv'))
+
     def test_galicia_trial(self):
         from galicia_trial import matched, scores, OUT
         pairs = matched()

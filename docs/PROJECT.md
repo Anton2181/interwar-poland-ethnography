@@ -31,15 +31,15 @@ The [1921 audit](../outputs/coverage/gazetteer.csv) starts with 78,113
 non-component records whose male and female counts sum to the population
 and whose religion or nationality totals pass the downscaling checks.
 Six additional rows pass the index checks described below.
-65,445 have accepted coordinates before spatial assignment and replacements.
-The [review queue](../outputs/coverage/geocoding_queue.csv) lists 12,674
-remaining records representing 1,431,483 people, largest first. The page and
+65,426 have accepted coordinates before spatial assignment and replacements.
+The [review queue](../outputs/coverage/geocoding_queue.csv) lists 12,693
+remaining records representing 1,415,701 people, largest first. The page and
 row identify the source within each volume. A distant candidate needs
 independent evidence. The source audit below lists records that failed the checks.
 
 The [1931 comparison](../outputs/coverage/districts.csv) uses the exported
-rounded counts. The 65,011 settlement records, 364 gmina seats, four
-whole-city points and 15 city remainders together represent 30,052,242 people across 261 powiats.
+rounded counts. The 64,992 settlement records, 364 gmina seats, four
+whole-city points and 15 city remainders together represent 30,069,744 people across 261 powiats.
 The model estimates 31,915,795 nationally. The difference includes deliberate
 coverage adjustments and rounding. It cannot be equated to the 1921 queue.
 Small negative differences are possible because each exported group is rounded.
@@ -76,6 +76,9 @@ python scripts/check_seat_allocations.py
 python scripts/match_settlement_index.py
 python scripts/audit_district_matches.py
 python scripts/validate_urban.py
+python scripts/town_calibration.py
+python scripts/town_population.py
+python scripts/map_town_calibration.py
 python scripts/check_short_results.py
 python scripts/short_national.py
 python scripts/check_partial_returns.py
@@ -225,14 +228,20 @@ Zblewo and Bojanowo Stare add 2,650 recorded residents in 1921 and about
 index by normalized name and population. Their GeoNames points fall
 inside the corresponding 1934 districts.
 
-The [index matches](../outputs/coverage/index_matches.csv) identify 257
-remaining records (83,347 people in 1921) with a unique match on both
+The [index matches](../outputs/coverage/index_matches.csv) identify 187
+remaining records (62,704 people in 1921) with a unique match on both
 sides by normalized name, population, section and voivodeship among
 eligible index rows and unresolved municipal records. These are leads
 for locating settlements. They are excluded from the map pending review.
 Run `python scripts/match_settlement_index.py --places` with optional
 `geonamescache==3.0.2` to check modern names and aliases within each
 indexed district. The cities500 extract omits many smaller localities.
+
+### Reviewing blank-name matches
+
+The old geocoder converted missing names to the string `nan`. This sent unrelated records to places such as Nanova. The corrected pipeline skips blank names in both matching passes and returns 27 unsupported fuzzy matches to review. The first town in Lisko district on page 33 could be recovered as Lisko (modern Lesko), moving 3,806 residents in the 1921 source to the correct district.
+
+Eight additional Galician records were located from OCR labels, district geography and Wikidata. Narajów Miasto uses an approximate shared place location. See [reviewed coordinates](../config/reviewed_gazetteer.csv) for row references and evidence. The 1921 population awaiting coordinates fell by 15,782. The refitted 1931 population represented in the atlas rose by about 17,502.
 
 ### Recovering damaged names
 
@@ -301,6 +310,12 @@ agreement, not historical site accuracy. Coordinates in the comparison
 are EPSG:3035 metres, with the original match labelled x_actual and y_actual.
 The atlas and GIS mark these additions as `neighbour match`. Search for
 that phrase in settlement mode to inspect the full list, or enter a Wikidata ID.
+
+### Reviewing blank-name matches
+
+The old geocoder converted missing names to the string `nan`. This sent unrelated records to places such as Nanova. The corrected pipeline skips blank names in both matching passes and returns 27 unsupported fuzzy matches to review. The first town in Lisko district on page 33 could be recovered as Lisko (modern Lesko), moving 3,806 residents in the 1921 source to the correct district.
+
+Eight additional Galician records were located from OCR labels, district geography and Wikidata. Narajów Miasto uses an approximate shared place location. See [reviewed coordinates](../config/reviewed_gazetteer.csv) for row references and evidence. The 1921 population awaiting coordinates fell by 15,782. The refitted 1931 population represented in the atlas rose by about 17,502.
 
 ### Recovering damaged names with dwelling counts
 
@@ -471,15 +486,15 @@ minima or maxima can give a wider range than the heading.
 ## Offline atlas
 
 **Population data** switches the settlement layer between 1931 model
-scenarios and two 1921 census breakdowns. All three views use the
+scenarios, the town trial and two 1921 census breakdowns. All views use the
 same coordinates. Choosing a different year preserves the map extent.
 Use the [gazetteer guide](skorowidz1921.md) for the categories printed
 in each volume.
 
 | 1921 breakdown | Eligible mapped records | Distinct points | Residents |
 |---|---:|---:|---:|
-| Declared nationality | 64,736 | 42,175 | 22,507,272 |
-| Religion | 64,957 | 42,279 | 22,557,434 |
+| Declared nationality | 64,717 | 42,181 | 22,523,054 |
+| Religion | 64,938 | 42,285 | 22,573,216 |
 
 Each breakdown independently requires nonnegative transcribed counts
 summing exactly to the recorded population. The underlying gazetteer
@@ -531,12 +546,11 @@ in the estimated identities. White areas lack a district estimate.
 The atlas uses EPSG:3035 with no external tile service. District geometry
 is simplified by 60 metres for display. Use the GIS package for analysis.
 
-65,394 records occupy 42,679 distinct coordinate pairs. Shared points
+65,375 records occupy 42,685 distinct coordinate pairs. Shared points
 show summed counts by default. Select an individual record from the
 point menu or the search results to inspect it separately. By default, marker size
 represents population with a cap for legibility. The numbers distinguish
-rows in this export and may change after a rebuild. The 28 records with
-no name appear as “Unnamed record”. Coincident coordinates can reflect
+rows in this export and may change after a rebuild. The queue retains unresolved records with missing names. Coincident coordinates can reflect
 geocoding limitations. The atlas cannot resolve those locations further.
 
 ## District coverage
@@ -583,7 +597,7 @@ For each group in each scenario, the model subtracts the estimated
 localities from the city total. If localities exceed the total, their
 counts for that group are proportionally reduced to the city limit.
 Largest remainders preserve tenths. The 15 balances contribute 77,416
-people in the central estimate. Coverage rises from 93.92% to 94.16%
+people in the central estimate. Coverage rises from 93.97% to 94.22%
 with no new evidence about neighbourhoods.
 
 Gdynia illustrates the limit. The short return on page 537 gives
@@ -655,7 +669,7 @@ The file contains six spatial layers and 24 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
-| settlements | 65,394 point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
+| settlements | 65,375 point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
 | districts | 261 model areas | Join by `powiat`. Compare `best_pop` with `mapped` and `mapped_pct`. Urban benchmark columns are empty outside the evaluation sample. |
 | silesia | 322 municipal seats | Compare 1910 language counts, 1921 votes and 1930 election counts separately. See the [plebiscite](plebiscite1921.md) and [election](sejm_slaski1930.md) notes for definitions. |
 | wilno_reference, wilno_1921_review, wilno_municipalities | Wilno reference points, historical leads and municipal seats | Keep these overlapping layers separate from the population estimates. |

@@ -130,6 +130,9 @@ class WikidataMatches(unittest.TestCase):
     def test_exported_points(self):
         data = ROOT / 'data/processed'
         rows = pd.read_csv(data / 'localities_1931_downscaled.csv', low_memory=False)
+        self.assertFalse(rows.loc[rows.quality.eq('fuzzy'), 'name'].fillna('').str.strip().eq('').any())
+        lisko = rows[rows.qid.eq('Q611086')]
+        self.assertEqual(lisko[['name','powiat','pop21']].values.tolist(), [['Lisko','LESKI',3806]])
         selected = rows[rows.qid.notna()].copy()
         fixes = pd.read_csv(ROOT / 'config/wikidata_coordinates.csv')
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/neighbour_coordinates.csv')])

@@ -3,22 +3,14 @@ lwowskie,Rawa Ruska,II. Gminy,p-048,47,Kamionka Wołoska,Ia K amionka Wołoska,g
 stanislawowskie,Stanisławów,II. Gminy,p-029,11,Knihinin-Kolonja,20. Knihinin-Kolonja,gmina,6633.0,none,,
 wolynskie,Horochów,Brany,p-027,5,Wegier,ilówka-Wegier-,,4872.0,none,,
 lubelskie,Puławy,Irena,p-100,5,Irena Auaot,>. Irena Auaot- »,osada_mlynska,4063.0,none,,
-tarnopolskie,Borszczów,II. Gminy,p-014,43,"Mielnica, m-ko","37. Mielnica, m-ko",gmina,3730.0,none,,
-lwowskie,Dobromiil,I. Miasta,p-021,19,"Dobrornil, mm-lo","1. Dobrornil, mm-lo",town,3431.0,none,,
 stanislawowskie,Kosów,II. Gminy,p-022,61,Kzyczka (Riczka,31. Kzyczka (Riczka),gmina,3362.0,none,,
-stanislawowskie,Nadwórna,II. Gminy,p-023,58,,'32 /arzecze,gmina,3064.0,none,,
 krakowskie,Nowy Targ,II. Gminy,p-043,59,PRE,ye PRE i,gmina,3018.0,none,,
-tarnopolskie,Brzeżany,II. Gminy,p-018,5,Narajów Miasto,36. Narajów Miasto,gmina,2989.0,none,,
 tarnopolskie,Buczacz,II. Gminy,p-019,65,Nagórzan,36. Nagórzan ka,gmina,2984.0,none,,
 stanislawowskie,Kołomyja,II. Gminy,p-021,13,,17.lspas,gmina,2889.0,none,,
 stanislawowskie,Śniatyn,II. Gminy,p-032,6,SzZEm,ra SzZEm,gmina,2835.0,none,,
 kieleckie,Będzin,Grodziec,p-015,18,,(,?em,2830.0,none,,
 tarnopolskie,Zbaraż,II. Gminy,p-037,61,ZE Oki awa.,ZE Oki awa.,gmina,2742.0,none,,
-tarnopolskie,Husiatyn,II. Gminy,p-022,34,Wielkie,8. czarnokońce Wielkie,gmina,2698.0,none,,
-tarnopolskie,Trembowla,II. Gminy,p-034,42,,12. [wanówka,gmina,2674.0,none,,
-stanislawowskie,Dolina,II. Gminy,p-017,6,Wielka,78. [urza Wielka,gmina,2652.0,none,,
 lwowskie,Drohobycz,II. Gminy,p-023,22,,l/. lubicze e,gmina,2651.0,none,,
-tarnopolskie,Zaleszczyki,II. Gminy,p-036,21,Tłuste Miasto,47. Tłuste Miasto,gmina,2629.0,none,,
 lwowskie,Rudki,II. Gminy,p-051,25,SU. kumno,SU. kumno,gmina,2621.0,none,,
 poleskie,Łuniniec,(towns),p-044,51,Ilorod,3. Ilorod no,miasteczko,2597.0,none,,
 lwowskie,Stary Sambor,II. Gminy,p-060,63,Slara Ropa,36. Slara Ropa,gmina,2559.0,none,,
@@ -47,6 +39,7 @@ lwowskie,Drohobycz,II. Gminy,p-023,42,M rat E,21. M rat E n i ca,gmina,1827.0,no
 lwowskie,Cieszanów,II. Gminy,p-020,7,"Narol, mkv","40. Narol, mkv",gmina,1817.0,none,,
 kieleckie,Będzin,Łagisza,p-016,4,Dębniki,-3. Dębniki,kolonja,1800.0,none,,
 stanislawowskie,Tłumacz,II. Gminy,p-033,39,Slobódka ad Tłumacz,55. Slobódka ad Tłumacz,gmina,1720.0,none,,
+stanislawowskie,Turka,II. Gminy,p-034,47,,22. lsaje,gmina,1668.0,missing name,Nanova,39.851890513996814
 krakowskie,Oświęcim,II. Gminy,p-045,27,BTZCZNKA,BTZCZNKA,gmina,1661.0,none,,
 lwowskie,Drohobycz,II. Gminy,p-023,8,Barcchowce,3. Barcchowce,gmina,1659.0,none,,
 lwowskie,Lwów,II. Gminy,p-037,45,Grzybowiec,32. Grzybowiec,gmina,1650.0,none,,
@@ -141,6 +134,7 @@ poleskie,Kamień Koszyrski,(towns),p-029,12,Rzeczyckie Piaski,83. Rzeczyckie Pia
 tarnopolskie,Trembowla,II. Gminy,p-034,65,Słobódka Strusowska,33. Słobódka Strusowska,gmina,1011.0,none,,
 lwowskie,Stary Sambor,II. Gminy,p-060,50,Msz an je,23. Msz an je: c | s,gmina,1009.0,none,,
 stanislawowskie,Rohatyn,II. Gminy,p-025,38,Łukowice Żurowski,49. Łukowice Żurowski,gmina,1008.0,none,,
+stanislawowskie,Turka,II. Gminy,p-035,3,,,gmina,1007.0,missing name,Nanova,39.851890513996814
 wolynskie,Równe,Zdołbiea,p-075,9,Huleza Włościańska,7. Huleza Włościańska,wies,1007.0,none,,
 pomorskie,Wejherowo,II. Gminy,p-079,57,Chylonja ze pzez,6. Chylonja ze pzez,gmina,1006.0,none,,
 stanislawowskie,Skole,II. Gminy,p-027,29,Korczyn Rustykalny,13. Korczyn Rustykalny,gmina,1001.0,none,,
@@ -197,6 +191,7 @@ tarnopolskie,Przemyślany,II. Gminy,p-027,66,Zamoście,_65. Zamoście,gmina,901.
 pomorskie,Starogard,II. Gminy,p-058,51,Pączewo Nea,;47. Pączewo Nea ns,gmina,895.0,none,,
 tarnopolskie,Skałat,II. Gminy,p-031,11,Poznanka Helmańska,41. Poznanka Helmańska,gmina,894.0,none,,
 stanislawowskie,Stryj,II. Gminy,p-030,39,Nieżuc,22. Nieżuc tó w,gmina,888.0,none,,
+lwowskie,Stary Sambor,II. Gminy,p-061,10,,51. fysowica,gmina,884.0,missing name,Nanova,12.383398278722067
 tarnopolskie,Przemyślany,II. Gminy,p-027,45,Poluchów Wielki,45. Poluchów Wielki,gmina,883.0,far,Velykosilky,40.25664442634174
 lwowskie,Lwów,II. Gminy,p-037,25,Chrusno Stare,12. Chrusno Stare,gmina,877.0,none,,
 pomorskie,Gniew,III. Obszary dworskie,p-032,37,Ostrowite,18. Ostrowite,estate,876.0,far,Ostrowite,47.02888359821332
@@ -230,11 +225,13 @@ tarnopolskie,Podhajce,II. Gminy,p-026,3,Szczepanów,45. Szczepanów,gmina,800.0,
 tarnopolskie,Zbaraż,II. Gminy,p-037,25,Jacowca,16. Jacowca,gmina,800.0,none,,
 wolynskie,Horochów,Chorów,p-027,56,,)ryszcze,wies,800.0,none,,
 tarnopolskie,Tarnopol,II. Gminy,p-033,2,G3. Proniatyn,G3. Proniatyn,gmina,798.0,none,,
+lwowskie,Lisko,II. Gminy,p-035,28,,"100, słańkowa",gmina,796.0,missing name,Nanova,23.30024980160763
 wolynskie,Dubno,Warkowicze,p-025,41,Jlbarów Włościański,Jlbarów Włościański,wies,796.0,none,,
 tarnopolskie,Trembowla,II. Gminy,p-034,33,Brykula Nowa,3. Brykula Nowa,gmina,795.0,none,,
 warszawskie,Warszawa,Jabłonna,p-199,19,ZO. tejsk,ZO. tejsk o.,wies,795.0,none,,
 lwowskie,Drohobycz,II. Gminy,p-023,10,BysWzych,5. BysWzych o.,gmina,794.0,none,,
 kieleckie,Będzin,Bobrowniki,p-014,34,Strzyżowice Rządowe,25. Strzyżowice Rządowe,wies,791.0,none,,
+lwowskie,Dobromiil,II. Gminy,p-021,36,,16. liujsko,gmina,788.0,missing name,Nanova,24.96252377583196
 kieleckie,Opatów,Częstocice,p-090,55,Klimkiewiczów,20: Klimkiewiczów,osada_fabryczna,787.0,none,,
 lwowskie,Dobromiil,II. Gminy,p-022,24,Rudawka ad Bircza,73. Rudawka ad Bircza,gmina,787.0,none,,
 tarnopolskie,Przemyślany,II. Gminy,p-027,49,Rozworzany,49. Rozworzany,gmina,784.0,none,,
@@ -563,6 +560,7 @@ lwowskie,Mościska,II. Gminy,p-042,32,Słomianka,55. Słomianka,gmina,480.0,none
 lwowskie,Przemyśl,II. Gminy,p-044,46,,"- - fiksmanice, wieś",gmina,480.0,none,,
 nowogrodzkie,Nieśwież,Żuchowicze,p-058,10,Cerebostyń,6.Cerebostyń,wies,480.0,none,,
 lwowskie,Rzeszów,II. Gminy,p-052,47,Hucisko ad Przewrołne,23. Hucisko ad Przewrołne,gmina,478.0,none,,
+lwowskie,Stary Sambor,II. Gminy,p-060,42,,(0 słeczko. m:ko,gmina,478.0,missing name,Nanova,12.383398278722067
 nowogrodzkie,Lida,Bielica,p-023,69,"AZP nama Nm m ""cza","me AZP nama Nm m ""cza",kolonja,477.0,none,,
 lubelskie,Łuków,Miastków,p-092,16,RezuŚla Mata,5 RezuŚla Mata,wies,476.0,none,,
 wolynskie,Równe,Ludwipol,p-069,56,RT .Nawin,RT .Nawin,kolonja,476.0,none,,
@@ -585,6 +583,7 @@ wolynskie,Dubno,Dubno,p-017,51,Wolica Zbytyńska,31. Wolica Zbytyńska,wies,470.
 wolynskie,Horochów,Brany,p-027,21,,jhnów,wies,470.0,none,,
 poleskie,Kobryń,Dyvwin,p-033,6,Q5sa,20.Q5sa,wies,468.0,none,,
 kieleckie,Jedrzejów,Vęgleszyn,p-044,59,Żarozyce Większe,-36. Żarozyce Większe,wies,467.0,none,,
+nowogrodzkie,Nowogródek,Lubcz,p-066,19,,00.  _.. kie.,wies,467.0,missing name,Neman,35.453148716508814
 bialostockie,Łomża,Szumowo,p-069,53,Szumowo. Góra,15. Szumowo. Góra,wies,466.0,far,Olszewo Góra,50.58651301119602
 poznanskie,Wyrzysk,II. Gminy,p-145,55,Zanoteć,112. Zanoteć,gmina,466.0,none,,
 wolynskie,Równe,Międzyrzecz,p-070,29,Charucza Wielka,8. Charucza Wielka,wies,466.0,far,Velyka Borovytsia,76.97186462088047
@@ -780,6 +779,7 @@ warszawskie,Kutno,Oporów,p-063,67,Mnich,17. Mnich,folwark,381.0,none,,
 wolynskie,Dubno,Dubno,p-017,47,Straklów Ruski,27. Straklów Ruski,wies,380.0,none,,
 kieleckie,Sandomierz,Dwikozy,p-131,48,IR kra Domarafiniu,IR kra Domarafiniu-,wies,379.0,none,,
 lubelskie,Konstantynów,Iv UNI. KNUAJUNU,p-064,27,Rokitno NA 2innnb,18. Rokitno NA 2innnb,wies,379.0,none,,
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,70,,ma. cj gioska> leśn.,estate,378.0,missing name,Nądnia,16.148850632474694
 bialostockie,Sokółka,Korycin,p-089,13,,_40. $kindzierz,wies,377.0,none,,
 krakowskie,Nowy Sącz,II. Gminy,p-041,23,Lęki ad Kąty,36. Lęki ad Kąty ©,gmina,377.0,none,,
 lodzkie,Radomsko,Przerąb,p-101,47,Rzejówka,38. Rzejówka,kolonja,377.0,none,,
@@ -818,6 +818,7 @@ wolynskie,Dubno,Ołyka,p-022,74,Palażwn *,35 Palażwn *,osada,368.0,far,Polian,
 poleskie,Brześć,Radwanicze,p-019,60,Rad waniczeZarzeczne,14. Rad waniczeZarzeczne,wies,367.0,none,,
 warszawskie,Sochaczew,Szymanów,p-195,3,Ra deo,Ra deo,wies,367.0,none,,
 krakowskie,Biała,II. Gminy,p-019,18,"Godziska ""Wilkowska","10. Godziska ""Wilkowska",gmina,366.0,none,,
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,46,,prozaika leka,estate,366.0,missing name,Nądnia,16.148850632474694
 stanislawowskie,Turka,II. Gminy,p-034,44,Husne Niżne,19. Husne Niżne,gmina,366.0,none,,
 nowogrodzkie,Nieśwież,Horodziej,p-050,49,Użanka Mała,170. Użanka Mała,wies,365.0,far,Malyy Rozhan,72.59074251706164
 pomorskie,Gniew,III. Obszary dworskie,p-032,49,Smętowo,20. Smętowo,estate,365.0,none,,
@@ -929,6 +930,7 @@ wolynskie,Ostróg,Chorów,p-060,6,Bielmaż,2. Bielmaż,wies,328.0,none,,
 wolynskie,Łuck,Rożyszcze,p-055,15,Słobodarka,83. Słobodarka,kolonja,328.0,none,,
 kieleckie,Kozienice,Oblasy,p-068,4,R Tarnice,R Tarnice,wies,327.0,none,,
 krakowskie,Tarnów,II. Gminy,p-051,58,"Szujec, przys.","Szujec, przys.",gmina,327.0,none,,
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,74,,"ma zpjroniawy, leśn.",estate,327.0,missing name,Nądnia,16.148850632474694
 tarnopolskie,Trembowla,II. Gminy,p-034,70,Wolica Trembowcelska,38. Wolica Trembowcelska,gmina,327.0,none,,
 wolynskie,Łuck,Poddębce,p-052,14,Dobra,14.Dobra,kolonja,327.0,none,,
 lubelskie,Janów,Zaklików,p-060,37,AA „„chowne,AA „„chowne,wies,326.0,none,,
@@ -1002,6 +1004,7 @@ poznanskie,Wyrzysk,II. Gminy,p-144,39,Kunowo tna.,50. Kunowo tna.,gmina,307.0,no
 stanislawowskie,Tłumacz,II. Gminy,p-033,19,Odaje ad Slobódka,38. Odaje ad Slobódka,gmina,307.0,none,,
 kieleckie,Będzin,Niegowa,p-017,25,Hucisko,14. Hucisko,wies,306.0,none,,
 lubelskie,Zamość,Stary Zamość,p-145,30,Monastyrek,15. Monastyrek,wies,306.0,none,,
+lwowskie,Dobromiil,II. Gminy,p-021,63,,"43, l.eszczyny",gmina,306.0,missing name,Nanova,24.96252377583196
 poleskie,Kamień Koszyrski,Soszyczno,p-031,11,Kaczyńska Wólka,5.Kaczyńska Wólka,wies,306.0,none,,
 poznanskie,Wyrzysk,II. Gminy,p-144,21,"Kosowo pod, Nakłem","45. Kosowo pod, Nakłem,",gmina,306.0,none,,
 bialostockie,Wysokie Mazowieckie,Poświętne,p-127,13,Daniłowo,' 13. Daniłowo,wies,305.0,none,,
@@ -2462,6 +2465,7 @@ lodzkie,Łódź,Łagiewniki,p-076,31,Zegrzanki,19. Zegrzanki,wies,140.0,none,,
 lubelskie,Konstantynów,Świniarów,p-065,41,Zakrz,27. Zakrz,folwark,140.0,none,,
 lubelskie,Sokołów,Wyrozęby,p-123,63,X ściański,% X ściański,wies,140.0,none,,
 nowogrodzkie,Nowogródek,Koszelewo,p-064,31,Korzyce,37. Korzyce,wies,140.0,none,,
+nowogrodzkie,Stołpce,Świerżeń,p-091,60,,zna,wies,140.0,missing name,Mahil’na,17.43313662166801
 poleskie,Brześć,Wierzchowicę,p-021,37,,,wies,140.0,none,,
 poleskie,Kossów,Święta Wola,p-044,11,Omelna-Teodorowo,18. Omelna-Teodorowo,folwark,140.0,none,,
 poznanskie,Międzychód,III. Obszary dworskie,p-067,71,Sieraków-Stadnina,30. Sieraków-Stadnina,estate,140.0,none,,
@@ -2684,6 +2688,7 @@ lodzkie,Słupca,Oleśnica,p-123,16,Wrąbczyn Górski,25. Wrąbczyn Górski,kolon
 lodzkie,Turek,Skarzyn,p-133,0,Skarzyn (Skarzynówka,24. Skarzyn (Skarzynówka),kolonja,128.0,none,,
 lubelskie,Włodawa,Soblbór,p-138,39,Uhrusk-Kniażne,32. Uhrusk-Kniażne,folwark,128.0,none,,
 lwowskie,Tarnobrzeg,II. Gminy,p-062,59,"Musików, przys.","_ Musików, przys.",gmina,128.0,none,,
+nowogrodzkie,Lida,(towns),p-041,30,,71. żałoby,wies,128.0,missing name,Neman,
 nowogrodzkie,Nieśwież,Hrycewicze,p-051,56,Biedniszki,7. Biedniszki,wies,128.0,none,,
 pomorskie,Chełmno,II. Gminy,p-020,37,Dębowiec a za w rtp rraww,-15. Dębowiec a za w rtp rraww,gmina,128.0,none,,
 warszawskie,Ciechanów,Młock,p-030,38,Glinojeck-Poświętne,14. Glinojeck-Poświętne,folwark,128.0,none,,
@@ -4550,6 +4555,7 @@ lubelskie,Chełm,Olchowiec,p-031,24,Magdzinek,15. Magdzinek,kolonja,71.0,none,,
 lubelskie,Garwolin,Osieck,p-040,39,Lipiny,17. Lipiny —,wies,71.0,far,Lipiny,53.4049575698182
 lubelskie,Janów,Zakrzówek,p-060,52,Maśne Doły,12. Maśne Doły,kolonja,71.0,none,,
 lubelskie,Radzyń,Suchowola,p-109,47,Zawoinka,27. Zawoinka =;,folwark,71.0,none,,
+nowogrodzkie,Lida,Szczuczyn,p-042,21,,".,,, _skie",wies,71.0,missing name,Nyoman,34.6494280898257
 nowogrodzkie,Nowogródek,Rajce,p-069,12,Bienieżyce,74. Bienieżyce,folwark,71.0,none,,
 nowogrodzkie,Stołpce,Pierszaje,p-087,57,Szaraje,[82.Szaraje,wies,71.0,far,Skorodnoye,51.88166609821828
 nowogrodzkie,Stołpce,Wołma,p-092,68,Sieliszcze,[52 Sieliszcze,wies,71.0,far,Glinishche,47.02787280780701
@@ -5111,6 +5117,7 @@ lubelskie,Sokołów,Sterdyń,p-122,65,Noski,137. Noski,folwark,61.0,none,,
 nowogrodzkie,Baranowicze,Darewo,p-016,4,Kowale Ę,25. Kowale Ę,wies,61.0,none,,
 nowogrodzkie,Lida,Bieniakonie,p-025,43,Stasin,89.Stasin,kolonja,61.0,far,Stojai,40.394231381539136
 nowogrodzkie,Lida,Dziembrów,p-026,60,Lesiszcze,35. Lesiszcze,folwark,61.0,far,Kolesishche,57.592136754602514
+nowogrodzkie,Lida,Szczuczyn,p-042,68,,,wies,61.0,missing name,Nyoman,34.6494280898257
 nowogrodzkie,Lida,Żyrmuny,p-047,55,Budrewieze,18. Budrewieze,wies,61.0,none,,
 nowogrodzkie,Stołpce,Raków,p-089,20,Poźniaki,101. Poźniaki,wies,61.0,none,,
 nowogrodzkie,Wołożyn,Naliboki,p-100,13,Ferma,13.Ferma,wies,61.0,none,,
@@ -5748,6 +5755,7 @@ lubelskie,Siedlce,Skórzec,p-113,71,Cisie,3. Cisie,folwark,52.0,far,Misie,42.179
 lubelskie,Włodawa,,p-140,48,Władzin,34. Władzin,kolonja,52.0,none,,
 nowogrodzkie,Lida,Wasiliszki,p-044,52,Łazówce,65. Łazówce,wies,52.0,none,,
 nowogrodzkie,Nieśwież,Lisuny,p-053,60,Ostęp,28. Ostęp |.,zascianek,52.0,none,,
+nowogrodzkie,Nowogródek,Horodeczna,p-060,14,,5.lspaś,wies,52.0,missing name,Neman,31.05943612989427
 nowogrodzkie,Nowogródek,Rajce,p-068,29,Juryzdyka,19.Juryzdyka,wies,52.0,none,,
 nowogrodzkie,Słonim,Kozłowszczyzna,p-076,7,Ciechowa,14.Ciechowa,osada,52.0,none,,
 nowogrodzkie,Słonim,Pacowszczyzna,p-080,57,Nahorodowicze,[36. Nahorodowicze,folwark,52.0,far,Gorodishche,42.35730159573757
@@ -7228,6 +7236,7 @@ nowogrodzkie,Lida,Różanka,p-039,68,Obsoch,43. Obsoch,okolica,35.0,none,,
 nowogrodzkie,Nieśwież,Snów,p-057,9,Emiljaniee,9. Emiljaniee,kolonja,35.0,none,,
 nowogrodzkie,Nowogródek,Koszelewo,p-065,22,Studzianka,101. Studzianka,kolonja,35.0,far,Studënka,48.39470363910651
 nowogrodzkie,Nowogródek,Poczapowo,p-067,10,Hajbuty Małe,17. Hajbuty Małe,wies,35.0,far,Malaya Obrina,41.69447162907365
+nowogrodzkie,Stołpce,Świerżeń,p-091,64,,znali,folwark,35.0,missing name,Mahil’na,17.43313662166801
 nowogrodzkie,Stołpce,Świerżeń,p-092,7,Stary Zwierzyniec,[41. Stary Zwierzyniec,folwark,35.0,none,,
 nowogrodzkie,Stołpce,Wołma,p-092,18,Antonowo,3 Antonowo,folwark,35.0,far,Antonevo,42.708636488049
 nowogrodzkie,Stołpce,Wołma,p-092,50,Morgi,135. Morgi,wies,35.0,none,,
@@ -7522,6 +7531,7 @@ nowogrodzkie,Baranowicze,Jastrzębi,p-017,11,Wodziaein Mały,32. Wodziaein Mały
 nowogrodzkie,Lida,Ejszyszki,p-028,63,Nowokuńce,98. Nowokuńce,folwark,32.0,none,,
 nowogrodzkie,Lida,Ejszyszki,p-029,17,Rukańce,9. Rukańce,wies,32.0,none,,
 nowogrodzkie,Lida,Sobakińce,p-040,52,Kazimierowo,20. Kazimierowo,folwark,32.0,far,Kazimirovo,58.50591487638157
+nowogrodzkie,Lida,Szczuczyn,p-042,16,,... zna,wies,32.0,missing name,Nyoman,34.6494280898257
 nowogrodzkie,Lida,Żyrmuny,p-049,32,Zwirble,140. Zwirble,wies,32.0,none,,
 nowogrodzkie,Nieśwież,Mir,p-055,46,Piaseczno,"28, Piaseczno",folwark,32.0,none,,
 nowogrodzkie,Nowogródek,Horodeczna,p-060,0,Cielętniki,11. Cielętniki,wies,32.0,none,,
@@ -7793,6 +7803,7 @@ bialostockie,Białowieża,Białowieża,p-023,8,Gwóżdź II,19. Gwóżdź II,wie
 bialostockie,Białowieża,Suchopol,p-024,56,Litwak,26. Litwak,osada,29.0,none,,
 bialostockie,Białystok,Gródek,p-028,23,Jakubin,9. Jakubin,folwark,29.0,none,,
 bialostockie,Grodno,Brzostowica Mała,p-047,1,Dorguże,8. Dorguże .,folwark,29.0,far,Dorgun’,62.78578581360533
+bialostockie,Grodno,Krynki,p-053,11,,,wies,29.0,missing name,Nyoman,36.45487625776251
 bialostockie,Grodno,Porzecze,p-055,39,Wierchdubie-Morozik_,43. Wierchdubie-Morozik_,zascianek,29.0,none,,
 bialostockie,Ostrów,Komorowo,p-079,37,Modlinek-Grodzisk,33. Modlinek-Grodzisk,wies,29.0,none,,
 bialostockie,Ostrów,Szulborze-Koty,p-081,52,Budziszewo-Kseksoły,7. Budziszewo-Kseksoły,wies,29.0,none,,
@@ -8360,6 +8371,7 @@ poleskie,Łuniniec,Chotynicze,p-046,25,Jażwina,15. Jażwina,osada,25.0,far,Novi
 pomorskie,Kartuzy,III. Obszary dworskie,p-043,4,Uniradze,35. Uniradze,estate,25.0,none,,
 pomorskie,Tczew,III. Obszary dworskie,p-068,70,,oma,estate,25.0,none,,
 poznanskie,Bydgoszcz,II. Gminy,p-022,60,Futnawieś,28. Futnawieś,gmina,25.0,none,,
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,30,,ate odka,estate,25.0,missing name,Nądnia,16.148850632474694
 tarnopolskie,Zbaraż,III. Obszary dworskie,p-038,3,Dobromirka,3. Dobromirka i,estate,25.0,none,,
 warszawskie,Błonie,Radzików,p-026,47,Utrata,68. Utrata,osada,25.0,none,,
 warszawskie,Gostynin,Czermno,p-036,12,Czerminek,1. Czerminek,wies,25.0,none,,
@@ -10852,6 +10864,7 @@ nowogrodzkie,Baranowicze,Darewo,p-016,42,Wiedźma,62. Wiedźma,folwark,10.0,none
 nowogrodzkie,Baranowicze,Jastrzębi,p-016,55,Czeremosznik I_,2.Czeremosznik I_,folwark,10.0,far,Charomushki,49.61604515523223
 nowogrodzkie,Baranowicze,Niedźwiedzica,p-019,14,Nowinki,55. Nowinki,folwark,10.0,far,Novinki,46.82933916953164
 nowogrodzkie,Lida,Bieniakonie,p-025,34,Rogonowiedź,81. Rogonowiedź,zascianek,10.0,none,,
+nowogrodzkie,Lida,Dziembrów,p-027,7,,.  szezyzna,folwark,10.0,missing name,Nyoman,25.62883438817519
 nowogrodzkie,Lida,Koniawa,p-030,43,Dzipiszki,16. Dzipiszki,zascianek,10.0,far,Lipniški,53.46702415726354
 nowogrodzkie,Lida,Koniawa,p-031,75,Stażeniazki,118 Stażeniazki,folwark,10.0,none,,
 nowogrodzkie,Lida,Raduń,p-038,21,Kadziuńce,24. Kadziuńce,folwark,10.0,none,,
@@ -10878,6 +10891,7 @@ nowogrodzkie,Stołpce,Pierszaje,p-087,51,Sulżyce,176. Sulżyce,folwark,10.0,non
 nowogrodzkie,Stołpce,Rubieżewicze,p-090,12,Goranowa Górka,19. Goranowa Górka,folwark,10.0,none,,
 nowogrodzkie,Stołpce,Rubieżewicze,p-090,33,Kołotówka,40. Kołotówka,folwark,10.0,far,Lotevka,56.34117184817232
 nowogrodzkie,Stołpce,Świerżeń,p-091,68,Mutwica,28.Mutwica,lesniczowka,10.0,far,Rutitsa,43.14855446856608
+nowogrodzkie,Stołpce,Wołma,p-092,53,,. . szczyzna,folwark,10.0,missing name,Nëman,29.15071344026486
 nowogrodzkie,Słonim,Czemery,p-071,66,T ——- 0 «w,_ m T ——- 0 «w,?pu,10.0,none,,
 nowogrodzkie,Słonim,Derewna,p-073,24,Malinowy Gród,22. Malinowy Gród,osada,10.0,none,,
 nowogrodzkie,Słonim,Dobromyśl,p-074,8,Ostrów Wielki,24. Ostrów Wielki,osada,10.0,far,Vyalikiya Shastaki,53.29240195504333
@@ -11368,6 +11382,7 @@ nowogrodzkie,Nowogródek,Jeremicze,p-063,21,Uciecha IV,56. Uciecha IV,folwark,8.
 nowogrodzkie,Nowogródek,Niehniewicze,p-066,31,Feliksowo,7. Feliksowo,folwark,8.0,none,,
 nowogrodzkie,Nowogródek,Szezorse,p-069,35,Chydry  _,3.Chydry  _,lesniczowka,8.0,none,,
 nowogrodzkie,Stołpce,Rubieżewicze,p-090,24,Jałówka,31. Jałówka -,folwark,8.0,none,,
+nowogrodzkie,Stołpce,Świerżeń,p-091,62,,© znal,folwark,8.0,missing name,Mahil’na,17.43313662166801
 nowogrodzkie,Stołpce,Wołma,p-092,25,Borsuczyn,[10 Borsuczyn,osada,8.0,far,Barsuch’ye,40.63177818481429
 nowogrodzkie,Stołpce,Żasule,p-093,54,Rubież,32. Rubież,folwark,8.0,none,,
 nowogrodzkie,Słonim,RByteń,p-071,25,Cegielnia,4.Cegielnia,stacja,8.0,none,,
@@ -11846,6 +11861,7 @@ bialostockie,Białystok,Zabłudów,p-033,12,Słomianka,44. Słomianka,lesniczowk
 bialostockie,Bielsk,Milejczyce,p-038,13,Podmokłe,. 28. Podmokłe,kolonja,6.0,none,,
 bialostockie,Bielsk,Radziwiłłówka,p-041,5,Adamowo-Zastawa,1. Adamowo-Zastawa,lesniczowka,6.0,none,,
 bialostockie,Bielsk,Rudka,p-041,44,Budy-Jóżefin,4. Budy-Jóżefin,lesniczowka,6.0,far,Józefin,41.98263349216923
+bialostockie,Grodno,Hornica,p-049,6,,", szczyzna",folwark,6.0,missing name,Nyoman,28.138280608731662
 bialostockie,Grodno,Jeziory,p-051,68,Lewaszówka,18. Lewaszówka,lesniczowka,6.0,far,L’vovka,54.10343436291467
 bialostockie,Grodno,Kamionka,p-052,41,Niebyła,26. Niebyła,osada,6.0,none,,
 bialostockie,Grodno,Kamionka,p-052,55,Stara Cegielnia,40. Stara Cegielnia,lesniczowka,6.0,none,,
@@ -11946,6 +11962,7 @@ nowogrodzkie,Lida,Lebioda Wielka,p-032,47,Morgi,37.Morgi,lesniczowka,6.0,far,Mar
 nowogrodzkie,Lida,Raduń,p-038,66,Sapuńce I.,[69. Sapuńce I.,folwark,6.0,none,,
 nowogrodzkie,Lida,Wasiliszki,p-044,71,Podbrzeżne,82. Podbrzeżne,zascianek,6.0,far,Paberžė,68.53457664650705
 nowogrodzkie,Lida,Żyrmuny,p-048,21,Kapuśniaki,56. Kapuśniaki,kolonja,6.0,far,Korshaki,49.35246286354613
+nowogrodzkie,Nieśwież,Łań,p-054,54,,"le, lipka",folwark,6.0,missing name,Mahil’na,38.39162388687502
 nowogrodzkie,Nieśwież,Łań,p-055,7,Świteź TI_,68. Świteź TI_,folwark,6.0,none,,
 nowogrodzkie,Nieśwież,Mir,p-055,51,Rożkowo,83. Rożkowo,folwark,6.0,far,Bratkovo,47.49803967960023
 nowogrodzkie,Nieśwież,Snów,p-057,3,Brzeźniak,3. Brzeźniak,folwark,6.0,none,,
@@ -12187,6 +12204,7 @@ nowogrodzkie,Lida,Bieniakonie,p-025,47,Teodorowo,"93, Teodorowo",folwark,5.0,non
 nowogrodzkie,Lida,Dziembrów,p-026,37,Chrysty,12.Chrysty,lesniczowka,5.0,none,,
 nowogrodzkie,Lida,Koniawa,p-032,9,Żydejki,127. Żydejki,zascianek,5.0,far,Zhadeyki,64.16424004027994
 nowogrodzkie,Lida,Lida,p-034,23,Siedziejmy,97. Siedziejmy,folwark,5.0,none,,
+nowogrodzkie,Lida,Szczuczyn,p-042,14,,©... zna,lesniczowka,5.0,missing name,Nyoman,34.6494280898257
 nowogrodzkie,Lida,Szczuczyn,p-042,64,Wnuczkowce,101. Wnuczkowce,folwark,5.0,none,,
 nowogrodzkie,Lida,Żołudek,p-047,5,Kurhan,34. Kurhan,zascianek,5.0,far,Jurgionys,71.5404472781587
 nowogrodzkie,Nieśwież,Horodziej,p-049,52,Bereżnik,4«Bereżnik,osada,5.0,none,,
@@ -12625,6 +12643,7 @@ poleskie,Łuniniec,Kruhowicze,p-049,14,Swajtryn,65. Swajtryn,lesniczowka,2.0,non
 pomorskie,Brodnica,III. Obszary dworskie,p-019,85,PE Ałnali Enim.,PE Ałnali Enim.,estate,2.0,none,,
 pomorskie,Lubawa,III. Obszary dworskie,p-051,67,Rodzone st.,'30. Rodzone st. o,estate,2.0,none,,
 poznanskie,Leszno,III. Obszary dworskie,p-063,9,"Wiikońskie, osada","Wiikońskie, osada",estate,2.0,none,,
+poznanskie,Wolsztyn,III. Obszary dworskie,p-139,9,,,estate,2.0,missing name,Nądnia,16.148850632474694
 warszawskie,Gostynin,Gqm. Duninów,p-037,23,Czołownica,6. Czołownica,kolonja,2.0,none,,
 warszawskie,Grójec,Belsk,p-045,43,Oczesały,36. Oczesały,kolonja,2.0,none,,
 warszawskie,Lipno,Obrowo,p-074,5,Zygmuntowo,38. Zygmuntowo,folwark,2.0,none,,

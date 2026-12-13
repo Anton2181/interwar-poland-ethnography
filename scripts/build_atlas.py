@@ -189,7 +189,8 @@ def payload():
                  for ring in (poly.exterior, *poly.interiors)]
         point = shape.representative_point()
         split = splits.pop(row.powiat,{})
-        if set(split) != (set() if row.area_method=='pooled' else {'urban','rural'}):
+        expected = {'city':{'urban'}, 'rural':{'rural'}}.get(row.area_scope, {'urban','rural'})
+        if set(split) != expected:
             raise ValueError(f'Missing or unexpected area fits for {row.powiat}')
         areas.append(dict(name=row.powiat, split=split, region=row.voiv, rings=rings, checks=checks.pop(row.powiat, {}),
                           t11=table11.pop(row.powiat,None), t12=table12.pop(row.powiat,None),

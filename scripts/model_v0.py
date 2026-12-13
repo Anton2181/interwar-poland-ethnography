@@ -662,9 +662,30 @@ def main():
         report = pd.DataFrame(diagnostics)
         if report.filter(like='_error').max().max() > .001:
             raise ArithmeticError('District census margins changed during reconstruction')
+        # A single-area district contributes its full unrounded fit exactly once.
+        from short_national import OUT, reconcile, audit_pooled
+        links = reconcile(pd.read_csv(OUT/'strata.csv'), base)
+        scope = audit_pooled(report, links, base).set_index('powiat').scope
+        single = report[report.area_method.eq('pooled')].set_index('powiat')
+        scope = scope.loc[single.index].map({'city':'urban','rural':'rural'})
+        if scope.isna().any():
+            raise ValueError('Unclassified single-area district')
+        full = pd.DataFrame(ident_out)
+        full = full[full.powiat.isin(scope.index)].pivot(
+            index=['powiat','voiv','scenario'],columns='group',values='n').reset_index()
+        full['area'] = full.powiat.map(scope)
+        full['area_method'] = 'pooled'
+        area_groups.extend(full.to_dict('records'))
         validation = os.path.join(ROOT, 'outputs', 'validation')
         os.makedirs(validation, exist_ok=True)
-        pd.DataFrame(area_groups).round(6).to_csv(os.path.join(validation,'area_identity.csv'),index=False)
+        area_identity = pd.DataFrame(area_groups).round(6)
+        area_identity.to_csv(os.path.join(validation,'area_identity.csv'),index=False)
+        national = area_identity.groupby(['scenario','area'])[GROUPS].sum()
+        national['population'] = national.sum(axis=1)
+        if not np.allclose(national.groupby(level='scenario').population.sum(),base.pop31.sum(),
+                           atol=.01,rtol=0):
+            raise ArithmeticError('Incomplete national area estimates')
+        national.round(4).to_csv(os.path.join(validation,'area_national.csv'))
         pd.DataFrame(area_rows).round(6).to_csv(os.path.join(validation,'area_estimates.csv'),index=False)
         report.to_csv(os.path.join(validation, 'district_margins.csv'), index=False)
     cells = pd.DataFrame(cells_out)

@@ -84,12 +84,23 @@ class Package(unittest.TestCase):
         with sqlite3.connect(FILE) as con:
             rows = pd.read_sql_query('SELECT * FROM area_identity', con)
             populations = pd.read_sql_query('SELECT * FROM area_estimates', con)
-        self.assertEqual(len(rows),468*len(ALL))
+        self.assertEqual(len(rows),495*len(ALL))
         self.assertFalse(rows.duplicated(['powiat','area','scenario']).any())
         self.assertEqual(set(rows.scenario),set(ALL))
         self.assertTrue(rows[GROUPS].ge(0).all().all())
         joined = rows.merge(populations,on=['powiat','area','area_method','voiv'],validate='m:1')
-        self.assertEqual(len(joined),len(rows))
+        self.assertEqual(len(joined),468*len(ALL))
+        national = pd.read_csv(FILE.parent/'validation/area_national.csv').set_index(['scenario','area'])
+        summed = rows.groupby(['scenario','area'])[GROUPS].sum()
+        self.assertEqual(len(national),12)
+        np.testing.assert_allclose(summed,national.loc[summed.index,GROUPS],atol=.0001,rtol=0)
+        np.testing.assert_allclose(national.groupby(level='scenario').population.sum(),
+                                   31915779,atol=.01,rtol=0)
+        singles = rows[rows.area_method.eq('pooled')]
+        self.assertEqual(singles.area.value_counts().to_dict(),{'urban':120,'rural':42})
+        self.assertFalse(singles.duplicated(['powiat','scenario']).any())
+        base_pop = pd.read_csv(DATA/'powiat_base_1931.csv').set_index('powiat').pop31
+        np.testing.assert_allclose(singles[GROUPS].sum(axis=1),singles.powiat.map(base_pop),atol=.001,rtol=0)
         np.testing.assert_allclose(joined[GROUPS].sum(axis=1),joined.population,atol=.001,rtol=0)
         base = pd.read_csv(DATA/'model_v2_identity.csv')
         for scenario in ALL:

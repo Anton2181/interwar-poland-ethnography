@@ -50,7 +50,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <label>Population data<select id="areaBasis"><option value="model">1931 · Model scenarios</option><option value="lang31">1931 · Mother tongue</option><option value="rel31">1931 · Religion</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
 <p hidden id="trialNote">Experimental language estimates in 51 districts. Urban population and Polish counts constrained. Some districts also use a religious proxy.</p>
 <label hidden>Model population<select id="modelScope"><option value="base">Full district</option><option value="urban">Towns only</option><option value="rural">Countryside only</option></select></label>
-<p id="splitNote" hidden>Estimates use separate town and rural fits. The whole polygon represents the selected population. Grey districts lack separate fits. Select a district to see the evidence.</p>
+<p id="splitNote" hidden>Each polygon represents the selected population. City-only and rural-only districts contribute their whole population to the applicable view. Grey means the selected area is absent. Select a district to see the evidence.</p>
 <label hidden>1931 census area<select id="scope"><option value="base">Full district · harmonised</option><option value="total">Full district · regional tables</option><option value="urban">Towns only</option><option value="rural">Countryside only</option></select></label>
 <p id="regionalNote" hidden>Regional census figures on 1934 district outlines. Colour describes the selected population throughout the polygon. Grey means no usable row. Some figures are reconstructed or linked provisionally. Other includes unspecified responses. Expand the source table for details.</p>
 <p id="districtNote" hidden>1931 census totals harmonised to 1934 districts. Unallocated shows the gap between reported categories and district population. Other languages includes local declarations (tutejszy). Counts are rounded for display.</p>
@@ -484,10 +484,11 @@ async function start(){
    if(layer.value==='areas'&&modelScope.value!=='base'){
     add(detail,'b',modelScope.selectedOptions[0].textContent+' · 1931 model');
     if(!selected.total){
-     add(detail,'p','No separate town and countryside estimates for this district.');
+     add(detail,'p',selected.scope==='city'?'City district · no countryside population.':'Rural district · no town population.');
      evidence(selected,true);
      return;
     }
+    if(selected.method==='pooled')add(detail,'p','The entire district belongs to this area.');
     evidence(selected,true);
    }else{
    add(detail,'p',fmt(selected.settlements)+' settlement records · '+selected.seats+' municipal seats · '+selected.cities+' city centres');
@@ -602,7 +603,7 @@ async function start(){
   });
  }
  function areaLeaders(a){
-  if(!plurality()||!a.split.urban)return;
+  if(!plurality()||!a.split.urban||!a.split.rural)return;
   const table=add(detail,'table',''),header=add(table,'tr','');
   for(const text of ['Area','Plurality','Share'])add(header,'th',text);
   for(const [scope,label] of [['urban','Towns'],['rural','Countryside']]){

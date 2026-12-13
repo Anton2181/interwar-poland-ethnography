@@ -25,7 +25,9 @@ The **1931 census area** selector switches from harmonised district totals to re
 
 The regional map combines the four Evangelical denominations. Other religions includes other non-Christian, undetermined and unstated responses. Other languages groups Czech, Lithuanian, local declarations, other and unstated responses. Counts use the publication's geography, which may differ from the later district outlines. Compare regional totals with regional subgroups to keep denominators consistent.
 
-Under **1931 · Model scenarios**, the **Model population** selector offers full districts, towns and countryside. All six scenarios support separate estimates for 234 districts. The other 27 are grey when either split is selected. Plurality mode compares the two leading groups in the district panel. In the central scenario the leading group differs between towns and countryside in 73 districts.
+Under **1931 · Model scenarios**, the **Model population** selector offers full districts, towns and countryside. All six scenarios support separate estimates for 234 districts. The [scope audit](../research/short1931/pooled.csv) assigns 20 city districts entirely to towns and seven rural districts entirely to the countryside. Warsaw follows its capital-city designation. The other 26 have matching abridged returns. The town map therefore covers 254 districts and the countryside map covers 241. Grey indicates that the selected population is absent. Plurality mode compares the two leading groups in the district panel. In the central scenario the leading group differs between towns and countryside in 73 districts.
+
+The [national area totals](../outputs/validation/area_national.csv) use one row per area and scenario. Summing before whole-person rounding gives 8,731,280 urban and 23,184,499 rural residents, or 31,915,779 in all. The coverage calculation sums district group figures rounded individually, producing a 16-person difference in the central scenario. Each scenario describes the same population.
 
 The [area identity estimates](../outputs/validation/area_identity.csv) apply each scenario’s identity rules to the fitted town and rural religion-by-language cells before rounding. Both areas use the district's scenario weights. Each area counts its own residents once. A full polygon displays the selected population’s shares, without locating individual settlements. The scenarios rely on different kinds of evidence across districts. The panel identifies the available inputs.
 
@@ -768,7 +770,7 @@ The file contains six spatial layers and 36 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
-| area_identity | 2,808 rows | Join on `powiat` and select one `area` and `scenario` before aggregating. |
+| area_identity | 2,970 rows | Join on `powiat` and select one `area` and `scenario` before aggregating. |
 | regional_table11 | 245 rows | Join on `powiat` and filter by area. See [religion source checks](REGIONAL_TABLE11.md). |
 | regional_table12, regional_table12_changes, regional_table12_trial | 192 rows, 30 proposed changes, 100 group estimates | Join on `powiat` and select one area. See [regional source checks](REGIONAL_TABLE12.md). |
 | wilno_table12, wilno_table12_changes, wilno_table12_trial | 20 rows, 13 proposed changes, 80 group estimates | Join on `powiat`. Compare [Wilno language counts and sensitivity](../research/wilno/README.md#table-12-reconstruction) separately from the main scenarios. |

@@ -14,7 +14,9 @@ measure sensitivity to assumptions. They do not quantify every source of error.
 
 Open [the offline atlas](../outputs/maps/settlements.html) locally. Settlement points and District estimates share the Display control. Plurality compares every displayed category including grouped residual categories, regardless of earlier pie selections. A 41% / 35% / 24% split gives the first group the whole marker or polygon. Dark grey marks an exact tie at export precision. Select a location for the shares. Multiple groups shows pies with unchecked groups combined in grey. Symbol size can be equal or population-based.
 
-District 1931 values use the full district model. District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
+Under **District estimates**, choose **1931 · Mother tongue** or **1931 · Religion** for [harmonised census counts](../data/processed/powiat_base_1931.csv) in all 261 populated districts. Single-group shares, plurality and pies use the full district population. Other languages includes tutejszy. Unallocated preserves gaps in the source categories, totalling 8,032 people in six districts for language and 22,327 in five for religion. These gaps can overlap. Boundary adjustments produce fractional counts, so the displayed rounded counts can differ slightly from the total.
+
+The 1931 model scenarios use the full district model. District 1921 values sum only mapped records with reconciled counts in the chosen source, assigned to 1934 districts. Published categories vary by volume. Counts for a group reported separately in only some volumes can be partial in combined views. Single-group maps omit districts with missing values for that group. The [town trial](TOWN_CALIBRATION.md#town-population-trial) is available on points only.
 
 ## From census counts to a district colour
 

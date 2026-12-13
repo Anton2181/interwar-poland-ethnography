@@ -47,8 +47,9 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 </div>
 <div id="pointOptions">
 <label>Population data<select id="basis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option><option value="trial">1931 · Town calibration trial</option></select></label>
-<label>Population data<select id="areaBasis"><option value="model">1931 · Model scenarios</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
+<label>Population data<select id="areaBasis"><option value="model">1931 · Model scenarios</option><option value="lang31">1931 · Mother tongue</option><option value="rel31">1931 · Religion</option><option value="nationality">1921 · Declared nationality</option><option value="religion">1921 · Religion</option></select></label>
 <p hidden id="trialNote">Experimental language estimates in 51 districts. Urban population and Polish counts constrained. Some districts also use a religious proxy.</p>
+<p id="districtNote" hidden>1931 census totals harmonised to 1934 districts. Unallocated shows the gap between reported categories and district population. Other languages includes local declarations (tutejszy). Counts are rounded for display.</p>
 <p id="sourceNote" hidden>1921 census transcriptions at mapped locations. Only totals that reconcile are included. A dash means the volume lacks a separate count. Single-group maps omit those locations. District sums cover mapped records only, grouped by 1934 district. Grey indicates unavailable data.</p>
 <label><input id="balances" type="checkbox" checked style="width:auto;accent-color:#116e68"> Include city remainders (outlined)</label>
 <label>Symbol size<select id="dotSize"><option value="population">By population</option><option value="equal">Equal size</option></select></label>
@@ -126,17 +127,18 @@ async function start(){
  function switchSource(next){
   if(source===next)return;
   for(const a of areas){
-   a.active=census[next]&&next!=='trial'?a.records.filter(i=>census[next].rows[i]):[];
+   a.active=census[next]?.rows&&next!=='trial'?a.records.filter(i=>census[next].rows[i]):[];
   }
   saved.set(source,{choice:group.value,checks:boxes.map(b=>b.checked)});
   source=next;
   const data=census[source];
   groups=data?.labels||modelGroups;counts=data?.rows||modelCounts;n=groups.length;
-  for(const a of areas)a.sums=data&&source!=='trial'?groupsForPoint(a.active):a.model;
+  for(const a of areas)a.sums=data?.districts?.[a.name]??(data&&source!=='trial'?groupsForPoint(a.active):a.model);
   short=groups.map(g=>g.split(' (')[0]);
   group.replaceChildren();el('choices').replaceChildren();boxes=makeBoxes();
   groups.forEach((g,i)=>{group.add(new Option(g,i));boxes[i].checked=saved.get(source)?.checks[i]??true});
   group.value=saved.get(source)?.choice||'0';
+  if(data?.districts)return;
   for(const p of points){
    p.ids=p.allIds.filter(i=>counts[i]);
    p.sums=p.ids.length===1?counts[p.ids[0]]:groupsForPoint(p.ids);
@@ -308,10 +310,11 @@ async function start(){
   el('method').hidden=!thematic()||source!=='model';
   el('localMethod').hidden=district;
   if(!el('method').hidden)showRules();
-  const historic=source!=='model';
-  el('year').textContent='Interwar Poland · '+(historic&&source!=='trial'?'1921':'1931');
+  const historic=source!=='model',direct=!!census[source]?.districts;
+  el('districtNote').hidden=!direct;
+  el('year').textContent='Interwar Poland · '+(historic&&!direct&&source!=='trial'?'1921':'1931');
   balances.parentElement.hidden=historic||district;
-  el('sourceNote').hidden=!historic||source==='trial';
+  el('sourceNote').hidden=direct||!historic||source==='trial';
   offset=historic?0:(coverage?scenarios.indexOf('best'):Number(scenario.value))*n;
   const pies=multiple(),key=el('pieKey');
   el('pointOptions').hidden=!thematic();el('multi').hidden=!pies;
@@ -339,7 +342,7 @@ async function start(){
   }
   for(const p of layer.value==="points"?points:areas){
    const records=district?p.active:p.ids;
-   p.hiddenBySource=historic&&(!records.length||(!pies&&!plurality()&&records.some(i=>counts[i][+group.value]===null)));
+   p.hiddenBySource=historic&&!direct&&(!records.length||(!pies&&!plurality()&&records.some(i=>counts[i][+group.value]===null)));
    p.total=p.sums.slice(offset,offset+n).reduce((a,b)=>a+b,0);
    p.bin=Math.min(4,Math.floor(5*p.sums[offset+Number(group.value)]/p.total))||0;
    const top=plurality()?leaders(p.sums.slice(offset,offset+n)):[];
@@ -419,7 +422,9 @@ async function start(){
   if(selected.path){
    add(detail,'h2',selected.name);add(detail,'small',selected.region);
    if(validation()){showChecks(selected);return}
-   if(source!=='model'){
+   if(census[source]?.districts){
+    add(detail,'p','1931 census · full district · 1934 boundaries');
+   }else if(source!=='model'){
     add(detail,'p',fmt(selected.active.length)+' mapped records only · 1934 district boundaries');
     if(!selected.active.length||selected.hiddenBySource){add(detail,'p','Data unavailable for this view.');return}
    }else{

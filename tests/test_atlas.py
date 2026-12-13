@@ -50,6 +50,17 @@ class Atlas(unittest.TestCase):
         estimates = pd.read_csv(ROOT / 'data/processed/model_v2_identity.csv')
         wide = estimates.pivot(index='powiat', columns='group', values=data['scenarios'])
         areas = data['areas']
+        base = pd.read_csv(ROOT/'data/processed/powiat_base_1931.csv').query('pop31 > 0').set_index('powiat')
+        for prefix, keys in [('lang31', 'pl ukr rus bel ru de yi he oth'),
+                             ('rel31', 'rc gc orth ev jew ochr oth')]:
+            view = data['census'][prefix]
+            rows = pd.DataFrame.from_dict(view['districts'], orient='index') / 10
+            self.assertEqual(set(rows.index), set(base.index))
+            self.assertEqual(view['labels'][-1], 'Unallocated')
+            self.assertTrue((rows >= 0).all().all())
+            np.testing.assert_allclose(rows.sum(axis=1), base.loc[rows.index, 'pop31'])
+            np.testing.assert_allclose(rows.iloc[:, :-1], base.loc[rows.index, [
+                prefix+'_'+k for k in keys.split()]])
         self.assertEqual(len(areas), len(coverage))
         self.assertEqual({a['name'] for a in areas}, set(coverage.index))
         for area in areas:

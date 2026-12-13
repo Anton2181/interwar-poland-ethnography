@@ -139,6 +139,17 @@ with sync_playwright() as pw:
     p.fill('#query','Augustowski')
     p.locator('#results button').first.click()
     assert 'Plurality' in p.inner_text('#detail')
+    for basis, expected in [('lang31','68,674'),('rel31','67,821')]:
+        p.select_option('#areaBasis',basis)
+        assert '1931' in p.inner_text('#year')
+        assert 'Plurality' in p.inner_text('#detail')
+        assert expected in p.inner_text('#detail')
+        assert p.locator('#scenario').is_hidden()
+        p.select_option('#displayMode','multiple')
+        p.wait_for_function('window.wedges>100')
+        p.select_option('#displayMode','single')
+        p.select_option('#group',value='1')
+        p.select_option('#displayMode','plurality')
     for basis in ('nationality','religion'):
         p.select_option('#areaBasis',basis)
         assert 'mapped records only' in p.inner_text('#detail')

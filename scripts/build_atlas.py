@@ -99,6 +99,27 @@ def source_tables():
     return tables
 
 
+def district_census(areas):
+    base = pd.read_csv(DATA/'powiat_base_1931.csv').query('pop31 > 0').set_index('powiat')
+    if set(base.index) != {a['name'] for a in areas}:
+        raise ValueError('District census and map disagree')
+    sources = {}
+    for prefix, labels in {
+        'lang31': dict(pl='Polish', ukr='Ukrainian', rus='Ruthenian', bel='Belarusian',
+                       ru='Russian', de='German', yi='Yiddish', he='Hebrew', oth='Other languages'),
+        'rel31': dict(rc='Roman Catholic', gc='Greek Catholic', orth='Orthodox', ev='Evangelical',
+                      jew='Jewish', ochr='Other Christian', oth='Other religions')
+    }.items():
+        values = base[[prefix+'_'+k for k in labels]]
+        gap = base.pop31 - values.sum(axis=1)
+        if values.isna().any().any() or (values < 0).any().any() or (gap < -1e-6).any():
+            raise ValueError(f'Invalid census totals for {prefix}')
+        # Boundary harmonisation produces fractional counts. Keep shares at source precision.
+        rows = values.assign(unallocated=gap.clip(lower=0).round(6)) * 10
+        sources[prefix] = dict(labels=[*labels.values(), 'Unallocated'], districts=rows.T.to_dict('list'))
+    return sources
+
+
 def payload():
     frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
@@ -168,7 +189,7 @@ def payload():
     register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
     params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
-    return dict(params=params, census=census_payload(frame), registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, positions=positions, paths=paths)
 
 

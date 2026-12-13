@@ -76,6 +76,8 @@ python scripts/check_seat_allocations.py
 python scripts/match_settlement_index.py
 python scripts/audit_district_matches.py
 python scripts/validate_urban.py
+python scripts/urban_holdout.py
+python scripts/map_urban_holdout.py
 python scripts/town_calibration.py
 python scripts/town_population.py
 python scripts/map_town_calibration.py
@@ -165,6 +167,12 @@ Czech and remaining languages. Four also have Table 11 area margins,
 and 15 retain a pooled fit. This revision reduced the national Lithuanian
 identity estimate by 811 to 102,168. The model distinguishes reported
 language from reconstructed identity.
+
+## Predicting urban Polish shares across provinces
+
+[Methods and results](URBAN_HOLDOUT.md) · [Map](../outputs/maps/urban_polish_holdout.png) · [District predictions](../outputs/validation/urban_polish_holdout.csv)
+
+Across 217 districts, regression trained on other provinces gives a mean absolute error of 2.71 percentage points. The simpler Roman Catholic adjustment gives 3.56 points and has a lower median error. The experiment leaves all six identity scenarios unchanged.
 
 ## Urban language benchmark
 
@@ -678,6 +686,7 @@ The file contains six spatial layers and 24 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| urban_polish_holdout | 217 districts | Join by `powiat` for published and predicted urban Polish shares and signed errors. |
 | settlements | <!--coverage:records-->65,397<!--/--> point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
 | districts | 261 model areas | Join by `powiat`. Compare `best_pop` with `mapped` and `mapped_pct`. Urban benchmark columns are empty outside the evaluation sample. |
 | silesia | 322 municipal seats | Compare 1910 language counts, 1921 votes and 1930 election counts separately. See the [plebiscite](plebiscite1921.md) and [election](sejm_slaski1930.md) notes for definitions. |

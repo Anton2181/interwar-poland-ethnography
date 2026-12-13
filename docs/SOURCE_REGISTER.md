@@ -1,5 +1,6 @@
 # Source register and Central Lithuania
 
+[1931 regional religion counts and comparisons](REGIONAL_TABLE11.md) ·
 [Later Polish estimates and model comparisons](../research/historiography/README.md) ·
 [National 1931 town and rural returns](../research/short1931/README.md) ·
 [1897 Vilna and 1931 Wilno](../research/wilno/README.md) · [1939 Galicia comparison](../research/galicia1939/README.md)

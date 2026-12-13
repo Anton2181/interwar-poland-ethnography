@@ -751,10 +751,11 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 34 attribute tables.
+The file contains six spatial layers and 35 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| regional_table11 | 245 rows | Join on `powiat` and filter by area. See [religion source checks](REGIONAL_TABLE11.md). |
 | regional_table12, regional_table12_changes, regional_table12_trial | 192 rows, 30 proposed changes, 100 group estimates | Join on `powiat` and select one area. See [regional source checks](REGIONAL_TABLE12.md). |
 | wilno_table12, wilno_table12_changes, wilno_table12_trial | 20 rows, 13 proposed changes, 80 group estimates | Join on `powiat`. Compare [Wilno language counts and sensitivity](../research/wilno/README.md#table-12-reconstruction) separately from the main scenarios. |
 | register_ocr | 299 provisional locations | Join `settlements.prng_record` to `register_ocr.record` to inspect register evidence. |

@@ -144,6 +144,10 @@ with sync_playwright() as pw:
         assert '1931' in p.inner_text('#year')
         assert 'Plurality' in p.inner_text('#detail')
         assert expected in p.inner_text('#detail')
+        if basis=='rel31':
+            p.locator('#detail summary').click()
+            assert '166 other Christians' in p.inner_text('#detail details')
+            assert 'Greek Catholic, Evangelical' in p.inner_text('#detail details')
         assert p.locator('#scenario').is_hidden()
         p.select_option('#displayMode','multiple')
         p.wait_for_function('window.wedges>100')

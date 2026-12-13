@@ -36,6 +36,7 @@ STEPS = [
     ('make_silesia_map.py',),
     ('wilno.py',),
     ('wilno_table12.py',),
+    ('regional_table11.py',),
     ('regional_table12.py',),
     ('urban_source_sensitivity.py',),
     ('map_wilno.py',),

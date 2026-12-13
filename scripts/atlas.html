@@ -445,6 +445,7 @@ async function start(){
    if(validation()){showChecks(selected);return}
    if(census[source]?.districts){
     add(detail,'p','1931 census · full district · 1934 boundaries');
+    if(source==='rel31'&&selected.t11)table11Review(selected.t11);
    }else if(source!=='model'){
     add(detail,'p',fmt(selected.active.length)+' mapped records only · 1934 district boundaries');
     if(!selected.active.length||selected.hiddenBySource){add(detail,'p','Data unavailable for this view.');return}
@@ -507,6 +508,29 @@ async function start(){
   if(plurality()||multiple()||source!=='model')return;
   const range=scenarios.map((_,i)=>values[i*n+Number(group.value)]/10);
   add(detail,'p',groups[group.value]+' across all six scenarios including the census baseline · '+fmt(Math.min(...range))+'–'+fmt(Math.max(...range)));
+ }
+ function table11Review(rows){
+  const panel=add(detail,'details','');
+  add(panel,'summary','Table 11 · Religion by area').style.cursor='pointer';
+  if(rows.some(r=>r.match!=='pop_exact'))add(panel,'p','Provisional district link based on a name or approximate population match.');
+  add(panel,'p','1931 census boundaries · '+rows[0].volume+' · '+[...new Set(rows.map(r=>r.page))].join(', '));
+  const table=add(panel,'table',''),head=add(table,'tr','');
+  const areas={total:'All',urban:'Towns',rural:'Rural'};
+  add(head,'th','Religion');
+  for(const r of rows)add(head,'th',areas[r.area]);
+  const names={total:'Population',rc:'Roman Catholic',gc:'Greek Catholic',orth:'Orthodox',ev_aug:'Augsburg',ev_ref:'Reformed',ev_uni:'United Evangelical',ev_unsp:'Evangelical, unspecified',jew:'Jewish',ochr:'Other Christian',onchr:'Other non-Christian',undet:'Undetermined',notgiven:'Not stated'};
+  for(const [k,label] of Object.entries(names)){
+   const tr=add(table,'tr','');add(tr,'td',label);
+   for(const r of rows)add(tr,'td',fmt(r[k]));
+  }
+  for(const r of rows){
+   if(r.status!=='ocr')add(panel,'p',areas[r.area]+' derived by '+(r.status==='derived_u+r'?'addition':'subtraction')+'.');
+   if(Math.abs(r.base_pop_delta)>.01)add(panel,'p','Published population differs from the harmonised district by '+fmt(Math.abs(r.base_pop_delta))+' people.');
+   if(r.ochr_delta&&r.xc_grouped_delta===0){
+    const omitted=r.xc_omitted.split('|').map(k=>k==='ev'?'Evangelical':names[k]);
+    add(panel,'p',areas[r.area]+' · Abridged page '+r.short_page+' has '+fmt(r.ochr-r.ochr_delta)+' other Christians. Adding '+omitted.join(', ')+' to this table’s Other Christian count gives the same total.');
+   }
+  }
  }
  function table12Review(data){
   const panel=add(detail,'details','');

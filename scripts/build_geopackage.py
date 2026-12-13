@@ -100,6 +100,7 @@ def tables():
         'district_base': DATA / 'powiat_base_1931.csv',
         'east_slavic_split': ROOT / 'config/eslav_split.csv',
         'national_estimates': DATA / 'model_v2_national.csv',
+        'regional_table11': OUT / 'validation/regional_table11_counts.csv',
         'regional_table12': OUT / 'validation/regional_table12_counts.csv',
         'regional_table12_changes': OUT / 'validation/regional_table12_changes.csv',
         'regional_table12_trial': OUT / 'validation/regional_table12_trial.csv',

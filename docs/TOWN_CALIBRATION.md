@@ -42,7 +42,7 @@ use other categories, with mean absolute differences in percentage points.
 
 | Mother tongue | Original | Trial | Districts with lower error |
 |---|---:|---:|---:|
-| German | 1.16 | 0.10 | 13 of 15 |
+| German | 1.16 | 0.10 | 12 of 15 |
 | Ukrainian and Ruthenian | 0.74 | 0.54 | 9 of 15 |
 | Yiddish and Hebrew | 2.25 | 2.61 | 9 of 15 |
 
@@ -70,7 +70,7 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
 | Yiddish and Hebrew | 2.251 | 2.605 | 2.482 | 0.197 |
-| German | 1.158 | 0.098 | 0.096 | 0.091 |
+| German | 1.156 | 0.098 | 0.096 | 0.091 |
 | Ukrainian and Ruthenian | 0.740 | 0.542 | 0.517 | 0.146 |
 
 In Kobryń the original mapped urban population was 14,275 against 10,006 published. Correcting population and Polish gave 24.90% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
@@ -79,7 +79,7 @@ See `outputs/validation/town_population.csv` for comparisons and `town_populatio
 
 ## Identity allocation trial
 
-Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,591 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
+Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,592 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
 
 The [trial](../scripts/identity_trial.py) starts with the urban and rural central identity estimates. Iterative proportional fitting first adjusts this two-row table to the mapped population of each area and the mapped district totals of each group. It then fits each area's settlement rows to those group totals while preserving each record's original central population. A seed of one millionth of a person per cell allows adjustments to zero cells. The atlas rounds to tenths after fitting.
 
@@ -87,7 +87,7 @@ The gap equals half the sum of the absolute differences in group shares, express
 
 | Area | Mean original gap | Mean trial gap | Districts with smaller gap | Records with changed plurality |
 |---|---:|---:|---:|---:|
-| Matched towns | 4.47 | 1.29 | 49 of 51 | 5 |
-| Remaining records | 0.70 | 0.31 | 39 of 51 | 98 |
+| Matched towns | 4.48 | 1.30 | 49 of 51 | 5 |
+| Remaining records | 0.70 | 0.31 | 39 of 51 | 99 |
 
 Changes include ties at atlas precision. Shared markers can combine several records. In Kobryński, the largest original town gap, the urban gap falls from 24.24 to 5.03 points while the rural gap rises from 1.39 to 1.82. The mapped town population remains 12,342.8 against the district model's 10,006. Correcting this population would require a separate assumption. The six default scenarios remain unchanged.

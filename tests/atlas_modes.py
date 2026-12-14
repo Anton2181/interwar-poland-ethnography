@@ -136,7 +136,9 @@ with sync_playwright() as pw:
     p.select_option('#basis','identity')
     assert 'Δ people' in p.inner_text('#detail')
     assert '1931' in p.inner_text('#year')
-    assert '16,706 records' in p.inner_text('#status')
+    with (html.parents[1] / 'validation/identity_trial_points.csv').open() as source:
+        trial_size = sum(1 for _ in csv.DictReader(source))
+    assert f'{trial_size:,} records' in p.inner_text('#status')
     assert p.locator('#scenario').is_hidden()
     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     p.select_option('#layer','areas')

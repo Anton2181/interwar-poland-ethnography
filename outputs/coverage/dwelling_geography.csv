@@ -1,6 +1,5 @@
 vol,powiat,page,row,pop,gmina,section,label_ocr,bld,queue_rows,unit,name_index,part,page_index,pop31,index_rows,collision,district_key,namesakes,qid,modern,lon,lat,district,inside,gap_m,nearest,fifth_m,agree,status
 pomorskie,Działdowo,p-029,13,2237.0,II. Gminy,rural,,146.0,1,dzialdowski,Iłowo,2,73,2480.0,1.0,False,dzialdowski,,,,,,,,,,,,no exact place
-tarnopolskie,Zbaraż,p-037,15,2103.0,II. Gminy,rural,Ś pokrowody,380.0,1,zbaraski,Dobrowody,3,82,2101.0,1.0,False,zbaraski,1.0,Q4163577,Dobrowody,25.633055555,49.720277777,ZBARASKI,True,72.5,Dąbrowa LI,6908.8,4.0,near mapped record
 krakowskie,Oświęcim,p-045,27,1661.0,II. Gminy,rural,BTZCZNKA,301.0,1,bialski,Dwory,3,14,1925.0,1.0,False,bialski,,,,,,,,,,,,no exact place
 krakowskie,Chrzanów,p-026,27,1596.0,II. Gminy,rural,l da Ma KIIIDUOWSKAU,275.0,1,chrzanowski,Zalas,3,18,1816.0,1.0,False,chrzanowski,,,,,,,,,,,,no exact place
 stanislawowskie,Nadwórna,p-023,52,1397.0,II. Gminy,rural,28. Święty Józef,276.0,1,kolomyjski,Św. Józef,3,64,1236.0,1.0,False,kolomyjski,,,,,,,,,,,,no exact place
@@ -21,12 +20,9 @@ lwowskie,Mościska,p-042,38,942.0,II. Gminy,rural,61. Sułkowszczyzna,164.0,1,mo
 stanislawowskie,Stanisławów,p-029,29,940.0,II. Gminy,rural,33. Marjampol Miasto m-ko,155.0,1,stanislawowski,Marjampol Miasto (m-ko),3,67,1002.0,1.0,False,stanislawowski,,,,,,,,,,,,no exact place
 krakowskie,Nowy Targ,p-043,17,935.0,II. Gminy,rural,7. Międzyczerwone,219.0,1,nowotarski,Między czerwone,3,30,1046.0,1.0,False,nowotarski,,,,,,,,,,,,no exact place
 lwowskie,Rudki,p-051,21,932.0,II. Gminy,rural,J2. porzecze,181.0,1,rudecki,Porzecze,3,52,1111.0,1.0,False,rudecki,,,,,,,,,,,,no exact place
-pomorskie,Brodnica,p-017,23,908.0,II. Gminy,rural,4% Lembhra,136.0,1,rrodnicki,Lembarg,2,69,928.0,1.0,False,brodnicki,1.0,Q6521061,Lembarg,19.2,53.35,BRODNICKI,True,2177.7,Kamień,5450.8,5.0,review location
 lwowskie,Sokai,p-057,55,902.0,II. Gminy,rural,,148.0,1,sokalski,Cebłów /,3,57,882.0,1.0,False,sokalski,1.0,Q4503622,Cebłów,24.058611111,50.421388888,SOKALSKI,True,1450.6,N6. Wierzbiąż,5398.0,5.0,review location
-pomorskie,Starogard,p-058,51,895.0,II. Gminy,rural,;47. Pączewo Nea ns,124.0,1,starogardzki,Pączewo,2,83,924.0,1.0,False,starogardzki,1.0,Q7264952,Pączewo,18.53222222,53.8475,STAROGARDZKI,True,70.5,Płaczewo,4016.8,5.0,near mapped record
-poznanskie,Jarocin,p-047,61,850.0,III. Obszary dworskie,manor,"18. Klęka s O,",50.0,1,jarocinski,Klęka,2,27,1149.0,1.0,False,jarocinski,1.0,Q2481709,Klęka,17.42047,52.07361,JAROCIŃSKI,True,0.0,Łękno,4508.2,5.0,near mapped record
 lwowskie,Sambor,p-054,5,849.0,II. Gminy,rural,26. Hordynia Rustykalna,184.0,1,samborski,Hordynia Rustykalna,3,54,878.0,1.0,False,samborski,,,,,,,,,,,,no exact place
-poznanskie,Śmigiel,p-117,73,846.0,II. Gminy,rural,CE Rt INUWE,118.0,1,koscianski,Śniaty,2,32,743.0,1.0,False,koscianski,1.0,Q8082000,Śniaty,16.4,52.0833,KOŚCIAŃSKI,True,3368.1,Witkowa Pnlekie,5631.6,4.0,review location
+poznanskie,Śmigiel,p-117,73,846.0,II. Gminy,rural,CE Rt INUWE,118.0,1,koscianski,Śniaty,2,32,743.0,1.0,False,koscianski,1.0,Q8082000,Śniaty,16.4,52.0833,KOŚCIAŃSKI,True,3368.1,Wilkowo polskie,5631.6,4.0,review location
 tarnopolskie,Borszczów,p-014,64,844.0,II. Gminy,rural,ka,182.0,1,borszczowski,Słobódka Muszkatowiecka,3,72,1020.0,1.0,False,borszczowski,,,,,,,,,,,,no exact place
 pomorskie,Chojnice,p-027,13,807.0,III. Obszary dworskie,manor,7. Czersk (Cis),113.0,1,chojnicki,Cis,2,72,1141.0,1.0,False,chojnicki,,,,,,,,,,,,no exact place
 tarnopolskie,Podhajce,p-026,3,800.0,II. Gminy,rural,45. Szczepanów,135.0,1,podhajecki,Szczepanów,3,77,950.0,1.0,False,podhajecki,,,,,,,,,,,,no exact place
@@ -38,7 +34,6 @@ lwowskie,Sambor,p-054,36,770.0,II. Gminy,rural,57. Ozimina,156.0,1,samborski,Ozi
 tarnopolskie,Zbaraż,p-037,35,734.0,II. Gminy,rural,26. Kurniki Iwanczańskie,122.0,1,zbaraski,Kurniki Iwanczańskie,3,83,794.0,1.0,False,zbaraski,,,,,,,,,,,,no exact place
 pomorskie,Wejherowo,p-081,63,728.0,II. Gminy,rural,16. Wc eolino. szkoła 4,102.0,1,morski,Wiczlino *,2,81,740.0,1.0,False,morski,,,,,,,,,,,,no exact place
 tarnopolskie,Brody,p-016,20,727.0,II. Gminy,rural,13. Folwarki Wielkie.,126.0,1,brodzki,Folwarki Wielkie,3,73,1132.0,1.0,False,brodzki,,,,,,,,,,,,no exact place
-tarnopolskie,Złoczów,p-040,70,727.0,II. Gminy,rural,37 Lackie Mate,149.0,1,zloczowski,Lackie Małe,3,84,785.0,1.0,False,zloczowski,1.0,Q11752558,Lackie Małe,24.7656,49.8028,ZŁOCZOWSKI,True,270.4,Lackie Wielkie,5948.2,5.0,near mapped record
 lwowskie,Lwów,p-038,60,718.0,II. Gminy,rural,109. We in berge n,124.0,1,lwowski,Weinbergen,3,46,1102.0,1.0,False,lwowski,,,,,,,,,,,,no exact place
 stanislawowskie,Stryj,p-030,26,718.0,II. Gminy,rural,19. Kawczy Kat,129.0,1,stryjski,Kawczy Kąt,3,68,813.0,1.0,False,stryjski,,,,,,,,,,,,no exact place
 poznanskie,Poznań,p-096,62,713.0,III. Obszary dworskie,manor,- Psychiatryczny,16.0,1,poznanski,Owińska-Zakład Psychiatryczny,2,49,1223.0,1.0,False,poznanski,,,,,,,,,,,,no exact place
@@ -75,11 +70,9 @@ poznanskie,Jarocin,p-045,41,498.0,II. Gminy,rural,... wem -,64.0,1,jarocinski,Ko
 stanislawowskie,Kałusz,p-019,5,494.0,II. Gminy,rural,2. Babin Zarzeczny,89.0,1,kaluski,Babin Zarzeczny,3,62,570.0,1.0,False,kaluski,,,,,,,,,,,,no exact place
 poznanskie,Gniezno,p-034,0,491.0,II. Gminy,rural,85. Winiary pod Gnieznem,23.0,1,gnieznienski,Winiary,2,21,465.0,1.0,False,gnieznienski,,,,,,,,,,,,no exact place
 stanislawowskie,Śniatyn,p-031,49,487.0,II. Gminy,rural,15. Kułaczyn,105.0,1,sniatynski,Kułaczyn,3,69,514.0,1.0,False,sniatynski,,,,,,,,,,,,no exact place
-poznanskie,Śrem,p-123,9,485.0,III. Obszary dworskie,manor,32. Mchy,26.0,1,sremski,Mchy,2,58,484.0,1.0,False,sremski,1.0,Q1915397,Mchy,17.23428,52.01476,ŚREMSKI,True,0.1,Mchy,4241.8,4.0,near mapped record
 lwowskie,Mościska,p-042,32,480.0,II. Gminy,rural,55. Słomianka,88.0,1,mosciski,Słomianka,3,48,520.0,1.0,False,mosciski,,,,,,,,,,,,no exact place
 lwowskie,Rzeszów,p-052,47,478.0,II. Gminy,rural,23. Hucisko ad Przewrołne,95.0,1,rzeszowski,Hucisko ad Przewrotne,3,53,472.0,1.0,False,rzeszowski,,,,,,,,,,,,no exact place
 lwowskie,Stary Sambor,p-060,42,478.0,II. Gminy,rural,(0 słeczko. m:ko,81.0,1,samborski,(m-ko),3,55,554.0,1.0,False,samborski,,,,,,,,,,,,no exact place
-poznanskie,Środa,p-127,72,472.0,III. Obszary dworskie,manor,45. Nekla © 1ULw.,23.0,1,sredzki,Nekla,2,56,421.0,1.0,False,sredzki,1.0,Q1005827,Nekla,17.413055555,52.364722222,ŚREDZKI,True,31.0,Nekla,2828.1,4.0,near mapped record
 poznanskie,Nowy Tomyśl,p-073,64,470.0,III. Obszary dworskie,manor,w... _.„ Lwówkiem,19.0,1,nowotomyski,Konin pod Lwówkiem,2,42,496.0,1.0,False,nowotomyski,,,,,,,,,,,,no exact place
 krakowskie,Dąbrowa,p-027,23,460.0,II. Gminy,rural,48. Tonie (Tonia),93.0,1,dabrowski,Tonie (Tonią],3,19,459.0,1.0,False,dabrowski,,,,,,,,,,,,no exact place
 poznanskie,Śmigiel,p-117,75,460.0,II. Gminy,rural,00: PaTEOWISKO,62.0,1,koscianski,Trzcinica,2,32,394.0,1.0,False,koscianski,1.0,Q7848891,Trzcinica,16.40121,52.13396,KOŚCIAŃSKI,True,0.0,Irzeinica,3711.7,5.0,near mapped record
@@ -97,7 +90,6 @@ krakowskie,Biała,p-019,49,399.0,II. Gminy,rural,6. Kańczuga,68.0,1,jasielski,K
 pomorskie,Chełmno,p-022,14,398.0,III. Obszary dworskie,manor,12. auchzić Piska: tle.,23.0,1,chelminski,Głuchowo,2,71,345.0,1.0,False,chelminski,,,,,,,,,,,,no exact place
 pomorskie,Lubawa,p-048,42,397.0,II. Gminy,rural,+23. Jeglia wzuuw gy .,57.0,1,dzialdowski,Jeglja,2,73,372.0,1.0,False,dzialdowski,,,,,,,,,,,,no exact place
 pomorskie,Wejherowo,p-083,15,392.0,III. Obszary dworskie,manor,21. Pętkowice,35.0,1,morski,Pętkowiec,2,81,376.0,1.0,False,morski,,,,,,,,,,,,no exact place
-pomorskie,Brodnica,p-017,28,389.0,II. Gminy,rural,46. Mala I mźna,55.0,1,rrodnicki,Małe Łeźno,2,69,371.0,1.0,False,brodnicki,1.0,Q6799312,Małe Leźno,19.7,53.28,BRODNICKI,True,1435.0,Wielkie Leźno,4464.9,5.0,review location
 pomorskie,Kościerzyna,p-045,65,385.0,II. Gminy,rural,"67, Podleś",55.0,1,koscierski,Podleś,2,78,433.0,1.0,False,koscierski,,,,,,,,,,,,no exact place
 poznanskie,Wągrowiec,p-130,62,385.0,II. Gminy,rural,84. Panigródz Stąry,45.0,1,wagrowiecki,Panigródz Stary,2,60,412.0,1.0,False,wagrowiecki,,,,,,,,,,,,no exact place
 krakowskie,Nowy Sącz,p-041,23,377.0,II. Gminy,rural,36. Lęki ad Kąty ©,63.0,1,nowosadecki,Łęki ad Kąty,3,28,393.0,1.0,False,nowosadecki,,,,,,,,,,,,no exact place
@@ -173,7 +165,7 @@ pomorskie,Kościerzyna,p-047,65,223.0,III. Obszary dworskie,manor,elk Barta a,26
 pomorskie,Chełmno,p-022,0,219.0,III. Obszary dworskie,manor,*5. Bocień m,13.0,1,chelminski,Bocień,2,71,226.0,1.0,False,chelminski,,,,,,,,,,,,no exact place
 pomorskie,Wejherowo,p-081,77,216.0,II. Gminy,rural,"Zbychowo, wieś J",25.0,1,morski,Zbycbowo,2,81,239.0,1.0,False,morski,,,,,,,,,,,,no exact place
 lwowskie,Gródek Jagielloński,p-025,45,209.0,II. Gminy,rural,45. Schónthał -,32.0,1,grodecki,Schönthal,3,39,211.0,1.0,False,grodecki,,,,,,,,,,,,no exact place
-pomorskie,Brodnica,p-019,21,209.0,III. Obszary dworskie,manor,25. Mileszewy +,10.0,1,rrodnicki,Mileszewy,2,69,193.0,1.0,False,brodnicki,1.0,Q6851628,Mileszewy,19.214166666,53.343611111,BRODNICKI,True,2777.6,Kaonoiadv,5893.4,5.0,review location
+pomorskie,Brodnica,p-019,21,209.0,III. Obszary dworskie,manor,25. Mileszewy +,10.0,1,rrodnicki,Mileszewy,2,69,193.0,1.0,False,brodnicki,1.0,Q6851628,Mileszewy,19.214166666,53.343611111,BRODNICKI,True,1181.6,Lembarg,5893.4,5.0,review location
 poznanskie,Oborniki,p-076,19,209.0,II. Gminy,rural,67. Piła o ;,26.0,1,obornicki,Piła,2,43,188.0,1.0,False,obornicki,,,,,,,,,,,,no exact place
 stanislawowskie,Tłumacz,p-033,15,208.0,II. Gminy,rural,35. Neudorf,24.0,1,tlumacki,Tłumacka,3,70,192.0,1.0,False,tlumacki,,,,,,,,,,,,no exact place
 krakowskie,Mielec,p-037,44,207.0,II. Gminy,rural,l 31. Józefów (Josefsdorf),40.0,1,mielecki,Józefów,3,25,199.0,1.0,False,mielecki,2.0,Q674644,Józefów,21.51666667,50.38333333,MIELECKI,True,954.4,Czajkowa,4049.0,5.0,multiple places
@@ -216,14 +208,14 @@ poznanskie,Wyrzysk,p-147,70,155.0,III. Obszary dworskie,manor,"Wyrza, folw.",10.
 tarnopolskie,Trembowla,p-034,54,155.0,II. Gminy,rural,22. Nowy Tyczyn,21.0,1,trembowelski,Nowy Tyczyn,3,81,196.0,1.0,False,trembowelski,,,,,,,,,,,,no exact place
 lwowskie,Bóbrka,p-016,68,147.0,II. Gminy,rural,62. Rehfeld,23.0,1,bobrecki,Rehfeld,3,35,129.0,1.0,False,bobrecki,,,,,,,,,,,,no exact place
 pomorskie,Chełmno,p-023,18,146.0,III. Obszary dworskie,manor,[-52. Szerokopaś,6.0,1,chelminski,Szerokopai,2,71,148.0,1.0,False,chelminski,,,,,,,,,,,,no exact place
-poznanskie,Poznań,p-096,67,142.0,III. Obszary dworskie,manor,Zaborze,9.0,1,poznanski,Puszczykowo Zaborze,2,49,107.0,1.0,False,poznanski,1.0,Q7262064,Puszczykowo-Zaborze,17.1929,52.4301,POZNAŃSKI,True,1891.1,Gwiazdowo,3790.0,3.0,review location
+poznanskie,Poznań,p-096,67,142.0,III. Obszary dworskie,manor,Zaborze,9.0,1,poznanski,Puszczykowo Zaborze,2,49,107.0,1.0,False,poznanski,1.0,Q7262064,Puszczykowo-Zaborze,17.1929,52.4301,POZNAŃSKI,True,1891.1,Gwiazdowskie,3790.0,3.0,review location
 poznanskie,Wyrzysk,p-144,33,142.0,II. Gminy,rural,52 KUROWO kolw. ),16.0,1,szubinski,Wieszki,2,54,149.0,1.0,False,szubinski,,,,,,,,,,,,no exact place
 tarnopolskie,Podhajce,p-025,49,142.0,II. Gminy,rural,20. Kamienna Góra,31.0,1,podhajecki,Kamienna Góra,3,77,148.0,1.0,False,podhajecki,,,,,,,,,,,,no exact place
 poznanskie,Witkowo,p-136,16,141.0,III. Obszary dworskie,manor,12. Gulczewko,6.0,1,wrzesinski,Guleczkowo,2,64,138.0,1.0,False,wrzesinski,,,,,,,,,,,,no exact place
 poznanskie,Międzychód,p-067,71,140.0,III. Obszary dworskie,manor,30. Sieraków-Stadnina,10.0,1,miedzychodzki,Sieraków Stadnina,2,37,158.0,1.0,False,miedzychodzki,,,,,,,,,,,,no exact place
 poznanskie,Środa,p-127,66,140.0,III. Obszary dworskie,manor,42 Mydła” ©,8.0,1,sredzki,Mystki,2,56,163.0,1.0,False,sredzki,1.0,Q288434,Mystki,17.45,52.280555555,ŚREDZKI,True,340.9,Mystki,4235.2,2.0,near mapped record
-poznanskie,Śrem,p-122,41,138.0,III. Obszary dworskie,manor,12. Gaj pod Błociszewem,6.0,1,sremski,Gaj,2,58,118.0,1.0,False,sremski,2.0,Q5517516,Gaj,16.93333333,52.08333333,ŚREMSKI,True,2531.2,Błociszewo Roa,3548.3,5.0,multiple places
-poznanskie,Śrem,p-122,41,138.0,III. Obszary dworskie,manor,12. Gaj pod Błociszewem,6.0,1,sremski,Gaj,2,58,118.0,1.0,False,sremski,2.0,Q5517499,Gaj,17.03166667,51.95583333,ŚREMSKI,True,921.6,Tworzymirki.,3385.1,4.0,multiple places
+poznanskie,Śrem,p-122,41,138.0,III. Obszary dworskie,manor,12. Gaj pod Błociszewem,6.0,1,sremski,Gaj,2,58,118.0,1.0,False,sremski,2.0,Q5517516,Gaj,16.93333333,52.08333333,ŚREMSKI,True,2531.2,Błociszewo.,3548.3,5.0,multiple places
+poznanskie,Śrem,p-122,41,138.0,III. Obszary dworskie,manor,12. Gaj pod Błociszewem,6.0,1,sremski,Gaj,2,58,118.0,1.0,False,sremski,2.0,Q5517499,Gaj,17.03166667,51.95583333,ŚREMSKI,True,921.6,Tworzymirki,3385.1,4.0,multiple places
 poznanskie,Szamotuły,p-111,67,137.0,III. Obszary dworskie,manor,71 Jielnnaońra,20.0,1,szamotulski,Zielon agora,2,53,127.0,1.0,False,szamotulski,,,,,,,,,,,,no exact place
 lwowskie,Gródek Jagielloński,p-025,54,136.0,II. Gminy,rural,54. Walddorf,22.0,1,grodecki,Walddorf,3,39,140.0,1.0,False,grodecki,,,,,,,,,,,,no exact place
 pomorskie,Wąbrzeźno,p-078,37,135.0,III. Obszary dworskie,manor,12. Konsta ncjewo,17.0,1,wabrzeski,Kónstancjewo,2,91,118.0,1.0,False,wabrzeski,,,,,,,,,,,,no exact place
@@ -285,11 +277,11 @@ pomorskie,Chełmno,p-022,55,61.0,III. Obszary dworskie,manor,53 Miygygo szkoła,
 poznanskie,Nowy Tomyśl,p-074,35,61.0,III. Obszary dworskie,manor,23. Tomaszewo,3.0,1,sremski,Szczytniki,2,59,73.0,1.0,False,sremski,1.0,Q7664471,Szczytniki,17.01027,52.30444,ŚREMSKI,True,0.0,Szczytniki,2761.5,0.0,near mapped record
 poznanskie,Oborniki,p-078,28,60.0,III. Obszary dworskie,manor,_ -_— Nadleśnictwo,9.0,1,obornicki,Boruszynek,2,44,67.0,1.0,False,obornicki,,,,,,,,,,,,no exact place
 pomorskie,Kartuzy,p-041,81,58.0,III. Obszary dworskie,manor,6. Chośnica A,6.0,1,kartuski,Chośnica,2,77,65.0,1.0,False,kartuski,1.0,Q4977067,Chośnica,17.66917,54.2675,KARTUSKI,True,0.0,Chośnica,8520.3,5.0,near mapped record
-poznanskie,Rawicz,p-102,66,58.0,III. Obszary dworskie,manor,"a ne epniewo, tolw.",3.0,1,rawicki,Rzyczkowo,2,51,59.0,1.0,False,rawicki,1.0,Q7385797,Rzyczkowo,17.0,51.68333333,RAWICKI,True,774.7,RZYCZKOWO,2467.4,5.0,review location
+poznanskie,Rawicz,p-102,66,58.0,III. Obszary dworskie,manor,"a ne epniewo, tolw.",3.0,1,rawicki,Rzyczkowo,2,51,59.0,1.0,False,rawicki,1.0,Q7385797,Rzyczkowo,17.0,51.68333333,RAWICKI,True,774.7,Rzyczkowo,2467.4,5.0,review location
 pomorskie,Świecie,p-066,76,57.0,III. Obszary dworskie,manor,"46, Pólko.",6.0,1,swiecki,Udzierz,2,86,40.0,1.0,False,swiecki,,,,,,,,,,,,no exact place
 poznanskie,Witkowo,p-134,59,57.0,II. Gminy,rural,31. Leśniewko,9.0,1,gnieznienski,Leániewko,2,20,48.0,1.0,False,gnieznienski,,,,,,,,,,,,no exact place
 pomorskie,Świecie,p-064,19,56.0,II. Gminy,rural,119 Suchom,7.0,1,tucholski,Suchom,2,89,46.0,1.0,False,tucholski,,,,,,,,,,,,no exact place
-pomorskie,Brodnica,p-017,39,54.0,II. Gminy,rural,151. Miłostaiki,8.0,1,dzialdowski,Miłostajki,2,73,60.0,1.0,False,dzialdowski,1.0,Q6885266,Miłostajki,19.92305556,53.25222222,DZIAŁDOWSKI,True,2387.7,Wielki. Łęck,4405.3,1.0,weak neighbourhood
+pomorskie,Brodnica,p-017,39,54.0,II. Gminy,rural,151. Miłostaiki,8.0,1,dzialdowski,Miłostajki,2,73,60.0,1.0,False,dzialdowski,1.0,Q6885266,Miłostajki,19.92305556,53.25222222,DZIAŁDOWSKI,True,2387.7,Wielki Łęck,4405.3,1.0,weak neighbourhood
 pomorskie,Puck,p-054,2,54.0,III. Obszary dworskie,manor,6. Hel NS,4.0,1,morski,Hel,2,81,88.0,1.0,False,morski,,,,,,,,,,,,no exact place
 poznanskie,Międzychód,p-066,11,54.0,II. Gminy,rural,58. Śrem-Wieś,10.0,1,miedzychodzki,Śrem-Wieś,2,37,62.0,1.0,False,miedzychodzki,,,,,,,,,,,,no exact place
 pomorskie,Grudziądz,p-036,45,52.0,III. Obszary dworskie,manor,"""53. Szynwałd-Plebanka",5.0,1,grudziadzki,Szynwałd-Plebanka,2,75,54.0,1.0,False,grudziadzki,,,,,,,,,,,,no exact place
@@ -301,7 +293,7 @@ poznanskie,Poznań,p-095,60,51.0,II. Gminy,rural,71. Staragórka,5.0,1,poznanski
 pomorskie,Gniew,p-031,25,47.0,II. Gminy,rural,25. Małe Pólko,6.0,1,tczewski,Małe Pólko,2,86,53.0,1.0,False,tczewski,,,,,,,,,,,,no exact place
 pomorskie,Wąbrzeźno,p-078,34,47.0,III. Obszary dworskie,manor,9. Hamer,5.0,1,wabrzeski,Hamer,2,91,163.0,1.0,False,wabrzeski,,,,,,,,,,,,no exact place
 poznanskie,Szubin,p-115,52,47.0,III. Obszary dworskie,manor,25. Mechnacz,4.0,1,szubinski,Mecbnacz,2,54,57.0,1.0,False,szubinski,,,,,,,,,,,,no exact place
-poznanskie,Wolsztyn,p-139,18,47.0,III. Obszary dworskie,manor,"Zdrogowo, folw.",3.0,1,gostynski,Siemowo,2,23,40.0,1.0,False,gostynski,1.0,Q2717143,Siemowo,16.88333,51.9,GOSTYŃSKI,True,649.7,Siemowóo,3141.6,0.0,weak neighbourhood
+poznanskie,Wolsztyn,p-139,18,47.0,III. Obszary dworskie,manor,"Zdrogowo, folw.",3.0,1,gostynski,Siemowo,2,23,40.0,1.0,False,gostynski,1.0,Q2717143,Siemowo,16.88333,51.9,GOSTYŃSKI,True,649.7,"Ziemia, tow.",3141.6,0.0,weak neighbourhood
 pomorskie,Kościerzyna,p-047,64,42.0,III. Obszary dworskie,manor,35. Wętwie,3.0,1,koscierski,Wętfie,2,79,42.0,1.0,False,koscierski,,,,,,,,,,,,no exact place
 lwowskie,Dobromiil,p-022,19,41.0,II. Gminy,rural,68. Prinzenthał,8.0,1,dobromilski,Prinzenthal,3,37,60.0,1.0,False,dobromilski,,,,,,,,,,,,no exact place
 pomorskie,Grudziądz,p-035,60,41.0,III. Obszary dworskie,manor,28. Ludwikowo,2.0,1,grudziadzki,Ludwichowo,2,75,46.0,1.0,False,grudziadzki,1.0,Q11763599,Ludwichowo,19.14666667,53.52277778,GRUDZIĄDZKI,True,747.4,Plesewo _. .  ._,2804.5,5.0,review location

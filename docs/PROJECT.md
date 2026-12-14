@@ -96,6 +96,7 @@ python scripts/check_town_rows.py
 python scripts/check_seat_allocations.py
 python scripts/match_settlement_index.py
 python scripts/audit_district_matches.py
+python scripts/nearby_names.py
 python scripts/validate_urban.py
 python scripts/urban_holdout.py
 python scripts/language_holdout.py
@@ -281,6 +282,14 @@ for locating settlements. They are excluded from the map pending review.
 Run `python scripts/match_settlement_index.py --places` with optional
 `geonamescache==3.0.2` to check modern names and aliases within each
 indexed district. The cities500 extract omits many smaller localities.
+
+### Checking approximate coordinates against nearby names
+
+The [nearby names review](../outputs/coverage/nearby_names.csv) checks mapped 1921 records labeled `good` or `fuzzy` against exact matches and reviewed gazetteer or PRNG locations within 150 metres. It skips records with a matching normalized name anywhere in that radius. For the remaining records it reports the nearest reference if the census volumes differ or the reference was manually reviewed. Record numbers refer to the current settlement export. The radius is a screening choice. Estate locations, changed names and neighbouring towns can legitimately coincide, and an exact name can itself be misplaced. The review changes no coordinates automatically.
+
+The first review moved Koźmin, Jastkowice, Chochoniów, Łękno and Kobylniki to their indexed districts, affecting 9,841 people in the 1921 source. Koźmin had been placed at Kiączyn in Kalisz district. Part 2, page 33 of the municipal index lists Koźmin in Krotoszyn district with the same 524 dwellings and 4,999 residents. The footnote excludes this row from the growth calculation. Łękno and Kobylniki use village locations as estate proxies.
+
+Eight additional records with 6,829 residents gained coordinates through population and dwelling checks. They include the municipalities Dobrowody, Lembarg, Lackie Małe, Małe Łeźno and Pączewo and the estates Klęka, Mchy and Nekla. The estates use village coordinates. See the [reviewed gazetteer](../config/reviewed_gazetteer.csv) for the source rows and modern place identifiers.
 
 ### Reviewing blank-name matches
 

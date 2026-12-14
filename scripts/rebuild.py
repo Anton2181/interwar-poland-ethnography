@@ -17,6 +17,7 @@ STEPS = [
     ('dwelling_sequence.py',),
     ('dwelling_collisions.py',),
     ('audit_district_matches.py',),
+    ('nearby_names.py',),
     ('validate_urban.py',),
     ('urban_holdout.py',),
     ('huber_sensitivity.py',),

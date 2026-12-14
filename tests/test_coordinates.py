@@ -98,6 +98,7 @@ class ReviewedCoordinates(unittest.TestCase):
         self.assertTrue(supported.fifth_m.le(12000).all())
 
     def test_reviewed_dwelling_counts(self):
+        from audit_district_matches import ALIASES
         from gmina_growth import load_index
         from match_settlement_index import dwelling_leads
         reviewed = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
@@ -112,8 +113,29 @@ class ReviewedCoordinates(unittest.TestCase):
             fix = selected[(selected.vol == r.vol) & (selected.page == r.page) &
                            (selected.row == r.row)].iloc[0]
             self.assertEqual(fix['name'], r.name_index)
-            self.assertEqual(fix.unit, r.unit.replace('nodwornianski', 'nadwornianski'))
+            self.assertEqual(fix.unit, ALIASES.get((r.vol, r.unit), r.unit))
             self.assertIn(f'{int(r.bld)} dwellings and population in index part {r.part} page {r.page_index}', fix.evidence)
+
+    def test_kozmin_location_only(self):
+        from gmina_growth import load_index
+        index = pd.read_csv(ROOT/'data/processed/gmin1931/gminy_cz2.csv')
+        match = index.query("name=='Koźmin' and unit=='krotoszynski' and section=='towns'")
+        self.assertEqual(match[['page','bld21','pop21','marks']].values.tolist(), [[33,524,4999,'e']])
+        self.assertTrue(load_index().query("name=='Koźmin' and unit=='krotoszynski'").empty)
+        mapped = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv',
+                             usecols=['qid','powiat','pop21','pop31_gmina'])
+        town = mapped[mapped.qid.eq('Q679745')]
+        self.assertEqual(town[['powiat','pop21']].values.tolist(), [['KROTOSZYŃSKI',4999]])
+        self.assertTrue(town.pop31_gmina.isna().all())
+
+    def test_nearby_names(self):
+        from nearby_names import audit
+        rows = pd.DataFrame([
+            ('A', 'fuzzy', 0), ('B', 'exact', 50), ('C', 'reviewed gazetteer', 30),
+            ('D', 'good', 100), ('D', 'exact', 240), ('E', 'fuzzy', 400)
+        ], columns=['name','quality','x']).assign(y=0, pop21=12, vol='v', powiat_1921='p', gmina='g')
+        result = audit(rows)
+        self.assertEqual(result[['record','anchor_record','metres']].values.tolist(), [[1,3,30]])
 
     def test_unique_sources(self):
         self.assertFalse(self.fixes.duplicated(['vol', 'page', 'row']).any())

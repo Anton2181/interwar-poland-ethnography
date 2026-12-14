@@ -18,8 +18,8 @@ normalized name and 1921 population. The index must give a positive
 [short return](../research/short1931/districts.csv). This screens for
 comparable populations but cannot prove identical boundaries.
 
-The average absolute difference in Polish share is 4.73 percentage
-points, with a median of 3.08. Each district receives equal weight.
+The average absolute difference in Polish share is 4.72 percentage
+points, with a median of 3.03. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.16),
 Krzemieniecki (+5.27), Lubomelski (+2.14) and Rówieński (+2.59).
 The positive signs mean the published share exceeds the mapped estimate.
@@ -42,7 +42,7 @@ use other categories, with mean absolute differences in percentage points.
 
 | Mother tongue | Original | Trial | Districts with lower error |
 |---|---:|---:|---:|
-| German | 1.16 | 0.10 | 12 of 15 |
+| German | 1.14 | 0.10 | 12 of 15 |
 | Ukrainian and Ruthenian | 0.74 | 0.54 | 9 of 15 |
 | Yiddish and Hebrew | 2.25 | 2.61 | 9 of 15 |
 
@@ -70,7 +70,7 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
 | Yiddish and Hebrew | 2.251 | 2.605 | 2.482 | 0.197 |
-| German | 1.156 | 0.098 | 0.096 | 0.091 |
+| German | 1.138 | 0.098 | 0.095 | 0.091 |
 | Ukrainian and Ruthenian | 0.740 | 0.542 | 0.517 | 0.146 |
 
 In Kobryń the original mapped urban population was 14,275 against 10,006 published. Correcting population and Polish gave 24.90% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
@@ -87,7 +87,7 @@ The gap equals half the sum of the absolute differences in group shares, express
 
 | Area | Mean original gap | Mean trial gap | Districts with smaller gap | Records with changed plurality |
 |---|---:|---:|---:|---:|
-| Matched towns | 4.48 | 1.30 | 49 of 51 | 5 |
-| Remaining records | 0.70 | 0.31 | 39 of 51 | 99 |
+| Matched towns | 4.46 | 1.28 | 48 of 51 | 5 |
+| Remaining records | 0.70 | 0.30 | 39 of 51 | 99 |
 
 Changes include ties at atlas precision. Shared markers can combine several records. In Kobryński, the largest original town gap, the urban gap falls from 24.24 to 5.03 points while the rural gap rises from 1.39 to 1.82. The mapped town population remains 12,342.8 against the district model's 10,006. Correcting this population would require a separate assumption. The six default scenarios remain unchanged.

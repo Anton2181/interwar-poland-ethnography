@@ -133,6 +133,15 @@ class ReviewedCoordinates(unittest.TestCase):
         self.assertTrue(audit.loc[audit.qid.isna(),'shift_km'].isna().all())
         self.assertTrue(audit.merge(fixes,on=['vol','page','row']).empty)
 
+    def test_halicz_namesakes(self):
+        rows = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv',
+                           usecols=['name','kind','powiat','pop21','x','y'])
+        namesakes = rows[rows.name.eq('Halicz')].set_index('kind')
+        self.assertEqual(namesakes.loc['town',['powiat','pop21']].tolist(), ['STANISŁAWOWSKI',3442])
+        self.assertEqual(namesakes.loc['gmina',['powiat','pop21']].tolist(), ['PODHAJECKI',1447])
+        delta = namesakes.loc['town',['x','y']] - namesakes.loc['gmina',['x','y']]
+        self.assertAlmostEqual((delta**2).sum()**.5/1000,33.51,places=2)
+
     def test_kozmin_location_only(self):
         from gmina_growth import load_index
         index = pd.read_csv(ROOT/'data/processed/gmin1931/gminy_cz2.csv')

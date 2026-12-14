@@ -10,7 +10,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 2,1.0,BRZEŻAŃSKI,Brzeżany,town,3,12700,True,matched,1.0,46626.0,Brzeżany,exact,Q793424,,496.118
 2,2.0,BRZEŻAŃSKI,Kozowa,town,3,6500,False,multiple mapped records,2.0,,,,Q1475951,,
 2,3.0,BRZEŻAŃSKI,Augustówka,rural,3,1100,False,no matching district name,,,,,Q4055480,,
-2,4.0,BRZEŻAŃSKI,Baranówka,rural,3,580,False,no matching district name,,,,,Q4077816,,
+2,4.0,BRZEŻAŃSKI,Baranówka,rural,3,580,True,matched,1.0,46629.0,Baranówka,reviewed gazetteer,Q4077816,Q4077816,0.021
 2,5.0,BRZEŻAŃSKI,Buscze,rural,3,1050,False,missing reference,,,,,,,
 2,6.0,BRZEŻAŃSKI,Budyłów,rural,3,2320,False,multiple mapped records,2.0,,,,Q4098057,,
 2,7.0,BRZEŻAŃSKI,Byszki,rural,3,1380,True,matched,1.0,46632.0,Byszki,exact,Q4101341,,87.37
@@ -138,13 +138,13 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 3,56.0,BÓBRECKI,Podhorodyszcze,rural,7,1150,True,matched,1.0,28800.0,Podhorodyszcze,exact,Q4367423,,109.113
 3,57.0,BÓBRECKI,Podjarków,rural,7,1300,True,matched,1.0,28801.0,Podjarków,exact,Q4368498,,138.297
 3,58.0,BÓBRECKI,Podliski,rural,7,670,False,multiple mapped records,2.0,,,,Q4367713,,
-3,59.0,BÓBRECKI,Podmanasterz,rural,8,720,False,no matching district name,,,,,Q4367888,,
+3,59.0,BÓBRECKI,Podmanasterz,rural,8,720,True,matched,1.0,28803.0,Podmanasterz,reviewed gazetteer,Q4367888,Q4367888,0.022
 3,60.0,BÓBRECKI,Podsosnów,rural,8,950,False,multiple mapped records,2.0,,,,Q4368334,,
 3,61.0,BÓBRECKI,Pietniczany,rural,8,520,False,ineligible section,1.0,28866.0,Pietniczany,good,Q4385982,,177.538
 3,62.0,BÓBRECKI,Rehfeld,rural,8,140,False,missing reference,,,,,,,
 3,63.0,BÓBRECKI,Repechów,rural,8,770,True,matched,1.0,28806.0,Repechów,exact,Q4393363,,432.655
 3,64.0,BÓBRECKI,Romanów,rural,8,1510,False,multiple mapped records,2.0,,,,Q4397209,,
-3,65.0,BÓBRECKI,Ruda,rural,8,1050,False,multiple mapped records,3.0,,,,Q4399471,,
+3,65.0,BÓBRECKI,Ruda,rural,8,1050,False,multiple mapped records,2.0,,,,Q4399471,,
 3,66.0,BÓBRECKI,Hrusiatycze,rural,8,1150,False,ineligible section,1.0,28851.0,Hrusiatycze,exact,Q4150834,,149.686
 3,67.0,BÓBRECKI,Siedliska,rural,8,780,False,no matching district name,,,,,Q4413785,,
 3,68.0,BÓBRECKI,Sarniki,rural,8,850,False,multiple mapped records,2.0,,,,Q4420795,,
@@ -268,7 +268,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 5,23.0,BRODZKI,Jasionów,rural,11,2630,True,matched,1.0,46574.0,Jasionów,exact,Q4539195,,292.962
 5,24.0,BRODZKI,Jaśniszcze,rural,11,650,True,matched,1.0,46575.0,Jaśniszcze,exact,Q4539358,,205.977
 5,25.0,BRODZKI,Jazłowczyk,rural,12,690,True,matched,1.0,46576.0,Jazlowczyk,exact,Q4536437,,191.795
-5,26.0,BRODZKI,Kadłubiska,rural,12,1660,False,no matching district name,,,,,Q367018,,
+5,26.0,BRODZKI,Kadłubiska,rural,12,1660,True,matched,1.0,46577.0,Kadłubiska,reviewed gazetteer,Q367018,Q367018,0.045
 5,27.0,BRODZKI,Klekotów,rural,12,860,True,matched,1.0,46578.0,Klekotów,exact,Q4223256,,240.937
 5,28.0,BRODZKI,Komarówka,rural,12,450,False,no matching district name,,,,,Q387134,,
 5,29.0,BRODZKI,Koniuszków,rural,12,1410,False,multiple mapped records,2.0,,,,Q4232101,,
@@ -280,7 +280,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 5,35.0,BRODZKI,Litowisko,rural,12,1070,False,no matching district name,,,,,Q4263909,,
 5,36.0,BRODZKI,Łukawiec,rural,12,720,False,multiple mapped records,2.0,,,,Q4268681,,
 5,37.0,BRODZKI,Majdan Pieniacki,rural,12,590,False,missing reference,,,,,,,
-5,38.0,BRODZKI,Maleniska,rural,12,190,False,no matching district name,,,,,Q4277809,,
+5,38.0,BRODZKI,Maleniska,rural,12,190,True,matched,1.0,46587.0,Maleniska,reviewed gazetteer,Q4277809,Q4277809,0.02
 5,39.0,BRODZKI,Manastyrek Brodzki,rural,12,540,False,missing reference,,,,,,,
 5,40.0,BRODZKI,Markopol,rural,12,1340,False,multiple mapped records,2.0,,,,Q4282216,,
 5,41.0,BRODZKI,Nakwasza,rural,12,1910,True,matched,1.0,46588.0,Nak wasza,good,Q3545085,,235.942
@@ -356,14 +356,14 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 6,46.0,BUCZACKI,Przewłoka,rural,14,3540,False,multiple mapped records,2.0,,,,Q4350069,,
 6,47.0,BUCZACKI,Petlikowce Nowe,rural,14,1200,True,matched,1.0,46769.0,Petlikowce Nowe,good,Q4326439,,141.979
 6,48.0,BUCZACKI,Petlikowce Stare,rural,14,2800,False,no matching district name,,,,,Q4440952,,
-6,49.0,BUCZACKI,Podlesie,rural,14,560,False,no matching district name,,,,,Q4367800,,
+6,49.0,BUCZACKI,Podlesie,rural,14,560,True,matched,1.0,46772.0,Podlesie,reviewed gazetteer,Q4367800,Q4367800,0.002
 6,50.0,BUCZACKI,Podzameczek,rural,14,2320,True,matched,1.0,46773.0,Podzameczek,exact,Q4367567,,92.169
 6,51.0,BUCZACKI,Pomorce,rural,14,940,True,matched,1.0,46774.0,Pomorce,exact,Q4371725,,77.095
 6,52.0,BUCZACKI,Porchowa,rural,14,2390,True,matched,1.0,46775.0,Porchowa,exact,Q4373136,,688.74
 6,53.0,BUCZACKI,Potok Złoty,rural,14,3850,False,no matching district name,,,,,Q2602963,,
 6,54.0,BUCZACKI,Puźniki,rural,14,1040,False,over 2 km,1.0,46779.0,Puźniki,exact,Q11832159,,3473.736
 6,55.0,BUCZACKI,Pilawa,rural,14,1310,True,matched,1.0,46771.0,Pilawa,exact,Q4385281,,45.869
-6,56.0,BUCZACKI,Pyszkowce,rural,14,1430,False,no matching district name,,,,,Q4385449,,
+6,56.0,BUCZACKI,Pyszkowce,rural,14,1430,True,matched,1.0,46780.0,Pyszkowce,reviewed gazetteer,Q4385449,Q4385449,0.005
 6,57.0,BUCZACKI,Rzepińce,rural,14,1160,False,no matching district name,,,,,Q4393400,,
 6,58.0,BUCZACKI,Rukomysz,rural,15,500,False,multiple mapped records,2.0,,,,Q4399983,,
 6,59.0,BUCZACKI,Rusilów,rural,15,790,False,multiple mapped records,2.0,,,,Q4400311,,
@@ -834,7 +834,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 13,31.0,GRÓDECKI,Lubień Mały,rural,27,850,False,multiple mapped records,2.0,,,,Q4279013,,
 13,32.0,GRÓDECKI,Lubień Wielki,rural,27,3600,False,multiple mapped records,2.0,,,,Q1973647,,
 13,33.0,GRÓDECKI,Łozina,rural,27,1750,False,multiple mapped records,2.0,,,,Q4265434,,
-13,34.0,GRÓDECKI,Majdan,rural,27,900,False,missing reference,3.0,,,,,,
+13,34.0,GRÓDECKI,Majdan,rural,27,900,False,missing reference,2.0,,,,,,
 13,35.0,GRÓDECKI,Malczyce,rural,27,1720,False,missing reference,2.0,,,,,,
 13,36.0,GRÓDECKI,Małkowice,rural,27,1480,False,missing reference,,,,,,,
 13,37.0,GRÓDECKI,Mszana,rural,27,2220,True,matched,1.0,29212.0,Mszana,exact,Q4309205,,612.851
@@ -863,7 +863,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 13,60.0,GRÓDECKI,Wroców,rural,28,1710,False,multiple mapped records,2.0,,,,Q4125982,,
 13,61.0,GRÓDECKI,Wołczuchy,rural,28,1290,False,multiple mapped records,2.0,,,,Q4124325,,
 13,62.0,GRÓDECKI,Wiszenka,rural,28,5490,False,missing reference,,,,,,,
-13,63.0,GRÓDECKI,Załuże,rural,28,290,False,no matching district name,,,,,Q4185545,,
+13,63.0,GRÓDECKI,Załuże,rural,28,290,True,matched,1.0,29236.0,Załuże,reviewed gazetteer,Q4185545,Q4185545,0.048
 13,64.0,GRÓDECKI,Zaszkowice,rural,28,1120,False,multiple mapped records,2.0,,,,Q7268849,,
 13,65.0,GRÓDECKI,Zatoka (Ottenhausen),rural,28,470,False,missing reference,,,,,,,
 13,66.0,GRÓDECKI,Zawidowice,rural,28,1480,False,multiple mapped records,2.0,,,,Q4183051,,
@@ -957,7 +957,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 16,16.0,JAWOROWSKI,Gnojnice,rural,30,2080,False,multiple mapped records,2.0,,,,Q4139764,,
 16,17.0,JAWOROWSKI,Hruszovice,rural,30,1020,False,missing reference,,,,,,,
 16,18.0,JAWOROWSKI,Huki,rural,30,190,True,matched,1.0,29487.0,Huki,exact,Q56365305,,1018.224
-16,19.0,JAWOROWSKI,Jazów Nowy,rural,30,1160,False,no matching district name,,,,,Q4326860,,
+16,19.0,JAWOROWSKI,Jazów Nowy,rural,30,1160,True,matched,1.0,29488.0,Jażów Nowy,reviewed gazetteer,Q4326860,Q4326860,0.015
 16,20.0,JAWOROWSKI,Jazów Stary,rural,30,3700,True,matched,1.0,29489.0,Jażów Stary,exact,Q4441171,,1345.837
 16,21.0,JAWOROWSKI,Kobylnica Ruska,rural,30,1630,False,multiple mapped records,2.0,,,,Q6424637,,
 16,22.0,JAWOROWSKI,Kobylnica Wołoska,rural,30,1840,True,matched,1.0,29492.0,Kobylnica Wołoska,exact,Q6424640,,52.362
@@ -1004,7 +1004,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 16,63.0,JAWOROWSKI,Wola Gnojnicka,rural,31,1350,False,multiple mapped records,2.0,,,,Q9377572,,
 16,64.0,JAWOROWSKI,Wola Starzyska,rural,31,650,False,over 2 km,1.0,29524.0,Wola Starzyska,fuzzy,Q4124832,,2325.094
 16,65.0,JAWOROWSKI,Wilcza Góra,rural,32,290,True,matched,1.0,29522.0,Wilcza Góra,Wikidata village,Q4124346,Q4124346,0.046
-16,66.0,JAWOROWSKI,Załuże,rural,32,1460,False,multiple mapped records,2.0,,,,Q602407,,
+16,66.0,JAWOROWSKI,Załuże,rural,32,1460,True,matched,1.0,29527.0,Załuże,exact,Q602407,,410.515
 16,67.0,JAWOROWSKI,Zawadów,rural,32,2620,True,matched,1.0,29528.0,Zawadów,exact,Q4182831,,589.805
 16,68.0,JAWOROWSKI,Żmijowiska,rural,32,860,True,matched,1.0,29529.0,Zmijówiska,good,Q8083317,,1291.387
 17,1.0,KAŁUSKI,Kałusz,town,32,13000,False,multiple mapped records,2.0,,,,Q146453,,
@@ -1054,7 +1054,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 17,45.0,KAŁUSKI,Siółko,rural,33,880,False,missing reference,2.0,,,,,,
 17,46.0,KAŁUSKI,Siwka Kałuska,rural,33,1120,False,missing reference,1.0,45491.0,Siwka Kałuska,exact,,,
 17,47.0,KAŁUSKI,Siwka Wojniłowska,rural,33,1060,True,matched,1.0,45492.0,Siwka Wojniłowska,exact,Q4418474,,228.702
-17,48.0,KAŁUSKI,Słobódka,rural,33,410,False,no matching district name,,,,,Q4423639,,
+17,48.0,KAŁUSKI,Słobódka,rural,33,410,True,matched,1.0,45495.0,Słobódka,reviewed gazetteer,Q4423639,Q4423639,0.017
 17,49.0,KAŁUSKI,Słoboda Niebyłowska,rural,33,690,True,matched,1.0,45493.0,Słoboda Niebyłowska,good,Q4423500,,239.041
 17,50.0,KAŁUSKI,Słoboda Równiańska,rural,33,580,True,matched,1.0,45494.0,Słoboda Równiańska,exact,Q4423505,,177.114
 17,51.0,KAŁUSKI,Śliwki,rural,33,1050,False,missing reference,1.0,45498.0,Śliwki,exact,,,
@@ -2060,13 +2060,13 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 34,10.0,PODHAJECKI,Dobrowody,rural,60,1770,True,matched,1.0,47059.0,Dobrowody,exact,Q4163578,,153.782
 34,11.0,PODHAJECKI,Dryszczów,rural,60,1420,False,missing reference,2.0,,,,,,
 34,12.0,PODHAJECKI,Hajworonka,rural,60,1800,True,matched,1.0,47061.0,Hajworonka,exact,Q4131916,,280.617
-34,13.0,PODHAJECKI,Halicz,rural,60,1940,False,no matching district name,,,,,Q4132562,,
+34,13.0,PODHAJECKI,Halicz,rural,60,1940,True,matched,1.0,47062.0,Halicz,reviewed gazetteer,Q4132562,Q4132562,0.044
 34,14.0,PODHAJECKI,Hnilcze,rural,60,3300,True,matched,1.0,47063.0,Hnilcze,exact,Q1621477,,459.783
 34,15.0,PODHAJECKI,Gniłowody,rural,60,1430,False,missing reference,1.0,47060.0,Gniłowody,exact,,,
 34,16.0,PODHAJECKI,Hołhocze,rural,60,3450,False,ineligible section,1.0,47109.0,Hołhocze,good,Q4141337,,50.803
 34,17.0,PODHAJECKI,Horożanka,rural,60,3390,False,ineligible section,1.0,47110.0,Horożanka,exact,Q4145745,,290.773
 34,18.0,PODHAJECKI,Iszczków,rural,60,1310,True,matched,1.0,47065.0,Iszczków,good,Q4205638,,100.599
-34,19.0,PODHAJECKI,Jabłonówka,rural,60,770,False,no matching district name,,,,,Q4535892,,
+34,19.0,PODHAJECKI,Jabłonówka,rural,60,770,True,matched,1.0,47066.0,Jabłonówka,reviewed gazetteer,Q4535892,Q4535892,0.028
 34,20.0,PODHAJECKI,Justynówka,rural,60,730,True,matched,1.0,47067.0,Justynówka,Wikidata village,Q4535375,Q4535375,0.058
 34,21.0,PODHAJECKI,Kamienna Góra,rural,61,160,False,missing reference,,,,,,,
 34,22.0,PODHAJECKI,Korzowa,rural,61,1020,False,no matching district name,,,,,Q4233031,,
@@ -2089,7 +2089,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 34,39.0,PODHAJECKI,Seredne,rural,61,570,True,matched,1.0,47081.0,Seredne,exact,Q4438520,,127.071
 34,40.0,PODHAJECKI,Siołko,rural,61,2150,False,multiple mapped records,2.0,,,,Q7211105,,
 34,41.0,PODHAJECKI,Sławentyn,rural,61,1920,False,multiple mapped records,2.0,,,,Q4423105,,
-34,42.0,PODHAJECKI,Sokolniki,rural,61,930,False,no matching district name,,,,,Q4427448,,
+34,42.0,PODHAJECKI,Sokolniki,rural,61,930,True,matched,1.0,47085.0,Sokolniki,reviewed gazetteer,Q4427448,Q4427448,0.017
 34,43.0,PODHAJECKI,Sokołów,rural,61,1700,True,matched,1.0,47086.0,Sokołów,exact,Q4427269,,466.369
 34,44.0,PODHAJECKI,Sosnów,rural,61,2490,False,multiple mapped records,2.0,,,,Q4429509,,
 34,45.0,PODHAJECKI,Stare Miasto,rural,61,1690,True,matched,1.0,47088.0,Stare Miasto,Wikidata village,Q4440309,Q4440309,0.052
@@ -2298,7 +2298,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 37,56.0,ROHATYŃSKI,Niemszyn,rural,67,920,False,no matching district name,,,,,Q16709547,,
 37,57.0,ROHATYŃSKI,Obelnica,rural,67,650,False,multiple mapped records,2.0,,,,Q4329140,,
 37,58.0,ROHATYŃSKI,Jezierzany,rural,67,610,False,no matching district name,,,,,Q4332188,,
-37,59.0,ROHATYŃSKI,Perenówka,rural,68,210,False,no matching district name,,,,,Q4350674,,
+37,59.0,ROHATYŃSKI,Perenówka,rural,68,210,True,matched,1.0,45787.0,Perenówka,reviewed gazetteer,Q4350674,Q4350674,0.052
 37,60.0,ROHATYŃSKI,Podbórze,rural,68,500,False,missing reference,,,,,,,
 37,61.0,ROHATYŃSKI,Podgrodzie,rural,68,1140,False,multiple mapped records,2.0,,,,Q4367439,,
 37,62.0,ROHATYŃSKI,Podkamień,rural,68,1620,False,multiple mapped records,2.0,,,,Q4367631,,
@@ -2834,7 +2834,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 43,103.0,SOKALSKI,Żużel,rural,82,1330,False,missing reference,,,,,,,
 44,1.0,STANISŁAWOWSKI,Stanisławów,town,82,64000,False,missing reference,1.0,45942.0,Stanisławów,exact,,,
 44,2.0,STANISŁAWOWSKI,Bohorodczany,town,82,3370,False,multiple mapped records,2.0,,,,Q639830,,
-44,3.0,STANISŁAWOWSKI,Halicz,town,82,4700,False,multiple mapped records,2.0,,,,Q146450,,
+44,3.0,STANISŁAWOWSKI,Halicz,town,82,4700,True,matched,1.0,45943.0,Halicz,exact,Q146450,,1295.52
 44,4.0,STANISŁAWOWSKI,Błudniki,rural,82,1630,True,matched,1.0,45946.0,Błudniki,exact,Q4088451,,78.391
 44,5.0,STANISŁAWOWSKI,Bodnarów,rural,82,2020,False,missing reference,,,,,,,
 44,6.0,STANISŁAWOWSKI,Bohorodczany Stare,rural,82,4650,True,matched,1.0,45233.0,Bohorodczany Stare,exact,Q4440894,,473.582
@@ -2870,7 +2870,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 44,36.0,STANISŁAWOWSKI,Krymidów,rural,83,980,True,matched,1.0,45971.0,Krymidów,exact,Q4240149,,153.007
 44,37.0,STANISŁAWOWSKI,Kryłos,rural,83,1940,True,matched,1.0,45970.0,Kryłos,exact,Q4242837,,340.14
 44,38.0,STANISŁAWOWSKI,Kurypów,rural,83,470,True,matched,1.0,45972.0,Kurypów.,Wikidata village,Q4248409,Q4248409,0.021
-44,39.0,STANISŁAWOWSKI,Łany,rural,83,1110,False,no matching district name,,,,,Q4254097,,
+44,39.0,STANISŁAWOWSKI,Łany,rural,83,1110,True,matched,1.0,45973.0,Łany,reviewed gazetteer,Q4254097,Q4254097,0.026
 44,40.0,STANISŁAWOWSKI,Łesiówka,rural,83,590,True,matched,1.0,45247.0,Łesiówka,exact,Q4259821,,358.268
 44,41.0,STANISŁAWOWSKI,Lachowce,rural,83,2980,True,matched,1.0,45246.0,Lachowce,exact,Q4367458,,83.422
 44,42.0,STANISŁAWOWSKI,Łysiec,rural,83,2090,True,matched,1.0,45248.0,Łysiec,exact,Q684816,,420.403
@@ -2880,7 +2880,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 44,46.0,STANISŁAWOWSKI,Marjampol Wieś,rural,83,1010,False,missing reference,,,,,,,
 44,47.0,STANISŁAWOWSKI,Meducha,rural,83,1870,True,matched,1.0,45976.0,Meducha,exact,Q4287986,,176.621
 44,48.0,STANISŁAWOWSKI,Medynia,rural,83,1590,False,multiple mapped records,2.0,,,,Q4288010,,
-44,49.0,STANISŁAWOWSKI,Międzyhorce,rural,83,1010,False,no matching district name,,,,,Q4288748,,
+44,49.0,STANISŁAWOWSKI,Międzyhorce,rural,83,1010,True,matched,1.0,45977.0,Międzyhorce,reviewed gazetteer,Q4288748,Q4288748,0.05
 44,50.0,STANISŁAWOWSKI,Mykietyńce,rural,84,2490,False,missing reference,1.0,45978.0,Mykietyńce,good,,,
 44,51.0,STANISŁAWOWSKI,Niewoczyn,rural,84,1740,False,no matching district name,,,,,Q4318479,,
 44,52.0,STANISŁAWOWSKI,Opryszowce,rural,84,2060,False,missing reference,1.0,45979.0,Opryszowce,exact,,,
@@ -3057,7 +3057,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 46,18.0,TREMBOWELSKI,Krowinka,rural,88,1630,True,matched,1.0,47514.0,Krowinka,exact,Q4241498,,163.701
 46,19.0,TREMBOWELSKI,Laskowce,rural,88,3960,False,multiple mapped records,2.0,,,,Q4254782,,
 46,20.0,TREMBOWELSKI,Łoszniów,rural,89,3210,False,multiple mapped records,2.0,,,,Q4267656,,
-46,21.0,TREMBOWELSKI,Małów,rural,89,600,False,no matching district name,,,,,Q4278095,,
+46,21.0,TREMBOWELSKI,Małów,rural,89,600,True,matched,1.0,47517.0,Małów,reviewed gazetteer,Q4278095,Q4278095,0.03
 46,22.0,TREMBOWELSKI,Młyniska,rural,89,880,True,matched,1.0,47518.0,Młyniska,Wikidata village,Q4298721,Q4298721,0.029
 46,23.0,TREMBOWELSKI,Mogielnica,rural,89,3890,False,multiple mapped records,2.0,,,,Q4439730,,
 46,24.0,TREMBOWELSKI,Mszaniec,rural,89,1050,False,multiple mapped records,2.0,,,,Q4309216,,
@@ -3130,7 +3130,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 47,41.0,TARNOPOLSKI,Konopkówka,rural,90,410,True,matched,1.0,47435.0,Konopkówka,Wikidata village,Q4231141,Q4231141,0.023
 47,42.0,TARNOPOLSKI,Konstantynówka,rural,91,590,False,no matching district name,,,,,Q4231427,,
 47,43.0,TARNOPOLSKI,Kozówka,rural,91,2060,True,matched,1.0,47436.0,Kozówka.,good,Q4226987,,224.924
-47,44.0,TARNOPOLSKI,Krasówka,rural,91,550,False,no matching district name,,,,,Q4239765,,
+47,44.0,TARNOPOLSKI,Krasówka,rural,91,550,True,matched,1.0,47437.0,Krasówka,reviewed gazetteer,Q4239765,Q4239765,0.05
 47,45.0,TARNOPOLSKI,Krzywki,rural,91,380,False,over 2 km,1.0,47438.0,Krzywki,fuzzy,Q4240715,,13590.35
 47,46.0,TARNOPOLSKI,Kupczyńce,rural,91,3020,False,multiple mapped records,2.0,,,,Q4247655,,
 47,47.0,TARNOPOLSKI,Kurowce,rural,91,1260,True,matched,1.0,47441.0,Kurowce,exact,Q4248692,,257.958
@@ -3372,7 +3372,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 50,32.0,ZALESZCZYCKI,Nowosiółka Kostiukowa,rural,98,2950,False,no matching district name,,,,,Q4325696,,
 50,33.0,ZALESZCZYCKI,Nyrków,rural,98,2170,False,missing reference,1.0,47583.0,Nyrków,exact,,,
 50,34.0,ZALESZCZYCKI,Pieczarna,rural,98,660,True,matched,1.0,47584.0,Pieczarna,exact,Q114934,,248.697
-50,35.0,ZALESZCZYCKI,Popowce,rural,98,970,False,no matching district name,,,,,Q4372855,,
+50,35.0,ZALESZCZYCKI,Popowce,rural,98,970,True,matched,1.0,47585.0,Popowce,reviewed gazetteer,Q4372855,Q4372855,0.042
 50,36.0,ZALESZCZYCKI,Rożanówka,rural,98,1150,False,multiple mapped records,2.0,,,,Q4396127,,
 50,37.0,ZALESZCZYCKI,Sadki,rural,98,1540,True,matched,1.0,47587.0,Sadki,exact,Q4404570,,93.721
 50,38.0,ZALESZCZYCKI,Szczytowce,rural,98,1110,True,matched,1.0,47590.0,Szczytowce,exact,Q4529139,,311.215
@@ -3419,7 +3419,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 51,26.0,ZBARASKI,Krasnosielce,rural,99,1060,True,matched,1.0,47642.0,Krasnosielce,good,Q4239068,,83.199
 51,27.0,ZBARASKI,Kretowce,rural,99,830,True,matched,1.0,47643.0,Kretowce,good,Q4240509,,58.124
 51,28.0,ZBARASKI,Kurniki Iwanczańskie,rural,99,830,False,missing reference,,,,,,,
-51,29.0,ZBARASKI,Łozówka,rural,99,550,False,no matching district name,,,,,Q7237293,,
+51,29.0,ZBARASKI,Łozówka,rural,99,550,True,matched,1.0,47646.0,Łozówka,reviewed gazetteer,Q7237293,Q7237293,0.063
 51,30.0,ZBARASKI,Łubianki Niższe,rural,99,1750,False,missing reference,,,,,,,
 51,31.0,ZBARASKI,Łubianki Wyższe,rural,99,1710,False,no matching district name,,,,,Q4129791,,
 51,32.0,ZBARASKI,Lisieczyńce,rural,99,960,False,multiple mapped records,2.0,,,,Q4263190,,
@@ -3645,9 +3645,9 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 54,32.0,ŻÓŁKIEWSKI,Lubella,rural,105,2350,False,missing reference,1.0,31511.0,Lubella,exact,,,
 54,33.0,ŻÓŁKIEWSKI,Lipina,rural,105,430,False,missing reference,1.0,31510.0,Lipina,exact,,,
 54,34.0,ŻÓŁKIEWSKI,Macoszyn,rural,105,1230,False,missing reference,1.0,31512.0,Macoszyn,exact,,,
-54,35.0,ŻÓŁKIEWSKI,Majdan,rural,105,450,False,no matching district name,,,,,Q4274738,,
+54,35.0,ŻÓŁKIEWSKI,Majdan,rural,105,450,True,matched,1.0,31513.0,Majdan,reviewed gazetteer,Q4274738,Q4274738,0.035
 54,36.0,ŻÓŁKIEWSKI,Mierzwica,rural,105,1100,True,matched,1.0,31514.0,Mierzwica,exact,Q4290759,,1272.504
-54,37.0,ŻÓŁKIEWSKI,Mohylany,rural,105,490,False,no matching district name,,,,,Q4299172,,
+54,37.0,ŻÓŁKIEWSKI,Mohylany,rural,105,490,True,matched,1.0,31515.0,Mohylany,reviewed gazetteer,Q4299172,Q4299172,0.045
 54,38.0,ŻÓŁKIEWSKI,Mokrotyn,rural,105,2350,True,matched,1.0,31516.0,Mokrotyn,exact,Q4300117,,402.93
 54,39.0,ŻÓŁKIEWSKI,Mokrotyn Kolonja,rural,105,190,False,missing reference,1.0,31517.0,Mokrotyn Kolonja,exact,,,
 54,40.0,ŻÓŁKIEWSKI,Nadycze,rural,105,360,False,multiple mapped records,2.0,,,,Q4312055,,
@@ -3734,7 +3734,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 55,50.0,ŻYDACZOWSKI,Protesy,rural,107,1080,True,matched,1.0,46406.0,Protesy,exact,Q4381728,,355.465
 55,51.0,ŻYDACZOWSKI,Rogóźno,rural,107,840,True,matched,1.0,46407.0,Rogóżno,exact,Q4395626,,219.775
 55,52.0,ŻYDACZOWSKI,Rozwadów,rural,107,2430,False,missing reference,1.0,46408.0,Rozwadów,exact,,,
-55,53.0,ŻYDACZOWSKI,Ruda,rural,107,1240,False,no matching district name,,,,,Q4399258,,
+55,53.0,ŻYDACZOWSKI,Ruda,rural,107,1240,True,matched,1.0,46409.0,Ruda,reviewed gazetteer,Q4399258,Q4399258,0.067
 55,54.0,ŻYDACZOWSKI,Rudniki,rural,107,2340,False,multiple mapped records,2.0,,,,Q4399532,,
 55,55.0,ŻYDACZOWSKI,Smuchów,rural,108,550,False,no matching district name,,,,,Q4424906,,
 55,56.0,ŻYDACZOWSKI,Stulsko,rural,108,2240,False,multiple mapped records,2.0,,,,Q2062254,,

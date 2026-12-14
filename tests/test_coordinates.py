@@ -116,6 +116,23 @@ class ReviewedCoordinates(unittest.TestCase):
             self.assertEqual(fix.unit, ALIASES.get((r.vol, r.unit), r.unit))
             self.assertIn(f'{int(r.bld)} dwellings and population in index part {r.part} page {r.page_index}', fix.evidence)
 
+    def test_district_relocations(self):
+        fixes = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        fixes = fixes[fixes.evidence.str.startswith('District relocation from ')]
+        self.assertGreaterEqual(len(fixes), 37)
+        places = pd.read_csv(ROOT/'data/processed/wikidata_places.csv').set_index('qid')
+        for r in fixes.itertuples():
+            place = places.loc[r.qid]
+            self.assertEqual((r.lat,r.lon,r.unit), (place.lat,place.lon,place.unit))
+            self.assertEqual(key(r.source_name), key(place.modern))
+            self.assertNotEqual(unit_of(r.evidence.split(' from ')[1].split(' by ')[0]), r.unit)
+        audit = pd.read_csv(ROOT/'outputs/coverage/relocation_review.csv')
+        self.assertTrue(audit.record.is_unique)
+        self.assertFalse(audit.target.eq(audit.district.map(unit_of)).any())
+        self.assertTrue(audit.loc[audit.qid.notna(),'agree'].between(0,5).all())
+        self.assertTrue(audit.loc[audit.qid.isna(),'shift_km'].isna().all())
+        self.assertTrue(audit.merge(fixes,on=['vol','page','row']).empty)
+
     def test_kozmin_location_only(self):
         from gmina_growth import load_index
         index = pd.read_csv(ROOT/'data/processed/gmin1931/gminy_cz2.csv')

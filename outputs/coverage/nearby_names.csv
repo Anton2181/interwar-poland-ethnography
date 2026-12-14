@@ -4,15 +4,11 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 29096,lwowskie,Drohobycz,II. Gminy,Kotowska,1891.0,good,46031,stanislawowskie,Stryj,II. Gminy,Kawsko,1346.0,exact,0.0,True
 31359,lwowskie,Tarnobrzeg,II. Gminy,Dzików,1618.0,fuzzy,12428,kieleckie,Sandomierz,Klimontów,Żuków,33.0,exact,0.0,True
 64077,wolynskie,Krzemieniec,Pańkowcee,J luśkowce,1304.0,fuzzy,46604,tarnopolskie,Brody,II. Gminy,Szyszkowce,609.0,exact,0.0,True
-45977,stanislawowskie,Stanisławów,II. Gminy,Międzyhorce,890.0,good,46762,tarnopolskie,Buczacz,II. Gminy,Międzygórze,983.0,exact,0.0,True
 26266,lubelskie,Puławy,Rybitwy,ZN Wada,839.0,fuzzy,8477,kieleckie,Kozienice,Sarnów,Zawada,131.0,exact,0.0,True
-47085,tarnopolskie,Podhajce,II. Gminy,Sokolniki,783.0,good,45767,stanislawowskie,Rohatyn,II. Gminy,"Konkolniki, m-ko",644.0,exact,0.0,True
 37017,poleskie,Kamień Koszyrski,Soszyczno,M5. Zalesie,710.0,good,63737,wolynskie,Kowel,Krymno,Zalesie,50.0,exact,0.0,True
 63985,wolynskie,Krzemieniec,Bereżce,Popowee,694.0,good,46597,tarnopolskie,Brody,II. Gminy,Popowce,1077.0,exact,0.0,True
 46975,tarnopolskie,Kamionka Strumiłowa,II. Gminy,Chreniów,673.0,fuzzy,29987,lwowskie,Lwów,II. Gminy,Remenów,1255.0,exact,0.0,True
-47066,tarnopolskie,Podhajce,II. Gminy,Jabłonówka,663.0,fuzzy,45758,stanislawowskie,Rohatyn,II. Gminy,Jabłonów,1174.0,exact,0.0,True
 64215,wolynskie,Krzemieniec,Zarudzie,Zarudzie,663.0,good,47451,tarnopolskie,Tarnopol,II. Gminy,Obarzance,680.0,exact,0.0,True
-28803,lwowskie,Bóbrka,II. Gminy,Podmanasterz,638.0,fuzzy,46394,stanislawowskie,Żydaczów,II. Gminy,Manasterzec,2109.0,exact,0.0,True
 64209,wolynskie,Krzemieniec,Zarudzie,Oleszkowce,619.0,good,47454,tarnopolskie,Tarnopol,II. Gminy,Pleszkowce,508.0,exact,0.0,True
 64112,wolynskie,Krzemieniec,Stary Oleksiniec,Chotowica,615.0,fuzzy,47428,tarnopolskie,Tarnopol,II. Gminy,Ihrowica,2301.0,exact,0.0,True
 9622,kieleckie,Olkusz,Cianowice,Cianowice Wielkie,614.0,good,14280,krakowskie,Kraków,II. Gminy,Bronowice Wielkie,998.0,exact,0.0,True
@@ -28,7 +24,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 13235,kieleckie,Włoszczowa,Chrząstów,Kuźnica Grodzieka,473.0,good,18477,lodzkie,Radomsko,Koniecpol,Grodzisko,10.0,exact,0.0,True
 18691,lodzkie,Radomsko,Radziechowice,Jedlińska Wola,471.0,good,6464,kieleckie,Częstochowa,Grabówka,Kiedrzyńska Wola,100.0,exact,0.0,True
 47651,tarnopolskie,Zbaraż,II. Gminy,Opryłowce,462.0,fuzzy,64024,wolynskie,Krzemieniec,Białozórka,Oryszkowce,648.0,exact,0.0,True
-46772,tarnopolskie,Buczacz,II. Gminy,Podlesie,461.0,good,45749,stanislawowskie,Rohatyn,II. Gminy,Dryszczów,1137.0,exact,0.0,True
 18344,lodzkie,Radomsko,Garnek,Rarowa,460.0,fuzzy,6862,kieleckie,Częstochowa,Złoty Potok,Żuraw,107.0,exact,0.0,True
 9187,kieleckie,Miechów,Klimontów,Szezvtniki,439.0,fuzzy,13646,krakowskie,Bochnia,II. Gminy,Świątniki.,285.0,exact,0.0,True
 63795,wolynskie,Kowel,Niesuchojei,Zarzecze,433.0,fuzzy,36925,poleskie,Kamień Koszyrski,(towns),Podrzecze,453.0,exact,0.0,True

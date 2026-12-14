@@ -78,6 +78,11 @@ class HistoricalSources(unittest.TestCase):
         self.assertEqual(saved.status.tolist(),data.status.tolist())
         pd.testing.assert_frame_equal(results(data).round(6),pd.read_csv(OUT/'town_comparison.csv'))
 
+    def test_community_report(self):
+        from galicia_report import GUIDE, render
+        text = GUIDE.read_text()
+        self.assertEqual(render(text), text)
+
     def test_galicia_drivers(self):
         from galicia_drivers import OUT, drivers
         frame = pd.read_csv(OUT/'town_drivers.csv')

@@ -90,7 +90,7 @@ Run `python scripts/galicia_scenarios.py` after updating the source crosswalk or
 
 ![Galicia comparison including village and estate pairs](expanded_gaps.png)
 
-The original 1,376 pairs cover 2,097,205 people, or 36.01% of the population in the 3,754 community rows. Each unmatched row has one reason, the first failed check. Several checks can fail at once. The matched communities have a higher Ukrainian share in the 1939 source than the unmatched ones (66.57% versus 63.00%) and a lower Polish share (14.53% versus 17.22%). These population-weighted figures count Latynnyky separately.
+The original 1,376 pairs cover 2,097,205 people, or 36.01% of the population in the 3,754 community rows. Each unmatched row has one reason, the first failed check. Several checks can fail at once. The Ukrainian share in the 1939 source is 66.57% among matched communities and 63.00% among unmatched ones. The corresponding Polish shares are 14.53% and 17.22%. These population-weighted figures count Latynnyky separately.
 
 Of 933 cases with multiple mapped records sharing a name, 721 qualify for a separate aggregation across 44 districts. Each has one village municipality and one estate. Both must agree with the normalised municipal index name, lie within 2 km of the reference location and have no conflicting Wikidata identifier. Their summed 1921 population must match a unique rural index entry for that district, province and name. For example, Hroszówka's village and estate entries contain 446 and 10 people. The index lists 456 on its later boundaries. This improves comparability without proving the 1939 community kept those boundaries.
 

@@ -97,6 +97,7 @@ python scripts/check_seat_allocations.py
 python scripts/match_settlement_index.py
 python scripts/audit_district_matches.py
 python scripts/nearby_names.py
+python scripts/relocation_review.py
 python scripts/validate_urban.py
 python scripts/urban_holdout.py
 python scripts/language_holdout.py
@@ -290,6 +291,14 @@ The [nearby names review](../outputs/coverage/nearby_names.csv) checks mapped 19
 The first review moved Koźmin, Jastkowice, Chochoniów, Łękno and Kobylniki to their indexed districts, affecting 9,841 people in the 1921 source. Koźmin had been placed at Kiączyn in Kalisz district. Part 2, page 33 of the municipal index lists Koźmin in Krotoszyn district with the same 524 dwellings and 4,999 residents. The footnote excludes this row from the growth calculation. Łękno and Kobylniki use village locations as estate proxies.
 
 Eight additional records with 6,829 residents gained coordinates through population and dwelling checks. They include the municipalities Dobrowody, Lembarg, Lackie Małe, Małe Łeźno and Pączewo and the estates Klęka, Mchy and Nekla. The estates use village coordinates. See the [reviewed gazetteer](../config/reviewed_gazetteer.csv) for the source rows and modern place identifiers.
+
+### Finding namesakes in the wrong district
+
+The [district relocation review](../outputs/coverage/relocation_review.csv) checks municipal rows already on the map, including exact name matches. It links the original census row to a single unmarked municipal index entry with the same province, section, dwelling count and 1921 population. It excludes duplicate count pairs within the screened rows or the index. The table retains cases where the index district key differs from the mapped one. Transfers, spelling variants, coincidental count matches and boundary differences can explain discrepancies.
+
+Where a unique modern place matches the normalized index name in the proposed district, `shift_km` gives the distance from the current point. `gap_m` gives the distance from the proposed point to any mapped position. The nearest and fifth distances refer to distinct exact-match positions, and `agree` counts how many of those five positions share the original census volume and district. Missing modern references leave these measures blank. Rebuilding the table never moves records.
+
+The first review corrected 37 rural municipalities representing 19,420 residents in 1921. Each had matching normalized names in all three sources, a shift over 5 km, no mapped position within 350 m of the proposed point, and five agreeing exact positions within 12 km. The [reviewed gazetteer](../config/reviewed_gazetteer.csv) records the previous district and index page. For example, Halicz in Podhajce district had been mapped to its namesake in Stanisławów district, over 33 km away. These corrections affect the allocation within districts while leaving the national model totals fixed.
 
 ### Reviewing blank-name matches
 

@@ -61,6 +61,23 @@ class HistoricalSources(unittest.TestCase):
             self.assertEqual(a.pop21+b.pop21,r.pop21)
             self.assertLessEqual(max(r.distance,r.distance_estate),2000)
 
+    def test_galicia_town_sets(self):
+        from galicia_towns import town_sets, results, OUT
+        data = town_sets()
+        self.assertTrue(data.powiat.is_unique)
+        self.assertEqual(data.towns.sum(),101)
+        valid = data[data.status.eq('included')]
+        self.assertEqual(len(valid),27)
+        self.assertEqual(valid.towns.sum(),58)
+        self.assertTrue(valid.towns.eq(valid.index_towns).all())
+        self.assertTrue((valid.index_pop/valid.model_pop).between(.98,1.02).all())
+        lwow = valid.set_index('powiat').loc['LWÓW (MIASTO)']
+        self.assertEqual((round(lwow.model_pop),lwow.index_pop,lwow.pop_total),(312231,316177,320300))
+        self.assertAlmostEqual(lwow.ref_jew,100*102200/320300)
+        saved = pd.read_csv(OUT/'town_sets.csv',keep_default_na=False)
+        self.assertEqual(saved.status.tolist(),data.status.tolist())
+        pd.testing.assert_frame_equal(results(data).round(6),pd.read_csv(OUT/'town_comparison.csv'))
+
     def test_galicia_trial(self):
         from galicia_trial import matched, scores, OUT
         pairs = matched()

@@ -27,6 +27,7 @@ STEPS = [
     ('galicia_trial.py',),  # Separate noncommercial research outputs only.
     ('galicia_scenarios.py',),
     ('galicia_coverage.py',),
+    ('galicia_towns.py',),
     ('town_population.py',),
     ('map_town_calibration.py',),
     ('check_short_results.py',),

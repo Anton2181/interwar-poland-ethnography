@@ -103,3 +103,38 @@ In `estate_pairs.csv`, `pop21` is the combined count and `pop21_estate` is the e
 | Expanded | 9.43 | 10.02 | 1.11 |
 
 Values are mean absolute outside gaps in percentage points as defined above. The wider sample shows slightly larger differences. Minority maximum still has smaller mean gaps for Polish (5.72) and Ukrainian (6.29). Results describe the matched communities only. Run `python scripts/galicia_coverage.py` after the six-scenario comparison. These derived outputs retain the same CC BY-NC 4.0 terms.
+
+## Whole-town comparisons including Lwów
+
+[Town lists and scenario shares](town_sets.csv) · [Differences by sample](town_comparison.csv) · [Script](../../scripts/galicia_towns.py)
+
+This separate comparison aggregates all towns in each district before comparing the 1931 urban model with the 1939 community estimates. It overlaps the settlement samples above. Do not add these residents to the matched settlement counts. The same CC BY-NC 4.0 terms apply.
+
+For each district we compare the complete list of towns in the author's main section with the 1931 municipal index, part 3. We require matching normalised town names, no directly flagged community rows, complete unfootnoted index populations and an index sum within 2% of the urban model population. Four districts use reviewed spelling or label variants for Chodorów, Borysław, Sasów and Mikałajów. Borysław carries the suffix “wieś” in the index town section. The exact-name sample excludes all four. The lists must agree before using any town from a district.
+
+Of 101 towns, 58 in 27 districts pass, covering 916,990 residents in the later source. Different lists exclude 31 towns and the population check excludes 12. A complete name match cannot verify unchanged town boundaries. Each district contributes one observation. The comparison uses 1939 population weights within each town set and the model's total urban counts for 1931. It cannot distinguish individual towns in multi-town districts.
+
+### Lwów
+
+The capital of the province forms its own city district. The harmonised 1931 population and abridged census page 693 agree at 312,231. The municipal index lists 316,177. The 1939 community on page 47 is marked estimated and has 320,300 residents. The 1931 model uses the full city district, including areas outside the 1921 city point. The index checks scale only.
+
+| Share | 1931 central model | 1939 author estimate |
+|---|---:|---:|
+| Polish | 53.10% | 50.95% |
+| Ukrainian including Polish-speaking Ukrainians | 13.83% | 15.95% |
+| Jewish | 32.17% | 31.91% |
+
+The author records no Latynnyky in this city row. The three categories shown omit other groups.
+
+### Sensitivity to town selection
+
+The central Ukrainian share lies below the author's range in all 27 districts. The Polish share exceeds the upper endpoint in 26. The table gives mean absolute gaps from the classification range in percentage points, with equal weight per district.
+
+| Sample | Districts | Towns | Polish | Ukrainian | Jewish |
+|---|---:|---:|---:|---:|---:|
+| All eligible sets | 27 | 58 | 3.77 | 3.98 | 0.33 |
+| Excluding Lwów | 26 | 57 | 3.84 | 4.05 | 0.33 |
+| Exact names | 23 | 47 | 3.88 | 4.05 | 0.35 |
+| Exact names excluding Lwów | 22 | 46 | 3.96 | 4.13 | 0.36 |
+
+The pattern persists after both exclusions. Differences in classification and the eight-year interval prevent interpreting these gaps as measured 1931 errors. Run `python scripts/galicia_towns.py` after updating the community crosswalk, municipal index or area model.

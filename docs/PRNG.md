@@ -199,3 +199,11 @@ all 928 placements based on PRNG. Match it to the `record` column in
 The key includes the snapshot filename and array position. The separate
 numeric `settlements.record` field identifies the row in this atlas build.
 Paste a register key such as `places-poland-parts:26954` into the settlement search to find the corresponding atlas record.
+
+## Checking district corrections against the register
+
+The [register checks](../config/relocation_register.csv) cover 23 corrections to points previously placed outside the indexed district. These are separate from the earlier distant namesake review. The normalized name, 1921 population and dwelling count agree with an unmarked municipal index entry. The old point was more than 3 km outside the indexed polygon. A unique matching Wikidata place in that district lies over 5 km from the old point and more than 350 m from any mapped location in the previous build. At least four of the five nearest distinct exact matches share the historical volume and district, and all five are within 12 km.
+
+For each of these 23 places a same-name register point in the indexed district is within 500 m of the Wikidata point. The register supports the modern location. It cannot confirm historical estate boundaries. Okoniny is a rural municipality. The other 22 records use the same-name village as an estate proxy.
+
+The table preserves the pre-correction distances. Join it to the [reviewed gazetteer](../config/reviewed_gazetteer.csv) by volume, page, row and Wikidata ID. The register coordinates `x` and `y` use EPSG:3035. The `distance` column gives metres from the register point to the adopted Wikidata coordinate. The register identifier `record_pr` follows the snapshot convention above. The old point’s distance from the indexed polygon is `boundary_km`, and the displacement to the adopted point is `shift_km`.

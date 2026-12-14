@@ -127,11 +127,31 @@ class ReviewedCoordinates(unittest.TestCase):
             self.assertEqual(key(r.source_name), key(place.modern))
             self.assertNotEqual(unit_of(r.evidence.split(' from ')[1].split(' by ')[0]), r.unit)
         audit = pd.read_csv(ROOT/'outputs/coverage/relocation_review.csv')
+        close = audit.boundary_check.eq('near_boundary')
+        far = audit.boundary_check.eq('check_location')
+        self.assertTrue(audit.loc[close,'boundary_km'].between(0,3).all())
+        self.assertTrue(audit.loc[far,'boundary_km'].ge(3).all())
         self.assertTrue(audit.record.is_unique)
         self.assertFalse(audit.target.eq(audit.district.map(unit_of)).any())
         self.assertTrue(audit.loc[audit.qid.notna(),'agree'].between(0,5).all())
         self.assertTrue(audit.loc[audit.qid.isna(),'shift_km'].isna().all())
         self.assertTrue(audit.merge(fixes,on=['vol','page','row']).empty)
+
+    def test_relocation_register(self):
+        proof = pd.read_csv(ROOT/'config/relocation_register.csv')
+        fixes = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        checked = proof.merge(fixes,on=['vol','page','row','qid'],validate='1:1')
+        self.assertEqual(len(checked),len(proof))
+        self.assertTrue(checked.record_pr.is_unique)
+        self.assertTrue((checked.boundary_km.gt(3) & checked.shift_km.gt(5) &
+                         checked.agree.ge(4) & checked.fifth_m.lt(12000) & checked.gap_m.gt(350)).all())
+        points = gpd.GeoSeries(gpd.points_from_xy(checked.lon,checked.lat),crs=4326).to_crs(3035)
+        distances = ((points.x-checked.x)**2+(points.y-checked.y)**2)**.5
+        self.assertTrue((distances-checked.distance).abs().lt(.01).all())
+        self.assertTrue(distances.le(500).all())
+        self.assertTrue(checked.gmina.str.startswith('III.').eq(checked.quality.eq('shared place proxy')).all())
+        for r in checked.itertuples():
+            self.assertIn(r.record_pr,r.evidence)
 
     def test_halicz_namesakes(self):
         rows = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv',

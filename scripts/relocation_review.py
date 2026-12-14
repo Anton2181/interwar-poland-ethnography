@@ -1,10 +1,12 @@
 """Find misplaced municipal records using independent dwelling and population pairs."""
+from collections import Counter
+
 import geopandas as gpd
 import pandas as pd
 from scipy.spatial import cKDTree
 
-from audit_district_matches import ALIASES
-from gmina_growth import key, load_index, unit_of
+from audit_district_matches import ALIASES, classify
+from gmina_growth import key, load_index, unit_of, voiv_key
 from match_settlement_index import dwelling_leads, OUT, ROOT
 
 DATA = ROOT/'data/processed'
@@ -31,6 +33,16 @@ def review():
     hits['vk'] = hits.vol.replace({'cieszynskie':'slaskie'})
     hits['target'] = [ALIASES.get((v,u),u) for v,u in zip(hits.vk,hits.unit)]
     hits = hits[hits.target.ne(hits.district.map(unit_of))].copy()
+    districts = gpd.read_file(DATA/'powiats_1934.gpkg').to_crs(3035)
+    keys = list(zip(districts.voiv.map(voiv_key), districts.powiat.map(unit_of)))
+    counts = Counter(keys)
+    polygons = {k: geom for k, geom in zip(keys, districts.geometry) if counts[k] == 1}
+    hits['mapped_unit'] = hits.district.map(unit_of)
+    hits['voiv'] = hits.district.map(districts.set_index('powiat').voiv)
+    checks = [classify(r, polygons) for r in hits.itertuples()]
+    hits['boundary_check'] = [reason for reason, _ in checks]
+    hits['boundary_km'] = pd.Series([distance for _,distance in checks],
+                                    index=hits.index,dtype=float).round(2)
     hits['nk'] = hits.name_index.map(key)
     hits['name_agrees'] = hits.nk.eq(hits.name.map(key))
     places = pd.read_csv(DATA/'wikidata_places.csv').rename(columns={'unit':'target'})
@@ -50,7 +62,7 @@ def review():
         hits.loc[available,'agree'] = [
             ((anchors.iloc[idx].powiat_1921 == r.powiat) & (anchors.iloc[idx].vol == r.vol)).sum()
             for r,idx in zip(hits[available].itertuples(),neighbours)]
-    return hits.drop(columns=['collision','queue_rows','index_rows','x','y','vk','nk']).sort_values(
+    return hits.drop(columns=['collision','queue_rows','index_rows','x','y','vk','nk','voiv','mapped_unit']).sort_values(
         ['pop','record'],ascending=[False,True])
 
 

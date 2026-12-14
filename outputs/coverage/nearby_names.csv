@@ -104,7 +104,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 36174,nowogrodzkie,Wołożyn,Wołożyn,Wiedzierniki,163.0,fuzzy,62433,wilenskie,Wilejka,Gródek,Siemierniki,244.0,exact,0.0,True
 27673,lubelskie,Węgrów,Wyszków,Ossolin,161.0,fuzzy,51761,warszawskie,Mińsk Mazowiecki,Mińsk,Natolin.,47.0,exact,0.0,True
 19000,lodzkie,Sieradz,Brzeźno,Rydzew,160.0,fuzzy,42929,poznanskie,Ostrzeszów,II. Gminy,Skarydzew,280.0,exact,0.0,True
-40288,pomorskie,Toruń,III. Obszary dworskie,Słomowo _,159.0,good,52866,warszawskie,Nieszawa,Straszewo,Słomkowo,103.0,exact,0.0,True
 49415,warszawskie,Grójec,Belsk,Starowiejska Wola,158.0,fuzzy,12101,kieleckie,Radom,Stromiec,Stromiecka Wola.,346.0,exact,0.0,True
 52336,warszawskie,Nieszawa,"UI, DOBUSZYCĘ",Bratki,155.0,fuzzy,43522,poznanskie,Strzelno,II. Gminy,Brodzki,196.0,exact,0.0,True
 41578,poznanskie,Inowrocław,III. Obszary dworskie,Pławin,154.0,fuzzy,52703,warszawskie,Nieszawa,Radziejów,Płowki,218.0,exact,0.0,True
@@ -399,8 +398,8 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 27520,lubelskie,Węgrów,Miedzna,Wronkowizna,41.0,fuzzy,3161,bialostockie,Ostrów,Poręba,Laskowizna,198.0,exact,0.0,True
 23798,lubelskie,Garwolin,Stężyca,Wólka Paprocka,41.0,fuzzy,8444,kieleckie,Kozienice,Rozniszew,"Wólka, Tarnowska",288.0,exact,0.0,True
 57722,warszawskie,Włocławek,Lubień,Dziankówek,41.0,good,17368,lodzkie,Koło,Lubotyń,Janówek,78.0,exact,0.0,True
-52592,warszawskie,Nieszawa,Osięciny,Osłonki,41.0,fuzzy,19853,lodzkie,Słupca,Skulska Wieś,Kobylanki,205.0,exact,0.0,True
 52462,warszawskie,Nieszawa,UM. UZAMANDIO,Galonki,41.0,fuzzy,19853,lodzkie,Słupca,Skulska Wieś,Kobylanki,205.0,exact,0.0,True
+52592,warszawskie,Nieszawa,Osięciny,Osłonki,41.0,fuzzy,19853,lodzkie,Słupca,Skulska Wieś,Kobylanki,205.0,exact,0.0,True
 51680,warszawskie,Mińsk Mazowiecki,Łukowiec,Dębieniec,41.0,fuzzy,23650,lubelskie,Garwolin,Parysów,Żabieniec,111.0,exact,0.0,True
 55610,warszawskie,Rypin,Dzierzno,Niemojewo,41.0,fuzzy,39001,pomorskie,Brodnica,III. Obszary dworskie,Najmowo,218.0,exact,0.0,True
 20551,lodzkie,Wieluń,Czastary,Ławki,41.0,fuzzy,42067,poznanskie,Kępno,II. Gminy,Laski,1093.0,exact,0.0,True

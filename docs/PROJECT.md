@@ -298,6 +298,8 @@ The [district relocation review](../outputs/coverage/relocation_review.csv) chec
 
 Where a unique modern place matches the normalized index name in the proposed district, `shift_km` gives the distance from the current point. `gap_m` gives the distance from the proposed point to any mapped position. The nearest and fifth distances refer to distinct exact-match positions, and `agree` counts how many of those five positions share the original census volume and district. Missing modern references leave these measures blank. Rebuilding the table never moves records.
 
+The boundary check measures the shortest distance from the existing point to the indexed district polygon. It flags distances up to 3 km as `near_boundary` and greater distances as `check_location`. A small distance can reflect the coarse 1934 boundary or a change in jurisdiction. A large distance alone cannot identify the correct settlement. The [register comparison](PRNG.md#checking-district-corrections-against-the-register) supports a second set of corrections covering one municipality and 22 estate proxies with 4,663 residents in 1921.
+
 The first review corrected 37 rural municipalities representing 19,420 residents in 1921. Each had matching normalized names in all three sources, a shift over 5 km, no mapped position within 350 m of the proposed point, and five agreeing exact positions within 12 km. The [reviewed gazetteer](../config/reviewed_gazetteer.csv) records the previous district and index page. For example, Halicz in Podhajce district had been mapped to its namesake in Stanisławów district, over 33 km away. These corrections affect the allocation within districts while leaving the national model totals fixed.
 
 ### Reviewing blank-name matches

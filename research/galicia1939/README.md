@@ -138,3 +138,13 @@ The central Ukrainian share lies below the author's range in all 27 districts. T
 | Exact names excluding Lwów | 22 | 46 | 3.96 | 4.13 | 0.36 |
 
 The pattern persists after both exclusions. Differences in classification and the eight-year interval prevent interpreting these gaps as measured 1931 errors. Run `python scripts/galicia_towns.py` after updating the community crosswalk, municipal index or area model.
+
+### Which assumptions change the town estimates?
+
+Across the 27 eligible districts, moving from `best` to `minority_max` raises the mean urban Ukrainian share by **3.23 percentage points**. The rule for Polish-speaking Greek Catholics accounts for **3.09 points** of that increase. The model assigns 50% of this fitted group to Ukrainian identity in the central scenario and 90% in the upper scenario. Each district receives equal weight.
+
+For example, the model puts about 15,846 of Lwów’s 312,231 residents in this language and religion combination. Changing its weight alone adds 100 × 15,846 × 0.40 / 312,231 = **2.03 percentage points** to the city’s Ukrainian share. All changing rules together add 2.16 points.
+
+[Cell contributions](town_drivers.csv) list every nonempty fitted cell whose Ukrainian weight changes. Multiply the fitted count by the weight difference and divide by urban population to recover the change as a fraction. The script multiplies by 100 and verifies the sum against both published scenarios in each district. The 1939 source determines which town sets enter the comparison. It supplies no model weights. These results identify a sensitive assumption, and the historical comparison alone cannot establish the correct weight for 1931.
+
+Run `python scripts/galicia_drivers.py` after rebuilding the town sets.

@@ -78,6 +78,14 @@ class HistoricalSources(unittest.TestCase):
         self.assertEqual(saved.status.tolist(),data.status.tolist())
         pd.testing.assert_frame_equal(results(data).round(6),pd.read_csv(OUT/'town_comparison.csv'))
 
+    def test_galicia_drivers(self):
+        from galicia_drivers import OUT, drivers
+        frame = pd.read_csv(OUT/'town_drivers.csv')
+        pd.testing.assert_frame_equal(frame, drivers().reset_index(drop=True), atol=1e-8)
+        self.assertFalse(frame.duplicated(['powiat', 'rel', 'lang']).any())
+        recomputed = 100 * frame.fitted * (frame.minority_max_weight-frame.best_weight) / frame.urban
+        self.assertTrue((recomputed-frame.change_pp).abs().lt(1e-8).all())
+
     def test_galicia_trial(self):
         from galicia_trial import matched, scores, OUT
         pairs = matched()

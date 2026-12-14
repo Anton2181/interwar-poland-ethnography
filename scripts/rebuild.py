@@ -28,6 +28,7 @@ STEPS = [
     ('galicia_scenarios.py',),
     ('galicia_coverage.py',),
     ('galicia_towns.py',),
+    ('galicia_drivers.py',),
     ('town_population.py',),
     ('map_town_calibration.py',),
     ('check_short_results.py',),

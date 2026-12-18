@@ -56,7 +56,7 @@ def apply(d, matches):
             previous.append('none')
         mask = ((d.page == r.page) & (d.row == r.row) & (d.powiat == r.powiat) &
                 (d['pop'] == r.pop) & (d.name.fillna('') == (r.source_name if pd.notna(r.source_name) else '')) & d.quality.isin(previous))
-        if r.quality == 'PRNG relocation':
+        if r.quality in ('PRNG relocation','shared relocation'):
             mask &= (d.gmina == r.gmina) & ((d.x-r.x_actual).abs() < 0.1) & ((d.y-r.y_actual).abs() < 0.1)
         if mask.sum() != 1:
             raise ValueError(f'Check coordinate source {r.vol} {r.page} {r.row}')

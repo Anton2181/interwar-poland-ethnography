@@ -303,6 +303,7 @@ class WikidataMatches(unittest.TestCase):
         selected = rows[rows.qid.notna()].copy()
         fixes = pd.read_csv(ROOT / 'config/wikidata_coordinates.csv')
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/neighbour_coordinates.csv')])
+        fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/shared_relocations.csv')])
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/building_coordinates.csv')])
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/sequence_coordinates.csv')])
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/reviewed_gazetteer.csv')])

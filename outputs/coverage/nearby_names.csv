@@ -48,7 +48,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 17604,lodzkie,Piotrków,Chabielice,Stanisławów 1I,315.0,good,9050,kieleckie,Końskie,Skotniki,Stanisławów _,9.0,exact,0.0,True
 22337,lodzkie,Łęczyca,Piątek,Piaski Stare,312.0,fuzzy,58131,warszawskie,Łowicz,Bielawy,Oszkowice Stare,90.0,exact,0.0,True
 18562,lodzkie,Radomsko,Maluszyn,Roci,308.0,good,8752,kieleckie,Końskie,Dobromierz,Rączki,128.0,exact,0.0,True
-62977,wilenskie,Wilejka,Wiazyń,Ciapińce,306.0,good,35791,nowogrodzkie,Wołożyn,Połoczany,Łapińce,226.0,exact,0.0,True
 23373,lubelskie,Chełm,Turka,OStÓW,305.0,good,64226,wolynskie,Lubomil,Bereżce,Ostrów,23.0,exact,0.0,True
 28795,lwowskie,Bóbrka,II. Gminy,Oryszkowce,304.0,good,46379,stanislawowskie,Żydaczów,II. Gminy,Jajkowce,587.0,exact,0.0,True
 65056,wolynskie,Włodzimierz,Grzybowica,Ośmihowicze,295.0,good,24160,lubelskie,Hrubieszów,Kryłów,Szychowice,133.0,exact,0.0,True
@@ -98,10 +97,8 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 43084,poznanskie,Pleszew,II. Gminy,Lubiaszew,166.0,fuzzy,15987,lodzkie,Kalisz,Brudzew,Łaszków,120.0,exact,0.0,True
 51868,warszawskie,Mińsk Mazowiecki,Siennica,Siennica Stara,166.0,fuzzy,27395,lubelskie,Węgrów,Borze,Świętochów Stary,238.0,exact,0.0,True
 15862,lodzkie,Brzeziny,Mroga Dolna,Mroga Górna,166.0,fuzzy,58129,warszawskie,Łowicz,Bielawy,Mroga,216.0,exact,0.0,True
-36108,nowogrodzkie,Wołożyn,Wołożyn,Jeśmany,165.0,fuzzy,62377,wilenskie,Wilejka,Gródek,Jeśmanowce,351.0,exact,0.0,True
 40118,pomorskie,Sępolno,III. Obszary dworskie,Skarpa,164.0,fuzzy,40852,poznanskie,Bydgoszcz,II. Gminy,Skarbiewo,148.0,exact,0.0,True
 49603,warszawskie,Grójec,Drwalew,Kukalska Wola,163.0,fuzzy,8184,kieleckie,Kozienice,Grabów nad Pilicą,Boska Wola,559.0,exact,0.0,True
-36174,nowogrodzkie,Wołożyn,Wołożyn,Wiedzierniki,163.0,fuzzy,62433,wilenskie,Wilejka,Gródek,Siemierniki,244.0,exact,0.0,True
 27673,lubelskie,Węgrów,Wyszków,Ossolin,161.0,fuzzy,51761,warszawskie,Mińsk Mazowiecki,Mińsk,Natolin.,47.0,exact,0.0,True
 19000,lodzkie,Sieradz,Brzeźno,Rydzew,160.0,fuzzy,42929,poznanskie,Ostrzeszów,II. Gminy,Skarydzew,280.0,exact,0.0,True
 49415,warszawskie,Grójec,Belsk,Starowiejska Wola,158.0,fuzzy,12101,kieleckie,Radom,Stromiec,Stromiecka Wola.,346.0,exact,0.0,True
@@ -119,7 +116,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 53459,warszawskie,Pułtusk,Obryte,Nury,143.0,fuzzy,2626,bialostockie,Ostrołęka,Goworowo,Góry,22.0,exact,0.0,True
 35107,nowogrodzkie,Słonim,Kuryłowicze,Kopce,142.0,good,4934,bialostockie,Wołkowysk,Piaski,Kopacze,265.0,exact,0.0,True
 52403,warszawskie,Nieszawa,"UI, DOBUSZYCĘ",Zakrzowek,141.0,good,17488,lodzkie,Koło,Sompolno,Zakrzewek,41.0,exact,0.0,True
-51683,warszawskie,Mińsk Mazowiecki,Łukowiec,Gołełąki,141.0,fuzzy,27416,lubelskie,Węgrów,Grębków,Gałki,64.0,exact,0.0,True
 19582,lodzkie,Słupca,Ciążeń,Wola,141.0,good,44280,poznanskie,Września,III. Obszary dworskie,Wólka,257.0,exact,0.0,True
 55522,warszawskie,Rawa,Żelechlin,Gutkowice Stare,140.0,fuzzy,15747,lodzkie,Brzeziny,Óm. Gatkówek,Żakowice Nowe,927.0,exact,0.0,True
 16633,lodzkie,Konin,Gosławice,Laskowiec,140.0,good,42505,poznanskie,Mogilno,III. Obszary dworskie,Osowiec,437.0,exact,0.0,True
@@ -179,7 +175,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 19714,lodzkie,Słupca,Kleczew,Danków,104.0,fuzzy,44188,poznanskie,Września,II. Gminy,Janowo,266.0,exact,0.0,True
 2749,bialostockie,Ostrołęka,Rzekuń,Drwęcz Dworski,104.0,fuzzy,51294,warszawskie,Maków,Sielce,Drozdowo Dworskie,135.0,exact,0.0,True
 15857,lodzkie,Brzeziny,Mroga Dolna,Marjanów Kołacki,104.0,fuzzy,56305,warszawskie,Skierniewice,Dębowa Góra,Marjanów,24.0,exact,0.0,True
-21785,lodzkie,Łódź,Lućmierz,Dąbrówka-Malice,104.0,fuzzy,58126,warszawskie,Łowicz,Bielawy,Marjanów,88.0,exact,0.0,True
 52645,warszawskie,Nieszawa,Piotrków,Sielanka,103.0,good,17353,lodzkie,Koło,Krzykosy,Zielonka,71.0,exact,0.0,True
 19848,lodzkie,Słupca,Skulska Wieś,Czartówek,102.0,fuzzy,43611,poznanskie,Strzelno,III. Obszary dworskie,Ostrówek,149.0,exact,0.0,True
 8320,kieleckie,Kozienice,Mariampol,Bronisławów,102.0,fuzzy,49560,warszawskie,Grójec,Czersk,Stanisławów,14.0,exact,0.0,True
@@ -204,7 +199,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 56488,warszawskie,Skierniewice,Kowiesy,Wędrogów,91.0,fuzzy,15867,lodzkie,Brzeziny,Mroga Dolna,Rogów,237.0,exact,0.0,True
 36654,poleskie,Brześć,Wysokie Lit.,Wielanawo Nowe,91.0,fuzzy,24696,lubelskie,Konstantynów,Pawłów,Pawłów Nowy,339.0,exact,0.0,True
 28863,lwowskie,Bóbrka,III. Obszary dworskie,Oryszkowce,91.0,good,46379,stanislawowskie,Żydaczów,II. Gminy,Jajkowce,587.0,exact,0.0,True
-23656,lubelskie,Garwolin,Podlęż,Budy Podłęskie,91.0,fuzzy,51717,warszawskie,Mińsk Mazowiecki,Łukowiec,Wielgolaskie Budki,375.0,exact,0.0,True
 18076,lodzkie,Piotrków,Szydlów,Doły,90.0,fuzzy,10585,kieleckie,Opoczno,Janków,Dąbrowa,148.0,exact,0.0,True
 1251,bialostockie,Bielsk,Narojki,Rotki,89.0,fuzzy,24624,lubelskie,Konstantynów,Hołowczyce,Raczki,93.0,exact,0.0,True
 22363,lodzkie,Łęczyca,Poddębice,Byczyna,89.0,fuzzy,50479,warszawskie,Kutno,Rdutów,Bowyczyny _,92.0,exact,0.0,True
@@ -226,7 +220,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 51741,warszawskie,Mińsk Mazowiecki,Mińsk,Iguaców,83.0,fuzzy,23633,lubelskie,Garwolin,Parysów,Gocław,533.0,exact,0.0,True
 1501,bialostockie,Bielsk,Skórzec,Zadobrze,83.0,fuzzy,24676,lubelskie,Konstantynów,Łysów,Zaborze,76.0,exact,0.0,True
 36091,nowogrodzkie,Wołożyn,Wołożyn,Darahun,83.0,fuzzy,62354,wilenskie,Wilejka,Gródek,Dorochy,231.0,exact,0.0,True
-35785,nowogrodzkie,Wołożyn,Połoczany,Korale,83.0,good,62385,wilenskie,Wilejka,Gródek,Korable,76.0,exact,0.0,True
 6634,kieleckie,Częstochowa,Olsztyn,Krasawa Stara,82.0,fuzzy,18234,lodzkie,Radomsko,Brzeźnica,Broniszew Stary,455.0,exact,0.0,True
 8467,kieleckie,Kozienice,Sarnów,Regów Nowy,82.0,fuzzy,23661,lubelskie,Garwolin,Podlęż,Krępa Nowa,116.0,exact,0.0,True
 10666,kieleckie,Opoczno,Kuniczki,Ludwinów,81.0,good,15730,lodzkie,Brzeziny,Óm. Gatkówek,Ludwików,65.0,exact,0.0,True
@@ -242,7 +235,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 17092,lodzkie,Koło,Drzewce,Fabianów,77.0,fuzzy,57899,warszawskie,Włocławek,Pyszkowo,Boniewo,189.0,exact,0.0,True
 18353,lodzkie,Radomsko,Garnek,Milanów,76.0,good,6613,kieleckie,Częstochowa,Mykanów,Mykanów,713.0,exact,0.0,True
 17959,lodzkie,Piotrków,Ręczno,Brzezie-Piła,76.0,fuzzy,10683,kieleckie,Opoczno,Machory,Brzezie,36.0,exact,0.0,True
-22395,lodzkie,Łęczyca,Rogóźno,Borowiec,76.0,fuzzy,58108,warszawskie,Łowicz,Bielawy,Borówek,141.0,exact,0.0,True
 35184,nowogrodzkie,Słonim,Miżewicze,Sławutycze,75.0,good,5132,bialostockie,Wołkowysk,Sławatycze,Sławatycze,42.0,exact,0.0,True
 58312,warszawskie,Łowicz,Lubianków,Ziewanizki,75.0,fuzzy,15776,lodzkie,Brzeziny,Lipiny,Szymoniszki,79.0,exact,0.0,True
 55779,warszawskie,Rypin,Rogowo,A_* nówo,75.0,fuzzy,38926,pomorskie,Brodnica,II. Gminy,Janówko,442.0,exact,0.0,True
@@ -250,7 +242,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 65243,wolynskie,Włodzimierz,Werba,Spasszczyzna,74.0,fuzzy,24033,lubelskie,Hrubieszów,Dolhobyczów,Piaseczno,580.0,exact,0.0,True
 22425,lodzkie,Łęczyca,Sobótka,Aleksandrówek,74.0,fuzzy,50478,warszawskie,Kutno,Rdutów,Aleksandrów,108.0,exact,0.0,True
 51699,warszawskie,Mińsk Mazowiecki,Łukowiec,Nowiny II,73.0,good,23822,lubelskie,Garwolin,Trojanów,Nowiny,64.0,exact,0.0,True
-19628,lodzkie,Słupca,Gm Środziec,Janów,73.0,good,43070,poznanskie,Pleszew,II. Gminy,Janków,64.0,exact,0.0,True
 50296,warszawskie,Kutno,Krzyżanówek,Młogoszyn,72.0,fuzzy,22345,lodzkie,Łęczyca,Piątek,Rogaszyn.,173.0,exact,0.0,True
 54922,warszawskie,Radzymin,Ręczaje,Cygów Nowy,72.0,fuzzy,27394,lubelskie,Węgrów,Borze,Świętochów Nowy,102.0,exact,0.0,True
 4919,bialostockie,Wołkowysk,Piaski,Berezynka,72.0,fuzzy,35333,nowogrodzkie,Słonim,Stara Wieś,Berezki,106.0,exact,0.0,True
@@ -280,7 +271,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 55442,warszawskie,Rawa,Rzeczyca,Potok,65.0,fuzzy,11064,kieleckie,Opoczno,Zajączków,Potok B,322.0,exact,0.0,True
 57449,warszawskie,Warszawa,Wiązowna,Żwirówka,65.0,fuzzy,23889,lubelskie,Garwolin,Warszawice,Warszówka,15.0,exact,0.0,True
 36903,poleskie,Kamień Koszyrski,Chocieszów,Woda,65.0,fuzzy,63793,wolynskie,Kowel,Niesuchojei,Wola,482.0,exact,0.0,True
-26216,lubelskie,Puławy,Opole,Jankowa,64.0,good,7091,kieleckie,Iłża,Pawłowice,Janów,160.0,exact,0.0,True
 49436,warszawskie,Grójec,Błędów,Fabjanów,64.0,fuzzy,10567,kieleckie,Opoczno,Goździków,Jabłonna,16.0,exact,0.0,True
 43592,poznanskie,Strzelno,III. Obszary dworskie,Jurkowo,64.0,fuzzy,19871,lodzkie,Słupca,Skulska Wieś,Rakowo,145.0,exact,0.0,True
 36302,poleskie,Brześć,Kamienica Żyrowicka,Wólka Zastawska,64.0,fuzzy,22819,lubelskie,Biała Podlaska,Zabłocie,Wólka Zabłocka,118.0,exact,0.0,True
@@ -291,7 +281,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 8619,kieleckie,Kozienice,Trzebień,Sucha Wola,63.0,fuzzy,23789,lubelskie,Garwolin,Stężyca,Długowola,329.0,exact,0.0,True
 38875,poleskie,Łuniniec,Zaostrowiecze,Horka Wielka,63.0,fuzzy,33726,nowogrodzkie,Nieśwież,Siniawka,Karack Mały,41.0,exact,0.0,True
 28469,lubelskie,Łuków,Miastków,Dabrowa,63.0,good,51677,warszawskie,Mińsk Mazowiecki,Łukowiec,Dąbrówka *,116.0,exact,0.0,True
-27671,lubelskie,Węgrów,Wyszków,Janowo,63.0,fuzzy,51845,warszawskie,Mińsk Mazowiecki,Siennica,Janówek,13.0,exact,0.0,True
 17184,lodzkie,Koło,Izbica,Słubin,63.0,fuzzy,52632,warszawskie,Nieszawa,Piotrków,Lubsin,292.0,exact,0.0,True
 10935,kieleckie,Opoczno,Studzianna,Poświętne-Małoszyce,63.0,fuzzy,55345,warszawskie,Rawa,UIN. LUDOCHNIa,Poświętne,120.0,exact,0.0,True
 20949,lodzkie,Wieluń,Rudniki,Teodorówka,62.0,fuzzy,6432,kieleckie,Częstochowa,Dzbów,Dąbrówka,7.0,exact,0.0,True
@@ -301,7 +290,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 17006,lodzkie,Koło,Budzisław,Lubiny,62.0,fuzzy,52632,warszawskie,Nieszawa,Piotrków,Lubsin,292.0,exact,0.0,True
 49408,warszawskie,Grójec,Belsk,Sadków Duchowny,61.0,fuzzy,23742,lubelskie,Garwolin,Soblenie-Jeziory,Śniadków Górny,288.0,exact,0.0,True
 17486,lodzkie,Koło,Sompolno,Szczukowo,61.0,fuzzy,57840,warszawskie,Włocławek,Piaski,Sułkowo,23.0,exact,0.0,True
-26182,lubelskie,Puławy,Kurów,Wólka Nowodworska,60.0,fuzzy,8257,kieleckie,Kozienice,Grabów nad Wisłą,Wólka Łagowska,228.0,exact,0.0,True
 18654,lodzkie,Radomsko,Przerąb,Sosnowiec,60.0,good,10720,kieleckie,Opoczno,Machory,Sosnowice,36.0,exact,0.0,True
 52353,warszawskie,Nieszawa,"UI, DOBUSZYCĘ",Lucjanowo,60.0,good,17169,lodzkie,Koło,Izbica,Lucynowo,107.0,exact,0.0,True
 52283,warszawskie,Nieszawa,Bądkowo,Chrustowo,60.0,good,41443,poznanskie,Inowrocław,II. Gminy,Chrostowo,302.0,exact,0.0,True
@@ -372,7 +360,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 6902,kieleckie,Iłża,Chotcza,Młodzianów,47.0,good,26258,lubelskie,Puławy,Rybitwy,Mazanów,157.0,exact,0.0,True
 22153,lodzkie,Łęczyca,Grabów,Kotówice,47.0,fuzzy,50239,warszawskie,Kutno,Gtm. Krośniewice,Jankowice,89.0,exact,0.0,True
 51786,warszawskie,Mińsk Mazowiecki,Rudzienko,Adamów T-wo,46.0,fuzzy,27526,lubelskie,Węgrów,Ossówno,Adamów,58.0,exact,0.0,True
-12423,kieleckie,Sandomierz,Klimontów,Węgrce Szlacheckie,46.0,fuzzy,31377,lwowskie,Tarnobrzeg,II. Gminy,Motycze Szlacheckie,153.0,exact,0.0,True
 16632,lodzkie,Konin,Gosławice,Laskowiec,46.0,good,42505,poznanskie,Mogilno,III. Obszary dworskie,Osowiec,437.0,exact,0.0,True
 10557,kieleckie,Opoczno,Drzewica,Żartki,46.0,good,55266,warszawskie,Rawa,Góra,Żdżarki,266.0,exact,0.0,True
 18437,lodzkie,Radomsko,Kobiele,Przyborów,45.0,good,6716,kieleckie,Częstochowa,Przyrów,Przyrów,2453.0,exact,0.0,True
@@ -392,13 +379,10 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 27191,lubelskie,Tomaszów,Kotlice,Pastownia,42.0,fuzzy,30597,lwowskie,Rawa Ruska,II. Gminy,Zastawie,559.0,exact,0.0,True
 52695,warszawskie,Nieszawa,Radziejów,Chełmice,42.0,good,43524,poznanskie,Strzelno,II. Gminy,Chełmce,545.0,exact,0.0,True
 19715,lodzkie,Słupca,Kleczew,Danków,42.0,fuzzy,44188,poznanskie,Września,II. Gminy,Janowo,266.0,exact,0.0,True
-19806,lodzkie,Słupca,Ostrowite,Chrzanowo,42.0,fuzzy,44188,poznanskie,Września,II. Gminy,Janowo,266.0,exact,0.0,True
-2926,bialostockie,Ostrów,Długosiodło,Adamowo,42.0,fuzzy,54969,warszawskie,Radzymin,Strachówka,Adampol,97.0,exact,0.0,True
 37135,poleskie,Kobryń,Mokrany,Berezyna,42.0,good,63614,wolynskie,Kowel,Gtórniki,Bereza,107.0,exact,0.0,True
 27520,lubelskie,Węgrów,Miedzna,Wronkowizna,41.0,fuzzy,3161,bialostockie,Ostrów,Poręba,Laskowizna,198.0,exact,0.0,True
 23798,lubelskie,Garwolin,Stężyca,Wólka Paprocka,41.0,fuzzy,8444,kieleckie,Kozienice,Rozniszew,"Wólka, Tarnowska",288.0,exact,0.0,True
 57722,warszawskie,Włocławek,Lubień,Dziankówek,41.0,good,17368,lodzkie,Koło,Lubotyń,Janówek,78.0,exact,0.0,True
-52462,warszawskie,Nieszawa,UM. UZAMANDIO,Galonki,41.0,fuzzy,19853,lodzkie,Słupca,Skulska Wieś,Kobylanki,205.0,exact,0.0,True
 52592,warszawskie,Nieszawa,Osięciny,Osłonki,41.0,fuzzy,19853,lodzkie,Słupca,Skulska Wieś,Kobylanki,205.0,exact,0.0,True
 51680,warszawskie,Mińsk Mazowiecki,Łukowiec,Dębieniec,41.0,fuzzy,23650,lubelskie,Garwolin,Parysów,Żabieniec,111.0,exact,0.0,True
 55610,warszawskie,Rypin,Dzierzno,Niemojewo,41.0,fuzzy,39001,pomorskie,Brodnica,III. Obszary dworskie,Najmowo,218.0,exact,0.0,True
@@ -409,7 +393,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 1038,bialostockie,Bielsk,Kąty,Wandalin,40.0,fuzzy,24795,lubelskie,Konstantynów,Zakanale,Antolin,42.0,exact,0.0,True
 54928,warszawskie,Radzymin,Ręczaje,Grabicz,40.0,fuzzy,27662,lubelskie,Węgrów,Stoczek,Wielgie-Grabowice,413.0,exact,0.0,True
 26274,lubelskie,Puławy,Szczekarków,Drągi,39.0,fuzzy,6955,kieleckie,Iłża,Dziurków,Raj,140.0,exact,0.0,True
-50247,warszawskie,Kutno,Gtm. Krośniewice,Marynin,39.0,good,22378,lodzkie,Łęczyca,Poddębice,Marynki,45.0,exact,0.0,True
 22327,lodzkie,Łęczyca,Piątek,Niedziałki,39.0,fuzzy,50564,warszawskie,Kutno,Wojszyce,Księżaki,39.0,exact,0.0,True
 36960,poleskie,Kamień Koszyrski,Kamień,Skomorocha,39.0,fuzzy,63604,wolynskie,Kowel,Datyń,Komorowo,451.0,exact,0.0,True
 32856,nowogrodzkie,Lida,Różanka,Prostańszczyzna,38.0,fuzzy,1974,bialostockie,Grodno,Kamionka,Protasowszczyzna,95.0,exact,0.0,True
@@ -446,7 +429,6 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 19598,lodzkie,Słupca,Dlusk,Olsz,33.0,fuzzy,44986,poznanskie,Środa,II. Gminy,Olszewo,223.0,exact,0.0,True
 19875,lodzkie,Słupca,Skulska Wieś,Starostwo,33.0,fuzzy,52736,warszawskie,Nieszawa,Ruszkowo,Straszewo,67.0,exact,0.0,True
 58274,warszawskie,Łowicz,Lubianków,Dąbrowa Mszadelska,32.0,fuzzy,15877,lodzkie,Brzeziny,Niesułków,Dąbrówka Mała,182.0,exact,0.0,True
-50573,warszawskie,Kutno,Wojszyce,Potok,32.0,fuzzy,22338,lodzkie,Łęczyca,Piątek,Piątek,3234.0,exact,0.0,True
 50143,warszawskie,Grójec,Rykał,Wyszoty,32.0,fuzzy,23744,lubelskie,Garwolin,Soblenie-Jeziory,Wysoczyn,387.0,exact,0.0,True
 51877,warszawskie,Mińsk Mazowiecki,Siennica,Wiatraki,32.0,fuzzy,23942,lubelskie,Garwolin,Wola Rębkowska I,Trąbki,91.0,exact,0.0,True
 51783,warszawskie,Mińsk Mazowiecki,Mińsk,Wyględówka,32.0,good,27554,lubelskie,Węgrów,Ossówno,Wyględówek,136.0,exact,0.0,True

@@ -562,6 +562,7 @@ async function start(){
    });
    add(detail,'p','Δ people compares the trial with the original best estimate at this location.');
   }
+  if(selected.path&&source==='model'&&layer.value==='areas')scenarioDrivers(selected);
   if(plurality()||multiple()||source!=='model')return;
   const range=scenarios.map((_,i)=>values[i*n+Number(group.value)]/10);
   add(detail,'p',groups[group.value]+' across all six scenarios including the census baseline · '+fmt(Math.min(...range))+'–'+fmt(Math.max(...range)));
@@ -616,6 +617,49 @@ async function start(){
   data.estimates.forEach(([best,trial],i)=>{
    const row=add(result,'tr','');add(row,'td',modelGroups[i]);add(row,'td',fmt(best));add(row,'td',fmt(trial));
   });
+ }
+ function scenarioDrivers(area){
+  const panel=add(detail,'details','');
+  panel.id='scenarioDrivers';
+  add(panel,'summary','What changes this estimate?').style.cursor='pointer';
+  const current=+scenario.value,base=scenarios.indexOf(current===scenarios.indexOf('best')?'literal':'best');
+  const scope=modelScope.value;
+  const counts=scope==='base'?['urban','rural']:[scope];
+  const population=counts.reduce((sum,key)=>sum+(area.split[key]||[]).slice(0,n).reduce((a,b)=>a+b,0)/10,0);
+  add(panel,'p',modelScope.selectedOptions[0].textContent+' · '+titles[scenarios[base]]+' → '+titles[scenarios[current]]);
+  const religion={rc:'Roman Catholic',gc:'Greek Catholic',orth:'Orthodox',ev:'Evangelical',jew:'Jewish',ochr:'Other Christian',oth:'Other religion'};
+  const language={pl:'Polish',ukr:'Ukrainian',rus:'Ruthenian',ru:'Russian',bel:'Belarusian',tut:'Local',de:'German',yi:'Yiddish',he:'Hebrew',lit:'Lithuanian',cz:'Czech',other:'Other language'};
+  const changes=groups.map(()=>[]);
+  for(const [rel,lang,k,urban,rural,...weights] of area.drivers){
+   const count=scope==='urban'?urban:scope==='rural'?rural:urban+rural;
+   const delta=count*(weights[current]-weights[base]);
+   if(delta)changes[k].push({label:religion[rel]+' · '+language[lang],count,from:weights[base],to:weights[current],delta});
+  }
+  const totals=changes.map(rows=>rows.reduce((s,r)=>s+r.delta,0));
+  const select=add(panel,'select','');
+  select.setAttribute('aria-label','Explain group estimate');
+  groups.forEach((g,k)=>{add(select,'option',g).value=k});
+  select.value=plurality()||multiple()?totals.reduce((i,x,k)=>Math.abs(x)>Math.abs(totals[i])?k:i,0):group.value;
+  const body=add(panel,'div','');
+  const signed=x=>(x>0?'+':'')+x.toLocaleString('en-US',{maximumFractionDigits:2});
+  const percent=x=>(100*x).toLocaleString('en-US',{maximumFractionDigits:3})+'%';
+  function explain(){
+   body.replaceChildren();
+   const k=+select.value,rows=changes[k];
+   if(!rows.length){add(body,'p','No assignment weights change for this group in the selected population.');return}
+   add(body,'p','Net change · '+signed(totals[k])+' people · '+signed(100*totals[k]/population)+' percentage points');
+   add(body,'p','Each row multiplies the fitted population by the change in the share assigned to '+groups[k]+'.');
+   const table=add(body,'table',''),head=add(table,'tr','');
+   for(const title of ['Religion · language','Fitted','Δ people'])add(head,'th',title);
+   for(const r of rows.sort((a,b)=>Math.abs(b.delta)-Math.abs(a.delta))){
+    const tr=add(table,'tr',''),label=add(tr,'td',r.label);
+    add(label,'div',percent(r.from)+' → '+percent(r.to));
+    add(tr,'td',fmt(r.count));add(tr,'td',signed(r.delta));
+   }
+   add(body,'small','Religion and language combinations are modeled. Calculations use unrounded counts. Displayed values may differ slightly after rounding.');
+  }
+  select.onchange=explain;
+  explain();
  }
  function areaLeaders(a){
   if(!plurality()||!a.split.urban||!a.split.rural)return;

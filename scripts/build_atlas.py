@@ -183,6 +183,11 @@ def payload():
     religion = pd.read_csv(ROOT/'outputs/validation/regional_table11_counts.csv',dtype={'short_page':str})
     table11 = {district: rows.fillna('').to_dict('records') for district,rows in religion.groupby('powiat')}
     splits = {}
+    drivers = {}
+    cells = pd.read_csv(ROOT/'outputs/validation/scenario_drivers.csv')
+    cells['group'] = cells.group.map({g:i for i,g in enumerate(GROUPS)})
+    for district, rows in cells.groupby('powiat'):
+        drivers[district] = rows[['rel','lang','group','urban','rural',*ALL]].values.tolist()
     identity = pd.read_csv(ROOT/'outputs/validation/area_identity.csv')
     for (district, scope), rows in identity.groupby(['powiat','area']):
         matrix = rows.set_index('scenario').loc[ALL,GROUPS].to_numpy()
@@ -201,7 +206,7 @@ def payload():
         expected = {'city':{'urban'}, 'rural':{'rural'}}.get(row.area_scope, {'urban','rural'})
         if set(split) != expected:
             raise ValueError(f'Missing or unexpected area fits for {row.powiat}')
-        areas.append(dict(name=row.powiat, split=split, region=row.voiv, rings=rings, checks=checks.pop(row.powiat, {}),
+        areas.append(dict(name=row.powiat, drivers=drivers.pop(row.powiat), split=split, region=row.voiv, rings=rings, checks=checks.pop(row.powiat, {}),
                           t11=table11.pop(row.powiat,None), t12=table12.pop(row.powiat,None),
                           x=round(point.x), y=-round(point.y),
                           sums=[int(row[c]) * 10 for c in cols],

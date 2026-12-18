@@ -157,6 +157,8 @@ with sync_playwright() as pw:
         for scenario in range(6):
             p.select_option('#scenario',str(scenario))
             assert total+' people' in p.inner_text('#detail')
+            assert p.locator('#scenarioDrivers').count()==1
+            assert 'undefined' not in p.locator('#scenarioDrivers').text_content()
             assert 'Plurality' in p.inner_text('#detail')
     p.select_option('#displayMode','multiple')
     p.wait_for_function('window.wedges>100')
@@ -173,6 +175,16 @@ with sync_playwright() as pw:
     assert 'no countryside population' in p.inner_text('#detail')
     p.select_option('#modelScope','base')
     assert '261 of 261 districts' in p.inner_text('#status')
+    p.fill('#query','Lwów (miasto)')
+    p.locator('#results button').first.click()
+    p.select_option('#scenario','3')
+    p.locator('#scenarioDrivers summary').click()
+    p.select_option('#scenarioDrivers select','1')
+    explanation = p.inner_text('#scenarioDrivers')
+    assert 'Greek Catholic · Polish' in explanation and '50% → 90%' in explanation
+    assert '+6,338.3' in explanation and '+2.16 percentage points' in explanation
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    p.select_option('#scenario','5')
     p.select_option('#displayMode','plurality')
     p.fill('#query','Augustowski')
     p.locator('#results button').first.click()
@@ -257,8 +269,8 @@ with sync_playwright() as pw:
     for district,expected in [('Oszmiański','80 → 806'),('Wileńsko-Trocki','16,928 rural'), ('Kobryński','607 urban Russian'), ('Łuniniecki','Local (tutejszy)'), ('Wąbrzeski','417 → 1,117')]:
         p.fill('#query',district)
         p.locator('#results button').first.click()
-        p.locator('#detail summary').click()
-        assert expected in p.inner_text('#detail details')
+        p.locator('#detail summary').filter(has_text='Table 12').click()
+        assert expected in p.locator('#detail details').filter(has_text='Table 12').inner_text()
         assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     assert not errors, errors
     browser.close()

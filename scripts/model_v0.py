@@ -590,6 +590,7 @@ def main():
     # Three Warsaw subdivisions have zero population and no margins.
     base = base[base.pop31 > 0]
     cells_out, ident_out, diagnostics, area_rows, area_groups = [], [], [], [], []
+    drivers = []
     for _, row in base.iterrows():
         m, mu, mr = fit_cells(row, cfg, seeds, seeds_u, seeds_r, ptab, town_shares)
         n_split += mu is not None
@@ -632,6 +633,7 @@ def main():
         # split (two censuses' classifications of the same dialects)
         runs = [(sc, sc, ctx) for sc in cfg['scenarios']] + \
                [(f'best_split_{w}', 'best', context(row, cfg, split, w)) for w in ('low', 'high')]
+        weights = {}
         for sc, psc, ctx in runs:
             p = {k: v[psc] for k, v in cfg['params'].items()}
             g = dict.fromkeys(GROUPS, 0.0)
@@ -644,6 +646,8 @@ def main():
                     if m[i, j] <= 0:
                         continue
                     for k, s in assign(r, l, p, ctx).items():
+                        if v2:
+                            weights.setdefault((i,j,k), {})[sc] = s
                         g[k] += m[i, j] * s
                         if separate:
                             town[k] += mu[i,j] * s
@@ -658,6 +662,14 @@ def main():
             for k in GROUPS:
                 ident_out.append({'powiat': row['powiat'], 'voiv': row['voiv'], 'scenario': sc,
                                   'group': k, 'n': g[k]})
+        if v2:
+            for (i,j,k), assigned in weights.items():
+                shares = {sc: assigned.get(sc, 0.) for sc, _, _ in runs}
+                if max(shares.values()) == min(shares.values()):
+                    continue
+                drivers.append(dict(powiat=row.powiat, rel=REL[i], lang=LANG[j], group=k,
+                                    total=m[i,j], urban=mu[i,j] if mu is not None else None,
+                                    rural=mr[i,j] if mr is not None else None, **shares))
     if v2:
         report = pd.DataFrame(diagnostics)
         if report.filter(like='_error').max().max() > .001:
@@ -680,6 +692,11 @@ def main():
         os.makedirs(validation, exist_ok=True)
         area_identity = pd.DataFrame(area_groups).round(6)
         area_identity.to_csv(os.path.join(validation,'area_identity.csv'),index=False)
+        changes = pd.DataFrame(drivers)
+        pooled = changes.powiat.map(scope)
+        for area in ('urban','rural'):
+            changes[area] = changes[area].fillna(changes.total.where(pooled.eq(area), 0.))
+        changes.round(10).to_csv(os.path.join(validation,'scenario_drivers.csv'),index=False)
         national = area_identity.groupby(['scenario','area'])[GROUPS].sum()
         national['population'] = national.sum(axis=1)
         if not np.allclose(national.groupby(level='scenario').population.sum(),base.pop31.sum(),

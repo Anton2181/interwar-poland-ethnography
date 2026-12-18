@@ -29,6 +29,16 @@ Under **1931 · Model scenarios**, the **Model population** selector offers full
 
 The [national area totals](../outputs/validation/area_national.csv) use one row per area and scenario. Summing before whole-person rounding gives 8,731,280 urban and 23,184,499 rural residents, or 31,915,779 in all. The coverage calculation sums district group figures rounded individually, producing a 16-person difference in the central scenario. Each scenario describes the same population.
 
+In **District estimates → 1931 · Model scenarios → Plurality**, select **Compare pluralities across scenarios**. Purple highlights districts where the largest group changes among the five identity estimates. Teal indicates agreement. Grey means the selected population is absent. The map stays fixed when you change the selected scenario. The district table highlights the selection and reports the lead over the second-largest share in percentage points. The census baseline appears separately. The [plurality comparison](../outputs/validation/plurality_changes.csv) records tied groups together with a zero lead. It uses the atlas's whole-person district counts and the six-decimal area estimates.
+
+| Population | Districts with a change | Districts compared |
+|---|---:|---:|
+| Full district | 33 | 261 |
+| Towns | 40 | 254 |
+| Countryside | 30 | 241 |
+
+In 30 districts the full-district plurality stays the same while at least one of the separate populations changes leaders. In Bielski (Bielsk Podlaski), Polish leads district-wide throughout. In towns the lead shifts from Polish under Polish maximum to Jewish in the best estimate. In the countryside Belarusian leads by 0.84 percentage points under minority maximum. Scenario agreement measures sensitivity to the chosen assumptions. It cannot establish the historical accuracy of a plurality.
+
 Open **What changes this estimate?** in a modeled district’s details to inspect the calculation for any group. Best estimate compares with the census baseline. The other scenarios compare with Best estimate. The arrow shows the direction of comparison. In plurality and multiple-group views the panel starts with the group whose count changes most in absolute terms. In single-group view it follows the map selection.
 
 The [scenario contributions](../outputs/validation/scenario_drivers.csv) use the fitted 1931 population in each combination of religion and mother tongue. For each group, multiply the fitted count by the difference in its two assignment weights. Sum those changes to get the change in people. Divide by the population in the selected area and multiply by 100 for percentage points. For example, the model fits 15,845.74 Polish-speaking Greek Catholics in Lwów. Increasing the Ukrainian allocation from 50% to 90% adds 6,338.30 people to the Ukrainian estimate from that cell. Across all cells the Ukrainian share rises by 2.16 percentage points.

@@ -147,9 +147,24 @@ with sync_playwright() as pw:
     p.fill('#query','Augustowski')
     p.locator('#results button').first.click()
     assert 'Plurality' in p.inner_text('#detail')
+    p.check('#comparePlurality')
+    assert '33 change across estimates' in p.inner_text('#status')
+    assert 'Same plurality · 228' in p.inner_text('#pieKey')
+    assert p.locator('#pluralityComparison tr').count()==7
+    p.fill('#query','Brasławski')
+    p.locator('#results button').first.click()
+    assert 'Plurality changes' in p.inner_text('#pluralityComparison')
+    assert 'Belarusian' in p.inner_text('#pluralityComparison')
+    assert '2.77' in p.inner_text('#pluralityComparison')
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    p.fill('#query','Augustowski')
+    p.locator('#results button').first.click()
     for scope, total in [('urban','12,099'),('rural','62,652')]:
+
         p.select_option('#modelScope',scope)
         expected = 254 if scope=='urban' else 241
+        varying = 40 if scope=='urban' else 30
+        assert f'{varying} change across estimates' in p.inner_text('#status')
         assert f'{expected} of 261 districts' in p.inner_text('#status')
         assert 'Countryside' in p.inner_text('#detail > table:first-of-type')
         assert 'Towns' in p.inner_text('#detail > table:first-of-type')
@@ -160,7 +175,9 @@ with sync_playwright() as pw:
             assert p.locator('#scenarioDrivers').count()==1
             assert 'undefined' not in p.locator('#scenarioDrivers').text_content()
             assert 'Plurality' in p.inner_text('#detail')
+    p.uncheck('#comparePlurality')
     p.select_option('#displayMode','multiple')
+    assert p.locator('#comparePlurality').is_hidden()
     p.wait_for_function('window.wedges>100')
     p.select_option('#displayMode','single')
     p.fill('#query','Brasławski')

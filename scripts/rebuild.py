@@ -6,6 +6,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 STEPS = [
     ('model_v0.py', '--v2'),
+    ('plurality_changes.py',),
     ('audit_census_sources.py',),
     ('short_national.py',),
     ('downscale_localities.py',),

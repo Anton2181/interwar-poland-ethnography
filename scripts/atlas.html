@@ -59,6 +59,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <label><input id="balances" type="checkbox" checked style="width:auto;accent-color:#116e68"> Include city remainders (outlined)</label>
 <label>Symbol size<select id="dotSize"><option value="population">By population</option><option value="equal">Equal size</option></select></label>
 <label>Display<select id="displayMode"><option value="single">Single group share</option><option value="plurality">Plurality · largest group</option><option value="multiple">Multiple groups · pie charts</option></select></label>
+<label hidden><input id="comparePlurality" type="checkbox" style="width:auto;accent-color:#116e68"> Compare pluralities across scenarios</label>
 <div id="multi" hidden><b>Groups to show</b> <button id="allGroups">Select all</button>
 <div id="choices"></div><small>Each slice shows a share of the whole population. Zoom in for detail.</small></div>
 </div>
@@ -96,6 +97,39 @@ async function start(){
  const thematic=()=>['points','areas'].includes(layer.value);
  const multiple=()=>thematic()&&mode.value==='multiple';
  const plurality=()=>thematic()&&mode.value==='plurality';
+ const changeToggle=el('comparePlurality');
+ const compareLeaders=()=>layer.value==='areas'&&source==='model'&&plurality()&&changeToggle.checked;
+ const changeColors={same:'#217971',varies:'#794698',baseline_only:'#ca7525'};
+ const changeLabels={same:'Same plurality',varies:'Plurality changes',baseline_only:'Only baseline differs'};
+ function compareArea(a){
+  const rows=scenarios.map((scenario,i)=>{
+   const values=a.sums.slice(i*n,(i+1)*n);
+   const top=leaders(values),ordered=[...values].sort((a,b)=>b-a);
+   return {scenario,leader:top.map(k=>groups[k]).join(' / '),
+           margin:100*(ordered[0]-ordered[1])/values.reduce((x,y)=>x+y,0)};
+  });
+  const estimates=new Set(rows.filter(r=>r.scenario!=='literal').map(r=>r.leader));
+  const baseline=rows.find(r=>r.scenario==='literal');
+  const status=estimates.size>1?'varies':estimates.has(baseline.leader)?'same':'baseline_only';
+  return {status,rows};
+ }
+ function comparisonTable(a){
+  const {status,rows}=a.comparison;
+  const panel=add(detail,'details','');
+  panel.id='pluralityComparison';
+  panel.open=compareLeaders();
+  add(panel,'summary',changeLabels[status]+' · compare scenarios').style.cursor='pointer';
+  add(panel,'p','The lead is the difference between the two largest shares in percentage points. The census baseline is shown separately from the five identity estimates.');
+  const table=add(panel,'table',''),head=add(table,'tr','');
+  for(const label of ['Scenario','Plurality','Lead (pp)'])add(head,'th',label);
+  for(const [i,r] of rows.entries()){
+   const row=add(table,'tr','');
+   if(i===+scenario.value)row.style.background='#dceee6';
+   add(row,'td',titles[r.scenario]);add(row,'td',r.leader);
+   add(row,'td',r.margin>0&&r.margin<.01?'<0.01':r.margin.toFixed(2));
+  }
+  add(panel,'small','Agreement across scenarios describes sensitivity to assumptions. It does not measure historical accuracy.');
+ }
  function leaders(values){
   const max=Math.max(...values);
   return values.flatMap((v,i)=>v===max&&max>0?[i]:[]);
@@ -365,7 +399,9 @@ async function start(){
   key.replaceChildren();
   enabled=boxes.flatMap((b,i)=>b.checked?[i]:[]);
   boxes.forEach(b=>b.disabled=b.checked&&enabled.length===1);
-  if(plurality()){
+  const compareAvailable=district&&!historic&&plurality();
+  changeToggle.parentElement.hidden=!compareAvailable;
+  if(plurality()&&!compareLeaders()){
    short.forEach((g,i)=>swatch(add(key,'div',''),palette[i],g));
    swatch(add(key,'div',''),tie,'Tie');
   }
@@ -388,6 +424,10 @@ async function start(){
    p.bin=Math.min(4,Math.floor(5*p.sums[offset+Number(group.value)]/p.total))||0;
    const top=plurality()?leaders(p.sums.slice(offset,offset+n)):[];
    p.color=plurality()?(top.length===1?palette[top[0]]:tie):colors[p.bin];
+   if(compareAvailable&&p.total){
+    p.comparison=compareArea(p);
+    if(compareLeaders())p.color=changeColors[p.comparison.status];
+   }
    if(pies){
     p.slices=[];let rest=p.total;
     for(const i of enabled){
@@ -420,6 +460,16 @@ async function start(){
    if(split){
     el('status').textContent+=' · '+modelScope.selectedOptions[0].textContent;
     el('key').textContent+=' · '+modelScope.selectedOptions[0].textContent;
+   }
+   if(compareLeaders()){
+    for(const [status,label] of Object.entries(changeLabels)){
+     const count=areas.filter(a=>a.total&&a.comparison.status===status).length;
+     if(count)swatch(add(key,'div',''),changeColors[status],label+' · '+count);
+    }
+    const varying=areas.filter(a=>a.total&&a.comparison.status==='varies').length;
+    el('status').textContent+=' · '+varying+' change across estimates';
+    el('key').textContent='Plurality comparison · '+modelScope.selectedOptions[0].textContent;
+    el('note').textContent='Five identity estimates · select a district for margins';
    }
    if(regional)el('key').textContent+=' · '+scope.selectedOptions[0].textContent;
   }
@@ -546,6 +596,7 @@ async function start(){
   if(source==='trial')add(detail,'p',census.trial.proxy.includes(meta[record??ids[0]][1])?'Religious proxy used for Yiddish and Hebrew.':'Population and Polish constraints only.');
   const top=leaders(sums);
   if(plurality()&&top.length)add(detail,'p',(top.length>1?'Tie':'Plurality')+' · '+top.map(i=>groups[i]).join(' / ')+' · '+(100*sums[top[0]]/total).toFixed(1)+'%');
+  if(selected.path&&source==='model'&&plurality())comparisonTable(selected);
   const table=add(detail,'table',''),head=add(table,'tr','');
   for(const label of ['Group','Count','Share'])add(head,'th',label);
   groups.forEach((g,k)=>{const row=add(table,'tr','');if(plurality()?top.includes(k):multiple()?enabled.includes(k):k===+group.value)row.style.background='#dceee6';
@@ -765,7 +816,7 @@ async function start(){
   query.oninput();update();
  };
  checkGroup.onchange=()=>{configureChecks();update()};
- modelScope.onchange=scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
+ changeToggle.onchange=modelScope.onchange=scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
 }
 start().catch(e=>el('status').textContent='Unable to load the atlas. Use a current browser. '+e.message);
 </script></html>

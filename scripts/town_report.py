@@ -45,6 +45,27 @@ def render(text):
         replace(r'^\| '+label+r' \|.*$',
                 f'| {label} | {rows.original_gap_pp.mean():.2f} | {rows.trial_gap_pp.mean():.2f} | '
                 f'{improved} of {len(rows)} | {rows.changed_leaders.sum()} |')
+    by_district = calibration.set_index('powiat')
+    for district in ('Horochowski','Krzemieniecki','Lubomelski','Rówieński'):
+        gap = by_district.loc[district.upper(),'change_pp']
+        replace(district+r' \([+-][\d.]+\)', f'{district} ({gap:+.2f})')
+    town = by_district.loc['KOBRYŃSKI']
+    trial = population.set_index('powiat').loc['KOBRYŃSKI']
+    replace(r'The original prediction is .*? and the trial gives\n.*? people to Kobryń',
+            f'The original prediction is {town.original_jew:.2f}% and the trial gives\n'
+            f'{town.revised_jew:.2f}%. The model assigns {town.mapped_town_pop:,.0f} people to Kobryń')
+    replace(r'In Kobryń the original mapped urban population was .*? published\. Correcting .*? published\.',
+            f'In Kobryń the original mapped urban population was {trial.original_population:,.0f} against '
+            f'{trial.town_population:,.0f} published. Correcting population and Polish gave '
+            f'{trial.population_jew:.2f}% Yiddish and Hebrew. The proxy gave {trial.trial_jew:.2f}% '
+            f'against {trial.observed_jew:.2f}% published.')
+    local = identity[identity.powiat.eq('KOBRYŃSKI')].set_index('area')
+    urban, rural = local.loc['urban'], local.loc['rural']
+    replace(r'In Kobryński, .*? against the district model.s [\d,]+\.',
+            f'In Kobryński, the urban gap changes from {urban.original_gap_pp:.2f} to '
+            f'{urban.trial_gap_pp:.2f} points and the rural gap from {rural.original_gap_pp:.2f} '
+            f'to {rural.trial_gap_pp:.2f}. The mapped town population remains {urban.mapped:,.1f} '
+            f"against the district model's {urban.model:,.0f}.")
     return text
 
 

@@ -116,6 +116,7 @@ def tables():
         'ocr_review': OUT / 'coverage/ocr_review.csv',
         'district_review': OUT / 'coverage/district_review.csv',
         'wikidata_coordinates': ROOT / 'config/wikidata_coordinates.csv',
+        'shared_relocations': ROOT / 'config/shared_relocations.csv',
         'prng_relocations': ROOT / 'config/prng_relocations.csv',
         'prng_coordinates': ROOT / 'config/prng_coordinates.csv',
         'neighbour_coordinates': ROOT / 'config/neighbour_coordinates.csv',

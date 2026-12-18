@@ -252,6 +252,12 @@ def payload():
                                        origin=f'{r.powiat_1921} · {r.gmina}', **link))
     review = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv').fillna('')
     details = {r.name+'|'+r.qid:[r.ukrainian,r.page,int(r.row),r.evidence] for r in review.itertuples()}
+    for r in pd.read_csv(ROOT/'config/shared_relocations.csv').fillna('').itertuples():
+        evidence = (f'Provisional relocation from a shared point. {int(r.agree)} of five nearby exact matches '
+                    f'agree on the historical municipality and district. None agreed at the earlier point.')
+        if r.register:
+            evidence += f' Polish register {r.register} is {r.register_m:.0f} m from the adopted location.'
+        details[r.name+'|'+r.qid] = [r.modern,r.page,int(r.row),evidence]
     for r in pd.read_csv(ROOT/'config/ocr_villages.csv').fillna('').itertuples():
         reason = 'exact normalised match' if not r.edits else 'one letter changed, added or removed'
         evidence = (f'Provisional location from the 1921 label “{r.label_ocr}” ({reason}). '

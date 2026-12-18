@@ -11,6 +11,7 @@ STEPS = [
     ('short_national.py',),
     ('downscale_localities.py',),
     ('settlement_plurality.py',),
+    ('shared_origins.py',),
     ('audit_settlements.py',),
     ('check_town_rows.py',),
     ('check_seat_allocations.py',),

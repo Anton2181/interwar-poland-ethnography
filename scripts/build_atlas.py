@@ -169,10 +169,20 @@ def payload():
     meta = frame[['name', 'powiat', 'voiv', 'quality', 'kind', 'gmina', 'qid']].fillna('').values.tolist()
     # Deciperson units preserve the CSV's precision without floating-point labels.
     counts = np.rint(values * 10).astype(int).tolist()
+    shared = {}
+    origins = pd.read_csv(ROOT/'outputs/validation/shared_origins.csv',dtype={'records':str})
+    for r in origins.itertuples():
+        ids = [int(i)-1 for i in r.records.split('|')]
+        label = f'{r.label} ({r.vol})' if r.level=='district' else r.label
+        shared.setdefault(r.first_record-1,[]).append([r.level,label,ids])
     positions = []
     for (x, y), ids in frame.groupby(['x', 'y'], sort=False).indices.items():
         if len(ids)>1 and frame.quality.iloc[ids].eq('city remainder').any():
             raise ValueError('City remainder overlaps another point')
+        if ids[0] in shared:
+            members = sorted(i for _,_,subset in shared[ids[0]] for i in subset)
+            if members != ids.tolist():
+                raise ValueError('Shared location audit is out of date')
         positions.append([x, -y, ids.tolist()])
     boundaries = gpd.read_file(DATA / 'powiats_1934.gpkg').to_crs(3035).dropna(subset=['voiv'])
     paths = []
@@ -251,7 +261,7 @@ def payload():
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
     params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
     return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
-                meta=meta, counts=counts, positions=positions, paths=paths)
+                meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 
 
 if __name__ == '__main__':

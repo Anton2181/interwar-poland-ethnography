@@ -47,6 +47,12 @@ At <!--coverage:varying_combined_only-->189<!--/--> shared positions the combine
 
 The [settlement comparison](../outputs/validation/settlement_plurality.csv) gives the one-based first record, coordinates in EPSG:3035 and group codes for all six scenarios. Vertical bars separate tied leaders. `varying_records` counts individual records with changes among the five identity estimates. `different_leader_records` counts records whose leader differs from the combined point in at least one of the six scenarios.
 
+### Checking records with different historical labels
+
+The [shared location audit](../outputs/validation/shared_origins.csv) finds <!--coverage:district_labels-->3,587<!--/--> positions that combine different 1921 district labels and another <!--coverage:municipal_labels-->3,404<!--/--> with different named municipalities in the same district. In the best estimate, the leading group differs between these sets of records at <!--coverage:origin_best-->1,540<!--/--> positions. Across all six scenarios, <!--coverage:origin_any-->2,024<!--/--> positions show such a difference in at least one scenario. The atlas expands the comparison automatically when the selected scenario has different leaders.
+
+The audit groups records by source volume and normalized district name first. Within a single district it checks municipality names only if every row has a usable label. Town headings and numbered sections such as `II. Gminy` do not identify individual municipalities. Records without 1921 counts are excluded. Each row gives the one-based atlas record numbers, the original population and the estimated leaders for just those records. The group totals describe only records at that coordinate. A discrepancy can arise from transcription, reused names, or approximate coordinates. The audit makes no geographic corrections.
+
 ### Explaining district estimates
 
 Open **What changes this estimate?** in a modeled district’s details to inspect the calculation for any group. Best estimate compares with the census baseline. The other scenarios compare with Best estimate. The arrow shows the direction of comparison. In plurality and multiple-group views the panel starts with the group whose count changes most in absolute terms. In single-group view it follows the map selection.

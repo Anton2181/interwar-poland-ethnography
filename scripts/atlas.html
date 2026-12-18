@@ -85,7 +85,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,positions,paths,areas,references,register,registerOCR,review}=await new Response(stream).json();
+ const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -112,6 +112,29 @@ async function start(){
   const baseline=rows.find(r=>r.scenario==='literal');
   const status=estimates.size>1?'varies':estimates.has(baseline.leader)?'same':'baseline_only';
   return {status,rows};
+ }
+ function showOrigins(rows){
+  const level=rows[0][0]==='district'?'district':'municipality';
+  const results=rows.map(([,label,ids])=>{
+   const counts=Array.from({length:n},(_,k)=>ids.reduce((sum,id)=>sum+modelCounts[id][offset+k],0));
+   return {label,ids,pop:counts.reduce((x,y)=>x+y,0)/10,leader:leaders(counts).map(i=>groups[i]).join(' / ')};
+  });
+  const differs=new Set(results.map(r=>r.leader)).size>1;
+  const panel=add(detail,'details','');
+  panel.id='sharedOrigins';
+  panel.open=differs;
+  add(panel,'summary','Different 1921 '+level+' labels'+(differs?' · pluralities differ':'')).style.cursor='pointer';
+  add(panel,'p','The map combines these records at one coordinate. The labels may reflect approximate locations or transcription errors. Each row covers only the records here.');
+  const table=add(panel,'table',''),head=add(table,'tr','');
+  for(const s of ['1921 '+level,'1931 est.','Plurality'])add(head,'th',s);
+  for(const r of results){
+   const tr=add(table,'tr','');
+   if(r.ids.includes(record))tr.style.background='#dceee6';
+   const label=add(tr,'td',r.label);
+   add(label,'div',r.ids.map(i=>'#'+(i+1)).join(', ')).style.fontSize='11px';
+   add(tr,'td',fmt(r.pop));add(tr,'td',r.leader);
+  }
+  add(panel,'small','Estimates use '+titles[scenarios[scenario.value]]+'. The highlighted row contains the selected record, if any.');
  }
  function comparisonTable(values){
   const {status,rows}=compareCounts(values);
@@ -600,6 +623,7 @@ async function start(){
   if(source==='trial')add(detail,'p',census.trial.proxy.includes(meta[record??ids[0]][1])?'Religious proxy used for Yiddish and Hebrew.':'Population and Polish constraints only.');
   const top=leaders(sums);
   if(plurality()&&top.length)add(detail,'p',(top.length>1?'Tie':'Plurality')+' · '+top.map(i=>groups[i]).join(' / ')+' · '+(100*sums[top[0]]/total).toFixed(1)+'%');
+  if(source==='model'&&!selected.path&&shared[ids[0]])showOrigins(shared[ids[0]]);
   if(source==='model'&&plurality())comparisonTable(values);
   const table=add(detail,'table',''),head=add(table,'tr','');
   for(const label of ['Group','Count','Share'])add(head,'th',label);

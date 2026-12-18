@@ -138,6 +138,11 @@ with sync_playwright() as pw:
     p.fill('#query','Podratowiec')
     p.locator('#results button').first.click()
     assert 'selected record' in p.inner_text('#pluralityComparison')
+    assert 'pluralities differ' in p.inner_text('#sharedOrigins')
+    assert 'Czarna Wieś' in p.inner_text('#sharedOrigins')
+    assert 'Zabłudów' in p.inner_text('#sharedOrigins')
+    assert p.locator('#sharedOrigins tr').count()==3
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
     assert 'Plurality changes' not in p.inner_text('#pluralityComparison')
     p.select_option('[aria-label="Records at this point"]','')
     assert 'Plurality changes' in p.inner_text('#pluralityComparison')

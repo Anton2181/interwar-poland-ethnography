@@ -23,8 +23,13 @@ def figures():
     comparison = pd.read_csv(ROOT/'outputs/validation/settlement_plurality.csv')
     if len(comparison) != len(points) or comparison.records.sum() != len(frame):
         raise ValueError('Plurality comparison does not match settlement export')
+    origins = pd.read_csv(ROOT/'outputs/validation/shared_origins.csv').drop_duplicates('first_record')
     varies = comparison.status.eq('varies')
     numbers = {
+        'district_labels': origins.level.eq('district').sum(),
+        'municipal_labels': origins.level.eq('municipality').sum(),
+        'origin_best': origins.best_differs.sum(),
+        'origin_any': origins.any_differs.sum(),
         'varying_points': varies.sum(),
         'varying_shared': (varies & comparison.records.gt(1)).sum(),
         'varying_combined_only': (varies & comparison.varying_records.eq(0)).sum(),

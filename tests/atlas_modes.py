@@ -75,6 +75,11 @@ with sync_playwright() as pw:
     for label in ('Rześniówka','Rzeszniówka'):
         p.fill('#query',label)
         assert 'Rzeszniówka' in p.inner_text('#results')
+    p.fill('#query','Q2621918')
+    p.locator('#results button').first.click()
+    assert 'BRASŁAWSKI' in p.inner_text('#detail')
+    assert 'Earlier match to Rudoye' in p.inner_text('#detail')
+    assert 'p-049 · row 38' in p.inner_text('#detail')
     p.fill('#query','Muchówka')
     p.locator('#results button').filter(has_text='Tymienica (Muchówka)').first.click()
     assert 'p-065 · row 53' in p.inner_text('#detail')

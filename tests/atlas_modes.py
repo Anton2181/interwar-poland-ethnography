@@ -80,6 +80,18 @@ with sync_playwright() as pw:
     assert 'Załuże' in p.inner_text('#detail')
     assert 'KRZEMIENIECKI' in p.inner_text('#detail')
     assert 'Provisional relocation from a shared point' in p.inner_text('#detail')
+    sources = set()
+    for i in range(2):
+        p.fill('#query','Q11818771')
+        assert p.locator('#results button').count() == 2
+        p.locator('#results button').nth(i).click()
+        text = p.inner_text('#detail')
+        assert 'SOKALSKI' in text
+        sources.update(label for label in ('p-058 · row 43','p-059 · row 54') if label in text)
+    assert len(sources) == 2
+    p.fill('#query','Knihinin-Kolonja')
+    p.locator('#results button').first.click()
+    assert 'City centre proxy' in p.inner_text('#detail')
     p.fill('#query','Тучин')
     p.locator('#results button').first.click()
     assert 'Tuczyn' in p.inner_text('#detail')

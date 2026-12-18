@@ -47,17 +47,17 @@ boundaries, population changes and category definitions.
 
 **CC BY-NC 4.0.** These comparisons adapt kavryn’s transcription of Kubijovyč cited above. The historical estimates stay outside the main atlas, GIS and model inputs. Run `python scripts/galicia_trial.py` after regenerating the identity trial and community crosswalk. The model rebuild refreshes the two comparison CSVs in this research folder.
 
-We compare the 1931 central estimate and [identity allocation trial](../../docs/TOWN_CALIBRATION.md#identity-allocation-trial) with 1939 shares. The candidate pairs use unique normalised names in the same district, matching town or rural classification and modern reference positions within 2 km. Where both records have Wikidata identifiers they must agree. We use only unflagged community rows inside the author's region. A shared modern reference cannot prove unchanged historical boundaries. The 144 pairs cover Brzozowski, Gorlicki, Podhajecki, Sokalski and Stryjski. Only five are towns.
+We compare the 1931 central estimate and [identity allocation trial](../../docs/TOWN_CALIBRATION.md#identity-allocation-trial) with 1939 shares. The candidate pairs use unique normalised names in the same district, matching town or rural classification and modern reference positions within 2 km. Where both records have Wikidata identifiers they must agree. We use only unflagged community rows inside the author's region. A shared modern reference cannot prove unchanged historical boundaries. The 141 pairs cover Brzozowski, Gorlicki, Podhajecki, Sokalski and Stryjski. Only five are towns.
 
 The stricter sample drops marked rows, limits distance to 1 km and requires the 1939 population to be between 80% and 125% of the modelled 1931 population. The exact subset also requires location quality `exact` in the 1921 geocoder. Both subsets contain only rural communities. These filters change sample composition and do not establish population continuity.
 
 | Sample | Communities | Jewish | Polish | Ukrainian |
 |---|---:|---:|---:|---:|
-| All | 144 | 1.83 → 1.81 | 16.53 → 16.35 | 9.99 → 9.92 |
-| Stricter | 89 | 0.89 → 0.87 | 12.56 → 12.73 | 7.12 → 7.24 |
-| Stricter with exact location match | 65 | 0.87 → 0.87 | 10.96 → 10.92 | 6.84 → 6.91 |
+| All | 141 | 1.85 → 1.84 | 15.88 → 15.69 | 9.48 → 9.40 |
+| Stricter | 88 | 0.91 → 0.90 | 12.16 → 12.34 | 7.00 → 7.13 |
+| Stricter with exact location match | 65 | 0.89 → 0.89 | 11.01 → 10.98 | 6.92 → 7.00 |
 
-Each entry shows the original and trial mean absolute difference in percentage points. Each community has equal weight. Polish includes the author's Polish colonists and Ukrainian includes Polish-speaking Ukrainians. Latynnyky remain separate in this table. The CSV also tests adding them to each group separately. These alternatives cannot be summed. Including them in the Polish comparison changes the all-community gap to 8.796 → 8.810 points, a larger effect from category definitions than from the allocation method.
+Each entry shows the original and trial mean absolute difference in percentage points. Each community has equal weight. Polish includes the author's Polish colonists and Ukrainian includes Polish-speaking Ukrainians. Latynnyky remain separate in this table. The CSV also tests adding them to each group separately. These alternatives cannot be summed. Including them in the Polish comparison changes the all-community gap to 8.160 → 8.174 points, a larger effect from category definitions than from the allocation method.
 
 The differences span eight years, changes in population and the author's classification choices. The modern gazetteer also contributes to both sides of the geographic comparison. This evidence does not justify replacing the central scenario.
 
@@ -67,20 +67,20 @@ The differences span eight years, changes in population and the author's classif
 
 ![Polish and Ukrainian share differences in the central and minority-maximum scenarios](scenario_gaps.png)
 
-This extension uses the same source and CC BY-NC 4.0 terms as the identity trial comparison. It includes 1,400 candidate pairs in 54 districts, of which 46 are towns. The matching criteria above apply, with town status taken from the historical gazetteer section and type. We require a positive 1921 population and a town or rural municipality entry. The stricter sample has 933 records, including 681 with exact location matches. Modern identifiers and names can be shared across historical sources and do not guarantee identical boundaries.
+This extension uses the same source and CC BY-NC 4.0 terms as the identity trial comparison. It includes 1,396 candidate pairs in 54 districts, of which 46 are towns. The matching criteria above apply, with town status taken from the historical gazetteer section and type. We require a positive 1921 population and a town or rural municipality entry. The stricter sample has 931 records, including 680 with exact location matches. Modern identifiers and names can be shared across historical sources and do not guarantee identical boundaries.
 
 For each named group the lower share excludes Latynnyky. The upper share includes them for Polish or Ukrainian only, evaluated separately. A model share inside this interval has zero outside gap. Otherwise the gap is its distance to the nearer endpoint. For example, a 40% model estimate against a 1939 interval of 20–32% has a positive gap of eight percentage points. The two upper endpoints cannot be used together as a population breakdown. The Jewish comparison uses a single share.
 
 | Scenario | Polish mean absolute outside gap | Ukrainian | Jewish |
 |---|---:|---:|---:|
-| Census baseline | 14.55 | 13.68 | 2.02 |
-| Polish maximum | 15.90 | 15.27 | 2.22 |
-| Central | 9.14 | 9.58 | 1.09 |
-| Minority maximum | 5.61 | 6.04 | 1.07 |
-| Low Ukrainian split | 9.14 | 9.58 | 1.09 |
-| High Ukrainian split | 9.14 | 9.58 | 1.09 |
+| Census baseline | 14.48 | 13.61 | 2.01 |
+| Polish maximum | 15.84 | 15.21 | 2.21 |
+| Central | 9.06 | 9.51 | 1.09 |
+| Minority maximum | 5.54 | 5.98 | 1.07 |
+| Low Ukrainian split | 9.06 | 9.51 | 1.09 |
+| High Ukrainian split | 9.06 | 9.51 | 1.09 |
 
-All units are percentage points with equal weight per matched community. The CSV also reports the absolute gap at each endpoint, mean signed outside gap, mean of district averages and a mean weighted by 1939 population. The central scenario's signed gaps are +8.56 for Polish and −9.04 for Ukrainian. On the stricter sample its mean absolute gaps are 8.66 and 9.13, versus 5.32 and 5.79 for minority maximum. These comparisons describe agreement with one later account. They cannot determine which scenario best represents 1931.
+All units are percentage points with equal weight per matched community. The CSV also reports the absolute gap at each endpoint, mean signed outside gap, mean of district averages and a mean weighted by 1939 population. The central scenario's signed gaps are +8.48 for Polish and −8.98 for Ukrainian. On the stricter sample its mean absolute gaps are 8.59 and 9.06, versus 5.26 and 5.74 for minority maximum. These comparisons describe agreement with one later account. They cannot determine which scenario best represents 1931.
 
 Run `python scripts/galicia_scenarios.py` after updating the source crosswalk or the settlement model. All derived files stay in this noncommercial research directory.
 
@@ -90,19 +90,19 @@ Run `python scripts/galicia_scenarios.py` after updating the source crosswalk or
 
 ![Galicia comparison including village and estate pairs](expanded_gaps.png)
 
-The original 1,400 pairs cover 2,121,185 people, or 36.42% of the population in the 3,754 community rows. Each unmatched row has one reason, the first failed check. Several checks can fail at once. The Ukrainian share in the 1939 source is 66.60% among matched communities and 62.96% among unmatched ones. The corresponding Polish shares are 14.47% and 17.27%. These population-weighted figures count Latynnyky separately.
+The original 1,396 pairs cover 2,114,585 people, or 36.31% of the population in the 3,754 community rows. Each unmatched row has one reason, the first failed check. Several checks can fail at once. The Ukrainian share in the 1939 source is 66.53% among matched communities and 63.01% among unmatched ones. The corresponding Polish shares are 14.50% and 17.25%. These population-weighted figures count Latynnyky separately.
 
-Of 931 cases with multiple mapped records sharing a name, 725 qualify for a separate aggregation across 44 districts. Each has one village municipality and one estate. Both must agree with the normalised municipal index name, lie within 2 km of the reference location and have no conflicting Wikidata identifier. Their summed 1921 population must match a unique rural index entry for that district, province and name. For example, Hroszówka's village and estate entries contain 446 and 10 people. The index lists 456 on its later boundaries. This improves comparability without proving the 1939 community kept those boundaries.
+Of 977 cases with multiple mapped records sharing a name, 767 qualify for a separate aggregation across 44 districts. Each has one village municipality and one estate. Both must agree with the normalised municipal index name, lie within 2 km of the reference location and have no conflicting Wikidata identifier. Their summed 1921 population must match a unique rural index entry for that district, province and name. For example, Hroszówka's village and estate entries contain 446 and 10 people. The index lists 456 on its later boundaries. This improves comparability without proving the 1939 community kept those boundaries.
 
-In `estate_pairs.csv`, `pop21` is the combined count and `pop21_estate` is the estate component. The script sums the two model records before calculating shares. The original sample and added pairs are disjoint. The expanded 2,125 communities cover 3,182,855 people, or 54.65% of the community population. All 725 additions are rural. The matched town sample still omits major cities including Lwów.
+In `estate_pairs.csv`, `pop21` is the combined count and `pop21_estate` is the estate component. The script sums the two model records before calculating shares. The original sample and added pairs are disjoint. The expanded 2,163 communities cover 3,221,865 people, or 55.32% of the community population. All 767 additions are rural. The matched town sample still omits major cities including Lwów.
 
 | Sample | Central Polish gap | Central Ukrainian gap | Central Jewish gap |
 |---|---:|---:|---:|
-| Original pairs | 9.14 | 9.58 | 1.09 |
-| Village and estate pairs | 10.12 | 10.92 | 1.13 |
-| Expanded | 9.48 | 10.04 | 1.11 |
+| Original pairs | 9.06 | 9.51 | 1.09 |
+| Village and estate pairs | 10.01 | 10.89 | 1.20 |
+| Expanded | 9.40 | 10.00 | 1.13 |
 
-Values are mean absolute outside gaps in percentage points as defined above. The wider sample shows slightly larger differences. Minority maximum still has smaller mean gaps for Polish (5.76) and Ukrainian (6.29). Results describe the matched communities only. Run `python scripts/galicia_coverage.py` after the six-scenario comparison. These derived outputs retain the same CC BY-NC 4.0 terms.
+Values are mean absolute outside gaps in percentage points as defined above. The wider sample shows slightly larger differences. Minority maximum still has smaller mean gaps for Polish (5.69) and Ukrainian (6.26). Results describe the matched communities only. Run `python scripts/galicia_coverage.py` after the six-scenario comparison. These derived outputs retain the same CC BY-NC 4.0 terms.
 
 ## Whole-town comparisons including Lwów
 

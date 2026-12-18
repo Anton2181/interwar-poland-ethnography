@@ -27,7 +27,10 @@ class CombinedIndex(unittest.TestCase):
                 parts = raw.loc[keys]
                 self.assertTrue(parts.powiat.eq(r.powiat).all())
                 self.assertEqual('|'.join(parts.name),r.names)
-                self.assertCountEqual(parts.kind, ['gmina']+(['estate'] if r.section=='rural' else ['town']*(len(keys)-1)))
+                if r.section == 'rural':
+                    self.assertCountEqual(parts.kind, ['gmina','estate'])
+                else:
+                    self.assertIn(sorted(parts.kind), [['estate','town'],['gmina','town'],['gmina','town','town']])
                 hit = index.loc[[(3,vol,r.index_unit,r.section,r.index_page,r.index_name)]]
                 self.assertEqual(len(hit),1)
                 self.assertEqual(hit.pop31.item(),r.pop31)

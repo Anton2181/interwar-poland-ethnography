@@ -124,7 +124,9 @@ def apply_combined(loc, q, out):
     rows = loc.loc[loc.vol.isin(ledger.vol), ['vol', 'page', 'row']]
     by_source = rows.groupby(['vol', 'page', 'row']).groups
     assigned = out.groupby(['part', 'unit', 'section', 'gmina']).groups
-    for r in ledger.itertuples():
+    # Resolve town estates first. A fuzzy rural match can otherwise claim a
+    # different village (Kozowa estate and Kozówka village in Brzeżany).
+    for r in ledger.sort_values('section', ascending=False).itertuples():
         ids = []
         for source in r.source.split('|'):
             page, row = source.split('/')
@@ -140,6 +142,11 @@ def apply_combined(loc, q, out):
                 continue
             if loc.loc[ids, 'pop'].tolist() != list(map(int, r.population.split('|'))):
                 continue
+            for i in ids:
+                previous = tuple(out.loc[i, ['part', 'unit', 'section', 'gmina']])
+                if previous in assigned:
+                    assigned[previous] = assigned[previous].drop(i)
+            assigned[target] = pd.Index(ids)
             out.loc[ids, :] = [*target, r.pop21, r.pop31, 'combined index']
 
 

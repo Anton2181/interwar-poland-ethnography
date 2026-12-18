@@ -61,6 +61,7 @@ STEPS = [
     ('regional_table12.py',),
     ('urban_source_sensitivity.py',),
     ('map_wilno.py',),
+    ('municipal_points.py',),
     ('build_atlas.py',),
     ('build_geopackage.py',),
     ('coverage_guide.py',),

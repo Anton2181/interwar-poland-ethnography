@@ -926,7 +926,7 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 39 attribute tables.
+The file contains seven spatial layers and 39 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
@@ -943,6 +943,7 @@ The file contains six spatial layers and 39 attribute tables.
 | settlements | <!--coverage:records-->66,261<!--/--> point records | Filter on `point_type` to separate settlements, gmina seats, city centres and city remainders. `record` links to the atlas and district review. `records_here` counts coincident points. |
 | districts | 261 model areas | Join by `powiat`. Compare `best_pop` with `mapped` and `mapped_pct`. Urban benchmark columns are empty outside the evaluation sample. |
 | silesia | 322 municipal seats | Compare 1910 language counts, 1921 votes and 1930 election counts separately. See the [plebiscite](plebiscite1921.md) and [election](sejm_slaski1930.md) notes for definitions. |
+| municipal_points | 10,540 provisional municipal returns | Join to municipal_index on index_row. [Approximate locations](gmin1931.md) may overlap. |
 | wilno_reference, wilno_1921_review, wilno_municipalities | Wilno reference points, historical leads and municipal seats | Keep these overlapping layers separate from the population estimates. |
 
 Use `group_codes` for field suffixes. For example, `best_ukr` is the

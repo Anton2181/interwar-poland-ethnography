@@ -131,13 +131,16 @@ def tables():
         'town_row_review': OUT / 'coverage/town_row_review.csv',
     }.items():
         yield layer, pd.read_csv(path, low_memory=False)
-    yield 'municipal_index', pd.concat([
-        pd.read_csv(DATA / f'gmin1931/gminy_cz{i}.csv').assign(part=i) for i in (1, 2, 3)])
+    index = pd.read_csv(OUT/'coverage/municipal_points.csv')
+    yield 'municipal_index', index.drop(columns=['x','y']).rename(columns={'source_y':'y'})
+    d = index.dropna(subset=['qid'])
+    yield 'municipal_points', gpd.GeoDataFrame(d,geometry=gpd.points_from_xy(d.x,d.y),crs=CRS)
     for number in (10, 11, 12):
         yield f'census_table_{number}', pd.concat([
             pd.read_csv(f) for f in sorted((DATA / f'tabl{number}').glob('*.csv'))])
     yield 'group_codes', pd.DataFrame({'code': GROUPS, 'label': [GROUP_NAMES[g] for g in GROUPS]})
     yield 'source_notes', pd.DataFrame([
+        ('municipal_points', 'Provisional GUS aggregates on 1932 boundaries. Approximate modern Wikidata locations via Geomelon, CC0. Do not add to settlement estimates.'),
         ('wilno_municipalities', 'GUS municipal index part 1, printed populations. GeoNames seats (CC BY 4.0). Overlaps settlement estimates.'),
         ('wilno_reference', 'Modern Wikidata places via Geomelon 1.0.0, CC0. No historical population inferred.'),
         ('wilno_1921_review', 'GUS 1921 gazetteer locations inside four 1934 district polygons. Border assignments unverified. Do not add to estimates.'),

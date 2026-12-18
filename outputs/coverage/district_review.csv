@@ -92,7 +92,6 @@ label_variant,0.0,pomorskie,Brodnica,Polskie Brzozie,906.0,rural,exact,BRODNICKI
 near_boundary,2.64,pomorskie,Wejherowo,Linja,884.0,rural,exact,MORSKI,morski,kartuski,2,76,40438
 near_boundary,0.58,poznanskie,Pleszew,Sobótka,878.0,manor,exact,OSTROWSKI (OSTRÓW WIELKOPOLSKI),ostrowski,jarocinski,2,28,43193
 near_boundary,0.9,pomorskie,Lubawa,Ciche,876.0,rural,fuzzy,BRODNICKI,brodnicki,lubawski,2,79,39789
-check_location,8.1,tarnopolskie,Podhajce,Korzowa,875.0,rural,exact,BRZEŻAŃSKI,brzezanski,podhajecki,3,77,47140
 label_variant,0.0,stanislawowskie,Nadwórna,Łuh,864.0,rural,exact,NADWÓRNIAŃSKI,nadwornianski,nodwornianski,3,65,45728
 label_variant,0.0,stanislawowskie,Bohorodczany,Krzywiec,863.0,rural,fuzzy,NADWÓRNIAŃSKI,nadwornianski,nodwornianski,3,65,45287
 near_boundary,1.79,lwowskie,Krosno,Wrocanka,849.0,rural,exact,JASIELSKI,jasielski,krosnienski,3,43,29717

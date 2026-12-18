@@ -2069,7 +2069,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 34,19.0,PODHAJECKI,Jabłonówka,rural,60,770,True,matched,1.0,47138.0,Jabłonówka,reviewed gazetteer,Q4535892,Q4535892,0.028
 34,20.0,PODHAJECKI,Justynówka,rural,60,730,True,matched,1.0,47139.0,Justynówka,Wikidata village,Q4535375,Q4535375,0.058
 34,21.0,PODHAJECKI,Kamienna Góra,rural,61,160,False,missing reference,,,,,,,
-34,22.0,PODHAJECKI,Korzowa,rural,61,1020,False,no matching district name,,,,,Q4233031,,
+34,22.0,PODHAJECKI,Korzowa,rural,61,1020,True,matched,1.0,47140.0,Korzowa,reviewed gazetteer,Q4233031,Q4233031,0.004
 34,23.0,PODHAJECKI,Kotuzów,rural,61,1400,True,matched,1.0,47141.0,Kotuzów,exact,Q4236328,,27.069
 34,24.0,PODHAJECKI,Łysa,rural,61,840,False,multiple mapped records,2.0,,,,Q4270616,,
 34,25.0,PODHAJECKI,Litwinów,rural,61,2170,False,multiple mapped records,2.0,,,,Q4263649,,

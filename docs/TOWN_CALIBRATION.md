@@ -18,7 +18,7 @@ normalized name and 1921 population. The index must give a positive
 [short return](../research/short1931/districts.csv). This screens for
 comparable populations but cannot prove identical boundaries.
 
-The average absolute difference in Polish share is 4.74 percentage
+The average absolute difference in Polish share is 4.75 percentage
 points, with a median of 2.99. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.10),
 Krzemieniecki (+5.64), Lubomelski (+2.14) and Rówieński (+2.59).
@@ -81,7 +81,7 @@ See `outputs/validation/town_population.csv` for comparisons and `town_populatio
 
 ## Identity allocation trial
 
-Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,607 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
+Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,608 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
 
 The [trial](../scripts/identity_trial.py) starts with the urban and rural central identity estimates. Iterative proportional fitting first adjusts this two-row table to the mapped population of each area and the mapped district totals of each group. It then fits each area's settlement rows to those group totals while preserving each record's original central population. A seed of one millionth of a person per cell allows adjustments to zero cells. The atlas rounds to tenths after fitting.
 
@@ -89,7 +89,7 @@ The gap equals half the sum of the absolute differences in group shares, express
 
 | Area | Mean original gap | Mean trial gap | Districts with smaller gap | Records with changed plurality |
 |---|---:|---:|---:|---:|
-| Matched towns | 4.42 | 1.24 | 48 of 51 | 6 |
+| Matched towns | 4.41 | 1.23 | 48 of 51 | 6 |
 | Remaining records | 0.70 | 0.30 | 40 of 51 | 103 |
 
 Changes include ties at atlas precision. Shared markers can combine several records. In Kobryński, the urban gap changes from 24.11 to 5.02 points and the rural gap from 1.38 to 1.81. The mapped town population remains 12,342.9 against the district model's 10,006. Correcting this population would require a separate assumption. The six default scenarios remain unchanged.

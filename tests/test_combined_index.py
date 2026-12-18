@@ -50,3 +50,17 @@ class CombinedIndex(unittest.TestCase):
         self.assertTrue(out.isna().all().all())
         apply_combined(loc,q,out)
         self.assertTrue(out.g21.eq(51391).all() and out.g31.eq(60256).all())
+
+    def test_growth_applied_to_reviewed_groups(self):
+        fields = ['vol','powiat_1921','powiat','pop21','gmina_1932','growth_gmina','qid']
+        loc = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv',usecols=fields)
+        groups = loc.groupby(['vol','powiat_1921','gmina_1932'])
+        for r in pd.read_csv(ROOT/'config/combined_matches.csv').itertuples():
+            rows = groups.get_group((r.vol,r.powiat,r.index_name))
+            self.assertCountEqual(rows.pop21,list(map(int,r.population.split('|'))))
+            self.assertEqual(rows.powiat.nunique(),1)
+            # Growth factors are rounded to one decimal in the atlas source.
+            self.assertTrue(rows.growth_gmina.sub(r.pop31/r.pop21).abs().le(.051).all())
+        korzowa = loc[loc.qid.eq('Q4233031')]
+        self.assertEqual(korzowa.powiat.item(),'PODHAJECKI')
+        self.assertEqual(korzowa.gmina_1932.item(),'Korzowa')

@@ -33,6 +33,7 @@ STEPS = [
     ('galicia_drivers.py',),
     ('galicia_report.py',),
     ('town_population.py',),
+    ('town_report.py',),
     ('map_town_calibration.py',),
     ('check_short_results.py',),
     ('check_partial_returns.py',),

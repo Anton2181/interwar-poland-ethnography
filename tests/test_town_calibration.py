@@ -11,6 +11,11 @@ from town_calibration import ROOT, OUT, FIELDS, GROUPS, calibrate
 
 
 class TownFit(unittest.TestCase):
+    def test_report_matches_exports(self):
+        from town_report import GUIDE, render
+        text = GUIDE.read_text()
+        self.assertEqual(render(text),text)
+
     def test_infeasible_target(self):
         with self.assertRaises(ValueError):
             calibrate(np.array([[1.,90.],[1.,8.]]),np.array([True,False]),.5)

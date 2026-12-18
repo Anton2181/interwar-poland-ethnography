@@ -82,11 +82,12 @@ def main():
         part.insert(0,'powiat',district)
         points.append(part)
     scores = pd.DataFrame(rows)
-    scores.round(6).to_csv(OUT/'town_calibration.csv',index=False)
+    scores = scores.round(6)
+    scores.to_csv(OUT/'town_calibration.csv',index=False)
     pd.concat(points).round(7).to_csv(OUT/'town_sensitivity.csv',index=False)
     print(len(scores),scores.change_pp.abs().mean())
     for group in ['jew','de','ukr']:
-        diff = scores[['original_'+group,'revised_'+group]].sub(scores['observed_'+group],axis=0).abs()
+        diff = scores[['original_'+group,'revised_'+group]].sub(scores['observed_'+group],axis=0).abs().round(6)
         print(group, diff.mean().to_dict(), (diff.iloc[:,1]<diff.iloc[:,0]).sum())
 
 

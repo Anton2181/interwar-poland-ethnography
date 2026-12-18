@@ -60,7 +60,7 @@ independent evidence. The source audit below lists records that failed the check
 
 The [1931 comparison](../outputs/coverage/districts.csv) uses the exported
 rounded counts. The <!--coverage:settlements-->65,678<!--/--> settlement records, <!--coverage:seats-->364<!--/--> gmina seats, <!--coverage:cities-->4<!--/-->
-whole-city points and <!--coverage:balances-->15<!--/--> city remainders together represent <!--coverage:mapped-->30,204,569<!--/--> people across <!--coverage:districts-->261<!--/--> powiats.
+whole-city points and <!--coverage:balances-->15<!--/--> city remainders together represent <!--coverage:mapped-->30,204,600<!--/--> people across <!--coverage:districts-->261<!--/--> powiats.
 The model estimates <!--coverage:total-->31,915,795<!--/--> nationally. The difference includes deliberate
 coverage adjustments and rounding. It cannot be equated to the 1921 queue.
 Small negative differences are possible because each exported group is rounded.
@@ -614,8 +614,8 @@ in each volume.
 
 | 1921 breakdown | Eligible mapped records | Distinct points | Residents |
 |---|---:|---:|---:|
-| Declared nationality | <!--coverage:nationality-->65,400 | 42,896 | 22,638,521<!--/--> |
-| Religion | <!--coverage:religion-->65,624 | 43,003 | 22,689,432<!--/--> |
+| Declared nationality | <!--coverage:nationality-->65,400 | 42,916 | 22,638,521<!--/--> |
+| Religion | <!--coverage:religion-->65,624 | 43,023 | 22,689,432<!--/--> |
 
 Each breakdown independently requires nonnegative transcribed counts
 summing exactly to the recorded population. The underlying gazetteer
@@ -667,7 +667,7 @@ in the estimated identities. White areas lack a district estimate.
 The atlas uses EPSG:3035 with no external tile service. District geometry
 is simplified by 60 metres for display. Use the GIS package for analysis.
 
-In all, <!--coverage:records-->66,061<!--/--> records occupy <!--coverage:points-->43,403<!--/--> distinct coordinate pairs. Shared points
+In all, <!--coverage:records-->66,061<!--/--> records occupy <!--coverage:points-->43,423<!--/--> distinct coordinate pairs. Shared points
 show summed counts by default. Select an individual record from the
 point menu or the search results to inspect it separately. By default, marker size
 represents population with a cap for legibility. The numbers distinguish
@@ -717,7 +717,7 @@ all other points in `before_remainder_pct`.
 For each group in each scenario, the model subtracts the estimated
 localities from the city total. If localities exceed the total, their
 counts for that group are proportionally reduced to the city limit.
-Largest remainders preserve tenths. The 15 balances contribute <!--coverage:balance_pop-->76,601<!--/-->
+Largest remainders preserve tenths. The 15 balances contribute <!--coverage:balance_pop-->76,595<!--/-->
 people in the central estimate. Coverage rises from <!--coverage:before-->94.40%<!--/--> to <!--coverage:coverage-->94.64%<!--/-->
 with no new evidence about neighbourhoods.
 

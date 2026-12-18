@@ -19,7 +19,7 @@ normalized name and 1921 population. The index must give a positive
 comparable populations but cannot prove identical boundaries.
 
 The average absolute difference in Polish share is 4.72 percentage
-points, with a median of 3.03. Each district receives equal weight.
+points, with a median of 2.99. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.16),
 Krzemieniecki (+5.27), Lubomelski (+2.14) and Rówieński (+2.59).
 The positive signs mean the published share exceeds the mapped estimate.
@@ -39,12 +39,14 @@ The point table uses the atlas record number for this build only.
 15 districts also have [detailed urban language counts](../outputs/validation/urban_languages.csv).
 The new constraint uses only the Polish share. The following comparisons
 use other categories, with mean absolute differences in percentage points.
+The improvement count compares absolute errors at the exported precision
+of six decimal places. Ties at that precision do not count as improvements.
 
 | Mother tongue | Original | Trial | Districts with lower error |
 |---|---:|---:|---:|
-| German | 1.14 | 0.10 | 12 of 15 |
+| German | 1.13 | 0.10 | 11 of 15 |
 | Ukrainian and Ruthenian | 0.74 | 0.54 | 9 of 15 |
-| Yiddish and Hebrew | 2.25 | 2.61 | 9 of 15 |
+| Yiddish and Hebrew | 2.25 | 2.61 | 7 of 15 |
 
 In Kobryński, Yiddish and Hebrew together account for 56.04% in the
 detailed return. The original prediction is 27.96% and the trial gives
@@ -70,7 +72,7 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
 | Yiddish and Hebrew | 2.251 | 2.605 | 2.482 | 0.197 |
-| German | 1.138 | 0.098 | 0.095 | 0.091 |
+| German | 1.135 | 0.098 | 0.096 | 0.092 |
 | Ukrainian and Ruthenian | 0.740 | 0.542 | 0.517 | 0.146 |
 
 In Kobryń the original mapped urban population was 14,275 against 10,006 published. Correcting population and Polish gave 24.90% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
@@ -79,7 +81,7 @@ See `outputs/validation/town_population.csv` for comparisons and `town_populatio
 
 ## Identity allocation trial
 
-Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,592 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
+Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,593 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
 
 The [trial](../scripts/identity_trial.py) starts with the urban and rural central identity estimates. Iterative proportional fitting first adjusts this two-row table to the mapped population of each area and the mapped district totals of each group. It then fits each area's settlement rows to those group totals while preserving each record's original central population. A seed of one millionth of a person per cell allows adjustments to zero cells. The atlas rounds to tenths after fitting.
 

@@ -39,6 +39,16 @@ In **District estimates → 1931 · Model scenarios → Plurality**, select **Co
 
 In 30 districts the full-district plurality stays the same while at least one of the separate populations changes leaders. In Bielski (Bielsk Podlaski), Polish leads district-wide throughout. In towns the lead shifts from Polish under Polish maximum to Jewish in the best estimate. In the countryside Belarusian leads by 0.84 percentage points under minority maximum. Scenario agreement measures sensitivity to the chosen assumptions. It cannot establish the historical accuracy of a plurality.
 
+### Comparing settlement pluralities
+
+On **Settlement points**, select **1931 · Model scenarios → Plurality → Compare pluralities across scenarios**. The map adds the counts at each coordinate before ranking groups. With city remainders included, the leader changes among the five estimates at <!--coverage:varying_points-->4,783<!--/--> positions, including <!--coverage:varying_shared-->1,820<!--/--> shared positions. At another <!--coverage:baseline_only-->66<!--/--> positions only the census baseline differs, shown in orange.
+
+At <!--coverage:varying_combined_only-->189<!--/--> shared positions the combined leader changes even though the leader of every individual record stays the same. The relative sizes of the leads can shift enough to change their combined result. At <!--coverage:varying_hidden-->1,157<!--/--> positions the combined leader stays the same while at least one underlying record changes leaders. Use **Records at this point** to compare the underlying entries. The map always shows the combined result. Shared coordinates can reflect approximate geocoding, so a shared marker alone cannot establish that the records describe the same settlement.
+
+The [settlement comparison](../outputs/validation/settlement_plurality.csv) gives the one-based first record, coordinates in EPSG:3035 and group codes for all six scenarios. Vertical bars separate tied leaders. `varying_records` counts individual records with changes among the five identity estimates. `different_leader_records` counts records whose leader differs from the combined point in at least one of the six scenarios.
+
+### Explaining district estimates
+
 Open **What changes this estimate?** in a modeled district’s details to inspect the calculation for any group. Best estimate compares with the census baseline. The other scenarios compare with Best estimate. The arrow shows the direction of comparison. In plurality and multiple-group views the panel starts with the group whose count changes most in absolute terms. In single-group view it follows the map selection.
 
 The [scenario contributions](../outputs/validation/scenario_drivers.csv) use the fitted 1931 population in each combination of religion and mother tongue. For each group, multiply the fitted count by the difference in its two assignment weights. Sum those changes to get the change in people. Divide by the population in the selected area and multiply by 100 for percentage points. For example, the model fits 15,845.74 Polish-speaking Greek Catholics in Lwów. Increasing the Ukrainian allocation from 50% to 90% adds 6,338.30 people to the Ukrainian estimate from that cell. Across all cells the Ukrainian share rises by 2.16 percentage points.

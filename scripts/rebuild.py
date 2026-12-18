@@ -10,6 +10,7 @@ STEPS = [
     ('audit_census_sources.py',),
     ('short_national.py',),
     ('downscale_localities.py',),
+    ('settlement_plurality.py',),
     ('audit_settlements.py',),
     ('check_town_rows.py',),
     ('check_seat_allocations.py',),

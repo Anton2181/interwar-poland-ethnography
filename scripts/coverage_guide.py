@@ -20,7 +20,16 @@ def figures():
     balance = districts.city_remainder.sum()
     counts = frame.quality.value_counts()
     points = frame[['x','y']].drop_duplicates()
+    comparison = pd.read_csv(ROOT/'outputs/validation/settlement_plurality.csv')
+    if len(comparison) != len(points) or comparison.records.sum() != len(frame):
+        raise ValueError('Plurality comparison does not match settlement export')
+    varies = comparison.status.eq('varies')
     numbers = {
+        'varying_points': varies.sum(),
+        'varying_shared': (varies & comparison.records.gt(1)).sum(),
+        'varying_combined_only': (varies & comparison.varying_records.eq(0)).sum(),
+        'varying_hidden': (~varies & comparison.varying_records.gt(0)).sum(),
+        'baseline_only': comparison.status.eq('baseline_only').sum(),
         'located': gaz.located.sum(), 'pending': gaz.pending.sum(),
         'unplaced': gaz.pending_pop.sum(), 'mapped': mapped, 'total': total,
         'records': len(frame), 'points': len(points), 'settlements': districts.settlements.sum(),

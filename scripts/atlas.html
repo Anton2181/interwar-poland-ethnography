@@ -98,12 +98,12 @@ async function start(){
  const multiple=()=>thematic()&&mode.value==='multiple';
  const plurality=()=>thematic()&&mode.value==='plurality';
  const changeToggle=el('comparePlurality');
- const compareLeaders=()=>layer.value==='areas'&&source==='model'&&plurality()&&changeToggle.checked;
+ const compareLeaders=()=>source==='model'&&plurality()&&changeToggle.checked;
  const changeColors={same:'#217971',varies:'#794698',baseline_only:'#ca7525'};
  const changeLabels={same:'Same plurality',varies:'Plurality changes',baseline_only:'Only baseline differs'};
- function compareArea(a){
+ function compareCounts(counts){
   const rows=scenarios.map((scenario,i)=>{
-   const values=a.sums.slice(i*n,(i+1)*n);
+   const values=counts.slice(i*n,(i+1)*n);
    const top=leaders(values),ordered=[...values].sort((a,b)=>b-a);
    return {scenario,leader:top.map(k=>groups[k]).join(' / '),
            margin:100*(ordered[0]-ordered[1])/values.reduce((x,y)=>x+y,0)};
@@ -113,12 +113,15 @@ async function start(){
   const status=estimates.size>1?'varies':estimates.has(baseline.leader)?'same':'baseline_only';
   return {status,rows};
  }
- function comparisonTable(a){
-  const {status,rows}=a.comparison;
+ function comparisonTable(values){
+  const {status,rows}=compareCounts(values);
   const panel=add(detail,'details','');
   panel.id='pluralityComparison';
   panel.open=compareLeaders();
   add(panel,'summary',changeLabels[status]+' · compare scenarios').style.cursor='pointer';
+  if(!selected.path&&selected.ids.length>1){
+   add(panel,'p',record===null?'This comparison combines all records at this position.':'This table compares the selected record. The map colour combines all records at this position.');
+  }
   add(panel,'p','The lead is the difference between the two largest shares in percentage points. The census baseline is shown separately from the five identity estimates.');
   const table=add(panel,'table',''),head=add(table,'tr','');
   for(const label of ['Scenario','Plurality','Lead (pp)'])add(head,'th',label);
@@ -399,7 +402,7 @@ async function start(){
   key.replaceChildren();
   enabled=boxes.flatMap((b,i)=>b.checked?[i]:[]);
   boxes.forEach(b=>b.disabled=b.checked&&enabled.length===1);
-  const compareAvailable=district&&!historic&&plurality();
+  const compareAvailable=!historic&&plurality();
   changeToggle.parentElement.hidden=!compareAvailable;
   if(plurality()&&!compareLeaders()){
    short.forEach((g,i)=>swatch(add(key,'div',''),palette[i],g));
@@ -424,9 +427,9 @@ async function start(){
    p.bin=Math.min(4,Math.floor(5*p.sums[offset+Number(group.value)]/p.total))||0;
    const top=plurality()?leaders(p.sums.slice(offset,offset+n)):[];
    p.color=plurality()?(top.length===1?palette[top[0]]:tie):colors[p.bin];
-   if(compareAvailable&&p.total){
-    p.comparison=compareArea(p);
-    if(compareLeaders())p.color=changeColors[p.comparison.status];
+   if(compareLeaders()&&p.total){
+    if(district||!p.changeStatus)p.changeStatus=compareCounts(p.sums).status;
+    p.color=changeColors[p.changeStatus];
    }
    if(pies){
     p.slices=[];let rest=p.total;
@@ -461,17 +464,18 @@ async function start(){
     el('status').textContent+=' · '+modelScope.selectedOptions[0].textContent;
     el('key').textContent+=' · '+modelScope.selectedOptions[0].textContent;
    }
-   if(compareLeaders()){
-    for(const [status,label] of Object.entries(changeLabels)){
-     const count=areas.filter(a=>a.total&&a.comparison.status===status).length;
-     if(count)swatch(add(key,'div',''),changeColors[status],label+' · '+count);
-    }
-    const varying=areas.filter(a=>a.total&&a.comparison.status==='varies').length;
-    el('status').textContent+=' · '+varying+' change across estimates';
-    el('key').textContent='Plurality comparison · '+modelScope.selectedOptions[0].textContent;
-    el('note').textContent='Five identity estimates · select a district for margins';
-   }
    if(regional)el('key').textContent+=' · '+scope.selectedOptions[0].textContent;
+  }
+  if(compareLeaders()){
+   const shown=district?areas.filter(a=>a.total):points.filter(p=>!suppressed(p)&&p.total);
+   for(const [status,label] of Object.entries(changeLabels)){
+    const count=shown.filter(a=>a.changeStatus===status).length;
+    if(count)swatch(add(key,'div',''),changeColors[status],label+' · '+fmt(count));
+   }
+   const varying=shown.filter(a=>a.changeStatus==='varies').length;
+   el('status').textContent+= ' · '+fmt(varying)+' change across estimates';
+   el('key').textContent='Plurality comparison · '+(district?modelScope.selectedOptions[0].textContent:'Combined locations');
+   el('note').textContent=district?'Five identity estimates · select a district for margins':'Five identity estimates · shared points combine records';
   }
   if(validation())checkMap(key);
   if(selected)show();render();
@@ -596,7 +600,7 @@ async function start(){
   if(source==='trial')add(detail,'p',census.trial.proxy.includes(meta[record??ids[0]][1])?'Religious proxy used for Yiddish and Hebrew.':'Population and Polish constraints only.');
   const top=leaders(sums);
   if(plurality()&&top.length)add(detail,'p',(top.length>1?'Tie':'Plurality')+' · '+top.map(i=>groups[i]).join(' / ')+' · '+(100*sums[top[0]]/total).toFixed(1)+'%');
-  if(selected.path&&source==='model'&&plurality())comparisonTable(selected);
+  if(source==='model'&&plurality())comparisonTable(values);
   const table=add(detail,'table',''),head=add(table,'tr','');
   for(const label of ['Group','Count','Share'])add(head,'th',label);
   groups.forEach((g,k)=>{const row=add(table,'tr','');if(plurality()?top.includes(k):multiple()?enabled.includes(k):k===+group.value)row.style.background='#dceee6';

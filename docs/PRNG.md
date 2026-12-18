@@ -61,6 +61,12 @@ because its parenthetical name Zbójna Góra has two candidates. All nine
 are inside the historical district. These matches use the original OCR
 labels and surrounding municipalities. The modern location is approximate.
 
+## Irena and Solec
+
+Irena in Puławy county lies between Dęblin and Kleszczówka on page 100. The settlement's 4,063 residents are separate from the Dęblin village return. The register identifies Irena as a city part at 51.56079° N, 21.85701° E. All 22 municipal returns sum to 11,256 people, matching the municipal index, part 1 page 41. The OCR dwelling count is inconsistent with the index.
+
+Solec nad Wisłą follows three Przedmieście entries in the Solec municipality in Iłża county on page 37. The six records sum to 4,235 residents and 649 dwellings. The unnamed municipal index row between Skarżysko Kościelne and Styków on page 35 gives 4,235 residents and 648 dwellings. The place name and position use the register. The index transcription remains unchanged.
+
 ## Matching the municipal index
 
 108 additional places have the same 1921 population in the gazetteer

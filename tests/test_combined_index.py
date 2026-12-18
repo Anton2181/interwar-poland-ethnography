@@ -64,3 +64,17 @@ class CombinedIndex(unittest.TestCase):
         korzowa = loc[loc.qid.eq('Q4233031')]
         self.assertEqual(korzowa.powiat.item(),'PODHAJECKI')
         self.assertEqual(korzowa.gmina_1932.item(),'Korzowa')
+
+    def test_population_only_pairs(self):
+        raw = pd.read_csv(ROOT/'data/processed/skorowidz1921/lwowskie_geocoded.csv').set_index(['page','row'])
+        index = load_index()
+        reviewed = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        combined = pd.read_csv(ROOT/'config/combined_matches.csv')
+        for qid, name, delta in [('Q4319002','Gaje Niżne',4), ('Q4439770','Stara Ropa',-1)]:
+            group = reviewed[reviewed.qid.eq(qid)]
+            self.assertCountEqual(group.quality,['reviewed gazetteer','shared place proxy'])
+            parts = raw.loc[list(zip(group.page,group.row))]
+            unit = index[index.unit.eq(group.unit.iloc[0]) & index.name.eq(name)]
+            self.assertEqual(parts['pop'].sum(),unit.pop21.item())
+            self.assertEqual(parts.bld.sum()-unit.bld21.item(),delta)
+            self.assertFalse(combined.qid.eq(qid).any())

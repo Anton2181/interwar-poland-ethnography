@@ -151,6 +151,18 @@ def main():
         assert label.endswith(place['modern'])
         reviewed.append(dict(source, previous=source['quality'], corrected=label,
                              **{k:place[k] for k in ['district','record','type','modern','lat','lon']}))
+    # Former settlement of Irena, now part of Dęblin, and Solec on the Vistula.
+    for county, page, row, record, label, district in [
+        ('Puławy','p-100',5,'places-poland-parts:3912','Irena','PUŁAWSKI'),
+        ('Iłża','p-037',12,'places-poland:32664','Solec nad Wisłą','IŁŻECKI'),
+    ]:
+        source, = allrows.loc[(~valid) & allrows.powiat.eq(county) &
+                              allrows.page.eq(page) & allrows.row.eq(row),cols].to_dict('records')
+        place, = ref.loc[ref.record.eq(record)].to_dict('records')
+        if place['modern'] != label or place['district'] != district:
+            raise ValueError(f'Check {record} for {label}')
+        reviewed.append(dict(source, previous=source['quality'], corrected=label,
+                             **{k:place[k] for k in ['district','record','type','modern','lat','lon']}))
     # Warsaw county. Pin each source row and confirm its modern administrative footprint.
     for page, row, record, label in [
         ('p-199',20,'places-poland-parts:35772','Łapigrosz'),

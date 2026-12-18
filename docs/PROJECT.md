@@ -88,7 +88,7 @@ The **District estimates** panel includes [detailed 1931 mother-tongue counts](R
 
 ## Coverage
 
-[Polish geographic names register](PRNG.md) adds 382 provisional matches, 13 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
+[Polish geographic names register](PRNG.md) adds 382 provisional matches, 15 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
 
 The [additional register search](PRNG.md#additional-village-and-colony-locations-from-ocr) places another 237 villages and 62 colonies. Of these, 158 are now listed as parts of larger places.
 
@@ -315,6 +315,12 @@ The town and estate review required matching normalized names in the same 1921 d
 For example, Stanisławów (28,204), Knihinin (16,554) and Knihinin-Kolonja (6,633) sum to 51,391 residents and 4,475 dwellings. The index gives 60,256 residents in 1931. The model can use 60,256 / 51,391 as the common growth factor when all three returns are present in the expected district, their populations agree and no extra record claims the same unit. The usual weighted coverage check and district balancing still apply. The ratio gives no evidence about which neighbourhood grew fastest.
 
 The [remaining candidates](../outputs/coverage/combined_index.csv) include numerical coincidences. The search checks unlocated rows in four Galician volumes against a village and estate or a rural municipality and one or two towns in the same historical district. At least one normalized label must be within two edits of the index name. The first pending population refers to the first component alone. Review the other names, district boundaries and geographic evidence before accepting any match.
+
+## Places identified from municipal and settlement names
+
+Seven further returns cover 14,115 residents in 1921. [Irena and Solec](PRNG.md#irena-and-solec) use the Polish register. In the Łuniniec town list Horodno appears between Dawidgródek and Kożangródek as “Ilorod no”. The Belarusian village in the later Stolin district fits this sequence. The Ukrainian namesake already has a separate return in Volhynia.
+
+The Gaje Niżne returns total 2,372 people, and Stara Ropa with Buczów ad Stara Ropa totals 2,570. Both populations agree with the municipal index, part 3, pages 38 and 55. The dwelling counts differ by four and one respectively. The [review log](../config/reviewed_gazetteer.csv) distinguishes each village from its estate proxy. The stricter combined growth ledger excludes both pairs.
 
 ## Rural locations and index matches
 

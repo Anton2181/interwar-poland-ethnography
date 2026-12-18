@@ -18,6 +18,7 @@ STEPS = [
     ('combined_index.py',),
     ('ordered_villages.py',),
     ('clipped_labels.py',),
+    ('braslaw_review.py',),
     ('check_town_rows.py',),
     ('check_seat_allocations.py',),
     ('match_settlement_index.py',),

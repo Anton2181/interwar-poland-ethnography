@@ -398,7 +398,6 @@ tarnopolskie,Radzie,II. Gminy,p-029,13,Brodzki,a nastyrek i Brodzki),gmina,510.0
 lubelskie,Sokołów,Kossów,p-120,7,,. _ checkie,wies,509.0,none,,
 lwowskie,Nisko,II. Gminy,p-044,7,Nowy Kamien (Steinau,'38. Nowy Kamien (Steinau),gmina,509.0,none,,
 poleskie,Kamień Koszyrski,Borowno,p-028,34,Fl rywa,0. Fl rywa,wies,509.0,none,,
-wilenskie,Dzisna,PFrzebrodzie,p-081,37,Ikaźń,36. Ikaźń,miasteczko,509.0,none,,
 poznanskie,Bydgoszcz,II. Gminy,p-023,65,Nowvdwór,64. Nowvdwór -,gmina,508.0,none,,
 bialostockie,Ostrołęka,Goworowo,p-071,45,Groworowo-Probostwo,5. Groworowo-Probostwo,wies,507.0,none,,
 krakowskie,Ropczyce,II. Gminy,p-048,53,"Męciszów, wieść","Męciszów, wieść",gmina,507.0,none,,
@@ -649,7 +648,6 @@ poleskie,Pińsk,Uhrynicze,p-060,15,B.farnki,oB.farnki 05,wies,377.0,far,Borki,48
 wolynskie,Krzemieniec,Poczajów,p-042,52,Jurydyka,23. Jurydyka,wies,377.0,none,,
 lubelskie,Biłgoraj,Krzeszów,p-026,21,,ska,wies,376.0,none,,
 poleskie,Łuniniec,Lenin,p-049,63,Wiełki Las,41. Wiełki Las,kolonja,376.0,far,Velikiy Les,79.43703734756978
-wilenskie,Dzisna,PFrzebrodzie,p-082,18,Przebrodzie,92. Przebrodzie,miasteczko,376.0,none,,
 lubelskie,Garwolin,Wola Rębkowska I,p-046,49,Czechy (Trąbki,", 3. Czechy (Trąbki)",osada_fabryczna,375.0,none,,
 wolynskie,Łuck,Czaruków,p-049,55,GBerezie,GBerezie,wies,375.0,far,Berezyna,103.92766951471135
 bialostockie,Kolno,Gawrychy,p-059,50,BT. Wyk,"""BT. Wyk",wies,374.0,none,,
@@ -1595,7 +1593,6 @@ poznanskie,Szubin,II. Gminy,p-112,71,Krdega,34 Krdega 0,gmina,187.0,none,,
 poznanskie,Witkowo,III. Obszary dworskie,p-136,15,Grzybowo-Rabieżyce,11. Grzybowo-Rabieżyce,estate,187.0,none,,
 warszawskie,Rypin,Czermin,p-167,53,Budziaka,3. Budziaka,wies,187.0,none,,
 warszawskie,Włocławek,Piaski,p-213,77,Żydówek,103. Żydówek,folwark,187.0,none,,
-wilenskie,Dzisna,Bohiń,p-050,17,Ejwidowicze,42. Ejwidowicze,wies,187.0,none,,
 wilenskie,Dzisna,Prozoroki,p-080,34,Szo_,1163. Szo_,wies,187.0,none,,
 wolynskie,Horochów,Kisielin,p-028,53,Wincentów,47. Wincentów,kolonja,187.0,none,,
 wolynskie,Kowel,Gtórniki,p-031,71,Syciane,62: Syciane,?futor,187.0,far,Soshychne,45.18026834616823
@@ -1606,7 +1603,6 @@ lwowskie,Przemyśl,III. Obszary dworskie,p-046,43,Bakończyce-Krównik,"4, Bako�
 poznanskie,Śrem,III. Obszary dworskie,p-124,15,Świączm,56. Świączm,estate,186.0,none,,
 warszawskie,Radzymin,Klembów,p-152,27,Klembów-Sitki,8. Klembów-Sitki,wies,186.0,none,,
 wilenskie,Brasław,Brasław,p-011,34,Gumna Zanowiackie,31. Gumna Zanowiackie,wies,186.0,none,,
-wilenskie,Dzisna,Bohiń,p-050,1,Dalekie,27. Dalekie,wies,186.0,far,Dalëkoye,50.10031146612489
 wolynskie,Horochów,Chorów,p-027,51,RZE,RZE,wies,186.0,none,,
 wolynskie,Włodzimierz,Poryck,p-079,47,Orzeszyn - Górki,27. Orzeszyn - Górki,kolonja,186.0,none,,
 nowogrodzkie,Nieśwież,Lisuny,p-053,42,Grzybowszcz; zua,10. Grzybowszcz; zua,wies,185.0,none,,
@@ -1670,7 +1666,6 @@ poznanskie,Odolanów,III. Obszary dworskie,p-081,31,Baby _,l.Baby _ .,estate,180
 poznanskie,Wyrzysk,III. Obszary dworskie,p-145,68,Białówieża,"4 Białówieża  ,",estate,180.0,none,,
 warszawskie,Maków,Sieluń,p-087,4,U. ugony,zU. ugony,wies,180.0,none,,
 warszawskie,Mława,Dębsk,p-098,57,Grzybowo-Windyki,11. Grzybowo-Windyki,folwark,180.0,none,,
-wilenskie,Dzisna,Bohiń,p-049,47,Arcimowicze,6. Arcimowicze,wies,180.0,none,,
 wolynskie,Równe,Ludwipol,p-069,55,GR. Niemvlnia,GR. Niemvlnia,wies,180.0,none,,
 kieleckie,Końskie,Przedbórz,p-060,62,Nosalewice-Wygwizdów,8. Nosalewice-Wygwizdów,wies,179.0,none,,
 lodzkie,Łódź,Beldów,p-073,32,Błoto,7. Błoto,wies,179.0,none,,
@@ -2473,7 +2468,6 @@ warszawskie,Radzymin,Strachówka,p-156,60,,,wies,126.0,none,,
 warszawskie,Sochaczew,Tułowice,p-195,41,Śladów-Nowa Wieś,27. Śladów-Nowa Wieś,,126.0,none,,
 warszawskie,Warszawa,Zagoźdź,p-207,17,Zerzeńska Wólka,41. Zerzeńska Wólka,wies,126.0,none,,
 wilenskie,Duniłowicze,Postawy,p-042,38,A TRL1..._--*. - grady,mA TRL1..._--*. - grady,wies,126.0,none,,
-wilenskie,Dzisna,Druja,p-053,61,Jermołowo,58. Jermołowo,wies,126.0,none,,
 wolynskie,Równe,Międzyrzecz,p-070,30,Czerteż,9.Czerteż,wies,126.0,none,,
 bialostockie,Ostrów,Szulborze-Koty,p-082,25,Żelazy-Brokowo,53. Żelazy-Brokowo,wies,125.0,none,,
 kieleckie,Kielce,Bodzentyn,p-046,42,Troiezka,29. Troiezka,wies,125.0,none,,
@@ -2532,7 +2526,6 @@ warszawskie,Pułtusk,Zegrze,p-151,0,Zzadki,39. Zzadki,folwark,123.0,none,,
 warszawskie,Płock,Rogozino,p-125,4,Szlacheckie,że gigpkowo Szlacheckie,wies,123.0,none,,
 warszawskie,Sierpc,Gutkowo,p-179,13,Ronin,10. Ronin,wies,123.0,none,,
 warszawskie,Warszawa,Okuniew,p-202,41,Mokry Ług,16. Mokry Ług,,123.0,none,,
-wilenskie,Dzisna,Miory,p-071,14,Błażki,5. Błażki,wies,123.0,far,Bozhki,44.89597687876225
 wilenskie,Dzisna,PFrzebrodzie,p-081,36,Ikaźń,35. Ikaźń,kolonja,123.0,none,,
 wolynskie,Dubno,Boremel,p-015,53,Kundziwola,10. Kundziwola,wies,123.0,none,,
 wolynskie,Równe,Ludwipol,p-069,18,Huta Korecka,"188, Huta Korecka",wies,123.0,none,,
@@ -3068,7 +3061,6 @@ warszawskie,Pułtusk,Nasielsk,p-146,53,Krzyczki Szumne,28. Krzyczki Szumne,ferma
 warszawskie,Sierpc,Gutkowo,p-178,76,UhĄdZYNO-IAU8K,7. UhĄdZYNO-IAU8K1,wies,101.0,none,,
 warszawskie,Sochaczew,Iłów,p-190,52,Dab sdżj,tg Dab sdżj,?złeś,101.0,far,Dobrzyń,48.82486427528797
 wilenskie,Duniłowicze,Miadzioł,p-036,55,Tastamowa,d0 Tastamowa,wies,101.0,far,Ostanovka,68.15934683807092
-wilenskie,Dzisna,Druja,p-054,72,Szalciny,183. Szalciny,wies,101.0,none,,
 bialostockie,Sokółka,Korycin,p-089,17,Wilkendorf,44. Wilkendorf,kolonja,100.0,none,,
 kieleckie,Częstochowa,Olsztyn,p-025,61,Czatachowa Trzebniowska,15. Czatachowa Trzebniowska,kolonja,100.0,none,,
 kieleckie,Kozienice,Grabów nad Wisłą,p-065,53,Kulznm,16. Kulznm,kolonja,100.0,none,,
@@ -3097,7 +3089,6 @@ warszawskie,Pułtusk,Nasielsk,p-147,3,BA Dnioweka Qasta,BA Dnioweka Qasta,,100.0
 warszawskie,Płock,Majki,p-122,62,Petrykozy,43. Petrykozy,folwark,100.0,none,,
 warszawskie,Sochaczew,Szymanów,p-194,68,AUE,29. AUE:,wies,100.0,none,,
 wilenskie,Brasław,Rymszany,p-019,52,Hryszkowszczyzna,24 Hryszkowszczyzna,,100.0,far,Gribovshchina,60.627162129749934
-wilenskie,Dzisna,Druja,p-054,21,Minejty,84. Minejty,wies,100.0,none,,
 wilenskie,Dzisna,Jazno,p-061,16,Zabłocie III,189. Zabłocie III,wies,100.0,none,,
 wilenskie,Wilejka,Lebiedziew,p-099,25,Bojary-Turce,4. Bojary-Turce,wies,100.0,none,,
 bialostockie,Augustów,Hołynka,p-018,46,Dolinczany,6. „Dolinczany,wies,99.0,none,,
@@ -3563,7 +3554,6 @@ warszawskie,Przasnysz,Baranowo,p-137,12,"TY.._|___ ""m","14. duzowatka 4TY.._|__
 warszawskie,Rawa,Regnów,p-164,69,A Faotoele,dA Faotoele,wies,85.0,none,,
 warszawskie,Rypin,Sokołowo,p-173,67,Ńikore,44 Ńikore,wies,85.0,none,,
 warszawskie,Sochaczew,Rybno,p-193,54,Karolków Szwarocki,26. Karolków Szwarocki,wies,85.0,none,,
-wilenskie,Dzisna,Bohiń,p-050,64,Rymasze,89. Rymasze,wies,85.0,none,,
 wilenskie,Dzisna,Druja,p-055,5,Werobjowo,[144. Werobjowo,wies,85.0,none,,
 wilenskie,Dzisna,Jody,p-063,19,Piewce,140. Piewce,wies,85.0,none,,
 wolynskie,Równe,Międzyrzecz,p-071,2,Suchy Róg,51. Suchy Róg,kolonja,85.0,none,,
@@ -3633,7 +3623,6 @@ warszawskie,Rypin,UM. K£OLNE,p-171,1,Hogumiłki,7. Hogumiłki,kolonja,83.0,none
 warszawskie,Rypin,Starorypin,p-174,17,Iwany,4. Iwany,wies,83.0,none,,
 warszawskie,Warszawa,UMI. LUZĄSTKÓW,p-197,29,Janów Dziekanowski,26. Janów Dziekanowski,,83.0,none,,
 wilenskie,Duniłowicze,Duniłowieze,p-031,28,,0 skie,wies,83.0,none,,
-wilenskie,Dzisna,Druja,p-055,7,Wojsa,146. Wojsa,wies,83.0,none,,
 wilenskie,Wilejka,Kościeniewicze,p-094,54,Czerwony Dwór,5. Czerwony Dwór,kolonja,83.0,none,,
 wolynskie,Dubno,Jarosławieze,p-018,52,Wygoda,68. Wygoda,kolonja,83.0,none,,
 wolynskie,Równe,Dziatkowicze,p-065,39,Sredni Gaj,[54 Sredni Gaj .,kolonja,83.0,none,,
@@ -4195,7 +4184,6 @@ warszawskie,Włocławek,Falborz,p-210,15,Wola Rzadka Nowa,41. Wola Rzadka Nowa,w
 warszawskie,Łowicz,Dąbkowice,p-079,58,Grudze Pofolwarczne,1l. Grudze Pofolwarczne,kolonja,70.0,none,,
 wilenskie,Brasław,Opsa,p-017,12,LŁakotki,5LŁakotki,wies,70.0,none,,
 wilenskie,Duniłowicze,Łuczaj,p-033,31,Kaznadziejowo,20. Kaznadziejowo,wies,70.0,none,,
-wilenskie,Dzisna,Leonpol,p-065,55,Pucinowo,178. Pucinowo,wies,70.0,far,Puzechyno,72.3596269263522
 wilenskie,Dzisna,Orzechowno,p-075,42,Na umionki,27. Na umionki,wies,70.0,none,,
 wolynskie,Dubno,Sudobicze,p-023,37,Dworzyszeze,5. Dworzyszeze,kolonja,70.0,none,,
 wolynskie,Krzemieniec,Białokrynica,p-040,37,Piaseczna _,29.Piaseczna _,?futor,70.0,none,,
@@ -5229,7 +5217,6 @@ warszawskie,Włocławek,Piaski,p-213,13,Lubomin Poduchowny,41. Lubomin Poduchown
 wilenskie,Brasław,Brasław,p-011,58,Księżopol,55. Księżopol ©,,52.0,none,,
 wilenskie,Brasław,Smołwy,p-023,59,Lazaret,92. Lazaret,,52.0,none,,
 wilenskie,Duniłowicze,Wołkołata,p-047,66,Kisiewo II,20. Kisiewo II,wies,52.0,none,,
-wilenskie,Dzisna,Bohiń,p-051,6,Ucinki,[io Ucinki,wies,52.0,far,Tsinki,48.41686394887109
 wilenskie,Dzisna,Hermanowicze,p-058,22,Rabizy,73. Rabizy,wies,52.0,none,,
 wilenskie,Dzisna,Jazno,p-059,23,Kisiele,52. Kisiele,wies,52.0,far,Kiseli,51.1184208568707
 wilenskie,Dzisna,Jazno,p-061,14,Zabłocie IL,187. Zabłocie IL,wies,52.0,none,,
@@ -5294,7 +5281,6 @@ warszawskie,Włocławek,Falborz,p-210,7,Stok,33. Stok,,51.0,none,,
 warszawskie,Włocławek,Lubień,p-211,51,Kukorek,38. Kukorek,,51.0,none,,
 warszawskie,Włocławek,Lubień,p-211,58,Morzuna,45. Morzuna,wies,51.0,none,,
 wilenskie,Brasław,Dukszty,p-015,32,Chmielewszezy zna,2. Chmielewszezy zna,wies,51.0,none,,
-wilenskie,Dzisna,Druja,p-053,47,Dzieryporty,"39, Dzieryporty",wies,51.0,none,,
 wilenskie,Dzisna,Głębokie,p-056,15,Mularze,68. Mularze,wies,51.0,none,,
 wilenskie,Dzisna,Łużki,p-067,33,,jo44żynie,wies,51.0,none,,
 wilenskie,Wilejka,Lebiedziew,p-099,32,Dziemielewo,11. Dziemielewo,zascianek,51.0,none,,
@@ -5508,7 +5494,6 @@ warszawskie,Rypin,Skrwilno,p-173,8,Rudziska,22. Rudziska,kolonja,48.0,none,,
 warszawskie,Sierpc,Rościszewo,p-182,17,Rumunek-Pszczele,17. Rumunek-Pszczele,kolonja,48.0,none,,
 warszawskie,Sochaczew,Młodzieszyn,p-193,6,Sro >AGIEA,Sro >AGIEA,kolonja,48.0,none,,
 wilenskie,Duniłowicze,Żośno,p-049,34,Żośno Stare,82. Żośno Stare,folwark,48.0,far,Stare Zaponie,43.79616507717871
-wilenskie,Dzisna,Druja,p-054,54,Ruśce,117. Ruśce,wies,48.0,far,Ruch’ë,71.63206941232475
 wilenskie,Dzisna,Leonpol,p-065,23,Kukisze,46. Kukisze,wies,48.0,none,,
 wilenskie,Dzisna,Plissa,p-077,60,Struje,141.Struje,wies,48.0,far,Struki,45.924914321689656
 wilenskie,Dzisna,Wierzchnie,p-085,60,Dziemidowo,11. Dziemidowo,wies,48.0,far,Demidovo,54.9082364098026
@@ -6196,7 +6181,6 @@ wilenskie,Brasław,Rymszany,p-020,27,Puszki,71. Puszki,folwark,39.0,far,Pushkari
 wilenskie,Brasław,Widze,p-027,10,Podrzeczne,153. Podrzeczne,wies,39.0,far,Zarech’ye,41.55546600445064
 wilenskie,Duniłowicze,Parafjanowo,p-040,37,Nieścierówka,64. Nieścierówka,zascianek,39.0,none,,
 wilenskie,Duniłowicze,Postawy,p-046,43,Zosin,154. Zosin”,folwark,39.0,far,Zosino,60.40485403117257
-wilenskie,Dzisna,Miory,p-071,31,Dziechciarowo,22. Dziechciarowo,wies,39.0,none,,
 wilenskie,Dzisna,Prozoroki,p-078,20,Babulin,1. Babulin,folwark,39.0,none,,
 wilenskie,Wilejka,Mołodeczno,p-100,58,Ruchle,39. Ruchle,kolonja,39.0,none,,
 wilenskie,Wilejka,Olkowicze,p-101,37,Nowe Tokary,37. Nowe Tokary,folwark,39.0,far,Novosëlki Vtoryye,49.32399395604845
@@ -6556,7 +6540,6 @@ warszawskie,Włocławek,Śmiłowice,p-217,8,Wójtowskie,102. Wójtowskie,wies,35
 wilenskie,Duniłowicze,Duniłowieze,p-031,0,Jasieniewicze Stare,31. Jasieniewicze Stare,folwark,35.0,none,,
 wilenskie,Duniłowicze,Łuck,p-032,39,"Nowy, Druck","[66. Nowy, Druck",stacja,35.0,far,Novyye Kryuki,55.03461299857623
 wilenskie,Duniłowicze,Łuck,p-032,48,Podworzańce,[75. Podworzańce,wies,35.0,far,Podolyane,44.367920265711255
-wilenskie,Dzisna,Druja,p-053,10,Albinowszczyzna,2. Albinowszczyzna,wies,35.0,far,Osinniki,48.41690781838292
 wilenskie,Dzisna,Druja,p-053,17,Białe Jezioro,.9. Białe Jezioro,wies,35.0,none,,
 wilenskie,Dzisna,Jody,p-063,3,Milki IV,124. Milki IV,folwark,35.0,far,Mykovo,53.057918573764354
 wilenskie,Dzisna,Leonpol,p-065,69,Stonpy,192. Stonpy,wies,35.0,far,Stukany,47.70433391461894
@@ -7146,7 +7129,6 @@ wilenskie,Dzisna,Jody,p-062,24,Judyeyn,.Judyeyn,folwark,29.0,none,,
 wilenskie,Dzisna,Jody,p-064,24,Woryl,2188Woryl,zascianek,29.0,none,,
 wilenskie,Dzisna,Leonpol,p-065,36,Międzyrzecz,59. Międzyrzecz,folwark,29.0,none,,
 wilenskie,Dzisna,Mikołajów,p-069,55,Oleszezyńce,[169. Oleszezyńce,folwark,29.0,none,,
-wilenskie,Dzisna,Miory,p-071,36,Gizuny,27. Gizuny,wies,29.0,none,,
 wilenskie,Dzisna,Nowy Pohost,p-073,72,Miciele,187. Miciele a,zascianek,29.0,none,,
 wilenskie,Dzisna,Plissa,p-075,63,Aloizberg,1. Aloizberg,folwark,29.0,none,,
 wilenskie,Wilejka,Gródek,p-092,63,Starzynki II,142. Starzynki II,folwark,29.0,far,Starinki,46.38990801172156
@@ -7733,7 +7715,6 @@ wilenskie,Duniłowicze,Norzyca,p-039,10,Łopaczewo,31. Łopaczewo,folwark,24.0,n
 wilenskie,Duniłowicze,Żośno,p-049,5,Różampol,53. Różampol,kolonja,24.0,far,Ruzhampol’,44.82081754968246
 wilenskie,Dzisna,Czeress,p-052,5,Polczechy,58. Polczechy,wies,24.0,none,,
 wilenskie,Dzisna,Czerniewicze,p-052,43,J akuszowo II,13. J akuszowo II,wies,24.0,none,,
-wilenskie,Dzisna,Druja,p-053,48,Dziewiele,40. Dziewiele,wies,24.0,none,,
 wilenskie,Dzisna,Jazno,p-060,2,Niedźwiedziowo,102. Niedźwiedziowo,folwark,24.0,none,,
 wilenskie,Dzisna,Leonpol,p-065,53,Przerwy,76.Przerwy,zascianek,24.0,none,,
 wilenskie,Dzisna,Łużki,p-067,12,LZ wyscyoą,LZ wyscyoą,?wa,24.0,none,,

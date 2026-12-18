@@ -1,5 +1,5 @@
 powiat,trigger,located,gazetteer,regional,model31,decision,part,index21,index31,difference31_pct,denominator
-BRASŁAWSKI,index_shortfall,70965.0,80396.2532,87069.2175,143161.0,use_index,1.0,124036.0,142475.0,0.4792,124036.0
+BRASŁAWSKI,index_shortfall,80700.0,91354.277,87069.2175,143161.0,use_index,1.0,124036.0,142475.0,0.4792,124036.0
 CHORZÓW,regional_shortfall,38.0,39.9044,82433.5966,101977.0,no_unique_index,,,,,82433.5966
 GDYNIA (MIASTO),regional_shortfall,2260.0,2531.7053,28773.41,33217.0,different_1931_population,2.0,3164.0,30210.0,9.0526,28773.41
 GRUDZIĄDZ (MIASTO),regional_shortfall,33516.0,33516.0,46788.3002,54014.0,different_1931_population,2.0,33516.0,50405.0,6.6816,46788.3002

@@ -769,6 +769,18 @@ represents population with a cap for legibility. The numbers distinguish
 rows in this export and may change after a rebuild. The queue retains unresolved records with missing names. Coincident coordinates can reflect
 geocoding limitations. The atlas cannot resolve those locations further.
 
+### Dzisna settlements transferred to Brasławski
+
+The [Brasław audit](../outputs/coverage/braslaw_review.csv) compares 1921 returns against the 15 rural municipalities in the later index (part 1, pages 46–47). Seven municipalities appear under Dzisna in the gazetteer. The audit uses the northern Leonpol near the Dvina and treats the OCR label PFrzebrodzie as Przebrodzie. Druja town has a separate 1921 entry. It uses Druja as its reference seat.
+
+The search considers villages and small towns with a unique normalized name of at least four letters in the later district. It removes competing source claims except for the consecutive Koziany town and village. Within 16 km of each seat, it counts how many of the five closest distinct candidate places share the historical municipality and lie within 7 km. The preliminary screen accepts seats, three neighbours within a 12 km seat radius or four within 15 km. The neighbours are other proposed name matches and may share errors.
+
+The `adopted` column identifies the 62 reviewed decisions covering 10,442 residents. These include 19 previously unresolved returns for 2,404 people. The remainder had earlier points more than 10 km away. A blank previous district means no accepted old point or no unique containing polygon. The original source district remains Dzisna. On the map the returns belong to Brasławski.
+
+The [municipal population audit](../outputs/coverage/braslaw_municipalities.csv) separates people on mapped 1921 returns inside the district, people mapped elsewhere and people in the geocoding queue. It groups by the recorded municipality, combining the Druja town entry with Druja. The signed residual subtracts those three amounts from the later index's 1921 population. It can reflect boundary changes, damaged records and omitted or duplicated entries. It cannot be treated as an additional population to map. The review column counts flagged rows without summing their unreliable populations. The table excludes other origins such as Czeress that also contribute points to Brasławski.
+
+The Miory return for Maciuki was withheld because an earlier Czeress return already uses that reference. The review required at least four nearby matches except for Ikaźń and Koziany. Ikaźń has a sequence of estate, colony and town labels. Only the town is added. Koziany village uses a proxy at the town and the two populations remain separate. The [review log](../config/reviewed_gazetteer.csv) gives each reason. In the original Brasław district, 70 of 71 screened places with exact earlier matches lie within 1 km of those coordinates. Their median offset is 99 m. These comparisons measure agreement between sources and cannot establish the accuracy of transfers across the boundary.
+
 ## District coverage
 
 The **Coverage measure** selector separates population represented at settlement level from population assigned to a broader area. All percentages use the central district population as denominator. The national figures below weight districts by that population.

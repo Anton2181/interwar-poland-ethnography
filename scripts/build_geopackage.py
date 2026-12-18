@@ -125,6 +125,7 @@ def tables():
         'ordered_villages': ROOT / 'config/ordered_villages.csv',
         'ocr_villages': ROOT / 'config/ocr_villages.csv',
         'reviewed_gazetteer': ROOT / 'config/reviewed_gazetteer.csv',
+        'combined_matches': ROOT / 'config/combined_matches.csv',
         'repeated_rows': ROOT / 'config/repeated_rows.csv',
         'sequence_coordinates': ROOT / 'config/sequence_coordinates.csv',
         'town_row_review': OUT / 'coverage/town_row_review.csv',

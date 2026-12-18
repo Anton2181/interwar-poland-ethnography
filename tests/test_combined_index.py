@@ -1,0 +1,49 @@
+"""Reconcile reviewed municipal combinations independently against both source tables."""
+from pathlib import Path
+import sys
+import unittest
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT/'scripts'))
+from gmina_growth import load_index, apply_combined
+
+
+class CombinedIndex(unittest.TestCase):
+    def test_components(self):
+        ledger = pd.read_csv(ROOT/'config/combined_matches.csv')
+        index = load_index().set_index(['part','vk','unit','section','page','name']).sort_index()
+        seen = set()
+        for vol, group in ledger.groupby('vol'):
+            raw = pd.read_csv(ROOT/f'data/processed/skorowidz1921/{vol}_geocoded.csv').set_index(['page','row'])
+            for r in group.itertuples():
+                keys = []
+                for item in r.source.split('|'):
+                    page, row = item.split('/')
+                    self.assertNotIn((vol,item), seen)
+                    seen.add((vol,item))
+                    keys.append((page,int(row)))
+                parts = raw.loc[keys]
+                self.assertTrue(parts.powiat.eq(r.powiat).all())
+                self.assertEqual('|'.join(parts.name),r.names)
+                self.assertCountEqual(parts.kind, ['gmina']+(['estate'] if r.section=='rural' else ['town']*(len(keys)-1)))
+                hit = index.loc[[(3,vol,r.index_unit,r.section,r.index_page,r.index_name)]]
+                self.assertEqual(len(hit),1)
+                self.assertEqual(hit.pop31.item(),r.pop31)
+                for col, field, total in [('pop','population','pop21'),('bld','buildings','bld21')]:
+                    self.assertEqual(parts[col].tolist(),list(map(int,getattr(r,field).split('|'))))
+                    self.assertEqual(parts[col].sum(),getattr(r,total))
+                    self.assertEqual(hit[total].item(),getattr(r,total))
+        queue = pd.read_csv(ROOT/'outputs/coverage/geocoding_queue.csv')
+        self.assertFalse(seen.intersection((r.vol,f'{r.page}/{r.row}') for r in queue.itertuples()))
+
+    def test_city_requires_all_components(self):
+        loc = pd.DataFrame(dict(vol='stanislawowskie',page=['p-029','p-028','p-028'],
+                                row=[11,48,50],pop=[6633,28204,16554]))
+        q = pd.DataFrame(dict(vk=loc.vol,uk='stanislawowski'))
+        out = pd.DataFrame(index=loc.index,columns='part unit section gmina g21 g31 how'.split())
+        apply_combined(loc.iloc[:2],q,out)
+        self.assertTrue(out.isna().all().all())
+        apply_combined(loc,q,out)
+        self.assertTrue(out.g21.eq(51391).all() and out.g31.eq(60256).all())

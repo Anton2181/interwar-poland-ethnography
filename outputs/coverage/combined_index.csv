@@ -1,0 +1,73 @@
+vol,powiat,section,first_pending_pop,source,names,population,buildings,index_name,index_unit,index_page,pop21,bld21,pop31,edits
+lwowskie,Rawa Ruska,rural,9274.0,p-048/47|p-049/53,Kamionka Wołoska|Kamionka Wołoska,9274|105,1712|6,Kamionka Wołoska,rawski,51,9379.0,1718.0,10549.0,0
+tarnopolskie,Buczacz,rural,2984.0,p-019/65|p-020/69,Nagórzan|Nagórzanka,2984|27,525|5,Nagórzanka,buczacki,74,3011.0,530.0,3541.0,0
+stanislawowskie,Dolina,rural,1852.0,p-016/10|p-017/16,Czołhany|Czołhany,1852|40,355|9,Czołhany,dolinski,61,1892.0,364.0,2267.0,0
+lwowskie,Lwów,rural,1650.0,p-037/45|p-039/29,Grzybowiec|Grzybowice,1650|4,326|2,Grzybowice,lwowski,46,1654.0,328.0,2044.0,0
+tarnopolskie,Borszczów,rural,1580.0,p-015/4|p-015/23,Wołkowce ad Borszczów|Dębówka,1580|8,370|2,Wołkowce ad Borszczów,borszczowski,72,1588.0,372.0,1931.0,0
+tarnopolskie,Borszczów,rural,1580.0,p-015/4|p-015/67,Wołkowce ad Borszczów|Wołkowce ad Borszczów,1580|8,370|2,Wołkowce ad Borszczów,borszczowski,72,1588.0,372.0,1931.0,0
+tarnopolskie,Borszczów,rural,1414.0,p-014/6|p-015/15,Babińce ad Krzywcze|I. Babińce ad Krzywcze,1414|14,341|4,Babińce ad Krzywcze,borszczowski,72,1428.0,345.0,1582.0,0
+tarnopolskie,Złoczów,rural,1263.0,p-041/40|p-042/26,Wicyń|,1263|75,231|8,Wicyń,zloczowski,85,1338.0,239.0,1523.0,0
+tarnopolskie,Złoczów,rural,1263.0,p-041/40|p-042/34,Wicyń|Wicyń,1263|75,231|8,Wicyń,zloczowski,85,1338.0,239.0,1523.0,0
+stanislawowskie,Skole,rural,1001.0,p-027/29|p-028/11,Korczyn Rustykalny|Korczyn Rustykalny,1001|3,188|1,Korczyn Rustykalny,stryjski,68,1004.0,189.0,1186.0,0
+lwowskie,Jaworów,rural,968.0,p-030/6|p-030/61,Mużytowice Narodowe|Mużyłowice Narodowe,968|38,160|3,Mtiżyłowice Narodowe,jaworowski,40,1006.0,163.0,1194.0,2
+stanislawowskie,Rohatyn,rural,953.0,p-026/3|p-026/27,Zagórze Knihynickie|Firlejów,953|48,169|6,Zagórze Knihynickie,rohatynski,66,1001.0,175.0,1404.0,0
+stanislawowskie,Rohatyn,rural,953.0,p-026/3|p-027/3,Zagórze Knihynickie|Zagórze Knihynickie,953|48,169|6,Zagórze Knihynickie,rohatynski,66,1001.0,175.0,1404.0,0
+tarnopolskie,Przemyślany,rural,922.0,p-027/19|p-028/11,|Kimirz,922|72,151|6,Kimirz,przemyslanski,78,994.0,157.0,1009.0,0
+lwowskie,Rudki,rural,907.0,p-050/33|p-051/69,Brzeziec|Pohorce,907|4,155|1,Brzeziec,rudecki,52,911.0,156.0,897.0,0
+stanislawowskie,Stryj,rural,888.0,p-030/39|p-031/14,Nieżuc|Nieżuchów,888|39,160|6,Nieżuchów,stryjski,69,927.0,166.0,1257.0,0
+lwowskie,Stary Sambor,rural,884.0,p-061/10|p-061/38,|Tysowica,884|8,142|1,Tysowica,turczanski,60,892.0,143.0,973.0,0
+lwowskie,Lwów,rural,877.0,p-037/25|p-039/17,Chrusno Stare|Chrusno Stare,877|42,147|4,Chrusno Stare,lwowski,46,919.0,151.0,919.0,0
+stanislawowskie,Śniatyn,rural,843.0,p-031/39|p-032/13,Chlebyczyn Polny|Chlebyczyn Polny,843|4,185|1,Chlebyczyn Polny,sniatynski,69,847.0,186.0,876.0,0
+stanislawowskie,Śniatyn,rural,843.0,p-031/39|p-032/32,Chlebyczyn Polny|Tuława,843|4,185|1,Chlebyczyn Polny,sniatynski,69,847.0,186.0,876.0,0
+lwowskie,Stary Sambor,towns,836.0,p-060/56|p-060/24,"Posada Chyrowska|Chyrów, m-ko",836|2654,147|382,Chyrów (m-koj I,samborski,54,3490.0,529.0,3864.0,1
+lwowskie,Lisko,rural,796.0,p-035/28|p-036/55,|Ślańkowa,796|34,137|6,Stańkowa,leski,44,830.0,143.0,1071.0,1
+tarnopolskie,Trembowla,rural,795.0,p-034/33|p-035/6,Brykula Nowa|Brykula Nowa,795|13,141|3,Brykula Nowa,trembowelski,81,808.0,144.0,833.0,0
+tarnopolskie,Buczacz,rural,774.0,p-019/52|p-020/59,Korościatyn|Korościatyn,774|8,139|2,Korościatyn,buczacki,74,782.0,141.0,920.0,0
+lwowskie,Drohobycz,rural,746.0,p-023/15|p-024/22,Dołhc Medenickie|Dołhe Medenickie,746|49,152|7,Dołhe Medenickie,drohobycki,37,795.0,159.0,942.0,0
+stanislawowskie,Nadwórna,rural,746.0,p-023/54|p-024/11,Weieśnica|Weleśnica,746|23,149|4,Weleśnica,nodwornianski,65,769.0,153.0,810.0,0
+stanislawowskie,Rohatyn,rural,690.0,p-025/1|p-026/21,Dehówa|Dehowa,690|31,129|2,Dębowa,rohatynski,66,721.0,131.0,745.0,1
+tarnopolskie,Podhajce,rural,624.0,p-026/19|p-026/60,Zastawcze ad Zawałów|Zaslawcze ad Zawałów,624|25,91|3,Zastawce ad Zawałów,podhajecki,78,649.0,94.0,724.0,1
+tarnopolskie,Kamionka Strumiłowa,rural,614.0,p-024/34|p-025/8,"Liska"" p'"" J|Lisko",614|29,98|4,Lisko,kamionecki,76,643.0,102.0,662.0,0
+lwowskie,Lwów,rural,545.0,p-037/56|p-039/36,Kaltwasser|Kallwasser,545|36,82|3,Kaltwasser,lwowski,46,581.0,85.0,712.0,0
+lwowskie,Lisko,rural,520.0,p-035/23|p-036/51,Śmiolnik ad Lutówiska|Smolnik ad Lutowiska,520|60,82|5,Smolnik ad Lutowiska,leski,44,580.0,87.0,713.0,0
+tarnopolskie,Przemyślany,rural,520.0,p-027/20|p-028/29,Kopań|Poluchów Mały,520|17,94|1,Kopań,przemyslanski,78,537.0,95.0,580.0,0
+tarnopolskie,Radzie,rural,510.0,p-029/13|p-029/75,Brodzki|Brodzki,510|23,105|3,(Brodzki),brodzki,73,533.0,108.0,502.0,0
+lwowskie,Jaworów,rural,487.0,p-030/26|p-031/0,|Szczepłoty,487|21,84|1,Szczepłoty,jaworowski,41,508.0,85.0,456.0,0
+tarnopolskie,Zbaraż,rural,463.0,p-037/31|p-038/14,Ś5 poziary|Koziary,463|24,86|3,Koziary,zbaraski,83,487.0,89.0,477.0,0
+krakowskie,Żywiec,towns,454.0,p-057/75|p-057/0,"Żywiec Słary|Żywiec, m-to",454|5320,60|649,Żywiec,zywiecki,34,5774.0,709.0,6571.0,0
+tarnopolskie,Tarnopol,rural,424.0,p-032/22|p-033/35,Czołhańszczyzna|Czolhańszczyzna,424|6,94|1,Czołhańszczyzna,tarnopolski,80,430.0,95.0,476.0,0
+tarnopolskie,Borszczów,rural,385.0,p-015/13|p-016/3,Zwiahel|Zwiahel,385|11,64|2,Zwiahel,borszczowski,72,396.0,66.0,414.0,0
+stanislawowskie,Rohatyn,rural,356.0,p-025/47|p-026/55,Podbórze|Podburze,356|78,56|4,Podbórze,rohatynski,66,434.0,60.0,461.0,0
+lwowskie,Żółkiew,rural,277.0,p-065/19|p-066/4,Udnów|Udnów,277|132,54|14,Udnów,zolkiewski,61,409.0,68.0,490.0,0
+tarnopolskie,Kamionka Strumiłowa,rural,267.0,p-024/50|p-025/15,Podzamcze|Podzamcze,267|97,38|6,Podzamcze,kamionecki,76,364.0,44.0,491.0,0
+tarnopolskie,Brzeżany,rural,235.0,p-017/56|p-018/60,Krasnopuszcza|Krasnopuszcza,235|17,42|3,Krasnopuszcza,brzezanski,73,252.0,45.0,290.0,0
+lwowskie,Gródek Jagielloński,towns,191.0,p-025/53|p-024/55,Vordeiterg|Gródek Jagielloński,191|10491,27|1682,Gródek Jagiełloński (m-ko),grodecki,38,10682.0,1709.0,12942.0,0
+lwowskie,Przemyśl,rural,186.0,p-046/43|p-045/43,Bakończyce-Krównik|Krówniki,186|735,10|131,Krówniki,przemyski,50,921.0,141.0,1065.0,0
+stanislawowskie,Żydaczów,towns,173.0,p-036/24|p-036/2,Folwarki Żydaczowskie|Żydaczów,173|3823,35|594,Žydaczów,zydaczowski,71,3996.0,629.0,4534.0,0
+lwowskie,Bóbrka,rural,114.0,p-016/29|p-017/44,Ernsdorf|Ernsdorf,114|78,13|5,Ernsdorf,bobrecki,35,192.0,18.0,149.0,0
+tarnopolskie,Borszczów,rural,111.0,p-015/44|p-014/43,"Mielnica|Mielnica, m-ko",111|3730,27|702,Mielnica (m-ko),borszczowski,72,3841.0,729.0,4611.0,0
+lwowskie,Brzozów,rural,83.0,p-019/18|p-019/10,Gdyczyna|Wołodź,83|845,10|161,Wołodź,brzozowski,36,928.0,171.0,898.0,0
+lwowskie,Stary Sambor,rural,76.0,p-061/35|p-061/6,Topolnica Szlachec|Topolnica Szlachecka,76|370,14|72,Topolnica Szlachecka,turczanski,60,446.0,86.0,575.0,0
+tarnopolskie,Buczacz,rural,76.0,p-020/62|p-019/55,|Kowalówka,76|1382,13|301,Kowalówka,buczacki,74,1458.0,314.0,1676.0,0
+tarnopolskie,Złoczów,rural,75.0,p-042/26|p-041/27,|Snowicz,75|2282,8|387,Snowicz,zloczowski,85,2357.0,395.0,2624.0,0
+tarnopolskie,Złoczów,rural,75.0,p-042/34|p-041/27,Wicyń|Snowicz,75|2282,8|387,Snowicz,zloczowski,85,2357.0,395.0,2624.0,0
+stanislawowskie,Rohatyn,rural,70.0,p-026/41|p-025/27,Kurów ad Kunaszów|Kunaszów,70|1793,5|319,Kunaszów,rohatynski,66,1863.0,324.0,2168.0,0
+lwowskie,Stary Sambor,rural,60.0,p-061/36|p-061/8,Tuwze „z we o s- -.|Turze,60|2500,10|500,Turze,turczanski,60,2560.0,510.0,3007.0,0
+lwowskie,Sokai,rural,54.0,p-059/71|p-058/60,"Ą, Sz|Szarpańce",54|556,4|97,Szarpańce,sokalski,58,610.0,101.0,652.0,0
+stanislawowskie,Rohatyn,rural,48.0,p-027/3|p-025/9,"Zagórze Knihynickie|Firlejów, m-ko",48|1210,6|246,Firlejów (m-ko),rohatynski,66,1258.0,252.0,1544.0,0
+tarnopolskie,Brody,rural,43.0,p-017/23|p-016/59,S$lare Brody|Stare Brody,43|1829,4|257,Stare Brody,brodzki,73,1872.0,261.0,2423.0,0
+tarnopolskie,Brzeżany,rural,42.0,p-018/70|p-018/5,Narajów Miasto|Narajów Miasto,42|2989,3|477,Narajów Miasto,brzezanski,74,3031.0,480.0,3608.0,0
+tarnopolskie,Podhajce,rural,39.0,p-026/25|p-025/31,Miałokiernica|Białokiernica,39|1867,4|354,Białokiernica,podhajecki,77,1906.0,358.0,2023.0,0
+stanislawowskie,Śniatyn,rural,26.0,p-032/18|p-031/44,|Ilińce,26|3305,3|715,Ilińce,sniatynski,69,3331.0,718.0,3399.0,0
+tarnopolskie,Przemyślany,rural,22.0,p-028/8|p-027/16,|Hanaczówka,22|615,1|105,Hanaczówka,przemyslanski,78,637.0,106.0,674.0,0
+tarnopolskie,Przemyślany,rural,22.0,p-028/8|p-027/29,|Łahodów,22|2483,1|443,Lahodów,przemyslanski,78,2505.0,444.0,2504.0,0
+lwowskie,Lwów,rural,18.0,p-039/14|p-037/20,Janowskie|Borki Janowskie,18|502,2|83,Borki Janowskie,lwowski,46,520.0,85.0,653.0,0
+lwowskie,Lwów,rural,18.0,p-039/14|p-037/28,Janowskie|Czerkasy,18|432,2|80,Czerkasy,lwowski,46,450.0,82.0,463.0,0
+tarnopolskie,Tarnopol,rural,16.0,p-033/54|p-032/54,Kipiaczka|Kutkowce,16|976,2|177,Kutkowce,tarnopolski,81,992.0,179.0,1330.0,0
+tarnopolskie,Tarnopol,rural,16.0,p-033/54|p-032/56,Kipiaczka|Ładyczyn,16|1940,2|340,Ładyczyn,tarnopolski,81,1956.0,342.0,2073.0,0
+lwowskie,Żółkiew,rural,8.0,p-065/47|p-064/35,Hucisko|Flucisko,8|694,1|122,Hucisko,zolkiewski,60,702.0,123.0,857.0,0
+lwowskie,Żółkiew,rural,8.0,p-065/47|p-064/47,Hucisko|Kunin,8|2716,1|531,Kunin,zolkiewski,60,2724.0,532.0,3057.0,0
+tarnopolskie,Borszczów,rural,8.0,p-015/67|p-014/15,Wołkowce ad Borszczów|Dębówka.,8|197,2|47,Dębówka,borszczowski,72,205.0,49.0,228.0,0
+stanislawowskie,Tłumacz,rural,5.0,p-034/0|p-032/57,Odaje ad Słobódka|Grabicz,5|835,1|176,Grabież,tlumacki,70,840.0,177.0,914.0,1
+stanislawowskie,Nadwórna,rural,4.0,p-024/5|p-023/15,Jabłonica|Jabłonica,4|1423,1|344,Jabłonica,nodwornianski,65,1427.0,345.0,2203.0,0
+stanislawowskie,Śniatyn,rural,4.0,p-032/13|p-031/67,Chlebyczyn Polny|Tuława,4|811,1|167,Tuława,sniatynski,70,815.0,168.0,835.0,0

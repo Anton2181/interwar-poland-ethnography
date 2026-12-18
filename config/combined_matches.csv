@@ -1,0 +1,54 @@
+vol,powiat,section,source,names,population,buildings,index_name,index_unit,index_page,pop21,bld21,pop31,qid
+stanislawowskie,Stanisławów,towns,p-029/11|p-028/48|p-028/50,Knihinin-Kolonja|Stanisławów|Knihinin,6633|28204|16554,737|1881|1857,Stanisławów,stanislawowski,67,51391.0,4475.0,60256.0,Q156726
+tarnopolskie,Podhajce,rural,p-025/44|p-026/31,Flołhocze|Hołhocze,2485|33,521|6,Hothocze,podhajecki,77,2518.0,527.0,3160.0,Q4141337
+lwowskie,Nisko,rural,p-044/12|p-044/37,"Pysznica = ,.B tb wł Fe R FRI|Pyszn ica",2380|57,437|8,Pysznica,nizanski,49,2437.0,445.0,2526.0,Q518094
+lwowskie,Mościska,rural,p-042/41|p-043/25,Trzcieniec|Trzcicniec,1572|54,255|6,Trzcieniec,mosciski,48,1626.0,261.0,1698.0,Q4466938
+tarnopolskie,Podhajce,rural,p-025/52|p-026/34,Litwinów|Litwinów,1475|78,282|9,Litwinów,podhajecki,77,1553.0,291.0,1988.0,Q4263649
+lwowskie,Dobromiil,rural,p-022/17|p-022/59,Posada Nowomiejska|Posada Nowomiejska,1423|40,266|5,Posada Nowomiejska,dobromilski,37,1463.0,271.0,1546.0,Q4373551
+tarnopolskie,Husiatyn,rural,p-022/57|p-023/43,Niżborg dlary|Niżborg Stary,1288|19,275|3,Niźborg Stary,kopyczyniecki,77,1307.0,278.0,1396.0,Q4441110
+lwowskie,Drohobycz,rural,p-023/18|p-024/24,Gaje Wyżne|Gaje Wyżne,1216|5,216|1,Gaje Wyżne,drohobycki,38,1221.0,217.0,1399.0,Q4108570
+tarnopolskie,Tarnopol,towns,p-033/18|p-032/5,Zagrobela|Tarnopol,1112|30891,186|2754,Tarnopol,tarnopolski,80,32003.0,2940.0,35831.0,Q156743
+tarnopolskie,Zbaraż,rural,p-037/14|p-038/3,Dobromirka|Dobromirka,1111|25,242|5,Dobromirka,zbaraski,82,1136.0,247.0,1136.0,Q4163717
+lwowskie,Cieszanów,rural,p-019/60|p-020/61,"Lipsko, in-ko_|Lipsko",1099|12,188|2,Lipsko (m-ko),lubaczowski,45,1111.0,190.0,1328.0,Q6557046
+lwowskie,Sokai,rural,p-058/65|p-060/3,Tarlaków Wies|Tarluków Wies,1070|120,205|8,Tartaków Wieś,sokalski,58,1190.0,213.0,1215.0,Q9355768
+tarnopolskie,Husiatyn,rural,p-022/37|p-023/26,Howilów Mały|Howiłów Mały,1047|48,191|4,Howiłów Mały,kopyczyniecki,76,1095.0,195.0,949.0,Q4278839
+lwowskie,Lisko,rural,p-035/44|p-036/63,Mineralne|Uherce Mineralne,1043|39,183|6,Uherce Mineralne,leski,44,1082.0,189.0,1226.0,Q2016446
+tarnopolskie,Podhajce,rural,p-025/63|p-026/42,IRosochowaciec|Rosochowaciec,1035|7,213|1,Rosochowaciec,podhajecki,77,1042.0,214.0,1357.0,Q4397871
+lwowskie,Bóbrka,rural,p-016/41|p-017/51,Kuiesioło|Kniesioło,985|38,146|7,Kniesioło,bobrecki,35,1023.0,153.0,1019.0,Q4224725
+lwowskie,Lwów,rural,p-038/30|p-039/62,Podliski Wielkie|Podliski Wielkie,972|20,170|3,Podliski Wielkie,lwowski,46,992.0,173.0,947.0,Q4106437
+tarnopolskie,Zborów,rural,p-039/35|p-040/8,Perepelniki|Perepelniki,928|16,193|5,Perepelniki,zborowski,84,944.0,198.0,1123.0,Q4350717
+lwowskie,Cieszanów,rural,p-019/29|p-020/42,Hahale|Bihale,914|11,156|2,Bihale,lubaczowski,45,925.0,158.0,958.0,Q4907047
+tarnopolskie,Husiatyn,rural,p-022/52|p-023/39,Majdan|Majdan,914|30,188|3,Majdan,kopyczyniecki,76,944.0,191.0,996.0,Q4274732
+tarnopolskie,Przemyślany,rural,p-027/66|p-028/47,Zamoście|Zamoście,901|81,186|4,Zamoście,przemyslanski,78,982.0,190.0,965.0,Q131339188
+tarnopolskie,Skałat,rural,p-031/11|p-031/61,Poznanka Helmańska|Poznanka Hel mańska,894|7,180|2,Poznanka Hetmańska,skalacki,80,901.0,182.0,1018.0,Q4368879
+tarnopolskie,Przemyślany,rural,p-027/45|p-028/30,Poluchów Wielki|Poluchów Wielki,883|68,163|3,Poluchóyv Wielki,przemyslanski,78,951.0,166.0,1001.0,Q4106553
+tarnopolskie,Brzeżany,rural,p-017/55|p-018/59,Kozówka|Kozówka,867|75,144|6,Kozówka,brzezanski,73,942.0,150.0,1082.0,Q4226988
+tarnopolskie,Tarnopol,rural,p-032/58|p-033/65,Łuczka|Łuczka,831|5,150|1,Łuczka,tarnopolski,81,836.0,151.0,850.0,Q4270211
+tarnopolskie,Tarnopol,rural,p-033/11|p-034/15,Slupki|Stupki,821|4,158|3,Stupki,tarnopolski,81,825.0,161.0,778.0,Q4444715
+lwowskie,Gródek Jagielloński,rural,p-025/8|p-026/4,Cuniów|Cuniów,802|36,146|3,Cuniów,grodecki,38,838.0,149.0,1074.0,Q4182970
+lwowskie,Dobromiil,rural,p-022/24|p-022/61,Rudawka ad Bircza|Rudawka ad Bircza,787|53,137|4,Rudawka ad Bircza,dobromilski,37,840.0,141.0,945.0,Q5191581
+tarnopolskie,Trembowla,rural,p-034/32|p-035/5,Boryczówka|Boryczówka,778|26,160|2,Boryczówka,trembowelski,81,804.0,162.0,760.0,Q4094940
+tarnopolskie,Buczacz,rural,p-019/34|p-020/48,Ćwitowa|Ćwitowa,776|19,181|4,Čwitowa,buczacki,74,795.0,185.0,872.0,Q4503511
+tarnopolskie,Tarnopol,rural,p-033/21|p-034/25,G2. Zaścianka|Zaścianka,748|7,132|2,Zaścianka,tarnopolski,81,755.0,134.0,673.0,Q4188255
+tarnopolskie,Brzeżany,rural,p-018/7|p-018/72,Olchowiec|Olchowiec,739|9,116|1,Olchowiec,brzezanski,74,748.0,117.0,903.0,Q4334240
+tarnopolskie,Buczacz,rural,p-019/48|p-020/57,Komarówka|Komarówka,736|31,135|3,Komarówka,buczacki,74,767.0,138.0,895.0,Q4229358
+stanislawowskie,Rohatyn,rural,p-025/43|p-026/51,Niemszyn|Niemszyn,714|10,114|1,Niemszyn,rohatynski,66,724.0,115.0,850.0,Q16709547
+tarnopolskie,Brzeżany,rural,p-017/45|p-018/54,Hlelenków|Helenków,712|48,117|6,Helenków,brzezanski,73,760.0,123.0,826.0,Q4134999
+tarnopolskie,Husiatyn,rural,p-022/68|p-023/53,Siekierzyńce|Siekierzyńce,659|10,135|2,Siekier zyńce,kopyczyniecki,77,669.0,137.0,793.0,Q4426913
+lwowskie,Bóbrka,rural,p-016/11|p-017/33,Bryńce Cerkiewne|Cerkiewne,631|69,101|8,BryńceCerkiewne,bobrecki,35,700.0,109.0,703.0,Q4097383
+tarnopolskie,Zborów,rural,p-039/46|p-040/15,Serwery|Serwery,623|11,113|1,Serwery,zborowski,84,634.0,114.0,723.0,Q4448070
+tarnopolskie,Kamionka Strumiłowa,rural,p-024/67|p-025/24,Wyrów z W w TF BE EE ZIE|Wyrów,596|5,121|1,Wyrów,kamionecki,76,601.0,122.0,706.0,Q7290502
+tarnopolskie,Złoczów,rural,p-040/43|p-041/59,Chmielowa|Chmielowa,595|24,103|4,Chmielowa,zloczowski,84,619.0,107.0,742.0,Q4498354
+tarnopolskie,Buczacz,rural,p-019/66|p-020/70,Niskałyzy A|Niskołyzy,583|23,81|4,Niskołyzy,buczacki,74,606.0,85.0,716.0,Q4319506
+tarnopolskie,Zbaraż,rural,p-037/51|p-038/28,Roznoszyńce|Roznoszyńce,487|87,103|7,Roznoszyńce,zbaraski,83,574.0,110.0,583.0,Q4396639
+lwowskie,Lwów,rural,p-038/56|p-040/14,Srokl ad Szczerzec|SŚroki ad Szczerzec,416|6,79|1,Sroki ad Szczerzec,lwowski,46,422.0,80.0,395.0,Q4429133
+tarnopolskie,Zbaraż,rural,p-037/44|p-038/23,Obadówka|Obodówka,373|33,75|7,Obodówka,zbaraski,83,406.0,82.0,368.0,Q4329468
+stanislawowskie,Rohatyn,rural,p-025/30|p-026/42,Kutce|Kutce,308|26,56|2,Kutce,rohatynski,66,334.0,58.0,316.0,Q4113909
+tarnopolskie,Złoczów,rural,p-040/36|p-041/56,Bieniów NESSE|Bieniów,305|51,60|4,Bieniów,zloczowski,84,356.0,64.0,421.0,Q4193701
+tarnopolskie,Brzeżany,rural,p-017/39|p-018/51,Demnia|Demnia.,209|61,38|6,Demnia,brzezanski,73,270.0,44.0,260.0,Q4157624
+lwowskie,Bóbrka,rural,p-017/28|p-016/5,Bzkowcs|I. Bakowce,126|521,10|86,Bakowce,bobrecki,35,647.0,96.0,725.0,Q4076042
+stanislawowskie,Stryj,rural,p-031/29|p-030/62,Żulia|Żulin,69|998,5|195,Żulin,stryjski,69,1067.0,200.0,1301.0,Q4181613
+lwowskie,Sokai,rural,p-059/54|p-058/43,Piwowszezyzna|Piwowszczyzna,43|385,5|66,Piwowszczyzna,sokalski,57,428.0,71.0,410.0,Q11818771
+tarnopolskie,Zbaraż,rural,p-038/35|p-037/59,Tarasó wka|Tarasówka,32|419,2|79,Tarasówka,zbaraski,83,451.0,81.0,450.0,Q4451746
+stanislawowskie,Kałusz,rural,p-020/16|p-019/22,Jesień|Jasień --.,14|2584,2|555,Jasień,kaluski,63,2598.0,557.0,3366.0,Q4539242
+tarnopolskie,Podhajce,rural,p-026/61|p-026/20,Załurzyn|Zaturzyn,6|565,1|95,Zaturzyn,podhajecki,78,571.0,96.0,626.0,Q4188450

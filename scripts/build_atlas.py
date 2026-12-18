@@ -251,7 +251,7 @@ def payload():
                                        source=f'{r.vol} · {r.page} · row {r.row}',
                                        origin=f'{r.powiat_1921} · {r.gmina}', **link))
     review = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv').fillna('')
-    details = {r.name+'|'+r.qid:[r.ukrainian,r.page,int(r.row),r.evidence] for r in review.itertuples()}
+    details = {r.name+'|'+r.qid+'|'+r.quality:[r.ukrainian,r.page,int(r.row),r.evidence] for r in review.itertuples()}
     for r in pd.read_csv(ROOT/'config/shared_relocations.csv').fillna('').itertuples():
         evidence = (f'Provisional relocation from a shared point. {int(r.agree)} of five nearby exact matches '
                     f'agree on the historical municipality and district. None agreed at the earlier point.')

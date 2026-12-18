@@ -116,6 +116,33 @@ def pick(nk, keys, first, section, raw):
     return None, None
 
 
+def apply_combined(loc, q, out):
+    """Use one growth rate for the complete, reviewed 1921 components of a later unit."""
+    if not {'vol', 'page', 'row'} <= set(loc):
+        return
+    ledger = pd.read_csv(os.path.join(ROOT, 'config', 'combined_matches.csv'))
+    rows = loc.loc[loc.vol.isin(ledger.vol), ['vol', 'page', 'row']]
+    by_source = rows.groupby(['vol', 'page', 'row']).groups
+    assigned = out.groupby(['part', 'unit', 'section', 'gmina']).groups
+    for r in ledger.itertuples():
+        ids = []
+        for source in r.source.split('|'):
+            page, row = source.split('/')
+            hits = by_source.get((r.vol, page, int(row)), [])
+            if len(hits) != 1:
+                break
+            ids.append(hits[0])
+        else:
+            target = (3, r.index_unit, r.section, r.index_name)
+            if set(assigned.get(target, [])) - set(ids):
+                continue
+            if not (q.loc[ids, 'uk'].eq(r.index_unit) & q.loc[ids, 'vk'].eq(r.vol)).all():
+                continue
+            if loc.loc[ids, 'pop'].tolist() != list(map(int, r.population.split('|'))):
+                continue
+            out.loc[ids, :] = [*target, r.pop21, r.pop31, 'combined index']
+
+
 def match(loc):
     """loc: localities with columns vol, gmina, name, kind, pop, weight,
     powiat34, voiv34.  Returns a frame on loc's index: part, unit, section,
@@ -176,6 +203,7 @@ def match(loc):
                 continue
             out.loc[ix, ['part', 'unit', 'section', 'gmina', 'g21', 'g31', 'how']] = \
                 [r.part, r.unit, r.section, r['name'], r.pop21, r.pop31, how0 + (', ' + how if how else '')]
+    apply_combined(loc, q, out)
     # the gazetteer's 1921 people of each matched gmina against the index's
     m = out.g21.notna()
     est = (loc.loc[m, 'pop'] * loc.loc[m, 'weight']).groupby([out.loc[m, 'part'], out.loc[m, 'unit'],

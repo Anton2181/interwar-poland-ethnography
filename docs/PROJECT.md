@@ -304,6 +304,16 @@ point and assigns the indexed district. The model estimates 1,640
 residents in 1931. Refitting the former Ostrzeszów district increased
 mapped counts by about 1,773 across Kępiński, Ostrowski and Wieluński.
 
+## Municipalities with several 1921 returns
+
+The [reviewed combinations](../config/combined_matches.csv) link 51 village and estate pairs and two enlarged towns to the municipal index. Each group reproduces both the 1921 population and dwelling count printed for the later unit. The [coordinate review](../config/reviewed_gazetteer.csv) adds 90 previously unlocated records with 50,089 residents in 1921. Of these, 45 use village locations, 43 use village points as estate proxies and two use city centres as proxies. The original component populations and census classifications stay separate.
+
+The same review corrected the existing village point for Piwowszczyzna. Its earlier fuzzy match lay 30.5 km away in a different province. The village and estate now share a point in the Sokal district.
+
+For example, Stanisławów (28,204), Knihinin (16,554) and Knihinin-Kolonja (6,633) sum to 51,391 residents and 4,475 dwellings. The index gives 60,256 residents in 1931. The model can use 60,256 / 51,391 as the common growth factor when all three returns are present in the expected district, their populations agree and no extra record claims the same unit. The usual weighted coverage check and district balancing still apply. The ratio gives no evidence about which neighbourhood grew fastest.
+
+The [remaining candidates](../outputs/coverage/combined_index.csv) include numerical coincidences. The search checks unlocated rows in four Galician volumes against a village and estate or a rural municipality and one or two towns in the same historical district. At least one normalized label must be within two edits of the index name. The first pending population refers to the first component alone. Review the other names, district boundaries and geographic evidence before accepting any match.
+
 ## Rural locations and index matches
 
 The qualified-name review located 22 records covering 13,778 residents.
@@ -848,7 +858,7 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains six spatial layers and 38 attribute tables.
+The file contains six spatial layers and 39 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|

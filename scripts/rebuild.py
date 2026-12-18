@@ -14,6 +14,7 @@ STEPS = [
     ('shared_origins.py',),
     ('shared_candidates.py',),
     ('audit_settlements.py',),
+    ('combined_index.py',),
     ('ordered_villages.py',),
     ('check_town_rows.py',),
     ('check_seat_allocations.py',),

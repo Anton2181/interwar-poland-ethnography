@@ -221,7 +221,9 @@ def payload():
                           x=round(point.x), y=-round(point.y),
                           sums=[int(row[c]) * 10 for c in cols],
                           method=row.area_method, scope=row.area_scope, note=row.area_note, language=bool(row.table12_total),
-                          coverage=row.mapped_pct, remainder=row.city_remainder, before=row.before_remainder_pct, mapped=row.mapped, best=row.best_pop,
+                          seatPop=row.seat_pop, centrePop=row.centre_pop, proxyPop=row.proxy_pop,
+                          settlementPop=row.settlement_pop, local=row.settlement_pct, nonproxy=row.nonproxy_pct,
+                          gap=max(0,row.difference), coverage=row.mapped_pct, remainder=row.city_remainder, before=row.before_remainder_pct, mapped=row.mapped, best=row.best_pop,
                           settlements=row.settlements, seats=row.gmina_seats, cities=row.city_centres))
     if splits:
         raise ValueError(f'Unmatched model districts {list(splits)}')

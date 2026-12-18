@@ -46,6 +46,9 @@ def figures():
         raise ValueError('District and point counts disagree')
     values = {k: f'{v:,.0f}' for k,v in numbers.items()}
     values['coverage'] = f'{mapped / total:.2%}'
+    local = districts.settlement_pop.sum()
+    values['local_pct'] = f'{local / total:.2%}'
+    values['nonproxy_pct'] = f'{(local - districts.proxy_pop.sum()) / total:.2%}'
     values['before'] = f'{(mapped - balance) / total:.2%}'
     values['balance_pop'] = f'{round(balance, 1):,.0f}'
     offsets = pd.read_csv(ROOT/'outputs/validation/ordered_village_offsets.csv')

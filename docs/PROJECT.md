@@ -740,8 +740,7 @@ margins and whether Table 12 supplies detailed language totals.
 
 **District coverage** compares the best estimate represented by points
 with the district best estimate. The breaks at 70%, 85%, 95% and 99%
-highlight gaps near full coverage. Counts include aggregate seats and
-city centres. Coverage does not measure positional accuracy or confidence
+highlight gaps near full coverage. The default includes municipal seats, city centres and city remainders. Coverage does not measure positional accuracy or confidence
 in the estimated identities. White areas lack a district estimate.
 
 The atlas uses EPSG:3035 with no external tile service. District geometry
@@ -755,6 +754,18 @@ rows in this export and may change after a rebuild. The queue retains unresolved
 geocoding limitations. The atlas cannot resolve those locations further.
 
 ## District coverage
+
+The **Coverage measure** selector separates population represented at settlement level from population assigned to a broader area. All percentages use the central district population as denominator. The national figures below weight districts by that population.
+
+| Measure | National share | Interpretation |
+|---|---:|---|
+| All mapped points | <!--coverage:coverage-->94.89%<!--/--> | Includes municipal seats, city centres and city remainders |
+| Settlement records | <!--coverage:local_pct-->85.40%<!--/--> | Excludes those three aggregate categories |
+| Settlements excluding proxies | <!--coverage:nonproxy_pct-->85.22%<!--/--> | Also excludes records explicitly labelled as estate, merged village or shared place proxies |
+
+**People without a mapped point** shows the positive difference between the central district estimate and all mapped points. A darker district has more people unrepresented. The breaks are 1,000, 5,000, 10,000 and 20,000 people. Rounding excesses display as zero. This measure estimates missing population in 1931. The geocoding queue counts individual returns from 1921.
+
+The district CSV and GeoPackage include the four components in `settlement_pop`, `seat_pop`, `centre_pop` and `city_remainder`. The `proxy_pop` column is a subset of settlement population. Shared coordinates and uncertain matches can remain even after removing labelled proxies.
 
 The [district denominator audit](../outputs/coverage/denominators.csv)
 records cases where the gazetteer reconstruction fell below 80% of
@@ -790,7 +801,7 @@ mapped points by more than their combined rounding allowance (0.05 per
 exported group cell), a single outlined marker represents the balance.
 The position is an arbitrary interior point of the 1934 polygon. Turn
 off **Include city remainders** to hide these markers and search results.
-District coverage always includes them. The [coverage table](../outputs/coverage/districts.csv)
+The all-points coverage measure includes them even when the markers are hidden. The [coverage table](../outputs/coverage/districts.csv)
 reports their population in `city_remainder` and the percentage covered by
 all other points in `before_remainder_pct`.
 

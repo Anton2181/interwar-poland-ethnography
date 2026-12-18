@@ -35,6 +35,12 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="wilno">Central Lithuania · place index</option></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
+<label hidden>Coverage measure<select id="coverageMode">
+<option value="coverage">All mapped points · %</option>
+<option value="local">Settlement records · %</option>
+<option value="nonproxy">Settlements excluding proxies · %</option>
+<option value="gap">People without a mapped point</option>
+</select></label>
 <div id="validationOptions" hidden>
 <label>Urban mother tongue<select id="checkGroup">
 <option value="pl">Polish</option><option value="yi_he">Yiddish + Hebrew</option>
@@ -388,6 +394,9 @@ async function start(){
  function update(){
   el('validationOptions').hidden=!validation();
   const coverage=layer.value==="coverage";
+  const measure=el('coverageMode');
+  measure.parentElement.hidden=!coverage;
+  const gap=coverage&&measure.value==='gap';
   const district=layer.value==='areas',activeBasis=district?areaBasis:basis;
   switchSource(thematic()?activeBasis.value:'model');
   basis.parentElement.hidden=district;areaBasis.parentElement.hidden=!district;
@@ -465,13 +474,18 @@ async function start(){
    p.size=.78+Math.sqrt(p.total/10000)*.62;
   }
   if(layer.value==='points')points.sort((a,b)=>a.total-b.total);
-  if(coverage)for(const a of areas)a.color=colors[[70,85,95,99].filter(t=>a.coverage>=t).length];
+  if(coverage){
+   const breaks=gap?[1000,5000,10000,20000]:[70,85,95,99];
+   for(const a of areas)a.color=colors[breaks.filter(t=>a[measure.value]>=t).length];
+   el('status').textContent=areas.length+' districts · '+measure.selectedOptions[0].textContent;
+  }
   el('ticks').replaceChildren();
-  for(const t of coverage?[0,70,85,95,99,100]:[0,20,40,60,80,100])add(el('ticks'),'span',t+'%');
+  if(gap)for(const t of ['0','1k','5k','10k','20k','+'])add(el('ticks'),'span',t);
+  else for(const t of coverage?[0,70,85,95,99,100]:[0,20,40,60,80,100])add(el('ticks'),'span',t+'%');
   el('note').textContent=coverage?'Best estimate · unequal intervals':layer.value==='points'?(size.value==='equal'?'Equal-size dots':'Size reflects population'):'District population share';
   if(district&&pies)el('note').textContent=size.value==='equal'?'Equal-size symbols':'Size reflects population';
   if(plurality())el('note').textContent='Largest share, even below 50%';
-  el('key').textContent=plurality()?'Plurality':pies?'Population shares':coverage?'Population represented':groups[group.value]+' · share';
+  el('key').textContent=plurality()?'Plurality':pies?'Population shares':coverage?measure.selectedOptions[0].textContent:groups[group.value]+' · share';
   if(layer.value==='points'){
    const shown=points.filter(p=>!suppressed(p)&&p.total);
    el('status').textContent=fmt(shown.reduce((sum,p)=>sum+p.ids.length,0))+' records · '+fmt(shown.length)+' locations. Drag to pan or scroll to zoom.';
@@ -576,6 +590,12 @@ async function start(){
    }
    }
    if(layer.value==='coverage'){
+    const a=selected;
+    add(detail,'b',el('coverageMode').value==='gap'?fmt(a.gap)+' people without a mapped point':
+        a[el('coverageMode').value].toFixed(2)+'% · '+el('coverageMode').selectedOptions[0].textContent.split(' · ')[0]);
+    add(detail,'p',fmt(a.settlementPop)+' people in settlement records, including '+fmt(a.proxyPop)+' at proxy locations.');
+    add(detail,'p',fmt(a.seatPop)+' at municipal seats · '+fmt(a.centrePop)+' at city centres · '+fmt(a.remainder)+' in city remainders.');
+    add(detail,'p','The gap uses all mapped points. Excluding labelled proxies still leaves uncertain coordinates and shared locations.');
     const view=add(detail,'button','Explore district estimates');
     view.onclick=()=>{const area=selected;layer.value='areas';layer.onchange();choose(area)};
     return;
@@ -844,7 +864,7 @@ async function start(){
   query.oninput();update();
  };
  checkGroup.onchange=()=>{configureChecks();update()};
- changeToggle.onchange=modelScope.onchange=scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
+ el("coverageMode").onchange=changeToggle.onchange=modelScope.onchange=scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
 }
 start().catch(e=>el('status').textContent='Unable to load the atlas. Use a current browser. '+e.message);
 </script></html>

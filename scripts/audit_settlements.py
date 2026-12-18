@@ -54,6 +54,18 @@ def model():
         raise ValueError('Invalid coordinates or estimates')
     result['mapped'] = loc.groupby('powiat')[cols].sum().sum(axis=1)
     result['city_remainder'] = loc[loc.quality.eq('city remainder')].groupby('powiat')[cols].sum().sum(axis=1).reindex(result.index,fill_value=0)
+    population = loc[cols].sum(axis=1)
+    def by_district(mask):
+        return population.where(mask, 0).groupby(loc.powiat).sum()
+    result['seat_pop'] = by_district(loc.quality.eq('gmina seat'))
+    result['centre_pop'] = by_district(loc.quality.eq('city centre'))
+    result['proxy_pop'] = by_district(loc.quality.str.endswith('proxy'))
+    result['settlement_pop'] = by_district(loc.quality.isin(GOODQ))
+    components = result[['seat_pop','centre_pop','city_remainder','settlement_pop']]
+    if not np.allclose(components.sum(axis=1), result.mapped):
+        raise ValueError('Unclassified point population')
+    result['settlement_pct'] = 100 * result.settlement_pop / result.best
+    result['nonproxy_pct'] = 100 * (result.settlement_pop-result.proxy_pop) / result.best
     result['before_remainder_pct'] = 100 * (result.mapped-result.city_remainder) / result.best
     result['difference'] = result.best - result.mapped
     result['mapped_pct'] = 100 * result.mapped / result.best

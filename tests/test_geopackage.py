@@ -48,6 +48,13 @@ class Package(unittest.TestCase):
         areas = gpd.read_file(FILE, layer='districts').set_index('powiat')
         source = pd.read_csv(DATA / 'model_v2_identity.csv')
         self.assertTrue(areas.index.is_unique)
+        parts = areas[['settlement_pop','seat_pop','centre_pop','city_remainder']]
+        np.testing.assert_allclose(parts.sum(axis=1),areas.mapped,atol=.01)
+        self.assertTrue(areas.proxy_pop.between(0,areas.settlement_pop).all())
+        np.testing.assert_allclose(areas.nonproxy_pct,
+                                   100*(areas.settlement_pop-areas.proxy_pop)/areas.best_pop,atol=.0051)
+        self.assertTrue((areas.nonproxy_pct <= areas.settlement_pct).all())
+        self.assertTrue((areas.settlement_pct <= areas.mapped_pct).all())
         methods = pd.read_csv(DATA.parents[1] / "outputs/validation/district_margins.csv").set_index("powiat")
         self.assertEqual(areas.area_method.to_dict(), methods.area_method.to_dict())
         self.assertEqual(areas.table12_total.to_dict(), methods.table12_total.to_dict())

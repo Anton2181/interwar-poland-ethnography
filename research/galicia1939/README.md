@@ -148,3 +148,18 @@ For example, the model puts about 15,846 of Lwów’s 312,231 residents in this 
 [Cell contributions](town_drivers.csv) list every nonempty fitted cell whose Ukrainian weight changes. Multiply the fitted count by the weight difference and divide by urban population to recover the change as a fraction. The script multiplies by 100 and verifies the sum against both published scenarios in each district. The 1939 source determines which town sets enter the comparison. It supplies no model weights. These results identify a sensitive assumption, and the historical comparison alone cannot establish the correct weight for 1931.
 
 Run `python scripts/galicia_drivers.py` after rebuilding the town sets.
+
+## Which rural communities do the settlement comparisons miss?
+
+The [rural index comparison](rural_index.csv) links communities without requiring a modern point. It uses unique normalized names in the same district, rural status in both sources, positive populations, unfootnoted index entries in part 3 and unambiguous, unflagged community rows within the author's region. The [summary](rural_index_summary.csv) splits the links by inclusion in the single-record or village and estate comparisons. “Index only” means absent from both comparison samples. Some of these places have mapped records.
+
+For example, Kamionka Wołoska has 9,379 residents in 1921 and 10,549 in 1931 on index page 51. Kubijovyč reports 11,330 in 1939 on page 64. The numerical link leaves the location of the historic municipality unresolved. Population change may reflect administrative changes or different source methods. The two intervals span different numbers of years.
+
+[District differences](rural_selection.csv) subtract the compared communities' mean from the index-only mean within each district. Each community has equal weight within its sample and each district with both samples has equal weight below. Shares use the author's 1939 groups, combining Polish colonists with Poles and Polish-speaking Ukrainians with Ukrainians. Latynnyky remain separate. The second row excludes all marked 1939 entries.
+
+| Rural sample | Districts | Index only | Compared | Polish gap (pp) | Ukrainian gap (pp) | Latynnyky gap (pp) | 1931–39 population change gap (pp) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| All rural links in paired districts | 53 | 1,148 | 2,018 | +2.64 | -4.65 | -0.22 | +0.11 |
+| Unmarked rural links in paired districts | 52 | 819 | 1,467 | +3.95 | -5.94 | -0.31 | +0.09 |
+
+The index-only group has a lower mean Ukrainian share and a higher mean Polish share in both comparisons. This limits how far results for mapped pairs can be generalized. These links cannot establish common boundaries, estimate individual locations or validate 1931 identities. The comparison remains separate from the model under the same CC BY-NC 4.0 terms.

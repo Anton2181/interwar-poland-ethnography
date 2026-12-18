@@ -116,3 +116,18 @@ class HistoricalSources(unittest.TestCase):
         self.assertEqual(set(issues.scope), {'within'})
         self.assertCountEqual(issues[fields].itertuples(index=False,name=None),
                               source[fields].itertuples(index=False,name=None))
+
+    def test_rural_index_selection(self):
+        from galicia_index import compare, selection, summarize, OUT, IDS
+        pairs = compare()
+        self.assertFalse(pairs.duplicated(IDS).any())
+        self.assertFalse(pairs.duplicated(['powiat','name']).any())
+        self.assertTrue(pairs[['pop21','pop31','pop_total']].gt(0).all().all())
+        example = pairs[pairs.name.eq('Kamionka Wołoska')].iloc[0]
+        self.assertEqual((example.pop21,example.pop31,example.pop_total),(9379,10549,11330))
+        self.assertTrue(pd.isna(example.qid))
+        districts = selection(pairs)
+        self.assertTrue(districts[['index_only','compared']].gt(0).all().all())
+        for file, data in [('rural_index',pairs.round(4)), ('rural_selection',districts.round(4)),
+                           ('rural_index_summary',summarize(pairs).round(2).reset_index())]:
+            pd.testing.assert_frame_equal(data,pd.read_csv(OUT/(file+'.csv')),check_dtype=False)

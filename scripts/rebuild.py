@@ -35,6 +35,7 @@ STEPS = [
     ('galicia_trial.py',),  # Separate noncommercial research outputs only.
     ('galicia_scenarios.py',),
     ('galicia_coverage.py',),
+    ('galicia_index.py',),
     ('galicia_towns.py',),
     ('galicia_drivers.py',),
     ('galicia_report.py',),

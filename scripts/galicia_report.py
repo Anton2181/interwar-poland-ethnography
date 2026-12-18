@@ -79,6 +79,12 @@ def render(text):
     expanded = gaps('expanded','minority_max')
     replace(r'Minority maximum still has smaller mean gaps for Polish .*?\)\.',
             f'Minority maximum still has smaller mean gaps for Polish ({expanded[0]}) and Ukrainian ({expanded[1]}).')
+    rural = pd.read_csv(OUT/'rural_selection.csv')
+    for sample, label in [('all','All'), ('unmarked','Unmarked')]:
+        paired = rural[rural['sample'].eq(sample)]
+        table(label+' rural links in paired districts', len(paired), f'{paired.index_only.sum():,}',
+              f'{paired.compared.sum():,}', *(f'{paired[c].mean():+.2f}' for c in
+              ['pl_pct_gap_pp','ukr_pct_gap_pp','latyn_pct_gap_pp','change_31_39_pct_gap_pp']))
     return text
 
 

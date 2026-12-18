@@ -16,6 +16,7 @@ STEPS = [
     ('audit_settlements.py',),
     ('combined_index.py',),
     ('ordered_villages.py',),
+    ('clipped_labels.py',),
     ('check_town_rows.py',),
     ('check_seat_allocations.py',),
     ('match_settlement_index.py',),

@@ -451,6 +451,14 @@ Run `python scripts/ocr_villages.py` to regenerate the crosswalk and checks
 from the baseline without these additions. The regular rebuild reads the
 frozen crosswalk and verifies source names, populations and row identifiers.
 
+### Clipped village labels
+
+The [review log](../config/reviewed_gazetteer.csv) adds 17 villages and one estate covering 4,047 residents in 1921. The Słomin estate with 164 residents moves from a fuzzy match in Płoński to a proxy at the village in Płock district. Chruściechów also uses the village as an estate proxy. In the Leśmierz list the line ending “Tymienica (Mu-” and the following “chówka)” supply both parts of the name.
+
+The [candidate list](../outputs/coverage/clipped_labels.csv) uses the majority district among at least three distinct nearby reference positions in the source municipality. After normalizing the OCR text, the search discards up to two leading letters and requires at least five remaining letters. The suffix must identify a unique modern village in that district after removing zero to two initial letters. The longest matching suffix takes precedence. Complete modern names and competing claims on the same identifier are excluded. Candidates remain outside the model until individual review.
+
+The [holdout summary](../outputs/validation/clipped_summary.csv) and [individual offsets](../outputs/validation/clipped_offsets.csv) use every fifth row of the settlement export that qualifies as an exact village. The search hides those rows together and removes one or two initial letters in separate runs. Eligible labels have at least five letters left. The geographic screen requires two of five nearby anchors in the same historical municipality, a fifth anchor within 8 km, a municipal median within 14 km and no training point within 350 m. The runs overlap. Their offsets measure agreement with earlier coordinates. Neither the simulation nor the manual review verifies historical boundaries.
+
 ### Checking village names against gazetteer order
 
 The [additional village crosswalk](../config/ordered_villages.csv) locates 34 provisional villages with 4,642 residents in 1921. Of these, 21 have matching normalized names, seven differ by one edit and six differ by two. For example, the Krzemieniec district entry Rześniówka on page 46, row 42 has 1,062 residents. The proposed Rzeszniówka fits between Rakowiec Wielki and Szymkowce in the source village list. The [remaining leads](../outputs/coverage/ordered_villages.csv) include rejected candidates.

@@ -23,6 +23,20 @@ class PopulationEvidence(unittest.TestCase):
         checks.corroborate(row, index, self.districts)
         return row.iloc[0]
 
+    def test_grodziec_and_kozieglowy(self):
+        rows = pd.read_csv(checks.DATA/'skorowidz1921/kieleckie_geocoded.csv',low_memory=False)
+        checks.classify(rows,rows.filter(regex='^rel_').columns,.01)
+        with self.assertRaises(ValueError):
+            checks.reviewed_subtotals(rows.copy(),'kieleckie',self.index.iloc[:0])
+        extra = checks.reviewed_subtotals(rows,'kieleckie',self.index)
+        page = rows[rows.page.eq('p-015')].set_index('row')
+        self.assertEqual(page.at[14,'gmina'],'Grodziec')
+        self.assertEqual(page.at[14,'check'],'standard')
+        self.assertEqual(page.at[16,'check'],'municipal_total')
+        self.assertEqual(page.at[18,'check'],'probable_municipal_total')
+        details = page[page.gmina.eq('Koziegłowy') & page.check.eq('standard')]
+        self.assertEqual(details['pop'].sum()+extra['Będzin'],page.at[18,'pop'])
+
     def test_reviewed_subtotals(self):
         for vol, category, pop, extra in [
                 ('lodzkie','page_subtotal',4690,{'Łask':11}),

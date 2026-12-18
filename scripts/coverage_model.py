@@ -25,14 +25,19 @@ def district_index():
 
 
 def denominators(located, gazetteer, regional, base, index, tolerance=.01):
-    """Use a checked 1932 index only in place of a regional extrapolation."""
+    """Check incomplete reconstructions against regional growth and the municipal index."""
     fallback = gazetteer < .8 * regional
     result = gazetteer.where(~fallback, regional).copy()
     reports = []
-    for district in located.index[fallback]:
+    for district in located.index:
         row = base.loc[district]
         key = voiv_key(row.voiv), unit_of(district)
-        report = dict(powiat=district, located=located[district], gazetteer=gazetteer[district],
+        regional_fallback = fallback[district]
+        if not regional_fallback:
+            if key not in index.index or not gazetteer[district] < .90 * index.loc[key].pop21_sum:
+                continue
+        reason = 'regional_shortfall' if regional_fallback else 'index_shortfall'
+        report = dict(powiat=district, trigger=reason, located=located[district], gazetteer=gazetteer[district],
                       regional=regional[district], model31=row.pop31, decision='no_unique_index')
         reports.append(report)
         if key not in index.index:
@@ -50,4 +55,6 @@ def denominators(located, gazetteer, regional, base, index, tolerance=.01):
         else:
             report['decision'] = 'use_index'
             result.at[district] = x.pop21_sum
+    for report in reports:
+        report['denominator'] = result[report['powiat']]
     return result, pd.DataFrame(reports)

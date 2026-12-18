@@ -115,6 +115,30 @@ def align_janow_towns(d, index):
 
 def reviewed_subtotals(d, volume, index):
     """Return missing population to retain in county denominators, by county."""
+    if volume == 'kieleckie':
+        page = d[d.powiat.eq('Będzin') & d.page.eq('p-015')]
+        ref = index[index.vk.eq(volume) & index.section.eq('rural')]
+        grodziec = ref[ref.unit.eq('bedzinski') & ref.name.eq('Grodziec')]
+        copies = page[page.row.isin([14,16])]
+        if (len(grodziec) != 1 or grodziec.pop21.item() != 8192 or grodziec.bld21.item() != 502
+                or copies.name.tolist() != ['Grodziec','NIMA']
+                or copies[['pop','bld','m','k','rel_rc','rel_ev','rel_ochr','rel_jew']].values.tolist()
+                != [[8192,502,4127,4065,7994,15,20,162]]*2
+                or copies.nationality_sum.tolist() != [8192,19]):
+            raise ValueError('Recheck Grodziec returns on Kielce p-015')
+        # Retain the complete return under its own municipal name.
+        d.loc[copies.index[0],'gmina'] = 'Grodziec'
+        d.loc[copies.index[1],'check'] = 'municipal_total'
+        header = page[page.row.eq(18)]
+        koz = ref[ref.unit.eq('zawiercianski') & ref.name.eq('Koziegłowy')]
+        detail = page[page.gmina.eq('Koziegłowy') & page.check.eq('standard')]
+        if (len(koz) != 1 or koz.pop21.item() != 2830 or len(header) != 1
+                or header['pop'].item() != 2830 or header.bld.item() != 0
+                or detail.row.tolist() != [21,22,23,26,27]
+                or detail['pop'].sum() != 2700 or detail.rel_jew.sum() != header.rel_jew.item()):
+            raise ValueError('Recheck Koziegłowy municipal heading on Kielce p-015')
+        d.loc[header.index,'check'] = 'probable_municipal_total'
+        return {'Będzin': 130}
     if volume == 'lodzkie':
         block = d[d.powiat.eq('Łask') & d.gmina.eq('Lutomiersk')]
         first = block[block.page.eq('p-056')]

@@ -549,7 +549,8 @@ def main():
     # areal where powiats were split (Sosnowiec 8 083 for ~85 000).  Where
     # that estimate is under 80 % of the powiat's 1931 people over its
     # voivodeship's growth, the 1921 census covered only part of the powiat
-    # (or growth was unusually high). Prefer checked district totals here.
+    # (or growth was unusually high). Prefer checked district totals here and for
+    # reconstructions more than 10% below the indexed 1921 population.
     both = base[(base.pop21 > 0) & (base.pop31 > 0)]
     growth_v = both.groupby('voiv').pop31.sum() / both.groupby('voiv').pop21.sum()
     growth = both.pop31.sum() / both.pop21.sum()

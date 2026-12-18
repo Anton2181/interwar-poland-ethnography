@@ -88,7 +88,7 @@ The **District estimates** panel includes [detailed 1931 mother-tongue counts](R
 
 ## Coverage
 
-[Polish geographic names register](PRNG.md) adds 382 provisional matches, 15 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
+[Polish geographic names register](PRNG.md) adds 382 provisional matches, 37 manually reviewed places and 108 index matches including 61 estate proxies. A separate [relocation review](PRNG.md#distant-namesakes) moved 126 existing points.
 
 The [additional register search](PRNG.md#additional-village-and-colony-locations-from-ocr) places another 237 villages and 62 colonies. Of these, 158 are now listed as parts of larger places.
 
@@ -610,6 +610,10 @@ Grudziądz county supported by part 2, page 74 of the municipal index.
 The [excluded totals](../outputs/coverage/excluded_totals.csv) remain
 traceable to the original page and row.
 
+On Kielce page 15, Grodziec rows 14 and 16 agree on 8,192 residents, 502 dwellings, both sex counts and four religion counts. The index confirms both totals (part 1, page 34). Row 14 has complete nationality and religion margins. The model keeps its point under Grodziec instead of Choroń and excludes the second copy, which the geocoder had placed in Olkuski.
+
+Row 18 immediately precedes the Koziegłowy list. It records no dwellings and 2,830 residents, matching the municipal population in part 1, page 39. The five usable component rows include all 343 Jewish residents by religion and total 2,700 people. The model excludes the probable heading and retains the remaining 130 people in the Będzin denominator. Source scans are needed to resolve the damaged lines.
+
 In Lutomiersk, Łódź p-056 ends with a footnote fragment carrying 4,690
 people and 546 buildings. Including it brings that page's municipal
 counts to exactly 5,267 residents and 614 buildings, matching the index
@@ -781,7 +785,11 @@ The district CSV and GeoPackage include the four components in `settlement_pop`,
 
 The [district denominator audit](../outputs/coverage/denominators.csv)
 records cases where the gazetteer reconstruction fell below 80% of
-the population inferred from regional growth. Rapid growth around
+the population inferred from regional growth or below 90% of the indexed
+1921 district population. The latter threshold flags large shortfalls
+when the regional estimate alone would leave the reconstruction in use.
+If the index fails validation, only the first trigger applies regional
+growth. The second keeps the gazetteer denominator. Rapid growth around
 Warsaw made the regional estimate particularly unreliable.
 
 For these cases, the model uses the 1932 municipal index when the district
@@ -790,6 +798,16 @@ count agrees, and the 1921 district total equals the sum of its municipalities
 and covers the located population. The 1931 sum must be within 1% of the
 harmonised population. This tolerance is a modelling choice. Similar totals
 do not establish identical 1932 and 1934 boundaries.
+
+In Zawierciański the additional matches raised the reconstructed 1921
+population from about 89,455 to 93,722. This crossed the regional threshold
+of about 90,574. Dropping the checked index at that point would have
+reported 95.31% coverage despite locating only 89,324 of the 111,418
+residents in the index. The second check retains the indexed denominator.
+The 10% shortfall is a modelling choice. A sensitivity check should consider
+both district boundary changes and local undercount.
+
+The following table describes the initial introduction of the regional check.
 
 | District | Earlier mapped share | Revised share |
 |---|---:|---:|

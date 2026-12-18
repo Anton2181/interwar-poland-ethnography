@@ -67,6 +67,12 @@ Irena in Puławy county lies between Dęblin and Kleszczówka on page 100. The s
 
 Solec nad Wisłą follows three Przedmieście entries in the Solec municipality in Iłża county on page 37. The six records sum to 4,235 residents and 649 dwellings. The unnamed municipal index row between Skarżysko Kościelne and Styków on page 35 gives 4,235 residents and 648 dwellings. The place name and position use the register. The index transcription remains unchanged.
 
+## Będzin county and Świder
+
+The [manual review list](../config/prng_review.csv) pins census rows to register identifiers. The additional 22 records cover 7,719 residents. Seven Gołonóg colonies on Kielce page 18 use modern city parts near Gołonóg. They include Babia Ława, Działki, Dziewiąty, Piekło, Podlesie, Trzydziesty and Tworzeń. Starawieś has several possible modern namesakes and remains unresolved. Ciszówka, Leśniów and Pohulanka also use city parts. Eleven villages or colonies use the register in Zawierciański. The Warsaw county return before Świdry Wielkie on page 200 uses Świder, a modern part of Otwock.
+
+The separate [gazetteer review](../config/reviewed_gazetteer.csv) adds Łutowiec and corrects eight earlier fuzzy matches in Niegowa. The Tomiszowice estate shares the village position. All nine returns use the normalized village name in Zawierciański.
+
 ## Matching the municipal index
 
 108 additional places have the same 1921 population in the gazetteer

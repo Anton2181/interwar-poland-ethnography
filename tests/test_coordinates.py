@@ -348,6 +348,8 @@ class WikidataMatches(unittest.TestCase):
         self.assertTrue((auto.radius_m <= 12000).all())
         self.assertTrue((auto.third_m <= 7000).all())
         manual = fixes[fixes.quality.eq('PRNG reviewed')]
+        review = pd.read_csv(ROOT/'config/prng_review.csv')
+        pd.testing.assert_frame_equal(review,manual[review.columns].reset_index(drop=True))
         self.assertTrue(manual.record.str.startswith(('places-poland-parts:', 'places-poland:')).all())
         self.assertTrue(manual[manual.powiat.eq('Warszawa')].district.eq('WARSZAWSKI').all())
         self.assertTrue(all(r.name.endswith(r.modern) for r in manual.itertuples()))

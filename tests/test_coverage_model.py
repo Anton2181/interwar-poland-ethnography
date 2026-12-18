@@ -37,3 +37,18 @@ class CoverageModel(unittest.TestCase):
                      dict(index=self.index.assign(ok21=False)),
                      dict(index=self.index.assign(n_t1=99))]:
             self.assertEqual(self.check_one(**args)[0], 285818.)
+
+    def test_index_shortfall_after_geocoding(self):
+        def series(value):
+            return pd.Series({'ZAWIERCIAŃSKI':value})
+        for estimate in [89455.,93722.]:
+            result, review = denominators(series(89324.),series(estimate),series(113218.),
+                                          self.base,self.index)
+            self.assertEqual(result.iloc[0],111418.)
+            self.assertEqual(review.denominator.item(),111418.)
+        self.assertEqual(review.trigger.item(),'index_shortfall')
+        for idx in [self.index.assign(ok21=False), self.index.assign(pop31_sum=1.)]:
+            result, review = denominators(series(89324.),series(93722.),series(113218.),
+                                          self.base,idx)
+            self.assertEqual(result.iloc[0],93722.)
+            self.assertNotEqual(review.decision.item(),'use_index')

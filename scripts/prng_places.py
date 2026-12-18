@@ -137,50 +137,15 @@ def main():
     actual[cols+['record','type','modern','x_actual','y_actual','x','y','offset_m','third_m']].sort_values('offset_m',ascending=False).round(1).to_csv(ROOT/'outputs/validation/prng_offsets.csv',index=False)
     pending = villages[~valid.loc[villages.index]]
     fixes = match(pending[cols],known,ref,id_col="record",village_only=False).rename(columns={'quality':'previous'})
-    # Incorporated places selected by hand. Keep the original OCR in source_name.
+    # Reconstruct the reviewed points from pinned source and register identifiers.
     reviewed = []
-    for page, row, idx, label in [
-        ('p-015',76,19653,'Kromołów'),
-        ('p-016',13,38362,'Łagisza-Glinice'),
-        ('p-018',10,49910,'Gołonóg-Laski'),
-        ('p-018',9,43663,'Gołonóg-Krasowa'),
-    ]:
-        source, = allrows.loc[(~valid) & allrows.powiat.eq('Będzin') &
-                              allrows.page.eq(page) & allrows.row.eq(row),cols].to_dict('records')
-        place, = ref.loc[ref.record.eq(f'places-poland-parts:{idx}')].to_dict('records')
-        assert label.endswith(place['modern'])
-        reviewed.append(dict(source, previous=source['quality'], corrected=label,
-                             **{k:place[k] for k in ['district','record','type','modern','lat','lon']}))
-    # Former settlement of Irena, now part of Dęblin, and Solec on the Vistula.
-    for county, page, row, record, label, district in [
-        ('Puławy','p-100',5,'places-poland-parts:3912','Irena','PUŁAWSKI'),
-        ('Iłża','p-037',12,'places-poland:32664','Solec nad Wisłą','IŁŻECKI'),
-    ]:
-        source, = allrows.loc[(~valid) & allrows.powiat.eq(county) &
-                              allrows.page.eq(page) & allrows.row.eq(row),cols].to_dict('records')
-        place, = ref.loc[ref.record.eq(record)].to_dict('records')
-        if place['modern'] != label or place['district'] != district:
-            raise ValueError(f'Check {record} for {label}')
-        reviewed.append(dict(source, previous=source['quality'], corrected=label,
-                             **{k:place[k] for k in ['district','record','type','modern','lat','lon']}))
-    # Warsaw county. Pin each source row and confirm its modern administrative footprint.
-    for page, row, record, label in [
-        ('p-199',20,'places-poland-parts:35772','Łapigrosz'),
-        ('p-201',7,'places-poland-parts:41448','Łomianki Górne'),
-        ('p-201',53,'places-poland-parts:50106','Ruskowy Bród'),
-        ('p-203',21,'places-poland-parts:24408','Brody'),
-        ('p-203',33,'places-poland:4113','Cegielnia-Kosewo'),
-        ('p-205',3,'places-poland:17808','Kąck'),
-        ('p-205',29,'places-poland:37887','Wielgolas Duchnowski'),
-        ('p-206',51,'places-poland-parts:28317','Borków'),
-        ('p-207',7,'places-poland-parts:47277','Radość'),
-    ]:
-        source, = allrows.loc[(~valid) & allrows.powiat.eq('Warszawa') &
-                              allrows.page.eq(page) & allrows.row.eq(row),cols].to_dict('records')
-        place, = ref.loc[ref.record.eq(record)].to_dict('records')
-        if place['modern'] != label or place['district'] != 'WARSZAWSKI':
-            raise ValueError(f'Check {record} for {label}')
-        reviewed.append(dict(source, previous=source['quality'], corrected=label,
+    for r in pd.read_csv(ROOT/'config/prng_review.csv').itertuples():
+        source, = allrows.loc[(~valid) & allrows.vol.eq(r.vol) & allrows.powiat.eq(r.powiat) &
+                              allrows.page.eq(r.page) & allrows.row.eq(r.row),cols].to_dict('records')
+        place, = ref.loc[ref.record.eq(r.record)].to_dict('records')
+        if not r.name.endswith(place['modern']) or place['district'] != r.district:
+            raise ValueError(f'Check {r.record} for {r.name}')
+        reviewed.append(dict(source, previous=source['quality'], corrected=r.name,
                              **{k:place[k] for k in ['district','record','type','modern','lat','lon']}))
     fixes = pd.concat([fixes, pd.DataFrame(reviewed)], ignore_index=True)
     fixes['source_name'] = fixes.name

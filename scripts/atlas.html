@@ -32,7 +32,8 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <main><aside>
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
-<label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="wilno">Central Lithuania · place index</option></select></label>
+<label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="municipal">Municipal populations · 1931</option><option value="wilno">Central Lithuania · place index</option></select></label>
+<label hidden>Unit type<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <label hidden>Coverage measure<select id="coverageMode">
@@ -91,7 +92,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,register,registerOCR,review}=await new Response(stream).json();
+ const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,indexSize,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -232,24 +233,32 @@ async function start(){
  const border=new Path2D();
  for(const path of paths){border.moveTo(...path[0]);for(const pair of path.slice(1))border.lineTo(...pair)}
  let cx,cy,z,w,h,selected=null,record=null,offset,request=0;
- const wilno=()=>layer.value==='wilno',region=new Set(references.map(r=>r.district));
+ const municipalMode=()=>layer.value==='municipal',kindFilter=el('municipalKind');
+ const units={rural:['Rural municipality','#147775'],manor:['Manor district','#844d91'],towns:['Town','#c04e11'],city:['City','#192441']};
+ let filteredMunicipal=municipal;
+ const referenceRows=()=>municipalMode()?filteredMunicipal:references;
+ const referenceMode=()=>layer.value==='wilno'||municipalMode(),region=new Set(references.map(r=>r.district));
  const xs=references.map(p=>p.x),ys=references.map(p=>p.y);
  const left=Math.min(...xs),right=Math.max(...xs),topY=Math.min(...ys),bottom=Math.max(...ys);
  function fit(){
-  if(wilno()){cx=(left+right)/2;cy=(topY+bottom)/2;z=.87*Math.min(w/(right-left),h/(bottom-topY));render();return}
+  if(layer.value==='wilno'){cx=(left+right)/2;cy=(topY+bottom)/2;z=.87*Math.min(w/(right-left),h/(bottom-topY));render();return}
   cx=5124000;cy=-3310000;z=Math.min(w/900000,h/1010000);render()}
  function resize(){w=canvas.clientWidth;h=canvas.clientHeight;canvas.width=w*devicePixelRatio;canvas.height=h*devicePixelRatio;fit()}
  function render(){if(!request)request=requestAnimationFrame(draw)}
  function draw(){
   request=0;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);ctx.clearRect(0,0,w,h);
   ctx.save();ctx.translate(w/2,h/2);ctx.scale(z,z);ctx.translate(-cx,-cy);ctx.fillStyle='#fffefa';ctx.fill(border);
-  if(wilno()){
-   for(const a of areas)if(region.has(a.name)){
+  if(referenceMode()){
+   for(const a of areas)if(municipalMode()||region.has(a.name)){
     ctx.fillStyle='#f6f1df';ctx.fill(a.path,'evenodd');ctx.strokeStyle='#768e91';ctx.lineWidth=1/z;ctx.stroke(a.path)
    }
    ctx.restore();
-   for(const p of references){
+   for(const p of referenceRows()){
     const x=(p.x-cx)*z+w/2,y=(p.y-cy)*z+h/2;
+    if(municipalMode()){
+     ctx.fillStyle=units[p.kind][1];ctx.beginPath();
+     ctx.arc(x,y,Math.min(8,1.5+Math.sqrt(p.pop31/5000)+Math.min(2,z*90)),0,2*Math.PI);ctx.fill();continue
+    }
     if(p.pop31){ctx.fillStyle='#ffcf57';ctx.strokeStyle='#493715';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(x,y,5,0,2*Math.PI);ctx.fill();ctx.stroke()}
     else if(p.qid){ctx.fillStyle='#147775';ctx.beginPath();ctx.arc(x,y,Math.min(4,1.5+z*85),0,2*Math.PI);ctx.fill()}
     else{ctx.fillStyle='#c04e11';ctx.fillRect(x-3,y-3,6,6)}
@@ -392,6 +401,7 @@ async function start(){
   }
  }
  function update(){
+  kindFilter.parentElement.hidden=!municipalMode();
   el('validationOptions').hidden=!validation();
   const coverage=layer.value==="coverage";
   const measure=el('coverageMode');
@@ -428,9 +438,9 @@ async function start(){
   offset=historic?0:(coverage?scenarios.indexOf('best'):Number(scenario.value))*n;
   const pies=multiple(),key=el('pieKey');
   el('pointOptions').hidden=!thematic();el('multi').hidden=!pies;
-  group.parentElement.hidden=validation()||coverage||wilno()||pies||plurality();
-  scenario.parentElement.hidden=validation()||coverage||wilno()||historic;
-  el('scale').hidden=validation()||wilno()||pies||plurality();el('ticks').style.display=validation()||wilno()||pies||plurality()?'none':'flex';
+  group.parentElement.hidden=validation()||coverage||referenceMode()||pies||plurality();
+  scenario.parentElement.hidden=validation()||coverage||referenceMode()||historic;
+  el('scale').hidden=validation()||referenceMode()||pies||plurality();el('ticks').style.display=validation()||referenceMode()||pies||plurality()?'none':'flex';
   key.replaceChildren();
   enabled=boxes.flatMap((b,i)=>b.checked?[i]:[]);
   boxes.forEach(b=>b.disabled=b.checked&&enabled.length===1);
@@ -444,7 +454,18 @@ async function start(){
    for(const i of enabled)swatch(add(key,'div',''),palette[i],short[i]);
    if(enabled.length<n)swatch(add(key,'div',''),remainder,'Unchecked');
   }
-  if(wilno()){
+  if(municipalMode()){
+   filteredMunicipal=municipal.filter(p=>kindFilter.value==='all'||p.kind===kindFilter.value);
+   el('key').textContent='Provisional counts · 1932 boundaries';
+   const note=el('note');note.replaceChildren();
+   for(const [kind,[label,color]] of Object.entries(units)){
+    if(kindFilter.value==='all'||kindFilter.value===kind)add(note,'div','● '+label).style.color=color;
+   }
+   add(note,'p','Larger dots indicate more residents, with a size cap. Locations are approximate and may overlap.');
+   el('status').textContent=fmt(filteredMunicipal.length)+' shown · '+fmt(municipal.length)+' of '+fmt(indexSize)+' index rows located';
+   render();return;
+  }
+  if(referenceMode()){
    el('key').textContent='Wilno region · 1934 districts';
    el('note').replaceChildren();
    add(el('note'),'div','◉ 1931 municipal seat').style.color='#785209';
@@ -519,8 +540,21 @@ async function start(){
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
  function show(){
-  if(wilno()){
+  if(referenceMode()){
    const p=selected;detail.replaceChildren();add(detail,'h2',p.names[0]);
+   if(municipalMode()){
+    add(detail,'b',units[p.kind][0]+' · '+fmt(p.pop31)+' residents in 1931');
+    add(detail,'p',p.district+' · '+p.names.at(-1)+' · '+p.status);
+    add(detail,'p','GUS municipal index · part '+p.part+', page '+p.page+' · ledger row '+p.indexRow+'. Provisional count for the entire unit.');
+    if(p.bld31!=='')add(detail,'p',fmt(p.bld31)+' residential buildings in 1931');
+    if(p.area!=='')add(detail,'p',p.area+' km²');
+    if(p.pop21!=='')add(detail,'p','1921 index figure · '+fmt(p.pop21));
+    if(p.marks)add(detail,'p','Footnote '+p.marks+' · '+(p.district==='WILEJSKI'&&p.marks==='a'&&['Q2680292','Q4122736'].includes(p.qid)?'Only part of this territory was counted in 1921.':'Check the source before comparing years.'));
+    const link=add(detail,'a','Approximate location · '+p.qid);link.href='https://www.wikidata.org/wiki/'+p.qid;link.target='_blank';link.rel='noopener';
+    for(const r of filteredMunicipal)if(r!==p&&r.x===p.x&&r.y===p.y)
+     add(detail,'button','Same point · '+r.names[0]+' · '+units[r.kind][0]).onclick=()=>choose(r);
+    return;
+   }
    if(p.pop31){
     add(detail,'b',(p.kind==='towns'?'Town':'Rural municipality')+' · '+fmt(p.pop31)+' residents in 1931');
     add(detail,'p','GUS municipal index · part 1, page '+p.page+'. This total covers the entire unit.');
@@ -792,23 +826,28 @@ async function start(){
   el('find').textContent=places?'Find a settlement or district':'Find a district or region';
   query.placeholder=places?'Try Łódź or Lwow':'Try Suwalski';
   el('status').textContent=(places?fmt(meta.length)+' records · '+fmt(points.length)+' locations':areas.length+' districts')+'. Drag to pan or scroll to zoom.';
-  if(wilno()){
+  if(municipalMode()){
+   el('find').textContent='Find a unit or district';query.placeholder='Try Wojstom or Wilejski';
+   detail.textContent='Select a point for the published municipal population and source page. These totals overlap settlement estimates and carry no ethnic breakdown.';
+  }else if(referenceMode()){
    el('find').textContent='Find a place or district';query.placeholder='Try Vilnius, Wilno or Troki';
    el('status').textContent=fmt(references.filter(r=>r.qid).length)+' modern places · '+references.filter(r=>r.pop21).length+' historical leads · '+references.filter(r=>r.pop31).length+' municipal seats';
    detail.textContent='Four 1934 district footprints around Wilno approximate the study area. They differ from Central Lithuania’s borders. These points carry no 1931 identity estimates.';
   }
   update();fit();
  };
+ kindFilter.onchange=layer.onchange;
  function choose(p,id=null){selected=p;record=id;show();render()}
  query.oninput=()=>{
   results.replaceChildren();const q=norm(query.value.trim());if(!q)return;
   if(layer.value!=='points'){
-   if(wilno()){
-    const found=references.filter(r=>norm([...r.names,r.district,r.qid||'',r.origin||'',r.candidate||''].join(' ')).includes(q));
+   if(referenceMode()){
+    const found=referenceRows().filter(r=>norm([...r.names,r.district,r.qid||'',r.origin||'',r.candidate||''].join(' ')).includes(q));
     found.sort((a,b)=>Number(b.names.some(n=>norm(n)===q))-Number(a.names.some(n=>norm(n)===q)));
     add(results,'small',fmt(found.length)+' records');
-    for(const r of found){
-     const btn=add(results,'button',r.names[0]+' · '+(r.qid||(r.pop31?'1931 · '+r.kind:'1921'))+' · '+r.district);
+    if(municipalMode()&&found.length>100)add(results,'small','Showing 100 · refine your search');
+    for(const r of municipalMode()?found.slice(0,100):found){
+     const btn=add(results,'button',r.names[0]+' · '+(municipalMode()?units[r.kind][0]:r.qid||(r.pop31?'1931 · '+r.kind:'1921'))+' · '+r.district);
      btn.onclick=()=>{cx=r.x;cy=r.y;z=.035;choose(r);query.value='';results.replaceChildren()};
     }
     return;
@@ -847,14 +886,14 @@ async function start(){
  canvas.onpointercancel=()=>drag=null;
  canvas.onpointerup=e=>{
   if(!drag)return;const click=Math.hypot(e.offsetX-drag[0],e.offsetY-drag[1])<4;drag=null;if(!click)return;
-  if(layer.value!=='points'&&!wilno()){
+  if(layer.value!=='points'&&!referenceMode()){
    ctx.save();ctx.resetTransform();
    const hit=multiple()&&areas.findLast(a=>a.total&&Math.hypot((a.x-cx)*z+w/2-e.offsetX,(a.y-cy)*z+h/2-e.offsetY)<=areaRadius(a));
    const a=hit||areas.find(a=>ctx.isPointInPath(a.path,(e.offsetX-w/2)/z+cx,(e.offsetY-h/2)/z+cy,'evenodd'));
    ctx.restore();if(a)choose(a);return;
   }
   let best=14,hit;
-  for(const p of wilno()?references:points){if(suppressed(p))continue;const dist=Math.hypot((p.x-cx)*z+w/2-e.offsetX,(p.y-cy)*z+h/2-e.offsetY);if(dist<=best){best=dist;hit=p}}
+  for(const p of referenceMode()?referenceRows():points){if(suppressed(p))continue;const dist=Math.hypot((p.x-cx)*z+w/2-e.offsetX,(p.y-cy)*z+h/2-e.offsetY);if(dist<=best){best=dist;hit=p}}
   if(hit)choose(hit);
  };
  el('status').textContent=fmt(meta.length)+' records · '+fmt(points.length)+' locations. Drag to pan, scroll to zoom, or select a point.';

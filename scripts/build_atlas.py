@@ -233,6 +233,13 @@ def payload():
         raise ValueError(f'Unmatched Table 12 districts {list(table12)}')
     if checks:
         raise ValueError(f'Unmatched validation districts {list(checks)}')
+    index = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
+    located = index.dropna(subset=['qid']).sort_values('pop31').fillna('')
+    municipal = [dict(names=list(dict.fromkeys([r.name,r.modern])), x=round(r.x), y=-round(r.y),
+                      district=r.powiat, qid=r.qid, kind=r.section, pop31=int(r.pop31),
+                      pop21=r.pop21, bld31=r.bld31, area=r.area, marks=r.marks,
+                      page=int(r.page), part=r.part, status=r.status, indexRow=r.index_row)
+                 for r in located.itertuples()]
     references = []
     for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):
         refs = pd.read_csv(ROOT / 'outputs/coverage' / (layer + '.csv')).fillna('')
@@ -274,7 +281,7 @@ def payload():
     register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
     params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
-    return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 
 

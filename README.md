@@ -10,6 +10,10 @@
 [Explore 1921 census records, 1931 estimates and district coverage offline](outputs/maps/settlements.html) · Download the HTML and open it in a current browser.
 Choose **Population data** to switch between years. Use **Equal size** and
 **Multiple groups** together to compare local shares across settlements.
+Use **Plurality** on either the settlement or district map for a single
+colour per leading group. **Municipal populations · 1931** shows the
+[provisional census returns](docs/gmin1931.md#municipal-populations-map)
+separately. Search by municipality, district or Wikidata identifier.
 
 
 Goal: a detailed ethnographic map of the Second Polish Republic around 1931,

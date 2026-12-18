@@ -76,6 +76,17 @@ class Package(unittest.TestCase):
             expected = pd.read_csv(DATA / filename).set_index(keys).sort_index()
             pd.testing.assert_frame_equal(places[fields], expected[fields], check_dtype=False)
 
+    def test_municipal_join(self):
+        rows = gpd.read_file(FILE, layer='municipal_index', ignore_geometry=True)
+        points = gpd.read_file(FILE, layer='municipal_points')
+        self.assertEqual(points.crs.to_epsg(), CRS)
+        self.assertTrue(points.index_row.is_unique)
+        expected = rows.dropna(subset=['qid']).set_index('index_row')
+        self.assertEqual(points.set_index('index_row').qid.to_dict(), expected.qid.to_dict())
+        np.testing.assert_array_equal(points.geometry.x, points.x)
+        np.testing.assert_array_equal(points.geometry.y, points.y)
+        np.testing.assert_array_equal(points.source_y, expected.loc[points.index_row,'y'])
+
     def test_wilno_layers(self):
         refs = gpd.read_file(FILE, layer='wilno_reference')
         seats = gpd.read_file(FILE, layer='wilno_municipalities')

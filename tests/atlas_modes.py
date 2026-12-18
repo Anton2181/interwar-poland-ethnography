@@ -158,7 +158,28 @@ with sync_playwright() as pw:
     assert p.locator('#rules tr').first.inner_text().endswith('0%')
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
+    p.select_option('#layer','municipal')
+    assert '10,540 of 15,264' in p.inner_text('#status')
+    p.fill('#query','Wilejski')
+    assert p.locator('#results button').count() == 13
+    p.fill('#query','Wojstom')
+    p.locator('#results button').first.click()
+    for expected in ('14,201','9,742','part 1, page 49','Only part','Q4122736'):
+        assert expected in p.inner_text('#detail'), p.inner_text('#detail')
+    p.fill('#query','Q393251')
+    assert p.locator('#results button').count() == 2
+    p.locator('#results button').first.click()
+    before = p.inner_text('#detail')
+    p.locator('#detail button').filter(has_text='Same point').click()
+    assert p.inner_text('#detail') != before
+    p.select_option('#municipalKind','towns')
+    p.fill('#query','Wilejski')
+    assert p.locator('#results button').count() == 1
+    assert 'Wilejka' in p.inner_text('#results')
+    p.select_option('#municipalKind','city')
+    assert '19 shown' in p.inner_text('#status')
     p.select_option('#layer','coverage')
+    assert not p.locator('#municipalKind').is_visible()
     p.fill('#query','Wilno (miasto)')
     p.locator('#results button').first.click()
     assert '100.00% · All mapped points' in p.inner_text('#detail')

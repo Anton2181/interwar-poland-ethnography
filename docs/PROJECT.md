@@ -585,6 +585,10 @@ Glińsk Czeski and Glińsk Włościański share one modern village point.
 Hoszcza village uses the modern town as a proxy. The original source
 labels and reasons for each proposed identification are in the crosswalk.
 
+The next review located seven more records for 4,262 residents and corrected the 158-person Zboryszów Nowy return. The modern Ukrainian aliases come from the same archive. In Łuck district, Hubin is listed beside Hubin Czeski. The names Hać and Śmerdyn recur on the immediately preceding estate lines. Hać lies near the Czaruków group despite the historical Torczyn label, so its municipal boundary remains uncertain.
+
+In Brany, four village rows on page 27 lost their first letter or had it misread. The remaining letters match Haliczany, Pułhany, Sielec and Żurawniki in Horochowski. The fragment “boryszów Nowy” precedes two “boryszów Stary” entries. Searching on Nowy alone had placed the village at a different point. These are provisional name matches. The 4,872-person “Wegier” entry remains unresolved.
+
 The [repeated rows](../config/repeated_rows.csv) list seven adjacent
 pairs with identical populations, sex counts and every transcribed
 religion and nationality cell. The build checks these fields before

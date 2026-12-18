@@ -16,6 +16,28 @@ class ReviewedCoordinates(unittest.TestCase):
     def setUpClass(cls):
         cls.fixes = pd.read_csv(ROOT / 'config/settlement_coordinates.csv')
 
+    def test_volhynia_clipped_labels(self):
+        fixes = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        fixes = fixes[fixes.evidence.str.startswith('Provisional Volhynia location.')]
+        self.assertEqual(len(fixes),8)
+        self.assertTrue(fixes.ukrainian.notna().all())
+        raw = pd.read_csv(ROOT/'data/processed/skorowidz1921/wolynskie_geocoded.csv').set_index(['page','row'])
+        places = pd.read_csv(ROOT/'data/processed/wikidata_places.csv')
+        for r in fixes.itertuples():
+            src = raw.loc[(r.page,r.row)]
+            self.assertEqual((src.gmina,src['pop'],src.quality),(r.gmina,r.pop,r.previous))
+            district = places[places.unit.eq(r.unit)]
+            if r.gmina == 'Brany':
+                suffix = key(src.label_ocr)
+                if suffix == 'laliczany':
+                    suffix = suffix[1:]
+                matches = district[district.nk.str.endswith(suffix,na=False)]
+                self.assertEqual(matches.qid.tolist(),[r.qid])
+                self.assertEqual(key(r.name)[1:],suffix)
+            else:
+                self.assertEqual(key(src['name']),key(r.modern))
+                self.assertEqual(district[district.nk.eq(key(r.name))].qid.tolist(),[r.qid])
+
     def test_qualified_village_names(self):
         from gmina_growth import load_index
         places = pd.read_csv(ROOT / 'config/reviewed_gazetteer.csv')

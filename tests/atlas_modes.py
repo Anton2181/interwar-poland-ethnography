@@ -75,6 +75,10 @@ with sync_playwright() as pw:
     for label in ('Rześniówka','Rzeszniówka'):
         p.fill('#query',label)
         assert 'Rzeszniówka' in p.inner_text('#results')
+    p.fill('#query','Muchówka')
+    p.locator('#results button').filter(has_text='Tymienica (Muchówka)').first.click()
+    assert 'p-065 · row 53' in p.inner_text('#detail')
+    assert 'preceding line begins Tymienica' in p.inner_text('#detail')
     p.fill('#query','Новий Зборишів')
     p.locator('#results button').first.click()
     assert 'Zboryszów Nowy' in p.inner_text('#detail')

@@ -18,7 +18,7 @@ normalized name and 1921 population. The index must give a positive
 [short return](../research/short1931/districts.csv). This screens for
 comparable populations but cannot prove identical boundaries.
 
-The average absolute difference in Polish share is 4.75 percentage
+The average absolute difference in Polish share is 4.76 percentage
 points, with a median of 2.99. Each district receives equal weight.
 The four qualifying Volhynian districts are Horochowski (+2.10),
 Krzemieniecki (+5.64), Lubomelski (+2.14) and Rówieński (+2.59).
@@ -46,7 +46,7 @@ of six decimal places. Ties at that precision do not count as improvements.
 |---|---:|---:|---:|
 | German | 1.14 | 0.10 | 11 of 15 |
 | Ukrainian and Ruthenian | 0.74 | 0.54 | 9 of 15 |
-| Yiddish and Hebrew | 2.25 | 2.61 | 7 of 15 |
+| Yiddish and Hebrew | 2.31 | 2.63 | 7 of 15 |
 
 In Kobryński, Yiddish and Hebrew together account for 56.04% in the
 detailed return. The original prediction is 27.95% and the trial gives
@@ -71,9 +71,9 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
-| Yiddish and Hebrew | 2.250 | 2.606 | 2.482 | 0.197 |
+| Yiddish and Hebrew | 2.307 | 2.628 | 2.474 | 0.197 |
 | German | 1.136 | 0.098 | 0.096 | 0.092 |
-| Ukrainian and Ruthenian | 0.740 | 0.542 | 0.517 | 0.146 |
+| Ukrainian and Ruthenian | 0.740 | 0.542 | 0.516 | 0.146 |
 
 In Kobryń the original mapped urban population was 14,283 against 10,006 published. Correcting population and Polish gave 24.89% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.
 
@@ -81,7 +81,7 @@ See `outputs/validation/town_population.csv` for comparisons and `town_populatio
 
 ## Identity allocation trial
 
-Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,608 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
+Select **Settlement points → 1931 · Identity allocation trial** to compare an alternative allocation with the central scenario. The Δ column shows trial minus original counts for the selected record or combined location. The [district audit](../outputs/validation/identity_trial.csv) and [record estimates](../outputs/validation/identity_trial_points.csv) cover 115 matched towns and 16,609 other records in the same 51 districts as the language trial. Join on the one-based atlas record number. Treating every unmatched record as rural may misclassify small towns or suburbs.
 
 The [trial](../scripts/identity_trial.py) starts with the urban and rural central identity estimates. Iterative proportional fitting first adjusts this two-row table to the mapped population of each area and the mapped district totals of each group. It then fits each area's settlement rows to those group totals while preserving each record's original central population. A seed of one millionth of a person per cell allows adjustments to zero cells. The atlas rounds to tenths after fitting.
 
@@ -89,7 +89,7 @@ The gap equals half the sum of the absolute differences in group shares, express
 
 | Area | Mean original gap | Mean trial gap | Districts with smaller gap | Records with changed plurality |
 |---|---:|---:|---:|---:|
-| Matched towns | 4.41 | 1.23 | 48 of 51 | 6 |
-| Remaining records | 0.70 | 0.30 | 40 of 51 | 103 |
+| Matched towns | 4.43 | 1.22 | 48 of 51 | 6 |
+| Remaining records | 0.70 | 0.29 | 40 of 51 | 103 |
 
 Changes include ties at atlas precision. Shared markers can combine several records. In Kobryński, the urban gap changes from 24.11 to 5.02 points and the rural gap from 1.38 to 1.81. The mapped town population remains 12,342.9 against the district model's 10,006. Correcting this population would require a separate assumption. The six default scenarios remain unchanged.

@@ -53,6 +53,11 @@ with sync_playwright() as pw:
     assert p.locator('#results button').count() == 0
     p.check('#balances')
     assert p.locator('#results button').count() == 15
+    for ref, label, page in [('places-poland-parts:3912','Irena · part of a city','p-100 · row 5'),
+                             ('places-poland:32664','Solec nad Wisłą · city','p-037 · row 12')]:
+        p.fill('#query',ref)
+        p.locator('#results button').first.click()
+        assert label in p.inner_text('#detail') and page in p.inner_text('#detail')
     p.fill('#query','places-poland-parts:26954')
     assert p.locator('#results button').count() == 1
     assert 'Dziarniki' in p.inner_text('#results')

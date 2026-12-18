@@ -535,7 +535,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 10,11.0,DROHOBYCKI,Dołhe Medenickie,37,Dołhe Medenickie,Довге Мединицьке,22,roman_cath_grouping_approx,index only,,159.0,181.0,795.0,942.0,1160,18.4906,23.1423,14.6552,81.8966,2.5862
 10,12.0,DROHOBYCKI,Dołhe P odbuskie,38,Dołhe Podbuskie,Довге Підбузьке,22,,index only,,364.0,425.0,2097.0,2523.0,2700,20.3147,7.0155,0.3704,94.8148,0.0
 10,13.0,DROHOBYCKI,Gassendorf,38,Gassendorf,Ґассендорф,22,,index only,,38.0,48.0,191.0,259.0,280,35.6021,8.1081,0.0,3.5714,0.0
-10,14.0,DROHOBYCKI,Gaje Niżne,38,Gaje Niżne,Гаї Нижні,22,,index only,Q4319002,430.0,462.0,2372.0,2537.0,2720,6.9562,7.2132,0.1838,98.1618,0.5515
+10,14.0,DROHOBYCKI,Gaje Niżne,38,Gaje Niżne,Гаї Нижні,22,,village and estate,Q4319002,430.0,462.0,2372.0,2537.0,2720,6.9562,7.2132,0.1838,98.1618,0.5515
 10,15.0,DROHOBYCKI,Gaje Wyżne,38,Gaje Wyżne,Гаї Вижні,22,,village and estate,Q4108570,217.0,265.0,1221.0,1399.0,1500,14.5782,7.2194,8.0,74.6667,16.0
 10,17.0,DROHOBYCKI,Hruszów,38,Hruszów,Грушова,22,,index only,Q4150859,564.0,625.0,3023.0,2910.0,2120,-3.738,-27.1478,0.2358,99.2925,0.0
 10,18.0,DROHOBYCKI,Jasienica Solna,38,Jasienica Solna,Ясениця Сільна,22,,single,Q4539180,393.0,426.0,2079.0,2276.0,2440,9.4757,7.2056,0.4098,97.9508,0.4098
@@ -2109,7 +2109,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 39,71.0,SAMBORSKI,Rogóźno,55,Rogóźno,Рогізно,73,,single,Q4395623,209.0,226.0,1128.0,1250.0,1340,10.8156,7.2,4.4776,91.0448,2.2388
 39,72.0,SAMBORSKI,Sadkowice,55,Sadkowice,Садковичі,73,,single,Q4404604,164.0,178.0,982.0,1002.0,1080,2.0367,7.7844,8.3333,90.7407,0.0
 39,73.0,SAMBORSKI,Szade,55,Szade,Сіде,73,,single,Q4418720,105.0,146.0,675.0,786.0,850,16.4444,8.1425,3.5294,95.2941,1.1765
-39,78.0,SAMBORSKI,Stara Ropa,55,Stara Ropa,Стара Ропа,73,,index only,Q4439770,518.0,572.0,2570.0,2967.0,3180,15.4475,7.179,5.9748,93.7107,0.0
+39,78.0,SAMBORSKI,Stara Ropa,55,Stara Ropa,Стара Ропа,73,,single,Q4439770,518.0,572.0,2570.0,2967.0,3180,15.4475,7.179,5.9748,93.7107,0.0
 39,82.0,SAMBORSKI,Strzałkowice,55,Strzałkowice,Стрілковичі,73,,single,Q4443696,253.0,258.0,1339.0,1404.0,1510,4.8544,7.5499,98.6755,1.3245,0.0
 39,83.0,SAMBORSKI,Stupnica Polska,55,Stupnica Polska,Ступниця Польська,73,,index only,,137.0,154.0,691.0,715.0,770,3.4732,7.6923,89.6104,10.3896,0.0
 39,84.0,SAMBORSKI,Stupnica Ruska,55,Stupnica Ruska,Ступниця Руська,73,,index only,,194.0,217.0,971.0,1065.0,1150,9.6807,7.9812,0.0,98.6957,0.8696

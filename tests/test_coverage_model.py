@@ -52,3 +52,14 @@ class CoverageModel(unittest.TestCase):
                                           self.base,idx)
             self.assertEqual(result.iloc[0],93722.)
             self.assertNotEqual(review.decision.item(),'use_index')
+
+    def test_denominator_sensitivity(self):
+        from coverage_sensitivity import compare
+        table = compare().round(4)
+        stored = pd.read_csv(ROOT/'outputs/coverage/thresholds.csv').set_index('powiat')
+        pd.testing.assert_frame_equal(table,stored)
+        ratios = table.filter(regex='^coverage_')
+        self.assertTrue(ratios.diff(axis=1).iloc[:,1:].le(0).all().all())
+        diagnostics = pd.read_csv(ROOT/'data/processed/localities_1931_powiats.csv')
+        fits = diagnostics[diagnostics.method.isin(['powiat','voivodeship'])].set_index('powiat')
+        self.assertTrue((table.coverage_90-100*fits.loc[table.index,'coverage']).abs().lt(.051).all())

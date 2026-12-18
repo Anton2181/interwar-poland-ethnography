@@ -24,7 +24,7 @@ def district_index():
     return pd.concat(frames).drop_duplicates(['vk', 'unit'], keep=False).set_index(['vk', 'unit'])
 
 
-def denominators(located, gazetteer, regional, base, index, tolerance=.01):
+def denominators(located, gazetteer, regional, base, index, tolerance=.01, index_floor=.90):
     """Check incomplete reconstructions against regional growth and the municipal index."""
     fallback = gazetteer < .8 * regional
     result = gazetteer.where(~fallback, regional).copy()
@@ -34,7 +34,7 @@ def denominators(located, gazetteer, regional, base, index, tolerance=.01):
         key = voiv_key(row.voiv), unit_of(district)
         regional_fallback = fallback[district]
         if not regional_fallback:
-            if key not in index.index or not gazetteer[district] < .90 * index.loc[key].pop21_sum:
+            if key not in index.index or not gazetteer[district] < index_floor * index.loc[key].pop21_sum:
                 continue
         reason = 'regional_shortfall' if regional_fallback else 'index_shortfall'
         report = dict(powiat=district, trigger=reason, located=located[district], gazetteer=gazetteer[district],

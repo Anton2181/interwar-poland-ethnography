@@ -1,4 +1,6 @@
 vol,powiat,gmina,name,page,row,pop,m,k,religion_sum,nationality_sum,quality,check
 bialostockie,Grodno,Berszty,L_—iuan MMnln,p-046,64,4020.0,1942.0,2078.0,4020.0,4020.0,none,probable_municipal_total
+kieleckie,Będzin,Grodziec,NIMA,p-015,16,8192.0,4127.0,4065.0,8191.0,19.0,fuzzy,municipal_total
+kieleckie,Będzin,Grodziec,,p-015,18,2830.0,1340.0,1490.0,2830.0,2830.0,none,probable_municipal_total
 lodzkie,Łask,Lutomiersk,W tem I bud,p-056,71,4690.0,2291.0,2399.0,4690.0,4690.0,none,page_subtotal
 lubelskie,Lublin,Piotrawi-a,,p-086,17,9415.0,4551.0,4864.0,9415.0,9415.0,none,municipal_total

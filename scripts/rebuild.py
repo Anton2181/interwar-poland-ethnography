@@ -14,6 +14,7 @@ STEPS = [
     ('shared_origins.py',),
     ('shared_candidates.py',),
     ('audit_settlements.py',),
+    ('coverage_sensitivity.py',),
     ('combined_index.py',),
     ('ordered_villages.py',),
     ('clipped_labels.py',),

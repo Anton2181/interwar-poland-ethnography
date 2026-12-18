@@ -120,8 +120,8 @@ available, expected population and the sum of rounded group estimates.
    [HANDOFF](HANDOFF.md). Start with Lwów pp. 69–76. Check district
    anchors and preserve unverified readings for inspection.
 2. Resolve high-population rows in the queue, starting with named places
-   and checking unnamed entries against page scans. Track changes in
-   Warszawski and Zawierciański, the largest 1931 coverage gaps.
+   and checking unnamed entries against page scans. Track the largest gaps in the
+   [district coverage table](../outputs/coverage/districts.csv).
 3. Evaluate the urban and rural model against withheld district margins.
    Compare errors with the pooled fit before changing scenario parameters.
 4. Rebuild the estimates and maps, check every district difference and
@@ -804,8 +804,15 @@ population from about 89,455 to 93,722. This crossed the regional threshold
 of about 90,574. Dropping the checked index at that point would have
 reported 95.31% coverage despite locating only 89,324 of the 111,418
 residents in the index. The second check retains the indexed denominator.
-The 10% shortfall is a modelling choice. A sensitivity check should consider
-both district boundary changes and local undercount.
+The 10% shortfall is a modelling choice. The [threshold comparison](../outputs/coverage/thresholds.csv)
+varies the minimum gazetteer share of the checked index from zero (regional
+check alone) through 80%, 85%, 90%, 95% and 100%. It reports the percentage
+of 1921 residents located, before the 1931 fit, only for districts affected
+by at least one setting. Municipal seats and city substitutes are excluded.
+The 85% and 90% settings both change Brasławski, Wilejski and Zawierciański
+in this review. A 95% threshold would change 22 districts. Different
+boundaries can also affect the ratios, so the results measure sensitivity
+to the threshold, not the accuracy of the predicted population.
 
 The following table describes the initial introduction of the regional check.
 

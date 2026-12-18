@@ -75,6 +75,11 @@ with sync_playwright() as pw:
     for label in ('Rześniówka','Rzeszniówka'):
         p.fill('#query',label)
         assert 'Rzeszniówka' in p.inner_text('#results')
+    p.fill('#query','Новий Зборишів')
+    p.locator('#results button').first.click()
+    assert 'Zboryszów Nowy' in p.inner_text('#detail')
+    assert 'p-027 · row 27' in p.inner_text('#detail')
+    assert 'earlier point used only Nowy' in p.inner_text('#detail')
     p.fill('#query','Q4394130')
     p.locator('#results button').first.click()
     assert 'Rzeszniówka' in p.inner_text('#detail')
@@ -155,7 +160,10 @@ with sync_playwright() as pw:
     p.select_option('#coverageMode','gap')
     p.fill('#query','Łucki')
     p.locator('#results button').first.click()
-    assert '38,783 people without a mapped point' in p.inner_text('#detail')
+    with (html.parents[1] / 'coverage/districts.csv').open() as source:
+        district = next(r for r in csv.DictReader(source) if r['powiat']=='ŁUCKI')
+    gap = int(max(0,float(district['best'])-float(district['mapped']))+.5)
+    assert f'{gap:,} people without a mapped point' in p.inner_text('#detail')
     assert '20k' in p.inner_text('#ticks')
     assert p.locator('#pointOptions').is_hidden()
     p.select_option('#layer','points')

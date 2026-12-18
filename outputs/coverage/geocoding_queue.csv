@@ -189,13 +189,11 @@ tarnopolskie,Podhajce,II. Gminy,p-026,18,Zastawce ad Holhocze,58. Zastawce ad Ho
 krakowskie,Dąbrowa,II. Gminy,p-027,5,Ruda-Zazamcze,l 34. Ruda-Zazamcze,gmina,734.0,none,,
 tarnopolskie,Zbaraż,II. Gminy,p-037,35,Kurniki Iwanczańskie,26. Kurniki Iwanczańskie,gmina,734.0,none,,
 wolynskie,Kowel,Maciejów,p-034,43,Smidyn Soroczy,16. Smidyn Soroczy,wies,734.0,none,,
-wolynskie,Horochów,Brany,p-027,15,,ielec,wies,733.0,none,,
 lwowskie,Rudki,II. Gminy,p-050,65,OZ ZZNZE kie,OZ ZZNZE kie,gmina,728.0,none,,
 pomorskie,Wejherowo,II. Gminy,p-081,63,Wc eolino. szkoła,16. Wc eolino. szkoła 4,gmina,728.0,none,,
 tarnopolskie,Brody,II. Gminy,p-016,20,Folwarki Wielkie.,13. Folwarki Wielkie.,gmina,727.0,none,,
 lubelskie,Lublin,Piotrawi-a,p-086,59,ZA: pozioiice,ZA: pozioiice,wies,726.0,none,,
 lwowskie,Sanok,II. Gminy,p-055,45,Bukowsko Miaslo.,3. Bukowsko Miaslo. nu lo,gmina,726.0,none,,
-wolynskie,Łuck,Czaruków,p-050,2,Hubin,19.Hubin,wies,725.0,none,,
 poleskie,Pińsk,Radczysk,p-059,42,Owsi emi iró,"7 , Owsi emi iró w",wies,720.0,none,,
 stanislawowskie,Dolina,II. Gminy,p-016,67,SOM ków,65. SOM ków,gmina,720.0,none,,
 lubelskie,Krasnystaw,Gorzków,p-067,50,Joa POWACĆ ani.,Joa POWACĆ ani.,wies,719.0,none,,
@@ -226,7 +224,6 @@ tarnopolskie,Buczacz,II. Gminy,p-019,26,,1. baranów,gmina,691.0,none,,
 stanislawowskie,Rohatyn,II. Gminy,p-025,1,Dehówa,12. Dehówa,gmina,690.0,none,,
 lubelskie,Zamość,Sułów,p-146,24,Rozłopy (Rozłupyj,18. Rozłopy (Rozłupyj,wies,688.0,none,,
 lubelskie,Radzyń,Przegaliny,p-108,27,DA waw,"""= © - bród) — DA waw z",wies,686.0,none,,
-wolynskie,Łuck,Vrościaniec,p-059,60,Śmerdyn,58. Śmerdyn . .,wies,685.0,far,Semerynske,47.71811789032819
 krakowskie,Nowy Targ,II. Gminy,p-045,14,"Ząb, przys","Ząb, przys:",gmina,684.0,none,,
 lwowskie,Sanok,II. Gminy,p-057,3,Turzańsk (Turyńsko,103. Turzańsk (Turyńsko),gmina,684.0,none,,
 wolynskie,Krzemieniec,Wyżgródek,p-045,68,Brhtów,5 Brhtów,wies,684.0,none,,
@@ -304,7 +301,6 @@ wolynskie,Równe,Równe,p-072,9,Tiutkiewicze,"60, Tiutkiewicze",wies,607.0,far,T
 wolynskie,Horochów,Kisielin,p-028,47,Serniezki,41. Serniezki,wies,605.0,none,,
 kieleckie,Kielce,Aiewachlów,p-050,21,Czarnów-K lasztorny,5. Czarnów-K lasztorny,wies,603.0,none,,
 stanislawowskie,Stanisławów,II. Gminy,p-028,57,Chorostków Polski,6. Chorostków Polski,gmina,603.0,none,,
-wolynskie,Horochów,Brany,p-027,10,,'ułhany,wies,603.0,none,,
 stanislawowskie,Dolina,II. Gminy,p-016,24,,24. sa nów ka .,gmina,602.0,none,,
 lwowskie,Dobromiil,II. Gminy,p-021,31,Grabownica Sozańska,11. Grabownica Sozańska,gmina,601.0,none,,
 wolynskie,Dubno,Warkowicze,p-025,13,Jziadkiewicze,Jziadkiewicze,wies,597.0,none,,
@@ -331,7 +327,6 @@ krakowskie,Tarnów,II. Gminy,p-050,47,Dzbęówka Bzezcpanówaka,"Dzbęówka Bzez
 lwowskie,Drohobycz,II. Gminy,p-023,11,WOĘ,6. WOĘ wa,gmina,567.0,none,,
 tarnopolskie,Skałat,II. Gminy,p-030,42,Dubkowce,8. Dubkowce,gmina,565.0,none,,
 stanislawowskie,Dolina,II. Gminy,p-016,12,Dołżka,12. Dołżka,gmina,564.0,far,Dovzhky,54.59679107405081
-wolynskie,Horochów,Brany,p-027,30,,urawniki,wies,564.0,none,,
 stanislawowskie,Skole,II. Gminy,p-027,17,Felizienthal,3. Felizienthal -,gmina,563.0,none,,
 wolynskie,Równe,Dziatkowicze,p-065,31,Kadochówka,147 Kadochówka,wies,563.0,far,Komarivka,54.41477080796281
 poznanskie,Poznań,III. Obszary dworskie,p-100,19,R _ pod Stęszewem,R _ pod Stęszewem,estate,561.0,none,,
@@ -383,7 +378,6 @@ lwowskie,Tarnobrzeg,II. Gminy,p-063,72,Lapiszow. przy,Lapiszow. przy:,gmina,527.
 wolynskie,Horochów,Brany,p-027,17,,krychołów,wies,527.0,none,,
 kieleckie,Końskie,Duraczów,p-056,62,Sadykierz Stąporkowski,33. Sadykierz Stąporkowski,wies,526.0,none,,
 lubelskie,Hrubieszów,Miączyn,p-051,42,Zas aWka,a Zas aWka,wies,525.0,far,Kosmivka,47.28937093997429
-wolynskie,Horochów,Brany,p-027,0,,laliczany,wies,525.0,none,,
 nowogrodzkie,Wołożyn,Derewna,p-095,52,Słoboda Suporośna,56. Słoboda Suporośna,wies,523.0,none,,
 wolynskie,Krzemieniec,Wyżgródek,p-046,0,Kutyski,11. Kutyski,,523.0,none,,
 lwowskie,Cieszanów,II. Gminy,p-019,59,,"0 |ipewiec, wieś",gmina,522.0,none,,
@@ -553,7 +547,6 @@ warszawskie,Pułtusk,Wyszków,p-149,65,A Radwkiarz,1A Radwkiarz,wies,429.0,far,M
 wolynskie,Horochów,Chorów,p-027,50,,„akowicze,wies,429.0,none,,
 nowogrodzkie,Stołpce,Żasule,p-093,25,Borek-Futor,5. Borek-Futor,wies,428.0,none,,
 kieleckie,Końskie,Szydłowiec,p-062,33,Podzamcze,19. Podzamcze,wies,427.0,far,Porzecze,40.38568336130122
-wolynskie,Łuck,Torczyn,p-058,8,Hać,24.Hać,wies,427.0,none,,
 lubelskie,Garwolin,Sobolew,p-043,30,Ay nn OKÓW,Ay nn OKÓW,wies,426.0,none,,
 poznanskie,Wolsztyn,III. Obszary dworskie,p-139,63,Widzim,21 Widzim,estate,426.0,none,,
 stanislawowskie,Dolina,II. Gminy,p-016,45,Niagryn_,a. Niagryn_,gmina,426.0,far,Nahirne,49.179352368404665

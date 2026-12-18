@@ -85,6 +85,12 @@ def render(text):
         table(label+' rural links in paired districts', len(paired), f'{paired.index_only.sum():,}',
               f'{paired.compared.sum():,}', *(f'{paired[c].mean():+.2f}' for c in
               ['pl_pct_gap_pp','ukr_pct_gap_pp','latyn_pct_gap_pp','change_31_39_pct_gap_pp']))
+    weighted = pd.read_csv(OUT/'rural_weights.csv').set_index(['method','group','scenario'])
+    for method, label in [('pop31','Paired population'), ('district','District population'),
+                          ('district_size','District and size')]:
+        pop = weighted.loc[(method,'pl','best'),'population']
+        table(label, f'{pop:,.0f}', *(f'{weighted.loc[(method,g,s), "outside_pp"]:.2f}'
+              for g in ('pl','ukr') for s in ('best','minority_max')))
     return text
 
 

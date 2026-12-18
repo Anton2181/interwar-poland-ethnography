@@ -36,6 +36,7 @@ STEPS = [
     ('galicia_scenarios.py',),
     ('galicia_coverage.py',),
     ('galicia_index.py',),
+    ('galicia_weights.py',),
     ('galicia_towns.py',),
     ('galicia_drivers.py',),
     ('galicia_report.py',),

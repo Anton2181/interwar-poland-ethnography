@@ -163,3 +163,17 @@ For example, Kamionka Wołoska has 9,379 residents in 1921 and 10,549 in 1931 on
 | Unmarked rural links in paired districts | 52 | 819 | 1,467 | +3.95 | -5.94 | -0.31 | +0.09 |
 
 The index-only group has a lower mean Ukrainian share and a higher mean Polish share in both comparisons. This limits how far results for mapped pairs can be generalized. These links cannot establish common boundaries, estimate individual locations or validate 1931 identities. The comparison remains separate from the model under the same CC BY-NC 4.0 terms.
+
+## Does population weighting change the comparison?
+
+[Scenario results](rural_weights.csv) use the same paired rural communities under three weighting rules. The starting weight is the 1931 municipal index population. For district weighting we multiply it by the district's total linked index population divided by the population of its compared communities. The third rule applies the same formula separately within each district for communities of up to 500, 501–1,000, 1,001–2,000 and over 2,000 residents. [Population totals](rural_cells.csv) retain groups without any pairs. Those groups get no weight. The target covers only the rural index links above.
+
+The table reports mean absolute gaps outside the 1939 classification range in percentage points. For the Jewish comparison the range has one endpoint. Signed gaps in the CSV subtract the closest endpoint from the 1931 model share. Effective sample size is the squared sum of weights divided by the sum of squared weights. It describes weight concentration and does not account for spatial dependence.
+
+| Weight | Population represented | Central Polish | Minority maximum Polish | Central Ukrainian | Minority maximum Ukrainian |
+|---|---:|---:|---:|---:|---:|
+| Paired population | 2,425,216 | 9.24 | 5.67 | 9.87 | 6.27 |
+| District population | 3,659,588 | 8.90 | 5.40 | 9.58 | 6.04 |
+| District and size | 3,655,024 | 8.94 | 5.39 | 9.63 | 6.05 |
+
+The minority maximum scenario stays closer to the later Polish and Ukrainian shares under all three rules. Reweighting assumes that paired communities represent the others within each group. It cannot remove differences in ethnic composition within groups, correct historical boundary changes or establish the true 1931 shares.

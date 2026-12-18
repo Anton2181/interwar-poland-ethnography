@@ -131,3 +131,17 @@ class HistoricalSources(unittest.TestCase):
         for file, data in [('rural_index',pairs.round(4)), ('rural_selection',districts.round(4)),
                            ('rural_index_summary',summarize(pairs).round(2).reset_index())]:
             pd.testing.assert_frame_equal(data,pd.read_csv(OUT/(file+'.csv')),check_dtype=False)
+
+    def test_rural_weights(self):
+        from galicia_weights import weights, scores, OUT
+        rows, cells = weights()
+        for method, keys in [('district',['powiat']), ('district_size',['powiat','size'])]:
+            expected = cells[cells.method.eq(method) & cells.pairs.gt(0)].set_index(keys)
+            sums = rows.groupby(keys,observed=True)[method].sum()
+            self.assertEqual(len(expected),len(sums))
+            self.assertTrue((sums-expected.target).abs().lt(.001).all())
+            self.assertTrue(rows[method].ge(rows.pop31-.001).all())
+        result = scores(rows).round(5)
+        self.assertTrue(result.signed_pp.abs().le(result.outside_pp).all())
+        self.assertTrue(result.effective_n.between(1,len(rows)).all())
+        pd.testing.assert_frame_equal(result,pd.read_csv(OUT/'rural_weights.csv'))

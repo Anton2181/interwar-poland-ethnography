@@ -12,6 +12,13 @@ from build_geopackage import ALL, CRS, DATA, FILE, GROUPS, WARSAW
 
 
 class Package(unittest.TestCase):
+    def test_ordered_villages(self):
+        fixes = gpd.read_file(FILE,layer='ordered_villages',ignore_geometry=True)
+        points = gpd.read_file(FILE,layer='settlements',columns=['quality','qid','name'],ignore_geometry=True)
+        selected = points[points.quality.eq('ordered village')]
+        self.assertEqual(len(fixes),34)
+        self.assertEqual(fixes.set_index('qid').modern.to_dict(),selected.set_index('qid').name.to_dict())
+
     def test_shared_relocations(self):
         fixes = gpd.read_file(FILE,layer='shared_relocations',ignore_geometry=True)
         points = gpd.read_file(FILE,layer='settlements',columns=['quality','qid','powiat'],ignore_geometry=True)

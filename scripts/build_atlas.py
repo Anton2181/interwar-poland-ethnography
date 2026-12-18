@@ -258,6 +258,12 @@ def payload():
         if r.register:
             evidence += f' Polish register {r.register} is {r.register_m:.0f} m from the adopted location.'
         details[r.name+'|'+r.qid] = [r.modern,r.page,int(r.row),evidence]
+    for r in pd.read_csv(ROOT/'config/ordered_villages.csv').fillna('').itertuples():
+        evidence = (f'Provisional match from “{r.source_name}”. Name edits after normalization · {r.edits}. '
+                    f'{r.agree} of five nearby reference points agree on municipality and district.')
+        if r.ordered:
+            evidence += f' The name falls between {r.before} and {r.after} in the village list.'
+        details[r.name+'|'+r.qid] = [r.source_name,r.page,int(r.row),evidence]
     for r in pd.read_csv(ROOT/'config/ocr_villages.csv').fillna('').itertuples():
         reason = 'exact normalised match' if not r.edits else 'one letter changed, added or removed'
         evidence = (f'Provisional location from the 1921 label “{r.label_ocr}” ({reason}). '

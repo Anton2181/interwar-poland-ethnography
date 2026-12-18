@@ -56,7 +56,7 @@ REL1921 = {'rel_rc': 'rc', 'rel_gc': 'gc', 'rel_orth': 'orth', 'rel_ev': 'ev', '
            'rel_ochr': 'ochr', 'rel_onchr': 'oth', 'rel_unk': 'oth'}
 NAT1921 = {'nat_pl': ['pl'], 'nat_rus': ['ukr', 'rus'], 'nat_bel': ['bel'], 'nat_tut': ['tut'],
            'nat_de': ['de'], 'nat_jew': ['yi', 'he'], 'nat_lit': ['lit'], 'nat_cz': ['cz'], 'nat_ru': ['ru']}
-GOODQ = ('shared relocation', 'PRNG OCR', 'OCR village', 'exact', 'good', 'fuzzy', 'core_name', 'reviewed', 'shifted label', 'index sequence', 'Wikidata village', 'reviewed gazetteer', 'shared place proxy', 'PRNG index', 'PRNG estate proxy', 'PRNG relocation', 'PRNG match', 'PRNG reviewed', 'neighbour match', 'building match', 'estate proxy', 'merged village proxy')
+GOODQ = ('ordered village', 'shared relocation', 'PRNG OCR', 'OCR village', 'exact', 'good', 'fuzzy', 'core_name', 'reviewed', 'shifted label', 'index sequence', 'Wikidata village', 'reviewed gazetteer', 'shared place proxy', 'PRNG index', 'PRNG estate proxy', 'PRNG relocation', 'PRNG match', 'PRNG reviewed', 'neighbour match', 'building match', 'estate proxy', 'merged village proxy')
 TOL = 0.01           # a margin this close to the population is used, scaled to it
 MIN_COVER = 0.5      # below: the voivodeship's factors
 DROP_COVER = 0.05    # below: located points taken for geocoding spill
@@ -141,7 +141,8 @@ def load_localities(audit=None, *, neighbours=True, building_matches=True, prng=
         wiki = pd.concat([wiki, shared, reviewed, extra.assign(qid=''), moves[moves.accepted].assign(qid='')], ignore_index=True)
         if ocr_villages:
             matches = pd.read_csv(os.path.join(ROOT, 'config', 'ocr_villages.csv'))
-            wiki = pd.concat([wiki,matches],ignore_index=True)
+            ordered = pd.read_csv(os.path.join(ROOT,'config','ordered_villages.csv'))
+            wiki = pd.concat([wiki,matches,ordered],ignore_index=True)
             if register_ocr:
                 register = pd.read_csv(os.path.join(ROOT, 'config', 'register_ocr.csv'))
                 wiki = pd.concat([wiki,register.assign(qid='')],ignore_index=True)

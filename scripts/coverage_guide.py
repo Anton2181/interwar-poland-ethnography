@@ -48,6 +48,10 @@ def figures():
     values['coverage'] = f'{mapped / total:.2%}'
     values['before'] = f'{(mapped - balance) / total:.2%}'
     values['balance_pop'] = f'{round(balance, 1):,.0f}'
+    offsets = pd.read_csv(ROOT/'outputs/validation/ordered_village_offsets.csv')
+    for removed, sample in offsets.groupby('removed'):
+        values[f'order{removed}'] = (f'{len(sample):,} | {sample.offset_m.median():,.0f} m | '
+                                    f'{sample.offset_m.gt(2000).sum():,}')
     for kind, fields in CENSUS.items():
         cells = frame[list(fields)]
         valid = frame.pop21.gt(0) & cells.sum(axis=1).eq(frame.pop21) & cells.fillna(0).ge(0).all(axis=1)

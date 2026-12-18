@@ -308,6 +308,7 @@ class WikidataMatches(unittest.TestCase):
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/sequence_coordinates.csv')])
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/reviewed_gazetteer.csv')])
         fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/ocr_villages.csv')])
+        fixes = pd.concat([fixes, pd.read_csv(ROOT / 'config/ordered_villages.csv')])
         selected['unit'] = selected.powiat.map(unit_of)
         fields = ['vol', 'qid', 'unit', 'name', 'quality', 'pop21']
         expected = fixes.rename(columns={'pop': 'pop21'})

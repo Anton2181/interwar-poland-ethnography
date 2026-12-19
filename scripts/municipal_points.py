@@ -64,6 +64,16 @@ def locate():
             raise ValueError(f'Check town review {town.name}')
         points.loc[i,fields] = ref.iloc[0][fields].tolist()
         points.loc[i,'status'] = 'reviewed'
+    points['reference'] = points.qid
+    for place in pd.read_csv(ROOT/'config/municipal_register.csv').itertuples():
+        i = place.index_row-1
+        row = points.loc[i]
+        if (row.section != 'towns' or pd.notna(row.reference)
+                or row['name'] != place.name or not row.pop31 > 0):
+            raise ValueError(f'Check register link {place.name}')
+        points.loc[i,['reference','modern','lat','lon','powiat']] = [
+            place.reference,place.modern,place.lat,place.lon,place.powiat]
+        points.loc[i,'status'] = 'GeoNames' if place.reference.startswith('geonames:') else 'PRNG'
     points['x'],points['y'] = Transformer.from_crs(4326,3035,always_xy=True).transform(points.lon,points.lat)
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 

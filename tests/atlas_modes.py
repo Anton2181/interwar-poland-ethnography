@@ -159,13 +159,18 @@ with sync_playwright() as pw:
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
-    assert '10,655 of 15,264' in p.inner_text('#status')
+    assert '10,670 of 15,264' in p.inner_text('#status')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
     p.locator('#results button').first.click()
     for expected in ('14,201','9,742','part 1, page 49','Only part','Q4122736'):
         assert expected in p.inner_text('#detail'), p.inner_text('#detail')
+    for ref, label in [('places-poland-parts:8308','Biała Krakowska'),('geonames:596713','Naujoji Vilnia')]:
+        p.fill('#query',ref)
+        p.locator('#results button').first.click()
+        assert label in p.inner_text('#detail')
+        assert 'CC BY 4.0' in p.inner_text('#detail')
     p.fill('#query','Q104740')
     p.locator('#results button').first.click()
     for expected in ('radomski','RADOM (MIASTO)','78,073'):

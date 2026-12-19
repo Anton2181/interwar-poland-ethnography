@@ -234,9 +234,9 @@ def payload():
     if checks:
         raise ValueError(f'Unmatched validation districts {list(checks)}')
     index = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
-    located = index.dropna(subset=['qid']).sort_values('pop31').fillna('')
+    located = index.dropna(subset=['reference']).sort_values('pop31').fillna('')
     municipal = [dict(names=list(dict.fromkeys([r.name,r.modern])), x=round(r.x), y=-round(r.y),
-                      unit=r.unit, district=r.powiat, qid=r.qid, kind=r.section, pop31=int(r.pop31),
+                      unit=r.unit, district=r.powiat, reference=r.reference, qid=r.qid, kind=r.section, pop31=int(r.pop31),
                       pop21=r.pop21, bld31=r.bld31, area=r.area, marks=r.marks,
                       page=int(r.page), part=r.part, status=r.status, indexRow=r.index_row)
                  for r in located.itertuples()]

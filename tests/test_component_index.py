@@ -6,7 +6,8 @@ import unittest
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'scripts'))
-from component_index import OUT, screen
+from component_index import OUT, screen, DATA
+from gmina_growth import unit_of
 
 
 class ComponentIndex(unittest.TestCase):
@@ -18,8 +19,22 @@ class ComponentIndex(unittest.TestCase):
         for col in ['pop21','bld21','pop31','section','unit']:
             self.assertEqual(rows[col].tolist(),ledger.loc[rows.index_row,col].tolist())
         restored = rows.dropna(subset=['record'])
-        self.assertEqual(restored.name_index.tolist(), ['Romanowo Dolne','Sokołowo','Stajkowo'])
-        self.assertEqual(restored.pop21.sum(), 1873)
+        special = restored[restored.powiat.eq('Czarnków')]
+        self.assertEqual(special.name_index.tolist(), ['Romanowo Dolne','Sokołowo','Stajkowo'])
+        self.assertEqual(special.pop21.sum(), 1873)
+        others = restored[~restored.powiat.eq('Czarnków')]
+        review = pd.read_csv(DATA.parents[1]/'config/restored_components.csv')
+        self.assertCountEqual(others.index_row, review.index_row)
+        self.assertEqual(others.pop21.sum(), 8100)
+        self.assertTrue(others.within_gap.all() and others.numbered.all() and others.verified.all())
+        self.assertFalse(others.same_count_elsewhere.any())
+        self.assertTrue(others.offset_m.le(2500).all())
+        self.assertTrue(others.quality.eq('exact').all())
+        model = pd.read_csv(DATA/'localities_1931_downscaled.csv', low_memory=False)
+        mapped = model.iloc[others.record.astype(int)-1]
+        self.assertEqual(others.unit.tolist(), mapped.powiat.map(unit_of).tolist())
+        self.assertEqual(others.pop21.tolist(), mapped.pop21.tolist())
+        self.assertTrue(rows.loc[rows.index_row.eq(2724),'record'].isna().all())
         sources = pd.read_csv(OUT/'settlement_sources.csv').set_index('record')
         for col in ['vol','page','row']:
             self.assertEqual(restored[col].tolist(),sources.loc[restored.record,col].tolist())

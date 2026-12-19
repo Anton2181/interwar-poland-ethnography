@@ -2,66 +2,66 @@ vol,powiat,gmina,page,row,label_ocr,section,name_index,unit,part,page_index,inde
 pomorskie,Brodnica,II. Gminy,p-017,25,"Lembarg, osada )",rural,Lembarg,rrodnicki,2,69,6651,908.0,136.0,928.0,False,True,39158.0,37641.0,0.0,1517.0,908.0,True,none,True,reviewed,,
 pomorskie,Brodnica,III. Obszary dworskie,p-019,84,42. Wrocki «+,manor,Wrocki,rrodnicki,2,70,6728,141.0,10.0,134.0,True,False,10119.0,9755.0,0.0,364.0,141.0,True,exact,False,no unique place,,
 pomorskie,Chełmno,III. Obszary dworskie,p-022,44,"27. Krusin | 55,",manor,Krušin,chelminski,2,71,6841,177.0,9.0,143.0,True,False,12473.0,12338.0,0.0,135.0,177.0,False,none,True,unique name,,
-pomorskie,Gniew,II. Gminy,p-031,48,39. Rynkówka | ©,rural,Rynkówka,starogardzki,2,83,7919,1099.0,120.0,1077.0,True,False,17984.0,16762.0,0.0,1222.0,1099.0,True,exact,True,PRNG,237.7,
-pomorskie,Kartuzy,II. Gminy,p-037,15,"5 Borkowo  „,,",rural,Borkowo,kartuski,2,75,7239,341.0,41.0,445.0,True,False,54116.0,52327.0,0.0,1789.0,992.0,True,exact,True,unique name,1515.2,
-pomorskie,Kartuzy,II. Gminy,p-039,55,65. Podjazy,rural,Podjazy,kartuski,2,76,7303,651.0,84.0,695.0,True,False,54116.0,52327.0,0.0,1789.0,992.0,True,exact,True,unique name,528.9,
-pomorskie,Kościerzyna,II. Gminy,p-044,42,"34, Konarzyny .",rural,Konarzyny,koscierski,2,77,7422,883.0,120.0,1026.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,unique name,0.0,
-pomorskie,Kościerzyna,II. Gminy,p-044,56,36. Koźmin,rural,Koźmin,koscierski,2,77,7424,593.0,88.0,631.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,unique name,86.1,
+pomorskie,Gniew,II. Gminy,p-031,48,39. Rynkówka | ©,rural,Rynkówka,starogardzki,2,83,7919,1099.0,120.0,1077.0,True,False,17984.0,16762.0,0.0,1222.0,1099.0,True,exact,True,PRNG,237.7,39430.0
+pomorskie,Kartuzy,II. Gminy,p-037,15,"5 Borkowo  „,,",rural,Borkowo,kartuski,2,75,7239,341.0,41.0,445.0,True,False,54116.0,52327.0,0.0,1789.0,992.0,True,exact,True,unique name,1515.2,39576.0
+pomorskie,Kartuzy,II. Gminy,p-039,55,65. Podjazy,rural,Podjazy,kartuski,2,76,7303,651.0,84.0,695.0,True,False,54116.0,52327.0,0.0,1789.0,992.0,True,exact,True,unique name,528.9,39633.0
+pomorskie,Kościerzyna,II. Gminy,p-044,42,"34, Konarzyny .",rural,Konarzyny,koscierski,2,77,7422,883.0,120.0,1026.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,unique name,0.0,39738.0
+pomorskie,Kościerzyna,II. Gminy,p-044,56,36. Koźmin,rural,Koźmin,koscierski,2,77,7424,593.0,88.0,631.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,unique name,86.1,39740.0
 pomorskie,Kościerzyna,II. Gminy,p-045,10,50. Nowawieś | .,rural,Nowa Wieś,koscierski,2,78,7438,261.0,34.0,259.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,none,True,no unique place,,
 pomorskie,Kościerzyna,II. Gminy,p-045,17,53. Nowy Barkocin,rural,Nowy Barkocin,koscierski,2,78,7440,328.0,44.0,364.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,no unique place,,
-pomorskie,Kościerzyna,II. Gminy,p-045,28,56. Nowy Klińcz,rural,Nowy Klińcz,koscierski,2,78,7443,258.0,34.0,312.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,unique name,16.3,
+pomorskie,Kościerzyna,II. Gminy,p-045,28,56. Nowy Klińcz,rural,Nowy Klińcz,koscierski,2,78,7443,258.0,34.0,312.0,True,False,36025.0,32648.0,0.0,3377.0,2323.0,True,exact,True,unique name,16.3,39753.0
 pomorskie,Kościerzyna,III. Obszary dworskie,p-047,70,38. Wielki Klińcz,manor,Wielki Klińcz,koscierski,2,79,7527,117.0,7.0,166.0,True,False,5052.0,4721.0,0.0,331.0,117.0,True,exact,False,unique name,5.9,
 pomorskie,Lubawa,III. Obszary dworskie,p-051,84,«42. Wielka Wólka,manor,Wielka Wólka,lubawski,2,80,7643,161.0,13.0,165.0,True,False,6641.0,5828.0,0.0,813.0,161.0,True,fuzzy,False,no unique place,,
 pomorskie,Świecie,II. Gminy,p-065,8,146. Zalesie Szlacheckie,rural,Zalesie Szlacheckie,swiecki,2,85,8123,53.0,6.0,50.0,True,False,59457.0,59229.0,0.0,228.0,53.0,True,fuzzy,True,unique name,28805.2,
-pomorskie,Tczew,II. Gminy,p-068,61,22. Szczerbięcin,rural,Szczerbięcin,tczewski,2,87,8258,244.0,36.0,238.0,True,False,13483.0,12647.0,0.0,836.0,244.0,True,exact,True,unique name,136.7,
+pomorskie,Tczew,II. Gminy,p-068,61,22. Szczerbięcin,rural,Szczerbięcin,tczewski,2,87,8258,244.0,36.0,238.0,True,False,13483.0,12647.0,0.0,836.0,244.0,True,exact,True,unique name,136.7,40230.0
 pomorskie,Toruń,III. Obszary dworskie,p-072,74,37. Morczyny,manor,Morczyny,torunski,2,89,8407,141.0,9.0,154.0,True,False,13081.0,12613.0,0.0,468.0,161.0,True,none,True,unique name,,
 pomorskie,Toruń,III. Obszary dworskie,p-072,79,39.Olek,manor,Olek,torunski,2,89,8409,20.0,4.0,49.0,True,False,13081.0,12613.0,0.0,468.0,161.0,True,none,True,no unique place,,
 pomorskie,Tuchola,II. Gminy,p-074,74,"""54 Wielkie Gacno",rural,Wielkie Gacno,tucholski,2,90,8493,51.0,8.0,53.0,True,False,26351.0,26200.0,0.0,151.0,51.0,True,exact,False,PRNG,39.7,
 poznanskie,Bydgoszcz,II. Gminy,p-024,9,79. Pradki —,rural,Prądki,bydgoski,2,16,2039,66.0,8.0,100.0,True,False,34698.0,35642.0,0.0,-944.0,66.0,False,good,True,unique name,9121.0,
-poznanskie,Chodzież,II. Gminy,p-028,3,42. Pietronki,rural,Pietronki,chodzieski,2,18,2168,35.0,6.0,48.0,True,False,23093.0,21685.0,0.0,1408.0,35.0,True,exact,True,unique name,74.9,
-poznanskie,Czarnków,II. Gminy,p-030,71,39. Romanowo Dolne,rural,Romanowo Dolne,czarnkowski,2,19,2268,910.0,143.0,825.0,True,False,24172.0,24172.0,1.0,0.0,1873.0,False,exact,True,unique name,1065.2,41143.0
-poznanskie,Czarnków,II. Gminy,p-030,79,44. Sokołowo,rural,Sokołowo,czarnkowski,2,19,2273,465.0,74.0,398.0,True,False,24172.0,24172.0,1.0,0.0,1873.0,False,exact,True,unique name,113.2,41147.0
-poznanskie,Czarnków,II. Gminy,p-030,80,45. Stajkowo,rural,Stajkowo,czarnkowski,2,19,2274,498.0,58.0,482.0,True,False,24172.0,24172.0,1.0,0.0,1873.0,False,exact,True,unique name,0.0,41148.0
+poznanskie,Chodzież,II. Gminy,p-028,3,42. Pietronki,rural,Pietronki,chodzieski,2,18,2168,35.0,6.0,48.0,True,False,23093.0,21685.0,0.0,1408.0,35.0,True,exact,True,unique name,74.9,41056.0
+poznanskie,Czarnków,II. Gminy,p-030,71,39. Romanowo Dolne,rural,Romanowo Dolne,czarnkowski,2,19,2268,910.0,143.0,825.0,True,False,24172.0,24172.0,1.0,0.0,1873.0,False,exact,True,unique name,1065.2,41151.0
+poznanskie,Czarnków,II. Gminy,p-030,79,44. Sokołowo,rural,Sokołowo,czarnkowski,2,19,2273,465.0,74.0,398.0,True,False,24172.0,24172.0,1.0,0.0,1873.0,False,exact,True,unique name,113.2,41155.0
+poznanskie,Czarnków,II. Gminy,p-030,80,45. Stajkowo,rural,Stajkowo,czarnkowski,2,19,2274,498.0,58.0,482.0,True,False,24172.0,24172.0,1.0,0.0,1873.0,False,exact,True,unique name,0.0,41156.0
 poznanskie,Czarnków,III. Obszary dworskie,p-031,51,12. Lubasz,manor,Lubasz,czarnkowski,2,19,2287,399.0,22.0,370.0,True,False,4574.0,4264.0,0.0,310.0,399.0,False,exact,True,unique name,57.7,
-poznanskie,Gniezno,II. Gminy,p-032,69,42. Mieleszyn,rural,Mieleszyn,gnieznienski,2,20,2374,420.0,56.0,399.0,True,False,21989.0,21478.0,0.0,511.0,449.0,True,exact,True,unique name,269.2,
-poznanskie,Gniezno,II. Gminy,p-032,74,47. Myszki ©,rural,Myszki,gnieznienski,2,20,2380,29.0,5.0,38.0,True,False,21989.0,21478.0,0.0,511.0,449.0,True,exact,True,unique name,381.0,
+poznanskie,Gniezno,II. Gminy,p-032,69,42. Mieleszyn,rural,Mieleszyn,gnieznienski,2,20,2374,420.0,56.0,399.0,True,False,21989.0,21478.0,0.0,511.0,449.0,True,exact,True,unique name,269.2,41222.0
+poznanskie,Gniezno,II. Gminy,p-032,74,47. Myszki ©,rural,Myszki,gnieznienski,2,20,2380,29.0,5.0,38.0,True,False,21989.0,21478.0,0.0,511.0,449.0,True,exact,True,unique name,381.0,41226.0
 poznanskie,Gniezno,III. Obszary dworskie,p-034,59,29. Popowo Podleśne,manor,Popowo Podleśne,gnieznienski,2,22,2507,107.0,7.0,83.0,True,False,7120.0,7393.0,0.0,-273.0,107.0,False,none,False,no unique place,,
 poznanskie,Gostyń,II. Gminy,p-035,59,36. Krajewice,rural,Krajewice,gostynski,2,22,2565,256.0,40.0,250.0,True,False,23195.0,23264.0,0.0,-69.0,256.0,False,exact,True,unique name,133.1,
-poznanskie,Gostyń,III. Obszary dworskie,p-038,25,56. Szurkowo,manor,Szurkowo,gostynski,2,23,2671,143.0,8.0,144.0,True,False,13526.0,12848.0,0.0,678.0,143.0,True,exact,True,unique name,1120.6,
-poznanskie,Inowrocław,II. Gminy,p-041,38,32. Jezuickastruga,rural,Jezuicka Struga,inowroclawski,2,24,2710,117.0,19.0,110.0,True,False,28208.0,26727.0,0.0,1481.0,1078.0,True,exact,True,unique name,606.7,
+poznanskie,Gostyń,III. Obszary dworskie,p-038,25,56. Szurkowo,manor,Szurkowo,gostynski,2,23,2671,143.0,8.0,144.0,True,False,13526.0,12848.0,0.0,678.0,143.0,True,exact,True,unique name,1120.6,41436.0
+poznanskie,Inowrocław,II. Gminy,p-041,38,32. Jezuickastruga,rural,Jezuicka Struga,inowroclawski,2,24,2710,117.0,19.0,110.0,True,False,28208.0,26727.0,0.0,1481.0,1078.0,True,exact,True,unique name,606.7,41555.0
 poznanskie,Inowrocław,II. Gminy,p-041,66,45. Lukaszewo,rural,Łukaszewo,inowroclawski,2,24,2723,50.0,7.0,56.0,True,False,28208.0,26727.0,0.0,1481.0,1078.0,True,fuzzy,True,no unique place,,
 poznanskie,Inowrocław,II. Gminy,p-041,70,46. Magdaleniec,rural,Magdaleniec,inowroclawski,2,24,2724,245.0,48.0,246.0,True,False,28208.0,26727.0,0.0,1481.0,1078.0,True,exact,True,unique name,382.5,
 poznanskie,Inowrocław,II. Gminy,p-041,81,54. Murzynno aa,rural,Murzynno,inowroclawski,2,24,2732,666.0,85.0,640.0,True,False,28208.0,26727.0,0.0,1481.0,1078.0,True,exact,False,unique name,0.0,
-poznanskie,Kościan,II. Gminy,p-053,40,6. Borowo,rural,Borowo,koscianski,2,31,3321,240.0,30.0,208.0,True,False,23898.0,23373.0,0.0,525.0,477.0,True,exact,True,unique name,274.9,
+poznanskie,Kościan,II. Gminy,p-053,40,6. Borowo,rural,Borowo,koscianski,2,31,3321,240.0,30.0,208.0,True,False,23898.0,23373.0,0.0,525.0,477.0,True,exact,True,unique name,274.9,41844.0
 poznanskie,Kościan,II. Gminy,p-053,58,17. Gołębin Nowy,rural,Gołębin Nowy,koscianski,2,31,3344,237.0,30.0,234.0,True,False,23898.0,23373.0,0.0,525.0,477.0,True,exact,True,no unique place,,
-poznanskie,Koźmin,III. Obszary dworskie,p-058,64,26. Zalesie Małe,manor,Zalesie Małe,krotoszynski,2,35,3714,152.0,5.0,148.0,True,False,9124.0,8972.0,0.0,152.0,152.0,True,exact,True,unique name,503.9,
+poznanskie,Koźmin,III. Obszary dworskie,p-058,64,26. Zalesie Małe,manor,Zalesie Małe,krotoszynski,2,35,3714,152.0,5.0,148.0,True,False,9124.0,8972.0,0.0,152.0,152.0,True,exact,True,unique name,503.9,42056.0
 poznanskie,Krotoszyn,II. Gminy,p-059,30,"' 16. Grębów  , ,",rural,Grębów,krotoszynski,2,34,3600,656.0,93.0,656.0,True,False,21535.0,20881.0,0.0,654.0,656.0,False,exact,True,unique name,0.0,
 poznanskie,Międzychód,III. Obszary dworskie,p-066,38,4. Charcice,manor,Charcice,miedzychodzki,2,37,3904,339.0,20.0,288.0,True,False,7416.0,6455.0,0.0,961.0,339.0,True,fuzzy,True,unique name,16563.7,
 poznanskie,Mogilno,II. Gminy,p-068,55,27. Jerzykowo,rural,Jerzykowo,mogilenski,2,38,3981,90.0,11.0,64.0,True,False,26566.0,24651.0,0.0,1915.0,420.0,True,good,True,no unique place,,
-poznanskie,Mogilno,II. Gminy,p-069,38,60. Padniewko,rural,Padniewko,mogilenski,2,39,4035,276.0,27.0,293.0,True,False,26566.0,24651.0,0.0,1915.0,420.0,True,exact,True,unique name,203.3,
-poznanskie,Mogilno,II. Gminy,p-069,40,62. Paledzie Dolne,rural,Palędzie Dolne,mogilenski,2,39,4037,54.0,9.0,95.0,True,False,26566.0,24651.0,0.0,1915.0,420.0,True,exact,True,unique name,134.8,
+poznanskie,Mogilno,II. Gminy,p-069,38,60. Padniewko,rural,Padniewko,mogilenski,2,39,4035,276.0,27.0,293.0,True,False,26566.0,24651.0,0.0,1915.0,420.0,True,exact,True,unique name,203.3,42539.0
+poznanskie,Mogilno,II. Gminy,p-069,40,62. Paledzie Dolne,rural,Palędzie Dolne,mogilenski,2,39,4037,54.0,9.0,95.0,True,False,26566.0,24651.0,0.0,1915.0,420.0,True,exact,True,unique name,134.8,42541.0
 poznanskie,Oborniki,II. Gminy,p-076,7,59. Nowakowo,rural,Nowakowo,obornicki,2,43,4459,49.0,5.0,41.0,True,False,30082.0,30238.0,0.0,-156.0,538.0,False,exact,True,PRNG,40675.7,
 poznanskie,Oborniki,II. Gminy,p-076,82,99. Tlukawy,rural,Tłukawy,obornicki,2,44,4497,489.0,57.0,493.0,True,False,30082.0,30238.0,0.0,-156.0,538.0,False,exact,True,PRNG,25.0,
 poznanskie,Odolanów,II. Gminy,p-079,19,6. Chwaliszew |.,rural,Chwaliszew,ostrowski,2,45,4578,553.0,83.0,522.0,True,False,33645.0,33488.0,0.0,157.0,976.0,False,exact,True,no unique place,,
 poznanskie,Odolanów,II. Gminy,p-079,58,14. Drogosław,rural,Drogosław,ostrowski,2,45,4588,146.0,20.0,162.0,True,False,33645.0,33488.0,0.0,157.0,976.0,False,exact,True,unique name,1386.1,
 poznanskie,Odolanów,II. Gminy,p-080,33,34. Ludwików,rural,Ludwików,ostrowski,2,45,4623,277.0,37.0,235.0,True,False,33645.0,33488.0,0.0,157.0,976.0,False,exact,True,unique name,236.3,
 poznanskie,Odolanów,III. Obszary dworskie,p-081,42,5. Chwaliszewek,manor,Chwaliszewek,ostrowski,2,46,4692,90.0,8.0,74.0,True,False,2937.0,2546.0,0.0,391.0,97.0,True,exact,True,no unique place,,
-poznanskie,Odolanów,III. Obszary dworskie,p-081,46,! 8.Gliśnica,manor,Gliśnica,ostrowski,2,46,4697,7.0,1.0,12.0,True,False,2937.0,2546.0,0.0,391.0,97.0,True,exact,True,unique name,738.6,
+poznanskie,Odolanów,III. Obszary dworskie,p-081,46,! 8.Gliśnica,manor,Gliśnica,ostrowski,2,46,4697,7.0,1.0,12.0,True,False,2937.0,2546.0,0.0,391.0,97.0,True,exact,True,unique name,738.6,42964.0
 poznanskie,Poznań,II. Gminy,p-094,76,"44, Koziegłowy",rural,Koziegłowy,poznanski,2,47,4821,219.0,24.0,327.0,True,False,,,,,388.0,False,exact,False,PRNG,492.7,
 poznanskie,Poznań,II. Gminy,p-094,77,-45 Krzesinki,rural,Krzesinki,poznanski,2,47,4823,169.0,25.0,238.0,True,False,,,,,388.0,False,exact,True,no unique place,,
 poznanskie,Poznań,III. Obszary dworskie,p-096,20,5. Czachórki,manor,Czachórki,poznanski,2,49,4936,58.0,5.0,60.0,True,False,,,,,58.0,False,fuzzy,True,no unique place,,
-poznanskie,Strzelno,II. Gminy,p-104,22,37. Piecki,rural,Piecki,mogilenski,2,39,4045,221.0,20.0,242.0,True,False,19586.0,19246.0,0.0,340.0,221.0,True,exact,True,PRNG,172.8,
+poznanskie,Strzelno,II. Gminy,p-104,22,37. Piecki,rural,Piecki,mogilenski,2,39,4045,221.0,20.0,242.0,True,False,19586.0,19246.0,0.0,340.0,221.0,True,exact,True,PRNG,172.8,43650.0
 poznanskie,Szamotuły,II. Gminy,p-108,75,74 Slopanowo_,rural,Słopanowo,szamotulski,2,52,5206,202.0,27.0,192.0,True,False,27394.0,27277.0,0.0,117.0,202.0,False,exact,False,PRNG,83.8,
 poznanskie,Szamotuły,III. Obszary dworskie,p-110,13,24. Kąsinowo,manor,Kąsinowo,szamotulski,2,52,5248,298.0,19.0,273.0,True,False,,,,,547.0,False,exact,True,unique name,769.5,
 poznanskie,Szamotuły,III. Obszary dworskie,p-111,18,62. Sokolniki Wielkie,manor,Sokolniki Wiel* kie,szamotulski,2,53,5282,249.0,12.0,253.0,True,False,,,,,547.0,False,exact,True,no unique place,,
 poznanskie,Śmigiel,III. Obszary dworskie,p-118,23,4. Bojanowo Stare,manor,Bojanowo Stare,koscianski,2,32,3474,304.0,26.0,231.0,True,False,9091.0,8639.0,0.0,452.0,304.0,True,exact,True,no unique place,,
-poznanskie,Śrem,II. Gminy,p-121,73,"119, Włościejewice",rural,Włościejewice,sremski,2,58,5763,335.0,51.0,303.0,True,False,28612.0,28039.0,0.0,573.0,335.0,True,exact,True,unique name,0.0,
-poznanskie,Śrem,III. Obszary dworskie,p-123,20,34. Mełpin  .. .,manor,Mełpin,sremski,2,58,5806,159.0,10.0,134.0,True,False,14344.0,13486.0,0.0,858.0,645.0,True,exact,True,unique name,0.0,
-poznanskie,Śrem,III. Obszary dworskie,p-123,38,38. Mszczyczyn,manor,Mszczyczyn,sremski,2,58,5810,135.0,10.0,153.0,True,False,14344.0,13486.0,0.0,858.0,645.0,True,exact,True,unique name,0.0,
+poznanskie,Śrem,II. Gminy,p-121,73,"119, Włościejewice",rural,Włościejewice,sremski,2,58,5763,335.0,51.0,303.0,True,False,28612.0,28039.0,0.0,573.0,335.0,True,exact,True,unique name,0.0,44972.0
+poznanskie,Śrem,III. Obszary dworskie,p-123,20,34. Mełpin  .. .,manor,Mełpin,sremski,2,58,5806,159.0,10.0,134.0,True,False,14344.0,13486.0,0.0,858.0,645.0,True,exact,True,unique name,0.0,45012.0
+poznanskie,Śrem,III. Obszary dworskie,p-123,38,38. Mszczyczyn,manor,Mszczyczyn,sremski,2,58,5810,135.0,10.0,153.0,True,False,14344.0,13486.0,0.0,858.0,645.0,True,exact,True,unique name,0.0,45015.0
 poznanskie,Śrem,III. Obszary dworskie,p-124,7,"54.Szołdry „. ,",manor,Szołdry,sremski,2,59,5825,351.0,25.0,292.0,True,False,14344.0,13486.0,0.0,858.0,645.0,True,exact,True,no unique place,,
-poznanskie,Wągrowiec,II. Gminy,p-129,78,"44, Komasin",rural,Komasin,wagrowiecki,2,59,5886,38.0,4.0,64.0,True,False,27425.0,26104.0,0.0,1321.0,879.0,True,exact,True,unique name,1001.0,
-poznanskie,Wągrowiec,II. Gminy,p-130,7,"57. Łekno | .._.,",rural,Łekno,wagrowiecki,2,60,5900,841.0,122.0,788.0,True,False,27425.0,26104.0,0.0,1321.0,879.0,True,exact,True,unique name,434.3,
-poznanskie,Września,II. Gminy,p-140,33,18. Gonice,rural,Gonice,wrzesinski,2,63,6177,220.0,25.0,191.0,True,False,20269.0,19094.0,0.0,1175.0,394.0,True,exact,True,unique name,2014.7,
+poznanskie,Wągrowiec,II. Gminy,p-129,78,"44, Komasin",rural,Komasin,wagrowiecki,2,59,5886,38.0,4.0,64.0,True,False,27425.0,26104.0,0.0,1321.0,879.0,True,exact,True,unique name,1001.0,44598.0
+poznanskie,Wągrowiec,II. Gminy,p-130,7,"57. Łekno | .._.,",rural,Łekno,wagrowiecki,2,60,5900,841.0,122.0,788.0,True,False,27425.0,26104.0,0.0,1321.0,879.0,True,exact,True,unique name,434.3,44608.0
+poznanskie,Września,II. Gminy,p-140,33,18. Gonice,rural,Gonice,wrzesinski,2,63,6177,220.0,25.0,191.0,True,False,20269.0,19094.0,0.0,1175.0,394.0,True,exact,True,unique name,2014.7,44279.0
 poznanskie,Września,II. Gminy,p-140,45,"7. Grabowo Królewskie,",rural,Grabowo Królewskie,wrzesinski,2,63,6183,174.0,22.0,126.0,True,True,20269.0,19094.0,0.0,1175.0,394.0,True,exact,True,unique name,37.1,
-poznanskie,Żnin,II. Gminy,p-149,50,55. Obudno,rural,Obudno,zninski,2,67,6535,50.0,5.0,58.0,True,False,25369.0,24410.0,0.0,959.0,609.0,True,exact,True,unique name,1435.9,
-poznanskie,Żnin,II. Gminy,p-150,8,78. Szelejewo,rural,Szelejewo,zninski,2,68,6558,559.0,62.0,548.0,True,False,25369.0,24410.0,0.0,959.0,609.0,True,exact,True,unique name,166.4,
+poznanskie,Żnin,II. Gminy,p-149,50,55. Obudno,rural,Obudno,zninski,2,67,6535,50.0,5.0,58.0,True,False,25369.0,24410.0,0.0,959.0,609.0,True,exact,True,unique name,1435.9,45265.0
+poznanskie,Żnin,II. Gminy,p-150,8,78. Szelejewo,rural,Szelejewo,zninski,2,68,6558,559.0,62.0,548.0,True,False,25369.0,24410.0,0.0,959.0,609.0,True,exact,True,unique name,166.4,45281.0

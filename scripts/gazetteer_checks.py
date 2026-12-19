@@ -113,6 +113,37 @@ def align_janow_towns(d, index):
         d.at[towns.index[i+1],'quality'] = 'shifted label'
 
 
+def restore_numbered(d, volume, index):
+    """Release reviewed, independently numbered returns misclassified as components."""
+    review = pd.read_csv(DATA.parents[1]/'config/restored_components.csv')
+    review = review[review.vol.eq(volume)]
+    if review.empty:
+        return
+    totals = pd.read_csv(DATA/f'skorowidz1921/{volume}_gminas.csv')
+    for (district, section), group in review.groupby(['powiat', 'gmina']):
+        subtotal = totals[totals.powiat.eq(district) & totals.gmina.eq(section)]
+        if (len(subtotal) != 1 or not subtotal.printed_verified.item() or subtotal.n_derived.item()
+                or group.pop21.sum() > subtotal.printed_pop.item() - subtotal.sum_pop.item()):
+            raise ValueError(f'Check printed subtotal for {district} {section}')
+    for r in review.itertuples():
+        block = d[d.powiat.eq(r.powiat) & d.gmina.eq(r.gmina)]
+        row = block[block.page.eq(r.page) & block.row.eq(r.row)]
+        ref = index.loc[index.index == r.index_row-1]
+        duplicate = block[block.part_of.isna() & block['pop'].eq(r.pop21) & block.bld.eq(r.bld21)]
+        if (len(row) != 1 or len(ref) != 1 or not duplicate.empty
+                or row.check.item() != 'component' or row.label_ocr.item() != r.label_ocr
+                or row.quality.item() != 'exact' or not row.verified.item()
+                or gg.key(row.name.item()) != gg.key(r.name_index)
+                or row['pop'].item() != r.pop21 or row.bld.item() != r.bld21
+                or row.m.item()+row.k.item() != r.pop21
+                or row.religion_sum.item() != r.pop21 or row.nationality_sum.item() != r.pop21
+                or ref[['vk','unit','section','name','pop21','bld21']].values.tolist() !=
+                   [[volume,r.unit,r.section,r.name_index,r.pop21,r.bld21]]):
+            raise ValueError(f'Check restored component {volume} {r.page} row {r.row}')
+        d.loc[row.index, 'part_of'] = np.nan
+        d.loc[row.index, 'check'] = 'standard'
+
+
 def reviewed_subtotals(d, volume, index):
     """Return missing population to retain in county denominators, by county."""
     if volume == 'poznanskie':

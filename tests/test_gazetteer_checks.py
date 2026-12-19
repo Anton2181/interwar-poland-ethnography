@@ -23,6 +23,20 @@ class PopulationEvidence(unittest.TestCase):
         checks.corroborate(row, index, self.districts)
         return row.iloc[0]
 
+    def test_numbered_components_require_index_and_balanced_counts(self):
+        rows = pd.read_csv(checks.DATA/'skorowidz1921/pomorskie_geocoded.csv', low_memory=False)
+        checks.classify(rows, rows.filter(regex='^rel_').columns, .01)
+        with self.assertRaises(ValueError):
+            checks.restore_numbered(rows.copy(), 'pomorskie', self.index.iloc[:0])
+        altered = rows.copy()
+        altered.loc[altered.name.eq('Rynkówka'), 'religion_sum'] = 1
+        with self.assertRaises(ValueError):
+            checks.restore_numbered(altered, 'pomorskie', self.index)
+        before = rows.check.eq('component')
+        checks.restore_numbered(rows, 'pomorskie', self.index)
+        promoted = rows[before & rows.check.eq('standard')]
+        self.assertEqual((len(promoted), promoted['pop'].sum()), (7,4069))
+
     def test_czarnkow_residual(self):
         rows = pd.read_csv(checks.DATA/'skorowidz1921/poznanskie_geocoded.csv', low_memory=False)
         checks.reviewed_components(rows, 'poznanskie')

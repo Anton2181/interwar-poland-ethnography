@@ -162,6 +162,8 @@ def load_localities(audit=None, *, neighbours=True, building_matches=True, prng=
         checks.reviewed_components(d, vol)
         checks.classify(d, REL1921, TOL)
         checks.repeated_rows(d, vol)
+        if vol in ('pomorskie', 'poznanskie'):
+            checks.restore_numbered(d, vol, evidence[0])
         if vol == "lubelskie":
             checks.exclude_piotrowice_total(d, evidence[0])
             checks.align_janow_towns(d, evidence[0])

@@ -820,7 +820,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 37,0.0,389.5,opatowski,rural,Baćkowice,53.3,605.0,648.0,3438.0,3731.0,,,Woj. kieleckie,1,819,Q2653531,Baćkowice,OPATOWSKI,50.78333,21.21667,unique name,Q2653531,,5108502.1,3135168.0
 37,0.0,398.4,opatowski,rural,Bodzechów,102.1,1198.0,1695.0,9132.0,11417.0,,,Woj. kieleckie,1,820,Q4937039,Bodzechów,OPATOWSKI,50.91055556,21.44083333,unique name,Q4937039,,5121900.6,3151616.5
 37,0.0,407.5,opatowski,rural,Boksyce,66.5,557.0,712.0,4479.0,4941.0,,,Woj. kieleckie,1,821,Q2052251,Boksyce,OPATOWSKI,50.88027778,21.25333333,unique name,Q2052251,,5109409.4,3146242.0
-37,0.0,416.6,opatowski,rural,Częstocice,76.7,942.0,1427.0,9005.0,10051.0,,,Woj. kieleckie,1,822,,,,,,no unique place,,,,
+37,0.0,416.6,opatowski,rural,Częstocice,76.7,942.0,1427.0,9005.0,10051.0,,,Woj. kieleckie,1,822,Q9200065,Częstocice (Ostrowiec Świętokrzyski),OPATOWSKI,50.928056,21.360556,reviewed,Q9200065,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5116033.7,3152666.4
 37,0.0,434.7,opatowski,rural,Czyżów Szłachecki,83.0,909.0,1043.0,6575.0,7205.0,,,Woj. kieleckie,1,823,Q5202264,Czyżów Szlachecki,OPATOWSKI,50.82861111,21.77694444,unique name,Q5202264,,5146651.3,3146339.4
 37,0.0,443.8,opatowski,rural,Ćmielów,52.4,927.0,1105.0,6794.0,7287.0,,,Woj. kieleckie,1,824,Q336448,Ćmielów,OPATOWSKI,50.890277777,21.514722222,unique name,Q336448,,5127375.7,3150197.0
 37,0.0,452.9,opatowski,rural,Gęsice,24.2,459.0,506.0,2462.0,2755.0,,,Woj. kieleckie,1,825,Q5627424,Gęsice,OPATOWSKI,50.74353,21.10268,unique name,Q5627424,,5101235.7,3129560.7
@@ -1841,7 +1841,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 53,0.0,543.4,horochowski,towns,Beresteczko,14.7,892.0,1031.0,5633.0,6314.0,,,Woj. wołyńskie,1,1840,Q819126,Beresteczko,HOROCHOWSKI,50.35,25.116666666,unique name,Q819126,,5388204.0,3137110.0
 53,0.0,575.0,horochowski,rural,Beresteczko,203.6,1413.0,2129.0,8869.0,11787.0,,,Woj. wołyńskie,1,1841,Q819126,Beresteczko,HOROCHOWSKI,50.35,25.116666666,unique name,Q819126,,5388204.0,3137110.0
 53,0.0,583.7,horochowski,rural,Brany,242.4,2125.0,2859.0,13035.0,16273.0,,,Woj. wołyńskie,1,1842,Q4095843,Brany,HOROCHOWSKI,50.408611111,24.752777777,unique name,Q4095843,,5361628.4,3138267.6
-53,0.0,592.8,horochowski,rural,Chórów,249.3,1959.0,3268.0,13858.0,17942.0,,,Woj. wołyńskie,1,1843,,,,,,no unique place,,,,
+53,0.0,592.8,horochowski,rural,Chórów,249.3,1959.0,3268.0,13858.0,17942.0,,,Woj. wołyńskie,1,1843,Q4499899,Chorów (rejon horochowski),HOROCHOWSKI,50.686111111,24.610833333,reviewed,Q4499899,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5345693.1,3166612.0
 53,0.0,601.9,horochowski,rural,Kisielin,340.5,1677.0,3472.0,11742.0,19908.0,,,Woj. wołyńskie,1,1844,Q2065713,Kisielin,HOROCHOWSKI,50.862222222,24.815555555,unique name,Q2065713,,5355904.6,3188761.7
 53,0.0,610.8,horochowski,rural,Podberezie,226.8,1977.0,2680.0,11946.0,14327.0,,,Woj. wołyńskie,1,1845,Q4367033,Podberezie,HOROCHOWSKI,50.541666666,24.618611111,unique name,Q4367033,,5349397.6,3150920.3
 53,0.0,619.7,horochowski,rural,Skobełka,212.5,1567.0,2556.0,10760.0,13243.0,,,Woj. wołyńskie,1,1846,Q4421998,Skobełka,HOROCHOWSKI,50.5125,24.781388888,unique name,Q4421998,,5361315.3,3150035.8
@@ -1856,7 +1856,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 53,0.0,758.2,kostopolski,rural,Stydyń,318.1,1963.0,2459.0,12053.0,15721.0,,,Woj. wołyńskie,1,1855,,,,,,no unique place,,,,
 53,1.0,314.6,kowelski,towns,Kowel,42.3,2018.0,2925.0,20818.0,27653.0,,,Woj. wołyńskie,1,1856,Q156704,Kowel,KOWELSKI,51.216666666,24.716666666,unique name,Q156704,,5341246.4,3226125.6
 53,1.0,323.8,kowelski,towns,Ratno,26.8,348.0,498.0,2410.0,2990.0,,,Woj. wołyńskie,1,1857,Q1385480,Ratno,KOWELSKI,51.65,24.533333333,unique name,Q1385480,,5319203.9,3270981.7
-53,1.0,355.7,kowelski,rural,Datyń,247.8,1960.0,2280.0,9983.0,12715.0,,,Woj. wołyńskie,1,1858,,,,,,no unique place,,,,
+53,1.0,355.7,kowelski,rural,Datyń,247.8,1960.0,2280.0,9983.0,12715.0,,,Woj. wołyńskie,1,1858,Q4155220,Datyń (Ukraina),KOWELSKI,51.521388888,24.755555555,reviewed,Q4155220,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5337102.1,3259991.0
 53,1.0,364.8,kowelski,rural,Górniki,517.1,1850.0,2473.0,10641.0,14314.0,,pop31 114314->14314 (sum); ,Woj. wołyńskie,1,1859,Q4144543,Górniki,KOWELSKI,51.730833333,24.480833333,unique name,Q4144543,,5313877.3,3279106.8
 53,1.0,374.0,kowelski,rural,Hołoby,292.1,1252.0,2548.0,9306.0,14810.0,,,Woj. wołyńskie,1,1860,Q2470639,Hołoby,KOWELSKI,51.083333333,25.016666666,unique name,Q2470639,,5364726.7,3215798.1
 53,1.0,383.0,kowelski,rural,Krymno,367.2,2070.0,2670.0,10217.0,14873.0,,,Woj. wołyńskie,1,1861,Q963681,Krymno,KOWELSKI,51.498888888,24.278333333,unique name,Q963681,,5305221.9,3250972.4
@@ -1889,7 +1889,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 53,1.0,725.1,lubomelski,towns,Lubomi,0.7,448.0,416.0,3328.0,4111.0,,,Woj. wołyńskie,1,1888,Q974468,Luboml,LUBOMELSKI,51.215833333,24.040833333,reviewed,Q974468,,5295098.0,3216786.0
 53,1.0,753.1,lubomelski,rural,Bereźce,221.2,1405.0,1952.0,7777.0,11252.0,,,Woj. wołyńskie,1,1889,Q4084374,Bereźce,LUBOMELSKI,51.167777777,23.872777777,unique name,Q4084374,,5284609.2,3209287.7
 53,1.0,762.0,lubomelski,rural,Hołowno,266.0,1591.0,1829.0,8207.0,10962.0,,,Woj. wołyńskie,1,1890,Q2027639,Hołowno,LUBOMELSKI,51.333333333,24.083333333,unique name,Q2027639,,5295503.7,3230223.2
-54,0.0,291.8,lubomelski,rural,Huszcza,297.7,1697.0,2231.0,8907.0,12684.0,,,Woj. wołyńskie,1,1891,,,,,,no unique place,,,,
+54,0.0,291.8,lubomelski,rural,Huszcza,297.7,1697.0,2231.0,8907.0,12684.0,,,Woj. wołyńskie,1,1891,Q4153116,Huszcza (Ukraina),LUBOMELSKI,51.278888888,23.751666666,reviewed,Q4153116,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5274004.7,3219871.3
 54,0.0,300.8,lubomelski,rural,Lubomi,264.3,1884.0,2499.0,9622.0,14784.0,,,Woj. wołyńskie,1,1892,,,,,,no unique place,,,,
 54,0.0,309.9,lubomelski,rural,Pulmo,327.9,1069.0,1791.0,4766.0,10595.0,,,Woj. wołyńskie,1,1893,Q4383658,Pulmo,LUBOMELSKI,51.512777777,23.788333333,unique name,Q4383658,,5271630.9,3245982.8
 54,0.0,319.4,lubomelski,rural,Szack,417.0,1336.0,1802.0,6532.0,10238.0,,,Woj. wołyńskie,1,1894,Q2638835,Szack,LUBOMELSKI,51.487777777,23.929722222,unique name,Q2638835,,5281769.6,3245099.3
@@ -1904,7 +1904,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 54,0.0,460.1,lucki,rural,Nowy Czartorysk,350.4,1433.0,2269.0,8862.0,13729.0,,,Woj. wołyńskie,1,1903,,,,,,no unique place,,,,
 54,0.0,469.7,lucki,rural,Ołyka,255.2,1582.0,2495.0,9594.0,14445.0,,,Woj. wołyńskie,1,1904,Q1050383,Ołyka,ŁUCKI,50.716666666,25.816666666,unique name,Q1050383,,5428065.8,3187564.2
 54,0.0,478.6,lucki,rural,Poddębce,337.3,2126.0,3166.0,14728.0,18440.0,,,Woj. wołyńskie,1,1905,Q4367520,Poddębce,ŁUCKI,50.763055555,25.513611111,unique name,Q4367520,,5406146.5,3188072.1
-54,0.0,488.0,lucki,rural,Połonka,268.6,2376.0,3076.0,15015.0,17640.0,,,Woj. wołyńskie,1,1906,,,,,,no unique place,,,,
+54,0.0,488.0,lucki,rural,Połonka,268.6,2376.0,3076.0,15015.0,17640.0,,,Woj. wołyńskie,1,1906,Q4370641,Połonka (Ukraina),ŁUCKI,50.692777777,25.297222222,reviewed,Q4370641,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5392882.6,3177199.9
 54,0.0,496.8,lucki,rural,Rożyszcze,408.9,2486.0,4191.0,15951.0,24404.0,,,Woj. wołyńskie,1,1907,Q148896,Rożyszcze,ŁUCKI,50.913055555,25.27,unique name,Q148896,,5385953.7,3200859.1
 54,0.0,505.7,lucki,rural,Silno,657.5,2443.0,3497.0,16345.0,22867.0,,,Woj. wołyńskie,1,1908,Q4419422,Silno,ŁUCKI,50.906944444,25.798611111,unique name,Q4419422,,5422309.6,3208045.3
 54,0.0,514.8,lucki,rural,Szczurzyn,367.1,2091.0,3382.0,14437.0,20082.0,,,Woj. wołyńskie,1,1909,Q657136,Szczurzyn,ŁUCKI,50.953888888,24.950277777,unique name,Q657136,,5363102.0,3200701.1
@@ -4753,7 +4753,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 47,0.0,368.0,poznanski,towns,Swarzędz,1.31,329.0,377.0,3364.0,4196.0,,,Woj. poznańskie,2,4752,Q50991,Swarzędz,POZNAŃSKI,52.410361111,17.077111111,unique name,Q50991,,4801714.2,3279059.0
 47,0.0,393.2,poznanski,rural,Babki,2.02,14.0,19.0,97.0,143.0,,,Woj. poznańskie,2,4753,Q3229300,Babki,POZNAŃSKI,52.31667,16.93333,unique name,Q3229300,,4792978.4,3267733.5
 47,0.0,401.6,poznanski,rural,Baranowo,3.47,12.0,12.0,220.0,171.0,,,Woj. poznańskie,2,4754,Q4858404,Baranowo,POZNAŃSKI,52.43777778,16.79111111,unique name,Q4858404,,4782068.7,3280246.5
-47,0.0,409.7,poznanski,rural,Barcinek,1.63,5.0,5.0,33.0,43.0,,,Woj. poznańskie,2,4755,,,,,,no unique place,,,,
+47,0.0,409.7,poznanski,rural,Barcinek,1.63,5.0,5.0,33.0,43.0,,,Woj. poznańskie,2,4755,Q11687391,Barcinek (województwo wielkopolskie),POZNAŃSKI,52.4756,17.1317,reviewed,Q11687391,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,4804694.6,3286650.9
 47,0.0,418.1,poznanski,rural,Batorowo,9.46,39.0,40.0,340.0,365.0,,,Woj. poznańskie,2,4756,Q4869515,Batorowo,POZNAŃSKI,52.42242,16.74574,unique name,Q4869515,,4779157.5,3278257.2
 47,0.0,426.3,poznanski,rural,Bednary-Kolonja,0.92,15.0,14.0,123.0,141.0,,,Woj. poznańskie,2,4757,,,,,,no unique place,,,,
 47,0.0,434.7,poznanski,rural,Będlewo,2.94,83.0,85.0,567.0,537.0,,,Woj. poznańskie,2,4758,Q5005546,Będlewo,POZNAŃSKI,52.23333333,16.7,unique name,Q5005546,,4778002.9,3257005.8
@@ -11055,7 +11055,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 35,1.0,680.0,bobrecki,rural,Zagóreczko,7.23,194.0,227.0,1028.0,1277.0,,,Woj. lwowskie,3,11054,Q4183578,Zagóreczko,BÓBRECKI,49.381111111,24.310833333,unique name,Q4183578,,5352815.5,3019584.6
 35,1.0,688.3,bobrecki,rural,Zaleśce,6.42,84.0,92.0,507.0,563.0,,,Woj. lwowskie,3,11055,Q4185188,Zaleśce,BÓBRECKI,49.401111111,24.219166666,unique name,Q4185188,,5345880.8,3020488.7
 35,1.0,696.5,bobrecki,rural,Żabokruki,9.89,107.0,144.0,689.0,858.0,,,Woj. lwowskie,3,11056,Q4218731,Żabokruki,BÓBRECKI,49.566388888,24.368333333,unique name,Q4218731,,5352954.6,3040675.3
-35,1.0,704.9,bobrecki,rural,Żyrawa,5.59,150.0,165.0,847.0,973.0,a,,Woj. lwowskie,3,11057,,,,,,no unique place,,,,
+35,1.0,704.9,bobrecki,rural,Żyrawa,5.59,150.0,165.0,847.0,973.0,a,,Woj. lwowskie,3,11057,Q4180568,Żyrawa (żyrawska silska rada),BÓBRECKI,49.413055555,24.2525,reviewed,Q4180568,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5347996.5,3022262.9
 36,0.0,312.0,brzozowski,towns,Brzozów,11.54,602.0,665.0,4160.0,4242.0,,,Woj. lwowskie,3,11058,Q653797,Brzozów,BRZOZOWSKI,49.695277777,22.019444444,unique name,Q653797,,5183864.0,3024456.8
 36,0.0,344.9,brzozowski,rural,Bachórz,12.84,247.0,279.0,1348.0,1322.0,,,Woj. lwowskie,3,11059,Q1829972,Bachórz,BRZOZOWSKI,49.836388888,22.274444444,unique name,Q1829972,,5199397.1,3043002.1
 36,0.0,352.6,brzozowski,rural,Bartkówka,8.43,181.0,225.0,1127.0,1240.0,,,Woj. lwowskie,3,11060,Q11687430,Bartkówka,BRZOZOWSKI,49.8067,22.2508,unique name,Q11687430,,5198264.9,3039455.0
@@ -11118,7 +11118,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 36,1.0,533.3,dobromilski,rural,Bircza Stara,8.48,127.0,141.0,646.0,811.0,,,Woj. lwowskie,3,11117,,Bircza Stara,DOBROMILSKI,49.691510068180584,22.45107953289429,1921 gazetteer,settlement:29039,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5214583.3,3029213.4
 36,1.0,541.2,dobromilski,rural,Błozew Górna,11.32,154.0,176.0,873.0,894.0,,,Woj. lwowskie,3,11118,Q4082436,Błozew Górna,DOBROMILSKI,49.591388888,22.918333333,unique name,Q4082436,,5249646.4,3024022.8
 36,1.0,549.9,dobromilski,rural,Boguszówka,1.71,42.0,48.0,233.0,245.0,,,Woj. lwowskie,3,11119,Q4937920,Boguszówka,DOBROMILSKI,49.7167,22.5167,unique name,Q4937920,,5218771.2,3032783.3
-36,1.0,558.0,dobromilski,rural,Boniowice,9.35,132.0,166.0,804.0,904.0,,,Woj. lwowskie,3,11120,,,,,,no unique place,,,,
+36,1.0,558.0,dobromilski,rural,Boniowice,9.35,132.0,166.0,804.0,904.0,,,Woj. lwowskie,3,11120,Q4093316,Boniowice (Ukraina),DOBROMILSKI,49.591666666,22.831388888,reviewed,Q4093316,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5243464.7,3022955.8
 36,1.0,566.2,dobromilski,rural,Borownica,3.16,,125.0,,697.0,bb,,Woj. lwowskie,3,11121,,Borownica,DOBROMILSKI,49.70627,22.31527,PRNG,places-poland:2289,Unique register name in the district. Historical seat unverified.,5204672.4,3029189.3
 36,1.0,574.4,dobromilski,rural,Borysławka,7.91,110.0,128.0,630.0,742.0,,,Woj. lwowskie,3,11122,Q4946899,Borysławka,DOBROMILSKI,49.652944444,22.623972222,unique name,Q4946899,,5227574.9,3027098.8
 36,1.0,582.8,dobromilski,rural,Brzeżawa,14.33,225.0,239.0,1265.0,1453.0,,,Woj. lwowskie,3,11123,Q2691138,Brzeżawa,DOBROMILSKI,49.67694444,22.35611111,unique name,Q2691138,,5208109.9,3026459.2
@@ -11255,7 +11255,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 38,0.0,576.8,drohobycki,rural,Poczajowice,5.38,130.0,167.0,711.0,751.0,,,Woj. lwowskie,3,11254,Q4375193,Poczajowice,DROHOBYCKI,49.360555555,23.575555555,unique name,Q4375193,,5300931.4,3007248.1
 38,0.0,584.9,drohobycki,rural,Podbuż,27.14,382.0,458.0,2284.0,2768.0,,,Woj. lwowskie,3,11255,Q1020114,Podbuż,DROHOBYCKI,49.3375,23.208888888,unique name,Q1020114,,5275249.1,2999885.7
 38,0.0,593.3,drohobycki,rural,Podmanasterek,4.12,69.0,78.0,373.0,428.0,,,Woj. lwowskie,3,11256,Q4367891,Podmanasterek,DROHOBYCKI,49.359722222,23.239166666,unique name,Q4367891,,5276973.4,3002718.2
-38,0.0,601.2,drohobycki,rural,Popiele,24.93,333.0,567.0,1887.0,3132.0,,,Woj. lwowskie,3,11257,,,,,,no unique place,,,,
+38,0.0,601.2,drohobycki,rural,Popiele,24.93,333.0,567.0,1887.0,3132.0,,,Woj. lwowskie,3,11257,Q4372199,Popiele (Ukraina),DROHOBYCKI,49.312055555,23.386138888,reviewed,Q4372199,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5288396.0,2999415.4
 38,0.0,609.4,drohobycki,rural,Rabczyce,10.79,225.0,246.0,1208.0,1229.0,,,Woj. lwowskie,3,11258,Q4393525,Rabczyce,DROHOBYCKI,49.428888888,23.706666666,unique name,Q4393525,,5308881.7,3016498.2
 38,0.0,617.6,drohobycki,rural,Radelicz,14.62,172.0,188.0,930.0,1060.0,,,Woj. lwowskie,3,11259,,,,,,no unique place,,,,
 38,0.0,625.7,drohobycki,rural,Raniowice,6.48,170.0,201.0,888.0,1276.0,,,Woj. lwowskie,3,11260,Q4389887,Raniowice,DROHOBYCKI,49.345277777,23.556388888,unique name,Q4389887,,5299872.8,3005317.0
@@ -11291,7 +11291,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 38,1.0,505.5,grodecki,rural,Bar,5.62,98.0,113.0,570.0,668.0,,,Woj. lwowskie,3,11290,Q4077542,Bar,GRÓDECKI,49.775833333,23.477777777,unique name,Q4077542,,5285656.9,3051488.8
 38,1.0,513.2,grodecki,rural,Bartatów,12.32,129.0,166.0,827.0,935.0,,,Woj. lwowskie,3,11291,,,,,,no unique place,,,,
 38,1.0,530.4,grodecki,rural,Białogóra (Weissenberg),5.52,88.0,114.0,484.0,664.0,,,Woj. lwowskie,3,11292,,,,,,no unique place,,,,
-38,1.0,538.6,grodecki,rural,Bratkowice,,183.0,198.0,897.0,1035.0,,,Woj. lwowskie,3,11293,,,,,,no unique place,,,,
+38,1.0,538.6,grodecki,rural,Bratkowice,,183.0,198.0,897.0,1035.0,,,Woj. lwowskie,3,11293,Q4095908,Bratkowice (Ukraina),GRÓDECKI,49.7875,23.586944444,reviewed,Q4095908,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5293131.8,3054211.4
 38,1.0,546.5,grodecki,rural,Brunndorf,3.55,30.0,32.0,176.0,168.0,,,Woj. lwowskie,3,11294,,,,,,no unique place,,,,
 38,1.0,554.7,grodecki,rural,Burgthal,2.53,25.0,29.0,168.0,186.0,,,Woj. lwowskie,3,11295,,Burgthal,GRÓDECKI,49.79999979224202,23.600000428433027,1921 gazetteer,settlement:29243,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5293800.6,3055755.2
 38,1.0,563.3,grodecki,rural,Cuniów,12.5,149.0,190.0,838.0,1074.0,,,Woj. lwowskie,3,11296,Q4182970,Cuniów,GRÓDECKI,49.839444444,23.692777777,unique name,Q4182970,,5299544.3,3061315.5
@@ -11300,7 +11300,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 38,1.0,587.1,grodecki,rural,Dobrostany,23.04,249.0,297.0,1548.0,1774.0,,,Woj. lwowskie,3,11299,Q514744,Dobrostany,GRÓDECKI,49.869166666,23.622777777,unique name,Q514744,,5294005.6,3063641.1
 38,1.0,595.5,grodecki,rural,Dobrzany,13.3,222.0,253.0,1245.0,1440.0,,,Woj. lwowskie,3,11300,Q4163924,Dobrzany,GRÓDECKI,49.75,23.505555555,unique name,Q4163924,,5288138.1,3049022.1
 38,1.0,604.1,grodecki,rural,Doliniany,6.86,163.0,172.0,852.0,909.0,,,Woj. lwowskie,3,11301,Q4165039,Doliniany,GRÓDECKI,49.7675,23.571944444,unique name,Q4165039,,5292476.5,3051819.5
-38,1.0,612.5,grodecki,rural,Domażyr,4.26,86.0,90.0,547.0,591.0,,,Woj. lwowskie,3,11302,,,,,,no unique place,,,,
+38,1.0,612.5,grodecki,rural,Domażyr,4.26,86.0,90.0,547.0,591.0,,,Woj. lwowskie,3,11302,Q4165672,Domażyr (Ukraina),GRÓDECKI,49.89,23.840277777,reviewed,Q4165672,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5308899.7,3068837.0
 38,1.0,620.7,grodecki,rural,Drozdowice,12.41,191.0,223.0,1006.0,1186.0,,,Woj. lwowskie,3,11303,Q4168467,Drozdowice,GRÓDECKI,49.805,23.639444444,unique name,Q4168467,,5296483.0,3056828.0
 38,1.0,628.8,grodecki,rural,Ebenau,2.41,28.0,32.0,174.0,158.0,,,Woj. lwowskie,3,11304,,,,,,no unique place,,,,
 38,1.0,637.2,grodecki,rural,Haliczanów,5.67,128.0,139.0,654.0,724.0,,,Woj. lwowskie,3,11305,,Haliczanów,GRÓDECKI,49.81199987701299,23.597440531065182,1921 gazetteer,settlement:29252,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5293377.1,3057036.9
@@ -11317,8 +11317,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 39,0.0,280.1,grodecki,rural,Lubień Wielki,27.93,495.0,596.0,2917.0,3296.0,,,Woj. lwowskie,3,11316,Q1973647,Lubień Wielki,GRÓDECKI,49.72388889,23.73361111,unique name,Q1973647,,5304783.9,3049196.0
 39,0.0,288.5,grodecki,rural,Łozina,18.05,237.0,262.0,1431.0,1598.0,,,Woj. lwowskie,3,11317,Q4265434,Łozina,GRÓDECKI,49.947777777,23.814722222,unique name,Q4265434,,5305911.4,3074824.4
 39,0.0,296.4,grodecki,rural,Majdan,24.86,105.0,120.0,608.0,824.0,,,Woj. lwowskie,3,11318,,,,,,no unique place,,,,
-39,0.0,304.6,grodecki,rural,Malczyce,15.95,211.0,249.0,1339.0,1578.0,,,Woj. lwowskie,3,11319,,,,,,no unique place,,,,
-39,0.0,312.8,grodecki,rural,Małkowice,7.4,249.0,261.0,1317.0,1353.0,,,Woj. lwowskie,3,11320,,,,,,no unique place,,,,
+39,0.0,304.6,grodecki,rural,Malczyce,15.95,211.0,249.0,1339.0,1578.0,,,Woj. lwowskie,3,11319,Q4279608,Malczyce (Ukraina),GRÓDECKI,49.855277777,23.777777777,reviewed,Q4279608,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5305211.7,3064190.1
+39,0.0,312.8,grodecki,rural,Małkowice,7.4,249.0,261.0,1317.0,1353.0,,,Woj. lwowskie,3,11320,Q4273806,Małkowice (Ukraina),GRÓDECKI,49.747222222,23.6975,reviewed,Q4273806,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5301756.7,3051269.4
 39,0.0,320.9,grodecki,rural,Milatyn,6.91,104.0,138.0,600.0,703.0,,,Woj. lwowskie,3,11321,Q4293900,Milatyn,GRÓDECKI,49.761944444,23.476666666,unique name,Q4293900,,5285856.9,3049951.0
 39,0.0,329.1,grodecki,rural,Mszana,13.74,253.0,290.0,1697.0,2030.0,,,Woj. lwowskie,3,11322,Q4309205,Mszana,GRÓDECKI,49.828888888,23.787222222,unique name,Q4309205,,5306418.7,3061424.9
 39,0.0,337.2,grodecki,rural,Neuhof,2.39,14.0,19.0,90.0,119.0,,,Woj. lwowskie,3,11323,,,,,,no unique place,,,,
@@ -11336,7 +11336,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 39,0.0,452.0,grodecki,rural,Stodółki,0.95,29.0,32.0,174.0,182.0,,,Woj. lwowskie,3,11335,,Stodółki,GRÓDECKI,49.74683957810891,23.62268994568775,1921 gazetteer,settlement:29281,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5296479.3,3050228.6
 39,0.0,459.9,grodecki,rural,Stradcz,13.31,141.0,150.0,751.0,860.0,,,Woj. lwowskie,3,11336,Q4443280,Stradcz,GRÓDECKI,49.89,23.77,unique name,Q4443280,,5303951.7,3067891.1
 39,0.0,468.0,grodecki,rural,Stronna,3.1,70.0,83.0,387.0,475.0,,,Woj. lwowskie,3,11337,,Stronna,GRÓDECKI,49.849999777548696,23.73333058431272,1921 gazetteer,settlement:29283,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5302187.5,3063015.1
-39,0.0,476.2,grodecki,rural,Suchowola,7.34,149.0,180.0,924.0,1105.0,,,Woj. lwowskie,3,11338,,,,,,no unique place,,,,
+39,0.0,476.2,grodecki,rural,Suchowola,7.34,149.0,180.0,924.0,1105.0,,,Woj. lwowskie,3,11338,Q4447162,Suchowola (rejon gródecki),GRÓDECKI,49.83,23.843333333,reviewed,Q4447162,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5310351.3,3062303.3
 39,0.0,484.4,grodecki,rural,Tuczapy,12.9,209.0,224.0,1262.0,1402.0,,,Woj. lwowskie,3,11339,Q4466723,Tuczapy,GRÓDECKI,49.826388888,23.541666666,unique name,Q4466723,,5289151.1,3057875.7
 39,0.0,501.2,grodecki,rural,Uherce Niezabitowskie,17.06,294.0,307.0,1531.0,1726.0,,,Woj. lwowskie,3,11340,Q6688681,Uherce Niezabitowskie,GRÓDECKI,49.73,23.611111111,unique name,Q6688681,,5296002.0,3048228.2
 39,0.0,508.8,grodecki,rural,Walddorf,2.65,22.0,22.0,136.0,140.0,,,Woj. lwowskie,3,11341,,,,,,no unique place,,,,
@@ -11465,7 +11465,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,1.0,319.2,jaroslawski,rural,Zarzecze,5.94,155.0,159.0,757.0,787.0,,,Woj. lwowskie,3,11464,Q2200930,Zarzecze,JAROSŁAWSKI,49.986111,22.537222,unique name,Q2200930,,5215195.0,3062636.7
 40,1.0,346.1,jaworowski,towns,Jaworów,56.79,1607.0,1751.0,9024.0,10690.0,,,Woj. lwowskie,3,11465,Q997392,Jaworów,JAWOROWSKI,49.946944444,23.393055555,unique name,Q997392,,5276258.4,3069145.4
 40,1.0,354.3,jaworowski,towns,Krakowiec (m-ko),10.82,261.0,308.0,1389.0,1706.0,,,Woj. lwowskie,3,11466,Q1026933,Krakowiec,JAWOROWSKI,49.958333333,23.157222222,unique name,Q1026933,,5259424.8,3067345.1
-40,1.0,379.7,jaworowski,rural,Berdychów,4.28,123.0,123.0,652.0,612.0,,,Woj. lwowskie,3,11467,,,,,,no unique place,,,,
+40,1.0,379.7,jaworowski,rural,Berdychów,4.28,123.0,123.0,652.0,612.0,,,Woj. lwowskie,3,11467,Q4084114,Berdychów (Ukraina),JAWOROWSKI,49.885277777,23.528055555,reviewed,Q4084114,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5287004.5,3064153.5
 40,1.0,388.1,jaworowski,rural,Bonów,20.22,466.0,405.0,2566.0,2236.0,,,Woj. lwowskie,3,11468,,Bonów,JAWOROWSKI,49.89362024346059,23.265179937246927,1921 gazetteer,settlement:29529,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5268307.4,3061634.3
 40,1.0,396.3,jaworowski,rural,Boża Wola,3.03,49.0,56.0,330.0,348.0,,,Woj. lwowskie,3,11469,,Boża Wola,JAWOROWSKI,50.011080190407505,23.209379481586744,1921 gazetteer,settlement:29530,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5262059.4,3073802.8
 40,1.0,404.0,jaworowski,rural,Bruchnal,16.29,191.0,195.0,1003.0,1063.0,,,Woj. lwowskie,3,11470,Q4456009,Bruchnal,JAWOROWSKI,49.908333333,23.4825,unique name,Q4456009,,5283330.9,3066081.9
@@ -11500,7 +11500,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,1.0,659.6,jaworowski,rural,Mtiżyłowice Narodowe,11.29,163.0,184.0,1006.0,1194.0,,,Woj. lwowskie,3,11499,,,,,,no unique place,,,,
 40,1.0,667.5,jaworowski,rural,Nahaczów,24.91,433.0,479.0,2402.0,2552.0,,,Woj. lwowskie,3,11500,Q4311521,Nahaczów,JAWOROWSKI,50.006944444,23.280555555,unique name,Q4311521,,5267148.1,3074266.5
 40,1.0,675.9,jaworowski,rural,Nowosiółki,8.38,138.0,156.0,731.0,857.0,,,Woj. lwowskie,3,11501,Q4325763,Nowosiółki,JAWOROWSKI,49.835,23.442777777,unique name,Q4325763,,5282000.6,3057517.7
-40,1.0,684.0,jaworowski,rural,Olszanica,,320.0,353.0,1588.0,1880.0,,,Woj. lwowskie,3,11502,,,,,,no unique place,,,,
+40,1.0,684.0,jaworowski,rural,Olszanica,,320.0,353.0,1588.0,1880.0,,,Woj. lwowskie,3,11502,Q16695808,Olszanica (rejon jaworowski),JAWOROWSKI,49.956944,23.493333,reviewed,Q16695808,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5283116.6,3071555.2
 40,1.0,692.4,jaworowski,rural,Ożomla,,280.0,291.0,1543.0,1711.0,,,Woj. lwowskie,3,11503,Q4110837,Ożomla,JAWOROWSKI,49.846388888,23.418888888,unique name,Q4110837,,5280087.3,3058453.7
 41,0.0,285.4,jaworowski,rural,Ożomla Mała,3.01,56.0,55.0,335.0,322.0,,,Woj. lwowskie,3,11504,,,,,,no unique place,,,,
 41,0.0,293.3,jaworowski,rural,Podłuby Wielkie,3.64,95.0,103.0,548.0,555.0,,,Woj. lwowskie,3,11505,Q4367848,Podłuby Wielkie,JAWOROWSKI,49.893611111,23.5125,unique name,Q4367848,,5285740.6,3064862.2
@@ -12144,7 +12144,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 48,0.0,403.7,mosciski,rural,Lacka Wola,17.43,276.0,317.0,1721.0,1914.0,,,Woj. lwowskie,3,12143,Q4123198,Lacka Wola,MOŚCISKI,49.81,23.087777777,unique name,Q4123198,,5257424.9,3050176.8
 48,0.0,421.2,mosciski,rural,Laszki Cościiicowe,10.25,272.0,272.0,1525.0,1561.0,,,Woj. lwowskie,3,12144,,,,,,no unique place,,,,
 48,0.0,428.2,mosciski,rural,Lipniki,11.39,205.0,217.0,1164.0,1272.0,,,Woj. lwowskie,3,12145,Q4262646,Lipniki,MOŚCISKI,49.758333333,23.211111111,unique name,Q4262646,,5267155.4,3046091.4
-48,0.0,436.4,mosciski,rural,Lutków,1.55,16.0,27.0,144.0,143.0,,,Woj. lwowskie,3,12146,,,,,,no unique place,,,,
+48,0.0,436.4,mosciski,rural,Lutków,1.55,16.0,27.0,144.0,143.0,,,Woj. lwowskie,3,12146,Q56365445,Lutków (Ukraina),MOŚCISKI,49.698056,23.070556,reviewed,Q56365445,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5258384.6,3037669.9
 48,0.0,444.5,mosciski,rural,Makuniów,14.15,245.0,275.0,1428.0,1543.0,,,Woj. lwowskie,3,12147,Q4276429,Makuniów,MOŚCISKI,49.699722222,23.364722222,unique name,Q4276429,,5279181.8,3041657.3
 48,0.0,452.7,mosciski,rural,Małnowska Wola,15.51,237.0,235.0,1388.0,1306.0,,,Woj. lwowskie,3,12148,Q4278052,Małnowska Wola,MOŚCISKI,49.905277777,23.119722222,unique name,Q4278052,,5257820.7,3061042.3
 48,0.0,460.6,mosciski,rural,Małnów,27.3,364.0,369.0,2129.0,2211.0,,,Woj. lwowskie,3,12149,Q4278050,Małnów,MOŚCISKI,49.895277777,23.088055555,unique name,Q4278050,,5255782.3,3059540.1
@@ -12178,9 +12178,9 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 48,1.0,290.2,mosciski,rural,Tamanowice,,88.0,113.0,669.0,682.0,,,Woj. lwowskie,3,12177,Q4450787,Tamanowice,MOŚCISKI,49.704166666,23.067777777,unique name,Q4450787,,5258069.0,3038305.1
 48,1.0,298.6,mosciski,rural,Trzcieniec,14.47,261.0,273.0,1626.0,1698.0,,,Woj. lwowskie,3,12178,Q4466938,Trzcieniec,MOŚCISKI,49.786944444,23.08,unique name,Q4466938,,5257324.1,3047546.9
 48,1.0,306.8,mosciski,rural,Tuligłowy,,148.0,145.0,827.0,785.0,,,Woj. lwowskie,3,12179,,,,,,no unique place,,,,
-48,1.0,315.2,mosciski,rural,Twierdza,10.85,203.0,212.0,1158.0,1231.0,,,Woj. lwowskie,3,12180,,,,,,no unique place,,,,
+48,1.0,315.2,mosciski,rural,Twierdza,10.85,203.0,212.0,1158.0,1231.0,,,Woj. lwowskie,3,12180,Q4453314,Twierdza (Ukraina),MOŚCISKI,49.80286,23.23624,reviewed,Q4453314,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5268055.5,3051301.8
 48,1.0,323.3,mosciski,rural,Wiszenka,8.15,118.0,131.0,666.0,686.0,,,Woj. lwowskie,3,12181,Q4112624,Wiszenka,MOŚCISKI,49.6975,23.234166666,unique name,Q4112624,,5269983.2,3039714.6
-48,1.0,331.5,mosciski,rural,Wojkowice,3.68,78.0,84.0,544.0,525.0,,,Woj. lwowskie,3,12182,,,,,,no unique place,,,,
+48,1.0,331.5,mosciski,rural,Wojkowice,3.68,78.0,84.0,544.0,525.0,,,Woj. lwowskie,3,12182,Q4128270,Wojkowice (Ukraina),MOŚCISKI,49.785,23.246944444,reviewed,Q4128270,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5269163.9,3049480.7
 48,1.0,339.6,mosciski,rural,Wołczyszczowice,10.51,238.0,268.0,1349.0,1459.0,,,Woj. lwowskie,3,12183,Q7292534,Wołczyszczowice,MOŚCISKI,49.725555555,23.300277777,unique name,Q7292534,,5274109.2,3043650.8
 48,1.0,348.0,mosciski,rural,Wołostków,12.72,252.0,253.0,1472.0,1354.0,,,Woj. lwowskie,3,12184,Q4123973,Wołostków,MOŚCISKI,49.754444444,23.302777777,unique name,Q4123973,,5273714.5,3046852.6
 48,1.0,356.2,mosciski,rural,Zagrody,2.63,100.0,112.0,546.0,667.0,,,Woj. lwowskie,3,12185,Q7271883,Zagrody,MOŚCISKI,49.763888888,23.369444444,unique name,Q7271883,,5278240.3,3048757.7
@@ -12479,7 +12479,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 52,0.0,312.0,rawski,rural,Seńkowice,6.49,136.0,160.0,701.0,650.0,,,Woj. lwowskie,3,12478,Q4420525,Seńkowice,RAWSKI (RAWA RUSKA),50.244166666,23.712222222,unique name,Q4420525,,5292636.4,3105938.7
 52,0.0,319.0,rawski,rural,Siedliska,12.5,96.0,117.0,535.0,616.0,,,Woj. lwowskie,3,12479,Q7509700,Siedliska,RAWSKI (RAWA RUSKA),50.26663,23.56035,unique name,Q7509700,,5281562.4,3106395.1
 52,0.0,327.6,rawski,rural,Smolin,38.66,468.0,527.0,2547.0,3039.0,,,Woj. lwowskie,3,12480,Q4425027,Smolin,RAWSKI (RAWA RUSKA),50.155,23.4625,unique name,Q4425027,,5276968.0,3092871.7
-52,0.0,335.8,rawski,rural,Staje,15.46,113.0,144.0,763.0,826.0,,,Woj. lwowskie,3,12481,,,,,,no unique place,,,,
+52,0.0,335.8,rawski,rural,Staje,15.46,113.0,144.0,763.0,826.0,,,Woj. lwowskie,3,12481,Q4439142,Staje (Ukraina),RAWSKI (RAWA RUSKA),50.384722222,23.882777777,reviewed,Q4439142,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5301636.3,3123619.9
 52,0.0,343.9,rawski,rural,Szczepiatyn,9.4,119.0,148.0,762.0,847.0,,,Woj. lwowskie,3,12482,Q2177723,Szczepiatyn,RAWSKI (RAWA RUSKA),50.42556,23.82,unique name,Q2177723,,5296417.9,3127254.9
 52,0.0,352.1,rawski,rural,Szczerzec,22.17,247.0,267.0,1303.0,1513.0,,,Woj. lwowskie,3,12483,Q9351112,Szczerzec,RAWSKI (RAWA RUSKA),50.1058,23.5728,unique name,Q9351112,,5285694.3,3088924.2
 52,0.0,361.7,rawski,rural,Tarnoszyn,11.67,135.0,179.0,860.0,1040.0,,,Woj. lwowskie,3,12484,Q7686437,Tarnoszyn,RAWSKI (RAWA RUSKA),50.4225,23.7911,unique name,Q7686437,,5294469.3,3126534.2
@@ -12967,7 +12967,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 57,1.0,400.8,sokalski,rural,Krystynopol(IH-ïü,1.85,396.0,446.0,2809.0,3094.0,,,Woj. lwowskie,3,12966,,,,,,no unique place,,,,
 57,1.0,409.7,sokalski,rural,Kuliczków,28.41,141.0,164.0,739.0,892.0,,,Woj. lwowskie,3,12967,Q4246355,Kuliczków,SOKALSKI,50.305277777,24.083333333,unique name,Q4246355,,5317276.2,3117628.9
 57,1.0,417.9,sokalski,rural,Leszczatów,8.75,87.0,110.0,572.0,595.0,,,Woj. lwowskie,3,12968,Q4260562,Leszczatów,SOKALSKI,50.487777777,24.496111111,unique name,Q4260562,,5342081.8,3143305.8
-57,1.0,426.0,sokalski,rural,Leszczków,8.73,102.0,131.0,558.0,707.0,,,Woj. lwowskie,3,12969,,,,,,no unique place,,,,
+57,1.0,426.0,sokalski,rural,Leszczków,8.73,102.0,131.0,558.0,707.0,,,Woj. lwowskie,3,12969,Q7241550,Leszczków (Ukraina),SOKALSKI,50.46,24.102777777,reviewed,Q7241550,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5315365.9,3134839.2
 57,1.0,434.2,sokalski,rural,Liski,11.51,122.0,150.0,812.0,936.0,,,Woj. lwowskie,3,12970,Q6558955,Liski,SOKALSKI,50.50555556,23.9525,unique name,Q6558955,,5303966.9,3137795.7
 57,1.0,442.6,sokalski,rural,Liwcze,6.0,36.0,63.0,268.0,365.0,,,Woj. lwowskie,3,12971,Q2759508,Liwcze,SOKALSKI,50.5,24.03333,unique name,Q2759508,,5309697.7,3138277.9
 57,1.0,450.8,sokalski,rural,Łubów,9.17,116.0,124.0,721.0,686.0,,,Woj. lwowskie,3,12972,Q4267775,Łubów,SOKALSKI,50.515555555,24.113888888,unique name,Q4267775,,5314963.1,3141074.8
@@ -12990,13 +12990,13 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 57,1.0,589.7,sokalski,rural,Poturzyca,29.98,218.0,303.0,1361.0,1512.0,,,Woj. lwowskie,3,12989,Q4374906,Poturzyca,SOKALSKI,50.453888888,24.29,unique name,Q4374906,,5328504.4,3136735.0
 57,1.0,597.9,sokalski,rural,Poździmierz,34.53,167.0,168.0,919.0,899.0,,,Woj. lwowskie,3,12990,Q4368844,Poździmierz,SOKALSKI,50.351111111,24.319166666,unique name,Q4368844,,5332733.6,3125886.8
 57,1.0,606.0,sokalski,rural,Prusinów,28.83,163.0,191.0,897.0,1037.0,,,Woj. lwowskie,3,12991,,Prusinów.,SOKALSKI,50.357620268234335,24.026779871941873,1921 gazetteer,settlement:31180,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5312233.8,3122593.2
-57,1.0,614.2,sokalski,rural,Przemysłów,7.18,112.0,118.0,632.0,639.0,,,Woj. lwowskie,3,12992,,,,,,no unique place,,,,
+57,1.0,614.2,sokalski,rural,Przemysłów,7.18,112.0,118.0,632.0,639.0,,,Woj. lwowskie,3,12992,Q4350648,Przemysłów (Ukraina),SOKALSKI,50.429444444,24.026111111,reviewed,Q4350648,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5310679.0,3130451.7
 57,1.0,622.4,sokalski,rural,Przewodów,12.05,44.0,154.0,760.0,897.0,,,Woj. lwowskie,3,12993,Q7253471,Przewodów,SOKALSKI,50.47337,23.93438,unique name,Q7253471,,5303380.4,3134025.8
 57,1.0,630.5,sokalski,rural,Radwańce,38.56,119.0,138.0,784.0,820.0,,,Woj. lwowskie,3,12994,Q4387116,Radwańce,SOKALSKI,50.299722222,24.426666666,unique name,Q4387116,,5341324.5,3121756.4
-57,1.0,638.7,sokalski,rural,Roždžalów,18.03,214.0,218.0,1196.0,1219.0,,,Woj. lwowskie,3,12995,,,,,,no unique place,,,,
+57,1.0,638.7,sokalski,rural,Roždžalów,18.03,214.0,218.0,1196.0,1219.0,,,Woj. lwowskie,3,12995,Q4396602,Rożdżałów (obwód lwowski),SOKALSKI,50.376111111,24.46,reviewed,Q4396602,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5341994.3,3130581.7
 57,1.0,646.8,sokalski,rural,Rusin,7.07,90.0,95.0,543.0,590.0,,,Woj. lwowskie,3,12996,Q4400327,Rusin,SOKALSKI,50.466111111,24.065555555,unique name,Q4400327,,5312650.1,3135002.7
 57,1.0,655.0,sokalski,rural,Rzeszowice,3.27,,46.0,,315.0,aa,,Woj. lwowskie,3,12997,,,,,,no unique place,,,,
-57,1.0,663.2,sokalski,rural,Sawczyn,6.79,109.0,118.0,652.0,669.0,,,Woj. lwowskie,3,12998,,,,,,no unique place,,,,
+57,1.0,663.2,sokalski,rural,Sawczyn,6.79,109.0,118.0,652.0,669.0,,,Woj. lwowskie,3,12998,Q4404324,Sawczyn (Ukraina),SOKALSKI,50.473611111,24.170277777,reviewed,Q4404324,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5319767.5,3137250.5
 57,1.0,671.3,sokalski,rural,Siebieczów,12.16,193.0,219.0,1190.0,1235.0,,,Woj. lwowskie,3,12999,Q4411848,Siebieczów,SOKALSKI,50.443055555,24.123611111,unique name,Q4411848,,5317172.2,3133267.3
 57,1.0,679.7,sokalski,rural,Sielec,62.91,645.0,670.0,3413.0,3337.0,,pop21 34134->3413; ,Woj. lwowskie,3,13000,Q4419170,Sielec,SOKALSKI,50.299166666,24.198055555,unique name,Q4419170,,5325404.3,3118529.5
 57,1.0,687.6,sokalski,rural,Skomorochy,24.16,122.0,222.0,738.0,1240.0,,pop31 from the printed total; ,Woj. lwowskie,3,13001,Q4422110,Skomorochy,SOKALSKI,50.535,24.327777777,unique name,Q4422110,,5329387.2,3146135.4
@@ -13034,7 +13034,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 58,0.0,564.3,sokalski,rural,Zubków,9.85,144.0,153.0,833.0,850.0,,,Woj. lwowskie,3,13033,Q4194322,Zubków,SOKALSKI,50.395277777,24.392777777,unique name,Q4194322,,5336906.0,3131742.4
 58,0.0,581.1,sokalski,rural,Žabcze Murowane,8.45,149.0,158.0,819.0,903.0,,,Woj. lwowskie,3,13034,,,,,,no unique place,,,,
 58,0.0,589.0,sokalski,rural,Żniatyn,,131.0,149.0,887.0,955.0,,,Woj. lwowskie,3,13035,Q8083328,Żniatyn,SOKALSKI,50.47942,23.97844,unique name,Q8083328,,5306316.2,3135281.9
-58,0.0,597.4,sokalski,rural,Żużel,13.81,161.0,227.0,1094.0,1250.0,,,Woj. lwowskie,3,13036,,,,,,no unique place,,,,
+58,0.0,597.4,sokalski,rural,Żużel,13.81,161.0,227.0,1094.0,1250.0,,,Woj. lwowskie,3,13036,Q4181257,Żużel (Ukraina),SOKALSKI,50.399722222,24.047222222,reviewed,Q4181257,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5312772.6,3127482.2
 58,0.0,655.0,tarnobrzeski,towns,Tarnobrzeg (m-ko),1.7,436.0,507.0,3169.0,3643.0,,,Woj. lwowskie,3,13037,Q28516,Tarnobrzeg,TARNOBRZESKI,50.583333333,21.683333333,unique name,Q28516,,5144463.2,3118290.6
 58,0.0,663.2,tarnobrzeski,towns,Baranów (m-ko),9.09,299.0,322.0,1794.0,1815.0,,,Woj. lwowskie,3,13038,Q807271,Baranów Sandomierski,TARNOBRZESKI,50.5,21.533333333,reviewed,Q807271,,5135435.8,3107437.7
 58,0.0,679.7,tarnobrzeski,towns,Rozwadów (m-ko),1.87,305.0,477.0,2700.0,3311.0,,,Woj. lwowskie,3,13039,,Rozwadów,TARNOBRZESKI,50.59146,22.04657,PRNG,places-poland-parts:39828,,5169654.4,3123339.3
@@ -13183,7 +13183,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 60,0.0,414.0,turczanski,rural,Sokoliki Górskie,16.58,257.0,259.0,1474.0,1716.0,,,Woj. lwowskie,3,13182,,,,,,no unique place,,,,
 60,0.0,422.2,turczanski,rural,Spas,4.92,82.0,102.0,452.0,496.0,,,Woj. lwowskie,3,13183,Q4430771,Spas,TURCZAŃSKI,49.393611111,22.967777777,unique name,Q4430771,,5256963.2,3002938.2
 60,0.0,430.6,turczanski,rural,Strzyłki,18.47,231.0,283.0,1430.0,1737.0,,,Woj. lwowskie,3,13184,Q4443674,Strzyłki,TURCZAŃSKI,49.326388888,22.971666666,unique name,Q4443674,,5258532.3,2995608.2
-60,0.0,438.8,turczanski,rural,Suchy Potok,4.53,33.0,34.0,173.0,206.0,,,Woj. lwowskie,3,13185,,,,,,no unique place,,,,
+60,0.0,438.8,turczanski,rural,Suchy Potok,4.53,33.0,34.0,173.0,206.0,,,Woj. lwowskie,3,13185,Q4447280,Suchy Potok (rejon skolski),TURCZAŃSKI,48.994722222,23.256111111,reviewed,Q4447280,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5285334.5,2962893.4
 60,0.0,446.9,turczanski,rural,Szandrowiec,18.42,182.0,194.0,1039.0,1230.0,,,Woj. lwowskie,3,13186,Q4520047,Szandrowiec,TURCZAŃSKI,49.169444444,22.855,unique name,Q4520047,,5253185.4,2976891.4
 60,0.0,455.1,turczanski,rural,Szumiacz,10.81,157.0,169.0,834.0,1077.0,,,Woj. lwowskie,3,13187,Q652110,Szumiacz,TURCZAŃSKI,49.183611111,22.985555555,unique name,Q652110,,5262267.7,2980112.4
 60,0.0,463.0,turczanski,rural,Świdnik,9.61,85.0,90.0,473.0,543.0,,,Woj. lwowskie,3,13188,Q4410677,Świdnik,TURCZAŃSKI,49.243333333,23.164722222,unique name,Q4410677,,5273932.8,2988978.8
@@ -13273,10 +13273,10 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 61,0.0,419.3,zolkiewski,rural,Wola Żółtaniecka,6.32,73.0,79.0,396.0,406.0,,,Woj. lwowskie,3,13272,Q4124821,Wola Żółtaniecka,ŻÓŁKIEWSKI,50.077222222,24.179166666,unique name,Q4124821,,5328788.0,3093966.6
 61,0.0,428.0,zolkiewski,rural,Wolica,21.93,202.0,180.0,1033.0,1015.0,,,Woj. lwowskie,3,13273,Q4123188,Wolica,ŻÓŁKIEWSKI,50.230555555,24.106111111,unique name,Q4123188,,5320440.3,3109756.0
 61,0.0,444.5,zolkiewski,rural,Wulka Kunińska,2.64,78.0,75.0,390.0,419.0,,,Woj. lwowskie,3,13274,,,,,,no unique place,,,,
-61,0.0,452.7,zolkiewski,rural,Zameczek,16.48,294.0,305.0,1512.0,1631.0,,,Woj. lwowskie,3,13275,,,,,,no unique place,,,,
+61,0.0,452.7,zolkiewski,rural,Zameczek,16.48,294.0,305.0,1512.0,1631.0,,,Woj. lwowskie,3,13275,Q4185956,Zameczek (Ukraina),ŻÓŁKIEWSKI,50.132222222,23.948611111,reviewed,Q4185956,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5311487.1,3096841.9
 61,0.0,461.1,zolkiewski,rural,Zwertów,9.18,138.0,165.0,801.0,762.0,,,Woj. lwowskie,3,13276,Q7268378,Zwertów,ŻÓŁKIEWSKI,49.9875,24.173055555,unique name,Q7268378,,5330256.3,3084057.5
 61,0.0,469.2,zolkiewski,rural,Želdec,36.06,315.0,384.0,1770.0,1995.0,,,Woj. lwowskie,3,13277,Q4178697,Żełdec,ŻÓŁKIEWSKI,50.108333333,24.165833333,unique name,Q4178697,,5327196.4,3097189.9
-61,0.0,477.2,zolkiewski,rural,Żółtańce,43.27,755.0,880.0,4275.0,4800.0,,,Woj. lwowskie,3,13278,,,,,,no unique place,,,,
+61,0.0,477.2,zolkiewski,rural,Żółtańce,43.27,755.0,880.0,4275.0,4800.0,,,Woj. lwowskie,3,13278,Q4180846,Żółtańce (Ukraina),ŻÓŁKIEWSKI,49.9925,24.238333333,reviewed,Q4180846,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5334731.1,3085507.3
 61,0.0,531.2,dolinski,towns,Dolina,62.01,1414.0,1609.0,8766.0,9616.0,,,Woj. stanisławowskie,3,13279,Q157472,Dolina,DOLIŃSKI,48.970277777,24.010833333,unique name,Q157472,,5339997.6,2970403.7
 61,0.0,539.1,dolinski,towns,Bolechów,51.35,1439.0,1750.0,9017.0,10744.0,,,Woj. stanisławowskie,3,13280,Q146595,Bolechów,DOLIŃSKI,49.066944444,23.851388888,unique name,Q146595,,5326585.0,2978796.4
 61,0.0,547.7,dolinski,towns,Rožniatów (m-ko),17.66,621.0,677.0,3266.0,3638.0,,,Woj. stanisławowskie,3,13281,Q1899345,Rożniatów,DOLIŃSKI,48.935358333,24.158547222,unique name,Q1899345,,5351317.1,2968640.2
@@ -13313,7 +13313,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 61,1.0,402.8,dolinski,rural,Lisowice,22.82,343.0,407.0,933.0,2244.0,,,Woj. stanisławowskie,3,13312,,,,,,no unique place,,,,
 61,1.0,410.9,dolinski,rural,Lolin,192.76,168.0,184.0,1891.0,1021.0,,,Woj. stanisławowskie,3,13313,Q4266037,Lolin,DOLIŃSKI,48.875833333,23.944722222,unique name,Q4266037,,5337196.9,2959141.7
 61,1.0,419.1,dolinski,rural,Ludwikówka,2.34,83.0,129.0,566.0,795.0,,,Woj. stanisławowskie,3,13314,,Ludwikówka,DOLIŃSKI,48.78654007246732,23.772639360060275,1921 gazetteer,settlement:45381,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5326637.4,2946989.9
-61,1.0,427.2,dolinski,rural,Łopianka,15.56,320.0,361.0,388.0,1587.0,,,Woj. stanisławowskie,3,13315,,,,,,no unique place,,,,
+61,1.0,427.2,dolinski,rural,Łopianka,15.56,320.0,361.0,388.0,1587.0,,,Woj. stanisławowskie,3,13315,Q4266952,Łopianka (Ukraina),DOLIŃSKI,48.906388888,24.038611111,reviewed,Q4266952,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5343311.5,2963791.6
 61,1.0,435.6,dolinski,rural,Łuby,8.78,70.0,105.0,1390.0,536.0,,,Woj. stanisławowskie,3,13316,,,,,,no unique place,,,,
 61,1.0,443.6,dolinski,rural,Łużki,19.98,60.0,77.0,361.0,424.0,,,Woj. stanisławowskie,3,13317,Q4268228,Łużki,DOLIŃSKI,48.963611111,23.698333333,unique name,Q4268228,,5317711.0,2965384.9
 61,1.0,452.0,dolinski,rural,Maksymówka,2.81,76.0,90.0,374.0,454.0,,,Woj. stanisławowskie,3,13318,Q4276300,Maksymówka,DOLIŃSKI,48.886388888,23.932222222,unique name,Q4276300,,5336081.9,2960125.3
@@ -13391,12 +13391,12 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 62,1.0,312.5,horodenski,rural,Podwerbce,10.39,188.0,223.0,943.0,1093.0,,,Woj. stanisławowskie,3,13390,Q4367091,Podwerbce,HORODEŃSKI,48.801666666,25.230833333,unique name,Q4367091,,5431102.5,2969642.9
 62,1.0,321.2,horodenski,rural,Potoczyska,33.41,524.0,580.0,2697.0,2738.0,,,Woj. stanisławowskie,3,13391,Q4374932,Potoczyska,HORODEŃSKI,48.741111111,25.585277777,unique name,Q4374932,,5457882.5,2968452.5
 62,1.0,329.6,horodenski,rural,Probabin,4.11,83.0,93.0,371.0,418.0,,,Woj. stanisławowskie,3,13392,Q4379509,Probabin,HORODEŃSKI,48.666111111,25.586666666,unique name,Q4379509,,5459699.0,2960287.7
-62,1.0,337.7,horodenski,rural,Rakowiec,14.22,230.0,252.0,1154.0,1281.0,,,Woj. stanisławowskie,3,13393,,,,,,no unique place,,,,
+62,1.0,337.7,horodenski,rural,Rakowiec,14.22,230.0,252.0,1154.0,1281.0,,,Woj. stanisławowskie,3,13393,Q4389448,Rakowiec (Pokucie),HORODEŃSKI,48.803055555,25.301111111,reviewed,Q4389448,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5436108.4,2970859.3
 62,1.0,346.1,horodenski,rural,Raszków,6.36,204.0,220.0,939.0,1070.0,,,Woj. stanisławowskie,3,13394,Q4391358,Raszków,HORODEŃSKI,48.728611111,25.421111111,unique name,Q4391358,,5446393.9,2964559.6
 62,1.0,354.0,horodenski,rural,Repużyńce,7.72,137.0,158.0,608.0,675.0,,,Woj. stanisławowskie,3,13395,Q4393515,Repużyńce,HORODEŃSKI,48.802222222,25.4675,unique name,Q4393515,,5448048.2,2973308.4
 62,1.0,362.4,horodenski,rural,Semenówka,8.08,150.0,174.0,893.0,956.0,,,Woj. stanisławowskie,3,13396,Q4415902,Semenówka,HORODEŃSKI,48.781666666,25.315277777,unique name,Q4415902,,5437605.3,2968738.4
 62,1.0,370.8,horodenski,rural,Serafińce,26.77,701.0,711.0,3349.0,3454.0,,,Woj. stanisławowskie,3,13397,Q4416675,Serafińce,HORODEŃSKI,48.650833333,25.550555555,unique name,Q4416675,,5457455.0,2958060.9
-62,1.0,379.0,horodenski,rural,Siekierczyn,6.1,128.0,142.0,614.0,630.0,,,Woj. stanisławowskie,3,13398,,,,,,no unique place,,,,
+62,1.0,379.0,horodenski,rural,Siekierczyn,6.1,128.0,142.0,614.0,630.0,,,Woj. stanisławowskie,3,13398,Q4426925,Siekierczyn (Ukraina),HORODEŃSKI,48.858888888,25.243611111,reviewed,Q4426925,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5430735.3,2976087.0
 62,1.0,387.4,horodenski,rural,Siemakowce,17.12,350.0,297.0,1554.0,1365.0,,,Woj. stanisławowskie,3,13399,Q4415062,Siemakowce,HORODEŃSKI,48.758333333,25.530555555,unique name,Q4415062,,5453566.2,2969487.0
 62,1.0,395.3,horodenski,rural,Strzylcze,20.35,429.0,475.0,1963.0,2144.0,,,Woj. stanisławowskie,3,13400,Q4443831,Strzylcze,HORODEŃSKI,48.681863888,25.564711111,unique name,Q4443831,,5457762.6,2961667.2
 62,1.0,403.5,horodenski,rural,Targowica,19.68,458.0,527.0,2172.0,2362.0,,,Woj. stanisławowskie,3,13401,,,,,,no unique place,,,,
@@ -13408,7 +13408,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 62,1.0,452.9,horodenski,rural,Żuków,34.56,492.0,682.0,2555.0,3262.0,,,Woj. stanisławowskie,3,13407,Q4181412,Żuków,HORODEŃSKI,48.696111111,25.104166666,unique name,Q4181412,,5424364.3,2956201.7
 62,1.0,461.1,horodenski,rural,Żywaczów,19.28,359.0,439.0,1699.0,2066.0,,,Woj. stanisławowskie,3,13408,Q4179809,Żywaczów,HORODEŃSKI,48.801388888,25.17,unique name,Q4179809,,5426747.6,2968694.8
 62,1.0,502.1,kaluski,towns,Kałusz (m-ko),39.43,1279.0,1749.0,8697.0,12131.0,,,Woj. stanisławowskie,3,13409,Q146453,Kałusz,KAŁUSKI,49.044166666,24.359722222,unique name,Q146453,,5363439.8,2983392.2
-62,1.0,534.5,kaluski,rural,Babin,10.93,173.0,183.0,828.0,886.0,,,Woj. stanisławowskie,3,13410,,,,,,no unique place,,,,
+62,1.0,534.5,kaluski,rural,Babin,10.93,173.0,183.0,828.0,886.0,,,Woj. stanisławowskie,3,13410,Q4074317,Babin (obwód iwanofrankowski),KAŁUSKI,49.046666666,24.511944444,reviewed,Q4074317,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5374272.0,2985838.7
 62,1.0,551.4,kaluski,rural,Babin Zarzeczny,6.03,89.0,132.0,494.0,570.0,,,Woj. stanisławowskie,3,13411,,,,,,no unique place,,,,
 62,1.0,567.6,kaluski,rural,Bereźnica Szlachecka,9.12,314.0,348.0,1527.0,1499.0,,,Woj. stanisławowskie,3,13412,,,,,,no unique place,,,,
 62,1.0,576.0,kaluski,rural,Berłohy,12.95,285.0,306.0,1435.0,1530.0,,,Woj. stanisławowskie,3,13413,Q4085012,Berłohy,KAŁUSKI,48.964166666,24.2475,unique name,Q4085012,,5357092.1,2973046.0
@@ -13428,7 +13428,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 63,0.0,293.6,kaluski,rural,Jasień,201.97,557.0,756.0,2598.0,3366.0,,,Woj. stanisławowskie,3,13427,Q4539242,Jasień,KAŁUSKI,48.741388888,24.171388888,unique name,Q4539242,,5356285.0,2947580.5
 63,0.0,302.0,kaluski,rural,Jaworówka,10.82,79.0,105.0,465.0,530.0,,,Woj. stanisławowskie,3,13428,Q4536049,Jaworówka,KAŁUSKI,48.966388888,24.436388888,unique name,Q4536049,,5370578.8,2975971.8
 63,0.0,310.1,kaluski,rural,Kadobna,28.09,238.0,298.0,1274.0,1508.0,,,Woj. stanisławowskie,3,13429,Q4207304,Kadobna,KAŁUSKI,49.035277777,24.213888888,unique name,Q4207304,,5353192.5,2980358.5
-63,0.0,318.8,kaluski,rural,Kamień,14.0,243.0,284.0,1324.0,1493.0,,,Woj. stanisławowskie,3,13430,,,,,,no unique place,,,,
+63,0.0,318.8,kaluski,rural,Kamień,14.0,243.0,284.0,1324.0,1493.0,,,Woj. stanisławowskie,3,13430,Q4211463,Kamień (obwód iwanofrankiwski),KAŁUSKI,48.925555555,24.262222222,reviewed,Q4211463,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5358958.9,2969026.7
 63,0.0,326.7,kaluski,rural,Kopąnka,16.83,283.0,470.0,1630.0,1782.0,,,Woj. stanisławowskie,3,13431,,Kopanka,KAŁUSKI,49.08083988022697,24.39009055484836,1921 gazetteer,settlement:45544,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5364833.2,2987837.8
 63,0.0,334.8,kaluski,rural,Krasna,41.73,299.0,374.0,1519.0,1703.0,,,Woj. stanisławowskie,3,13432,,Krasna,KAŁUSKI,48.85489004878371,24.28201967621412,1921 gazetteer,settlement:45545,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5361865.3,2961570.5
 63,0.0,343.0,kaluski,rural,Kropiwnik,16.29,268.0,358.0,1461.0,2003.0,,,Woj. stanisławowskie,3,13433,,Kropiwnik,KAŁUSKI,49.03382008956122,24.268340702130676,1921 gazetteer,settlement:45546,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5357120.2,2980965.9
@@ -13442,7 +13442,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 63,0.0,408.5,kaluski,rural,Niebytów,32.8,423.0,502.0,2004.0,2370.0,,,Woj. stanisławowskie,3,13441,,,,,,no unique place,,,,
 63,0.0,416.7,kaluski,rural,Niegowce,19.44,239.0,394.0,1616.0,1861.0,,,Woj. stanisławowskie,3,13442,Q4315964,Niegowce,KAŁUSKI,49.130555555,24.367222222,unique name,Q4315964,,5362144.3,2992954.5
 63,0.0,424.6,kaluski,rural,Nowica,21.81,601.0,700.0,2985.0,3352.0,,,Woj. stanisławowskie,3,13443,Q783441,Nowica,KAŁUSKI,48.96,24.331388888,unique name,Q783441,,5363191.8,2973777.0
-63,0.0,433.0,kaluski,rural,Pawlikówka,8.93,,151.0,,760.0,aa,,Woj. stanisławowskie,3,13444,,,,,,no unique place,,,,
+63,0.0,433.0,kaluski,rural,Pawlikówka,8.93,,151.0,,760.0,aa,,Woj. stanisławowskie,3,13444,Q4341396,Pawlikówka (Ukraina),KAŁUSKI,49.107777777,24.519166666,reviewed,Q4341396,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5373479.0,2992629.1
 63,0.0,441.2,kaluski,rural,Perekosy,9.55,187.0,208.0,938.0,1090.0,,,Woj. stanisławowskie,3,13445,Q4350422,Perekosy,KAŁUSKI,49.162777777,24.392777777,unique name,Q4350422,,5363284.0,2996844.2
 63,0.0,449.3,kaluski,rural,Petranka,30.44,447.0,519.0,2408.0,2691.0,,,Woj. stanisławowskie,3,13446,Q4360423,Petranka,KAŁUSKI,48.904166666,24.313611111,unique name,Q4360423,,5363095.5,2967412.8
 63,0.0,457.7,kaluski,rural,Podhorki,14.97,217.0,367.0,1392.0,1863.0,,,Woj. stanisławowskie,3,13447,,,,,,no unique place,,,,
@@ -13476,7 +13476,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 63,1.0,360.5,kolomyjski,towns,Kołomyja,40.54,4196.0,5065.0,31708.0,33391.0,,,Woj. stanisławowskie,3,13475,Q52193,Kołomyja,KOŁOMYJSKI,48.516666666,25.033333333,unique name,Q52193,,5423232.5,2935528.8
 63,1.0,368.7,kolomyjski,towns,Peczeniżyn(m-ko),40.32,1264.0,1490.0,5984.0,6839.0,,,Woj. stanisławowskie,3,13476,Q2081189,Peczeniżyn,KOŁOMYJSKI,48.51,24.889166666,unique name,Q2081189,,5412974.8,2932648.8
 63,1.0,401.1,kolomyjski,rural,Akreszory,9.67,212.0,259.0,947.0,1026.0,,,Woj. stanisławowskie,3,13477,Q556430,Akreszory,KOŁOMYJSKI,48.380555555,24.849722222,unique name,Q556430,,5412943.8,2917910.9
-63,1.0,409.0,kolomyjski,rural,Balińce,19.02,365.0,407.0,1791.0,1964.0,,,Woj. stanisławowskie,3,13478,,,,,,no unique place,,,,
+63,1.0,409.0,kolomyjski,rural,Balińce,19.02,365.0,407.0,1791.0,1964.0,,,Woj. stanisławowskie,3,13478,Q4076623,Balińce (rejon śniatyński),KOŁOMYJSKI,48.549722222,25.286944444,reviewed,Q4076623,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5440780.6,2942973.3
 63,1.0,417.9,kolomyjski,rural,Bania-Berezów,13.1,326.0,387.0,1211.0,1583.0,,,Woj. stanisławowskie,3,13479,Q4077514,Bania-Berezów,KOŁOMYJSKI,48.423333333,24.770833333,unique name,Q4077514,,5406307.3,2921420.9
 63,1.0,425.8,kolomyjski,rural,Berezów Niżny,9.21,371.0,458.0,1763.0,1813.0,,,Woj. stanisławowskie,3,13480,Q4319084,Berezów Niżny,KOŁOMYJSKI,48.4025,24.851944444,unique name,Q4319084,,5412627.4,2920343.2
 63,1.0,433.7,kolomyjski,rural,Berezów Średni,16.43,403.0,467.0,1677.0,1954.0,,,Woj. stanisławowskie,3,13481,Q4438605,Berezów Średni,KOŁOMYJSKI,48.420833333,24.809166666,unique name,Q4438605,,5409134.4,2921713.9
@@ -13484,7 +13484,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 63,1.0,449.8,kolomyjski,rural,Buczaczki,3.7,158.0,179.0,759.0,812.0,,,Woj. stanisławowskie,3,13483,Q4100613,Buczaczki,KOŁOMYJSKI,48.536666666,25.293055555,unique name,Q4100613,,5441513.6,2941640.5
 63,1.0,458.0,kolomyjski,rural,Ceniawa,11.21,278.0,366.0,1380.0,1629.0,,,Woj. stanisławowskie,3,13484,Q4504435,Ceniawa,KOŁOMYJSKI,48.550277777,25.124722222,unique name,Q4504435,,5429079.3,2940575.7
 63,1.0,474.8,kolomyjski,rural,Chlebiczyn Leśny,16.87,437.0,503.0,2082.0,2331.0,,,Woj. stanisławowskie,3,13485,Q3500550,Chlebiczyn Leśny,KOŁOMYJSKI,48.681111111,24.924166666,unique name,Q3500550,,5411753.4,2951874.7
-63,1.0,482.7,kolomyjski,rural,Chomiakówka,8.14,160.0,192.0,936.0,1035.0,,,Woj. stanisławowskie,3,13486,,,,,,no unique place,,,,
+63,1.0,482.7,kolomyjski,rural,Chomiakówka,8.14,160.0,192.0,936.0,1035.0,,,Woj. stanisławowskie,3,13486,Q4499723,Chomiakówka (rejon śniatyński),KOŁOMYJSKI,48.574166666,25.293611111,reviewed,Q4499723,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5440712.5,2945744.9
 63,1.0,491.1,kolomyjski,rural,Chwaliboga,8.27,76.0,98.0,407.0,397.0,,,Woj. stanisławowskie,3,13487,Q4496810,Chwaliboga,KOŁOMYJSKI,48.610833333,25.295,unique name,Q4496810,,5439989.7,2949771.0
 63,1.0,499.2,kolomyjski,rural,Czechowa,2.49,105.0,101.0,427.0,519.0,,,Woj. stanisławowskie,3,13488,Q4515217,Czechowa,KOŁOMYJSKI,48.6,25.277777777,unique name,Q4515217,,5438993.4,2948325.5
 63,1.0,507.4,kolomyjski,rural,Czeremchów,15.02,256.0,338.0,1261.0,1360.0,,,Woj. stanisławowskie,3,13489,Q4512767,Czeremchów,KOŁOMYJSKI,48.682777777,24.96,unique name,Q4512767,,5414294.1,2952589.4
@@ -13546,7 +13546,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 64,0.0,622.8,kolomyjski,rural,Tekucza,19.79,346.0,398.0,1363.0,1570.0,,,Woj. stanisławowskie,3,13545,Q1317614,Tekucza,KOŁOMYJSKI,48.384166666,24.806666666,unique name,Q1317614,,5409748.7,2917667.6
 64,0.0,631.0,kolomyjski,rural,Tłumaczyk,18.04,394.0,481.0,1965.0,2192.0,,,Woj. stanisławowskie,3,13546,Q4459259,Tłumaczyk,KOŁOMYJSKI,48.583333333,24.891111111,unique name,Q4459259,,5411513.3,2940694.9
 64,0.0,639.4,kolomyjski,rural,Trofanówka,,161.0,178.0,840.0,865.0,,,Woj. stanisławowskie,3,13547,Q4463882,Trofanówka,KOŁOMYJSKI,48.5375,25.299444444,unique name,Q4463882,,5441955.3,2941828.9
-64,0.0,647.6,kolomyjski,rural,Trościanka,18.96,322.0,343.0,1505.0,1541.0,,,Woj. stanisławowskie,3,13548,,,,,,no unique place,,,,
+64,0.0,647.6,kolomyjski,rural,Trościanka,18.96,322.0,343.0,1505.0,1541.0,,,Woj. stanisławowskie,3,13548,Q4463858,Trościanka (rejon kołomyjski),KOŁOMYJSKI,48.488055555,25.124444444,reviewed,Q4463858,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5430439.1,2933772.6
 64,0.0,656.4,kolomyjski,rural,Turka,,428.0,603.0,2427.0,3015.0,,,Woj. stanisławowskie,3,13549,Q4466054,Turka,KOŁOMYJSKI,48.592777777,25.139722222,unique name,Q4466054,,5429216.4,2945445.6
 64,1.0,293.6,kolomyjski,rural,Utoropy,32.65,467.0,512.0,2063.0,2286.0,,,Woj. stanisławowskie,3,13550,Q4478945,Utoropy,KOŁOMYJSKI,48.386388888,24.983055555,unique name,Q4478945,,5422465.1,2920536.6
 64,1.0,302.0,kolomyjski,rural,Wierbiąż Niżny,11.77,350.0,412.0,1648.0,1858.0,,,Woj. stanisławowskie,3,13551,Q4319096,Wierbiąż Niżny,KOŁOMYJSKI,48.492222222,25.011111111,unique name,Q4319096,,5422167.2,2932524.2
@@ -13641,7 +13641,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 65,1.0,374.9,nodwornianski,rural,Pniów,61.11,1292.0,1540.0,5254.0,6813.0,,,Woj. stanisławowskie,3,13640,,Pniów,NADWÓRNIAŃSKI,48.61486976205047,24.52782999089242,1921 gazetteer,settlement:45776,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5384640.0,2938821.2
 65,1.0,382.8,nodwornianski,rural,Porohy,191.85,462.0,616.0,2277.0,3441.0,,,Woj. stanisławowskie,3,13641,Q4373061,Porohy,NADWÓRNIAŃSKI,48.683055555,24.250277777,unique name,Q4373061,,5363187.4,2942308.4
 65,1.0,391.2,nodwornianski,rural,Potok Czarny,15.56,328.0,425.0,1520.0,1871.0,,,Woj. stanisławowskie,3,13642,Q4518832,Potok Czarny,NADWÓRNIAŃSKI,48.506111111,24.726388888,unique name,Q4518832,,5401305.2,2929819.1
-65,1.0,399.4,nodwornianski,rural,Przerośl,17.89,292.0,344.0,1584.0,1825.0,,,Woj. stanisławowskie,3,13643,,,,,,no unique place,,,,
+65,1.0,399.4,nodwornianski,rural,Przerośl,17.89,292.0,344.0,1584.0,1825.0,,,Woj. stanisławowskie,3,13643,Q4350839,Przerośl (Ukraina),NADWÓRNIAŃSKI,48.699444444,24.639444444,reviewed,Q4350839,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5390869.4,2949693.8
 65,1.0,407.6,nodwornianski,rural,Przysłup,32.26,180.0,241.0,781.0,1048.0,,,Woj. stanisławowskie,3,13644,,,,,,no unique place,,,,
 65,1.0,415.7,nodwornianski,rural,Rakowiec,6.93,197.0,253.0,1091.0,1307.0,,,Woj. stanisławowskie,3,13645,Q4389447,Rakowiec,NADWÓRNIAŃSKI,48.712222222,24.381111111,unique name,Q4389447,,5371999.6,2947364.2
 65,1.0,423.9,nodwornianski,rural,Rosulna,33.57,464.0,636.0,2413.0,3206.0,,,Woj. stanisławowskie,3,13646,Q4397755,Rosulna,NADWÓRNIAŃSKI,48.778611111,24.366666666,unique name,Q4397755,,5369556.9,2954424.3
@@ -13680,7 +13680,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 66,0.0,366.8,rohatynski,rural,Dryszczów,14.09,235.0,246.0,1154.0,1296.0,,,Woj. stanisławowskie,3,13679,,,,,,no unique place,,,,
 66,0.0,374.9,rohatynski,rural,Dubryniów,29.48,313.0,386.0,1858.0,2221.0,,,Woj. stanisławowskie,3,13680,,,,,,no unique place,,,,
 66,0.0,383.1,rohatynski,rural,Dytiatyn,11.9,164.0,229.0,966.0,1117.0,,,Woj. stanisławowskie,3,13681,Q4162469,Dytiatyn,ROHATYŃSKI,49.239166666,24.879166666,unique name,Q4162469,,5396281.1,3012220.3
-66,0.0,391.2,rohatynski,rural,Dziczki,14.6,121.0,128.0,623.0,626.0,,,Woj. stanisławowskie,3,13682,,,,,,no unique place,,,,
+66,0.0,391.2,rohatynski,rural,Dziczki,14.6,121.0,128.0,623.0,626.0,,,Woj. stanisławowskie,3,13682,Q4162591,Dziczki (Ukraina),ROHATYŃSKI,49.475555555,24.509722222,reviewed,Q4162591,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5364911.5,3032736.9
 66,0.0,399.2,rohatynski,rural,Firlejów (m-ko),16.97,252.0,281.0,1258.0,1544.0,,,Woj. stanisławowskie,3,13683,,,,,,no unique place,,,,
 66,0.0,407.6,rohatynski,rural,Fraga,9.0,128.0,145.0,797.0,851.0,,,Woj. stanisławowskie,3,13684,Q4492277,Fraga,ROHATYŃSKI,49.467777777,24.440555555,unique name,Q4492277,,5360176.0,3030903.0
 66,0.0,415.7,rohatynski,rural,Hanowce,5.83,146.0,165.0,760.0,792.0,,,Woj. stanisławowskie,3,13685,Q4066762,Hanowce,ROHATYŃSKI,49.1475,24.661388888,unique name,Q4066762,,5382771.6,2999023.7
@@ -13720,7 +13720,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 66,1.0,317.8,rohatynski,rural,Obelnica,5.43,111.0,126.0,528.0,603.0,,,Woj. stanisławowskie,3,13719,Q4329140,Obelnica,ROHATYŃSKI,49.316944444,24.6275,unique name,Q4329140,,5376691.4,3017070.0
 66,1.0,326.2,rohatynski,rural,Oskrzesiaîce,8.5,144.0,190.0,777.0,1083.0,,,Woj. stanisławowskie,3,13720,,,,,,no unique place,,,,
 66,1.0,334.4,rohatynski,rural,Perenówka,1.0,34.0,39.0,163.0,196.0,,,Woj. stanisławowskie,3,13721,Q4350674,Perenówka,ROHATYŃSKI,49.432222222,24.615277777,unique name,Q4350674,,5373328.6,3029505.2
-66,1.0,342.8,rohatynski,rural,Podbórze,5.3,60.0,69.0,434.0,461.0,,,Woj. stanisławowskie,3,13722,,,,,,no unique place,,,,
+66,1.0,342.8,rohatynski,rural,Podbórze,5.3,60.0,69.0,434.0,461.0,,,Woj. stanisławowskie,3,13722,Q4367076,Podborze (obwód iwanofrankiwski),ROHATYŃSKI,49.480277777,24.443888888,reviewed,Q4367076,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5360144.7,3032318.2
 66,1.0,350.4,rohatynski,rural,Podgrodzie (m-ko),23.14,187.0,215.0,930.0,1053.0,,,Woj. stanisławowskie,3,13723,Q4367439,Podgrodzie,ROHATYŃSKI,49.440616,24.593388,unique name,Q4367439,,5371595.0,3030109.4
 66,1.0,358.6,rohatynski,rural,Podkamieí(m-koJ,12.21,258.0,273.0,1536.0,1487.0,,,Woj. stanisławowskie,3,13724,,,,,,no unique place,,,,
 66,1.0,367.2,rohatynski,rural,Podmichałowce,4.74,138.0,172.0,667.0,815.0,,,Woj. stanisławowskie,3,13725,Q4367878,Podmichałowce,ROHATYŃSKI,49.332777777,24.456111111,unique name,Q4367878,,5364168.8,3016349.8
@@ -13750,13 +13750,13 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 66,1.0,606.3,rohatynski,rural,Ujazd,3.14,80.0,93.0,500.0,590.0,,,Woj. stanisławowskie,3,13749,,Ujazd,ROHATYŃSKI,49.33478044629811,24.715059433575046,1921 gazetteer,settlement:45894,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5382525.0,3020285.0
 66,1.0,614.9,rohatynski,rural,Wasiuczyn,19.32,252.0,350.0,1596.0,1990.0,,,Woj. stanisławowskie,3,13750,Q4105218,Wasiuczyn,ROHATYŃSKI,49.353611111,24.466666666,unique name,Q4105218,,5364473.1,3018779.8
 66,1.0,623.1,rohatynski,rural,Wierzbołowce,6.43,140.0,158.0,590.0,747.0,,,Woj. stanisławowskie,3,13751,Q4107388,Wierzbołowce,ROHATYŃSKI,49.389444444,24.605,unique name,Q4107388,,5373525.1,3024677.8
-66,1.0,631.5,rohatynski,rural,Wiszniów,17.82,212.0,282.0,1092.0,1607.0,,,Woj. stanisławowskie,3,13752,,,,,,no unique place,,,,
+66,1.0,631.5,rohatynski,rural,Wiszniów,17.82,212.0,282.0,1092.0,1607.0,,,Woj. stanisławowskie,3,13752,Q4112663,Wiszniów (obwód iwanofrankiwski),ROHATYŃSKI,49.267777777,24.402222222,reviewed,Q4112663,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5361722.7,3008470.4
 66,1.0,639.6,rohatynski,rural,Wyspa,4.96,102.0,113.0,644.0,618.0,,,Woj. stanisławowskie,3,13753,,Wyspa,ROHATYŃSKI,49.49803998143429,24.45296063800813,1921 gazetteer,settlement:45898,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5360407.1,3034390.7
 66,1.0,656.2,rohatynski,rural,Zagórze Knihynickie,3.21,175.0,243.0,1001.0,1404.0,,,Woj. stanisławowskie,3,13754,,,,,,no unique place,,,,
 66,1.0,673.0,rohatynski,rural,Zagórze Konkolnickie,7.19,177.0,205.0,943.0,980.0,,,Woj. stanisławowskie,3,13755,Q4183633,Zagórze Konkolnickie,ROHATYŃSKI,49.213333333,24.813888888,unique name,Q4183633,,5392203.2,3008440.6
 66,1.0,680.9,rohatynski,rural,Zalipie I,5.23,76.0,84.0,438.0,435.0,,,Woj. stanisławowskie,3,13756,,,,,,no unique place,,,,
 66,1.0,688.6,rohatynski,rural,Załanów,111.89,199.0,197.0,909.0,1152.0,,,Woj. stanisławowskie,3,13757,Q4185140,Załanów,ROHATYŃSKI,49.462222222,24.541388888,unique name,Q4185140,,5367442.7,3031729.5
-66,1.0,697.0,rohatynski,rural,Załuże,115.01,182.0,236.0,1138.0,1287.0,,,Woj. stanisławowskie,3,13758,,,,,,no unique place,,,,
+66,1.0,697.0,rohatynski,rural,Załuże,115.01,182.0,236.0,1138.0,1287.0,,,Woj. stanisławowskie,3,13758,Q4185553,Załuże (obwód iwanofrankiwski),ROHATYŃSKI,49.403888888,24.599722222,reviewed,Q4185553,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5372838.3,3026182.3
 67,0.0,289.2,rohatynski,rural,Żelibory,4.87,109.0,147.0,624.0,743.0,,,Woj. stanisławowskie,3,13759,Q4177945,Żelibory,ROHATYŃSKI,49.245277777,24.741944444,unique name,Q4177945,,5386385.7,3010886.1
 67,0.0,297.6,rohatynski,rural,Żołczów,10.49,156.0,221.0,1002.0,1362.0,,,Woj. stanisławowskie,3,13760,Q4182108,Żołczów,ROHATYŃSKI,49.359166666,24.718333333,unique name,Q4182108,,5382226.4,3022999.6
 67,0.0,305.8,rohatynski,rural,Żurawienko,9.24,107.0,117.0,481.0,574.0,,,Woj. stanisławowskie,3,13761,Q4181667,Żurawienko,ROHATYŃSKI,49.241666666,24.371111111,unique name,Q4181667,,5360062.6,3005171.5
@@ -13810,7 +13810,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 67,1.0,461.3,stanislawowski,rural,Marjampol Wieś,,195.0,207.0,887.0,942.0,,,Woj. stanisławowskie,3,13809,,,,,,no unique place,,,,
 67,1.0,470.0,stanislawowski,rural,Meducha,16.82,318.0,354.0,1735.0,1756.0,,,Woj. stanisławowskie,3,13810,Q4287986,Meducha,STANISŁAWOWSKI,49.148888888,24.81,unique name,Q4287986,,5393336.2,3001336.9
 67,1.0,477.6,stanislawowski,rural,Międzyhorce,8.52,191.0,187.0,890.0,952.0,,,Woj. stanisławowskie,3,13811,Q4288748,Międzyhorce,STANISŁAWOWSKI,49.1275,24.790555555,unique name,Q4288748,,5392417.3,2998713.9
-67,1.0,484.8,stanislawowski,rural,Mykietyńce,15.98,319.0,385.0,1828.0,2329.0,,,Woj. stanisławowskie,3,13812,,,,,,no unique place,,,,
+67,1.0,484.8,stanislawowski,rural,Mykietyńce,15.98,319.0,385.0,1828.0,2329.0,,,Woj. stanisławowskie,3,13812,Q4319856,Mykietyńce (rada miejska Iwano-Frankiwsk),STANISŁAWOWSKI,48.886944444,24.751111111,reviewed,Q4319856,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5394836.2,2971830.9
 67,1.0,494.4,stanislawowski,rural,Niewoczyn,35.62,256.0,371.0,1354.0,1633.0,,,Woj. stanisławowskie,3,13813,Q4318479,Niewoczyn,STANISŁAWOWSKI,48.868611111,24.5125,unique name,Q4318479,,5378120.0,2966363.7
 67,1.0,502.4,stanislawowski,rural,Opryszowce,8.52,307.0,345.0,1585.0,1934.0,,,Woj. stanisławowskie,3,13814,,Opryszowce,STANISŁAWOWSKI,48.88089993899905,24.712179978328365,1921 gazetteer,settlement:46063,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5392176.7,2970601.3
 67,1.0,510.5,stanislawowski,rural,Ostrów,5.12,110.0,119.0,686.0,619.0,,,Woj. stanisławowskie,3,13815,Q4338763,Ostrów,STANISŁAWOWSKI,49.158611111,24.626666666,unique name,Q4338763,,5380055.4,2999737.3
@@ -13825,7 +13825,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 67,1.0,583.7,stanislawowski,rural,Posiecz,43.35,188.0,282.0,990.0,1299.0,,,Woj. stanisławowskie,3,13824,Q7216909,Posiecz,STANISŁAWOWSKI,48.905,24.564166666,unique name,Q7216909,,5381046.5,2971089.9
 67,1.0,592.1,stanislawowski,rural,Pukasowce,6.94,,78.0,383.0,448.0,,,Woj. stanisławowskie,3,13825,Q4383508,Pukasowce,STANISŁAWOWSKI,49.133888888,24.6525,unique name,Q4383508,,5382432.2,2997406.2
 68,0.0,292.1,stanislawowski,rural,Radcza,12.54,344.0,423.0,1649.0,1962.0,,,Woj. stanisławowskie,3,13826,,Radcza,STANISŁAWOWSKI,48.850810396013046,24.656030417549363,1921 gazetteer,settlement:46072,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5388800.3,2966492.5
-68,0.0,300.5,stanislawowski,rural,Rybno,14.32,111.0,132.0,551.0,675.0,,,Woj. stanisławowskie,3,13827,,,,,,no unique place,,,,
+68,0.0,300.5,stanislawowski,rural,Rybno,14.32,111.0,132.0,551.0,675.0,,,Woj. stanisławowskie,3,13827,Q4401653,Rybno (rejon tyśmienicki),STANISŁAWOWSKI,48.955,24.611388888,reviewed,Q4401653,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5383355.1,2977242.4
 68,0.0,308.4,stanislawowski,rural,Sadzawa,16.82,300.0,422.0,1637.0,1898.0,,,Woj. stanisławowskie,3,13828,Q4404532,Sadzawa,STANISŁAWOWSKI,48.826944444,24.481666666,unique name,Q4404532,,5376795.8,2961360.9
 68,0.0,317.3,stanislawowski,rural,Sapahów,7.03,92.0,135.0,486.0,748.0,,,Woj. stanisławowskie,3,13829,Q4408087,Sapahów,STANISŁAWOWSKI,49.054722222,24.610555555,unique name,Q4408087,,5381147.1,2988139.7
 68,0.0,325.0,stanislawowski,rural,Siedliska,6.78,82.0,97.0,406.0,488.0,,,Woj. stanisławowskie,3,13830,,,,,,no unique place,,,,
@@ -13958,13 +13958,13 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 69,1.0,440.0,sniatynski,towns,Zabłotów (m-ko),27.9,1078.0,1377.0,5777.0,6541.0,,,Woj. stanisławowskie,3,13957,Q520110,Zabłotów,ŚNIATYŃSKI,48.46666667,25.28333333,unique name,Q520110,,5442381.3,2933846.4
 69,1.0,464.4,sniatynski,rural,Albinówka,2.28,79.0,93.0,358.0,401.0,,,Woj. stanisławowskie,3,13958,,,,,,no unique place,,,,
 69,1.0,472.6,sniatynski,rural,Bełełuja,12.82,282.0,341.0,1370.0,1430.0,,,Woj. stanisławowskie,3,13959,Q4081788,Bełełuja,ŚNIATYŃSKI,48.498611111,25.4775,unique name,Q4081788,,5455662.9,2940314.1
-69,1.0,480.8,sniatynski,rural,Borszczów,14.26,262.0,305.0,1353.0,1473.0,,,Woj. stanisławowskie,3,13960,,,,,,no unique place,,,,
+69,1.0,480.8,sniatynski,rural,Borszczów,14.26,262.0,305.0,1353.0,1473.0,,,Woj. stanisławowskie,3,13960,Q4094901,Borszczów (rejon śniatyński),ŚNIATYŃSKI,48.478611111,25.235277777,reviewed,Q4094901,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5438646.7,2934419.4
 69,1.0,488.9,sniatynski,rural,Budyłów,9.34,225.0,293.0,1078.0,1559.0,,,Woj. stanisławowskie,3,13961,,Budyłów,ŚNIATYŃSKI,48.45782973399503,25.508560470787348,1921 gazetteer,settlement:46385,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5458827.9,2936341.9
 69,1.0,496.6,sniatynski,rural,Chlebyczyn Polny,7.07,186.0,209.0,847.0,876.0,,,Woj. stanisławowskie,3,13962,,,,,,no unique place,,,,
 69,1.0,505.2,sniatynski,rural,Drahasymów,4.98,150.0,164.0,715.0,693.0,,,Woj. stanisławowskie,3,13963,Q4167486,Drahasymów,ŚNIATYŃSKI,48.403333333,25.417777777,unique name,Q4167486,,5453510.5,2928990.3
 69,1.0,513.4,sniatynski,rural,Dżurów,23.39,648.0,646.0,2839.0,2706.0,,,Woj. stanisławowskie,3,13964,Q4160647,Dżurów,ŚNIATYŃSKI,48.390555555,25.305,unique name,Q4160647,,5445650.8,2925864.1
 69,1.0,521.6,sniatynski,rural,Hańkowce,24.62,316.0,513.0,1452.0,2225.0,,,Woj. stanisławowskie,3,13965,Q4133411,Hańkowce,ŚNIATYŃSKI,48.544722222,25.419722222,unique name,Q4133411,,5450456.4,2944458.9
-69,1.0,530.0,sniatynski,rural,Ilińce,19.54,718.0,805.0,3331.0,3399.0,,,Woj. stanisławowskie,3,13966,,,,,,no unique place,,,,
+69,1.0,530.0,sniatynski,rural,Ilińce,19.54,718.0,805.0,3331.0,3399.0,,,Woj. stanisławowskie,3,13966,Q4199793,Ilińce (rejon śniatyński),ŚNIATYŃSKI,48.441388888,25.284444444,reviewed,Q4199793,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5443027.5,2931102.3
 69,1.0,537.9,sniatynski,rural,Karłów,9.78,453.0,531.0,2121.0,2225.0,,,Woj. stanisławowskie,3,13967,,Karłów,ŚNIATYŃSKI,48.45000018995351,25.466670268646606,1921 gazetteer,settlement:46390,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5455984.1,2934839.6
 69,1.0,546.3,sniatynski,rural,Kielichów,2.12,96.0,102.0,454.0,422.0,,,Woj. stanisławowskie,3,13968,Q4219101,Kielichów,ŚNIATYŃSKI,48.49,25.336111111,unique name,Q4219101,,5445664.9,2937201.1
 69,1.0,554.4,sniatynski,rural,Kniażę,15.81,355.0,449.0,1710.0,1840.0,,,Woj. stanisławowskie,3,13969,Q4224829,Kniaże,ŚNIATYŃSKI,48.408055555,25.455555555,unique name,Q4224829,,5456131.7,2930088.4
@@ -13978,10 +13978,10 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 69,1.0,620.0,sniatynski,rural,Podwysoka,20.78,424.0,489.0,1809.0,2116.0,,,Woj. stanisławowskie,3,13977,Q4367225,Podwysoka,ŚNIATYŃSKI,48.557222222,25.521666666,unique name,Q4367225,,5457511.9,2947395.2
 69,1.0,627.4,sniatynski,rural,Popielniki,11.51,334.0,350.0,1479.0,1569.0,,,Woj. stanisławowskie,3,13978,Q4372206,Popielniki,ŚNIATYŃSKI,48.388611111,25.342222222,unique name,Q4372206,,5448384.1,2926221.6
 69,1.0,636.5,sniatynski,rural,Potoczek,10.04,268.0,279.0,1130.0,1156.0,,,Woj. stanisławowskie,3,13979,Q4374928,Potoczek,ŚNIATYŃSKI,48.481666666,25.554444444,unique name,Q4374928,,5461593.4,2939655.1
-69,1.0,644.9,sniatynski,rural,Rudniki,17.92,376.0,435.0,1766.0,1812.0,,,Woj. stanisławowskie,3,13980,,,,,,no unique place,,,,
-69,1.0,653.1,sniatynski,rural,Rusów,17.19,293.0,353.0,1446.0,1476.0,,,Woj. stanisławowskie,3,13981,,,,,,no unique place,,,,
+69,1.0,644.9,sniatynski,rural,Rudniki,17.92,376.0,435.0,1766.0,1812.0,,,Woj. stanisławowskie,3,13980,Q4399526,Rudniki (rejon śniatyński),ŚNIATYŃSKI,48.431111111,25.339444444,reviewed,Q4399526,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5447228.7,2930820.6
+69,1.0,653.1,sniatynski,rural,Rusów,17.19,293.0,353.0,1446.0,1476.0,,,Woj. stanisławowskie,3,13981,Q4400385,Rusów (rejon śniatyński),ŚNIATYŃSKI,48.515277777,25.525,reviewed,Q4400385,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5458706.5,2942867.8
 69,1.0,661.5,sniatynski,rural,Stecowa,33.48,822.0,890.0,3436.0,3935.0,,,Woj. stanisławowskie,3,13982,Q4442506,Stecowa,ŚNIATYŃSKI,48.523333333,25.572777777,unique name,Q4442506,,5461963.7,2944487.8
-69,1.0,669.6,sniatynski,rural,Trościaniec,11.45,360.0,483.0,1768.0,1881.0,,,Woj. stanisławowskie,3,13983,,,,,,no unique place,,,,
+69,1.0,669.6,sniatynski,rural,Trościaniec,11.45,360.0,483.0,1768.0,1881.0,,,Woj. stanisławowskie,3,13983,Q4463836,Trościaniec (rejon śniatyński),ŚNIATYŃSKI,48.406944444,25.240833333,reviewed,Q4463836,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5440647.6,2926675.1
 69,1.0,677.8,sniatynski,rural,Trójca,33.63,632.0,825.0,2854.0,3444.0,,,Woj. stanisławowskie,3,13984,Q4463392,Trójca,ŚNIATYŃSKI,48.444722222,25.210833333,unique name,Q4463392,,5437638.3,2930345.9
 69,1.0,686.0,sniatynski,rural,Tuczapy,7.47,229.0,245.0,1057.0,1043.0,,,Woj. stanisławowskie,3,13985,Q4466720,Tuczapy,ŚNIATYŃSKI,48.398611111,25.378055555,unique name,Q4466720,,5450748.0,2927863.6
 70,0.0,288.0,sniatynski,rural,Tuława,4.73,168.0,188.0,815.0,835.0,,,Woj. stanisławowskie,3,13986,Q4465144,Tuława,ŚNIATYŃSKI,48.468055555,25.454444444,unique name,Q4465144,,5454693.4,2936622.3
@@ -13996,14 +13996,14 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 70,0.0,410.7,tlumacki,towns,Tłumacz (m-ko),19.83,869.0,1112.0,5908.0,6836.0,,,Woj. stanisławowskie,3,13995,Q157457,Tłumacz,TŁUMACKI,48.866861111,25.001194444,unique name,Q157457,,5413196.1,2973323.4
 70,0.0,418.6,tlumacki,towns,Ottynia (m-ko),30.03,745.0,885.0,4455.0,4777.0,,,Woj. stanisławowskie,3,13996,Q641272,Ottynia,TŁUMACKI,48.733888888,24.856944444,unique name,Q641272,,5405765.3,2956649.6
 70,0.0,426.5,tlumacki,towns,Tyśmienica,42.14,1296.0,1287.0,7047.0,7257.0,,,Woj. stanisławowskie,3,13997,Q156588,Tyśmienica,TŁUMACKI,48.900833333,24.849166666,unique name,Q156588,,5401559.1,2974788.1
-70,0.0,455.5,tlumacki,rural,Antonówka,,118.0,139.0,579.0,615.0,,,Woj. stanisławowskie,3,13998,,,,,,no unique place,,,,
+70,0.0,455.5,tlumacki,rural,Antonówka,,118.0,139.0,579.0,615.0,,,Woj. stanisławowskie,3,13998,Q4067458,Antonówka (obwód iwanofrankiwski),TŁUMACKI,48.947777777,25.049722222,reviewed,Q4067458,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5414879.2,2982889.6
 70,0.0,463.7,tlumacki,rural,Babianka,3.24,83.0,92.0,406.0,458.0,,,Woj. stanisławowskie,3,13999,Q4074625,Babianka,TŁUMACKI,48.724444444,24.816111111,unique name,Q4074625,,5403036.1,2955014.8
 70,0.0,471.9,tlumacki,rural,Bohorodyczyn,17.89,243.0,344.0,1143.0,1482.0,,,Woj. stanisławowskie,3,14000,Q4089700,Bohorodyczyn,TŁUMACKI,48.72,25.028055555,unique name,Q4089700,,5418366.3,2957672.4
-70,0.0,479.8,tlumacki,rural,Bortniki,21.5,333.0,367.0,1689.0,1836.0,,,Woj. stanisławowskie,3,14001,,,,,,no unique place,,,,
+70,0.0,479.8,tlumacki,rural,Bortniki,21.5,333.0,367.0,1689.0,1836.0,,,Woj. stanisławowskie,3,14001,Q4094759,Bortniki (rejon tłumacki),TŁUMACKI,48.768888888,25.035277777,reviewed,Q4094759,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5417804.7,2963123.4
 70,0.0,488.0,tlumacki,rural,Bratyszów,17.62,370.0,436.0,1832.0,2077.0,,,Woj. stanisławowskie,3,14002,Q4096019,Bratyszów,TŁUMACKI,48.929722222,25.037777777,unique name,Q4096019,,5414425.0,2980738.4
 70,0.0,496.1,tlumacki,rural,Budzyń,,86.0,113.0,516.0,543.0,,,Woj. stanisławowskie,3,14003,,Budzyn,TŁUMACKI,48.9015496433023,25.188900345922242,1921 gazetteer,settlement:46286,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5425864.0,2979922.4
 70,0.0,504.8,tlumacki,rural,Bukowna,12.27,117.0,178.0,639.0,804.0,,,Woj. stanisławowskie,3,14004,Q4098622,Bukówna,TŁUMACKI,48.969166666,24.968333333,unique name,Q4098622,,5408586.4,2984018.1
-70,0.0,520.8,tlumacki,rural,Chocimierz (m-ko),33.16,483.0,621.0,2472.0,3011.0,,,Woj. stanisławowskie,3,14005,,,,,,no unique place,,,,
+70,0.0,520.8,tlumacki,rural,Chocimierz (m-ko),33.16,483.0,621.0,2472.0,3011.0,,,Woj. stanisławowskie,3,14005,Q4500347,Chocimierz (Ukraina),TŁUMACKI,48.757222222,25.106666666,reviewed,Q4500347,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5423187.3,2962917.0
 70,0.0,529.0,tlumacki,rural,Chomiakówka,8.08,185.0,211.0,851.0,893.0,,,Woj. stanisławowskie,3,14006,Q4499722,Chomiakówka,TŁUMACKI,48.855277777,24.837222222,unique name,Q4499722,,5401698.6,2969631.3
 70,0.0,537.4,tlumacki,rural,Czarnołoźce,19.93,472.0,429.0,2283.0,2466.0,,,Woj. stanisławowskie,3,14007,,,,,,no unique place,,,,
 70,0.0,545.6,tlumacki,rural,Deiawa,15.77,329.0,367.0,1697.0,1824.0,,,Woj. stanisławowskie,3,14008,,,,,,no unique place,,,,
@@ -14015,7 +14015,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 70,0.0,594.8,tlumacki,rural,Horyhlady,16.25,428.0,520.0,2187.0,2434.0,,,Woj. stanisławowskie,3,14014,Q4144134,Horyhlady,TŁUMACKI,48.875555555,25.148055555,unique name,Q4144134,,5423521.1,2976468.3
 70,0.0,602.7,tlumacki,rural,Kostów,26.05,403.0,421.0,1880.0,1969.0,,,Woj. stanisławowskie,3,14015,,,,,,no unique place,,,,
 70,0.0,611.1,tlumacki,rural,Hryniowce,16.57,338.0,441.0,1703.0,2043.0,,,Woj. stanisławowskie,3,14016,Q4149665,Hryniowce,TŁUMACKI,48.831666666,24.950555555,unique name,Q4149665,,5410342.2,2968724.3
-70,0.0,619.2,tlumacki,rural,Jezierzany,20.49,387.0,516.0,1994.0,2257.0,,,Woj. stanisławowskie,3,14017,,,,,,no unique place,,,,
+70,0.0,619.2,tlumacki,rural,Jezierzany,20.49,387.0,516.0,1994.0,2257.0,,,Woj. stanisławowskie,3,14017,Q4332193,Jezierzany (rejon tłumacki),TŁUMACKI,48.802222222,25.109166666,reviewed,Q4332193,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5422367.0,2967871.8
 70,0.0,627.6,tlumacki,rural,Jurkówka,,76.0,87.0,372.0,400.0,,,Woj. stanisławowskie,3,14018,,Jurkówka,TŁUMACKI,48.983330131400635,24.900000283251494,1921 gazetteer,settlement:46301,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5403389.0,2984556.4
 70,1.0,286.4,tlumacki,rural,Kłubowce,14.32,250.0,307.0,1251.0,1504.0,,,Woj. stanisławowskie,3,14019,Q4224230,Kłubowce,TŁUMACKI,48.913055555,24.915277777,unique name,Q4224230,,5406025.5,2977099.2
 70,1.0,294.7,tlumacki,rural,Kolińce,11.3,282.0,345.0,1351.0,1560.0,,,Woj. stanisławowskie,3,14020,Q4227714,Kolińce,TŁUMACKI,48.846388888,24.962777777,unique name,Q4227714,,5410894.5,2970515.0
@@ -14032,12 +14032,12 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 70,1.0,395.1,tlumacki,rural,Nadorożna,13.12,258.0,300.0,1132.0,1348.0,,,Woj. stanisławowskie,3,14031,Q4312005,Nadorożna,TŁUMACKI,48.883055555,24.942777777,unique name,Q4312005,,5408654.3,2974226.6
 70,1.0,403.7,tlumacki,rural,Niżniów (m-ko),48.69,870.0,1063.0,4742.0,5316.0,,,Woj. stanisławowskie,3,14032,Q4318743,Niżniów,TŁUMACKI,48.945,25.096666666,unique name,Q4318743,,5418297.9,2983286.6
 70,1.0,421.5,tlumacki,rural,Tłumacka,,24.0,38.0,208.0,192.0,,,Woj. stanisławowskie,3,14033,,,,,,no unique place,,,,
-70,1.0,430.1,tlumacki,rural,Nowosiółka,4.38,116.0,150.0,665.0,693.0,,,Woj. stanisławowskie,3,14034,,,,,,no unique place,,,,
+70,1.0,430.1,tlumacki,rural,Nowosiółka,4.38,116.0,150.0,665.0,693.0,,,Woj. stanisławowskie,3,14034,Q4325697,Nowosiółka (obwód iwanofrankiwski),TŁUMACKI,48.987777777,25.035833333,reviewed,Q4325697,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5412999.8,2987054.4
 70,1.0,438.3,tlumacki,rural,Oda je ad Słobódka,,55.0,59.0,312.0,336.0,,,Woj. stanisławowskie,3,14035,,,,,,no unique place,,,,
-70,1.0,446.9,tlumacki,rural,Okniany,13.81,333.0,367.0,1576.0,1740.0,,,Woj. stanisławowskie,3,14036,,,,,,no unique place,,,,
+70,1.0,446.9,tlumacki,rural,Okniany,13.81,333.0,367.0,1576.0,1740.0,,,Woj. stanisławowskie,3,14036,Q4332606,Okniany (obwód iwanofrankiwski),TŁUMACKI,48.886944444,25.082777777,reviewed,Q4332606,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5418594.2,2976734.8
 70,1.0,455.1,tlumacki,rural,Olesza,34.45,761.0,928.0,3297.0,4025.0,,,Woj. stanisławowskie,3,14037,Q4333701,Olesza,TŁUMACKI,48.836388888,25.136388888,unique name,Q4333701,,5423558.3,2972013.6
 70,1.0,463.7,tlumacki,rural,Oleszów,10.21,294.0,304.0,1445.0,1598.0,,,Woj. stanisławowskie,3,14038,Q4333736,Oleszów,TŁUMACKI,48.948888888,24.983888888,unique name,Q4333736,,5410146.3,2982032.2
-70,1.0,471.9,tlumacki,rural,Olszanica,16.0,303.0,395.0,1558.0,1946.0,,,Woj. stanisławowskie,3,14039,,,,,,no unique place,,,,
+70,1.0,471.9,tlumacki,rural,Olszanica,16.0,303.0,395.0,1558.0,1946.0,,,Woj. stanisławowskie,3,14039,Q4334385,Olszanica (rejon tyśmienicki),TŁUMACKI,48.953888888,24.880833333,reviewed,Q4334385,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5402664.2,2981055.1
 70,1.0,480.0,tlumacki,rural,Ostrynia,20.4,261.0,305.0,1384.0,1496.0,,,Woj. stanisławowskie,3,14040,Q4339168,Ostrynia,TŁUMACKI,48.928333333,24.9625,unique name,Q4339168,,5409069.4,2979468.2
 70,1.0,488.7,tlumacki,rural,Pałahicze,24.23,448.0,539.0,2322.0,2491.0,,,Woj. stanisławowskie,3,14041,Q4342411,Pałahicze,TŁUMACKI,48.902777777,24.995555555,unique name,Q4342411,,5411999.2,2977165.3
 70,1.0,496.6,tlumacki,rural,Petryłow,18.09,393.0,481.0,2190.0,2271.0,,,Woj. stanisławowskie,3,14042,Q4360566,Petryłów,TŁUMACKI,48.981666666,25.001111111,unique name,Q4360566,,5410653.6,2985870.5
@@ -14131,7 +14131,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 71,1.0,600.5,zydaczowski,rural,Wołeniów,10.4,103.0,131.0,630.0,809.0,,,Woj. stanisławowskie,3,14130,,,,,,no unique place,,,,
 71,1.0,609.1,zydaczowski,rural,Zabłotowce,10.41,178.0,210.0,1124.0,1219.0,,,Woj. stanisławowskie,3,14131,Q4182549,Zabłotowce,ŻYDACZOWSKI,49.328108,24.166481,unique name,Q4182549,,5343669.1,3011759.4
 71,1.0,617.1,zydaczowski,rural,Źurawków,2.66,60.0,63.0,318.0,326.0,,,Woj. stanisławowskie,3,14132,,Żurawków,ŻYDACZOWSKI,49.33735001943406,24.227170168868422,1921 gazetteer,settlement:46508,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5347792.5,3013619.3
-71,1.0,625.2,zydaczowski,rural,Żyrawa,16.5,116.0,146.0,814.0,860.0,,,Woj. stanisławowskie,3,14133,,,,,,no unique place,,,,
+71,1.0,625.2,zydaczowski,rural,Żyrawa,16.5,116.0,146.0,814.0,860.0,,,Woj. stanisławowskie,3,14133,Q4180586,Żyrawa (obłaźnicka silska rada),ŻYDACZOWSKI,49.278888888,24.168333333,reviewed,Q4180586,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5344832.7,3006395.5
 71,1.0,685.7,borszczowski,towns,Borszczów,,886.0,1151.0,5122.0,6235.0,,,Woj. tarnopolskie,3,14134,Q148923,Borszczów,BORSZCZOWSKI,48.802385274,26.040006814,unique name,Q148923,,5489010.8,2982274.0
 71,1.0,696.5,borszczowski,towns,Skała (m-ko),,739.0,788.0,4248.0,5130.0,,,Woj. tarnopolskie,3,14135,Q969475,Skała Podolska,BORSZCZOWSKI,48.851666666,26.201111111,reviewed,Q969475,,5499350.3,2990221.0
 71,1.0,734.8,borszczowski,towns,la commune rurale de ,,,11.0,,,,,Woj. tarnopolskie,3,14136,,,,,,no population,,,,
@@ -14488,7 +14488,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 76,0.0,383.1,kamionecki,rural,Demów,15.02,204.0,270.0,1173.0,1410.0,,,Woj. tarnopolskie,3,14487,,,,,,no unique place,,,,
 76,0.0,391.7,kamionecki,rural,Dobrotwór (m-ko),39.43,443.0,606.0,3003.0,3261.0,,,Woj. tarnopolskie,3,14488,Q2474873,Dobrotwór,KAMIONECKI,50.205555555,24.386388888,unique name,Q2474873,,5340543.0,3110888.3
 76,0.0,399.4,kamionecki,rural,Dziedziłów,19.51,310.0,376.0,1818.0,1974.0,,,Woj. tarnopolskie,3,14489,Q4156697,Dziedziłów,KAMIONECKI,49.933333333,24.363333333,unique name,Q4156697,,5344765.8,3080770.2
-76,0.0,407.8,kamionecki,rural,Grabowa,26.03,161.0,185.0,961.0,1013.0,,,Woj. tarnopolskie,3,14490,,,,,,no unique place,,,,
+76,0.0,407.8,kamionecki,rural,Grabowa,26.03,161.0,185.0,961.0,1013.0,,,Woj. tarnopolskie,3,14490,Q4147268,Grabowa (Ukraina),KAMIONECKI,50.058888888,24.6,reviewed,Q4147268,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5358646.8,3097843.5
 76,0.0,415.7,kamionecki,rural,Horpin,14.8,249.0,278.0,1404.0,1507.0,,,Woj. tarnopolskie,3,14491,Q4145879,Horpin,KAMIONECKI,50.005555555,24.369166666,unique name,Q4145879,,5343629.0,3088757.0
 76,0.0,423.6,kamionecki,rural,Humniska,27.07,181.0,206.0,986.0,1078.0,,,Woj. tarnopolskie,3,14492,Q4152097,Humniska,KAMIONECKI,49.968888888,24.721388888,unique name,Q4152097,,5369115.0,3089729.3
 76,0.0,431.8,kamionecki,rural,Huta Połoniecka,12.3,124.0,133.0,748.0,778.0,,,Woj. tarnopolskie,3,14493,Q4152964,Huta Połoniecka,KAMIONECKI,50.1125,24.661666666,unique name,Q4152964,,5361789.5,3104584.3
@@ -14554,7 +14554,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 76,1.0,597.9,kopyczyniecki,rural,Horodnica,38.86,526.0,589.0,2782.0,2923.0,,,Woj. tarnopolskie,3,14553,Q4145273,Horodnica,KOPYCZYNIECKI,49.186390115,26.116172815,unique name,Q4145273,,5485339.3,3025349.2
 76,1.0,605.8,kopyczyniecki,rural,Howiłów Mały,6.4,195.0,185.0,1095.0,949.0,,,Woj. tarnopolskie,3,14554,Q4278839,Howiłów Mały,KOPYCZYNIECKI,49.245,25.871666666,unique name,Q4278839,,5466621.1,3027888.1
 76,1.0,614.4,kopyczyniecki,rural,Howiłów Wielki,17.58,345.0,339.0,1596.0,1708.0,,,Woj. tarnopolskie,3,14555,,,,,,no unique place,,,,
-76,1.0,622.6,kopyczyniecki,rural,Hryńkowce,6.44,128.0,126.0,643.0,582.0,,,Woj. tarnopolskie,3,14556,,,,,,no unique place,,,,
+76,1.0,622.6,kopyczyniecki,rural,Hryńkowce,6.44,128.0,126.0,643.0,582.0,,,Woj. tarnopolskie,3,14556,Q105545418,Hryńkowce (Probużna),KOPYCZYNIECKI,49.011194444,25.9975,reviewed,Q105545418,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5481056.0,3004367.7
 76,1.0,630.8,kopyczyniecki,rural,Jabłonów,49.02,512.0,584.0,2714.0,3173.0,,,Woj. tarnopolskie,3,14557,Q4535857,Jabłonów,KOPYCZYNIECKI,49.143267805,25.84904298,unique name,Q4535857,,5467397.9,3016437.7
 76,1.0,638.9,kopyczyniecki,rural,Karaszyńce,3.9,127.0,130.0,610.0,566.0,,,Woj. tarnopolskie,3,14558,Q4214529,Karaszyńce,KOPYCZYNIECKI,49.23918131,25.931855996,unique name,Q4214529,,5471023.9,3028195.9
 76,1.0,647.1,kopyczyniecki,rural,KJuwińce,24.48,406.0,421.0,1797.0,2040.0,,,Woj. tarnopolskie,3,14559,,,,,,no unique place,,,,
@@ -14734,7 +14734,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 78,1.0,692.2,radziecbowski,towns,Łopatyn (m-ko) I,,584.0,650.0,3399.0,3427.0,,,Woj. tarnopolskie,3,14733,Q574670,Łopatyn,RADZIECHOWSKI,50.215,24.834722222,reviewed,Q574670,,5371611.2,3118268.8
 79,0.0,307.5,radziecbowski,rural,Baryłów,17.95,187.0,211.0,990.0,1104.0,,,Woj. tarnopolskie,3,14734,Q601309,Baryłów,RADZIECHOWSKI,50.341111111,24.866388888,unique name,Q601309,,5371016.4,3132512.2
 79,0.0,316.1,radziecbowski,rural,Batyjów,4.71,71.0,71.0,419.0,418.0,,,Woj. tarnopolskie,3,14735,Q4079570,Batyjów,RADZIECHOWSKI,50.278333333,24.871944444,unique name,Q4079570,,5372798.3,3125728.7
-79,0.0,324.3,radziecbowski,rural,Chmielno,21.86,193.0,201.0,1034.0,1126.0,,,Woj. tarnopolskie,3,14736,,,,,,no unique place,,,,
+79,0.0,324.3,radziecbowski,rural,Chmielno,21.86,193.0,201.0,1034.0,1126.0,,,Woj. tarnopolskie,3,14736,Q4498492,Chmielno (Ukraina),RADZIECHOWSKI,50.245833333,24.826944444,reviewed,Q4498492,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5370386.2,3121528.4
 79,0.0,332.7,radziecbowski,rural,Chołojów (m-ko),42.16,689.0,773.0,4225.0,4433.0,,,Woj. tarnopolskie,3,14737,,,,,,no unique place,,,,
 79,0.0,341.1,radziecbowski,rural,DmytróW,29.97,384.0,459.0,2377.0,2417.0,,,Woj. tarnopolskie,3,14738,Q4162923,Dmytrów,RADZIECHOWSKI,50.203611111,24.631388888,unique name,Q4162923,,5357683.2,3114120.6
 79,0.0,349.2,radziecbowski,rural,Hanunin,4.05,47.0,59.0,331.0,395.0,,,Woj. tarnopolskie,3,14739,,,,,,no unique place,,,,
@@ -14771,10 +14771,10 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 79,0.0,636.5,radziecbowski,rural,Stojanów (m-ko),54.53,507.0,740.0,3357.0,4176.0,,,Woj. tarnopolskie,3,14770,Q4443237,Stojanów,RADZIECHOWSKI,50.379722222,24.662777777,unique name,Q4443237,,5356012.6,3133829.6
 79,0.0,644.7,radziecbowski,rural,Stołpin,16.91,153.0,185.0,902.0,1010.0,,,Woj. tarnopolskie,3,14771,Q4442967,Stołpin,RADZIECHOWSKI,50.075833333,24.7475,unique name,Q4442967,,5368594.2,3101799.4
 79,1.0,288.8,radziecbowski,rural,Strzemilcze,13.34,177.0,199.0,890.0,993.0,,,Woj. tarnopolskie,3,14772,Q4443856,Strzemilcze,RADZIECHOWSKI,50.338611111,25.045277777,unique name,Q4443856,,5383502.7,3134825.0
-79,1.0,296.9,radziecbowski,rural,Suszno,38.32,288.0,232.0,1798.0,1791.0,,,Woj. tarnopolskie,3,14773,,,,,,no unique place,,,,
+79,1.0,296.9,radziecbowski,rural,Suszno,38.32,288.0,232.0,1798.0,1791.0,,,Woj. tarnopolskie,3,14773,Q4447547,Suszno (Ukraina),RADZIECHOWSKI,50.329722222,24.540277777,reviewed,Q4447547,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5348585.5,3126630.9
 79,1.0,313.0,radziecbowski,rural,Szczurowice (m-ko),24.87,100.0,293.0,1202.0,1576.0,,,Woj. tarnopolskie,3,14774,Q4529238,Szczurowice,RADZIECHOWSKI,50.2675,25.02166667,unique name,Q4529238,,5383459.2,3126710.1
 79,1.0,320.7,radziecbowski,rural,Śródopolce,14.47,129.0,159.0,841.0,802.0,,,Woj. tarnopolskie,3,14775,Q4417546,Środopolce,RADZIECHOWSKI,50.256666666,24.709444444,unique name,Q4417546,,5361962.0,3121033.0
-79,1.0,329.3,radziecbowski,rural,Tarnówka,3.05,,28.0,,147.0,b,,Woj. tarnopolskie,3,14776,,,,,,no unique place,,,,
+79,1.0,329.3,radziecbowski,rural,Tarnówka,3.05,,28.0,,147.0,b,,Woj. tarnopolskie,3,14776,Q9355739,Tarnówka (Ukraina),RADZIECHOWSKI,50.3,24.5667,reviewed,Q9355739,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5351071.7,3123750.9
 79,1.0,337.2,radziecbowski,rural,Tetewczyce,19.96,170.0,194.0,1070.0,1121.0,,,Woj. tarnopolskie,3,14777,Q4456507,Tetewczyce,RADZIECHOWSKI,50.33,24.6825,unique name,Q4456507,,5358475.2,3128670.7
 79,1.0,345.2,radziecbowski,rural,Toporów (m-ko),34.2,604.0,715.0,3421.0,3823.0,,,Woj. tarnopolskie,3,14778,,"Toporów, m-ko",RADZIECHOWSKI,50.11166011072915,24.725679956500063,1921 gazetteer,settlement:47399,"Mapped 1921 record with matching name, unit type, district, province and population. The municipal boundary may have changed.",5366281.4,3105405.4
 79,1.0,353.3,radziecbowski,rural,Trójca,18.82,116.0,119.0,641.0,721.0,,,Woj. tarnopolskie,3,14779,Q4463398,Trójca,RADZIECHOWSKI,50.148611111,24.765555555,unique name,Q4463398,,5368253.4,3110017.0
@@ -15094,7 +15094,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 83,0.0,674.4,zbaraski,rural,Wałachówka,2.82,78.0,83.0,414.0,386.0,,,Woj. tarnopolskie,3,15093,Q131344707,Wałachówka,ZBARASKI,49.602777777,25.806111111,unique name,Q131344707,,5453604.1,3065896.2
 83,0.0,682.8,zbaraski,rural,Worobiiówka,8.05,127.0,137.0,722.0,707.0,,,Woj. tarnopolskie,3,15094,,,,,,no unique place,,,,
 83,0.0,690.8,zbaraski,rural,Załuże „,15.62,296.0,316.0,1590.0,1590.0,,,Woj. tarnopolskie,3,15095,Q4185557,Załuże,ZBARASKI,49.666620281,25.752635335,unique name,Q4185557,,5448348.6,3072035.9
-83,1.0,298.6,zbaraski,rural,Zarubińce,9.85,117.0,113.0,678.0,736.0,,,Woj. tarnopolskie,3,15096,,,,,,no unique place,,,,
+83,1.0,298.6,zbaraski,rural,Zarubińce,9.85,117.0,113.0,678.0,736.0,,,Woj. tarnopolskie,3,15096,Q4187620,Zarubińce (rejon zbaraski),ZBARASKI,49.691853441,25.692933038,reviewed,Q4187620,Unique village name in the index district after removing the modern geographic qualifier. Historical seat unverified.,5443563.8,3073871.7
 83,1.0,306.3,zbaraski,rural,Zarudeczko,2.32,43.0,48.0,228.0,223.0,,,Woj. tarnopolskie,3,15097,Q4187628,Zarudeczko,ZBARASKI,49.744992728,25.8200916,unique name,Q4187628,,5451249.1,3081626.2
 83,1.0,314.4,zbaraski,rural,Zarodzie,6.13,144.0,149.0,734.0,685.0,,,Woj. tarnopolskie,3,15098,,,,,,no unique place,,,,
 83,1.0,322.8,zbaraski,rural,Zbaraż Stary,12.46,214.0,252.0,1130.0,1186.0,,,Woj. tarnopolskie,3,15099,Q4441050,Zbaraż Stary,ZBARASKI,49.651223044,25.746313684,unique name,Q4441050,,5448263.9,3070258.6

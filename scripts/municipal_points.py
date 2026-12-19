@@ -102,6 +102,30 @@ def add_gazetteer(points, pairs):
         'The municipal boundary may have changed.')
 
 
+def add_qualified(points, places):
+    """Match unclaimed villages with geographic qualifiers in their Polish labels."""
+    keys = ['vk', 'unit_key', 'base']
+    refs = places.assign(base=places.modern.str.split(' (', regex=False).str[0].map(key))
+    refs = refs.drop_duplicates(keys, keep=False)
+    refs = refs[refs.modern.str.contains(' (', regex=False) & refs.types.str.contains('village')
+                & ~refs.qid.isin(points.qid.dropna())]
+    units = points.assign(base=points.name.fillna('').str.split(' ad ').str[0]
+                          .str.split(' (', regex=False).str[0].map(key))
+    units = units.drop_duplicates(keys, keep=False)
+    units = units[units.section.eq('rural') & units.reference.isna() & units.pop31.gt(0)
+                  & units.base.eq(units.nk) & units.base.str.len().ge(5)]
+    matches = units[keys + ['index_row']].merge(refs, on=keys, validate='1:1')
+    for r in matches.itertuples():
+        i = r.index_row - 1
+        points.loc[i, ['qid','reference','modern','powiat','lat','lon']] = [
+            r.qid, r.qid, r.modern, r.powiat, r.lat, r.lon]
+        points.loc[i, 'status'] = 'reviewed'
+        points.loc[i, 'location_note'] = (
+            'Unique village name in the index district after removing the modern geographic qualifier. '
+            'Historical seat unverified.')
+    return matches.index_row - 1
+
+
 def locate(include_register=True, audit=False):
     index = pd.concat([pd.read_csv(DATA/f'gmin1931/gminy_cz{i}.csv').assign(part=i)
                        for i in (1,2,3)],ignore_index=True)
@@ -178,6 +202,9 @@ def locate(include_register=True, audit=False):
                 ['distance_m','index_row'],ascending=[False,True]).to_csv(
                 ROOT/'outputs/validation/municipal_gazetteer.csv',index=False)
         add_gazetteer(points,pairs)
+        ids = add_qualified(points, places)
+        points.loc[ids,'x'], points.loc[ids,'y'] = Transformer.from_crs(
+            4326,3035,always_xy=True).transform(points.loc[ids,'lon'],points.loc[ids,'lat'])
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 
 

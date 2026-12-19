@@ -7,6 +7,18 @@ from municipal_points import locate, OUT
 
 
 class MunicipalPoints(unittest.TestCase):
+    def test_qualified_villages(self):
+        from gmina_growth import key
+        rows = pd.read_csv(OUT)
+        points = rows[rows.location_note.str.startswith('Unique village name', na=False)]
+        self.assertEqual((len(points), points.pop31.sum()), (63, 146465))
+        self.assertTrue(points.qid.is_unique)
+        self.assertFalse(points.qid.isin(rows.drop(points.index).qid).any())
+        self.assertTrue(points.section.eq('rural').all())
+        self.assertTrue(points.name.map(key).eq(
+            points.modern.str.split(' (', regex=False).str[0].map(key)).all())
+        self.assertEqual(points.loc[points.index_row.eq(13722), 'powiat'].item(), 'ROHATYŃSKI')
+
     def test_index(self):
         rows = locate()
         pd.testing.assert_frame_equal(rows.fillna(''), pd.read_csv(OUT).fillna(''), check_dtype=False)

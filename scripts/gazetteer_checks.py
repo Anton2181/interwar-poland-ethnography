@@ -115,6 +115,18 @@ def align_janow_towns(d, index):
 
 def reviewed_subtotals(d, volume, index):
     """Return missing population to retain in county denominators, by county."""
+    if volume == 'warszawskie':
+        group = d[d.powiat.eq('Ciechanów') & d.gmina.eq('Ojrzeń') & d.part_of.isna()]
+        row = group[group.page.eq('p-032') & group.row.eq(21)]
+        ref = index[index.vk.eq(volume) & index.section.eq('rural') &
+                    index.unit.eq('ciechanowski') & index.name.eq('Ojrzeń')]
+        if (len(group) != 40 or len(row) != 1 or row.name.item() != 'Halinin'
+                or row.method.item() != 'derived_gmina_total'
+                or row[['pop','m','k']].values.tolist() != [[5000,5000,0]]
+                or len(ref) != 1 or ref.pop21.item() != 3680
+                or group.drop(row.index)['pop'].sum() != ref.pop21.item()):
+            raise ValueError('Recheck Ojrzeń residual against the municipal index')
+        d.loc[row.index,'check'] = 'unsupported_residual'
     if volume == 'kieleckie':
         page = d[d.powiat.eq('Będzin') & d.page.eq('p-015')]
         ref = index[index.vk.eq(volume) & index.section.eq('rural')]

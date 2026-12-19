@@ -23,6 +23,18 @@ class PopulationEvidence(unittest.TestCase):
         checks.corroborate(row, index, self.districts)
         return row.iloc[0]
 
+    def test_halinin_residual(self):
+        rows = pd.read_csv(checks.DATA/'skorowidz1921/warszawskie_geocoded.csv', low_memory=False)
+        checks.classify(rows, rows.filter(regex='^rel_').columns, .01)
+        with self.assertRaises(ValueError):
+            checks.reviewed_subtotals(rows.copy(), 'warszawskie', self.index.iloc[:0])
+        checks.reviewed_subtotals(rows, 'warszawskie', self.index)
+        group = rows[rows.powiat.eq('Ciechanów') & rows.gmina.eq('Ojrzeń')]
+        removed = group[group.check.eq('unsupported_residual')]
+        self.assertEqual(removed.name.tolist(), ['Halinin'])
+        self.assertEqual(group[group.check.eq('standard')]['pop'].sum(), 3680)
+        self.assertEqual(group['pop'].sum(), 8680)
+
     def test_grodziec_and_kozieglowy(self):
         rows = pd.read_csv(checks.DATA/'skorowidz1921/kieleckie_geocoded.csv',low_memory=False)
         checks.classify(rows,rows.filter(regex='^rel_').columns,.01)

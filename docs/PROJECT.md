@@ -595,7 +595,10 @@ labels and reasons for each proposed identification are in the crosswalk.
 
 The next review located seven more records for 4,262 residents and corrected the 158-person Zboryszów Nowy return. The modern Ukrainian aliases come from the same archive. In Łuck district, Hubin is listed beside Hubin Czeski. The names Hać and Śmerdyn recur on the immediately preceding estate lines. Hać lies near the Czaruków group despite the historical Torczyn label, so its municipal boundary remains uncertain.
 
-In Brany, four village rows on page 27 lost their first letter or had it misread. The remaining letters match Haliczany, Pułhany, Sielec and Żurawniki in Horochowski. The fragment “boryszów Nowy” precedes two “boryszów Stary” entries. Searching on Nowy alone had placed the village at a different point. These are provisional name matches. The 4,872-person “Wegier” entry remains unresolved.
+In Brany, four village rows on page 27 lost their first letter or had it misread. The remaining letters match Haliczany, Pułhany, Sielec and Żurawniki in Horochowski. The fragment “boryszów Nowy” precedes two “boryszów Stary” entries. Searching on Nowy alone had placed the village at a different point. These are provisional name matches. The 4,872-person “Wegier” entry is the difference between the Brany total
+of 13,035 and the other transcribed counts. That calculation alone cannot
+identify a settlement or show that the entire balance belongs to one place.
+The population remains in the district denominator without a point.
 
 The [repeated rows](../config/repeated_rows.csv) list seven adjacent
 pairs with identical populations, sex counts and every transcribed
@@ -609,6 +612,15 @@ Grudziądz county supported by part 2, page 74 of the municipal index.
 
 The [excluded totals](../outputs/coverage/excluded_totals.csv) remain
 traceable to the original page and row.
+
+The Warsaw volume's Ojrzeń group includes a calculated 5,000-person
+residual assigned to Halinin (p-032, row 21). The transcription gives
+5,000 men, zero women and no building counts. The other 39 entries total
+3,680, exactly the 1921 figure for Ojrzeń in municipal index part 1,
+page 26. The source transcription retains the residual. The model excludes
+it from both the settlement allocation and the district denominator.
+This leaves the population of Halinin itself unknown. Halinin Nowy and
+Halinin Stary retain separate records.
 
 On Kielce page 15, Grodziec rows 14 and 16 agree on 8,192 residents, 502 dwellings, both sex counts and four religion counts. The index confirms both totals (part 1, page 34). Row 14 has complete nationality and religion margins. The model keeps its point under Grodziec instead of Choroń and excludes the second copy, which the geocoder had placed in Olkuski.
 

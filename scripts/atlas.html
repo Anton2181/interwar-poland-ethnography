@@ -544,7 +544,8 @@ async function start(){
    const p=selected;detail.replaceChildren();add(detail,'h2',p.names[0]);
    if(municipalMode()){
     add(detail,'b',units[p.kind][0]+' · '+fmt(p.pop31)+' residents in 1931');
-    add(detail,'p',p.district+' · '+p.names.at(-1)+' · '+p.status);
+    add(detail,'p','Index district key · '+p.unit);
+    add(detail,'p','Reference location · '+p.names.at(-1)+' · '+p.district+' · '+p.status);
     add(detail,'p','GUS municipal index · part '+p.part+', page '+p.page+' · ledger row '+p.indexRow+'. Provisional count for the entire unit.');
     if(p.bld31!=='')add(detail,'p',fmt(p.bld31)+' residential buildings in 1931');
     if(p.area!=='')add(detail,'p',p.area+' km²');
@@ -842,7 +843,7 @@ async function start(){
   results.replaceChildren();const q=norm(query.value.trim());if(!q)return;
   if(layer.value!=='points'){
    if(referenceMode()){
-    const found=referenceRows().filter(r=>norm([...r.names,r.district,r.qid||'',r.origin||'',r.candidate||''].join(' ')).includes(q));
+    const found=referenceRows().filter(r=>norm([...r.names,r.district,r.unit||'',r.qid||'',r.origin||'',r.candidate||''].join(' ')).includes(q));
     found.sort((a,b)=>Number(b.names.some(n=>norm(n)===q))-Number(a.names.some(n=>norm(n)===q)));
     add(results,'small',fmt(found.length)+' records');
     if(municipalMode()&&found.length>100)add(results,'small','Showing 100 · refine your search');

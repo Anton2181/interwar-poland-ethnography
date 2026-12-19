@@ -1,5 +1,5 @@
 page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv,part,index_row,qid,modern,powiat,lat,lon,status,x,y
-26,0.0,398.4,blonski,towns,Grodzisk Maz,13.4,1045.0,,11254.0,15678.0,,,Woj. warszawskie,1,1,,,,,,no unique place,,
+26,0.0,398.4,blonski,towns,Grodzisk Maz,13.4,1045.0,,11254.0,15678.0,,,Woj. warszawskie,1,1,Q924078,Grodzisk Mazowiecki,BŁOŃSKI,52.108888888,20.625,reviewed,5045951.5,3275121.0
 26,0.0,408.0,blonski,towns,Błonie,16.3,318.0,548.0,5337.0,7642.0,,,Woj. warszawskie,1,2,Q608376,Błonie,BŁOŃSKI,52.2,20.616666666,unique name,5043909.8,3285084.5
 26,0.0,417.1,blonski,towns,Mszczonów,15.2,351.0,448.0,5014.0,5523.0,,,Woj. warszawskie,1,3,Q477955,Mszczonów,BŁOŃSKI,51.974166666,20.526666666,unique name,5041460.6,3259288.0
 26,0.0,426.2,blonski,towns,Żyrardów,7.1,801.0,889.0,21336.0,25081.0,,,Woj. warszawskie,1,4,Q393251,Żyrardów,BŁOŃSKI,52.05,20.433333333,unique name,5033916.6,3266732.7
@@ -29,7 +29,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 26,0.0,755.3,ciechanowski,rural,Sońsk,128.8,764.0,908.0,6585.0,7036.0,,,Woj. warszawskie,1,28,Q979851,Sońsk,CIECHANOWSKI,52.78333,20.71667,unique name,5041079.6,3350392.2
 26,0.0,764.4,ciechanowski,rural,Zalesie,79.9,515.0,604.0,5043.0,5676.0,,,Woj. warszawskie,1,29,,,,,,no unique place,,
 26,1.0,320.2,gostyninski,towns,Gostynin,39.9,580.0,702.0,7001.0,7783.0,,,Woj. warszawskie,1,30,Q983735,Gostynin,GOSTYNIŃSKI,52.42938,19.46194,unique name,4962504.2,3299568.0
-26,1.0,329.3,gostyninski,towns,Gąbin,26.7,475.0,568.0,5777.0,5690.0,,,Woj. warszawskie,1,31,,,,,,no unique place,,
+26,1.0,329.3,gostyninski,towns,Gąbin,26.7,475.0,568.0,5777.0,5690.0,,,Woj. warszawskie,1,31,Q1938793,Gąbin,GOSTYNIŃSKI,52.4,19.733333333,reviewed,4981216.9,3298752.9
 26,1.0,361.4,gostyninski,rural,Czermno,46.0,545.0,578.0,3545.0,3479.0,,,Woj. warszawskie,1,32,Q5201975,Czermno,GOSTYNIŃSKI,52.4,19.78333333,unique name,4984584.8,3299208.1
 26,1.0,370.8,gostyninski,rural,Dobrzyków,67.3,693.0,767.0,4478.0,4751.0,,,Woj. warszawskie,1,33,Q2258591,Dobrzyków,GOSTYNIŃSKI,52.46667,19.73333,unique name,4980222.1,3306114.9
 26,1.0,379.9,gostyninski,rural,Duninów,193.2,1007.0,1154.0,7089.0,8321.0,,,Woj. warszawskie,1,34,,,,,,no unique place,,
@@ -42,7 +42,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 26,1.0,443.5,gostyninski,rural,Słubice,101.2,890.0,1124.0,6464.0,7094.0,,,Woj. warszawskie,1,41,Q2760359,Słubice,GOSTYNIŃSKI,52.36667,19.93333,unique name,4995193.2,3296908.5
 26,1.0,452.9,gostyninski,rural,Szczawin,150.4,1082.0,1295.0,9213.0,9779.0,,,Woj. warszawskie,1,42,,,,,,no unique place,,
 26,1.0,493.4,grojecki,towns,Grójec,9.5,348.0,500.0,8418.0,9518.0,,,Woj. warszawskie,1,43,Q391461,Grójec,GRÓJECKI,51.865555555,20.8675,unique name,5066389.0,3250745.1
-26,1.0,502.6,grojecki,towns,Góra - Kalwarja,6.1,307.0,414.0,5496.0,7097.0,,,Woj. warszawskie,1,44,,,,,,no unique place,,
+26,1.0,502.6,grojecki,towns,Góra - Kalwarja,6.1,307.0,414.0,5496.0,7097.0,,,Woj. warszawskie,1,44,Q2461285,Góra Kalwaria,GRÓJECKI,51.973333333,21.214444444,reviewed,5088129.7,3266225.5
 26,1.0,511.4,grojecki,towns,Mogielnica,23.9,404.0,495.0,6043.0,6423.0,,,Woj. warszawskie,1,45,Q2160056,Mogielnica,GRÓJECKI,51.689722222,20.723055555,unique name,5059434.1,3229890.9
 26,1.0,520.8,grojecki,towns,Warka,20.1,330.0,362.0,4666.0,4763.0,,,Woj. warszawskie,1,46,Q276857,Warka,GRÓJECKI,51.7850969,21.1833835,unique name,5089230.3,3245162.8
 26,1.0,552.5,grojecki,rural,Belsk,94.4,631.0,704.0,5779.0,5638.0,,,Woj. warszawskie,1,47,,,,,,no unique place,,
@@ -78,8 +78,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,0.0,394.1,kutnowski,rural,Rdutów,86.0,453.0,495.0,5411.0,5164.0,,,Woj. warszawskie,1,77,Q7299900,Rdutów,KUTNOWSKI,52.22475,19.00103,unique name,4934265.7,3272977.8
 27,0.0,403.2,kutnowski,rural,Sójki,115.4,714.0,1101.0,8974.0,8777.0,,,Woj. warszawskie,1,78,,,,,,no unique place,,
 27,0.0,412.3,kutnowski,rural,Wojszyce,82.1,670.0,777.0,6053.0,6102.0,,,Woj. warszawskie,1,79,,,,,,no unique place,,
-27,0.0,457.5,lipnowski,towns,Lipno,11.9,646.0,919.0,8630.0,10415.0,,,Woj. warszawskie,1,80,,,,,,no unique place,,
-27,0.0,476.0,lipnowski,towns,Dobrzyń nad Wisłą,8.8,282.0,317.0,2693.0,2838.0,,,Woj. warszawskie,1,81,,,,,,no unique place,,
+27,0.0,457.5,lipnowski,towns,Lipno,11.9,646.0,919.0,8630.0,10415.0,,,Woj. warszawskie,1,80,Q324922,Lipno,LIPNOWSKI,52.85,19.166666666,reviewed,4936686.5,3343490.0
+27,0.0,476.0,lipnowski,towns,Dobrzyń nad Wisłą,8.8,282.0,317.0,2693.0,2838.0,,,Woj. warszawskie,1,81,Q2461621,Dobrzyń nad Wisłą,LIPNOWSKI,52.637777777,19.321388888,reviewed,4950055.1,3321363.9
 27,0.0,507.8,lipnowski,rural,Bobrowniki,109.6,601.0,686.0,3962.0,4428.0,,,Woj. warszawskie,1,82,Q888877,Bobrowniki,LIPNOWSKI,52.7791307,18.9551519,unique name,4923541.2,3333881.9
 27,0.0,517.0,lipnowski,rural,Chalin,100.5,522.0,684.0,4829.0,5373.0,,,Woj. warszawskie,1,83,Q2400605,Chalin,LIPNOWSKI,52.68333333,19.38333333,unique name,4953551.8,3326935.2
 27,0.0,526.1,lipnowski,rural,Czarne,102.5,746.0,836.0,5510.0,6143.0,,,Woj. warszawskie,1,84,Q5201576,Czarne,LIPNOWSKI,52.7833,19.2667,unique name,4944314.5,3336972.5
@@ -107,7 +107,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,1.0,311.0,lowicki,rural,Lubianków,100.9,850.0,1036.0,6182.0,6636.0,,,Woj. warszawskie,1,106,Q6695204,Lubianków,ŁOWICKI,51.95,19.78333333,unique name,4991314.4,3249520.3
 27,1.0,320.2,lowicki,rural,Łyszkowice,154.8,1733.0,1867.0,11480.0,12079.0,,,Woj. warszawskie,1,107,Q2261533,Łyszkowice,ŁOWICKI,51.9833,19.9167,unique name,4999883.5,3254432.6
 27,1.0,329.3,lowicki,rural,Nieborów,88.1,783.0,887.0,5295.0,5606.0,,,Woj. warszawskie,1,108,Q1002994,Nieborów,ŁOWICKI,52.13333333,20.11666667,unique name,5011155.0,3272873.7
-27,1.0,370.8,makowski,towns,Maków Mazow,7.1,440.0,504.0,6198.0,6645.0,,,Woj. warszawskie,1,109,,,,,,no unique place,,
+27,1.0,370.8,makowski,towns,Maków Mazow,7.1,440.0,504.0,6198.0,6645.0,,,Woj. warszawskie,1,109,Q983871,Maków Mazowiecki,MAKOWSKI (MAKÓW MAZOWIECKI),52.866666666,21.1,reviewed,5065185.2,3363443.8
 27,1.0,380.2,makowski,towns,Różan,11.8,356.0,591.0,3285.0,4268.0,,,Woj. warszawskie,1,110,Q995141,Różan,MAKOWSKI (MAKÓW MAZOWIECKI),52.882777777,21.385555555,unique name,5083867.9,3368184.2
 27,1.0,416.2,makowski,rural,Karniewo,129.7,659.0,788.0,6145.0,6709.0,,,Woj. warszawskie,1,111,Q2753205,Karniewo,MAKOWSKI (MAKÓW MAZOWIECKI),52.8333,20.9833,unique name,5057994.7,3358576.4
 27,1.0,425.8,makowski,rural,Krasnosielc,187.7,1176.0,1472.0,9028.0,10660.0,,,Woj. warszawskie,1,112,Q669157,Krasnosielc,MAKOWSKI (MAKÓW MAZOWIECKI),53.03378,21.15735,unique name,5066124.1,3382441.6
@@ -117,7 +117,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,1.0,463.2,makowski,rural,Sieluń,104.4,668.0,769.0,4373.0,4825.0,,,Woj. warszawskie,1,116,Q5015691,Sieluń,MAKOWSKI (MAKÓW MAZOWIECKI),52.95003,21.39965,unique name,5083623.3,3375737.3
 27,1.0,472.4,makowski,rural,Smrock,123.1,756.0,927.0,5655.0,6208.0,,,Woj. warszawskie,1,117,,,,,,no unique place,,
 27,1.0,482.0,makowski,rural,Sypniewo,173.5,982.0,1126.0,6819.0,7510.0,,,Woj. warszawskie,1,118,Q2258135,Sypniewo,MAKOWSKI (MAKÓW MAZOWIECKI),53.005,21.306944444,unique name,5076522.7,3380819.8
-27,1.0,524.9,minski,towns,Mińsk Mazow,8.0,882.0,1018.0,11018.0,13015.0,,,Woj. warszawskie,1,119,,,,,,no unique place,,
+27,1.0,524.9,minski,towns,Mińsk Mazow,8.0,882.0,1018.0,11018.0,13015.0,,,Woj. warszawskie,1,119,Q648071,Mińsk Mazowiecki,MIŃSKI,52.183333333,21.566666666,reviewed,5108286.3,3293113.1
 27,1.0,534.0,minski,towns,Kałuszyn,13.4,536.0,689.0,7694.0,8827.0,,,Woj. warszawskie,1,120,Q987160,Kałuszyn,MIŃSKI,52.20669,21.80838,unique name,5124151.5,3298327.4
 27,1.0,570.5,minski,rural,Cegłów,79.8,701.0,838.0,5106.0,5783.0,,,Woj. warszawskie,1,121,Q2406134,Cegłów,MIŃSKI,52.14782,21.73739,unique name,5120427.1,3291067.3
 27,1.0,579.6,minski,rural,Chrościce,36.7,380.0,416.0,2481.0,2732.0,,,Woj. warszawskie,1,122,Q5114310,Chrościce,MIŃSKI,52.241388888,21.785277777,unique name,5121971.4,3301890.5
@@ -136,7 +136,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,1.0,698.9,minski,rural,Siennica,91.3,840.0,944.0,6716.0,7182.0,,,Woj. warszawskie,1,135,Q2605940,Siennica,MIŃSKI,52.091111111,21.619444444,unique name,5113479.2,3283535.2
 27,1.0,708.0,minski,rural,Stanisławów,18.5,274.0,281.0,2078.0,2237.0,,,Woj. warszawskie,1,136,Q2114006,Stanisławów,MIŃSKI,52.290833333,21.548611111,unique name,5105172.0,3304751.5
 27,1.0,717.2,minski,rural,Wielgolas,72.5,600.0,654.0,4239.0,4434.0,,,Woj. warszawskie,1,137,Q937663,Wielgolas,MIŃSKI,52.0325,21.7289,unique name,5121918.5,3278283.6
-27,1.0,763.2,mlawski,towns,Mława,,,,17003.0,19584.0,,,Woj. warszawskie,1,138,,,,,,no unique place,,
+27,1.0,763.2,mlawski,towns,Mława,,,,17003.0,19584.0,,,Woj. warszawskie,1,138,Q983868,Mława,MŁAWSKI,53.116666666,20.366666666,reviewed,5012427.6,3383745.6
 28,0.0,324.7,mlawski,rural,Dąbrowa,105.3,747.0,680.0,4977.0,5536.0,,,Woj. warszawskie,1,139,,,,,,short or generic,,
 28,0.0,333.6,mlawski,rural,Dębsk,118.5,572.0,929.0,4855.0,6200.0,,,Woj. warszawskie,1,140,Q5321106,Dębsk,MŁAWSKI,53.11525,20.49723,unique name,5021088.6,3384842.2
 28,0.0,342.7,mlawski,rural,Kosiny,54.5,340.0,372.0,2876.0,3184.0,,,Woj. warszawskie,1,141,,,,,,no unique place,,
@@ -151,7 +151,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 28,0.0,424.6,mlawski,rural,Unierzyż,100.5,619.0,723.0,5379.0,6051.0,,,Woj. warszawskie,1,150,Q3089233,Unierzyż,MŁAWSKI,52.85,20.3,unique name,5012248.4,3353693.5
 28,0.0,433.7,mlawski,rural,Zielona,113.5,697.0,768.0,5858.0,6715.0,,,Woj. warszawskie,1,151,Q8071586,Zielona,MŁAWSKI,53.091,19.9635,unique name,4986132.4,3377142.3
 28,0.0,442.8,mlawski,rural,Zieluń,99.3,622.0,835.0,5049.0,5888.0,,,Woj. warszawskie,1,152,,,,,,no unique place,,
-28,0.0,487.9,nieszawski,towns,Aleksandrów,13.2,843.0,1006.0,8193.0,9565.0,,,Woj. warszawskie,1,153,,,,,,no unique place,,
+28,0.0,487.9,nieszawski,towns,Aleksandrów,13.2,843.0,1006.0,8193.0,9565.0,,,Woj. warszawskie,1,153,Q325124,Aleksandrów Kujawski,NIESZAWSKI,52.876388888,18.693333333,reviewed,4904722.2,3342497.5
 28,0.0,497.0,nieszawski,towns,Ciechocinek,9.0,561.0,771.0,4358.0,4711.0,,,Woj. warszawskie,1,154,Q985659,Ciechocinek,NIESZAWSKI,52.883333333,18.783333333,unique name,4910637.4,3343992.8
 28,0.0,505.9,nieszawski,towns,Nieszawa,7.9,278.0,282.0,2381.0,2474.0,,,Woj. warszawskie,1,155,Q682046,Nieszawa,NIESZAWSKI,52.836666666,18.901388888,unique name,4919156.6,3339798.5
 28,0.0,515.0,nieszawski,towns,Radziejów,12.4,320.0,496.0,3164.0,4025.0,,,Woj. warszawskie,1,156,Q324875,Radziejów,NIESZAWSKI,52.633333333,18.516666666,unique name,4896108.3,3314203.7
@@ -198,8 +198,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 28,1.0,565.7,plonski,rural,W ójty-Zamoście,81.7,348.0,487.0,3635.0,4287.0,,,Woj. warszawskie,1,197,,,,,,no unique place,,
 28,1.0,575.3,plonski,rural,Wychodź,98.7,546.0,703.0,5013.0,5504.0,,,Woj. warszawskie,1,198,,,,,,no unique place,,
 28,1.0,584.2,plonski,rural,Załuski,127.6,618.0,883.0,6381.0,7080.0,,,Woj. warszawskie,1,199,Q3574992,Załuski,PŁOŃSKI,52.512777777,20.528611111,unique name,5032921.1,3318706.4
-28,1.0,625.2,przasnyski,towns,Przasnysz,23.6,488.0,752.0,6340.0,7838.0,,,Woj. warszawskie,1,200,,,,,,no unique place,,
-28,1.0,634.6,przasnyski,towns,Chorzele,33.1,358.0,404.0,2587.0,3032.0,,,Woj. warszawskie,1,201,,,,,,no unique place,,
+28,1.0,625.2,przasnyski,towns,Przasnysz,23.6,488.0,752.0,6340.0,7838.0,,,Woj. warszawskie,1,200,Q672964,Przasnysz,PRZASNYCKI,53.016667,20.883333,reviewed,5048272.8,3377774.1
+28,1.0,634.6,przasnyski,towns,Chorzele,33.1,358.0,404.0,2587.0,3032.0,,,Woj. warszawskie,1,201,Q991962,Chorzele,PRZASNYCKI,53.25,20.9,reviewed,5045452.8,3403655.1
 28,1.0,667.9,przasnyski,rural,Baranowo,188.8,891.0,1150.0,5575.0,6997.0,,,Woj. warszawskie,1,202,,,,,,no unique place,,
 28,1.0,677.5,przasnyski,rural,Chojnowo,127.0,599.0,798.0,5088.0,6275.0,,,Woj. warszawskie,1,203,,,,,,no unique place,,
 28,1.0,686.4,przasnyski,rural,Duczymin,76.9,369.0,432.0,2596.0,3156.0,,,Woj. warszawskie,1,204,,,,,,no unique place,,
@@ -239,9 +239,9 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 29,0.0,632.9,radzyminski,rural,Tłuszcz,79.7,785.0,1067.0,6381.0,8594.0,,,Woj. warszawskie,1,238,Q1826232,Tłuszcz,RADZYMIŃSKI,52.433333333,21.45,unique name,5096043.6,3319381.4
 29,0.0,642.7,radzyminski,rural,Urle,18.8,296.0,593.0,1052.0,1529.0,,,Woj. warszawskie,1,239,Q773029,Urle,RADZYMIŃSKI,52.51667,21.61667,unique name,5105731.7,3330344.8
 29,0.0,651.6,radzyminski,rural,Zabrodzie,114.0,764.0,880.0,5089.0,5749.0,,,Woj. warszawskie,1,240,Q2526742,Zabrodzie,RADZYMIŃSKI,52.504556,21.417889,unique name,5092644.9,3326881.4
-29,0.0,690.7,rawski,towns,Rawa Mazow,34.6,529.0,765.0,8185.0,9200.0,,,Woj. warszawskie,1,241,,,,,,no unique place,,
+29,0.0,690.7,rawski,towns,Rawa Mazow,34.6,529.0,765.0,8185.0,9200.0,,,Woj. warszawskie,1,241,Q149059,Rawa Mazowiecka,RAWSKI (RAWA MAZOWIECKA),51.766666666,20.25,reviewed,5025912.1,3233690.7
 29,0.0,699.9,rawski,towns,Biała Rawska,8.2,191.0,335.0,2692.0,2903.0,,,Woj. warszawskie,1,242,Q148956,Biała Rawska,RAWSKI (RAWA MAZOWIECKA),51.8,20.483333333,unique name,5041300.4,3239650.8
-29,0.0,708.7,rawski,towns,Nowe Miasto,4.3,246.0,344.0,3761.0,3877.0,,,Woj. warszawskie,1,243,,,,,,no unique place,,
+29,0.0,708.7,rawski,towns,Nowe Miasto,4.3,246.0,344.0,3761.0,3877.0,,,Woj. warszawskie,1,243,Q1019505,Nowe Miasto nad Pilicą,RAWSKI (RAWA MAZOWIECKA),51.619444444,20.576111111,reviewed,5050527.3,3220661.7
 29,0.0,741.9,rawski,rural,Boguszyce,64.4,570.0,703.0,3978.0,4343.0,,,Woj. warszawskie,1,244,Q4937897,Boguszyce,RAWSKI (RAWA MAZOWIECKA),51.75305556,20.19888889,unique name,5022635.0,3231695.4
 29,0.0,751.0,rawski,rural,Budziszewice,57.6,539.0,647.0,3794.0,4276.0,,,Woj. warszawskie,1,245,Q4985322,Budziszewice,RAWSKI (RAWA MAZOWIECKA),51.66739,19.93581,unique name,5005962.6,3219737.4
 29,0.0,760.1,rawski,rural,Czerniewice,96.3,765.0,856.0,5586.0,6073.0,,,Woj. warszawskie,1,246,Q161860,Czerniewice,RAWSKI (RAWA MAZOWIECKA),51.6575,20.1575,unique name,5021285.2,3220752.9
@@ -308,7 +308,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 30,0.0,623.8,sochaczewski,rural,Rybno,117.0,671.0,870.0,5852.0,6346.0,,,Woj. warszawskie,1,307,Q2238116,Rybno,SOCHACZEWSKI,52.23333333,20.1,unique name,5008482.7,3283751.9
 30,0.0,633.2,sochaczewski,rural,Szymanów,114.7,807.0,939.0,7429.0,8102.0,,,Woj. warszawskie,1,308,Q7665051,Szymanów,SOCHACZEWSKI,52.1614,20.3806,unique name,5028575.7,3278505.9
 30,0.0,642.3,sochaczewski,rural,Tułowice,75.6,475.0,565.0,3035.0,3238.0,,,Woj. warszawskie,1,309,Q195612,Tułowice,SOCHACZEWSKI,52.3394,20.2825,unique name,5019141.4,3297194.6
-30,0.0,689.8,warszawski,towns,Nowy Dwór,2.5,402.0,595.0,7829.0,9386.0,,,Woj. warszawskie,1,310,,,,,,no unique place,,
+30,0.0,689.8,warszawski,towns,Nowy Dwór,2.5,402.0,595.0,7829.0,9386.0,,,Woj. warszawskie,1,310,Q690039,Nowy Dwór Mazowiecki,WARSZAWSKI,52.430277777,20.715833333,reviewed,5046830.2,3311462.0
 30,0.0,698.9,warszawski,towns,Otwock,16.5,1185.0,1824.0,8560.0,14996.0,,,Woj. warszawskie,1,311,Q745059,Otwock,WARSZAWSKI,52.116666666,21.266666666,unique name,5089205.5,3282564.0
 30,0.0,708.0,warszawski,towns,Piaseczno,10.9,420.0,583.0,5604.0,7074.0,,,Woj. warszawskie,1,312,Q741876,Piaseczno,WARSZAWSKI,52.0747377,21.0270885,unique name,5073722.4,3275440.3
 30,0.0,717.6,warszawski,towns,Pruszków,14.2,897.0,1491.0,15132.0,23703.0,a,,Woj. warszawskie,1,313,Q721937,Pruszków,WARSZAWSKI,52.166666666,20.8,unique name,5056838.1,3283248.1
@@ -340,12 +340,12 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 30,1.0,555.4,warszawski,rural,Zaborów,109.3,522.0,747.0,3993.0,4867.0,,,Woj. warszawskie,1,339,Q683181,Zaborów,WARSZAWSKI,52.26241,20.67713,unique name,5046974.0,3292568.2
 30,1.0,564.5,warszawski,rural,Zagoźdź,42.4,522.0,958.0,3203.0,5042.0,,,Woj. warszawskie,1,340,,,,,,no unique place,,
 30,1.0,605.0,wloclawski,towns,Włocławek,41.6,2695.0,4000.0,43574.0,56277.0,,,Woj. warszawskie,1,341,Q106681,Włocławek,WŁOCŁAWSKI,52.65,19.05,unique name,4931681.8,3320399.0
-30,1.0,614.0,wloclawski,towns,Brześć Kujaw,5.9,368.0,578.0,4634.0,5837.0,,,Woj. warszawskie,1,342,,,,,,no unique place,,
+30,1.0,614.0,wloclawski,towns,Brześć Kujaw,5.9,368.0,578.0,4634.0,5837.0,,,Woj. warszawskie,1,342,Q985649,Brześć Kujawski,WŁOCŁAWSKI,52.605,18.898055555,reviewed,4922103.8,3314157.0
 30,1.0,622.8,wloclawski,towns,Chodecz,2.1,182.0,201.0,1685.0,1824.0,,,Woj. warszawskie,1,343,Q987986,Chodecz,WŁOCŁAWSKI,52.405277777,19.028333333,unique name,4933619.1,3293164.5
 30,1.0,632.0,wloclawski,towns,Kowal,18.8,322.0,458.0,4063.0,4482.0,,,Woj. warszawskie,1,344,Q992010,Kowal,WŁOCŁAWSKI,52.5325,19.145,unique name,4939703.3,3308215.1
-30,1.0,641.0,wloclawski,towns,Lubień,8.2,200.0,249.0,2120.0,2241.0,,name Lubieól->Lubień (scan); ,Woj. warszawskie,1,345,,,,,,no unique place,,
+30,1.0,641.0,wloclawski,towns,Lubień,8.2,200.0,249.0,2120.0,2241.0,,name Lubieól->Lubień (scan); ,Woj. warszawskie,1,345,Q1005855,Lubień Kujawski,WŁOCŁAWSKI,52.404722222,19.164722222,reviewed,4942825.3,3294261.0
 30,1.0,650.2,wloclawski,towns,Lubraniec,3.8,239.0,294.0,2196.0,2559.0,,,Woj. warszawskie,1,346,Q1007479,Lubraniec,WŁOCŁAWSKI,52.541944444,18.835555555,unique name,4918761.3,3306669.4
-30,1.0,659.3,wloclawski,towns,Przedecz,7.7,310.0,410.0,3040.0,3322.0,,,Woj. warszawskie,1,347,,,,,,no unique place,,
+30,1.0,659.3,wloclawski,towns,Przedecz,7.7,310.0,410.0,3040.0,3322.0,,,Woj. warszawskie,1,347,Q986966,Przedecz,KOLSKI,52.283333333,18.9,reviewed,4926624.3,3278608.2
 30,1.0,689.1,wloclawski,rural,Baruchowo,93.9,510.0,588.0,4670.0,4833.0,,,Woj. warszawskie,1,348,Q809635,Baruchowo,WŁOCŁAWSKI,52.483333333,19.25,unique name,4947460.6,3303680.8
 30,1.0,698.2,wloclawski,rural,Chodecz,97.1,518.0,546.0,5134.0,5280.0,,,Woj. warszawskie,1,349,Q987986,Chodecz,WŁOCŁAWSKI,52.405277777,19.028333333,unique name,4933619.1,3293164.5
 30,1.0,707.3,wloclawski,rural,Dobiegniewo,116.0,515.0,584.0,3332.0,3745.0,,,Woj. warszawskie,1,350,,,,,,no unique place,,
@@ -362,7 +362,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 31,0.0,420.3,brzezinski,towns,Brzeziny,21.5,766.0,852.0,10633.0,13045.0,,,Woj. łódzkie,1,361,Q324917,Brzeziny,BRZEZIŃSKI,51.8,19.75,unique name,4991274.9,3232650.4
 31,0.0,429.4,brzezinski,towns,Głowno,0.3,205.0,406.0,2422.0,3154.0,,,Woj. łódzkie,1,362,Q867358,Głowno,BRZEZIŃSKI,51.964166666,19.711666666,unique name,4986228.0,3250427.3
 31,0.0,438.7,brzezinski,towns,Stryków,8.3,394.0,500.0,4127.0,4821.0,,,Woj. łódzkie,1,363,Q114093,Stryków,BRZEZIŃSKI,51.901111111,19.610833333,unique name,4980291.9,3242546.4
-31,0.0,448.1,brzezinski,towns,Tomaszów Maz,18.1,1876.0,2662.0,28285.0,38088.0,,,Woj. łódzkie,1,364,,,,,,no unique place,,
+31,0.0,448.1,brzezinski,towns,Tomaszów Maz,18.1,1876.0,2662.0,28285.0,38088.0,,,Woj. łódzkie,1,364,Q157994,Tomaszów Mazowiecki,BRZEZIŃSKI,51.531388888,20.008888888,reviewed,5013032.2,3205415.3
 31,0.0,478.8,brzezinski,rural,Będków,54.7,652.0,816.0,4748.0,4988.0,,,Woj. łódzkie,1,365,Q1824768,Będków,BRZEZIŃSKI,51.58722222,19.74805556,unique name,4994297.0,3209136.8
 31,0.0,488.0,brzezinski,rural,Biała,54.6,437.0,462.0,3122.0,3242.0,,,Woj. łódzkie,1,366,Q855889,Biała,BRZEZIŃSKI,51.930555555,19.444444444,unique name,4968528.5,3244305.9
 31,0.0,497.3,brzezinski,rural,Bratoszewice,98.1,775.0,1332.0,6413.0,8847.0,,,Woj. łódzkie,1,367,Q4958074,Bratoszewice,BRZEZIŃSKI,51.92876,19.65441,unique name,4982854.0,3245995.3
@@ -402,7 +402,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 31,1.0,380.2,kaliski,rural,Zborów,68.0,526.0,583.0,5297.0,5074.0,,,Woj. łódzkie,1,401,,,,,,no unique place,,
 31,1.0,389.1,kaliski,rural,Żydów,72.6,915.0,1079.0,8878.0,9682.0,,,Woj. łódzkie,1,402,Q8083498,Żydów,KALISKI,51.7,18.1167,unique name,4880819.3,3207807.9
 31,1.0,428.0,kolski,towns,Kolo,10.3,860.0,1078.0,13040.0,13771.0,,,Woj. łódzkie,1,403,Q52853,Koło,KOLSKI,52.2,18.633333333,unique name,4909679.3,3267203.9
-31,1.0,437.3,kolski,towns,Dąbie,4.0,302.0,400.0,3765.0,3825.0,,,Woj. łódzkie,1,404,,,,,,no unique place,,
+31,1.0,437.3,kolski,towns,Dąbie,4.0,302.0,400.0,3765.0,3825.0,,,Woj. łódzkie,1,404,Q554294,Dąbie,KOLSKI,52.088611111,18.825555555,reviewed,4924215.6,3256459.3
 31,1.0,446.4,kolski,towns,Kłodawa,8.8,387.0,483.0,4298.0,4627.0,,,Woj. łódzkie,1,405,Q988663,Kłodawa,KOLSKI,52.25,18.916666666,unique name,4928206.7,3275061.7
 31,1.0,478.3,kolski,rural,Brudzew,111.7,1115.0,1157.0,7787.0,7977.0,,,Woj. łódzkie,1,406,Q992269,Brudzew,KOLSKI,52.09944444,18.60416667,unique name,4909024.1,3255845.9
 31,1.0,487.5,kolski,rural,Budzisfaw,75.3,672.0,768.0,5370.0,5480.0,,,Woj. łódzkie,1,407,,,,,,no unique place,,
@@ -417,7 +417,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 31,1.0,570.5,kolski,rural,Krzykosy,72.7,717.0,851.0,6187.0,6841.0,,,Woj. łódzkie,1,416,,,,,,no unique place,,
 31,1.0,579.6,kolski,rural,Lubotyń,125.3,1323.0,1655.0,11246.0,12212.0,,,Woj. łódzkie,1,417,Q11763165,Lubotyń,KOLSKI,52.40148,18.62758,unique name,4906627.4,3289442.6
 31,1.0,589.0,kolski,rural,Sompolno,130.9,1142.0,1548.0,11233.0,12761.0,,,Woj. łódzkie,1,418,Q1001517,Sompolno,KOLSKI,52.388055555,18.501666666,unique name,4898300.9,3286950.8
-31,1.0,627.6,koninski,towns,Konin,3.8,709.0,770.0,10045.0,10390.0,,,Woj. łódzkie,1,419,,,,,,no unique place,,
+31,1.0,627.6,koninski,towns,Konin,3.8,709.0,770.0,10045.0,10390.0,,,Woj. łódzkie,1,419,Q52845,Konin,KONIŃSKI,52.2275,18.261388888,reviewed,4884099.0,3267302.7
 31,1.0,636.8,koninski,towns,Golina,2.5,279.0,304.0,2418.0,2578.0,,,Woj. łódzkie,1,420,Q1192513,Golina,KONIŃSKI,52.24315,18.09268,unique name,4872461.3,3267742.8
 31,1.0,646.1,koninski,towns,Kleczew,4.1,281.0,303.0,2848.0,2946.0,,,Woj. łódzkie,1,421,Q1355994,Kleczew,KONIŃSKI,52.371111111,18.176388888,unique name,4876535.3,3282542.5
 31,1.0,655.2,koninski,towns,Pyzdry,11.2,610.0,601.0,4614.0,4494.0,,,Woj. łódzkie,1,422,Q990779,Pyzdry,KONIŃSKI,52.166666666,17.683333333,unique name,4845589.5,3256248.6
@@ -454,7 +454,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 32,0.0,489.9,koninski,rural,Władysławów,42.5,450.0,482.0,3454.0,3574.0,,,Woj. łódzkie,1,453,Q985366,Władysławów,KONIŃSKI,52.1,18.46667,unique name,4899669.6,3254805.4
 32,0.0,499.0,koninski,rural,Wysokie,42.6,436.0,511.0,3466.0,3432.0,,,Woj. łódzkie,1,454,Q8040579,Wysokie,KONIŃSKI,52.2333,18.4667,unique name,4897945.7,3269552.9
 32,0.0,543.2,laski,towns,Łask,6.9,423.0,605.0,4890.0,6502.0,,,Woj. łódzkie,1,455,Q324897,Łask,ŁASKI,51.5924175,19.1331592,unique name,4952019.5,3204210.1
-32,0.0,552.5,laski,towns,Pabjanice,17.5,1967.0,2585.0,38537.0,45614.0,,,Woj. łódzkie,1,456,,,,,,no unique place,,
+32,0.0,552.5,laski,towns,Pabjanice,17.5,1967.0,2585.0,38537.0,45614.0,,,Woj. łódzkie,1,456,Q158589,Pabianice,ŁASKI,51.664166666,19.35,reviewed,4965887.7,3214036.7
 32,0.0,584.0,laski,rural,Bałucz,76.3,695.0,781.0,5053.0,5133.0,,,Woj. łódzkie,1,457,Q2321444,Bałucz,ŁASKI,51.63461,19.06103,unique name,4946484.7,3208252.1
 32,0.0,593.1,laski,rural,Buczek,97.3,991.0,1198.0,7061.0,7844.0,,,Woj. łódzkie,1,458,Q985851,Buczek,ŁASKI,51.5,19.16666667,unique name,4955607.4,3194286.7
 32,0.0,602.6,laski,rural,Chociw,63.6,657.0,734.0,4235.0,5063.0,,,Woj. łódzkie,1,459,Q5103552,Chociw,ŁASKI,51.39333333,19.00194444,unique name,4945728.3,3181074.7
@@ -490,8 +490,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 32,1.0,470.7,leczycki,rural,Topola,88.2,694.0,769.0,6364.0,6304.0,,,Woj. łódzkie,1,489,,,,,,no unique place,,
 32,1.0,479.8,leczycki,rural,Tum,96.4,961.0,1051.0,7560.0,7819.0,,,Woj. łódzkie,1,490,Q9362643,Tum,ŁĘCZYCKI,52.0558,19.2328,unique name,4952344.1,3256285.7
 32,1.0,488.7,leczycki,rural,Witonia,112.9,878.0,1020.0,8044.0,7968.0,,,Woj. łódzkie,1,491,Q1009554,Witonia,ŁĘCZYCKI,52.14655,19.30049,unique name,4955654.3,3266902.8
-32,1.0,567.6,lodzki,towns,Aleksandrów,5.1,724.0,1025.0,8236.0,11554.0,,,Woj. łódzkie,1,492,,,,,,no unique place,,
-32,1.0,576.5,lodzki,towns,Konstantynów,8.3,491.0,783.0,5728.0,8167.0,,,Woj. łódzkie,1,493,,,,,,no unique place,,
+32,1.0,567.6,lodzki,towns,Aleksandrów,5.1,724.0,1025.0,8236.0,11554.0,,,Woj. łódzkie,1,492,Q664371,Aleksandrów Łódzki,ŁÓDZKI,51.816666666,19.3,reviewed,4960302.2,3230446.6
+32,1.0,576.5,lodzki,towns,Konstantynów,8.3,491.0,783.0,5728.0,8167.0,,,Woj. łódzkie,1,493,Q867349,Konstantynów Łódzki,ŁÓDZKI,51.74776,19.32564,reviewed,4963032.0,3223058.0
 32,1.0,594.3,lodzki,towns,Ruda Pabjanicka,10.7,632.0,1318.0,5127.0,12164.0,,,Woj. łódzkie,1,494,,,,,,no unique place,,
 32,1.0,603.6,lodzki,towns,Tuszyn,20.4,375.0,697.0,3451.0,4202.0,,,Woj. łódzkie,1,495,Q403941,Tuszyn,ŁÓDZKI,51.609166666,19.53,unique name,4979018.4,3209569.2
 32,1.0,612.5,lodzki,towns,Zgierz,21.0,1128.0,1622.0,21129.0,26646.0,,,Woj. łódzkie,1,496,Q104407,Zgierz,ŁÓDZKI,51.856388888,19.406111111,unique name,4966980.7,3235771.6
@@ -511,7 +511,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 33,0.0,280.6,lodzki,rural,Radogoszcz,28.6,506.0,1112.0,3339.0,9079.0,,,Woj. łódzkie,1,510,,,,,,no unique place,,
 33,0.0,289.4,lodzki,rural,Rąbień,38.2,312.0,428.0,2209.0,2821.0,,,Woj. łódzkie,1,511,Q3507003,Rąbień,ŁÓDZKI,51.78333,19.31667,unique name,4961913.9,3226909.4
 33,0.0,298.8,lodzki,rural,Wískitno,59.9,730.0,918.0,4868.0,5443.0,,,Woj. łódzkie,1,512,,,,,,no unique place,,
-33,0.0,346.6,piotrkowski,towns,Piotrków,35.3,2216.0,2856.0,41113.0,51294.0,,,Woj. łódzkie,1,513,,,,,,no unique place,,
+33,0.0,346.6,piotrkowski,towns,Piotrków,35.3,2216.0,2856.0,41113.0,51294.0,,,Woj. łódzkie,1,513,Q158004,Piotrków Trybunalski,PIOTRKOWSKI,51.4,19.683333333,reviewed,4992608.9,3187865.3
 33,0.0,355.4,piotrkowski,towns,Bełchatów,6.9,444.0,807.0,7200.0,8587.0,,,Woj. łódzkie,1,514,Q157992,Bełchatów,PIOTRKOWSKI,51.366666666,19.366666666,unique name,4971261.0,3181314.4
 33,0.0,364.4,piotrkowski,towns,Sulejów,22.4,533.0,695.0,5718.0,6387.0,,,Woj. łódzkie,1,515,Q1015172,Sulejów,PIOTRKOWSKI,51.352777777,19.884722222,unique name,5007186.4,3184525.5
 33,0.0,391.9,piotrkowski,rural,Bełchatówek,77.0,955.0,1107.0,6778.0,7356.0,,,Woj. łódzkie,1,516,,,,,,no unique place,,
@@ -536,7 +536,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 33,0.0,574.1,piotrkowski,rural,Wadlew,79.4,905.0,1007.0,6581.0,6667.0,,,Woj. łódzkie,1,535,Q3301969,Wadlew,PIOTRKOWSKI,51.50637,19.41312,unique name,4972470.2,3197163.7
 33,0.0,583.0,piotrkowski,rural,Woźniki,99.4,940.0,1116.0,7025.0,7509.0,,,Woj. łódzkie,1,536,Q9378049,Woźniki,PIOTRKOWSKI,51.4,19.5167,unique name,4981128.1,3186344.3
 33,0.0,630.5,radomszczanski,towns,Radomsko,34.6,1285.0,1662.0,20572.0,22980.0,,,Woj. łódzkie,1,537,Q158796,Radomsko,RADOMSZCZAŃSKI,51.066666666,19.45,unique name,4981300.1,3148919.0
-33,0.0,639.6,radomszczanski,towns,Koniecpol,12.8,240.0,288.0,2422.0,2518.0,,,Woj. łódzkie,1,538,,,,,,no unique place,,
+33,0.0,639.6,radomszczanski,towns,Koniecpol,12.8,240.0,288.0,2422.0,2518.0,,,Woj. łódzkie,1,538,Q1003267,Koniecpol,WŁOSZCZOWSKI,50.783333333,19.683333333,reviewed,5001634.3,3119766.0
 33,0.0,667.2,radomszczanski,rural,Brudzice,80.7,842.0,1015.0,5743.0,6502.0,,,Woj. łódzkie,1,539,Q3543624,Brudzice,RADOMSZCZAŃSKI,51.16666667,19.33333333,unique name,4971788.5,3158919.6
 33,0.0,675.8,radomszczanski,rural,Brzeźnica,138.5,1202.0,1335.0,7726.0,8319.0,,,Woj. łódzkie,1,540,,,,,,no unique place,,
 33,0.0,685.5,radomszczanski,rural,Dąbrowa,109.0,968.0,1075.0,6596.0,6835.0,,,Woj. łódzkie,1,541,,,,,,short or generic,,
@@ -671,7 +671,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 35,0.0,476.6,czestochowski,rural,Węglowice,117.7,1056.0,1291.0,6997.0,9920.0,,,Woj. kieleckie,1,670,Q1886234,Węglowice,CZĘSTOCHOWSKI,50.81396,18.83666,unique name,4942064.9,3115612.1
 35,0.0,485.8,czestochowski,rural,Wrzosowa,41.1,728.0,1029.0,5589.0,7178.0,,,Woj. kieleckie,1,671,Q8038760,Wrzosowa,CZĘSTOCHOWSKI,50.7333,19.1333,unique name,4963900.5,3109259.9
 35,0.0,494.9,czestochowski,rural,Złoty Potok,138.4,881.0,1259.0,7395.0,8063.0,,,Woj. kieleckie,1,672,,,,,,no unique place,,
-35,0.0,529.2,ilzecki,towns,Wierzbnik,5.1,497.0,860.0,5459.0,7379.0,,,Woj. kieleckie,1,673,,,,,,no unique place,,
+35,0.0,529.2,ilzecki,towns,Wierzbnik,5.1,497.0,860.0,5459.0,7379.0,,,Woj. kieleckie,1,673,Q751094,Starachowice,IŁŻECKI,51.05,21.066666666,reviewed,5093614.6,3162943.8
 35,0.0,538.1,ilzecki,towns,Iłża,23.1,571.0,726.0,4554.0,5099.0,,,Woj. kieleckie,1,674,Q1355984,Iłża,IŁŻECKI,51.16313,21.23979,unique name,5103670.9,3177251.3
 35,0.0,565.4,ilzecki,rural,Błaziny,174.9,1019.0,1283.0,7118.0,8025.0,,,Woj. kieleckie,1,675,,,,,,no unique place,,
 35,0.0,574.6,ilzecki,rural,Chotcza,82.0,954.0,1064.0,5826.0,6401.0,,,Woj. kieleckie,1,676,,,,,,no unique place,,
@@ -816,7 +816,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 37,0.0,296.0,olkuski,rural,Sułoszowa,109.2,1996.0,2194.0,12972.0,14099.0,,,Woj. kieleckie,1,815,Q5335679,Sułoszowa,OLKUSKI,50.270833333,19.721388888,unique name,5011776.5,3063531.2
 37,0.0,305.3,olkuski,rural,Żarnowiec,120.3,1370.0,1429.0,10147.0,9754.0,,,Woj. kieleckie,1,816,Q2753688,Żarnowiec,OLKUSKI,50.483333333,19.861944444,unique name,5018551.5,3088325.3
 37,0.0,350.4,opatowski,towns,Opatów,7.1,501.0,726.0,8827.0,9519.0,,,Woj. kieleckie,1,817,Q275694,Opatów,OPATOWSKI,50.805,21.424722222,unique name,5122600.2,3139817.2
-37,0.0,359.6,opatowski,towns,Ostrowiec,19.1,1180.0,2123.0,19705.0,25983.0,,,Woj. kieleckie,1,818,,,,,,no unique place,,
+37,0.0,359.6,opatowski,towns,Ostrowiec,19.1,1180.0,2123.0,19705.0,25983.0,,,Woj. kieleckie,1,818,Q730929,Ostrowiec Świętokrzyski,OPATOWSKI,50.933333333,21.4,reviewed,5118677.5,3153677.7
 37,0.0,389.5,opatowski,rural,Baćkowice,53.3,605.0,648.0,3438.0,3731.0,,,Woj. kieleckie,1,819,Q2653531,Baćkowice,OPATOWSKI,50.78333,21.21667,unique name,5108502.1,3135168.0
 37,0.0,398.4,opatowski,rural,Bodzechów,102.1,1198.0,1695.0,9132.0,11417.0,,,Woj. kieleckie,1,820,Q4937039,Bodzechów,OPATOWSKI,50.91055556,21.44083333,unique name,5121900.6,3151616.5
 37,0.0,407.5,opatowski,rural,Boksyce,66.5,557.0,712.0,4479.0,4941.0,,,Woj. kieleckie,1,821,Q2052251,Boksyce,OPATOWSKI,50.88027778,21.25333333,unique name,5109409.4,3146242.0
@@ -886,7 +886,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 38,0.0,286.6,pinczowski,rural,Topola,27.4,417.0,433.0,2987.0,3292.0,,,Woj. kieleckie,1,885,Q7824982,Topola,PIŃCZOWSKI,50.3,20.45,unique name,5062702.0,3073877.8
 38,0.0,295.5,pinczowski,rural,Zagość,77.1,745.0,783.0,4715.0,4885.0,,,Woj. kieleckie,1,886,,,,,,no unique place,,
 38,0.0,304.6,pinczowski,rural,Złota,57.0,866.0,912.0,5588.0,5535.0,,,Woj. kieleckie,1,887,Q2048781,Złota,PIŃCZOWSKI,50.36667,20.58333,unique name,5071032.2,3082588.8
-38,0.0,370.6,radomski,towns,Radom,24.8,2712.0,4079.0,61599.0,78073.0,,,Woj. kieleckie,1,888,,,,,,no unique place,,
+38,0.0,370.6,radomski,towns,Radom,24.8,2712.0,4079.0,61599.0,78073.0,,,Woj. kieleckie,1,888,Q104740,Radom,RADOM (MIASTO),51.416666666,21.15,reviewed,5093196.0,3204223.0
 38,0.0,379.9,radomski,towns,Skaryszew,39.3,197.0,400.0,2072.0,2918.0,,,Woj. kieleckie,1,889,Q991895,Skaryszew,RADOMSKI,51.308888888,21.248611111,unique name,5101799.3,3193400.7
 38,0.0,389.0,radomski,towns,Wyśmierzyce,10.9,196.0,204.0,1424.0,1434.0,,,Woj. kieleckie,1,890,Q432353,Wyśmierzyce,RADOMSKI,51.623611111,20.82,unique name,5067140.7,3223590.6
 38,0.0,423.2,radomski,rural,Białobrzegi,95.1,688.0,816.0,6249.0,7054.0,,,Woj. kieleckie,1,891,Q855976,Białobrzegi,RADOMSKI,51.64695,20.95041,unique name,5075667.6,3227506.0
@@ -928,7 +928,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 38,1.0,360.5,sandomierski,rural,Tursko Wielkie,69.2,693.0,788.0,4665.0,5005.0,,,Woj. kieleckie,1,927,Q7856359,Tursko Wielkie,SANDOMIERSKI,50.46,21.3786,unique name,5125294.6,3101321.2
 38,1.0,370.1,sandomierski,rural,Wilczyce,88.5,965.0,1197.0,6587.0,7067.0,,,Woj. kieleckie,1,928,Q3061943,Wilczyce,SANDOMIERSKI,50.73333,21.65,unique name,5139509.9,3134425.0
 38,1.0,379.0,sandomierski,rural,Wiśniowa,88.6,880.0,1005.0,5698.0,6262.0,,,Woj. kieleckie,1,929,Q8028875,Wiśniowa,SANDOMIERSKI,50.5908,21.255,unique name,5114427.7,3114375.9
-38,1.0,494.2,stopnicki,towns,Busko,11.7,450.0,573.0,3949.0,5026.0,,,Woj. kieleckie,1,930,,,,,,no unique place,,
+38,1.0,494.2,stopnicki,towns,Busko,11.7,450.0,573.0,3949.0,5026.0,,,Woj. kieleckie,1,930,Q256782,Busko-Zdrój,STOPNICKI,50.466666666,20.716666666,reviewed,5078796.8,3094987.8
 38,1.0,503.3,stopnicki,towns,Chmielnik,5.7,520.0,551.0,7730.0,8051.0,,,Woj. kieleckie,1,931,Q991973,Chmielnik,STOPNICKI,50.611666666,20.749722222,unique name,5078773.8,3111315.3
 38,1.0,535.7,stopnicki,rural,Busko,44.5,585.0,630.0,3549.0,3808.0,,,Woj. kieleckie,1,932,,,,,,no unique place,,
 38,1.0,544.6,stopnicki,rural,Chmielnik,103.9,1093.0,1232.0,6654.0,7451.0,,,Woj. kieleckie,1,933,Q991973,Chmielnik,STOPNICKI,50.611666666,20.749722222,unique name,5078773.8,3111315.3
@@ -1026,7 +1026,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 39,1.0,673.9,bilgorajski,rural,Sól,117.4,1337.0,1384.0,7022.0,7330.0,,,Woj. lubelskie,1,1025,Q6427708,Sól,BIŁGORAJSKI,50.5208,22.6741,unique name,5214707.9,3123052.1
 39,1.0,683.1,bilgorajski,rural,Tarnogród,20.7,756.0,912.0,4769.0,5363.0,,,Woj. lubelskie,1,1026,Q777169,Tarnogród,BIŁGORAJSKI,50.360555555,22.742222222,unique name,5222516.1,3106286.9
 39,1.0,701.3,bilgorajski,rural,Wola Różaniecka,98.5,873.0,926.0,4774.0,5114.0,,,Woj. lubelskie,1,1027,Q8029607,Wola Różaniecka,BIŁGORAJSKI,50.32694,22.76573,unique name,5224802.4,3102885.0
-39,1.0,753.2,chelmski,towns,Chełm ,,1370.0,,23221.0,29222.0,,pop21 from the printed total; ,Woj. lubelskie,1,1028,,,,,,no unique place,,
+39,1.0,753.2,chelmski,towns,Chełm ,,1370.0,,23221.0,29222.0,,pop21 from the printed total; ,Woj. lubelskie,1,1028,Q234184,Chełm,CHEŁMSKI,51.133333333,23.483333333,reviewed,5258621.0,3200434.1
 40,0.0,311.3,chelmski,rural,Bukowa,175.6,1136.0,1772.0,7490.0,10284.0,,,Woj. lubelskie,1,1029,,,,,,no unique place,,
 40,0.0,320.6,chelmski,rural,Krzywiczki,171.2,1119.0,1764.0,7485.0,10423.0,,,Woj. lubelskie,1,1030,Q11749922,Krzywiczki,CHEŁMSKI,51.0783,23.5003,unique name,5260906.3,3194617.5
 40,0.0,329.8,chelmski,rural,Olchowiec,150.7,981.0,1699.0,5996.0,9307.0,,,Woj. lubelskie,1,1031,,,,,,no unique place,,
@@ -1077,8 +1077,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,1.0,411.6,hrubieszowski,rural,Moniatycze,128.1,949.0,1495.0,6973.0,8411.0,,,Woj. lubelskie,1,1076,Q1923348,Moniatycze,HRUBIESZOWSKI,50.86497,23.86221,unique name,5290211.6,3175968.2
 40,1.0,420.3,hrubieszowski,rural,Uchanie,105.6,1187.0,1578.0,8140.0,9284.0,,,Woj. lubelskie,1,1077,Q2433817,Uchanie,HRUBIESZOWSKI,50.9,23.63333,unique name,5273706.9,3176793.5
 40,1.0,429.4,hrubieszowski,rural,Werbkowice,109.1,818.0,1524.0,6378.0,9096.0,,,Woj. lubelskie,1,1078,Q2608922,Werbkowice,HRUBIESZOWSKI,50.753611111,23.763888888,unique name,5285736.8,3162462.1
-40,1.0,470.2,janowski,towns,Janów,11.0,670.0,839.0,6426.0,7067.0,,,Woj. lubelskie,1,1079,,,,,,no unique place,,
-40,1.0,479.1,janowski,towns,Kraśnik,43.1,810.0,1243.0,8903.0,11615.0,,,Woj. lubelskie,1,1080,,,,,,no unique place,,
+40,1.0,470.2,janowski,towns,Janów,11.0,670.0,839.0,6426.0,7067.0,,,Woj. lubelskie,1,1079,Q991840,Janów Lubelski,JANOWSKI,50.7,22.4,reviewed,5192258.9,3139432.3
+40,1.0,479.1,janowski,towns,Kraśnik,43.1,810.0,1243.0,8903.0,11615.0,,,Woj. lubelskie,1,1080,Q983723,Kraśnik,JANOWSKI,50.921388888,22.220833333,reviewed,5175734.3,3161651.9
 40,1.0,512.0,janowski,rural,Annopol,110.4,1340.0,1641.0,8944.0,10186.0,,,Woj. lubelskie,1,1081,Q567332,Annopol,JANOWSKI,50.883333333,21.866666666,unique name,5151899.8,3153378.1
 40,1.0,521.1,janowski,rural,Batorz,74.6,835.0,961.0,5100.0,5704.0,,,Woj. lubelskie,1,1082,Q2185382,Batorz,JANOWSKI,50.85,22.48333,unique name,5195231.3,3156913.0
 40,1.0,530.4,janowski,rural,Brzozówka,167.6,1550.0,2025.0,10182.0,12519.0,,,Woj. lubelskie,1,1083,Q4981669,Brzozówka,JANOWSKI,50.83333333,22.35,unique name,5186307.2,3153493.1
@@ -1094,7 +1094,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,1.0,620.7,janowski,rural,Wilkołaz,97.6,787.0,1034.0,6032.0,6975.0,,,Woj. lubelskie,1,1093,,,,,,no unique place,,
 40,1.0,630.0,janowski,rural,Zaklików,202.6,1331.0,1786.0,8444.0,11025.0,,,Woj. lubelskie,1,1094,Q2319835,Zaklików,JANOWSKI,50.76667,22.11667,unique name,5171349.5,3143423.2
 40,1.0,639.1,janowski,rural,Zakrzówek,114.4,1520.0,1996.0,10209.0,12086.0,,,Woj. lubelskie,1,1095,Q961950,Zakrzówek,JANOWSKI,50.951111111,22.383055555,unique name,5186400.7,3166830.5
-40,1.0,677.3,krasnystawski,towns,Krasnystaw,58.2,904.0,1173.0,8943.0,10435.0,,,Woj. lubelskie,1,1096,,,,,,no unique place,,
+40,1.0,677.3,krasnystawski,towns,Krasnystaw,58.2,904.0,1173.0,8943.0,10435.0,,,Woj. lubelskie,1,1096,Q155088,Krasnystaw,KRASNOSTAWSKI,51.0,23.166666666,reviewed,5239528.4,3181777.9
 40,1.0,708.8,krasnystawski,rural,Czajki,109.9,1055.0,1336.0,7112.0,8212.0,,,Woj. lubelskie,1,1097,,,,,,no unique place,,
 40,1.0,718.1,krasnystawski,rural,Fajsławice,86.3,1026.0,1239.0,7393.0,8359.0,,,Woj. lubelskie,1,1098,,,,,,no unique place,,
 40,1.0,727.2,krasnystawski,rural,Gorzków,111.4,1228.0,1580.0,9495.0,10586.0,,,Woj. lubelskie,1,1099,,,,,,no unique place,,
@@ -1142,8 +1142,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 41,1.0,311.1,lubelski,rural,Wólka,126.3,1111.0,1397.0,8436.0,9538.0,,,Woj. lubelskie,1,1141,Q780470,Wólka,LUBELSKI,51.26476,22.63844,unique name,5198060.5,3204345.7
 41,1.0,320.0,lubelski,rural,Zemborzyce,155.2,1338.0,1753.0,10484.0,12448.0,,,Woj. lubelskie,1,1142,,,,,,no unique place,,
 41,1.0,370.1,lukowski,towns,Łuków,29.6,1036.0,1264.0,12571.0,13971.0,,,Woj. lubelskie,1,1143,Q384244,Łuków,ŁUKOWSKI,51.916666666,22.383333333,unique name,5168305.9,3272958.1
-41,1.0,379.2,lukowski,towns,Kock,14.6,530.0,445.0,3903.0,4462.0,,,Woj. lubelskie,1,1144,,,,,,no unique place,,
-41,1.0,388.6,lukowski,towns,Stoczek,8.8,253.0,328.0,2951.0,3589.0,,,Woj. lubelskie,1,1145,,,,,,no unique place,,
+41,1.0,379.2,lukowski,towns,Kock,14.6,530.0,445.0,3903.0,4462.0,,,Woj. lubelskie,1,1144,Q991819,Kock,ŁUKOWSKI,51.641341666,22.447983333,reviewed,5177890.3,3243456.5
+41,1.0,388.6,lukowski,towns,Stoczek,8.8,253.0,328.0,2951.0,3589.0,,,Woj. lubelskie,1,1145,Q219106,Stoczek Łukowski,ŁUKOWSKI,51.966666666,21.966666666,reviewed,5139187.6,3273686.5
 41,1.0,422.6,lukowski,rural,Białobrzegi,115.5,824.0,1027.0,6022.0,6638.0,,,Woj. lubelskie,1,1146,Q4902829,Białobrzegi,ŁUKOWSKI,51.6333,22.4167,unique name,5175912.5,3242205.1
 41,1.0,431.5,lukowski,rural,Celiny,106.6,984.0,1067.0,5578.0,6040.0,,,Woj. lubelskie,1,1147,Q5058099,Celiny,ŁUKOWSKI,51.993611111,22.466111111,unique name,5172444.9,3282380.6
 41,1.0,440.7,lukowski,rural,Dąbie,117.1,401.0,484.0,2661.0,2951.0,,,Woj. lubelskie,1,1148,Q5320537,Dąbie,ŁUKOWSKI,51.92805556,22.26361111,unique name,5159991.7,3272822.5
@@ -1181,8 +1181,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 42,0.0,312.5,pulawski,rural,Wąwolnica,94.5,1009.0,1217.0,8684.0,9338.0,,,Woj. lubelskie,1,1180,Q1947607,Wąwolnica,PUŁAWSKI,51.294444444,22.147222222,unique name,5163798.2,3201814.7
 42,0.0,330.5,pulawski,rural,Wola Czołnowska,85.1,1156.0,1300.0,7342.0,8125.0,,,Woj. lubelskie,1,1181,Q8029413,Wola Czołnowska,PUŁAWSKI,51.55,22.1833,unique name,5161557.8,3230331.6
 42,0.0,339.6,pulawski,rural,Żyrzyn,124.6,1107.0,1214.0,7013.0,7627.0,,,Woj. lubelskie,1,1182,Q1971654,Żyrzyn,PUŁAWSKI,51.497777777,22.0975,unique name,5156659.5,3223602.1
-42,0.0,384.7,radzynski,towns,Radzyń,12.3,392.0,442.0,4833.0,5291.0,,,Woj. lubelskie,1,1183,,,,,,no unique place,,
-42,0.0,393.9,radzynski,towns,Międzyrzec,67.2,1379.0,1726.0,14211.0,16837.0,,,Woj. lubelskie,1,1184,,,,,,no unique place,,
+42,0.0,384.7,radzynski,towns,Radzyń,12.3,392.0,442.0,4833.0,5291.0,,,Woj. lubelskie,1,1183,Q983866,Radzyń Podlaski,RADZYŃSKI,51.78333,22.61667,reviewed,5186647.3,3261053.3
+42,0.0,393.9,radzynski,towns,Międzyrzec,67.2,1379.0,1726.0,14211.0,16837.0,,,Woj. lubelskie,1,1184,Q34267,Międzyrzec Podlaski,RADZYŃSKI,51.983333,22.8,reviewed,5195181.3,3285212.6
 42,0.0,420.8,radzynski,rural,Biała,240.9,1521.0,1928.0,12708.0,14435.0,,,Woj. lubelskie,1,1185,Q4902698,Biała,RADZYŃSKI,51.78611111,22.5725,unique name,5183598.5,3260834.4
 42,0.0,429.9,radzynski,rural,Brzozowy Kąt,88.9,654.0,701.0,4030.0,4248.0,,,Woj. lubelskie,1,1186,Q3809376,Brzozowy Kąt,RADZYŃSKI,51.78555556,23.00527778,unique name,5212942.8,3265990.3
 42,0.0,438.5,radzynski,rural,Jabłoń,121.2,551.0,915.0,5195.0,5827.0,,,Woj. lubelskie,1,1187,Q130636,Jabłoń,RADZYŃSKI,51.71666667,23.08333333,unique name,5219599.0,3259389.3
@@ -1222,7 +1222,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 42,1.0,340.1,siedlecki,rural,Wodynie,107.9,814.0,975.0,5793.0,6374.0,,,Woj. lubelskie,1,1221,Q2387940,Wodynie,SIEDLECKI,52.0404,21.95575,unique name,5137105.2,3281674.3
 42,1.0,349.2,siedlecki,rural,Zbuczyn,81.1,613.0,729.0,3800.0,4417.0,,,Woj. lubelskie,1,1222,Q2188646,Zbuczyn,SIEDLECKI,52.08333,22.43333,unique name,5168530.7,3291857.0
 42,1.0,358.4,siedlecki,rural,Żeliszew,83.6,695.0,861.0,4928.0,5270.0,,,Woj. lubelskie,1,1223,,,,,,no unique place,,
-42,1.0,408.0,sokolowski,towns,Sokołów,25.9,545.0,801.0,8055.0,9901.0,,,Woj. lubelskie,1,1224,,,,,,no unique place,,
+42,1.0,408.0,sokolowski,towns,Sokołów,25.9,545.0,801.0,8055.0,9901.0,,,Woj. lubelskie,1,1224,Q1613105,Sokołów Podlaski,SOKOŁOWSKI,52.4,22.25,reviewed,5150245.1,3324547.9
 42,1.0,439.7,sokolowski,rural,Chruszczówka,103.5,783.0,897.0,4621.0,5250.0,,,Woj. lubelskie,1,1225,,,,,,no unique place,,
 42,1.0,448.6,sokolowski,rural,Grochów,45.0,471.0,508.0,3346.0,3478.0,,,Woj. lubelskie,1,1226,,,,,,no unique place,,
 42,1.0,457.7,sokolowski,rural,Jabłonna,,931.0,1194.0,7164.0,8029.0,,,Woj. lubelskie,1,1227,,,,,,no unique place,,
@@ -1265,7 +1265,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 43,0.0,461.3,wegrowski,rural,Stoczek,77.7,835.0,1065.0,6408.0,7264.0,,,Woj. lubelskie,1,1264,,,,,,no unique place,,
 43,0.0,470.7,wegrowski,rural,Wyszków,,510.0,547.0,3801.0,4081.0,,,Woj. lubelskie,1,1265,,,,,,no unique place,,
 43,0.0,517.7,wlodawski,towns,Włodawa,11.3,449.0,741.0,6263.0,8519.0,,,Woj. lubelskie,1,1266,Q751076,Włodawa,WŁODAWSKI,51.55,23.55,unique name,5254656.1,3246979.1
-43,0.0,527.0,wlodawski,towns,Ostrów,47.1,548.0,786.0,3813.0,4753.0,,,Woj. lubelskie,1,1267,,,,,,no unique place,,
+43,0.0,527.0,wlodawski,towns,Ostrów,47.1,548.0,786.0,3813.0,4753.0,,,Woj. lubelskie,1,1267,Q1946017,Ostrów Lubelski,WŁODAWSKI,51.491111111,22.855,reviewed,5208506.0,3231827.7
 43,0.0,535.9,wlodawski,towns,Parczew,59.2,838.0,1083.0,8291.0,9943.0,,,Woj. lubelskie,1,1268,Q2343396,Parczew,WŁODAWSKI,51.633333333,22.866666666,unique name,5206526.6,3247586.2
 43,0.0,569.5,wlodawski,rural,Dębowa Kłoda,113.2,536.0,653.0,3246.0,3738.0,,,Woj. lubelskie,1,1269,Q3744963,Dębowa Kłoda,WŁODAWSKI,51.59446,23.0064,unique name,5216793.0,3245027.7
 43,0.0,578.2,wlodawski,rural,Hańsk,169.8,547.0,1339.0,4446.0,7878.0,,,Woj. lubelskie,1,1270,Q3017017,Hańsk,WŁODAWSKI,51.4,23.4,unique name,5247500.7,3228614.3
@@ -1332,7 +1332,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 44,0.0,484.1,bialostocki,rural,Trzcianne,359.7,1243.0,1331.0,7783.0,9315.0,,,Woj. białostockie,1,1331,Q2351804,Trzcianne,BIAŁOSTOCKI,53.33333,22.68333,unique name,5161042.1,3432084.6
 44,0.0,493.2,bialostocki,rural,Zabłudów,318.7,1443.0,2035.0,8176.0,11881.0,,,Woj. białostockie,1,1332,Q1906311,Zabłudów,BIAŁOSTOCKI,53.016666666,23.333333333,unique name,5210050.2,3405091.5
 44,0.0,502.6,bialostocki,rural,Zawyki,125.6,891.0,1014.0,5038.0,5966.0,,,Woj. białostockie,1,1333,,,,,,no unique place,,
-44,0.0,554.2,bielski,towns,Bielsk,17.3,648.0,986.0,4759.0,7029.0,,,Woj. białostockie,1,1334,,,,,,no unique place,,
+44,0.0,554.2,bielski,towns,Bielsk,17.3,648.0,986.0,4759.0,7029.0,,,Woj. białostockie,1,1334,Q850714,Bielsk Podlaski,BIELSKI (BIELSK PODLASKI),52.7641,23.1902,reviewed,5205750.0,3375636.6
 44,0.0,563.3,bielski,towns,Boćki,26.7,305.0,386.0,1719.0,2165.0,,,Woj. białostockie,1,1335,Q896243,Boćki,BIELSKI (BIELSK PODLASKI),52.651388888,23.044722222,unique name,5198370.6,3361502.1
 44,0.0,572.4,bielski,towns,Brańsk,33.8,493.0,542.0,3739.0,4204.0,,,Woj. białostockie,1,1336,Q607410,Brańsk,BIELSKI (BIELSK PODLASKI),52.7444,22.83774,unique name,5182786.8,3369230.9
 44,0.0,581.3,bielski,towns,Ciechanowiec,18.1,344.0,594.0,3291.0,4029.0,,,Woj. białostockie,1,1337,Q995159,Ciechanowiec,BIELSKI (BIELSK PODLASKI),52.683333333,22.5,unique name,5161550.0,3358561.4
@@ -1442,7 +1442,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 45,1.0,525.6,ostrowski,rural,Warchoły,73.9,649.0,740.0,4323.0,4865.0,,,Woj. białostockie,1,1441,,,,,,no unique place,,
 45,1.0,543.9,ostrowski,rural,Zaręby Kóścielne,99.1,946.0,1081.0,6645.0,7077.0,,,Woj. białostockie,1,1442,Q2789932,Zaręby Kościelne,OSTROWSKI (OSTRÓW MAZOWIECKA),52.75718,22.12432,unique name,5135189.8,3362394.2
 45,1.0,591.4,sokolski,towns,Sokółka,24.8,872.0,921.0,6086.0,6382.0,,,Woj. białostockie,1,1443,Q818403,Sokółka,SOKÓLSKI,53.405014,23.496733,unique name,5212718.7,3449680.7
-45,1.0,600.5,sokolski,towns,Dąbrowa,34.0,565.0,591.0,3014.0,3482.0,,,Woj. białostockie,1,1444,,,,,,short or generic,,
+45,1.0,600.5,sokolski,towns,Dąbrowa,34.0,565.0,591.0,3014.0,3482.0,,,Woj. białostockie,1,1444,Q986406,Dąbrowa Białostocka,SOKÓLSKI,53.65,23.35,reviewed,5198093.4,3474745.2
 45,1.0,609.6,sokolski,towns,Nowy Dwór,23.6,237.0,274.0,1222.0,1605.0,,,Woj. białostockie,1,1445,,,,,,no unique place,,
 45,1.0,618.8,sokolski,towns,Odelsk,17.3,287.0,306.0,1333.0,1373.0,,,Woj. białostockie,1,1446,Q2073564,Odelsk,SOKÓLSKI,53.405555555,23.7625,unique name,5230022.8,3453047.2
 45,1.0,628.1,sokolski,towns,Suchowola,23.8,408.0,487.0,2457.0,2836.0,,,Woj. białostockie,1,1447,Q547381,Suchowola,SOKÓLSKI,53.576666666,23.101666666,unique name,5183475.1,3463715.3
@@ -1554,9 +1554,9 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 47,0.0,646.3,dzisnienski,rural,Prozoroki,343.1,2094.0,2516.0,12970.0,14383.0,,,Woj. wileńskie,1,1553,Q2478326,Prozoroki,DZIŚNIEŃSKI,55.295277777,28.218888888,unique name,5464529.6,3722448.4
 47,0.0,655.4,dzisnienski,rural,Szarkowszczyzna,189.6,1320.0,1604.0,7977.0,9399.0,,,Woj. wileńskie,1,1554,Q2659505,Szarkowszczyzna,DZIŚNIEŃSKI,55.366666666,27.466666666,unique name,5416470.1,3718441.8
 47,0.0,664.8,dzisnienski,rural,Zalesie,257.6,1434.0,1540.0,7962.0,8442.0,,,Woj. wileńskie,1,1555,,,,,,no unique place,,
-47,1.0,348.2,molodecki,towns,Mołodeczno,27.0,511.0,794.0,3957.0,5964.0,,,Woj. wileńskie,1,1556,,,,,,no unique place,,
-47,1.0,357.8,molodecki,towns,Radoszkowice,23.5,391.0,450.0,2459.0,2574.0,,,Woj. wileńskie,1,1557,,,,,,no unique place,,
-47,1.0,366.7,molodecki,towns,Rakó.w,16.1,552.0,611.0,3323.0,3481.0,,,Woj. wileńskie,1,1558,,,,,,no unique place,,
+47,1.0,348.2,molodecki,towns,Mołodeczno,27.0,511.0,794.0,3957.0,5964.0,,,Woj. wileńskie,1,1556,Q201203,Mołodeczno,MOŁODECZAŃSKI,54.313611111,26.851666666,reviewed,5406481.5,3594842.6
+47,1.0,357.8,molodecki,towns,Radoszkowice,23.5,391.0,450.0,2459.0,2574.0,,,Woj. wileńskie,1,1557,Q2993986,Radoszkowicze,MOŁODECZAŃSKI,54.15,27.233333333,reviewed,5434906.2,3582901.9
+47,1.0,366.7,molodecki,towns,Rakó.w,16.1,552.0,611.0,3323.0,3481.0,,,Woj. wileńskie,1,1558,Q2500789,Raków,MOŁODECZAŃSKI,53.967222222,27.056666666,reviewed,5428572.0,3560336.9
 47,1.0,419.0,molodecki,rural,Bienica,251.1,,1898.0,6729.0,10787.0,a,,Woj. wileńskie,1,1559,,,,,,no unique place,,
 47,1.0,428.2,molodecki,rural,Gródek,347.2,2087.0,2532.0,12291.0,14549.0,,,Woj. wileńskie,1,1560,,,,,,no unique place,,
 47,1.0,437.5,molodecki,rural,Krasne,280.8,1613.0,2101.0,9431.0,12110.0,,,Woj. wileńskie,1,1561,,,,,,no unique place,,
@@ -1587,7 +1587,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 48,0.0,406.4,postawski,rural,Woropajewo,280.5,1347.0,1584.0,7539.0,9112.0,,,Woj. wileńskie,1,1586,Q2471884,Woropajewo,POSTAWSKI,55.142777777,27.202222222,unique name,5406301.4,3690149.1
 48,0.0,414.7,postawski,rural,Żośno,258.7,1252.0,1410.0,7032.0,7191.0,,,Woj. wileńskie,1,1587,,,,,,no unique place,,
 48,0.0,465.6,swiecianski,towns,Święciany,7.7,,826.0,,5893.0,,,Woj. wileńskie,1,1588,Q137863,Święciany,ŚWIĘCIAŃSKI,55.133333333,26.155555555,unique name,5341846.9,3673781.3
-48,0.0,483.6,swiecianski,towns,Nowo-Święciany,2.0,,607.0,,3838.0,,,Woj. wileńskie,1,1589,,,,,,no unique place,,
+48,0.0,483.6,swiecianski,towns,Nowo-Święciany,2.0,,607.0,,3838.0,,,Woj. wileńskie,1,1589,Q392772,Nowe Święciany,ŚWIĘCIAŃSKI,55.166666666,26.0,reviewed,5331371.1,3675210.7
 48,0.0,493.0,swiecianski,towns,Podbrodzie,2.0,,409.0,,2588.0,,,Woj. wileńskie,1,1590,Q1004328,Podbrodzie,ŚWIĘCIAŃSKI,54.983333333,25.766666666,unique name,5321447.1,3651982.7
 48,0.0,526.8,swiecianski,rural,Daugieliszki,280.9,,2388.0,,12500.0,,,Woj. wileńskie,1,1591,,,,,,no unique place,,
 48,0.0,535.7,swiecianski,rural,Dukszty,223.1,,1333.0,,7475.0,,,Woj. wileńskie,1,1592,Q2356406,Dukszty,ŚWIĘCIAŃSKI,55.516666666,26.316666666,unique name,5341996.5,3717769.1
@@ -1730,9 +1730,9 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 51,0.0,491.3,wolozynski,rural,Wołma,117.6,840.0,988.0,5387.0,5986.0,,,Woj. nowogródzkie,1,1729,Q48488,Wołma,WOŁOŻYŃSKI,53.8667,26.95,unique name,5424433.7,3547783.7
 51,0.0,500.9,wolozynski,rural,Wołożyn,449.2,2276.0,2607.0,13850.0,15129.0,,,Woj. nowogródzkie,1,1730,Q200876,Wołożyn,WOŁOŻYŃSKI,54.083333333,26.516666666,unique name,5391257.5,3564801.1
 51,0.0,509.8,wolozynski,rural,Zabrzeź,188.9,1870.0,2302.0,10726.0,12717.0,,,Woj. nowogródzkie,1,1731,,,,,,no unique place,,
-51,0.0,593.8,brzeski,towns,Brześć n/Bugiem,19.7,1832.0,4615.0,29553.0,48431.0,,pop31 18431.0->48431 (scan); name B rześć n/Bugiem->Brześć n/Bugiem (scan); ,Woj. poleskie,1,1732,,,,,,no unique place,,
-51,0.0,602.9,brzeski,towns,Kamieniec Litew,16.5,322.0,457.0,2348.0,3001.0,,pop31 nan->3001 (scan); ,Woj. poleskie,1,1733,,,,,,no unique place,,
-51,0.0,612.2,brzeski,towns,Wysokie Litew,,236.0,351.0,2100.0,2739.0,,,Woj. poleskie,1,1734,,,,,,no unique place,,
+51,0.0,593.8,brzeski,towns,Brześć n/Bugiem,19.7,1832.0,4615.0,29553.0,48431.0,,pop31 18431.0->48431 (scan); name B rześć n/Bugiem->Brześć n/Bugiem (scan); ,Woj. poleskie,1,1732,Q140147,Brześć,BRZESKI (BRZEŚĆ N.BUG.),52.084722222,23.656944444,reviewed,5250826.1,3306968.7
+51,0.0,602.9,brzeski,towns,Kamieniec Litew,16.5,322.0,457.0,2348.0,3001.0,,pop31 nan->3001 (scan); ,Woj. poleskie,1,1733,Q956614,Kamieniec,BRZESKI (BRZEŚĆ N.BUG.),52.402833333,23.808333333,reviewed,5254285.4,3343771.4
+51,0.0,612.2,brzeski,towns,Wysokie Litew,,236.0,351.0,2100.0,2739.0,,,Woj. poleskie,1,1734,Q956627,Wysokie,BRZESKI (BRZEŚĆ N.BUG.),52.366944444,23.377777777,reviewed,5226306.8,3334385.8
 51,0.0,640.1,brzeski,rural,Dmitrowicze,232.6,893.0,1622.0,4765.0,8488.0,,,Woj. poleskie,1,1735,Q4162929,Dmitrowicze,BRZESKI (BRZEŚĆ N.BUG.),52.489444444,23.78,unique name,5250571.5,3352897.7
 51,0.0,649.0,brzeski,rural,Domaczewo,325.2,1368.0,3030.0,9181.0,16221.0,,,Woj. poleskie,1,1736,Q550040,Domaczewo,BRZESKI (BRZEŚĆ N.BUG.),51.75,23.6,unique name,5253927.9,3269547.4
 51,0.0,667.0,brzeski,rural,Kamienica Żyrowicka,304.3,832.0,1999.0,5125.0,11233.0,,,Woj. poleskie,1,1737,,,,,,no unique place,,
@@ -1769,8 +1769,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 51,1.0,630.8,kobrynski,rural,Podolesie,275.6,890.0,1297.0,5063.0,7114.0,,,Woj. poleskie,1,1768,,,,,,no unique place,,
 51,1.0,639.6,kobrynski,rural,Tewle,280.0,970.0,1754.0,5641.0,9217.0,,,Woj. poleskie,1,1769,Q6542019,Tewle,KOBRYŃSKI,52.338611111,24.245277777,unique name,5284783.3,3342447.3
 51,1.0,648.5,kobrynski,rural,Żabinka,278.2,1281.0,2527.0,7801.0,13651.0,,,Woj. poleskie,1,1770,Q520162,Żabinka,KOBRYŃSKI,52.200555555,24.023333333,unique name,5272941.1,3324404.4
-51,1.0,697.0,kosowski,towns,Kosów,,399.0,526.0,2433.0,3256.0,,,Woj. poleskie,1,1771,,,,,,no unique place,,
-51,1.0,706.4,kosowski,towns,Różana,,585.0,661.0,3622.0,3986.0,,,Woj. poleskie,1,1772,,,,,,no unique place,,
+51,1.0,697.0,kosowski,towns,Kosów,,399.0,526.0,2433.0,3256.0,,,Woj. poleskie,1,1771,Q956635,Kosów,IWACEWICKI,52.75802,25.15294,reviewed,5335467.3,3400682.2
+51,1.0,706.4,kosowski,towns,Różana,,585.0,661.0,3622.0,3986.0,,,Woj. poleskie,1,1772,Q615132,Różana,IWACEWICKI,52.864444444,24.890833333,reviewed,5315777.2,3408674.1
 52,0.0,306.2,kosowski,rural,Iwacewicze,781.8,767.0,2624.0,5501.0,13486.0,,,Woj. poleskie,1,1773,,,,,,no unique place,,
 52,0.0,314.9,kosowski,rural,Kosów,520.5,1303.0,3097.0,7869.0,15668.0,,,Woj. poleskie,1,1774,,,,,,no unique place,,
 52,0.0,324.0,kosowski,rural,Piaski,601.7,2291.0,2808.0,12437.0,15524.0,,,Woj. poleskie,1,1775,,,,,,no unique place,,
@@ -1806,7 +1806,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 52,1.0,364.8,pinski,rural,W iczówka,522.9,1989.0,,11168.0,14047.0,,pop21 from the printed total; ,Woj. poleskie,1,1805,Q4112599,Wiczówka,PIŃSKI,51.8175,26.291666666,unique name,5433626.5,3314792.9
 52,1.0,373.7,pinski,rural,Żabczyce,279.7,1816.0,2795.0,10491.0,14710.0,,,Woj. poleskie,1,1806,Q6489700,Żabczyce,PIŃSKI,52.130305555,25.971666666,unique name,5404589.7,3344036.7
 52,1.0,443.3,pruzanski,towns,Prużana,20.2,984.0,1221.0,6332.0,8013.0,,,Woj. poleskie,1,1807,Q956159,Prużana,PRUŻAŃSKI,52.556666666,24.464444444,unique name,5294563.1,3369234.1
-52,1.0,452.9,pruzanski,towns,Bereza Kartuska,19.0,483.0,761.0,3526.0,4521.0,,,Woj. poleskie,1,1808,,,,,,no unique place,,
+52,1.0,452.9,pruzanski,towns,Bereza Kartuska,19.0,483.0,761.0,3526.0,4521.0,,,Woj. poleskie,1,1808,Q879406,Bereza,PRUŻAŃSKI,52.533333333,24.9825,reviewed,5329402.1,3373761.0
 52,1.0,461.8,pruzanski,towns,Szereszów,57.5,600.0,700.0,3310.0,3554.0,,,Woj. poleskie,1,1809,Q2471767,Szereszów,PRUŻAŃSKI,52.560277777,24.214166666,unique name,5277891.2,3366299.1
 52,1.0,504.5,pruzanski,rural,Horodeczna,360.2,1242.0,1781.0,5745.0,9385.0,,,Woj. poleskie,1,1810,,,,,,no unique place,,
 52,1.0,513.6,pruzanski,rural,Malecz,287.1,1036.0,2518.0,6253.0,12810.0,,,Woj. poleskie,1,1811,Q3917705,Malecz,PRUŻAŃSKI,52.4833,24.7,unique name,5311818.2,3364399.5
@@ -1886,7 +1886,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 53,1.0,664.3,krzemieniecki,rural,Wiśniowiec,245.0,3694.0,4657.0,22788.0,26869.0,,,Woj. wołyńskie,1,1885,Q2993487,Wiśniowiec,KRZEMIENIECKI,49.904220187,25.74443395,unique name,5442213.6,3097833.0
 53,1.0,673.2,krzemieniecki,rural,Wyżgródek,150.4,1973.0,2176.0,11287.0,12075.0,,,Woj. wołyńskie,1,1886,,,,,,no unique place,,
 53,1.0,682.6,krzemieniecki,rural,Zarudzie,176.7,1927.0,2220.0,11285.0,12589.0,,,Woj. wołyńskie,1,1887,Q4187658,Zarudzie,KRZEMIENIECKI,49.788956061,25.739772308,unique name,5444585.0,3085185.6
-53,1.0,725.1,lubomelski,towns,Lubomi,0.7,448.0,416.0,3328.0,4111.0,,,Woj. wołyńskie,1,1888,,,,,,no unique place,,
+53,1.0,725.1,lubomelski,towns,Lubomi,0.7,448.0,416.0,3328.0,4111.0,,,Woj. wołyńskie,1,1888,Q974468,Luboml,LUBOMELSKI,51.215833333,24.040833333,reviewed,5295098.0,3216786.0
 53,1.0,753.1,lubomelski,rural,Bereźce,221.2,1405.0,1952.0,7777.0,11252.0,,,Woj. wołyńskie,1,1889,Q4084374,Bereźce,LUBOMELSKI,51.167777777,23.872777777,unique name,5284609.2,3209287.7
 53,1.0,762.0,lubomelski,rural,Hołowno,266.0,1591.0,1829.0,8207.0,10962.0,,,Woj. wołyńskie,1,1890,Q2027639,Hołowno,LUBOMELSKI,51.333333333,24.083333333,unique name,5295503.7,3230223.2
 54,0.0,291.8,lubomelski,rural,Huszcza,297.7,1697.0,2231.0,8907.0,12684.0,,,Woj. wołyńskie,1,1891,,,,,,no unique place,,
@@ -2227,7 +2227,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 18,1.0,620.9,chodzieski,manor,Zelgniewo,38.19,9.0,11.0,55.0,63.0,,,Woj. poznańskie,2,2226,Q8068752,Zelgniewo,CHODZIESKI,53.1833,16.95,unique name,4784838.0,3363900.8
 18,1.0,628.1,chodzieski,manor,Zielony Gaj,18.7,3.0,4.0,13.0,44.0,,,Woj. poznańskie,2,2227,,,,,,no unique place,,
 18,1.0,680.7,czarnkowski,towns,Czarnków,13.52,488.0,522.0,3970.0,4737.0,,,Woj. poznańskie,2,2228,Q51438,Czarnków,CZARNKOWSKI,52.9,16.566666666,unique name,4762210.5,3330102.5
-18,1.0,697.5,czarnkowski,towns,Wieleń nad Notecią,11.61,360.0,406.0,2870.0,3403.0,,,Woj. poznańskie,2,2229,,,,,,no unique place,,
+18,1.0,697.5,czarnkowski,towns,Wieleń nad Notecią,11.61,360.0,406.0,2870.0,3403.0,,,Woj. poznańskie,2,2229,Q988612,Wieleń,CZARNKOWSKI,52.892222222,16.173611111,reviewed,4735951.4,3326923.2
 19,0.0,318.7,czarnkowski,rural,Antoniewo,4.8,46.0,45.0,344.0,293.0,,,Woj. poznańskie,2,2230,Q4776300,Antoniewo,CZARNKOWSKI,52.84214,16.44823,unique name,4754852.3,3322972.6
 19,0.0,327.1,czarnkowski,rural,Biała,5.37,72.0,83.0,477.0,460.0,,,Woj. poznańskie,2,2231,,,,,,no unique place,,
 19,0.0,335.1,czarnkowski,rural,Białężyn,2.86,21.0,21.0,170.0,165.0,,,Woj. poznańskie,2,2232,Q4902938,Białężyn,CZARNKOWSKI,52.8856,16.6294,unique name,4766559.1,3328888.7
@@ -2526,7 +2526,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 22,0.0,472.8,gnieznienski,manor,Żółcz,3.96,8.0,8.0,177.0,155.0,,,Woj. poznańskie,2,2525,Q8083531,Żółcz,GNIEŹNIEŃSKI,52.414444444,17.603333333,unique name,4837264.9,3283117.9
 22,0.0,481.9,gnieznienski,manor,Zydowo,,37.0,31.0,395.0,390.0,,,Woj. poznańskie,2,2526,Q8083482,Żydowo,GNIEŹNIEŃSKI,52.45257,17.58144,unique name,4835341.2,3287185.5
 22,0.0,525.6,gostynski,towns,Gostyń,7.43,545.0,645.0,5816.0,6815.0,,,Woj. poznańskie,2,2527,Q422286,Gostyń,GOSTYŃSKI,51.879166666,17.0125,unique name,4803039.3,3219760.7
-22,0.0,534.5,gostynski,towns,Krobja,11.16,288.0,307.0,2285.0,2384.0,,,Woj. poznańskie,2,2528,,,,,,no unique place,,
+22,0.0,534.5,gostynski,towns,Krobja,11.16,288.0,307.0,2285.0,2384.0,,,Woj. poznańskie,2,2528,Q556944,Krobia,GOSTYŃSKI,51.775,16.983333333,reviewed,4802150.6,3208023.1
 22,0.0,543.2,gostynski,towns,Piaski,2.11,166.0,200.0,1638.0,1881.0,,,Woj. poznańskie,2,2529,Q985391,Piaski,GOSTYŃSKI,51.88333,17.06667,unique name,4806704.6,3220581.8
 22,0.0,551.6,gostynski,towns,Poniec,10.04,386.0,404.0,2471.0,2626.0,,,Woj. poznańskie,2,2530,Q1002670,Poniec,GOSTYŃSKI,51.76343,16.80867,unique name,4790277.3,3205602.1
 22,0.0,587.8,gostynski,rural,Babkowice,,48.0,44.0,344.0,315.0,,,Woj. poznańskie,2,2531,Q3293756,Babkowice,GOSTYŃSKI,51.78144,17.14931,unique name,4813474.3,3209845.2
@@ -2866,7 +2866,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 25,1.0,602.9,inowroclawski,manor,Zduny,3.59,5.0,4.0,136.0,135.0,,,Woj. poznańskie,2,2865,Q9389565,Zduny,INOWROCŁAWSKI,52.8167,18.55,unique name,4895935.9,3334751.8
 25,1.0,609.9,inowroclawski,manor,Żelecblin,3.12,4.0,4.0,148.0,134.0,,,Woj. poznańskie,2,2866,,,,,,no unique place,,
 25,1.0,658.6,jarocinski,towns,Jarocin,7.42,434.0,609.0,7005.0,8688.0,,,Woj. poznańskie,2,2867,Q52840,Jarocin,JAROCIŃSKI,51.966666666,17.5,unique name,4835416.3,3232789.4
-25,1.0,667.0,jarocinski,towns,Jaraczew,2.82,114.0,113.0,855.0,833.0,,,Woj. poznańskie,2,2868,,,,,,no unique place,,
+25,1.0,667.0,jarocinski,towns,Jaraczew,2.82,114.0,113.0,855.0,833.0,,,Woj. poznańskie,2,2868,Q667845,Jaraczewo,JAROCIŃSKI,51.96667,17.28333,reviewed,4820613.3,3231281.7
 25,1.0,683.6,jarocinski,towns,Nowemiasto nad Wartą,3.85,132.0,144.0,1044.0,1071.0,,,Woj. poznańskie,2,2869,Q2003527,Nowe Miasto nad Wartą,JAROCIŃSKI,52.088055555,17.403611111,unique name,4827458.7,3245560.7
 25,1.0,691.9,jarocinski,towns,Pleszew,12.72,566.0,674.0,7638.0,8591.0,,,Woj. poznańskie,2,2870,Q555876,Pleszew,JAROCIŃSKI,51.897361111,17.785613888,unique name,4855744.9,3227170.5
 25,1.0,699.2,jarocinski,towns,Żerków,6.11,168.0,183.0,1549.0,1569.0,,,Woj. poznańskie,2,2871,Q393119,Żerków,JAROCIŃSKI,52.066666666,17.566666666,unique name,4838814.3,3244338.2
@@ -3102,8 +3102,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 28,0.0,642.5,jarocinski,manor,Żegocin,9.71,16.0,15.0,341.0,292.0,,,Woj. poznańskie,2,3101,Q8083161,Żegocin,JAROCIŃSKI,52.0,17.7667,unique name,4853234.9,3238397.3
 28,0.0,650.7,jarocinski,manor,Żółków,15.21,28.0,32.0,514.0,516.0,,,Woj. poznańskie,2,3102,Q8083534,Żółków,JAROCIŃSKI,52.0625,17.5892,unique name,4840398.2,3244037.2
 28,0.0,684.7,kepinski,towns,Kępno,,486.0,571.0,6210.0,7182.0,,,Woj. poznańskie,2,3103,Q640493,Kępno,KĘPIŃSKI,51.2784,17.98908,unique name,4877173.7,3160165.8
-28,0.0,693.1,kepinski,towns,Grabów,,186.0,191.0,1730.0,1682.0,,,Woj. poznańskie,2,3104,,,,,,no unique place,,
-28,1.0,286.3,kepinski,towns,Mikstat,17.86,233.0,233.0,1423.0,1316.0,,,Woj. poznańskie,2,3105,,,,,,no unique place,,
+28,0.0,693.1,kepinski,towns,Grabów,,186.0,191.0,1730.0,1682.0,,,Woj. poznańskie,2,3104,Q206125,Grabów nad Prosną,KĘPIŃSKI,51.5,18.116666666,reviewed,4883285.2,3185671.7
+28,1.0,286.3,kepinski,towns,Mikstat,17.86,233.0,233.0,1423.0,1316.0,,,Woj. poznańskie,2,3105,Q1551924,Mikstat,OSTROWSKI (OSTRÓW WIELKOPOLSKI),51.531944444,17.973055555,reviewed,4872995.8,3188110.8
 28,1.0,294.7,kepinski,towns,Ostrzeszów,19.45,472.0,546.0,5413.0,5833.0,,,Woj. poznańskie,2,3106,Q642192,Ostrzeszów,KĘPIŃSKI,51.4,18.0,unique name,4876455.3,3173709.4
 28,1.0,303.4,kepinski,towns,Rychtal,5.19,134.0,151.0,928.0,1126.0,,,Woj. poznańskie,2,3107,Q477360,Rychtal,KĘPIŃSKI,51.145,17.848333333,unique name,4869004.9,3144333.8
 28,1.0,334.6,kepinski,rural,Bałdowice,1.38,53.0,54.0,296.0,295.0,,,Woj. poznańskie,2,3108,Q2560726,Bałdowice,KĘPIŃSKI,51.31667,17.78333,unique name,4862462.0,3162855.9
@@ -3559,10 +3559,10 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 33,1.0,512.2,koscianski,manor,Ziemin,9.57,6.0,7.0,134.0,108.0,,,Woj. poznańskie,2,3558,,,,,,no unique place,,
 33,1.0,519.6,koscianski,manor,Żegrowo,4.42,7.0,14.0,113.0,145.0,,,Woj. poznańskie,2,3559,,,,,,no unique place,,
 33,1.0,553.9,krotoszynski,towns,Krotoszyn,,896.0,1029.0,11110.0,12969.0,,,Woj. poznańskie,2,3560,Q984538,Krotoszyn,KROTOSZYŃSKI,51.697019444,17.435694444,unique name,4834080.1,3202467.0
-33,1.0,562.6,krotoszynski,towns,Borek,7.15,271.0,276.0,2097.0,2052.0,,,Woj. poznańskie,2,3561,,,,,,no unique place,,
+33,1.0,562.6,krotoszynski,towns,Borek,7.15,271.0,276.0,2097.0,2052.0,,,Woj. poznańskie,2,3561,Q1005972,Borek Wielkopolski,GOSTYŃSKI,51.91674,17.24133,reviewed,4818295.1,3225462.2
 33,1.0,570.5,krotoszynski,towns,Dobrzyca,,173.0,171.0,1185.0,1178.0,,,Woj. poznańskie,2,3562,Q476436,Dobrzyca,KROTOSZYŃSKI,51.85,17.6,unique name,4843599.3,3220579.0
 33,1.0,579.1,krotoszynski,towns,Kobylin,,296.0,314.0,2172.0,2359.0,,,Woj. poznańskie,2,3563,Q990816,Kobylin,KROTOSZYŃSKI,51.7,17.233333333,unique name,4820137.6,3201392.5
-33,1.0,587.6,krotoszynski,towns,Koźmin,,524.0,602.0,4999.0,5450.0,e,,Woj. poznańskie,2,3564,,,,,,no unique place,,
+33,1.0,587.6,krotoszynski,towns,Koźmin,,524.0,602.0,4999.0,5450.0,e,,Woj. poznańskie,2,3564,Q679745,Koźmin Wielkopolski,KROTOSZYŃSKI,51.823888888,17.455277777,reviewed,4833985.1,3216658.5
 33,1.0,595.5,krotoszynski,towns,Pogorzela,,243.0,249.0,1662.0,1592.0,,,Woj. poznańskie,2,3565,Q990791,Pogorzela,KROTOSZYŃSKI,51.8222,17.23017,unique name,4818574.1,3214910.8
 33,1.0,604.1,krotoszynski,towns,Zduny,,415.0,431.0,2825.0,3403.0,,,Woj. poznańskie,2,3566,,,,,,no unique place,,
 33,1.0,633.9,krotoszynski,rural,Baszków,,90.0,89.0,643.0,621.0,,,Woj. poznańskie,2,3567,,,,,,no unique place,,
@@ -4211,8 +4211,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,1.0,705.8,mogilenski,manor,Żerniki,2.63,9.0,9.0,179.0,153.0,,,Woj. poznańskie,2,4210,Q8083276,Żerniki,MOGILEŃSKI,52.7167,18.25,unique name,4877134.6,3321351.7
 41,0.0,343.0,nowotomyski,towns,Nowy Tomyśl,1.76,240.0,271.0,2083.0,2550.0,,,Woj. poznańskie,2,4211,Q52893,Nowy Tomyśl,NOWOTOMYSKI,52.319444444,16.128333333,unique name,4738312.9,3263122.4
 41,0.0,351.2,nowotomyski,towns,Buk,8.11,334.0,381.0,3480.0,3637.0,,,Woj. poznańskie,2,4212,Q667588,Buk,NOWOTOMYSKI,52.35532,16.51958,unique name,4764516.5,3269415.7
-41,0.0,359.6,nowotomyski,towns,Grodzisk,8.12,605.0,668.0,5604.0,6161.0,,,Woj. poznańskie,2,4213,,,,,,no unique place,,
-41,0.0,367.7,nowotomyski,towns,Lwówek,10.52,286.0,302.0,2552.0,2542.0,,,Woj. poznańskie,2,4214,,,,,,no unique place,,
+41,0.0,359.6,nowotomyski,towns,Grodzisk,8.12,605.0,668.0,5604.0,6161.0,,,Woj. poznańskie,2,4213,Q52829,Grodzisk Wielkopolski,NOWOTOMYSKI,52.233333333,16.366666666,reviewed,4755335.3,3254965.0
+41,0.0,367.7,nowotomyski,towns,Lwówek,10.52,286.0,302.0,2552.0,2542.0,,,Woj. poznańskie,2,4214,Q1005905,Lwówek,NOWOTOMYSKI,52.447777777,16.180833333,reviewed,4740661.4,3277660.9
 41,0.0,375.9,nowotomyski,towns,Opalenica,11.27,331.0,430.0,3058.0,4332.0,,,Woj. poznańskie,2,4215,Q202889,Opalenica,NOWOTOMYSKI,52.307777777,16.413611111,unique name,4757796.8,3263502.3
 41,0.0,384.5,nowotomyski,towns,Zbąszyń,10.32,407.0,409.0,4660.0,5432.0,,,Woj. poznańskie,2,4216,Q168905,Zbąszyń,NOWOTOMYSKI,52.253055555,15.917777777,unique name,4724614.2,3254569.2
 41,0.0,428.9,nowotomyski,rural,Albertowsko,8.67,124.0,116.0,596.0,556.0,,,Woj. poznańskie,2,4217,Q3082757,Albertowsko,NOWOTOMYSKI,52.25,16.2,unique name,4743839.2,3255832.3
@@ -4561,7 +4561,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 44,1.0,623.1,ostrowski,towns,Ostrów Wielkopolski,6.88,884.0,962.0,16366.0,19555.0,,,Woj. poznańskie,2,4560,Q52895,Ostrów Wielkopolski,OSTROWSKI (OSTRÓW WIELKOPOLSKI),51.654722222,17.807222222,unique name,4860108.4,3200463.2
 44,1.0,631.2,ostrowski,towns,Odolanów,18.01,291.0,312.0,2437.0,2472.0,,,Woj. poznańskie,2,4561,Q745567,Odolanów,OSTROWSKI (OSTRÓW WIELKOPOLSKI),51.57419,17.67434,unique name,4851912.0,3190570.8
 44,1.0,639.6,ostrowski,towns,Raszków,6.5,196.0,215.0,1672.0,1692.0,,,Woj. poznańskie,2,4562,Q990795,Raszków,OSTROWSKI (OSTRÓW WIELKOPOLSKI),51.71828,17.72571,unique name,4853756.9,3206901.8
-44,1.0,648.0,ostrowski,towns,Sulmierzyce,30.03,348.0,359.0,2526.0,2476.0,,,Woj. poznańskie,2,4563,,,,,,no unique place,,
+44,1.0,648.0,ostrowski,towns,Sulmierzyce,30.03,348.0,359.0,2526.0,2476.0,,,Woj. poznańskie,2,4563,Q991856,Sulmierzyce,KROTOSZYŃSKI,51.6,17.533333333,reviewed,4841901.9,3192412.6
 44,1.0,676.4,ostrowski,rural,Będzieszyn,1.87,20.0,20.0,153.0,147.0,,,Woj. poznańskie,2,4564,Q5005559,Będzieszyn,OSTROWSKI (OSTRÓW WIELKOPOLSKI),51.73333333,17.85,unique name,4862109.9,3209484.0
 44,1.0,684.5,ostrowski,rural,Bibjanki,1.29,18.0,18.0,107.0,120.0,,,Woj. poznańskie,2,4565,,,,,,no unique place,,
 44,1.0,692.7,ostrowski,rural,Biernacice,2.48,31.0,34.0,245.0,219.0,,,Woj. poznańskie,2,4566,,,,,,no unique place,,
@@ -5293,8 +5293,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 53,0.0,489.9,szubinski,towns,Szubin,17.28,304.0,336.0,2744.0,3271.0,,,Woj. poznańskie,2,5292,Q999598,Szubin,SZUBIŃSKI,53.0096,17.7423,unique name,4839571.7,3350019.2
 53,0.0,498.3,szubinski,towns,Barcin,2.21,147.0,177.0,1628.0,2098.0,,,Woj. poznańskie,2,5293,Q1007355,Barcin,SZUBIŃSKI,52.85,17.95,unique name,4855375.6,3333854.1
 53,0.0,506.9,szubinski,towns,Kcynia,12.04,317.0,358.0,3369.0,4391.0,,,Woj. poznańskie,2,5294,Q1003283,Kcynia,SZUBIŃSKI,52.991944444,17.484444444,unique name,4822576.8,3346251.8
-53,0.0,515.1,szubinski,towns,Łabiszyn,8.66,213.0,251.0,1834.0,2464.0,,,Woj. poznańskie,2,5295,,,,,,no unique place,,
-53,0.0,523.2,szubinski,towns,Ryuarzewo,8.75,105.0,110.0,698.0,688.0,,,Woj. poznańskie,2,5296,,,,,,no unique place,,
+53,0.0,515.1,szubinski,towns,Łabiszyn,8.66,213.0,251.0,1834.0,2464.0,,,Woj. poznańskie,2,5295,Q345163,Łabiszyn,SZUBIŃSKI,52.953055555,17.914444444,reviewed,4851739.6,3345002.6
+53,0.0,523.2,szubinski,towns,Ryuarzewo,8.75,105.0,110.0,698.0,688.0,,,Woj. poznańskie,2,5296,Q5353570,Rynarzewo,SZUBIŃSKI,53.063055555,17.8175,reviewed,4843941.1,3356478.0
 53,0.0,557.3,szubinski,rural,Annowo,5.1,41.0,41.0,272.0,255.0,,,Woj. poznańskie,2,5297,Q4769628,Annowo,SZUBIŃSKI,53.02638889,17.86416667,unique name,4847493.7,3352755.6
 53,0.0,565.0,szubinski,rural,Arnoldowo,0.91,18.0,18.0,129.0,178.0,,,Woj. poznańskie,2,5298,,,,,,no unique place,,
 53,0.0,573.6,szubinski,rural,Augustowo,1.55,26.0,25.0,128.0,137.0,,,Woj. poznańskie,2,5299,Q956330,Augustowo,SZUBIŃSKI,52.91277778,17.95166667,unique name,4854717.9,3340816.3
@@ -5463,7 +5463,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 55,0.0,353.3,szubinski,manor,Zdziersko,1.6,2.0,2.0,49.0,41.0,,,Woj. poznańskie,2,5462,,,,,,no unique place,,
 55,0.0,360.5,szubinski,manor,Żórawia,6.69,13.0,12.0,218.0,230.0,,,Woj. poznańskie,2,5463,,,,,,no unique place,,
 55,0.0,368.7,szubinski,manor,Żurczyn,8.93,25.0,28.0,222.0,204.0,,,Woj. poznańskie,2,5464,,,,,,no unique place,,
-55,0.0,418.4,sredzki,towns,Środa,12.04,420.0,564.0,7231.0,8087.0,,,Woj. poznańskie,2,5465,,,,,,no unique place,,
+55,0.0,418.4,sredzki,towns,Środa,12.04,420.0,564.0,7231.0,8087.0,,,Woj. poznańskie,2,5465,Q52903,Środa Wielkopolska,ŚREDZKI,52.233333333,17.283333333,reviewed,4817644.2,3260827.3
 55,0.0,428.2,sredzki,towns,Kostrzyn,14.4,289.0,321.0,3077.0,3370.0,,,Woj. poznańskie,2,5466,Q52850,Kostrzyn,ŚREDZKI,52.394138888,17.222111111,unique name,4811706.0,3278229.6
 55,0.0,436.6,sredzki,towns,Zaniemyśl,4.16,135.0,136.0,1291.0,1335.0,,,Woj. poznańskie,2,5467,Q146933,Zaniemyśl,ŚREDZKI,52.15,17.15,unique name,4809498.3,3250691.2
 55,0.0,476.7,sredzki,rural,Annopole,2.92,18.0,17.0,156.0,111.0,,,Woj. poznańskie,2,5468,Q4769610,Annopole,ŚREDZKI,52.21666667,17.2,unique name,4812167.1,3258415.1
@@ -5644,7 +5644,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 57,0.0,405.6,sremski,towns,Bnin,7.46,152.0,163.0,1242.0,1297.0,,,Woj. poznańskie,2,5643,Q2796474,Bnin,ŚREMSKI,52.23133889,17.09608056,unique name,4804944.7,3259344.9
 57,0.0,413.8,sremski,towns,Dolsk,9.19,187.0,195.0,1558.0,1578.0,,,Woj. poznańskie,2,5644,Q990785,Dolsk,ŚREMSKI,51.9818,17.06273,unique name,4805373.3,3231468.4
 57,0.0,422.2,sremski,towns,Kórnik,6.15,244.0,256.0,2233.0,2379.0,,,Woj. poznańskie,2,5645,Q51408,Kórnik,ŚREMSKI,52.236666666,17.098611111,unique name,4805058.8,3259952.1
-57,0.0,430.3,sremski,towns,Książ,1.52,126.0,119.0,913.0,928.0,,,Woj. poznańskie,2,5646,,,,,,no unique place,,
+57,0.0,430.3,sremski,towns,Książ,1.52,126.0,119.0,913.0,928.0,,,Woj. poznańskie,2,5646,Q1007342,Książ Wielkopolski,ŚREMSKI,52.06167,17.23952,reviewed,4816569.0,3241508.4
 57,0.0,438.8,sremski,towns,Mosina,6.97,216.0,303.0,1957.0,2924.0,,,Woj. poznańskie,2,5647,Q50968,Mosina,ŚREMSKI,52.243888888,16.850555555,unique name,4788126.8,3259131.8
 57,0.0,478.1,sremski,rural,Baranowo,0.96,6.0,6.0,42.0,49.0,,,Woj. poznańskie,2,5648,Q4858405,Baranowo,ŚREMSKI,52.21527778,16.92027778,unique name,4793167.7,3256410.1
 57,0.0,486.3,sremski,rural,Baranówko,2.96,24.0,24.0,156.0,146.0,,,Woj. poznańskie,2,5649,Q2148528,Baranówko,ŚREMSKI,52.21667,16.9,unique name,4791774.2,3256433.1
@@ -6304,9 +6304,9 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 64,1.0,359.8,wrzesinski,manor,Żydowo,2.68,9.0,9.0,124.0,121.0,,,Woj. poznańskie,2,6303,Q8083493,Żydowo,WRZESIŃSKI,52.2314,17.6533,unique name,4842789.6,3263201.7
 64,1.0,403.2,wyrzyski,towns,Wyrzysk,6.07,159.0,174.0,1305.0,1642.0,,,Woj. poznańskie,2,6304,Q988588,Wyrzysk,WYRZYSKI,53.15,17.266666666,unique name,4806266.0,3362281.7
 64,1.0,411.9,wyrzyski,towns,Łobżenica,2.12,264.0,253.0,1904.0,2294.0,,,Woj. poznańskie,2,6305,Q345386,Łobżenica,WYRZYSKI,53.266666666,17.25,unique name,4803849.4,3375097.4
-64,1.0,420.0,wyrzyski,towns,Miasteczko,12.11,129.0,158.0,1154.0,1218.0,,,Woj. poznańskie,2,6306,,,,,,no unique place,,
+64,1.0,420.0,wyrzyski,towns,Miasteczko,12.11,129.0,158.0,1154.0,1218.0,,,Woj. poznańskie,2,6306,Q1002962,Miasteczko Krajeńskie,WYRZYSKI,53.098611111,17.008333333,reviewed,4789634.4,3354888.8
 64,1.0,428.7,wyrzyski,towns,Mrocza,,266.0,261.0,2016.0,2383.0,,,Woj. poznańskie,2,6307,Q761508,Mrocza,WYRZYSKI,53.2425,17.598888888,unique name,4827273.1,3374799.3
-64,1.0,436.8,wyrzyski,towns,Nakło,22.9,553.0,663.0,7885.0,10303.0,,,Woj. poznańskie,2,6308,,,,,,no unique place,,
+64,1.0,436.8,wyrzyski,towns,Nakło,22.9,553.0,663.0,7885.0,10303.0,,,Woj. poznańskie,2,6308,Q988576,Nakło nad Notecią,WYRZYSKI,53.138888888,17.599444444,reviewed,4828527.2,3363327.6
 64,1.0,445.0,wyrzyski,towns,Wysoka,11.58,174.0,182.0,1328.0,1463.0,,,Woj. poznańskie,2,6309,Q556344,Wysoka,WYRZYSKI,53.180833333,17.083333333,unique name,4793731.1,3364488.0
 64,1.0,476.7,wyrzyski,rural,Anieliny,4.23,65.0,68.0,420.0,443.0,,,Woj. poznańskie,2,6310,Q2423923,Anieliny,WYRZYSKI,53.12921,17.49451,unique name,4821660.3,3361526.4
 64,1.0,485.1,wyrzyski,rural,Arentowo,4.85,26.0,27.0,178.0,175.0,,,Woj. poznańskie,2,6311,Q2404166,Arentowo,WYRZYSKI,53.11667,17.03333,unique name,4791103.6,3357052.0
@@ -6477,7 +6477,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 67,0.0,355.5,wyrzyski,manor,Zielonagóra,5.04,1.0,1.0,11.0,6.0,,,Woj. poznańskie,2,6476,,,,,,no unique place,,
 67,0.0,396.5,zninski,towns,Żnin,15.69,353.0,356.0,4436.0,5090.0,,,Woj. poznańskie,2,6477,Q324941,Żnin,ŻNIŃSKI,52.84958,17.71992,unique name,4839983.8,3332138.9
 67,0.0,404.9,zninski,towns,Gąsawa,3.86,91.0,94.0,835.0,893.0,,,Woj. poznańskie,2,6478,Q1021761,Gąsawa,ŻNIŃSKI,52.76667,17.75,unique name,4842986.5,3323173.1
-67,0.0,413.3,zninski,towns,Janowiec,11.67,269.0,310.0,2993.0,3029.0,,,Woj. poznańskie,2,6479,,,,,,no unique place,,
+67,0.0,413.3,zninski,towns,Janowiec,11.67,269.0,310.0,2993.0,3029.0,,,Woj. poznańskie,2,6479,Q948367,Janowiec Wielkopolski,ŻNIŃSKI,52.756944444,17.488055555,reviewed,4825529.5,3320245.3
 67,0.0,421.5,zninski,towns,Rogowo,0.66,74.0,105.0,938.0,1140.0,,,Woj. poznańskie,2,6480,Q200685,Rogowo,ŻNIŃSKI,52.72638889,17.65111111,unique name,4836829.0,3318005.9
 67,0.0,455.5,zninski,rural,Annowo,1.41,35.0,40.0,247.0,247.0,,,Woj. poznańskie,2,6481,Q4769627,Annowo,ŻNIŃSKI,52.810555555,17.8725,unique name,4850668.3,3328919.3
 67,0.0,463.2,zninski,rural,Białożewin,8.64,43.0,56.0,483.0,480.0,,,Woj. poznańskie,2,6482,Q4902886,Białożewin,ŻNIŃSKI,52.83,17.788888888,unique name,4844834.7,3330465.9
@@ -6609,8 +6609,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 68,1.0,401.8,zninski,manor,Włoszanowo,4.64,14.0,26.0,208.0,194.0,,,Woj. poznańskie,2,6608,Q8041385,Włoszanowo,ŻNIŃSKI,52.7709,17.4916,unique name,4825606.4,3321815.8
 68,1.0,410.2,zninski,manor,Wola,3.56,8.0,7.0,117.0,101.0,,,Woj. poznańskie,2,6609,,,,,,short or generic,,
 68,1.0,418.6,zninski,manor,Złotniki,3.48,7.0,7.0,174.0,171.0,,,Woj. poznańskie,2,6610,Q8076198,Złotniki,ŻNIŃSKI,52.74888889,17.70861111,unique name,4840421.9,3320907.4
-68,1.0,481.2,rrodnicki,towns,Brodnica,14.65,555.0,591.0,6913.0,8521.0,,,Woj. pomorskie,2,6611,,,,,,no unique place,,
-68,1.0,489.9,rrodnicki,towns,Górzno,15.61,246.0,255.0,1665.0,1806.0,,,Woj. pomorskie,2,6612,,,,,,no unique place,,
+68,1.0,481.2,rrodnicki,towns,Brodnica,14.65,555.0,591.0,6913.0,8521.0,,,Woj. pomorskie,2,6611,Q690030,Brodnica,BRODNICKI,53.258027777,19.405416666,reviewed,4946699.4,3390619.3
+68,1.0,489.9,rrodnicki,towns,Górzno,15.61,246.0,255.0,1665.0,1806.0,,,Woj. pomorskie,2,6612,Q1023746,Górzno,BRODNICKI,53.19779,19.64317,reviewed,4963306.7,3386044.9
 68,1.0,526.1,rrodnicki,rural,Adamowo,1.71,16.0,16.0,94.0,103.0,,,Woj. pomorskie,2,6613,,,,,,no unique place,,
 68,1.0,534.5,rrodnicki,rural,Bachotek,2.99,8.0,7.0,114.0,109.0,,,Woj. pomorskie,2,6614,,,,,,no unique place,,
 68,1.0,542.9,rrodnicki,rural,Bartniki,0.69,15.0,15.0,118.0,127.0,,,Woj. pomorskie,2,6615,,,,,,no unique place,,
@@ -7101,7 +7101,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 74,0.0,389.3,dzialdowski,manor,Wlewsk,15.84,19.0,17.0,266.0,241.0,,,Woj. pomorskie,2,7100,Q4043492,Wlewsk,DZIAŁDOWSKI,53.27065,19.77127,unique name,4970679.5,3395231.9
 74,0.0,396.5,dzialdowski,manor,Żabiny,8.29,10.0,11.0,185.0,173.0,,,Woj. pomorskie,2,7101,,,,,,no unique place,,
 74,0.0,522.3,grudziadzki,towns,Łasin,20.19,280.0,285.0,2197.0,2510.0,,,Woj. pomorskie,2,7102,Q345233,Łasin,GRUDZIĄDZKI,53.516388888,19.09,unique name,4922210.2,3416498.5
-74,0.0,530.4,grudziadzki,towns,Radzyń,12.98,233.0,218.0,1626.0,1987.0,,,Woj. pomorskie,2,7103,,,,,,no unique place,,
+74,0.0,530.4,grudziadzki,towns,Radzyń,12.98,233.0,218.0,1626.0,1987.0,,,Woj. pomorskie,2,7103,Q991917,Radzyń Chełmiński,GRUDZIĄDZKI,53.385555555,18.936388888,reviewed,4913922.0,3400770.2
 74,0.0,572.7,grudziadzki,rural,Białybór,1.08,57.0,54.0,287.0,294.0,,,Woj. pomorskie,2,7104,Q4902895,Biały Bór,GRUDZIĄDZKI,53.3957,18.7387,unique name,4900742.8,3400292.5
 74,0.0,581.1,grudziadzki,rural,Białydwór,1.66,48.0,46.0,209.0,242.0,,,Woj. pomorskie,2,7105,,,,,,no unique place,,
 74,0.0,589.5,grudziadzki,rural,Blizno,12.06,59.0,83.0,524.0,606.0,,,Woj. pomorskie,2,7106,Q4927006,Blizno,GRUDZIĄDZKI,53.380833333,19.076666666,unique name,4923239.6,3401405.0
@@ -7527,7 +7527,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 79,0.0,336.3,koscierski,manor,Wielki Bartel,36.39,26.0,24.0,223.0,249.0,,,Woj. pomorskie,2,7526,,,,,,no unique place,,
 79,0.0,344.7,koscierski,manor,Wielki Klińcz,2.63,7.0,13.0,117.0,166.0,,,Woj. pomorskie,2,7527,Q7999027,Wielki Klincz,KOŚCIERSKI,54.098055555,18.061388888,unique name,4847231.9,3472824.5
 79,0.0,352.8,koscierski,manor,Zielenin,,7.0,18.0,102.0,194.0,,,Woj. pomorskie,2,7528,,,,,,no unique place,,
-79,0.0,419.3,lubawski,towns,Nowemiasto,8.11,343.0,372.0,3721.0,4473.0,,,Woj. pomorskie,2,7529,,,,,,no unique place,,
+79,0.0,419.3,lubawski,towns,Nowemiasto,8.11,343.0,372.0,3721.0,4473.0,,,Woj. pomorskie,2,7529,Q176229,Nowe Miasto Lubawskie,LUBAWSKI,53.423888888,19.592777777,reviewed,4956618.6,3410570.7
 79,0.0,427.7,lubawski,towns,Lubawa,16.95,408.0,446.0,4635.0,5518.0,,,Woj. pomorskie,2,7530,Q987188,Lubawa,LUBAWSKI,53.505,19.751666666,unique name,4965848.3,3420932.0
 79,0.0,460.4,lubawski,rural,Borek,1.29,11.0,9.0,58.0,53.0,,,Woj. pomorskie,2,7531,,,,,,no unique place,,
 79,0.0,469.0,lubawski,rural,Bratjan,12.42,115.0,152.0,1206.0,1239.0,,,Woj. pomorskie,2,7532,,,,,,no unique place,,
@@ -7807,8 +7807,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 82,0.0,449.1,morski,manor,Wyszecino,12.7,21.0,56.0,303.0,500.0,,,Woj. pomorskie,2,7806,Q4976746,Wyszecino,MORSKI,54.51,18.08551,unique name,4843592.6,3518592.5
 82,0.0,457.2,morski,manor,Zbychowo,0.65,,3.0,,13.0,,,Woj. pomorskie,2,7807,Q4978234,Zbychowo,MORSKI,54.5543,18.31903,unique name,4858031.9,3525208.1
 82,0.0,464.2,morski,manor,Żarnowiec,7.6,20.0,23.0,298.0,224.0,,,Woj. pomorskie,2,7808,Q130001,Żarnowiec,MORSKI,54.787222222,18.087777777,unique name,4840221.8,3549289.1
-82,0.0,513.4,sepolenski,towns,Sępolno,29.28,469.0,461.0,3318.0,3992.0,,,Woj. pomorskie,2,7809,,,,,,no unique place,,
-82,0.0,521.8,sepolenski,towns,Kamień Pomorski,22.71,271.0,263.0,1705.0,1827.0,,,Woj. pomorskie,2,7810,,,,,,no unique place,,
+82,0.0,513.4,sepolenski,towns,Sępolno,29.28,469.0,461.0,3318.0,3992.0,,,Woj. pomorskie,2,7809,Q324888,Sępólno Krajeńskie,SĘPOLEŃSKI,53.45,17.53,reviewed,4820283.3,3397304.4
+82,0.0,521.8,sepolenski,towns,Kamień Pomorski,22.71,271.0,263.0,1705.0,1827.0,,,Woj. pomorskie,2,7810,Q1021223,Kamień Krajeński,SĘPOLEŃSKI,53.53352,17.52019,reviewed,4818661.6,3406488.0
 82,0.0,530.2,sepolenski,towns,Więcbork,10.72,303.0,322.0,2588.0,3433.0,,,Woj. pomorskie,2,7811,Q991829,Więcbork,SĘPOLEŃSKI,53.35,17.483333,unique name,4818361.1,3385906.7
 82,0.0,568.4,sepolenski,rural,Dąbrówka,14.3,78.0,79.0,570.0,583.0,,,Woj. pomorskie,2,7812,Q5320807,Dąbrówka,SĘPOLEŃSKI,53.57722222,17.62,unique name,4824721.9,3412018.1
 82,0.0,576.5,sepolenski,rural,Dębiny,2.55,42.0,41.0,229.0,200.0,,,Woj. pomorskie,2,7813,Q5320976,Dębiny,SĘPOLEŃSKI,53.41638889,17.70083333,unique name,4831962.7,3394772.4
@@ -7870,7 +7870,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 82,1.0,643.9,sepolenski,manor,Sypniewo,36.77,79.0,105.0,959.0,1056.0,,,Woj. pomorskie,2,7869,,,,,,no unique place,,
 82,1.0,652.4,sepolenski,manor,Trzciany,6.01,11.0,10.0,145.0,160.0,,,Woj. pomorskie,2,7870,Q7848880,Trzciany,SĘPOLEŃSKI,53.48164,17.58111,unique name,4823286.0,3401162.0
 82,1.0,660.3,sepolenski,manor,Wałdówko,4.77,11.0,12.0,162.0,158.0,,,Woj. pomorskie,2,7871,Q7976986,Wałdówko,SĘPOLEŃSKI,53.446388888,17.692777777,unique name,4831072.9,3398037.9
-82,1.0,717.9,starogardzki,towns,Starogard,,552.0,746.0,10466.0,13356.0,,bld31 nan->746 (scan); pop21 nan->10466 (scan); pop31 74611046613356.0->13356 (scan); ,Woj. pomorskie,2,7872,,,,,,no unique place,,
+82,1.0,717.9,starogardzki,towns,Starogard,,552.0,746.0,10466.0,13356.0,,bld31 nan->746 (scan); pop21 nan->10466 (scan); pop31 74611046613356.0->13356 (scan); ,Woj. pomorskie,2,7872,Q503146,Starogard Gdański,STAROGARDZKI,53.966666666,18.533333333,reviewed,4879625.4,3461826.3
 83,0.0,315.2,starogardzki,rural,Barchnowy,2.93,27.0,27.0,203.0,238.0,,,Woj. pomorskie,2,7873,Q2510270,Barchnowy,STAROGARDZKI,53.93838,18.59068,unique name,4883737.5,3459142.0
 83,0.0,323.6,starogardzki,rural,B&rłażao,12.61,107.0,108.0,896.0,916.0,,,Woj. pomorskie,2,7874,,,,,,no unique place,,
 83,0.0,331.7,starogardzki,rural,Białachowo,3.38,34.0,36.0,277.0,325.0,,,Woj. pomorskie,2,7875,Q2397096,Białachowo,STAROGARDZKI,53.91939,18.35278,unique name,4868482.3,3455215.9
@@ -7979,7 +7979,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 84,0.0,425.1,starogardzki,manor,Zduny,4.6,13.0,31.0,209.0,272.0,,,Woj. pomorskie,2,7978,,,,,,no unique place,,
 84,0.0,432.3,starogardzki,manor,Żabianki,1.85,3.0,3.0,37.0,36.0,,,Woj. pomorskie,2,7979,,,,,,no unique place,,
 84,0.0,493.0,swiecki,towns,Świecie,13.75,439.0,580.0,6600.0,8729.0,,,Woj. pomorskie,2,7980,Q387502,Świecie,ŚWIECKI,53.409444444,18.4475,unique name,4881347.5,3399522.2
-84,0.0,503.1,swiecki,towns,Nowe,16.76,483.0,508.0,4011.0,4671.0,,,Woj. pomorskie,2,7981,,,,,,short or generic,,
+84,0.0,503.1,swiecki,towns,Nowe,16.76,483.0,508.0,4011.0,4671.0,,,Woj. pomorskie,2,7981,Q164023,Nowe,ŚWIECKI,53.649444444,18.725555555,reviewed,4896442.9,3428248.0
 84,0.0,557.1,swiecki,rural,Bagniewko,2.43,37.0,34.0,187.0,201.0,,,Woj. pomorskie,2,7982,Q4842021,Bagniewko,ŚWIECKI,53.35,18.25,unique name,4869072.6,3391434.7
 84,0.0,565.5,swiecki,rural,Bagniewo,2.13,29.0,28.0,194.0,187.0,,,Woj. pomorskie,2,7983,Q4842024,Bagniewo,ŚWIECKI,53.3573,18.2508,unique name,4869032.2,3392248.6
 84,0.0,573.6,swiecki,rural,Biała,2.47,10.0,10.0,73.0,59.0,,,Woj. pomorskie,2,7984,,,,,,no unique place,,
@@ -8523,7 +8523,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 90,0.0,631.5,tucholski,manor,Zamrzenica,31.03,7.0,10.0,40.0,59.0,,,Woj. pomorskie,2,8522,,,,,,no unique place,,
 90,0.0,676.6,wabrzeski,towns,Wąbrzeźno,16.41,646.0,686.0,7118.0,8591.0,,,Woj. pomorskie,2,8523,Q324912,Wąbrzeźno,WĄBRZESKI,53.283333333,18.95,unique name,4916235.4,3389580.8
 90,0.0,685.0,wabrzeski,towns,Golub,,281.0,275.0,2565.0,3097.0,,,Woj. pomorskie,2,8524,,,,,,no unique place,,
-90,0.0,693.4,wabrzeski,towns,Kowalewo,,354.0,361.0,3207.0,3654.0,,,Woj. pomorskie,2,8525,,,,,,no unique place,,
+90,0.0,693.4,wabrzeski,towns,Kowalewo,,354.0,361.0,3207.0,3654.0,,,Woj. pomorskie,2,8525,Q1288480,Kowalewo Pomorskie,WĄBRZESKI,53.154166666,18.898611111,reviewed,4914614.2,3374879.3
 90,0.0,726.5,wabrzeski,rural,Bielsk,,63.0,58.0,467.0,390.0,,,Woj. pomorskie,2,8526,Q4904509,Bielsk,WĄBRZESKI,53.1394,18.9008,unique name,4914962.4,3373264.6
 90,1.0,305.1,wabrzeski,rural,Bielskie Budy,1.17,11.0,10.0,63.0,70.0,,,Woj. pomorskie,2,8527,,,,,,no unique place,,
 90,1.0,313.0,wabrzeski,rural,Borówno,2.89,23.0,23.0,165.0,188.0,,,Woj. pomorskie,2,8528,Q4947072,Borówno,WĄBRZESKI,53.132222222,18.818055555,unique name,4909570.2,3371796.4
@@ -8666,7 +8666,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 92,0.0,364.4,bielski,rural,Zabrzeg,6.62,159.0,227.0,1606.0,1847.0,,,Woj. śląskie,2,8665,Q8063632,Zabrzeg,BIELSKI (BIELSKO),49.91619,18.94292,unique name,4961535.7,3017279.3
 92,0.0,372.7,bielski,rural,Zarzecze,15.38,301.0,334.0,2517.0,2954.0,,,Woj. śląskie,2,8666,Q8066964,Zarzecze,BIELSKI (BIELSKO),49.913011111,18.834305555,unique name,4953841.7,3015984.8
 92,0.0,380.9,bielski,rural,Zbytków,4.93,60.0,74.0,359.0,488.0,,,Woj. śląskie,2,8667,Q8067893,Zbytków,BIELSKI (BIELSKO),49.92288,18.72697,unique name,4946066.3,3016155.4
-92,0.0,422.0,cieszynski,towns,Cieszyn,13.01,1180.0,1330.0,18525.0,17791.0,,,Woj. śląskie,2,8668,,,,,,no unique place,,
+92,0.0,422.0,cieszynski,towns,Cieszyn,13.01,1180.0,1330.0,18525.0,17791.0,,,Woj. śląskie,2,8668,Q321197,Cieszyn,CIESZYŃSKI,49.75,18.633333333,reviewed,4941622.2,2996244.8
 92,0.0,430.1,cieszynski,towns,Skoczów,9.81,349.0,455.0,3494.0,4374.0,,,Woj. śląskie,2,8669,Q987786,Skoczów,CIESZYŃSKI,49.80089,18.7877,unique name,4951991.9,3003188.1
 92,0.0,462.0,cieszynski,rural,Bażanowice,3.82,65.0,72.0,533.0,590.0,,,Woj. śląskie,2,8670,Q3491667,Bażanowice,CIESZYŃSKI,49.737227777,18.704597222,unique name,4946883.3,2995437.8
 92,0.0,478.8,cieszynski,rural,Bładnice Dolne,2.21,22.0,40.0,205.0,273.0,,name Bładmce ne->Bładnice Dolne (scan); ,Woj. śląskie,2,8671,Q9183153,Bładnice Dolne,CIESZYŃSKI,49.7708,18.79,unique name,4952550.5,2999881.3
@@ -8719,7 +8719,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 92,1.0,464.9,cieszynski,rural,Wiślica,,58.0,80.0,384.0,535.0,,,Woj. śląskie,2,8718,Q8028848,Wiślica,CIESZYŃSKI,49.822230555,18.781177777,unique name,4951246.6,3005491.3
 92,1.0,473.3,cieszynski,rural,Zamarski,8.63,134.0,153.0,960.0,947.0,,pop21 nan->960 (scan); ,Woj. śląskie,2,8719,Q3497494,Zamarski,CIESZYŃSKI,49.78254,18.66972,unique name,4943803.4,3000151.1
 92,1.0,481.5,cieszynski,rural,Zebrzydowice,15.54,302.0,383.0,2418.0,3077.0,,,Woj. śląskie,2,8720,Q169521,Zebrzydowice,CIESZYŃSKI,49.878863888,18.6142,unique name,4938598.3,3010332.9
-92,1.0,566.7,katowicki,towns,Mysłowice,14.71,,927.0,,22943.0,aa,,Woj. śląskie,2,8721,,,,,,no unique place,,
+92,1.0,566.7,katowicki,towns,Mysłowice,14.71,,927.0,,22943.0,aa,,Woj. śląskie,2,8721,Q161595,Mysłowice,KATOWICKI,50.211944444,19.147777777,reviewed,4972076.3,3051771.4
 92,1.0,602.7,katowicki,rural,Bańgów,3.99,,59.0,,996.0,aa,,Woj. śląskie,2,8722,,,,,,no unique place,,
 92,1.0,611.1,katowicki,rural,Bielszowice,11.5,,789.0,,14659.0,aa,,Woj. śląskie,2,8723,,,,,,no unique place,,
 92,1.0,619.2,katowicki,rural,Brzezinka,8.99,,512.0,,6579.0,aa,,Woj. śląskie,2,8724,,,,,,no unique place,,
@@ -8786,7 +8786,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 93,1.0,394.6,lubliniecki,rural,Wymyślacz,2.85,,40.0,,216.0,a,,Woj. śląskie,2,8785,,,,,,no unique place,,
 93,1.0,403.0,lubliniecki,rural,Zielona,,,157.0,,1084.0,aa,,Woj. śląskie,2,8786,,,,,,no unique place,,
 93,1.0,444.3,pszczynski,towns,Pszczyna,13.61,,573.0,,7240.0,a,,Woj. śląskie,2,8787,Q948304,Pszczyna,PSZCZYŃSKI,49.978055555,18.941666666,unique name,4960620.2,3024106.6
-93,1.0,452.2,pszczynski,towns,Bieruń Stary,19.94,,367.0,,3059.0,a,,Woj. śląskie,2,8788,,,,,,no unique place,,
+93,1.0,452.2,pszczynski,towns,Bieruń Stary,19.94,,367.0,,3059.0,a,,Woj. śląskie,2,8788,Q325108,Bieruń,PSZCZYŃSKI,50.089722,19.092778,reviewed,4969848.4,3037776.6
 93,1.0,460.6,pszczynski,towns,Mikołów,23.14,,885.0,,11463.0,a,pop31 nan->11463 (scan); ,Woj. śląskie,2,8789,Q659905,Mikołów,PSZCZYŃSKI,50.170833333,18.903888888,unique name,4955366.0,3045087.9
 93,1.0,493.7,pszczynski,rural,Bieruń Nowy,4.44,,154.0,,1703.0,a,,Woj. śląskie,2,8790,,,,,,no unique place,,
 93,1.0,501.9,pszczynski,rural,Bijasowice,9.68,,92.0,,830.0,a,,Woj. śląskie,2,8791,,,,,,no unique place,,
@@ -8883,7 +8883,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 94,1.0,421.2,pszczynski,rural,Zazdrość,1.38,,57.0,,589.0,aa,,Woj. śląskie,2,8882,,,,,,no unique place,,
 94,1.0,429.6,pszczynski,rural,Zgoń,12.97,,114.0,,749.0,aa,,Woj. śląskie,2,8883,,,,,,no unique place,,
 94,1.0,489.6,rybnicki,towns,Rybnik,36.64,,1591.0,,23046.0,a,pop31 from the printed total; ,Woj. śląskie,2,8884,Q107094,Rybnik,RYBNICKI,50.083333333,18.5,unique name,4927856.0,3031992.2
-94,1.0,497.6,rybnicki,towns,Wodzisław,10.93,,460.0,,4942.0,aa,,Woj. śląskie,2,8885,,,,,,no unique place,,
+94,1.0,497.6,rybnicki,towns,Wodzisław,10.93,,460.0,,4942.0,aa,,Woj. śląskie,2,8885,Q500260,Wodzisław Śląski,RYBNICKI,50.0,18.45,reviewed,4925357.5,3022362.0
 94,1.0,506.2,rybnicki,towns,Żory,18.65,,552.0,,5869.0,aa,name Zory->Żory (scan); ,Woj. śląskie,2,8886,Q393171,Żory,RYBNICKI,50.045,18.700555555,unique name,4942596.9,3029433.5
 94,1.0,537.2,rybnicki,rural,Adamowice,3.65,,97.0,,666.0,aa,name Adamowie->Adamowice (scan); ,Woj. śląskie,2,8887,Q4680204,Adamowice,RYBNICKI,50.13027778,18.33277778,unique name,4915391.7,3035814.6
 94,1.0,545.3,rybnicki,rural,Baranowice,12.89,,93.0,,757.0,aa,,Woj. śląskie,2,8888,,,,,,no unique place,,
@@ -9016,7 +9016,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 96,0.0,459.9,swietochlowicki,rural,Szarlej,5.36,,391.0,,11980.0,aa,,Woj. śląskie,2,9015,,,,,,no unique place,,
 96,0.0,468.0,swietochlowicki,rural,Świętochłowice,6.57,,905.0,,29717.0,aa,,Woj. śląskie,2,9016,Q45197,Świętochłowice,ŚWIĘTOCHŁOWICKI,50.285472222,18.930861111,unique name,4955742.9,3057994.1
 96,0.0,511.0,tarnogorski,towns,Tarnowskie Góry,9.86,,763.0,,15773.0,aa,,Woj. śląskie,2,9017,Q329833,Tarnowskie Góry,TARNOGÓRSKI,50.445277777,18.861388888,unique name,4948708.6,3075061.5
-96,0.0,517.5,tarnogorski,towns,Miasteczko,8.49,,263.0,,2408.0,aa,,Woj. śląskie,2,9018,,,,,,no unique place,,
+96,0.0,517.5,tarnogorski,towns,Miasteczko,8.49,,263.0,,2408.0,aa,,Woj. śląskie,2,9018,Q651788,Miasteczko Śląskie,TARNOGÓRSKI,50.491222222,18.922638888,reviewed,4952406.9,3080667.6
 96,1.0,311.8,tarnogorski,rural,Bobrowniki,7.24,,190.0,,1961.0,aa,,Woj. śląskie,2,9019,,,,,,no unique place,,
 96,1.0,320.0,tarnogorski,rural,Boruszowice,6.75,,67.0,,777.0,aa,pop31 from the printed total; ,Woj. śląskie,2,9020,Q4946835,Boruszowice,TARNOGÓRSKI,50.51283,18.77526,unique name,4941750.9,3081795.8
 96,1.0,328.4,tarnogorski,rural,Brynica,26.02,,81.0,,510.0,aa,,Woj. śląskie,2,9021,Q9180782,Brynica,TARNOGÓRSKI,50.472932,18.994302,unique name,4957695.9,3079266.6
@@ -9112,7 +9112,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 14,1.0,472.1,bochenski,towns,Bochnia,11.0,1305.0,1551.0,11014.0,12274.0,,,Woj. krakowskie,3,9111,Q815903,Bochnia,BOCHEŃSKI,49.968888888,20.430277777,unique name,5066478.7,3037159.4
 14,1.0,488.4,bochenski,towns,Niepołomice (m-ko),27.08,701.0,770.0,4071.0,4689.0,,,Woj. krakowskie,3,9112,Q989498,Niepołomice,BOCHEŃSKI,50.033888888,20.217222222,unique name,5050373.9,3042185.4
 14,1.0,505.0,bochenski,towns,Uście Solne (m-ko),9.49,296.0,311.0,1376.0,1333.0,,,Woj. krakowskie,3,9113,Q4006866,Uście Solne,BOCHEŃSKI,50.11915,20.51439,unique name,5070082.4,3054588.5
-14,1.0,521.3,bochenski,towns,Wiśnicz Nowy (m-ko),4.95,452.0,462.0,2691.0,2628.0,,,Woj. krakowskie,3,9114,,,,,,no unique place,,
+14,1.0,521.3,bochenski,towns,Wiśnicz Nowy (m-ko),4.95,452.0,462.0,2691.0,2628.0,,,Woj. krakowskie,3,9114,Q1011553,Nowy Wiśnicz,BOCHEŃSKI,49.915,20.451,reviewed,5068788.8,3031427.2
 14,1.0,554.7,bochenski,rural,Baczków . :,3.62,144.0,146.0,813.0,840.0,,,Woj. krakowskie,3,9115,Q4840122,Baczków,BOCHEŃSKI,50.032505,20.441517,unique name,5066283.6,3044289.8
 14,1.0,563.1,bochenski,rural,Barczków,2.16,40.0,38.0,230.0,185.0,,,Woj. krakowskie,3,9116,Q4860012,Barczków,BOCHEŃSKI,50.13333333,20.55,unique name,5072375.4,3056517.3
 14,1.0,571.2,bochenski,rural,Bełdno,2.76,64.0,66.0,344.0,368.0,,,Woj. krakowskie,3,9117,Q4900419,Bełdno,BOCHEŃSKI,49.80487,20.39526,unique name,5066538.7,3018713.4
@@ -9247,8 +9247,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 16,0.0,402.8,bochenski,rural,Zawada,1.93,39.0,35.0,195.0,220.0,,,Woj. krakowskie,3,9246,Q8067297,Zawada,BOCHEŃSKI,49.9139,20.3986,unique name,5065085.6,3030772.7
 16,0.0,411.1,bochenski,rural,Zborczyce,1.88,42.0,39.0,207.0,198.0,,,Woj. krakowskie,3,9247,Q8067803,Zborczyce,BOCHEŃSKI,49.9667,20.2167,unique name,5051362.2,3034767.5
 16,0.0,419.1,bochenski,rural,Zbydniów,6.23,149.0,156.0,826.0,843.0,,,Woj. krakowskie,3,9248,Q8067860,Zbydniów,BOCHEŃSKI,49.8333,20.3167,unique name,5060510.2,3021053.7
-16,0.0,455.8,brzeski,towns,Brzesko (m-knl,1.38,350.0,389.0,3144.0,3672.0,,,Woj. krakowskie,3,9249,,,,,,no unique place,,
-16,0.0,464.2,brzeski,towns,Wojnicz (tn-ko),8.48,371.0,411.0,1910.0,2062.0,,,Woj. krakowskie,3,9250,,,,,,no unique place,,
+16,0.0,455.8,brzeski,towns,Brzesko (m-knl,1.38,350.0,389.0,3144.0,3672.0,,,Woj. krakowskie,3,9249,Q324884,Brzesko,BRZESKI (BRZESKO),49.967777777,20.606944444,reviewed,5079022.3,3038849.1
+16,0.0,464.2,brzeski,towns,Wojnicz (tn-ko),8.48,371.0,411.0,1910.0,2062.0,,,Woj. krakowskie,3,9250,Q1089052,Wojnicz,BRZESKI (BRZESKO),49.95777778,20.83833333,reviewed,5095582.8,3040166.4
 16,0.0,492.3,brzeski,rural,Będzieszyna,2.31,46.0,42.0,200.0,231.0,,,Woj. krakowskie,3,9251,Q5005560,Będzieszyna,BRZESKI (BRZESKO),49.81666667,20.65,unique name,5084475.0,3022635.5
 16,0.0,508.6,brzeski,rural,Biadoliny Kadłowskie,15.69,194.0,212.0,907.0,1023.0,,,Woj. krakowskie,3,9252,,,,,,no unique place,,
 16,0.0,525.2,brzeski,rural,Biadoliny Szlacheckie,3.79,55.0,73.0,301.0,375.0,,,Woj. krakowskie,3,9253,Q4902414,Biadoliny Szlacheckie,BRZESKI (BRZESKO),49.998333333,20.750555555,unique name,5088710.8,3043712.8
@@ -9359,7 +9359,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 17,1.0,341.1,brzeski,rural,Złota,8.15,222.0,233.0,1117.0,1130.0,,,Woj. krakowskie,3,9358,Q8076167,Złota,BRZESKI (BRZESKO),49.8764,20.6975,unique name,5086899.7,3029716.2
 17,1.0,382.1,chrzanowski,towns,Chrzanów (m-ko),35.28,1148.0,1654.0,13171.0,17833.0,,,Woj. krakowskie,3,9359,Q93323,Chrzanów,CHRZANOWSKI,50.133333333,19.4,unique name,4991021.9,3045360.0
 17,1.0,390.5,chrzanowski,towns,Jaworzno (m-ko),46.98,1483.0,2011.0,15932.0,19055.0,,,Woj. krakowskie,3,9360,Q158006,Jaworzno,CHRZANOWSKI,50.2,19.275,unique name,4981241.6,3051590.3
-17,1.0,406.6,chrzanowski,towns,Krzeszowice (wieś),7.34,352.0,388.0,2933.0,3366.0,,,Woj. krakowskie,3,9361,,,,,,no unique place,,
+17,1.0,406.6,chrzanowski,towns,Krzeszowice (wieś),7.34,352.0,388.0,2933.0,3366.0,,,Woj. krakowskie,3,9361,Q146509,Krzeszowice,CHRZANOWSKI,50.133333333,19.633333333,reviewed,5007544.5,3047520.2
 17,1.0,423.1,chrzanowski,towns,Szczakowa (wieś),15.58,355.0,514.0,3723.0,4558.0,,name (wieś)->Szczakowa (wieś) (scan); ,Woj. krakowskie,3,9362,,,,,,no unique place,,
 17,1.0,431.8,chrzanowski,towns,Trzebinia (m-ko),7.15,468.0,732.0,4801.0,6084.0,,,Woj. krakowskie,3,9363,Q686167,Trzebinia,CHRZANOWSKI,50.166666666,19.483333333,unique name,4996450.7,3049807.2
 17,1.0,467.1,chrzanowski,rural,Alwernia (m-ko),1.11,76.0,70.0,421.0,431.0,,,Woj. krakowskie,3,9364,Q983896,Alwernia,CHRZANOWSKI,50.06056,19.53953,unique name,5001941.4,3038608.2
@@ -9437,7 +9437,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 18,0.0,648.3,chrzanowski,rural,Żarki ą,15.74,336.0,372.0,1765.0,2001.0,,,Woj. krakowskie,3,9436,,,,,,no unique place,,
 18,0.0,656.4,chrzanowski,rural,Żary,5.81,28.0,32.0,149.0,161.0,,,Woj. krakowskie,3,9437,Q8083111,Żary,CHRZANOWSKI,50.1723,19.69324,unique name,5011220.1,3052386.0
 18,0.0,664.6,chrzanowski,rural,Żbik,3.78,62.0,77.0,364.0,418.0,,,Woj. krakowskie,3,9438,,,,,,no unique place,,
-18,0.0,710.2,dabrowski,towns,Dąbrowa (m-ko),3.57,797.0,957.0,5498.0,6017.0,,,Woj. krakowskie,3,9439,,,,,,short or generic,,
+18,0.0,710.2,dabrowski,towns,Dąbrowa (m-ko),3.57,797.0,957.0,5498.0,6017.0,,,Woj. krakowskie,3,9439,Q324971,Dąbrowa Tarnowska,DĄBROWSKI,50.175,20.983333333,reviewed,5102291.7,3065644.9
 18,0.0,718.6,dabrowski,towns,Żabno (m-ko),11.99,366.0,414.0,2009.0,2437.0,,pop21 from the printed total; ,Woj. krakowskie,3,9440,Q392988,Żabno,DĄBROWSKI,50.133333333,20.883333333,unique name,5095917.2,3059990.7
 18,1.0,309.4,dabrowski,rural,Adamierz,2.6,50.0,57.0,228.0,274.0,,,Woj. krakowskie,3,9441,Q4680148,Adamierz,DĄBROWSKI,50.20333333,20.90083333,unique name,5096011.2,3067890.4
 18,1.0,317.5,dabrowski,rural,Bieniaszowice,2.57,56.0,65.0,330.0,341.0,,,Woj. krakowskie,3,9442,Q4904549,Bieniaszowice,DĄBROWSKI,50.2175,20.761111111,unique name,5085932.3,3067982.5
@@ -10092,7 +10092,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 25,0.0,703.7,limanowski,rural,Zawadka,,56.0,58.0,280.0,306.0,,,Woj. krakowskie,3,10091,Q8067351,Zawadka,LIMANOWSKI,49.738055555,20.288611111,unique name,5059972.3,3010264.3
 25,0.0,712.4,limanowski,rural,Zbłudza,7.21,82.0,92.0,442.0,524.0,,,Woj. krakowskie,3,10092,Q8067793,Zbludza,LIMANOWSKI,49.5939,20.3497,unique name,5066546.9,2994981.4
 25,0.0,719.5,limanowski,rural,Zmiąca,10.11,13.0,13.0,788.0,824.0,,bld21 134->13; pop21 from the printed total; ,Woj. krakowskie,3,10093,Q8083320,Żmiąca,LIMANOWSKI,49.75,20.5167,unique name,5076039.6,3013904.7
-25,1.0,299.8,mielecki,towns,Mielec (m-ko),6.94,674.0,922.0,5599.0,7057.0,,,Woj. krakowskie,3,10094,,,,,,no unique place,,
+25,1.0,299.8,mielecki,towns,Mielec (m-ko),6.94,674.0,922.0,5599.0,7057.0,,,Woj. krakowskie,3,10094,Q658861,Mielec,MIELECKI,50.283333333,21.433333333,reviewed,5132154.6,3082472.4
 25,1.0,316.6,mielecki,towns,Radomyśl Wielki (m-ko),5.01,384.0,385.0,2468.0,2400.0,,,Woj. krakowskie,3,10095,Q867431,Radomyśl Wielki,MIELECKI,50.194722222,21.273333333,unique name,5122402.6,3070952.0
 25,1.0,340.4,mielecki,rural,Babule,25.48,69.0,71.0,321.0,362.0,,,Woj. krakowskie,3,10096,Q2050696,Babule,MIELECKI,50.39819,21.53857,unique name,5137564.1,3096288.2
 25,1.0,348.5,mielecki,rural,Biały Bór,18.34,121.0,141.0,562.0,669.0,,,Woj. krakowskie,3,10097,Q4902897,Biały Bór,MIELECKI,50.18,21.526388888,unique name,5140476.3,3072132.4
@@ -10288,9 +10288,9 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,1.0,346.6,myslenicki,rural,Żerosławice,2.49,65.0,69.0,345.0,344.0,,,Woj. krakowskie,3,10287,Q8083301,Żerosławice,MYŚLENICKI,49.8333,20.25,unique name,5055765.1,3020383.2
 27,1.0,387.4,nowosadecki,towns,Nowy Sącz,16.07,2088.0,2441.0,27796.0,30278.0,,,Woj. krakowskie,3,10288,Q802,Nowy Sącz,NOWOSĄDECKI,49.625,20.695555555,unique name,5090766.3,3001982.0
 27,1.0,396.0,nowosadecki,towns,Grybów,6.71,421.0,468.0,2931.0,3311.0,,,Woj. krakowskie,3,10289,Q990669,Grybów,NOWOSĄDECKI,49.624444444,20.948333333,unique name,5108814.3,3004604.1
-27,1.0,412.4,nowosadecki,towns,Krynica Zdrój (wieś),2.45,266.0,520.0,2640.0,4626.0,,,Woj. krakowskie,3,10290,,,,,,no unique place,,
+27,1.0,412.4,nowosadecki,towns,Krynica Zdrój (wieś),2.45,266.0,520.0,2640.0,4626.0,,,Woj. krakowskie,3,10290,Q259497,Krynica-Zdrój,NOWOSĄDECKI,49.42225,20.95942,reviewed,5112897.1,2982444.2
 27,1.0,420.3,nowosadecki,towns,Muszyna (m-ko),24.48,450.0,566.0,2516.0,2979.0,,,Woj. krakowskie,3,10291,Q1642884,Muszyna,NOWOSĄDECKI,49.35661,20.89718,unique name,5109499.0,2974541.4
-27,1.0,428.2,nowosadecki,towns,Piwniczna (m-ko),39.58,653.0,829.0,3632.0,4315.0,,,Woj. krakowskie,3,10292,,,,,,no unique place,,
+27,1.0,428.2,nowosadecki,towns,Piwniczna (m-ko),39.58,653.0,829.0,3632.0,4315.0,,,Woj. krakowskie,3,10292,Q1280603,Piwniczna-Zdrój,NOWOSĄDECKI,49.435277777,20.711388888,reviewed,5094916.0,2981234.8
 27,1.0,436.1,nowosadecki,towns,Stary Sącz (m-ko),16.31,806.0,929.0,4770.0,5432.0,,,Woj. krakowskie,3,10293,Q1280257,Stary Sącz,NOWOSĄDECKI,49.56364,20.63496,unique name,5087410.8,2994583.3
 27,1.0,461.8,nowosadecki,rural,Barcice,9.41,209.0,227.0,1228.0,1379.0,,,Woj. krakowskie,3,10294,Q4859898,Barcice,NOWOSĄDECKI,49.51916667,20.65166667,unique name,5089309.0,2989855.0
 27,1.0,470.0,nowosadecki,rural,Barcice Dolne,1.47,36.0,45.0,215.0,263.0,,,Woj. krakowskie,3,10295,Q4859896,Barcice Dolne,NOWOSĄDECKI,49.5275,20.65166667,unique name,5089177.1,2990773.7
@@ -10479,8 +10479,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 29,1.0,391.0,nowosadecki,rural,Żegiestów,14.85,179.0,200.0,840.0,1014.0,,,Woj. krakowskie,3,10478,Q1972276,Żegiestów,NOWOSĄDECKI,49.37549,20.79557,unique name,5101905.7,2975536.2
 29,1.0,398.9,nowosadecki,rural,Żeleźnikowa,10.5,160.0,179.0,906.0,1039.0,,,Woj. krakowskie,3,10479,,,,,,no unique place,,
 29,1.0,446.7,nowotarski,towns,Nowy Targ,49.46,1273.0,1697.0,8071.0,10406.0,,,Woj. krakowskie,3,10480,Q231593,Nowy Targ,NOWOTARSKI,49.477777777,20.032222222,unique name,5045575.3,2978991.0
-29,1.0,463.2,nowotarski,towns,Czarny Dunajec (wieś),38.0,550.0,590.0,2399.0,2783.0,,,Woj. krakowskie,3,10481,,,,,,no unique place,,
-29,1.0,471.2,nowotarski,towns,Zakopane (wieś),46.19,1430.0,2396.0,8808.0,17703.0,,,Woj. krakowskie,3,10482,,,,,,no unique place,,
+29,1.0,463.2,nowotarski,towns,Czarny Dunajec (wieś),38.0,550.0,590.0,2399.0,2783.0,,,Woj. krakowskie,3,10481,Q2368603,Czarny Dunajec,NOWOTARSKI,49.440277777,19.853333333,reviewed,5033294.0,2973101.9
+29,1.0,471.2,nowotarski,towns,Zakopane (wieś),46.19,1430.0,2396.0,8808.0,17703.0,,,Woj. krakowskie,3,10482,Q144786,Zakopane,NOWOTARSKI,49.299444444,19.951944444,reviewed,5042452.1,2958520.7
 29,1.0,500.4,nowotarski,rural,Bańska,12.45,164.0,242.0,977.0,1140.0,,,Woj. krakowskie,3,10483,,,,,,no unique place,,
 29,1.0,508.4,nowotarski,rural,Biała Woda,,123.0,110.0,463.0,494.0,,,Woj. krakowskie,3,10484,,,,,,no unique place,,
 29,1.0,516.8,nowotarski,rural,Białka,14.88,233.0,276.0,1055.0,1189.0,,,Woj. krakowskie,3,10485,,,,,,no unique place,,
@@ -10584,7 +10584,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 30,1.0,565.0,ropczycki,towns,Ropczyce,12.93,508.0,589.0,3002.0,3382.0,,,Woj. krakowskie,3,10583,Q336375,Ropczyce,ROPCZYCKI,50.083333333,21.633333333,unique name,5149687.1,3062695.4
 30,1.0,573.4,ropczycki,towns,Dębica,29.87,982.0,1329.0,6846.0,9276.0,,,Woj. krakowskie,3,10584,Q947404,Dębica,ROPCZYCKI,50.05146,21.41141,unique name,5134571.0,3056698.4
 30,1.0,581.6,ropczycki,towns,Pilzno,17.37,540.0,619.0,3546.0,3671.0,,,Woj. krakowskie,3,10585,Q1051750,Pilzno,ROPCZYCKI,49.97883,21.29228,unique name,5127380.3,3047383.2
-30,1.0,598.1,ropczycki,towns,Sędziszów (m-ko),3.9,307.0,310.0,1935.0,2142.0,,,Woj. krakowskie,3,10586,,,,,,no unique place,,
+30,1.0,598.1,ropczycki,towns,Sędziszów (m-ko),3.9,307.0,310.0,1935.0,2142.0,,,Woj. krakowskie,3,10586,Q867704,Sędziszów Małopolski,ROPCZYCKI,50.069444444,21.701388888,reviewed,5154730.4,3061939.3
 30,1.0,627.2,ropczycki,rural,Będziemyśl,5.88,148.0,159.0,706.0,770.0,,,Woj. krakowskie,3,10587,Q2672903,Będziemyśl,ROPCZYCKI,50.05,21.78333333,unique name,5160853.3,3060736.0
 30,1.0,635.6,ropczycki,rural,Bielowy,3.61,83.0,87.0,467.0,488.0,,,Woj. krakowskie,3,10588,Q4904505,Bielowy,ROPCZYCKI,49.93333333,21.33333333,unique name,5131054.5,3042825.7
 30,1.0,643.9,ropczycki,rural,Bobrowa,15.49,238.0,273.0,1252.0,1401.0,,pop31 401.0->1401 (scan); ,Woj. krakowskie,3,10589,Q932824,Bobrowa,ROPCZYCKI,50.11667,21.43086,unique name,5134830.9,3064094.5
@@ -10786,7 +10786,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 33,0.0,411.9,wadowicki,towns,Wadowice,9.97,710.0,891.0,6862.0,8400.0,,,Woj. krakowskie,3,10785,Q212856,Wadowice,WADOWICKI,49.883333333,19.5,unique name,5001652.8,3018667.4
 33,0.0,419.8,wadowicki,towns,Andrychów(m-ko,8.57,525.0,645.0,4171.0,5698.0,,,Woj. krakowskie,3,10786,Q984857,Andrychów,WADOWICKI,49.85497,19.33834,unique name,4990538.2,3014046.2
 33,0.0,436.8,wadowicki,towns,Kalwaria Zebrzydowska (m-ko],1.27,181.0,233.0,1692.0,2116.0,,,Woj. krakowskie,3,10787,Q389860,Kalwaria Zebrzydowska,WADOWICKI,49.866666666,19.683333333,unique name,5014941.9,3018545.2
-33,0.0,444.0,wadowicki,towns,Lanckorona(wieś),11.78,327.0,364.0,1617.0,1697.0,,,Woj. krakowskie,3,10788,,,,,,no unique place,,
+33,0.0,444.0,wadowicki,towns,Lanckorona(wieś),11.78,327.0,364.0,1617.0,1697.0,,,Woj. krakowskie,3,10788,Q3493672,Lanckorona,WADOWICKI,49.84496,19.71578,reviewed,5017566.1,3016456.2
 33,0.0,461.1,wadowicki,towns,Maków Podhalański (m-ko),22.03,553.0,646.0,3226.0,4111.0,,,Woj. krakowskie,3,10789,Q1280822,Maków Podhalański,WADOWICKI,49.73008,19.67711,unique name,5016469.3,3003405.1
 33,0.0,469.7,wadowicki,towns,Zator,11.53,275.0,286.0,1995.0,2179.0,,,Woj. krakowskie,3,10790,Q1281557,Zator,WADOWICKI,49.99583333,19.43777778,unique name,4995637.8,3030518.1
 33,0.0,502.6,wadowicki,rural,Babica,5.68,104.0,109.0,557.0,618.0,,,Woj. krakowskie,3,10791,Q600857,Babica,WADOWICKI,49.905,19.5475,unique name,5004725.3,3021502.2
@@ -10896,7 +10896,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 34,0.0,505.7,wadowicki,rural,Zygodowice,4.2,83.0,81.0,479.0,483.0,,,Woj. krakowskie,3,10895,Q2242280,Zygodowice,WADOWICKI,49.94327,19.52631,unique name,5002673.4,3025531.5
 34,0.0,513.6,wadowicki,rural,Żarnówka,,264.0,253.0,1369.0,1310.0,,bld21 2641->264; pop21 from the printed total; ,Woj. krakowskie,3,10896,Q4504184,Żarnówka,WADOWICKI,49.7289,19.7272,unique name,5020062.0,3003750.9
 34,0.0,554.2,zywiecki,towns,Żywiec,12.42,709.0,877.0,5774.0,6571.0,,,Woj. krakowskie,3,10897,Q373059,Żywiec,ŻYWIECKI,49.683333333,19.216666666,unique name,4984225.7,2993978.8
-34,0.0,561.4,zywiecki,towns,Sucha (m-ko),25.69,730.0,830.0,5151.0,6004.0,,,Woj. krakowskie,3,10898,,,,,,no unique place,,
+34,0.0,561.4,zywiecki,towns,Sucha (m-ko),25.69,730.0,830.0,5151.0,6004.0,,,Woj. krakowskie,3,10898,Q745005,Sucha Beskidzka,ŻYWIECKI,49.740277777,19.588611111,reviewed,5010005.4,3003696.1
 34,0.0,587.1,zywiecki,rural,Bierna,3.36,87.0,102.0,517.0,708.0,,,Woj. krakowskie,3,10899,Q4904617,Bierna,ŻYWIECKI,49.71666667,19.16666667,unique name,4980194.2,2997211.2
 34,0.0,595.7,zywiecki,rural,Brzuśnik,3.28,103.0,110.0,498.0,611.0,,,Woj. krakowskie,3,10900,Q4981708,Brzuśnik,ŻYWIECKI,49.6242,19.172,unique name,4981838.2,2987042.2
 34,0.0,603.9,zywiecki,rural,Bystra,4.72,78.0,92.0,507.0,618.0,,,Woj. krakowskie,3,10901,Q672284,Bystra,ŻYWIECKI,49.61944444,19.1875,unique name,4983013.3,2986656.5
@@ -10965,7 +10965,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 34,1.0,714.5,zywiecki,rural,Zarzecze,4.08,113.0,136.0,660.0,841.0,,,Woj. krakowskie,3,10964,Q8066983,Zarzecze,ŻYWIECKI,49.7167,19.1667,unique name,4980196.1,2997215.2
 34,1.0,722.7,zywiecki,rural,Żabnica,34.5,397.0,448.0,1765.0,2279.0,,,Woj. krakowskie,3,10965,Q8083013,Żabnica,ŻYWIECKI,49.5806,19.1564,unique name,4981315.0,2982084.4
 35,0.0,336.3,bobrecki,towns,Bobrka,16.02,63.0,77.0,4391.0,5441.0,,bld21 635->63; ,Woj. lwowskie,3,10966,Q156808,Bóbrka,BÓBRECKI,49.635833333,24.293611111,unique name,5346193.2,3047228.2
-35,0.0,344.9,bobrecki,towns,Chodorów (m-ko ï,21.54,518.0,1041.0,4513.0,7646.0,,pop21 from the printed total; ,Woj. lwowskie,3,10967,,,,,,no unique place,,
+35,0.0,344.9,bobrecki,towns,Chodorów (m-ko ï,21.54,518.0,1041.0,4513.0,7646.0,,pop21 from the printed total; ,Woj. lwowskie,3,10967,Q997404,Chodorów,BÓBRECKI,49.41,24.309444444,reviewed,5352104.6,3022727.6
 35,0.0,369.9,bobrecki,rural,Bakowce,8.17,96.0,120.0,647.0,725.0,,,Woj. lwowskie,3,10968,Q4076042,Bakowce,BÓBRECKI,49.541388888,24.366944444,unique name,5353389.1,3037919.3
 35,0.0,378.3,bobrecki,rural,Berteszów,5.67,92.0,92.0,499.0,541.0,,,Woj. lwowskie,3,10969,Q4085238,Berteszów,BÓBRECKI,49.535555555,24.325,unique name,5350543.3,3036690.7
 35,0.0,386.7,bobrecki,rural,Borodczyce,3.73,56.0,67.0,332.0,345.0,,,Woj. lwowskie,3,10970,Q4094625,Borodczyce,BÓBRECKI,49.385277777,24.230555555,unique name,5347023.6,3018914.3
@@ -11211,7 +11211,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 37,1.0,557.1,dobromilski,rural,Wołcza Dolna,10.4,167.0,191.0,907.0,1045.0,,,Woj. lwowskie,3,11210,Q4319265,Wołcza Dolna,DOBROMILSKI,49.571388888,22.900833333,unique name,5248786.5,3021605.4
 37,1.0,564.3,dobromilski,rural,Žohatyn,13.39,189.0,203.0,1013.0,1064.0,,,Woj. lwowskie,3,11211,Q8083346,Żohatyn,DOBROMILSKI,49.6833,22.4667,unique name,5215844.1,3028501.7
 37,1.0,609.6,drohobycki,towns,Drohobycz,27.67,2955.0,2735.0,26736.0,32622.0,,,Woj. lwowskie,3,11212,Q158821,Drohobycz,DROHOBYCKI,49.35,23.5,unique name,5295759.7,3005084.0
-37,1.0,618.0,drohobycki,towns,Borysław (wieś),72.52,3356.0,4228.0,35761.0,41683.0,,,Woj. lwowskie,3,11213,,,,,,no unique place,,
+37,1.0,618.0,drohobycki,towns,Borysław (wieś),72.52,3356.0,4228.0,35761.0,41683.0,,,Woj. lwowskie,3,11213,Q157525,Borysław,DROHOBYCKI,49.288055555,23.426666666,reviewed,5291764.3,2997318.3
 37,1.0,646.6,drohobycki,rural,Bilcze,58.81,403.0,444.0,1607.0,2359.0,,,Woj. lwowskie,3,11214,,,,,,no unique place,,
 37,1.0,655.2,drohobycki,rural,Bolechowce,20.96,315.0,369.0,1659.0,1936.0,,,Woj. lwowskie,3,11215,,,,,,no unique place,,
 37,1.0,662.9,drohobycki,rural,Bronica,22.91,379.0,417.0,1899.0,1899.0,,,Woj. lwowskie,3,11216,Q4097008,Bronica,DROHOBYCKI,49.446111111,23.437222222,unique name,5289371.7,3014792.8
@@ -11285,7 +11285,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 38,1.0,398.2,drohobycki,rural,Wypuczki (Ugartsberg),3.62,30.0,31.0,206.0,190.0,,,Woj. lwowskie,3,11284,,,,,,no unique place,,
 38,1.0,407.1,drohobycki,rural,Załokieć,17.15,204.0,241.0,1273.0,1564.0,,,Woj. lwowskie,3,11285,Q4185493,Załokieć,DROHOBYCKI,49.293611111,23.251111111,unique name,5279122.3,2995620.4
 38,1.0,415.2,drohobycki,rural,Zdzianna,8.76,48.0,53.0,269.0,331.0,,,Woj. lwowskie,3,11286,Q7274056,Zdzianna,DROHOBYCKI,49.298611111,23.136666666,unique name,5270852.3,2994681.2
-38,1.0,456.8,grodecki,towns,Gródek Jagiełloński (m-ko),39.82,1709.0,2079.0,10682.0,12942.0,,,Woj. lwowskie,3,11287,,,,,,no unique place,,
+38,1.0,456.8,grodecki,towns,Gródek Jagiełloński (m-ko),39.82,1709.0,2079.0,10682.0,12942.0,,,Woj. lwowskie,3,11287,Q930449,Gródek,GRÓDECKI,49.782222222,23.643611111,reviewed,5297239.4,3054386.4
 38,1.0,464.2,grodecki,towns,Janów (m-ko),16.67,357.0,472.0,2155.0,2597.0,,,Woj. lwowskie,3,11288,,,,,,no unique place,,
 38,1.0,497.3,grodecki,rural,Artyszczów,3.13,79.0,86.0,381.0,407.0,,,Woj. lwowskie,3,11289,Q4070309,Artyszczów,GRÓDECKI,49.766666666,23.675833333,unique name,5299830.6,3053111.1
 38,1.0,505.5,grodecki,rural,Bar,5.62,98.0,113.0,570.0,668.0,,,Woj. lwowskie,3,11290,Q4077542,Bar,GRÓDECKI,49.775833333,23.477777777,unique name,5285656.9,3051488.8
@@ -11532,8 +11532,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 41,0.0,540.0,jaworowski,rural,Załuże,9.91,220.0,235.0,1273.0,1353.0,,,Woj. lwowskie,3,11531,Q602407,Załuże,JAWOROWSKI,49.966111111,23.429166666,unique name,5278417.1,3071719.4
 41,0.0,548.0,jaworowski,rural,Zawadów,31.6,395.0,431.0,,2432.0,,,Woj. lwowskie,3,11532,Q4182831,Zawadów,JAWOROWSKI,50.060555555,23.3925,unique name,5273950.0,3081600.0
 41,0.0,554.9,jaworowski,rural,Żmijowiska,8.52,135.0,135.0,769.0,802.0,,,Woj. lwowskie,3,11533,Q8083317,Żmijowiska,JAWOROWSKI,50.0167,23.1833,unique name,5260114.1,3074084.6
-41,0.0,589.5,kolbuszowski,towns,Kolbuszowa(mko),7.59,482.0,489.0,2900.0,3112.0,,,Woj. lwowskie,3,11534,,,,,,no unique place,,
-41,0.0,597.4,kolbuszowski,towns,Sokołów (m-ko),15.56,636.0,671.0,3515.0,3637.0,,,Woj. lwowskie,3,11535,,,,,,no unique place,,
+41,0.0,589.5,kolbuszowski,towns,Kolbuszowa(mko),7.59,482.0,489.0,2900.0,3112.0,,,Woj. lwowskie,3,11534,Q991797,Kolbuszowa,KOLBUSZOWSKI,50.2441,21.7761,reviewed,5156925.7,3082011.1
+41,0.0,597.4,kolbuszowski,towns,Sokołów (m-ko),15.56,636.0,671.0,3515.0,3637.0,,,Woj. lwowskie,3,11535,Q867039,Sokołów Małopolski,KOLBUSZOWSKI,50.22909,22.11968,reviewed,5181333.5,3084341.8
 41,0.0,622.4,kolbuszowski,rural,Brzezówka,,26.0,32.0,145.0,174.0,,,Woj. lwowskie,3,11536,,,,,,no unique place,,
 41,0.0,630.3,kolbuszowski,rural,Brzostowa Góra,14.22,133.0,144.0,788.0,776.0,,,Woj. lwowskie,3,11537,Q4981551,Brzostowa Góra,KOLBUSZOWSKI,50.38333333,21.78333333,unique name,5154977.0,3097414.4
 41,0.0,638.7,kolbuszowski,rural,Bukowiec,2.96,55.0,57.0,308.0,319.0,,,Woj. lwowskie,3,11538,Q4987080,Bukowiec,KOLBUSZOWSKI,50.18333333,21.78333333,unique name,5158505.3,3075407.3
@@ -11926,7 +11926,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 45,1.0,520.4,lubaczowski,rural,Żuków,119.63,216.0,226.0,1263.0,1337.0,,,Woj. lwowskie,3,11925,Q8083392,Żuków,LUBACZOWSKI,50.2667,23.15,unique name,5252860.5,3101093.7
 45,1.0,593.3,lwowski,towns,Jaryczów Nowy,13.85,400.0,503.0,2148.0,2555.0,,,Woj. lwowskie,3,11926,Q4326861,Jaryczów Nowy,LWOWSKI,49.901944444,24.303333333,unique name,5341220.7,3076496.4
 45,1.0,601.7,lwowski,towns,Szczerzec,0.24,133.0,194.0,936.0,1210.0,,,Woj. lwowskie,3,11927,Q1020441,Szczerzec,LWOWSKI,49.651111111,23.855833333,unique name,5314917.8,3042869.5
-45,1.0,610.4,lwowski,towns,Winniki (wieś),19.47,578.0,706.0,3635.0,4414.0,,,Woj. lwowskie,3,11928,,,,,,no unique place,,
+45,1.0,610.4,lwowski,towns,Winniki (wieś),19.47,578.0,706.0,3635.0,4414.0,,,Woj. lwowskie,3,11928,Q997412,Winniki,LWOWSKI,49.815555555,24.129722222,reviewed,5330832.8,3064630.3
 45,1.0,635.1,lwowski,rural,Barszczowice,22.52,378.0,404.0,2136.0,2497.0,,,Woj. lwowskie,3,11929,Q4094906,Barszczowice,LWOWSKI,49.861388888,24.277777777,unique name,5340286.6,3071700.5
 45,1.0,643.5,lwowski,rural,Basiówka,9.22,115.0,132.0,744.0,917.0,,,Woj. lwowskie,3,11930,Q4079125,Basiówka,LWOWSKI,49.781111111,23.909166666,unique name,5316003.0,3057838.1
 45,1.0,651.2,lwowski,rural,Bitka Królewska,7.89,155.0,194.0,930.0,1132.0,,,Woj. lwowskie,3,11931,,,,,,no unique place,,
@@ -12189,8 +12189,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 48,1.0,381.2,mosciski,rural,Zawada,1.78,71.0,78.0,410.0,438.0,,,Woj. lwowskie,3,12188,,,,,,no unique place,,
 48,1.0,389.3,mosciski,rural,Zawadów,2.09,65.0,53.0,350.0,337.0,,,Woj. lwowskie,3,12189,Q4182828,Zawadów,MOŚCISKI,49.771666666,23.250833333,unique name,5269701.7,3048068.1
 48,1.0,397.5,mosciski,rural,Złotkowice,10.5,210.0,219.0,1215.0,1248.0,,,Woj. lwowskie,3,12190,Q4193325,Złotkowice,MOŚCISKI,49.710555555,23.04,unique name,5255977.5,3038651.5
-48,1.0,440.2,nizanski,towns,Nisko (wieś),61.28,749.0,946.0,5103.0,5461.0,,,Woj. lwowskie,3,12191,,,,,,no unique place,,
-48,1.0,448.6,nizanski,towns,Rudnik (m-ko),30.45,450.0,654.0,2959.0,3930.0,,,Woj. lwowskie,3,12192,,,,,,no unique place,,
+48,1.0,440.2,nizanski,towns,Nisko (wieś),61.28,749.0,946.0,5103.0,5461.0,,,Woj. lwowskie,3,12191,Q983983,Nisko,NIŻAŃSKI,50.533333333,22.133333333,reviewed,5176761.0,3117958.4
+48,1.0,448.6,nizanski,towns,Rudnik (m-ko),30.45,450.0,654.0,2959.0,3930.0,,,Woj. lwowskie,3,12192,Q1028027,Rudnik nad Sanem,NIŻAŃSKI,50.443888888,22.240833333,reviewed,5185903.9,3109388.6
 48,1.0,456.8,nizanski,towns,Ulanów (m-ko),8.33,406.0,451.0,2192.0,2504.0,,,Woj. lwowskie,3,12193,Q867437,Ulanów,NIŻAŃSKI,50.49031,22.26362,unique name,5186642.8,3114761.8
 48,1.0,487.5,nizanski,rural,Bieliniec,3.52,82.0,83.0,434.0,423.0,,,Woj. lwowskie,3,12194,Q4904485,Bieliniec,NIŻAŃSKI,50.46666667,22.26666667,unique name,5187290.5,3112198.6
 48,1.0,495.9,nizanski,rural,Bieliny,9.31,156.0,186.0,830.0,912.0,,,Woj. lwowskie,3,12195,Q4904489,Bieliny,NIŻAŃSKI,50.44527778,22.29166667,unique name,5189431.1,3110143.8
@@ -12424,7 +12424,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 51,0.0,609.6,przeworski,rural,Zagórze,6.77,159.0,171.0,985.0,1008.0,,,Woj. lwowskie,3,12423,Q8064570,Zagórze,PRZEWORSKI,49.95,22.3667,unique name,5203833.1,3056599.5
 51,0.0,619.0,przeworski,rural,Żtiklin,4.56,99.0,105.0,542.0,544.0,,,Woj. lwowskie,3,12424,,,,,,no unique place,,
 51,0.0,627.2,przeworski,rural,Žurawiczki,11.43,253.0,277.0,1424.0,1476.0,,,Woj. lwowskie,3,12425,Q8083422,Żurawiczki,PRZEWORSKI,50.0137,22.49949,unique name,5212019.4,3065208.3
-51,0.0,660.0,rawski,towns,Rawa Ruska (lH-tO),18.76,1042.0,1357.0,8970.0,11146.0,,,Woj. lwowskie,3,12426,,,,,,no unique place,,
+51,0.0,660.0,rawski,towns,Rawa Ruska (lH-tO),18.76,1042.0,1357.0,8970.0,11146.0,,,Woj. lwowskie,3,12426,Q997343,Rawa Ruska,RAWSKI (RAWA RUSKA),50.25,23.616666666,reviewed,5285837.2,3105313.1
 51,0.0,667.5,rawski,towns,Niemirów (m-ko),14.83,446.0,634.0,2463.0,3016.0,,,Woj. lwowskie,3,12427,Q1977281,Niemirów,RAWSKI (RAWA RUSKA),50.103888888,23.434444444,unique name,5276027.1,3086899.7
 51,0.0,676.6,rawski,towns,Uhnów (m-ko),19.84,653.0,770.0,3575.0,3639.0,,,Woj. lwowskie,3,12428,Q156812,Uhnów,RAWSKI (RAWA RUSKA),50.366666666,23.744444444,unique name,5292369.9,3119794.1
 51,0.0,708.7,rawski,rural,?,25.58,310.0,411.0,2075.0,2248.0,,,Woj. lwowskie,3,12429,,,,,,short or generic,,
@@ -12570,7 +12570,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 53,0.0,364.4,rudecki,rural,Zagórze,6.36,147.0,183.0,855.0,921.0,,,Woj. lwowskie,3,12569,Q4183644,Zagórze,RUDECKI,49.6225,23.365833333,unique name,5280794.2,3033201.1
 53,0.0,396.0,rzeszowski,towns,Rzeszów,7.65,1409.0,1651.0,24942.0,27499.0,,,Woj. lwowskie,3,12570,Q598,Rzeszów,RZESZOWSKI,50.041111111,21.998888888,unique name,5176219.2,3062252.8
 53,0.0,404.4,rzeszowski,towns,Błażowa (m-ko),30.01,901.0,947.0,5123.0,4631.0,,,Woj. lwowskie,3,12571,Q122758,Błażowa,RZESZOWSKI,49.883333333,22.1,unique name,5186198.6,3046088.0
-53,0.0,412.6,rzeszowski,towns,Głogów (m-ko),13.74,420.0,501.0,2291.0,2550.0,,,Woj. lwowskie,3,12572,,,,,,no unique place,,
+53,0.0,412.6,rzeszowski,towns,Głogów (m-ko),13.74,420.0,501.0,2291.0,2550.0,,,Woj. lwowskie,3,12572,Q1025309,Głogów Małopolski,RZESZOWSKI,50.166666666,21.966666666,reviewed,5171701.2,3075687.8
 53,0.0,421.5,rzeszowski,towns,Strzyżów,8.95,302.0,332.0,2905.0,3060.0,,,Woj. lwowskie,3,12573,Q835423,Strzyżów,RZESZOWSKI,49.870833333,21.791111111,unique name,5164554.0,3041111.2
 53,0.0,429.2,rzeszowski,towns,Tyczyn (m-ko),9.65,502.0,538.0,3095.0,3039.0,,,Woj. lwowskie,3,12574,Q1946067,Tyczyn,RZESZOWSKI,49.96384,22.03398,unique name,5180082.2,3054164.7
 53,0.0,458.7,rzeszowski,rural,Baoica,9.11,163.0,205.0,909.0,980.0,,,Woj. lwowskie,3,12575,,,,,,no unique place,,
@@ -12686,7 +12686,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 54,0.0,645.4,rzeszowski,rural,Żarnowa,9.82,193.0,222.0,1052.0,1147.0,,,Woj. lwowskie,3,12685,Q393017,Żarnowa,RZESZOWSKI,49.873888888,21.82,unique name,5166546.3,3041780.4
 54,0.0,653.8,rzeszowski,rural,Żyznów,13.11,220.0,242.0,1156.0,1217.0,,,Woj. lwowskie,3,12686,Q8083522,Żyznów,RZESZOWSKI,49.8169,21.8392,unique name,5168911.4,3035732.1
 54,0.0,689.1,samborski,towns,Sambor,32.21,2095.0,2435.0,19417.0,22111.0,,,Woj. lwowskie,3,12687,Q156593,Sambor,SAMBORSKI,49.516666666,23.2,unique name,5271109.1,3019429.9
-54,0.0,698.2,samborski,towns,Chyrów (m-koj I,,529.0,602.0,3490.0,3864.0,,,Woj. lwowskie,3,12688,,,,,,no unique place,,
+54,0.0,698.2,samborski,towns,Chyrów (m-koj I,,529.0,602.0,3490.0,3864.0,,,Woj. lwowskie,3,12688,Q1020128,Chyrów,DOBROMILSKI,49.535555555,22.854444444,reviewed,5246173.7,3017084.8
 54,1.0,283.5,samborski,towns,Stara Sól,6.1,231.0,248.0,1170.0,1152.0,,,Woj. lwowskie,3,12689,Q1019877,Stara Sól,SAMBORSKI,49.489444444,22.965555555,unique name,5254962.3,3013430.4
 54,1.0,291.9,samborski,towns,Stary Sambor,14.15,734.0,766.0,4314.0,4867.0,,,Woj. lwowskie,3,12690,Q1025844,Stary Sambor,SAMBORSKI,49.433333333,23.0,unique name,5258495.4,3007710.2
 54,1.0,319.0,samborski,rural,Rabina,9.87,297.0,292.0,1619.0,1687.0,,,Woj. lwowskie,3,12691,,,,,,no unique place,,
@@ -13036,7 +13036,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 58,0.0,589.0,sokalski,rural,Żniatyn,,131.0,149.0,887.0,955.0,,,Woj. lwowskie,3,13035,Q8083328,Żniatyn,SOKALSKI,50.47942,23.97844,unique name,5306316.2,3135281.9
 58,0.0,597.4,sokalski,rural,Żużel,13.81,161.0,227.0,1094.0,1250.0,,,Woj. lwowskie,3,13036,,,,,,no unique place,,
 58,0.0,655.0,tarnobrzeski,towns,Tarnobrzeg (m-ko),1.7,436.0,507.0,3169.0,3643.0,,,Woj. lwowskie,3,13037,Q28516,Tarnobrzeg,TARNOBRZESKI,50.583333333,21.683333333,unique name,5144463.2,3118290.6
-58,0.0,663.2,tarnobrzeski,towns,Baranów (m-ko),9.09,299.0,322.0,1794.0,1815.0,,,Woj. lwowskie,3,13038,,,,,,no unique place,,
+58,0.0,663.2,tarnobrzeski,towns,Baranów (m-ko),9.09,299.0,322.0,1794.0,1815.0,,,Woj. lwowskie,3,13038,Q807271,Baranów Sandomierski,TARNOBRZESKI,50.5,21.533333333,reviewed,5135435.8,3107437.7
 58,0.0,679.7,tarnobrzeski,towns,Rozwadów (m-ko),1.87,305.0,477.0,2700.0,3311.0,,,Woj. lwowskie,3,13039,,,,,,no unique place,,
 58,1.0,299.8,tarnobrzeski,rural,Alfredówka,3.07,93.0,88.0,499.0,500.0,,,Woj. lwowskie,3,13040,Q2362371,Alfredówka,TARNOBRZESKI,50.46558,21.76416,unique name,5152182.7,3106246.5
 58,1.0,308.4,tarnobrzeski,rural,Antoniów,,194.0,198.0,918.0,960.0,,,Woj. lwowskie,3,13041,Q4777146,Antoniów,TARNOBRZESKI,50.7167,21.9,unique name,5157194.8,3135425.9
@@ -13761,7 +13761,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 67,0.0,297.6,rohatynski,rural,Żołczów,10.49,156.0,221.0,1002.0,1362.0,,,Woj. stanisławowskie,3,13760,Q4182108,Żołczów,ROHATYŃSKI,49.359166666,24.718333333,unique name,5382226.4,3022999.6
 67,0.0,305.8,rohatynski,rural,Żurawienko,9.24,107.0,117.0,481.0,574.0,,,Woj. stanisławowskie,3,13761,Q4181667,Żurawienko,ROHATYŃSKI,49.241666666,24.371111111,unique name,5360062.6,3005171.5
 67,0.0,313.7,rohatynski,rural,Żurów,11.5,198.0,241.0,1097.0,1297.0,,,Woj. stanisławowskie,3,13762,Q576990,Żurów,ROHATYŃSKI,49.303333333,24.444444444,unique name,5363968.8,3012961.5
-67,0.0,354.5,stanislawowski,towns,Stanisławów,13.83,4475.0,5913.0,51391.0,60256.0,,,Woj. stanisławowskie,3,13763,,,,,,no unique place,,
+67,0.0,354.5,stanislawowski,towns,Stanisławów,13.83,4475.0,5913.0,51391.0,60256.0,,,Woj. stanisławowskie,3,13763,Q156726,Iwano-Frankiwsk,STANISŁAWOWSKI,48.922777777,24.710555555,reviewed,5391153.0,2975157.9
 67,0.0,371.6,stanislawowski,towns,Bohorodczany (m-ko),7.61,494.0,617.0,2721.0,3151.0,,,Woj. stanisławowskie,3,13764,Q639830,Bohorodczany,STANISŁAWOWSKI,48.8,24.533333333,unique name,5381082.4,2959156.7
 67,0.0,379.5,stanislawowski,towns,Halicz,24.9,598.0,841.0,3442.0,4386.0,,,Woj. stanisławowskie,3,13765,Q146450,Halicz,STANISŁAWOWSKI,49.112777777,24.721666666,unique name,5387824.3,2996100.1
 67,0.0,403.7,stanislawowski,rural,Bednarów,13.66,353.0,442.0,1751.0,1896.0,,,Woj. stanisławowskie,3,13766,Q4089985,Bednarów,STANISŁAWOWSKI,49.029722222,24.5375,unique name,5376462.3,2984351.8
@@ -14133,7 +14133,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 71,1.0,617.1,zydaczowski,rural,Źurawków,2.66,60.0,63.0,318.0,326.0,,,Woj. stanisławowskie,3,14132,,,,,,no unique place,,
 71,1.0,625.2,zydaczowski,rural,Żyrawa,16.5,116.0,146.0,814.0,860.0,,,Woj. stanisławowskie,3,14133,,,,,,no unique place,,
 71,1.0,685.7,borszczowski,towns,Borszczów,,886.0,1151.0,5122.0,6235.0,,,Woj. tarnopolskie,3,14134,Q148923,Borszczów,BORSZCZOWSKI,48.802385274,26.040006814,unique name,5489010.8,2982274.0
-71,1.0,696.5,borszczowski,towns,Skała (m-ko),,739.0,788.0,4248.0,5130.0,,,Woj. tarnopolskie,3,14135,,,,,,no unique place,,
+71,1.0,696.5,borszczowski,towns,Skała (m-ko),,739.0,788.0,4248.0,5130.0,,,Woj. tarnopolskie,3,14135,Q969475,Skała Podolska,BORSZCZOWSKI,48.851666666,26.201111111,reviewed,5499350.3,2990221.0
 71,1.0,734.8,borszczowski,towns,la commune rurale de ,,,11.0,,,,,Woj. tarnopolskie,3,14136,,,,,,no population,,
 72,0.0,330.8,borszczowski,rural,Babińce ad Dźwinogród,4.27,82.0,94.0,360.0,416.0,,,Woj. tarnopolskie,3,14137,,,,,,no unique place,,
 72,0.0,347.1,borszczowski,rural,Babińce ad Krzywcze,18.39,345.0,369.0,1428.0,1582.0,,,Woj. tarnopolskie,3,14138,,,,,,no unique place,,
@@ -14475,7 +14475,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 75,1.0,612.5,czortkowski,rural,Zabłotówka,13.04,194.0,244.0,1065.0,1140.0,,,Woj. tarnopolskie,3,14474,Q4182537,Zabłotówka,CZORTKOWSKI,48.886388888,25.837777777,unique name,5472592.5,2988240.1
 75,1.0,621.4,czortkowski,rural,Zalesie,25.1,384.0,475.0,2012.0,2231.0,,,Woj. tarnopolskie,3,14475,Q4185299,Zalesie,CZORTKOWSKI,48.943888888,25.891666666,unique name,5475095.6,2995358.6
 75,1.0,629.5,czortkowski,rural,Zwiniacz,27.75,402.0,476.0,2056.0,2210.0,,,Woj. tarnopolskie,3,14476,Q4189648,Zwiniacz,CZORTKOWSKI,49.126388888,25.681666666,unique name,5455895.4,3011993.0
-75,1.0,679.0,kamionecki,towns,Kamionka Strumilowa,15.33,880.0,1151.0,6518.0,7935.0,,,Woj. tarnopolskie,3,14477,,,,,,no unique place,,
+75,1.0,679.0,kamionecki,towns,Kamionka Strumilowa,15.33,880.0,1151.0,6518.0,7935.0,,,Woj. tarnopolskie,3,14477,Q1020330,Kamionka Bużańska,KAMIONECKI,50.108055555,24.345555555,reviewed,5339780.4,3099647.2
 75,1.0,686.4,kamionecki,towns,Busk,33.83,107.0,1302.0,6440.0,7010.0,,,Woj. tarnopolskie,3,14478,Q282824,Busk,KAMIONECKI,49.966666666,24.616666666,unique name,5361822.3,3087991.4
 76,0.0,309.6,kamionecki,rural,Adamy,18.65,192.0,257.0,1321.0,1372.0,,,Woj. tarnopolskie,3,14479,Q10749715,Adamy,KAMIONECKI,50.03333333,24.7,unique name,5366204.1,3096471.7
 76,0.0,317.8,kamionecki,rural,Banunin,8.02,149.0,156.0,783.0,855.0,,,Woj. tarnopolskie,3,14480,Q4077513,Banunin,KAMIONECKI,49.956388888,24.396666666,unique name,5346611.9,3083760.4
@@ -14540,7 +14540,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 76,1.0,399.4,kamionecki,rural,Żelechów Mały,9.13,156.0,183.0,879.0,934.0,,,Woj. tarnopolskie,3,14539,,,,,,no unique place,,
 76,1.0,408.5,kamionecki,rural,Żelechów Wielki,15.18,255.0,301.0,1646.0,1655.0,,,Woj. tarnopolskie,3,14540,Q4106820,Żelechów Wielki,KAMIONECKI,49.994722222,24.424444444,unique name,5347737.3,3088345.4
 76,1.0,416.7,kamionecki,rural,Żuratyn,6.69,112.0,103.0,569.0,546.0,,,Woj. tarnopolskie,3,14541,Q4181864,Żuratyn,KAMIONECKI,49.941666666,24.600833333,unique name,5361255.9,3085031.3
-76,1.0,458.0,kopyczyniecki,towns,Kopyczyńce (I-Ioj,55.1,1195.0,1410.0,8146.0,8732.0,,,Woj. tarnopolskie,3,14542,,,,,,no unique place,,
+76,1.0,458.0,kopyczyniecki,towns,Kopyczyńce (I-Ioj,55.1,1195.0,1410.0,8146.0,8732.0,,,Woj. tarnopolskie,3,14542,Q997381,Kopyczyńce,KOPYCZYNIECKI,49.108674442,25.911870939,reviewed,5472672.5,3013648.9
 76,1.0,466.4,kopyczyniecki,towns,Husiatyn,14.49,349.0,510.0,2133.0,2675.0,,,Woj. tarnopolskie,3,14543,Q1638961,Husiatyn,KOPYCZYNIECKI,49.070811307,26.193878984,unique name,5493609.2,3013989.4
 76,1.0,491.6,kopyczyniecki,rural,Bosyrv,7.27,161.0,165.0,681.0,745.0,,,Woj. tarnopolskie,3,14544,,,,,,no unique place,,
 76,1.0,499.5,kopyczyniecki,rural,Celejów,7.74,186.0,210.0,946.0,1044.0,,,Woj. tarnopolskie,3,14545,Q4503732,Celejów,KOPYCZYNIECKI,49.156888388,26.01993462,unique name,5479211.8,3020608.5
@@ -14730,8 +14730,8 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 78,1.0,634.8,przemyslanski,rural,Zamoście,12.15,190.0,192.0,982.0,965.0,,,Woj. tarnopolskie,3,14729,Q131339188,Zamoście,PRZEMYŚLAŃSKI,49.831388888,24.516944444,unique name,5357752.8,3071775.5
 78,1.0,642.5,przemyslanski,rural,Żeniów I,5.79,100.0,110.0,476.0,529.0,,,Woj. tarnopolskie,3,14730,,,,,,no unique place,,
 78,1.0,651.9,przemyslanski,rural,Żędowice,6.71,112.0,131.0,617.0,673.0,,,Woj. tarnopolskie,3,14731,,,,,,no unique place,,
-78,1.0,684.8,radziecbowski,towns,Radziechóy m-ko),,513.0,715.0,4739.0,5440.0,,,Woj. tarnopolskie,3,14732,,,,,,no unique place,,
-78,1.0,692.2,radziecbowski,towns,Łopatyn (m-ko) I,,584.0,650.0,3399.0,3427.0,,,Woj. tarnopolskie,3,14733,,,,,,no unique place,,
+78,1.0,684.8,radziecbowski,towns,Radziechóy m-ko),,513.0,715.0,4739.0,5440.0,,,Woj. tarnopolskie,3,14732,Q904046,Radziechów,RADZIECHOWSKI,50.282777777,24.6375,reviewed,5356378.1,3122867.2
+78,1.0,692.2,radziecbowski,towns,Łopatyn (m-ko) I,,584.0,650.0,3399.0,3427.0,,,Woj. tarnopolskie,3,14733,Q574670,Łopatyn,RADZIECHOWSKI,50.215,24.834722222,reviewed,5371611.2,3118268.8
 79,0.0,307.5,radziecbowski,rural,Baryłów,17.95,187.0,211.0,990.0,1104.0,,,Woj. tarnopolskie,3,14734,Q601309,Baryłów,RADZIECHOWSKI,50.341111111,24.866388888,unique name,5371016.4,3132512.2
 79,0.0,316.1,radziecbowski,rural,Batyjów,4.71,71.0,71.0,419.0,418.0,,,Woj. tarnopolskie,3,14735,Q4079570,Batyjów,RADZIECHOWSKI,50.278333333,24.871944444,unique name,5372798.3,3125728.7
 79,0.0,324.3,radziecbowski,rural,Chmielno,21.86,193.0,201.0,1034.0,1126.0,,,Woj. tarnopolskie,3,14736,,,,,,no unique place,,
@@ -15171,7 +15171,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 84,0.0,555.5,zborowski,rural,Żabin,71.2,119.0,140.0,707.0,809.0,,,Woj. tarnopolskie,3,15170,Q4177755,Żabin,ZBOROWSKI,49.648888888,25.001388888,unique name,5395869.0,3058802.3
 84,0.0,592.8,zloczowski,towns,Złoczów,11.01,968.0,1209.0,11130.0,13265.0,,,Woj. tarnopolskie,3,15171,Q623594,Złoczów,ZŁOCZOWSKI,49.807490888,24.903061305,unique name,5385424.3,3074703.0
 84,0.0,601.1,zloczowski,towns,Olesko,37.21,623.0,713.0,3698.0,3824.0,,,Woj. tarnopolskie,3,15172,Q2019437,Olesko,ZŁOCZOWSKI,49.96233,24.89336,unique name,5381310.5,3091490.0
-84,0.0,609.9,zloczowski,towns,Sassów (m-ko),24.67,508.0,545.0,3099.0,3112.0,,,Woj. tarnopolskie,3,15173,,,,,,no unique place,,
+84,0.0,609.9,zloczowski,towns,Sassów (m-ko),24.67,508.0,545.0,3099.0,3112.0,,,Woj. tarnopolskie,3,15173,Q4408930,Sasów,ZŁOCZOWSKI,49.870833333,24.948888888,reviewed,5387236.6,3082294.5
 84,0.0,637.9,zloczowski,rural,Bałuczyn,20.02,202.0,236.0,1070.0,1196.0,,,Woj. tarnopolskie,3,15174,Q4077005,Bałuczyn,ZŁOCZOWSKI,49.854166666,24.561944444,unique name,5360424.3,3074905.8
 84,0.0,646.3,zloczowski,rural,Bełżec,19.1,287.0,337.0,1442.0,1649.0,,,Woj. tarnopolskie,3,15175,Q4143265,Bełzec,ZŁOCZOWSKI,49.874444444,24.785833333,unique name,5375710.6,3080326.6
 84,0.0,654.5,zloczowski,rural,Bezbrady,12.21,165.0,216.0,1084.0,1203.0,,,Woj. tarnopolskie,3,15176,,,,,,no unique place,,

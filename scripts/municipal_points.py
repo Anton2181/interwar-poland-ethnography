@@ -50,6 +50,20 @@ def locate():
             raise ValueError(f'Check city {unit}')
         points.loc[mask,fields] = ref.iloc[0][fields].tolist()
         points.loc[mask,'status'] = 'reviewed'
+    towns = pd.read_csv(ROOT/'config/municipal_towns.csv')
+    if towns.index_row.duplicated().any() or towns.qid.duplicated().any():
+        raise ValueError('Duplicate town review')
+    for town in towns.itertuples():
+        i = town.index_row-1
+        row = points.loc[i]
+        ref = places[places.qid.eq(town.qid)]
+        if (row.section != 'towns' or pd.notna(row.qid)
+                or (row.unit,row['name'],row.pop31) != (town.unit,town.name,town.pop31)
+                or len(ref)!=1 or ref.modern.item()!=town.modern
+                or ref.unit_key.item()!=town.reference_unit):
+            raise ValueError(f'Check town review {town.name}')
+        points.loc[i,fields] = ref.iloc[0][fields].tolist()
+        points.loc[i,'status'] = 'reviewed'
     points['x'],points['y'] = Transformer.from_crs(4326,3035,always_xy=True).transform(points.lon,points.lat)
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 

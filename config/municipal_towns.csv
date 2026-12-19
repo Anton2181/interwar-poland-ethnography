@@ -1,0 +1,116 @@
+index_row,unit,name,pop31,qid,modern,reference_unit
+1,blonski,Grodzisk Maz,15678.0,Q924078,Grodzisk Mazowiecki,blonski
+31,gostyninski,Gąbin,5690.0,Q1938793,Gąbin,gostyninski
+44,grojecki,Góra - Kalwarja,7097.0,Q2461285,Góra Kalwaria,grojecki
+80,lipnowski,Lipno,10415.0,Q324922,Lipno,lipnowski
+81,lipnowski,Dobrzyń nad Wisłą,2838.0,Q2461621,Dobrzyń nad Wisłą,lipnowski
+109,makowski,Maków Mazow,6645.0,Q983871,Maków Mazowiecki,makowski
+119,minski,Mińsk Mazow,13015.0,Q648071,Mińsk Mazowiecki,minski
+138,mlawski,Mława,19584.0,Q983868,Mława,mlawski
+153,nieszawski,Aleksandrów,9565.0,Q325124,Aleksandrów Kujawski,nieszawski
+200,przasnyski,Przasnysz,7838.0,Q672964,Przasnysz,przasnycki
+201,przasnyski,Chorzele,3032.0,Q991962,Chorzele,przasnycki
+241,rawski,Rawa Mazow,9200.0,Q149059,Rawa Mazowiecka,rawski
+243,rawski,Nowe Miasto,3877.0,Q1019505,Nowe Miasto nad Pilicą,rawski
+310,warszawski,Nowy Dwór,9386.0,Q690039,Nowy Dwór Mazowiecki,warszawski
+342,wloclawski,Brześć Kujaw,5837.0,Q985649,Brześć Kujawski,wloclawski
+345,wloclawski,Lubień,2241.0,Q1005855,Lubień Kujawski,wloclawski
+347,wloclawski,Przedecz,3322.0,Q986966,Przedecz,kolski
+364,brzezinski,Tomaszów Maz,38088.0,Q157994,Tomaszów Mazowiecki,brzezinski
+404,kolski,Dąbie,3825.0,Q554294,Dąbie,kolski
+419,koninski,Konin,10390.0,Q52845,Konin,koninski
+456,laski,Pabjanice,45614.0,Q158589,Pabianice,laski
+492,lodzki,Aleksandrów,11554.0,Q664371,Aleksandrów Łódzki,lodzki
+493,lodzki,Konstantynów,8167.0,Q867349,Konstantynów Łódzki,lodzki
+513,piotrkowski,Piotrków,51294.0,Q158004,Piotrków Trybunalski,piotrkowski
+538,radomszczanski,Koniecpol,2518.0,Q1003267,Koniecpol,wloszczowski
+673,ilzecki,Wierzbnik,7379.0,Q751094,Starachowice,ilzecki
+818,opatowski,Ostrowiec,25983.0,Q730929,Ostrowiec Świętokrzyski,opatowski
+888,radomski,Radom,78073.0,Q104740,Radom,radom m
+930,stopnicki,Busko,5026.0,Q256782,Busko-Zdrój,stopnicki
+1028,chelmski,Chełm ,29222.0,Q234184,Chełm,chelmski
+1079,janowski,Janów,7067.0,Q991840,Janów Lubelski,janowski
+1080,janowski,Kraśnik,11615.0,Q983723,Kraśnik,janowski
+1096,krasnystawski,Krasnystaw,10435.0,Q155088,Krasnystaw,krasnostawski
+1144,lukowski,Kock,4462.0,Q991819,Kock,lukowski
+1145,lukowski,Stoczek,3589.0,Q219106,Stoczek Łukowski,lukowski
+1183,radzynski,Radzyń,5291.0,Q983866,Radzyń Podlaski,radzynski
+1184,radzynski,Międzyrzec,16837.0,Q34267,Międzyrzec Podlaski,radzynski
+1224,sokolowski,Sokołów,9901.0,Q1613105,Sokołów Podlaski,sokolowski
+1267,wlodawski,Ostrów,4753.0,Q1946017,Ostrów Lubelski,wlodawski
+1334,bielski,Bielsk,7029.0,Q850714,Bielsk Podlaski,bielski
+1444,sokolski,Dąbrowa,3482.0,Q986406,Dąbrowa Białostocka,sokolski
+1556,molodecki,Mołodeczno,5964.0,Q201203,Mołodeczno,molodeczanski
+1557,molodecki,Radoszkowice,2574.0,Q2993986,Radoszkowicze,molodeczanski
+1558,molodecki,Rakó.w,3481.0,Q2500789,Raków,molodeczanski
+1589,swiecianski,Nowo-Święciany,3838.0,Q392772,Nowe Święciany,swiecianski
+1732,brzeski,Brześć n/Bugiem,48431.0,Q140147,Brześć,brzeski
+1733,brzeski,Kamieniec Litew,3001.0,Q956614,Kamieniec,brzeski
+1734,brzeski,Wysokie Litew,2739.0,Q956627,Wysokie,brzeski
+1771,kosowski,Kosów,3256.0,Q956635,Kosów,iwacewicki
+1772,kosowski,Różana,3986.0,Q615132,Różana,iwacewicki
+1808,pruzanski,Bereza Kartuska,4521.0,Q879406,Bereza,pruzanski
+1888,lubomelski,Lubomi,4111.0,Q974468,Luboml,lubomelski
+2229,czarnkowski,Wieleń nad Notecią,3403.0,Q988612,Wieleń,czarnkowski
+2528,gostynski,Krobja,2384.0,Q556944,Krobia,gostynski
+2868,jarocinski,Jaraczew,833.0,Q667845,Jaraczewo,jarocinski
+3104,kepinski,Grabów,1682.0,Q206125,Grabów nad Prosną,kepinski
+3105,kepinski,Mikstat,1316.0,Q1551924,Mikstat,ostrowski
+3561,krotoszynski,Borek,2052.0,Q1005972,Borek Wielkopolski,gostynski
+3564,krotoszynski,Koźmin,5450.0,Q679745,Koźmin Wielkopolski,krotoszynski
+4213,nowotomyski,Grodzisk,6161.0,Q52829,Grodzisk Wielkopolski,nowotomyski
+4214,nowotomyski,Lwówek,2542.0,Q1005905,Lwówek,nowotomyski
+4563,ostrowski,Sulmierzyce,2476.0,Q991856,Sulmierzyce,krotoszynski
+5295,szubinski,Łabiszyn,2464.0,Q345163,Łabiszyn,szubinski
+5296,szubinski,Ryuarzewo,688.0,Q5353570,Rynarzewo,szubinski
+5465,sredzki,Środa,8087.0,Q52903,Środa Wielkopolska,sredzki
+5646,sremski,Książ,928.0,Q1007342,Książ Wielkopolski,sremski
+6306,wyrzyski,Miasteczko,1218.0,Q1002962,Miasteczko Krajeńskie,wyrzyski
+6308,wyrzyski,Nakło,10303.0,Q988576,Nakło nad Notecią,wyrzyski
+6479,zninski,Janowiec,3029.0,Q948367,Janowiec Wielkopolski,zninski
+6611,rrodnicki,Brodnica,8521.0,Q690030,Brodnica,brodnicki
+6612,rrodnicki,Górzno,1806.0,Q1023746,Górzno,brodnicki
+7103,grudziadzki,Radzyń,1987.0,Q991917,Radzyń Chełmiński,grudziadzki
+7529,lubawski,Nowemiasto,4473.0,Q176229,Nowe Miasto Lubawskie,lubawski
+7809,sepolenski,Sępolno,3992.0,Q324888,Sępólno Krajeńskie,sepolenski
+7810,sepolenski,Kamień Pomorski,1827.0,Q1021223,Kamień Krajeński,sepolenski
+7872,starogardzki,Starogard,13356.0,Q503146,Starogard Gdański,starogardzki
+7981,swiecki,Nowe,4671.0,Q164023,Nowe,swiecki
+8525,wabrzeski,Kowalewo,3654.0,Q1288480,Kowalewo Pomorskie,wabrzeski
+8668,cieszynski,Cieszyn,17791.0,Q321197,Cieszyn,cieszynski
+8721,katowicki,Mysłowice,22943.0,Q161595,Mysłowice,katowicki
+8788,pszczynski,Bieruń Stary,3059.0,Q325108,Bieruń,pszczynski
+8885,rybnicki,Wodzisław,4942.0,Q500260,Wodzisław Śląski,rybnicki
+9018,tarnogorski,Miasteczko,2408.0,Q651788,Miasteczko Śląskie,tarnogorski
+9114,bochenski,Wiśnicz Nowy (m-ko),2628.0,Q1011553,Nowy Wiśnicz,bochenski
+9249,brzeski,Brzesko (m-knl,3672.0,Q324884,Brzesko,brzeski
+9250,brzeski,Wojnicz (tn-ko),2062.0,Q1089052,Wojnicz,brzeski
+9361,chrzanowski,Krzeszowice (wieś),3366.0,Q146509,Krzeszowice,chrzanowski
+9439,dabrowski,Dąbrowa (m-ko),6017.0,Q324971,Dąbrowa Tarnowska,dabrowski
+10094,mielecki,Mielec (m-ko),7057.0,Q658861,Mielec,mielecki
+10290,nowosadecki,Krynica Zdrój (wieś),4626.0,Q259497,Krynica-Zdrój,nowosadecki
+10292,nowosadecki,Piwniczna (m-ko),4315.0,Q1280603,Piwniczna-Zdrój,nowosadecki
+10481,nowotarski,Czarny Dunajec (wieś),2783.0,Q2368603,Czarny Dunajec,nowotarski
+10482,nowotarski,Zakopane (wieś),17703.0,Q144786,Zakopane,nowotarski
+10586,ropczycki,Sędziszów (m-ko),2142.0,Q867704,Sędziszów Małopolski,ropczycki
+10788,wadowicki,Lanckorona(wieś),1697.0,Q3493672,Lanckorona,wadowicki
+10898,zywiecki,Sucha (m-ko),6004.0,Q745005,Sucha Beskidzka,zywiecki
+10967,bobrecki,Chodorów (m-ko ï,7646.0,Q997404,Chodorów,bobrecki
+11213,drohobycki,Borysław (wieś),41683.0,Q157525,Borysław,drohobycki
+11287,grodecki,Gródek Jagiełloński (m-ko),12942.0,Q930449,Gródek,grodecki
+11534,kolbuszowski,Kolbuszowa(mko),3112.0,Q991797,Kolbuszowa,kolbuszowski
+11535,kolbuszowski,Sokołów (m-ko),3637.0,Q867039,Sokołów Małopolski,kolbuszowski
+11928,lwowski,Winniki (wieś),4414.0,Q997412,Winniki,lwowski
+12191,nizanski,Nisko (wieś),5461.0,Q983983,Nisko,nizanski
+12192,nizanski,Rudnik (m-ko),3930.0,Q1028027,Rudnik nad Sanem,nizanski
+12426,rawski,Rawa Ruska (lH-tO),11146.0,Q997343,Rawa Ruska,rawski
+12572,rzeszowski,Głogów (m-ko),2550.0,Q1025309,Głogów Małopolski,rzeszowski
+12688,samborski,Chyrów (m-koj I,3864.0,Q1020128,Chyrów,dobromilski
+13038,tarnobrzeski,Baranów (m-ko),1815.0,Q807271,Baranów Sandomierski,tarnobrzeski
+13763,stanislawowski,Stanisławów,60256.0,Q156726,Iwano-Frankiwsk,stanislawowski
+14135,borszczowski,Skała (m-ko),5130.0,Q969475,Skała Podolska,borszczowski
+14477,kamionecki,Kamionka Strumilowa,7935.0,Q1020330,Kamionka Bużańska,kamionecki
+14542,kopyczyniecki,Kopyczyńce (I-Ioj,8732.0,Q997381,Kopyczyńce,kopyczyniecki
+14732,radziecbowski,Radziechóy m-ko),5440.0,Q904046,Radziechów,radziechowski
+14733,radziecbowski,Łopatyn (m-ko) I,3427.0,Q574670,Łopatyn,radziechowski
+15173,zloczowski,Sassów (m-ko),3112.0,Q4408930,Sasów,zloczowski

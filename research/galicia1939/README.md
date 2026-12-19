@@ -197,7 +197,7 @@ neighbours and include marked communities in the training data.
 | 500–999 | 7.22% | 7.03% | 0.84% | 0.71% |
 | 1,000–1,999 | 6.68% | 6.45% | 1.08% | 0.91% |
 | 2,000 or more | 6.22% | 5.85% | 1.38% | 1.20% |
-| All | 6.79% | 6.55% | 1.14% | 0.98% |
+| All growth comparisons | 6.79% | 6.55% | 1.14% | 0.98% |
 
 Errors are summed absolute differences divided by summed reported population.
 District uses the ratio of aggregate counts. Combined averages that ratio

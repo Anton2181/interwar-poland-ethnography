@@ -607,6 +607,14 @@ async function start(){
   if(selected)show();render();
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+ const municipalByRow=new Map(municipal.map(p=>[p.indexRow,p]));
+ const returnByRow=new Map(areas.flatMap(a=>(a.unlocated||[]).map(r=>[r.indexRow,{a,r}])));
+ function openReturn(a,r){
+  if(layer.value!=='coverage'){layer.value='coverage';layer.onchange()}
+  cx=a.x;cy=a.y;z=.004;choose(a);query.value='';results.replaceChildren();
+  const box=detail.querySelector('[data-index-row="'+r.indexRow+'"]');
+  box.open=true;box.scrollIntoView({block:'nearest'});
+ }
  function showUnlocated(a){
   if(!a.unlocated?.length)return;
   add(detail,'h3','Unplaced 1921 returns');
@@ -622,6 +630,14 @@ async function start(){
    }
    const sources=r.source.split('|').map((ref,i)=>r.labels.split(' + ')[i]+' '+ref);
    add(box,'p','1921 · '+r.vol+' · '+r.powiat+' · page/row · '+sources.join(' + '));
+   const point=municipalByRow.get(r.indexRow);
+   if(point){
+    add(box,'p','Approximate municipal location only. The 1921 settlement position remains unverified.');
+    add(box,'button','View municipal marker').onclick=()=>{
+     kindFilter.value='all';layer.value='municipal';layer.onchange();
+     cx=point.x;cy=point.y;z=.035;choose(point);
+    };
+   }
    add(box,'small','Municipal index · '+r.section+' · part '+r.part+', page '+r.page+' · record '+r.indexRow);
   }
  }
@@ -664,6 +680,8 @@ async function start(){
     add(detail,'p','Index district key · '+p.unit);
     add(detail,'p','Reference location · '+p.names.at(-1)+' · '+p.district+' · '+p.status);
     add(detail,'p','GUS municipal index · part '+p.part+', page '+p.page+' · ledger row '+p.indexRow+'. Provisional count for the entire unit.');
+    const linked=returnByRow.get(p.indexRow);
+    if(linked)add(detail,'button','Read unplaced 1921 return').onclick=()=>openReturn(linked.a,linked.r);
     if(p.bld31!=='')add(detail,'p',fmt(p.bld31)+' residential buildings in 1931');
     if(p.area!=='')add(detail,'p',p.area+' km²');
     if(p.pop21!=='')add(detail,'p','1921 index figure · '+fmt(p.pop21));
@@ -1020,9 +1038,7 @@ async function start(){
    for(const {a,r} of returns){
     const btn=add(results,'button',r.name+' · Unplaced 1921 · '+a.name);
     btn.onclick=()=>{
-     cx=a.x;cy=a.y;z=.004;choose(a);query.value='';results.replaceChildren();
-     const box=detail.querySelector('[data-index-row="'+r.indexRow+'"]');
-     box.open=true;box.scrollIntoView({block:'nearest'});
+     openReturn(a,r);
     };
    }
    for(const a of found){

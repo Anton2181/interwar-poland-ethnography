@@ -237,6 +237,13 @@ with sync_playwright() as pw:
     entry = p.inner_text('#detail details[open][data-index-row="12447"]')
     for term in ('9,379','10,549','Greek Catholic 9,018','Polish 1,852','p-048/47','p-049/53'):
         assert term in entry, entry
+    assert not p.get_by_text('View municipal marker').count()
+    p.fill('#query','Brykula Nowa')
+    p.locator('#results button').first.click()
+    p.get_by_text('View municipal marker').click()
+    assert 'ledger row 14942' in p.inner_text('#detail')
+    p.get_by_text('Read unplaced 1921 return').click()
+    assert '808 residents' in p.inner_text('#detail details[open][data-index-row="14942"]')
     assert not p.locator('#municipalKind').is_visible()
     p.fill('#query','Wilno (miasto)')
     p.locator('#results button').first.click()

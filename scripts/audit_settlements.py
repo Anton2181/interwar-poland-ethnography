@@ -36,10 +36,31 @@ def residuals(records, pending):
                    ].sort_values('pop', ascending=False, kind='stable')
 
 
+def component_totals(records):
+    """Report each numbered parent and all populated rows inside its block."""
+    ledger = pd.read_csv(ROOT/'config/growth_collisions.csv')
+    groups = ledger[ledger.decision.isin(['parent','component'])]
+    evidence = []
+    for index_row, pair in groups.groupby('index_row'):
+        parent, = pair[pair.linked].itertuples()
+        last, = pair[~pair.linked].itertuples()
+        block = records[records.vol.eq(parent.vol) & records.page.eq(parent.page)
+                        & records.row.between(parent.row,last.row) & records['pop'].notna()].copy()
+        children = block.iloc[1:]
+        if (not children.check.eq('component').all() or block.iloc[0]['check'] != 'standard'
+                or children['pop'].sum() != parent.pop21):
+            raise ValueError(f'Check settlement count for {parent.index_name}')
+        block['index_row'] = index_row
+        block['parent_row'] = parent.row
+        evidence.append(block)
+    return pd.concat(evidence, ignore_index=True)
+
+
 def gazetteer():
     audit = []
     rows = pd.concat(load_localities(audit)[0], ignore_index=True)
     records = pd.concat(audit, ignore_index=True)
+    component_totals(records).to_csv(OUT/"municipal_components.csv", index=False)
     details = records
     records = records.drop(columns=["method", "bld"])
     counts = pd.crosstab(records.vol, records.check)

@@ -160,6 +160,7 @@ def load_localities(audit=None, *, neighbours=True, building_matches=True, prng=
         d = pd.read_csv(f, low_memory=False)
         d['vol'] = vol
         checks.reviewed_components(d, vol)
+        checks.municipal_components(d, vol, evidence[0])
         checks.classify(d, REL1921, TOL)
         checks.repeated_rows(d, vol)
         if vol in ('pomorskie', 'poznanskie'):

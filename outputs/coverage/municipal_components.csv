@@ -1,0 +1,20 @@
+vol,powiat,gmina,name,page,row,pop,m,k,religion_sum,nationality_sum,quality,check,method,bld,index_row,parent_row
+poznanskie,Bydgoszcz,II. Gminy,Mąkowarsko,p-023,39,999.0,487.0,512.0,999.0,999.0,exact,standard,candidates,95.0,2014,39
+poznanskie,Bydgoszcz,II. Gminy,"Mąkowarsko, wieś",p-023,41,999.0,487.0,512.0,999.0,999.0,exact,component,computed nat_pl,9.0,2014,39
+poznanskie,Ostrzeszów,II. Gminy,"Bukownica „,.",p-085,6,1261.0,627.0,634.0,1261.0,1261.0,exact,standard,candidates,168.0,3117,6
+poznanskie,Ostrzeszów,II. Gminy,"Bukownica, wieś",p-085,8,1261.0,627.0,634.0,1261.0,1261.0,exact,component,candidates,168.0,3117,6
+poznanskie,Grodzisk,II. Gminy,Żegowo,p-039,51,221.0,108.0,113.0,221.0,221.0,exact,standard,direct,24.0,4350,51
+poznanskie,Grodzisk,II. Gminy,O,p-039,52,38.0,18.0,20.0,38.0,38.0,none,component,candidates,4.0,4350,51
+poznanskie,Grodzisk,II. Gminy,"Zegowo,wieś",p-039,54,183.0,90.0,93.0,183.0,183.0,exact,component,computed k,20.0,4350,51
+poznanskie,Oborniki,II. Gminy,Sierakówko (.,p-076,50,498.0,251.0,247.0,498.0,498.0,exact,standard,candidates,68.0,4482,50
+poznanskie,Oborniki,II. Gminy,"Sierakówko, wieś",p-076,53,498.0,251.0,247.0,498.0,498.0,exact,component,direct,68.0,4482,50
+pomorskie,Toruń,II. Gminy,Papowo Toruńskie,p-071,12,739.0,340.0,399.0,739.0,739.0,exact,standard,candidates,75.0,8348,12
+pomorskie,Toruń,II. Gminy,"Qsiek, osada OSA",p-071,13,58.0,27.0,31.0,58.0,58.0,none,component,candidates,7.0,8348,12
+pomorskie,Toruń,II. Gminy,"Papowo Toruńskie, folw",p-071,14,135.0,0.0,64.0,135.0,135.0,good,component,unverified,8.0,8348,12
+pomorskie,Toruń,II. Gminy,"Papowo Toruńskie, osada",p-071,15,57.0,25.0,32.0,57.0,57.0,fuzzy,component,candidates,39.0,8348,12
+pomorskie,Toruń,II. Gminy,"Papowo Toruńskie, wieść",p-071,16,489.0,217.0,272.0,489.0,489.0,fuzzy,component,candidates,3.0,8348,12
+pomorskie,Toruń,II. Gminy,Skłudzewo,p-071,35,339.0,159.0,180.0,339.0,339.0,exact,standard,candidates,49.0,8362,35
+pomorskie,Toruń,II. Gminy,"Skłudzewo, wieś",p-071,37,339.0,159.0,180.0,339.0,339.0,exact,component,candidates,49.0,8362,35
+krakowskie,Nowy Targ,II. Gminy,Murzasichle  _,p-044,54,645.0,315.0,330.0,645.0,645.0,exact,standard,direct,135.0,10538,54
+krakowskie,Nowy Targ,II. Gminy,,p-044,56,144.0,74.0,70.0,144.0,144.0,none,component,candidates,302.0,10538,54
+krakowskie,Nowy Targ,II. Gminy,"Murzasichle, wieś",p-044,57,501.0,241.0,260.0,501.0,501.0,exact,component,computed nat_pl,105.0,10538,54

@@ -27,6 +27,32 @@ class Components(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     reviewed_components(rows, volume)
 
+    def test_municipal_totals(self):
+        from gazetteer_checks import municipal_components
+        from gmina_growth import load_index
+        index = load_index()
+        folder = ROOT/'outputs/coverage'
+        audit = pd.read_csv(folder/'municipal_components.csv')
+        sources = pd.read_csv(folder/'settlement_sources.csv')
+        queue = pd.read_csv(folder/'geocoding_queue.csv')
+        keys = ['vol','page','row']
+        components = audit[audit.check.eq('component')]
+        self.assertTrue(components.merge(sources,on=keys).empty)
+        self.assertTrue(components.merge(queue,on=keys).empty)
+        parents = audit[audit.row.eq(audit.parent_row)]
+        self.assertEqual(len(parents.merge(sources,on=keys)),7)
+        self.assertEqual(parents['pop'].sum(),4702)
+        for vol, group in audit.groupby('vol'):
+            rows = pd.read_csv(ROOT/f'data/processed/skorowidz1921/{vol}_geocoded.csv',low_memory=False)
+            municipal_components(rows,vol,index)
+            for _, block in group.groupby('index_row'):
+                original = rows[rows.page.eq(block.page.iloc[0]) & rows.row.isin(block.row)]
+                fields = ['pop'] + list(original.filter(regex='^rel_'))
+                self.assertTrue(original[fields].iloc[1:].sum().eq(original[fields].iloc[0]).all())
+            rows.loc[original.index[-1], 'rel_rc'] += 1
+            with self.assertRaises(ValueError):
+                municipal_components(rows,vol,index)
+
     def test_reviewed_export(self):
         mapped = pd.read_csv(ROOT / 'data/processed/localities_1931_downscaled.csv',
                              usecols=['vol', 'name', 'pop21'])

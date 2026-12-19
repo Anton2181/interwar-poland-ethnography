@@ -157,7 +157,7 @@ def resolve_collisions(loc, out):
     ledger = pd.read_csv(os.path.join(ROOT, 'config', 'growth_collisions.csv'))
     by_target = out.groupby(['part','unit','section','gmina']).groups
     for _, group in ledger.groupby('index_row'):
-        if group.decision.eq('review').all():
+        if group.decision.eq('review').all() or group.decision.eq('parent').any():
             continue
         winner, = group[group.decision.eq('use')].itertuples()
         target = (winner.part,winner.unit,winner.section,winner.index_name)
@@ -244,6 +244,12 @@ def match(loc):
             out.loc[ix, ['part', 'unit', 'section', 'gmina', 'g21', 'g31', 'how']] = \
                 [r.part, r.unit, r.section, r['name'], r.pop21, r.pop31, how0 + (', ' + how if how else '')]
     apply_combined(loc, q, out)
+    # Służewo in Nieszawa and Skłudzewo in Toruń are distinct municipalities.
+    if {'vol','page','row'} <= set(loc):
+        unrelated = (loc.vol.eq('warszawskie') & loc.page.eq('p-115') & loc.row.eq(48)
+                     & loc.gmina.eq('Służewo') & out.gmina.eq('Skłudzewo'))
+        out.loc[unrelated,['g21','g31']] = np.nan
+        out.loc[unrelated,'how'] = 'different municipality, not used'
     # the gazetteer's 1921 people of each matched gmina against the index's
     m = out.g21.notna()
     est = (loc.loc[m, 'pop'] * loc.loc[m, 'weight']).groupby([out.loc[m, 'part'], out.loc[m, 'unit'],

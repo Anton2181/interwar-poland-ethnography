@@ -85,6 +85,29 @@ def reviewed_components(d, volume):
         d.loc[parts.index[parts.part_of.isna()], 'part_of'] = parent
 
 
+def municipal_components(d, volume, index):
+    """Keep the indexed parent when adjacent population and religion totals agree."""
+    ledger = pd.read_csv(DATA.parents[1]/'config/growth_collisions.csv')
+    rows = ledger[ledger.vol.eq(volume) & ledger.decision.isin(['parent','component'])]
+    for _, pair in rows.groupby('index_row'):
+        parent, = pair[pair.linked].itertuples()
+        last, = pair[~pair.linked].itertuples()
+        block = d[d.page.eq(parent.page) & d.row.between(parent.row,last.row)]
+        parts = block.iloc[1:].dropna(subset=['pop'])
+        target = index[index.part.eq(parent.part) & index.unit.eq(parent.unit)
+                       & index.section.eq(parent.section) & index.name.eq(parent.index_name)]
+        fields = ['pop'] + list(d.filter(regex='^rel_'))
+        if (len(block) != last.row-parent.row+1 or block.powiat.nunique() != 1
+                or block.gmina.nunique() != 1 or block.iloc[0]['name'] != parent.name
+                or block.iloc[-1]['name'] != last.name or block.iloc[-1]['pop'] != last.pop
+                or not block.iloc[0].verified or pd.notna(block.iloc[0].part_of)
+                or target[['pop21','bld21']].values.tolist() != [[parent.pop21,parent.bld21]]
+                or block.iloc[0][['pop','bld']].tolist() != [parent.pop21,parent.bld21]
+                or not parts[fields].sum().eq(block.iloc[0][fields]).all()):
+            raise ValueError(f'Check component totals for {volume} {parent.page}/{parent.row}')
+        d.loc[parts.index,'part_of'] = block.index[0]
+
+
 def exclude_piotrowice_total(d, index):
     """The municipal header precedes individually enumerated settlements."""
     parent = (d.page.eq('p-086') & d.row.eq(17) & d.powiat.eq('Lublin') &

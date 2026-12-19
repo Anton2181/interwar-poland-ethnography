@@ -18,7 +18,8 @@ class GrowthCollisions(unittest.TestCase):
         points = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv', low_memory=False)
         sources = pd.read_csv(ROOT/'outputs/coverage/settlement_sources.csv')
         records = ledger.merge(sources,on=['vol','page','row'],validate='1:1',how='left')
-        self.assertEqual(records.loc[records.record.isna(),'name'].tolist(), ['Mijazów'])
+        missing = records.record.isna()
+        self.assertTrue(missing.eq(records.decision.eq('component') | records.name.eq('Mijazów')).all())
         for index_row, claims in records.groupby('index_row'):
             winner, = claims[claims.linked].itertuples()
             link = links.loc[index_row]
@@ -28,11 +29,11 @@ class GrowthCollisions(unittest.TestCase):
             self.assertGreater(claims['pop'].sum(),winner.pop21)
             for r in claims.itertuples():
                 if pd.isna(r.record):  # outside the final settlement layer
-                    self.assertEqual(r.decision, 'review')
+                    self.assertIn(r.decision, ['review','component'])
                     continue
                 point = points.iloc[int(r.record)-1]
                 self.assertEqual(point['name'],r.name)
-                if r.decision == 'use':
+                if r.decision in ['use','parent']:
                     self.assertTrue(r.linked)
                     self.assertEqual(point.gmina_1932,r.index_name)
                     self.assertEqual(link.growth_input,'consistent')

@@ -19,8 +19,8 @@ index_row,part,unit,section,index_name,pop21,bld21,pop31,vol,page,row,name,pop,m
 10078,3,limanowski,rural,Świdnik,240.0,31.0,249.0,krakowskie,p-041,61,Świdnik,595.0,unit,False,review
 10573,3,nowotarski,rural,Tylka,234.0,40.0,259.0,krakowskie,p-044,11,Tylka,234.0,unit,True,review
 10573,3,nowotarski,rural,Tylka,234.0,40.0,259.0,krakowskie,p-044,13,"Tylka, wieś",155.0,"unit, contained",False,review
-10538,3,nowotarski,rural,Murzasichle,645.0,135.0,745.0,krakowskie,p-044,54,Murzasichle  _,645.0,unit,True,review
-10538,3,nowotarski,rural,Murzasichle,645.0,135.0,745.0,krakowskie,p-044,57,"Murzasichle, wieś",501.0,"unit, contained",False,review
+10538,3,nowotarski,rural,Murzasichle,645.0,135.0,745.0,krakowskie,p-044,54,Murzasichle  _,645.0,unit,True,parent
+10538,3,nowotarski,rural,Murzasichle,645.0,135.0,745.0,krakowskie,p-044,57,"Murzasichle, wieś",501.0,"unit, contained",False,component
 10779,3,tarnowski,rural,Zalasowa,2259.0,443.0,2485.0,krakowskie,p-052,38,Zaląsowa,2259.0,unit,True,review
 10779,3,tarnowski,rural,Zalasowa,2259.0,443.0,2485.0,krakowskie,p-052,42,"Zalasowa, wieś",1495.0,"unit, contained",False,review
 10829,3,wadowicki,rural,Kopytówka,301.0,46.0,294.0,krakowskie,p-053,11,Kopytówka,396.0,unit,False,review
@@ -52,15 +52,15 @@ index_row,part,unit,section,index_name,pop21,bld21,pop31,vol,page,row,name,pop,m
 7285,2,kartuski,rural,Mojusz,214.0,21.0,218.0,pomorskie,p-039,17,Mojuszewska Huta,178.0,"unit, contained",False,exclude
 7588,2,lubawski,rural,Roźental,1269.0,154.0,1137.0,pomorskie,p-049,80,Rożental,1269.0,unit,True,review
 7588,2,lubawski,rural,Roźental,1269.0,154.0,1137.0,pomorskie,p-049,88,Rożental. wieś,1006.0,"unit, contained",False,review
-8348,2,torunski,rural,Papowo Toruńskie,739.0,75.0,760.0,pomorskie,p-071,12,Papowo Toruńskie,739.0,unit,True,review
-8348,2,torunski,rural,Papowo Toruńskie,739.0,75.0,760.0,pomorskie,p-071,16,"Papowo Toruńskie, wieść",489.0,"unit, contained",False,review
-8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,pomorskie,p-071,35,Skłudzewo,339.0,unit,True,review
-8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,pomorskie,p-071,37,"Skłudzewo, wieś",339.0,"unit, contained",False,review
-8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,warszawskie,p-115,48,Lisianki,22.0,"unit, loose (88)",False,review
+8348,2,torunski,rural,Papowo Toruńskie,739.0,75.0,760.0,pomorskie,p-071,12,Papowo Toruńskie,739.0,unit,True,parent
+8348,2,torunski,rural,Papowo Toruńskie,739.0,75.0,760.0,pomorskie,p-071,16,"Papowo Toruńskie, wieść",489.0,"unit, contained",False,component
+8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,pomorskie,p-071,35,Skłudzewo,339.0,unit,True,parent
+8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,pomorskie,p-071,37,"Skłudzewo, wieś",339.0,"unit, contained",False,component
+8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,warszawskie,p-115,48,Lisianki,22.0,"unit, loose (88)",False,unrelated
 8532,2,wabrzeski,rural,Chełmoniec,217.0,32.0,255.0,pomorskie,p-076,37,Chełmonie,324.0,"unit, contained",False,exclude
 8532,2,wabrzeski,rural,Chełmoniec,217.0,32.0,255.0,pomorskie,p-076,38,Chełmoniec,217.0,unit,True,use
-2014,2,bydgoski,rural,Mąkowarsko,999.0,95.0,1076.0,poznanskie,p-023,39,Mąkowarsko,999.0,unit,True,review
-2014,2,bydgoski,rural,Mąkowarsko,999.0,95.0,1076.0,poznanskie,p-023,41,"Mąkowarsko, wieś",999.0,"unit, contained",False,review
+2014,2,bydgoski,rural,Mąkowarsko,999.0,95.0,1076.0,poznanskie,p-023,39,Mąkowarsko,999.0,unit,True,parent
+2014,2,bydgoski,rural,Mąkowarsko,999.0,95.0,1076.0,poznanskie,p-023,41,"Mąkowarsko, wieś",999.0,"unit, contained",False,component
 2080,2,bydgoski,rural,Zławieś,92.0,20.0,91.0,pomorskie,p-071,68,Zławieś,223.0,unit,False,review
 2080,2,bydgoski,rural,Zławieś,92.0,20.0,91.0,poznanskie,p-025,20,Zławieś,92.0,unit,True,review
 2261,2,czarnkowski,rural,Miłkowo,455.0,57.0,393.0,poznanskie,p-030,62,Milkowo,455.0,unit,True,use
@@ -69,8 +69,8 @@ index_row,part,unit,section,index_name,pop21,bld21,pop31,vol,page,row,name,pop,m
 2303,2,gnieznienski,rural,Baranowo,117.0,18.0,123.0,poznanskie,p-125,33,Marianowo,86.0,"unit, loose (82)",False,exclude
 2455,2,gnieznienski,manor,Braciszewo,117.0,6.0,77.0,poznanskie,p-034,13,Braciszewo,117.0,unit,True,use
 2455,2,gnieznienski,manor,Braciszewo,117.0,6.0,77.0,poznanskie,p-141,58,Broniszewo,426.0,"unit, loose (80)",False,exclude
-4350,2,nowotomyski,rural,Żegowo,221.0,24.0,187.0,poznanskie,p-039,51,Żegowo,221.0,unit,True,review
-4350,2,nowotomyski,rural,Żegowo,221.0,24.0,187.0,poznanskie,p-039,54,"Zegowo,wieś",183.0,"unit, contained",False,review
+4350,2,nowotomyski,rural,Żegowo,221.0,24.0,187.0,poznanskie,p-039,51,Żegowo,221.0,unit,True,parent
+4350,2,nowotomyski,rural,Żegowo,221.0,24.0,187.0,poznanskie,p-039,54,"Zegowo,wieś",183.0,"unit, contained",False,component
 2819,2,inowroclawski,manor,Niszczewice,286.0,14.0,282.0,poznanskie,p-043,75,Niszczewice,286.0,unit,True,use
 2819,2,inowroclawski,manor,Niszczewice,286.0,14.0,282.0,poznanskie,p-116,12,Szczepice,351.0,"unit, loose (80)",False,exclude
 2878,2,jarocinski,rural,Boguszynek,387.0,68.0,379.0,poznanskie,p-045,5,Boguszyn,299.0,"unit, contained",False,exclude
@@ -85,10 +85,10 @@ index_row,part,unit,section,index_name,pop21,bld21,pop31,vol,page,row,name,pop,m
 4217,2,nowotomyski,rural,Albertowsko,596.0,124.0,556.0,poznanskie,p-071,52,"Albertowsko, wieś",557.0,"unit, contained",False,review
 4474,2,obornicki,rural,Popowo,188.0,24.0,162.0,poznanskie,p-076,33,Popowo,188.0,unit,True,review
 4474,2,obornicki,rural,Popowo,188.0,24.0,162.0,poznanskie,p-108,54,Popowo,342.0,unit,False,review
-4482,2,obornicki,rural,Sierakówko,498.0,68.0,492.0,poznanskie,p-076,50,Sierakówko (.,498.0,unit,True,review
-4482,2,obornicki,rural,Sierakówko,498.0,68.0,492.0,poznanskie,p-076,53,"Sierakówko, wieś",498.0,"unit, contained",False,review
-3117,2,kepinski,rural,Bukownica,1261.0,168.0,1225.0,poznanskie,p-085,6,"Bukownica „,.",1261.0,unit,True,review
-3117,2,kepinski,rural,Bukownica,1261.0,168.0,1225.0,poznanskie,p-085,8,"Bukownica, wieś",1261.0,"unit, contained",False,review
+4482,2,obornicki,rural,Sierakówko,498.0,68.0,492.0,poznanskie,p-076,50,Sierakówko (.,498.0,unit,True,parent
+4482,2,obornicki,rural,Sierakówko,498.0,68.0,492.0,poznanskie,p-076,53,"Sierakówko, wieś",498.0,"unit, contained",False,component
+3117,2,kepinski,rural,Bukownica,1261.0,168.0,1225.0,poznanskie,p-085,6,"Bukownica „,.",1261.0,unit,True,parent
+3117,2,kepinski,rural,Bukownica,1261.0,168.0,1225.0,poznanskie,p-085,8,"Bukownica, wieś",1261.0,"unit, contained",False,component
 4760,2,poznanski,rural,Bociniec,111.0,18.0,131.0,poznanskie,p-039,23,Stociniec,81.0,"unit, loose (82)",False,exclude
 4760,2,poznanski,rural,Bociniec,111.0,18.0,131.0,poznanskie,p-093,65,Bociniec,111.0,unit,True,use
 4954,2,poznanski,manor,Lusówko,316.0,15.0,253.0,poznanskie,p-039,85,Lasówko _,70.0,"unit, loose (86)",False,exclude

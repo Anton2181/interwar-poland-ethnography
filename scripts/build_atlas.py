@@ -224,11 +224,7 @@ def attach_location_reviews(municipal, frame):
 
 def attach_pending(areas, index):
     """Group unresolved provisional units by index district, without adding points."""
-    from audit_district_matches import ALIASES
-    aliases = {**ALIASES, ('wilenskie','molodecki'): 'molodeczanski',
-               ('poleskie','kosowski'): 'iwacewicki',
-               ('nowogrodzkie','szczuczynski#2'): 'szczuczynski',
-               ('warszawskie','przasnyski'): 'przasnycki'}
+    from municipal_points import INDEX_ALIASES as aliases
     districts = {}
     for area in areas:
         k = (voiv_key(area['region']), unit_of(area['name']))

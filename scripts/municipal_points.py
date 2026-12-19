@@ -4,6 +4,15 @@ import geopandas as gpd
 import pandas as pd
 from pyproj import Transformer
 from gmina_growth import key, voiv_key, GENERIC
+from audit_district_matches import ALIASES
+
+INDEX_ALIASES = {
+    **ALIASES,
+    ('wilenskie', 'molodecki'): 'molodeczanski',
+    ('poleskie', 'kosowski'): 'iwacewicki',
+    ('nowogrodzkie', 'szczuczynski#2'): 'szczuczynski',
+    ('warszawskie', 'przasnyski'): 'przasnycki',
+}
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT/'data/processed'
@@ -102,6 +111,32 @@ def add_gazetteer(points, pairs):
         'The municipal boundary may have changed.')
 
 
+def apply_matches(points, units, refs, keys, note):
+    matches = units[keys + ['index_row']].merge(refs, on=keys, validate='1:1')
+    for r in matches.itertuples():
+        i = r.index_row - 1
+        points.loc[i, ['qid','reference','modern','powiat','lat','lon']] = [
+            r.qid, r.qid, r.modern, r.powiat, r.lat, r.lon]
+        points.loc[i, 'status'] = 'reviewed'
+        points.loc[i, 'location_note'] = note.format(district=r.powiat)
+    return matches.index_row - 1
+
+
+def add_district_variants(points, places):
+    """Retry unused rural names within the corresponding 1934 district."""
+    keys = ['vk', 'unit_key', 'nk']
+    units = points[points.section.eq('rural')].copy()
+    units['unit_key'] = [INDEX_ALIASES.get((v,u),u) for v,u in zip(units.vk,units.unit)]
+    units = units.drop_duplicates(keys, keep=False)
+    units = units[units.unit_key.ne(units.unit) & units.status.eq('no unique place')
+                  & units.reference.isna()]
+    refs = places.drop_duplicates(keys, keep=False)
+    refs = refs[~refs.qid.isin(points.qid.dropna())]
+    return apply_matches(points, units, refs, keys,
+                         'Unique name after matching the index district to {district}. '
+                         'Approximate municipal location. Historical seat unverified.')
+
+
 def add_qualified(points, places):
     """Match unclaimed villages with geographic qualifiers in their Polish labels."""
     keys = ['vk', 'unit_key', 'base']
@@ -114,16 +149,9 @@ def add_qualified(points, places):
     units = units.drop_duplicates(keys, keep=False)
     units = units[units.section.eq('rural') & units.reference.isna() & units.pop31.gt(0)
                   & units.base.eq(units.nk) & units.base.str.len().ge(5)]
-    matches = units[keys + ['index_row']].merge(refs, on=keys, validate='1:1')
-    for r in matches.itertuples():
-        i = r.index_row - 1
-        points.loc[i, ['qid','reference','modern','powiat','lat','lon']] = [
-            r.qid, r.qid, r.modern, r.powiat, r.lat, r.lon]
-        points.loc[i, 'status'] = 'reviewed'
-        points.loc[i, 'location_note'] = (
-            'Unique village name in the index district after removing the modern geographic qualifier. '
-            'Historical seat unverified.')
-    return matches.index_row - 1
+    return apply_matches(points, units, refs, keys,
+                         'Unique village name in the index district after removing the modern '
+                         'geographic qualifier. Historical seat unverified.')
 
 
 def locate(include_register=True, audit=False):
@@ -202,7 +230,7 @@ def locate(include_register=True, audit=False):
                 ['distance_m','index_row'],ascending=[False,True]).to_csv(
                 ROOT/'outputs/validation/municipal_gazetteer.csv',index=False)
         add_gazetteer(points,pairs)
-        ids = add_qualified(points, places)
+        ids = pd.concat([add_qualified(points, places), add_district_variants(points, places)])
         points.loc[ids,'x'], points.loc[ids,'y'] = Transformer.from_crs(
             4326,3035,always_xy=True).transform(points.loc[ids,'lon'],points.loc[ids,'lat'])
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})

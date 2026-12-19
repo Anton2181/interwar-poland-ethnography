@@ -200,16 +200,16 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 28,1.0,584.2,plonski,rural,Załuski,127.6,618.0,883.0,6381.0,7080.0,,,Woj. warszawskie,1,199,Q3574992,Załuski,PŁOŃSKI,52.512777777,20.528611111,unique name,Q3574992,,5032921.1,3318706.4
 28,1.0,625.2,przasnyski,towns,Przasnysz,23.6,488.0,752.0,6340.0,7838.0,,,Woj. warszawskie,1,200,Q672964,Przasnysz,PRZASNYCKI,53.016667,20.883333,reviewed,Q672964,,5048272.8,3377774.1
 28,1.0,634.6,przasnyski,towns,Chorzele,33.1,358.0,404.0,2587.0,3032.0,,,Woj. warszawskie,1,201,Q991962,Chorzele,PRZASNYCKI,53.25,20.9,reviewed,Q991962,,5045452.8,3403655.1
-28,1.0,667.9,przasnyski,rural,Baranowo,188.8,891.0,1150.0,5575.0,6997.0,,,Woj. warszawskie,1,202,,,,,,no unique place,,,,
-28,1.0,677.5,przasnyski,rural,Chojnowo,127.0,599.0,798.0,5088.0,6275.0,,,Woj. warszawskie,1,203,,,,,,no unique place,,,,
-28,1.0,686.4,przasnyski,rural,Duczymin,76.9,369.0,432.0,2596.0,3156.0,,,Woj. warszawskie,1,204,,,,,,no unique place,,,,
-28,1.0,695.3,przasnyski,rural,Dzierzgowo,191.1,927.0,1205.0,7513.0,9069.0,,,Woj. warszawskie,1,205,,,,,,no unique place,,,,
+28,1.0,667.9,przasnyski,rural,Baranowo,188.8,891.0,1150.0,5575.0,6997.0,,,Woj. warszawskie,1,202,Q1986598,Baranowo,PRZASNYCKI,53.16667,21.28333,reviewed,Q1986598,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5072147.0,3398378.0
+28,1.0,677.5,przasnyski,rural,Chojnowo,127.0,599.0,798.0,5088.0,6275.0,,,Woj. warszawskie,1,203,Q5104162,Chojnowo,PRZASNYCKI,53.0333,20.7833,reviewed,Q5104162,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5041369.1,3378608.9
+28,1.0,686.4,przasnyski,rural,Duczymin,76.9,369.0,432.0,2596.0,3156.0,,,Woj. warszawskie,1,204,Q2035801,Duczymin,PRZASNYCKI,53.25,20.8,reviewed,Q2035801,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5038863.8,3402659.9
+28,1.0,695.3,przasnyski,rural,Dzierzgowo,191.1,927.0,1205.0,7513.0,9069.0,,,Woj. warszawskie,1,205,Q939264,Dzierzgowo,PRZASNYCKI,53.16666667,20.66666667,reviewed,Q939264,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5031448.7,3392160.0
 28,1.0,704.9,przasnyski,rural,Janowo,42.5,352.0,376.0,2130.0,2727.0,,,Woj. warszawskie,1,206,,,,,,no unique place,,,,
-28,1.0,713.8,przasnyski,rural,Jednorożec,197.9,912.0,1074.0,5258.0,6700.0,,,Woj. warszawskie,1,207,,,,,,no unique place,,,,
+28,1.0,713.8,przasnyski,rural,Jednorożec,197.9,912.0,1074.0,5258.0,6700.0,,,Woj. warszawskie,1,207,Q1019411,Jednorożec,PRZASNYCKI,53.13333,21.05,reviewed,Q1019411,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5057323.4,3392311.4
 28,1.0,722.4,przasnyski,rural,Karwacz,145.6,780.0,1051.0,6488.0,7901.0,,,Woj. warszawskie,1,208,,,,,,no unique place,,,,
-28,1.0,741.1,przasnyski,rural,Krzynowłoga Mała,59.8,646.0,728.0,4887.0,5601.0,,,Woj. warszawskie,1,209,,,,,,no unique place,,,,
-28,1.0,759.4,przasnyski,rural,Krzynowłoga Wielka,202.6,635.0,691.0,4750.0,5424.0,,,Woj. warszawskie,1,210,,,,,,no unique place,,,,
-28,1.0,768.5,przasnyski,rural,Zaręby,121.4,663.0,725.0,3288.0,4350.0,,,Woj. warszawskie,1,211,,,,,,no unique place,,,,
+28,1.0,741.1,przasnyski,rural,Krzynowłoga Mała,59.8,646.0,728.0,4887.0,5601.0,,,Woj. warszawskie,1,209,Q2368188,Krzynowłoga Mała,PRZASNYCKI,53.15773,20.78579,reviewed,Q2368188,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5039464.1,3392348.9
+28,1.0,759.4,przasnyski,rural,Krzynowłoga Wielka,202.6,635.0,691.0,4750.0,5424.0,,,Woj. warszawskie,1,210,Q2037618,Krzynowłoga Wielka,PRZASNYCKI,53.2167,20.85,reviewed,Q2037618,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5042716.6,3399486.4
+28,1.0,768.5,przasnyski,rural,Zaręby,121.4,663.0,725.0,3288.0,4350.0,,,Woj. warszawskie,1,211,Q8067012,Zaręby,PRZASNYCKI,53.3,21.0167,reviewed,Q8067012,Unique name after matching the index district to PRZASNYCKI. Approximate municipal location. Historical seat unverified.,5052289.2,3410336.9
 29,0.0,315.4,pultuski,towns,Pułtusk,15.8,711.0,813.0,13742.0,15487.0,,,Woj. warszawskie,1,212,Q62937,Pułtusk,PUŁTUSKI,52.716666666,21.1,unique name,Q62937,,5067744.9,3346918.8
 29,0.0,324.5,pultuski,towns,Nasielsk,8.7,355.0,435.0,5470.0,6001.0,,,Woj. warszawskie,1,213,Q1579038,Nasielsk,PUŁTUSKI,52.589722222,20.804166666,unique name,Q1579038,,5050121.4,3329923.2
 29,0.0,333.8,pultuski,towns,Serock,11.6,404.0,549.0,4694.0,5413.0,,,Woj. warszawskie,1,214,Q569838,Serock,PUŁTUSKI,52.513055555,21.069444444,unique name,Q569838,,5069166.6,3324172.1
@@ -1095,19 +1095,19 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 40,1.0,630.0,janowski,rural,Zaklików,202.6,1331.0,1786.0,8444.0,11025.0,,,Woj. lubelskie,1,1094,Q2319835,Zaklików,JANOWSKI,50.76667,22.11667,unique name,Q2319835,,5171349.5,3143423.2
 40,1.0,639.1,janowski,rural,Zakrzówek,114.4,1520.0,1996.0,10209.0,12086.0,,,Woj. lubelskie,1,1095,Q961950,Zakrzówek,JANOWSKI,50.951111111,22.383055555,unique name,Q961950,,5186400.7,3166830.5
 40,1.0,677.3,krasnystawski,towns,Krasnystaw,58.2,904.0,1173.0,8943.0,10435.0,,,Woj. lubelskie,1,1096,Q155088,Krasnystaw,KRASNOSTAWSKI,51.0,23.166666666,reviewed,Q155088,,5239528.4,3181777.9
-40,1.0,708.8,krasnystawski,rural,Czajki,109.9,1055.0,1336.0,7112.0,8212.0,,,Woj. lubelskie,1,1097,,,,,,no unique place,,,,
-40,1.0,718.1,krasnystawski,rural,Fajsławice,86.3,1026.0,1239.0,7393.0,8359.0,,,Woj. lubelskie,1,1098,,,,,,no unique place,,,,
-40,1.0,727.2,krasnystawski,rural,Gorzków,111.4,1228.0,1580.0,9495.0,10586.0,,,Woj. lubelskie,1,1099,,,,,,no unique place,,,,
+40,1.0,708.8,krasnystawski,rural,Czajki,109.9,1055.0,1336.0,7112.0,8212.0,,,Woj. lubelskie,1,1097,Q5201465,Czajki,KRASNOSTAWSKI,50.920277777,23.356111111,reviewed,Q5201465,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5254179.3,3175434.9
+40,1.0,718.1,krasnystawski,rural,Fajsławice,86.3,1026.0,1239.0,7393.0,8359.0,,,Woj. lubelskie,1,1098,Q2388556,Fajsławice,KRASNOSTAWSKI,51.1,22.95,reviewed,Q2388556,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5222644.9,3190051.1
+40,1.0,727.2,krasnystawski,rural,Gorzków,111.4,1228.0,1580.0,9495.0,10586.0,,,Woj. lubelskie,1,1099,Q4432398,Gorzków,KRASNOSTAWSKI,50.93333333,23.0,reviewed,Q4432398,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5229350.6,3172374.4
 40,1.0,736.1,krasnystawski,rural,Izbica,79.3,751.0,934.0,5422.0,6019.0,,,Woj. lubelskie,1,1100,,,,,,no unique place,,,,
 40,1.0,745.2,krasnystawski,rural,Krasnystaw,76.5,580.0,726.0,3938.0,4807.0,,,Woj. lubelskie,1,1101,,,,,,no unique place,,,,
 40,1.0,754.6,krasnystawski,rural,Łopiennik,82.5,942.0,1176.0,6386.0,6928.0,,,Woj. lubelskie,1,1102,,,,,,no unique place,,,,
-41,0.0,291.8,krasnystawski,rural,Rudnik,97.8,861.0,1153.0,6627.0,7751.0,,,Woj. lubelskie,1,1103,,,,,,no unique place,,,,
+41,0.0,291.8,krasnystawski,rural,Rudnik,97.8,861.0,1153.0,6627.0,7751.0,,,Woj. lubelskie,1,1103,Q2106423,Rudnik,KRASNOSTAWSKI,50.880556,22.971667,reviewed,Q2106423,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5228426.1,3166228.1
 41,0.0,301.2,krasnystawski,rural,Rybczewice,117.6,1218.0,1489.0,8701.0,9334.0,,,Woj. lubelskie,1,1104,,,,,,no unique place,,,,
 41,0.0,309.6,krasnystawski,rural,Siennica Różana,151.8,1318.0,1685.0,9180.0,10358.0,,,Woj. lubelskie,1,1105,,,,,,no unique place,,,,
-41,0.0,319.4,krasnystawski,rural,Tarnogóra,22.6,700.0,945.0,5821.0,7119.0,,,Woj. lubelskie,1,1106,,,,,,no unique place,,,,
-41,0.0,328.6,krasnystawski,rural,Turobin,146.5,1892.0,2326.0,11637.0,13292.0,,,Woj. lubelskie,1,1107,,,,,,no unique place,,,,
-41,0.0,337.9,krasnystawski,rural,Wysokie,,961.0,1226.0,6890.0,8171.0,,,Woj. lubelskie,1,1108,,,,,,no unique place,,,,
-41,0.0,346.8,krasnystawski,rural,Zakrzew,122.8,1179.0,1495.0,7344.0,8915.0,,,Woj. lubelskie,1,1109,,,,,,no unique place,,,,
+41,0.0,319.4,krasnystawski,rural,Tarnogóra,22.6,700.0,945.0,5821.0,7119.0,,,Woj. lubelskie,1,1106,Q2976352,Tarnogóra,KRASNOSTAWSKI,50.88333,23.13333,reviewed,Q2976352,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5239540.3,3168554.7
+41,0.0,328.6,krasnystawski,rural,Turobin,146.5,1892.0,2326.0,11637.0,13292.0,,,Woj. lubelskie,1,1107,Q2595900,Turobin,KRASNOSTAWSKI,50.81667,22.73333,reviewed,Q2595900,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5213175.1,3156275.3
+41,0.0,337.9,krasnystawski,rural,Wysokie,,961.0,1226.0,6890.0,8171.0,,,Woj. lubelskie,1,1108,Q615400,Wysokie,KRASNOSTAWSKI,50.907778,22.665,reviewed,Q615400,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5206705.7,3165450.9
+41,0.0,346.8,krasnystawski,rural,Zakrzew,122.8,1179.0,1495.0,7344.0,8915.0,,,Woj. lubelskie,1,1109,Q2534290,Zakrzew,KRASNOSTAWSKI,50.889444,22.590833,reviewed,Q2534290,Unique name after matching the index district to KRASNOSTAWSKI. Approximate municipal location. Historical seat unverified.,5201926.3,3162539.3
 41,0.0,355.7,krasnystawski,rural,Żółkiewka,145.0,1527.0,2002.0,12191.0,14110.0,,,Woj. lubelskie,1,1110,,,,,,no unique place,,,,
 41,0.0,401.0,lubartowski,towns,Lubartów,9.4,482.0,680.0,6511.0,7638.0,,,Woj. lubelskie,1,1111,Q283885,Lubartów,LUBARTOWSKI,51.466666666,22.6,unique name,Q283885,,5191572.7,3226066.1
 41,0.0,409.9,lubartowski,towns,Łęczna,18.8,298.0,422.0,3590.0,4030.0,,,Woj. lubelskie,1,1112,Q384433,Łęczna,LUBARTOWSKI,51.3,22.883333333,unique name,Q384433,,5214166.2,3211189.4
@@ -1557,12 +1557,12 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 47,1.0,348.2,molodecki,towns,Mołodeczno,27.0,511.0,794.0,3957.0,5964.0,,,Woj. wileńskie,1,1556,Q201203,Mołodeczno,MOŁODECZAŃSKI,54.313611111,26.851666666,reviewed,Q201203,,5406481.5,3594842.6
 47,1.0,357.8,molodecki,towns,Radoszkowice,23.5,391.0,450.0,2459.0,2574.0,,,Woj. wileńskie,1,1557,Q2993986,Radoszkowicze,MOŁODECZAŃSKI,54.15,27.233333333,reviewed,Q2993986,,5434906.2,3582901.9
 47,1.0,366.7,molodecki,towns,Rakó.w,16.1,552.0,611.0,3323.0,3481.0,,,Woj. wileńskie,1,1558,Q2500789,Raków,MOŁODECZAŃSKI,53.967222222,27.056666666,reviewed,Q2500789,,5428572.0,3560336.9
-47,1.0,419.0,molodecki,rural,Bienica,251.1,,1898.0,6729.0,10787.0,a,,Woj. wileńskie,1,1559,,,,,,no unique place,,,,
-47,1.0,428.2,molodecki,rural,Gródek,347.2,2087.0,2532.0,12291.0,14549.0,,,Woj. wileńskie,1,1560,,,,,,no unique place,,,,
-47,1.0,437.5,molodecki,rural,Krasne,280.8,1613.0,2101.0,9431.0,12110.0,,,Woj. wileńskie,1,1561,,,,,,no unique place,,,,
+47,1.0,419.0,molodecki,rural,Bienica,251.1,,1898.0,6729.0,10787.0,a,,Woj. wileńskie,1,1559,Q7256240,Bienica,MOŁODECZAŃSKI,54.351944444,26.540833333,reviewed,Q7256240,Unique name after matching the index district to MOŁODECZAŃSKI. Approximate municipal location. Historical seat unverified.,5385886.6,3594369.8
+47,1.0,428.2,molodecki,rural,Gródek,347.2,2087.0,2532.0,12291.0,14549.0,,,Woj. wileńskie,1,1560,Q36820,Gródek,MOŁODECZAŃSKI,54.156944444,26.919444444,reviewed,Q36820,Unique name after matching the index district to MOŁODECZAŃSKI. Approximate municipal location. Historical seat unverified.,5414873.0,3578848.0
+47,1.0,437.5,molodecki,rural,Krasne,280.8,1613.0,2101.0,9431.0,12110.0,,,Woj. wileńskie,1,1561,Q3917896,Kraśne,MOŁODECZAŃSKI,54.24888,27.07795,reviewed,Q3917896,Unique name after matching the index district to MOŁODECZAŃSKI. Approximate municipal location. Historical seat unverified.,5422459.8,3591246.9
 47,1.0,447.1,molodecki,rural,Lebiedziew,210.2,1411.0,1702.0,8297.0,9636.0,,,Woj. wileńskie,1,1562,,,,,,no unique place,,,,
 47,1.0,456.2,molodecki,rural,Mołodeczno,205.2,1007.0,1216.0,5825.0,6725.0,,,Woj. wileńskie,1,1563,,,,,,no unique place,,,,
-47,1.0,464.9,molodecki,rural,Połoczany,153.7,1175.0,1414.0,7544.0,8072.0,,,Woj. wileńskie,1,1564,,,,,,no unique place,,,,
+47,1.0,464.9,molodecki,rural,Połoczany,153.7,1175.0,1414.0,7544.0,8072.0,,,Woj. wileńskie,1,1564,Q6524234,Połoczany,MOŁODECZAŃSKI,54.226111111,26.721666666,reviewed,Q6524234,Unique name after matching the index district to MOŁODECZAŃSKI. Approximate municipal location. Historical seat unverified.,5400558.2,3583381.3
 47,1.0,474.5,molodecki,rural,Radoszkowice,108.8,771.0,980.0,4568.0,5621.0,,,Woj. wileńskie,1,1565,,,,,,no unique place,,,,
 47,1.0,483.6,molodecki,rural,Raków,274.7,1734.0,1929.0,10483.0,11575.0,,,Woj. wileńskie,1,1566,,,,,,no unique place,,,,
 47,1.0,561.1,oszmianski,towns,Oszmiana,32.2,,982.0,3442.0,7334.0,,,Woj. wileńskie,1,1567,Q722836,Oszmiana,OSZMIAŃSKI,54.425,25.9375,unique name,Q722836,,5345982.9,3593568.9
@@ -1709,16 +1709,16 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 50,1.0,608.2,stolpecki,rural,Świerżeń,255.6,1398.0,1893.0,7671.0,10128.0,,,Woj. nowogródzkie,1,1708,,,,,,no unique place,,,,
 50,1.0,617.3,stolpecki,rural,Turzec,219.1,1608.0,2013.0,9012.0,10731.0,,,Woj. nowogródzkie,1,1709,Q33523,Turzec,STOŁPECKI,53.526944444,26.311944444,unique name,Q33523,,5392306.4,3501227.3
 50,1.0,626.2,stolpecki,rural,Żuchowicze,211.9,2070.0,2484.0,11847.0,13433.0,,,Woj. nowogródzkie,1,1710,,,,,,no unique place,,,,
-50,1.0,675.8,szczuczynski#2,rural,Kamionka,196.4,1085.0,1409.0,6013.0,9052.0,,,Woj. nowogródzkie,1,1711,,,,,,no unique place,,,,
+50,1.0,675.8,szczuczynski#2,rural,Kamionka,196.4,1085.0,1409.0,6013.0,9052.0,,,Woj. nowogródzkie,1,1711,Q6497246,Kamionka,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.5533,24.5086,reviewed,Q6497246,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5275244.1,3478829.8
 50,1.0,685.0,szczuczynski#2,rural,Lebioda Wielka,181.2,1153.0,1525.0,6619.0,9037.0,,,Woj. nowogródzkie,1,1712,,,,,,no unique place,,,,
-51,0.0,288.2,szczuczynski#2,rural,Nowy Dwór,176.4,1430.0,1681.0,7713.0,9315.0,,,Woj. nowogródzkie,1,1713,,,,,,no unique place,,,,
-51,0.0,297.4,szczuczynski#2,rural,Orla,300.8,1484.0,1840.0,8742.0,10685.0,,,Woj. nowogródzkie,1,1714,,,,,,no unique place,,,,
-51,0.0,307.0,szczuczynski#2,rural,Ostryna,235.3,1340.0,1975.0,7096.0,10930.0,,,Woj. nowogródzkie,1,1715,,,,,,no unique place,,,,
-51,0.0,316.1,szczuczynski#2,rural,Różanka,183.8,1394.0,1770.0,7904.0,10269.0,,,Woj. nowogródzkie,1,1716,,,,,,no unique place,,,,
+51,0.0,288.2,szczuczynski#2,rural,Nowy Dwór,176.4,1430.0,1681.0,7713.0,9315.0,,,Woj. nowogródzkie,1,1713,Q3917811,Nowy Dwór,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.8,24.55,reviewed,Q3917811,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5272367.8,3506351.0
+51,0.0,297.4,szczuczynski#2,rural,Orla,300.8,1484.0,1840.0,8742.0,10685.0,,,Woj. nowogródzkie,1,1714,Q11799230,Orla,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.511111111,24.980833333,reviewed,Q11799230,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5306771.7,3480555.2
+51,0.0,307.0,szczuczynski#2,rural,Ostryna,235.3,1340.0,1975.0,7096.0,10930.0,,,Woj. nowogródzkie,1,1715,Q375228,Ostryna,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.730555555,24.530277777,reviewed,Q375228,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5272661.9,3498498.3
+51,0.0,316.1,szczuczynski#2,rural,Różanka,183.8,1394.0,1770.0,7904.0,10269.0,,,Woj. nowogródzkie,1,1716,Q2647872,Różanka,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.534444444,24.730833333,reviewed,Q2647872,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5290056.7,3479724.6
 51,0.0,325.4,szczuczynski#2,rural,Sobakińce,276.6,1075.0,1379.0,5779.0,7554.0,,,Woj. nowogródzkie,1,1717,,,,,,no unique place,,,,
-51,0.0,334.4,szczuczynski#2,rural,Szczuczyn,283.0,1753.0,2352.0,10366.0,14728.0,,,Woj. nowogródzkie,1,1718,,,,,,no unique place,,,,
-51,0.0,343.5,szczuczynski#2,rural,Wasiliszki,229.7,1833.0,2162.0,10739.0,12943.0,,,Woj. nowogródzkie,1,1719,,,,,,no unique place,,,,
-51,0.0,352.8,szczuczynski#2,rural,Żołudek,210.2,1801.0,2359.0,10267.0,12886.0,,,Woj. nowogródzkie,1,1720,,,,,,no unique place,,,,
+51,0.0,334.4,szczuczynski#2,rural,Szczuczyn,283.0,1753.0,2352.0,10366.0,14728.0,,,Woj. nowogródzkie,1,1718,Q431779,Szczuczyn,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.604444444,24.7425,reviewed,Q431779,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5289216.2,3487531.4
+51,0.0,343.5,szczuczynski#2,rural,Wasiliszki,229.7,1833.0,2162.0,10739.0,12943.0,,,Woj. nowogródzkie,1,1719,Q2632629,Wasiliszki,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.782777777,24.848611111,reviewed,Q2632629,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5291972.6,3508442.3
+51,0.0,352.8,szczuczynski#2,rural,Żołudek,210.2,1801.0,2359.0,10267.0,12886.0,,,Woj. nowogródzkie,1,1720,Q2656523,Żołudek,SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE),53.6,24.983333333,reviewed,Q2656523,Unique name after matching the index district to SZCZUCZYŃSKI (WOJ. NOWOGRÓDZKIE). Approximate municipal location. Historical seat unverified.,5304874.8,3490298.3
 51,0.0,400.4,wolozynski,towns,Wołożyn,16.5,635.0,892.0,4070.0,6269.0,,,Woj. nowogródzkie,1,1721,Q200876,Wołożyn,WOŁOŻYŃSKI,54.083333333,26.516666666,unique name,Q200876,,5391257.5,3564801.1
 51,0.0,426.0,wolozynski,rural,Bakszty,309.9,620.0,1311.0,4655.0,6930.0,,,Woj. nowogródzkie,1,1722,,,,,,no unique place,,,,
 51,0.0,436.8,wolozynski,rural,Iwieniec,460.5,2376.0,2819.0,14455.0,17428.0,,,Woj. nowogródzkie,1,1723,Q2995144,Iwieniec,WOŁOŻYŃSKI,53.89,26.741388888,unique name,Q2995144,,5410534.5,3547145.0
@@ -1771,12 +1771,12 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 51,1.0,648.5,kobrynski,rural,Żabinka,278.2,1281.0,2527.0,7801.0,13651.0,,,Woj. poleskie,1,1770,Q520162,Żabinka,KOBRYŃSKI,52.200555555,24.023333333,unique name,Q520162,,5272941.1,3324404.4
 51,1.0,697.0,kosowski,towns,Kosów,,399.0,526.0,2433.0,3256.0,,,Woj. poleskie,1,1771,Q956635,Kosów,IWACEWICKI,52.75802,25.15294,reviewed,Q956635,,5335467.3,3400682.2
 51,1.0,706.4,kosowski,towns,Różana,,585.0,661.0,3622.0,3986.0,,,Woj. poleskie,1,1772,Q615132,Różana,IWACEWICKI,52.864444444,24.890833333,reviewed,Q615132,,5315777.2,3408674.1
-52,0.0,306.2,kosowski,rural,Iwacewicze,781.8,767.0,2624.0,5501.0,13486.0,,,Woj. poleskie,1,1773,,,,,,no unique place,,,,
+52,0.0,306.2,kosowski,rural,Iwacewicze,781.8,767.0,2624.0,5501.0,13486.0,,,Woj. poleskie,1,1773,Q587173,Iwacewicze,IWACEWICKI,52.709166666,25.338888888,reviewed,Q587173,Unique name after matching the index district to IWACEWICKI. Approximate municipal location. Historical seat unverified.,5348850.4,3397968.4
 52,0.0,314.9,kosowski,rural,Kosów,520.5,1303.0,3097.0,7869.0,15668.0,,,Woj. poleskie,1,1774,,,,,,no unique place,,,,
-52,0.0,324.0,kosowski,rural,Piaski,601.7,2291.0,2808.0,12437.0,15524.0,,,Woj. poleskie,1,1775,,,,,,no unique place,,,,
+52,0.0,324.0,kosowski,rural,Piaski,601.7,2291.0,2808.0,12437.0,15524.0,,,Woj. poleskie,1,1775,Q6526303,Piaski,IWACEWICKI,52.513611111,25.204166666,reviewed,Q6526303,Unique name after matching the index district to IWACEWICKI. Approximate municipal location. Historical seat unverified.,5344528.5,3374711.9
 52,0.0,332.9,kosowski,rural,Różana,588.5,1192.0,2606.0,7091.0,13223.0,,,Woj. poleskie,1,1776,,,,,,no unique place,,,,
-52,0.0,342.5,kosowski,rural,Święta Wola,503.1,734.0,1632.0,4602.0,8546.0,,,Woj. poleskie,1,1777,,,,,,no unique place,,,,
-52,0.0,351.4,kosowski,rural,Telechany,565.8,676.0,1661.0,5031.0,9915.0,,,Woj. poleskie,1,1778,,,,,,no unique place,,,,
+52,0.0,342.5,kosowski,rural,Święta Wola,503.1,734.0,1632.0,4602.0,8546.0,,,Woj. poleskie,1,1777,Q13134133,Święta Wola,IWACEWICKI,52.536263888,25.680447222,reviewed,Q13134133,Unique name after matching the index district to IWACEWICKI. Approximate municipal location. Historical seat unverified.,5375477.7,3384008.3
+52,0.0,351.4,kosowski,rural,Telechany,565.8,676.0,1661.0,5031.0,9915.0,,,Woj. poleskie,1,1778,Q576393,Telechany,IWACEWICKI,52.512777777,25.842222222,reviewed,Q576393,Unique name after matching the index district to IWACEWICKI. Approximate municipal location. Historical seat unverified.,5386725.8,3383812.6
 52,0.0,419.8,koszyrski,rural,Borówno,,617.0,1570.0,4914.0,8850.0,,,Woj. poleskie,1,1779,Q4094357,Borowno,KOSZYRSKI,51.511388888,25.286666666,unique name,Q4094357,,5373295.7,3266445.8
 52,0.0,428.9,koszyrski,rural,Chocieszów,416.2,2335.0,2760.0,12922.0,16400.0,,,Woj. poleskie,1,1780,Q4500327,Chocieszów,KOSZYRSKI,51.719166666,24.789166666,unique name,Q4500327,,5334946.4,3282084.3
 52,0.0,438.0,koszyrski,rural,Kamień Koszyrski,442.5,1970.0,2720.0,10971.0,16636.0,,,Woj. poleskie,1,1781,Q1000461,Kamień Koszyrski,KOSZYRSKI,51.624166666,24.960555555,unique name,Q1000461,,5348661.3,3274105.0
@@ -6611,62 +6611,62 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 68,1.0,418.6,zninski,manor,Złotniki,3.48,7.0,7.0,174.0,171.0,,,Woj. poznańskie,2,6610,Q8076198,Złotniki,ŻNIŃSKI,52.74888889,17.70861111,unique name,Q8076198,,4840421.9,3320907.4
 68,1.0,481.2,rrodnicki,towns,Brodnica,14.65,555.0,591.0,6913.0,8521.0,,,Woj. pomorskie,2,6611,Q690030,Brodnica,BRODNICKI,53.258027777,19.405416666,reviewed,Q690030,,4946699.4,3390619.3
 68,1.0,489.9,rrodnicki,towns,Górzno,15.61,246.0,255.0,1665.0,1806.0,,,Woj. pomorskie,2,6612,Q1023746,Górzno,BRODNICKI,53.19779,19.64317,reviewed,Q1023746,,4963306.7,3386044.9
-68,1.0,526.1,rrodnicki,rural,Adamowo,1.71,16.0,16.0,94.0,103.0,,,Woj. pomorskie,2,6613,,,,,,no unique place,,,,
-68,1.0,534.5,rrodnicki,rural,Bachotek,2.99,8.0,7.0,114.0,109.0,,,Woj. pomorskie,2,6614,,,,,,no unique place,,,,
+68,1.0,526.1,rrodnicki,rural,Adamowo,1.71,16.0,16.0,94.0,103.0,,,Woj. pomorskie,2,6613,Q4680210,Adamowo,BRODNICKI,53.42555556,19.17361111,reviewed,Q4680210,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4928997.1,3407157.4
+68,1.0,534.5,rrodnicki,rural,Bachotek,2.99,8.0,7.0,114.0,109.0,,,Woj. pomorskie,2,6614,Q4838914,Bachotek,BRODNICKI,53.31222222,19.4575,reviewed,Q4838914,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4949349.0,3397056.8
 68,1.0,542.9,rrodnicki,rural,Bartniki,0.69,15.0,15.0,118.0,127.0,,,Woj. pomorskie,2,6615,,,,,,no unique place,,,,
-68,1.0,551.6,rrodnicki,rural,Bobrowo,10.54,68.0,69.0,471.0,583.0,,,Woj. pomorskie,2,6616,,,,,,no unique place,,,,
-68,1.0,560.0,rrodnicki,rural,Brudzawy,10.03,89.0,84.0,586.0,551.0,,,Woj. pomorskie,2,6617,,,,,,no unique place,,,,
-68,1.0,568.3,rrodnicki,rural,Budziszewo,5.26,63.0,73.0,310.0,359.0,,,Woj. pomorskie,2,6618,,,,,,no unique place,,,,
-68,1.0,576.3,rrodnicki,rural,Buk Góralski,6.49,86.0,81.0,476.0,539.0,,,Woj. pomorskie,2,6619,,,,,,no unique place,,,,
-68,1.0,584.9,rrodnicki,rural,Bukowiec,11.53,112.0,109.0,583.0,573.0,,,Woj. pomorskie,2,6620,,,,,,no unique place,,,,
+68,1.0,551.6,rrodnicki,rural,Bobrowo,10.54,68.0,69.0,471.0,583.0,,,Woj. pomorskie,2,6616,Q888878,Bobrowo,BRODNICKI,53.28916667,19.27194444,reviewed,Q888878,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4937430.2,3392916.2
+68,1.0,560.0,rrodnicki,rural,Brudzawy,10.03,89.0,84.0,586.0,551.0,,,Woj. pomorskie,2,6617,Q4978628,Brudzawy,BRODNICKI,53.31666667,19.15,reviewed,Q4978628,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4928984.0,3394925.3
+68,1.0,568.3,rrodnicki,rural,Budziszewo,5.26,63.0,73.0,310.0,359.0,,,Woj. pomorskie,2,6618,Q4985320,Budziszewo,BRODNICKI,53.365,19.10666667,reviewed,Q4985320,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4925441.2,3399904.7
+68,1.0,576.3,rrodnicki,rural,Buk Góralski,6.49,86.0,81.0,476.0,539.0,,,Woj. pomorskie,2,6619,Q4986795,Buk Góralski,BRODNICKI,53.39722222,19.22638889,reviewed,Q4986795,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4932877.9,3404470.5
+68,1.0,584.9,rrodnicki,rural,Bukowiec,11.53,112.0,109.0,583.0,573.0,,,Woj. pomorskie,2,6620,Q281131,Bukowiec,BRODNICKI,53.35027778,19.14305556,reviewed,Q281131,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4928049.9,3398581.7
 68,1.0,593.1,rrodnicki,rural,Choińskie Budy,1.3,35.0,33.0,197.0,201.0,,,Woj. pomorskie,2,6621,,,,,,no unique place,,,,
-68,1.0,601.7,rrodnicki,rural,Chojno,4.01,28.0,31.0,246.0,228.0,,,Woj. pomorskie,2,6622,,,,,,no unique place,,,,
-68,1.0,609.9,rrodnicki,rural,Cielęta,2.97,30.0,31.0,169.0,191.0,,,Woj. pomorskie,2,6623,,,,,,no unique place,,,,
-68,1.0,618.5,rrodnicki,rural,Cieszyny,5.83,81.0,80.0,575.0,527.0,aa,,Woj. pomorskie,2,6624,,,,,,no unique place,,,,
-68,1.0,626.7,rrodnicki,rural,Czystebłota,1.93,25.0,26.0,149.0,147.0,,,Woj. pomorskie,2,6625,,,,,,no unique place,,,,
-68,1.0,635.1,rrodnicki,rural,Drużyny,4.17,53.0,50.0,350.0,351.0,,,Woj. pomorskie,2,6626,,,,,,no unique place,,,,
+68,1.0,601.7,rrodnicki,rural,Chojno,4.01,28.0,31.0,246.0,228.0,,,Woj. pomorskie,2,6622,Q5104145,Chojno,BRODNICKI,53.25,19.3,reviewed,Q5104145,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4939846.8,3388827.5
+68,1.0,609.9,rrodnicki,rural,Cielęta,2.97,30.0,31.0,169.0,191.0,,,Woj. pomorskie,2,6623,Q5119597,Cielęta,BRODNICKI,53.25,19.46666667,reviewed,Q5119597,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4950864.7,3390262.9
+68,1.0,618.5,rrodnicki,rural,Cieszyny,5.83,81.0,80.0,575.0,527.0,aa,,Woj. pomorskie,2,6624,Q5119752,Cieszyny,BRODNICKI,53.2167,19.2167,reviewed,Q5119752,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4934812.9,3384439.6
+68,1.0,626.7,rrodnicki,rural,Czystebłota,1.93,25.0,26.0,149.0,147.0,,,Woj. pomorskie,2,6625,Q5202227,Czystebłota,BRODNICKI,53.3609,19.474533333,reviewed,Q5202227,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4949759.7,3402581.7
+68,1.0,635.1,rrodnicki,rural,Drużyny,4.17,53.0,50.0,350.0,351.0,,,Woj. pomorskie,2,6626,Q5309439,Drużyny,BRODNICKI,53.28333333,19.31666667,reviewed,Q5309439,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4940468.6,3392652.9
 68,1.0,643.5,rrodnicki,rural,Frydrychowo,1.16,6.0,6.0,59.0,39.0,,,Woj. pomorskie,2,6627,,,,,,no unique place,,,,
-68,1.0,652.1,rrodnicki,rural,Gorczenica,7.1,59.0,61.0,446.0,489.0,,,Woj. pomorskie,2,6628,,,,,,no unique place,,,,
+68,1.0,652.1,rrodnicki,rural,Gorczenica,7.1,59.0,61.0,446.0,489.0,,,Woj. pomorskie,2,6628,Q5584581,Gorczenica,BRODNICKI,53.2,19.36666667,reviewed,Q5584581,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4944978.2,3383874.4
 68,1.0,660.0,rrodnicki,rural,Gorczeniczka,4.25,21.0,21.0,146.0,160.0,,,Woj. pomorskie,2,6629,,,,,,no unique place,,,,
-68,1.0,668.4,rrodnicki,rural,Górale,7.14,111.0,114.0,818.0,788.0,,,Woj. pomorskie,2,6630,,,,,,no unique place,,,,
-68,1.0,676.8,rrodnicki,rural,Grabowiec,4.66,40.0,40.0,270.0,248.0,,,Woj. pomorskie,2,6631,,,,,,no unique place,,,,
-68,1.0,685.5,rrodnicki,rural,Grążawy,8.24,104.0,103.0,758.0,748.0,,,Woj. pomorskie,2,6632,,,,,,no unique place,,,,
-69,0.0,298.6,rrodnicki,rural,Grzybno,5.04,39.0,44.0,300.0,317.0,,,Woj. pomorskie,2,6633,,,,,,no unique place,,,,
-69,0.0,306.7,rrodnicki,rural,Gu to wo,,13.0,14.0,121.0,104.0,,,Woj. pomorskie,2,6634,,,,,,no unique place,,,,
-69,0.0,314.9,rrodnicki,rural,Igliczyzna,2.38,17.0,16.0,155.0,144.0,,,Woj. pomorskie,2,6635,,,,,,no unique place,,,,
+68,1.0,668.4,rrodnicki,rural,Górale,7.14,111.0,114.0,818.0,788.0,,,Woj. pomorskie,2,6630,Q251427,Górale,BRODNICKI,53.38527778,19.24277778,reviewed,Q251427,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4934128.9,3403289.2
+68,1.0,676.8,rrodnicki,rural,Grabowiec,4.66,40.0,40.0,270.0,248.0,,,Woj. pomorskie,2,6631,Q5590866,Grabówiec,BRODNICKI,53.235,19.159166666,reviewed,Q5590866,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4930746.0,3385976.6
+68,1.0,685.5,rrodnicki,rural,Grążawy,8.24,104.0,103.0,758.0,748.0,,,Woj. pomorskie,2,6632,Q5613040,Grążawy,BRODNICKI,53.24971,19.57026,reviewed,Q5613040,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4957715.4,3391135.9
+69,0.0,298.6,rrodnicki,rural,Grzybno,5.04,39.0,44.0,300.0,317.0,,,Woj. pomorskie,2,6633,Q5612637,Grzybno,BRODNICKI,53.3,19.3167,reviewed,Q5612637,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4940230.7,3394494.7
+69,0.0,306.7,rrodnicki,rural,Gu to wo,,13.0,14.0,121.0,104.0,,,Woj. pomorskie,2,6634,Q5621847,Gutowo,BRODNICKI,53.2489,19.6686,reviewed,Q5621847,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4964225.4,3391914.6
+69,0.0,314.9,rrodnicki,rural,Igliczyzna,2.38,17.0,16.0,155.0,144.0,,,Woj. pomorskie,2,6635,Q2357783,Igliczyzna,BRODNICKI,53.21,19.47667,reviewed,Q2357783,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4952111.7,3385931.3
 69,0.0,323.1,rrodnicki,rural,Jabłonowo,4.25,186.0,219.0,2447.0,3014.0,,,Woj. pomorskie,2,6636,,,,,,no unique place,,,,
-69,0.0,331.2,rrodnicki,rural,Jajkowo,7.43,19.0,16.0,341.0,308.0,,,Woj. pomorskie,2,6637,,,,,,no unique place,,,,
-69,0.0,339.6,rrodnicki,rural,Janówko,,62.0,59.0,442.0,458.0,,,Woj. pomorskie,2,6638,,,,,,no unique place,,,,
-69,0.0,348.0,rrodnicki,rural,Jastrzębie,11.48,98.0,100.0,706.0,730.0,,,Woj. pomorskie,2,6639,,,,,,no unique place,,,,
-69,0.0,356.2,rrodnicki,rural,Kamień,6.14,55.0,49.0,403.0,424.0,,,Woj. pomorskie,2,6640,,,,,,no unique place,,,,
-69,0.0,364.4,rrodnicki,rural,Karbowo,15.77,134.0,155.0,1121.0,1717.0,,,Woj. pomorskie,2,6641,,,,,,no unique place,,,,
-69,0.0,372.8,rrodnicki,rural,Kawki,8.31,87.0,84.0,544.0,578.0,,,Woj. pomorskie,2,6642,,,,,,no unique place,,,,
+69,0.0,331.2,rrodnicki,rural,Jajkowo,7.43,19.0,16.0,341.0,308.0,,,Woj. pomorskie,2,6637,Q6124368,Jajkowo,BRODNICKI,53.3167,19.5,reviewed,Q6124368,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4952088.1,3397920.7
+69,0.0,339.6,rrodnicki,rural,Janówko,,62.0,59.0,442.0,458.0,,,Woj. pomorskie,2,6638,Q6156402,Janówko,BRODNICKI,53.3,19.6167,reviewed,Q6156402,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4960036.5,3397098.8
+69,0.0,348.0,rrodnicki,rural,Jastrzębie,11.48,98.0,100.0,706.0,730.0,,,Woj. pomorskie,2,6639,Q6164258,Jastrzębie,BRODNICKI,53.21503,19.52038,reviewed,Q6164258,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4954929.3,3386868.2
+69,0.0,356.2,rrodnicki,rural,Kamień,6.14,55.0,49.0,403.0,424.0,,,Woj. pomorskie,2,6640,Q11734452,Kamień,BRODNICKI,53.36916667,19.18666667,reviewed,Q11734452,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4930659.0,3401035.4
+69,0.0,364.4,rrodnicki,rural,Karbowo,15.77,134.0,155.0,1121.0,1717.0,,,Woj. pomorskie,2,6641,Q11735572,Karbowo,BRODNICKI,53.28722222,19.41222222,reviewed,Q11735572,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4946724.3,3393903.3
+69,0.0,372.8,rrodnicki,rural,Kawki,8.31,87.0,84.0,544.0,578.0,,,Woj. pomorskie,2,6642,Q6380023,Kawki,BRODNICKI,53.2333,19.2,reviewed,Q6380023,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4933471.6,3386132.9
 69,0.0,380.9,rrodnicki,rural,Kąciki,1.91,22.0,23.0,129.0,160.0,,,Woj. pomorskie,2,6643,,,,,,no unique place,,,,
-69,0.0,389.3,rrodnicki,rural,Kominy,3.89,21.0,21.0,147.0,144.0,,,Woj. pomorskie,2,6644,,,,,,no unique place,,,,
-69,0.0,397.2,rrodnicki,rural,Konojady,12.89,90.0,103.0,696.0,764.0,,,Woj. pomorskie,2,6645,,,,,,no unique place,,,,
-69,0.0,405.6,rrodnicki,rural,Koziary,0.89,14.0,14.0,92.0,84.0,,,Woj. pomorskie,2,6646,,,,,,no unique place,,,,
-69,0.0,413.8,rrodnicki,rural,Kruszynki,3.85,16.0,17.0,157.0,141.0,,,Woj. pomorskie,2,6647,,,,,,no unique place,,,,
+69,0.0,389.3,rrodnicki,rural,Kominy,3.89,21.0,21.0,147.0,144.0,,,Woj. pomorskie,2,6644,Q6428356,Kominy,BRODNICKI,53.2333,19.3667,reviewed,Q6428356,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4944498.4,3387553.8
+69,0.0,397.2,rrodnicki,rural,Konojady,12.89,90.0,103.0,696.0,764.0,,,Woj. pomorskie,2,6645,Q6429616,Konojady,BRODNICKI,53.35,19.21666667,reviewed,Q6429616,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4932910.8,3399170.1
+69,0.0,405.6,rrodnicki,rural,Koziary,0.89,14.0,14.0,92.0,84.0,,,Woj. pomorskie,2,6646,Q6435269,Koziary,BRODNICKI,53.2667,19.5167,reviewed,Q6435269,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4953925.9,3392543.4
+69,0.0,413.8,rrodnicki,rural,Kruszynki,3.85,16.0,17.0,157.0,141.0,,,Woj. pomorskie,2,6647,Q6439520,Kruszynki,BRODNICKI,53.276388888,19.361666666,reviewed,Q6439520,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4943541.9,3392271.2
 69,0.0,430.3,rrodnicki,rural,Kruszyn-Rumunki,2.35,17.0,16.0,120.0,130.0,,,Woj. pomorskie,2,6648,,,,,,no unique place,,,,
-69,0.0,438.5,rrodnicki,rural,Kruszyny,5.71,70.0,71.0,549.0,498.0,,,Woj. pomorskie,2,6649,,,,,,no unique place,,,,
-69,0.0,455.3,rrodnicki,rural,Kruszyny Szlacheckie,10.02,59.0,63.0,427.0,421.0,,,Woj. pomorskie,2,6650,,,,,,no unique place,,,,
-69,0.0,463.2,rrodnicki,rural,Lembarg,11.59,136.0,133.0,908.0,928.0,,,Woj. pomorskie,2,6651,,,,,,no unique place,,,,
-69,0.0,471.6,rrodnicki,rural,Łaszewo,6.52,84.0,85.0,550.0,549.0,,,Woj. pomorskie,2,6652,,,,,,no unique place,,,,
-69,0.0,479.8,rrodnicki,rural,Małe Łeźno,7.42,55.0,54.0,389.0,371.0,,,Woj. pomorskie,2,6653,,,,,,no unique place,,,,
-69,0.0,488.2,rrodnicki,rural,Małki,7.39,38.0,44.0,397.0,436.0,,,Woj. pomorskie,2,6654,,,,,,no unique place,,,,
-69,0.0,505.0,rrodnicki,rural,Mały Głęboczek,8.44,54.0,58.0,402.0,376.0,,,Woj. pomorskie,2,6655,,,,,,no unique place,,,,
+69,0.0,438.5,rrodnicki,rural,Kruszyny,5.71,70.0,71.0,549.0,498.0,,,Woj. pomorskie,2,6649,Q6439523,Kruszyny,BRODNICKI,53.3167,19.1833,reviewed,Q6439523,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4931182.5,3395208.8
+69,0.0,455.3,rrodnicki,rural,Kruszyny Szlacheckie,10.02,59.0,63.0,427.0,421.0,,,Woj. pomorskie,2,6650,Q6439525,Kruszyny Szlacheckie,BRODNICKI,53.3833,19.35,reviewed,Q6439525,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4941224.7,3403983.1
+69,0.0,463.2,rrodnicki,rural,Lembarg,11.59,136.0,133.0,908.0,928.0,,,Woj. pomorskie,2,6651,Q6521061,Lembarg,BRODNICKI,53.35,19.2,reviewed,Q6521061,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4931811.2,3399029.5
+69,0.0,471.6,rrodnicki,rural,Łaszewo,6.52,84.0,85.0,550.0,549.0,,,Woj. pomorskie,2,6652,Q8080485,Łaszewo,BRODNICKI,53.25,19.55,reviewed,Q8080485,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4956372.3,3390990.1
+69,0.0,479.8,rrodnicki,rural,Małe Łeźno,7.42,55.0,54.0,389.0,371.0,,,Woj. pomorskie,2,6653,Q6799312,Małe Leźno,BRODNICKI,53.28,19.7,reviewed,Q6799312,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4965833.6,3395627.9
+69,0.0,488.2,rrodnicki,rural,Małki,7.39,38.0,44.0,397.0,436.0,,,Woj. pomorskie,2,6654,Q6799404,Małki,BRODNICKI,53.2333,19.25,reviewed,Q6799404,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4936779.4,3386556.4
+69,0.0,505.0,rrodnicki,rural,Mały Głęboczek,8.44,54.0,58.0,402.0,376.0,,,Woj. pomorskie,2,6655,Q6799509,Mały Głęboczek,BRODNICKI,53.31344,19.5785,reviewed,Q6799509,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4957316.1,3398247.0
 69,0.0,513.2,rrodnicki,rural,Michałowo,5.04,87.0,96.0,853.0,965.0,,,Woj. pomorskie,2,6656,,,,,,no unique place,,,,
 69,0.0,521.3,rrodnicki,rural,Miesiączkowo,12.24,100.0,104.0,812.0,703.0,,,Woj. pomorskie,2,6657,,,,,,no unique place,,,,
 69,0.0,529.7,rrodnicki,rural,Moczadło,1.57,14.0,16.0,104.0,94.0,,,Woj. pomorskie,2,6658,,,,,,no unique place,,,,
-69,0.0,538.1,rrodnicki,rural,Mszano,6.54,35.0,44.0,365.0,411.0,aa,,Woj. pomorskie,2,6659,,,,,,no unique place,,,,
-69,0.0,546.5,rrodnicki,rural,Niewierz,4.9,34.0,42.0,243.0,243.0,,,Woj. pomorskie,2,6660,,,,,,no unique place,,,,
-69,0.0,554.7,rrodnicki,rural,Nieżywięć,12.89,166.0,164.0,1060.0,1049.0,,,Woj. pomorskie,2,6661,,,,,,no unique place,,,,
+69,0.0,538.1,rrodnicki,rural,Mszano,6.54,35.0,44.0,365.0,411.0,aa,,Woj. pomorskie,2,6659,Q11786443,Mszano,BRODNICKI,53.2342,19.3306,reviewed,Q11786443,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4942097.8,3387343.4
+69,0.0,546.5,rrodnicki,rural,Niewierz,4.9,34.0,42.0,243.0,243.0,,,Woj. pomorskie,2,6660,Q11791848,Niewierz,BRODNICKI,53.25,19.3,reviewed,Q11791848,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4939846.8,3388827.5
+69,0.0,554.7,rrodnicki,rural,Nieżywięć,12.89,166.0,164.0,1060.0,1049.0,,,Woj. pomorskie,2,6661,Q7032119,Nieżywięć,BRODNICKI,53.2667,19.1667,reviewed,Q7032119,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4930795.2,3389543.3
 69,0.0,572.2,rrodnicki,rural,Nowydwór pod Brodnicą,3.03,16.0,16.0,157.0,152.0,,,Woj. pomorskie,2,6662,,,,,,no unique place,,,,
-69,0.0,579.4,rrodnicki,rural,Pląchoty,3.09,32.0,38.0,264.0,291.0,,,Woj. pomorskie,2,6663,,,,,,no unique place,,,,
-69,0.0,587.6,rrodnicki,rural,Płowęż,9.25,45.0,46.0,427.0,429.0,,,Woj. pomorskie,2,6664,,,,,,no unique place,,,,
+69,0.0,579.4,rrodnicki,rural,Pląchoty,3.09,32.0,38.0,264.0,291.0,,,Woj. pomorskie,2,6663,Q7205932,Pląchoty,BRODNICKI,53.23333333,19.2,reviewed,Q7205932,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4933471.2,3386136.6
+69,0.0,587.6,rrodnicki,rural,Płowęż,9.25,45.0,46.0,427.0,429.0,,,Woj. pomorskie,2,6664,Q7265171,Płowęż,BRODNICKI,53.435833333,19.230833333,reviewed,Q7265171,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4932618.9,3408774.8
 69,0.0,595.7,rrodnicki,rural,Pokrzydowo,7.05,74.0,80.0,561.0,639.0,,,Woj. pomorskie,2,6665,,,,,,no unique place,,,,
 69,0.0,612.5,rrodnicki,rural,Polskie Brzozie,14.83,124.0,116.0,906.0,838.0,,,Woj. pomorskie,2,6666,,,,,,no unique place,,,,
-69,0.0,629.6,rrodnicki,rural,Pusta Dąbrówka,6.36,12.0,13.0,249.0,189.0,,,Woj. pomorskie,2,6667,,,,,,no unique place,,,,
-69,0.0,637.2,rrodnicki,rural,Radoszki,10.93,79.0,92.0,658.0,680.0,,,Woj. pomorskie,2,6668,,,,,,no unique place,,,,
+69,0.0,629.6,rrodnicki,rural,Pusta Dąbrówka,6.36,12.0,13.0,249.0,189.0,,,Woj. pomorskie,2,6667,Q7261954,Pusta Dąbrówka,BRODNICKI,53.2,19.23333333,reviewed,Q7261954,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4936152.0,3382735.1
+69,0.0,637.2,rrodnicki,rural,Radoszki,10.93,79.0,92.0,658.0,680.0,,,Woj. pomorskie,2,6668,Q7281630,Radoszki,BRODNICKI,53.257,19.63703,reviewed,Q7281630,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4962018.8,3392529.5
 69,0.0,645.6,rrodnicki,rural,Sarnin,4.6,15.0,15.0,157.0,154.0,,,Woj. pomorskie,2,6669,,,,,,no unique place,,,,
 69,0.0,653.8,rrodnicki,rural,Sobiesierznie,3.39,15.0,15.0,175.0,143.0,,,Woj. pomorskie,2,6670,,,,,,no unique place,,,,
 69,0.0,670.6,rrodnicki,rural,Sosno Królewskie,0.97,5.0,5.0,47.0,32.0,,,Woj. pomorskie,2,6671,,,,,,no unique place,,,,
@@ -6674,26 +6674,26 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 69,0.0,687.2,rrodnicki,rural,Sumowo,6.06,36.0,37.0,284.0,303.0,,,Woj. pomorskie,2,6673,,,,,,no unique place,,,,
 69,0.0,695.3,rrodnicki,rural,Sumówko,9.26,85.0,88.0,573.0,639.0,,,Woj. pomorskie,2,6674,,,,,,no unique place,,,,
 69,0.0,703.7,rrodnicki,rural,Szabda,5.68,61.0,58.0,438.0,496.0,,,Woj. pomorskie,2,6675,,,,,,no unique place,,,,
-69,0.0,712.1,rrodnicki,rural,Szafarnia,3.41,109.0,109.0,562.0,634.0,,,Woj. pomorskie,2,6676,,,,,,no unique place,,,,
-69,0.0,719.8,rrodnicki,rural,Szczepanki,5.19,75.0,72.0,473.0,508.0,,,Woj. pomorskie,2,6677,,,,,,no unique place,,,,
-69,0.0,728.2,rrodnicki,rural,Szczuka,10.18,82.0,82.0,566.0,514.0,,,Woj. pomorskie,2,6678,,,,,,no unique place,,,,
-69,1.0,298.8,rrodnicki,rural,Szymkowo,3.42,20.0,22.0,170.0,175.0,,,Woj. pomorskie,2,6679,,,,,,no unique place,,,,
-69,1.0,306.0,rrodnicki,rural,Šwierczynki,1.89,22.0,23.0,150.0,161.0,,,Woj. pomorskie,2,6680,,,,,,no unique place,,,,
+69,0.0,712.1,rrodnicki,rural,Szafarnia,3.41,109.0,109.0,562.0,634.0,,,Woj. pomorskie,2,6676,Q7664082,Szafarnia,BRODNICKI,53.3667,19.4667,reviewed,Q7664082,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4949158.3,3403154.5
+69,0.0,719.8,rrodnicki,rural,Szczepanki,5.19,75.0,72.0,473.0,508.0,,,Woj. pomorskie,2,6677,Q7664305,Szczepanki,BRODNICKI,53.399722222,19.1475,reviewed,Q7664305,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4927643.1,3404083.5
+69,0.0,728.2,rrodnicki,rural,Szczuka,10.18,82.0,82.0,566.0,514.0,,,Woj. pomorskie,2,6678,Q9351142,Szczuka,BRODNICKI,53.2167,19.45,reviewed,Q9351142,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4950249.5,3386439.6
+69,1.0,298.8,rrodnicki,rural,Szymkowo,3.42,20.0,22.0,170.0,175.0,,,Woj. pomorskie,2,6679,Q7665070,Szymkowo,BRODNICKI,53.2,19.4833,reviewed,Q7665070,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4952696.9,3384884.4
+69,1.0,306.0,rrodnicki,rural,Šwierczynki,1.89,22.0,23.0,150.0,161.0,,,Woj. pomorskie,2,6680,Q8082149,Świerczynki,BRODNICKI,53.2475,19.524444444,reviewed,Q8082149,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4954720.2,3390490.3
 69,1.0,314.2,rrodnicki,rural,Świerczyny,9.67,47.0,60.0,323.0,486.0,,,Woj. pomorskie,2,6681,,,,,,no unique place,,,,
-69,1.0,324.0,rrodnicki,rural,Trepki,,25.0,23.0,162.0,144.0,,,Woj. pomorskie,2,6682,,,,,,no unique place,,,,
+69,1.0,324.0,rrodnicki,rural,Trepki,,25.0,23.0,162.0,144.0,,,Woj. pomorskie,2,6682,Q7838680,Trepki,BRODNICKI,53.3,19.6167,reviewed,Q7838680,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4960036.5,3397098.8
 69,1.0,332.2,rrodnicki,rural,Tylice,3.65,47.0,48.0,295.0,281.0,,,Woj. pomorskie,2,6683,,,,,,no unique place,,,,
-69,1.0,340.6,rrodnicki,rural,Wądzyn,4.97,36.0,46.0,256.0,252.0,,,Woj. pomorskie,2,6684,,,,,,no unique place,,,,
+69,1.0,340.6,rrodnicki,rural,Wądzyn,4.97,36.0,46.0,256.0,252.0,,,Woj. pomorskie,2,6684,Q8041045,Wądzyn,BRODNICKI,53.3167,19.25,reviewed,Q8041045,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4935586.6,3395772.3
 69,1.0,348.7,rrodnicki,rural,Wichulec,,34.0,34.0,312.0,297.0,,,Woj. pomorskie,2,6685,,,,,,no unique place,,,,
-69,1.0,357.1,rrodnicki,rural,Wielkie Leżno,5.21,47.0,49.0,345.0,333.0,,,Woj. pomorskie,2,6686,,,,,,no unique place,,,,
-69,1.0,373.7,rrodnicki,rural,Wielki Głęboczek,8.64,63.0,69.0,435.0,552.0,,,Woj. pomorskie,2,6687,,,,,,no unique place,,,,
+69,1.0,357.1,rrodnicki,rural,Wielkie Leżno,5.21,47.0,49.0,345.0,333.0,,,Woj. pomorskie,2,6686,Q7999046,Wielkie Leźno,BRODNICKI,53.290833333,19.691666666,reviewed,Q7999046,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4965121.1,3396750.1
+69,1.0,373.7,rrodnicki,rural,Wielki Głęboczek,8.64,63.0,69.0,435.0,552.0,,,Woj. pomorskie,2,6687,Q660244,Wielki Głęboczek,BRODNICKI,53.32616,19.54519,reviewed,Q660244,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4954930.4,3399360.0
 69,1.0,381.9,rrodnicki,rural,Wrocki,8.91,86.0,85.0,635.0,645.0,,,Woj. pomorskie,2,6688,,,,,,no unique place,,,,
 69,1.0,390.3,rrodnicki,rural,Wymokłe,3.25,25.0,24.0,164.0,171.0,,,Woj. pomorskie,2,6689,,,,,,no unique place,,,,
-69,1.0,398.7,rrodnicki,rural,Zaborowo,4.27,63.0,68.0,392.0,413.0,,,Woj. pomorskie,2,6690,,,,,,no unique place,,,,
+69,1.0,398.7,rrodnicki,rural,Zaborowo,4.27,63.0,68.0,392.0,413.0,,,Woj. pomorskie,2,6690,Q8063548,Zaborowo,BRODNICKI,53.2167,19.6167,reviewed,Q8063548,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4961274.7,3387899.1
 69,1.0,406.8,rrodnicki,rural,Zarośle,1.16,26.0,27.0,131.0,134.0,,,Woj. pomorskie,2,6691,,,,,,no unique place,,,,
-69,1.0,415.2,rrodnicki,rural,Zbiczno,8.27,132.0,132.0,822.0,900.0,,,Woj. pomorskie,2,6692,,,,,,no unique place,,,,
-69,1.0,423.4,rrodnicki,rural,Zdroje,1.36,21.0,22.0,101.0,108.0,,,Woj. pomorskie,2,6693,,,,,,no unique place,,,,
+69,1.0,415.2,rrodnicki,rural,Zbiczno,8.27,132.0,132.0,822.0,900.0,,,Woj. pomorskie,2,6692,Q984739,Zbiczno,BRODNICKI,53.33405,19.37482,reviewed,Q984739,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4943574.9,3398754.7
+69,1.0,423.4,rrodnicki,rural,Zdroje,1.36,21.0,22.0,101.0,108.0,,,Woj. pomorskie,2,6693,Q8068020,Zdroje,BRODNICKI,53.24231,19.61489,reviewed,Q8068020,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4960774.5,3390711.5
 69,1.0,431.8,rrodnicki,rural,Zembrze,7.93,62.0,64.0,449.0,462.0,,,Woj. pomorskie,2,6694,,,,,,no unique place,,,,
-69,1.0,440.0,rrodnicki,rural,Zgniłobłoty,7.78,130.0,109.0,661.0,649.0,,,Woj. pomorskie,2,6695,,,,,,no unique place,,,,
+69,1.0,440.0,rrodnicki,rural,Zgniłobłoty,7.78,130.0,109.0,661.0,649.0,,,Woj. pomorskie,2,6695,Q8070030,Zgniłobłoty,BRODNICKI,53.2833,19.2333,reviewed,Q8070030,Unique name after matching the index district to BRODNICKI. Approximate municipal location. Historical seat unverified.,4934960.9,3391940.0
 69,1.0,498.0,rrodnicki,manor,Brodnica-Zamek,5.43,15.0,15.0,261.0,255.0,,,Woj. pomorskie,2,6696,,,,,,no unique place,,,,
 69,1.0,506.2,rrodnicki,manor,Buczek,3.17,10.0,10.0,169.0,147.0,,,Woj. pomorskie,2,6697,,,,,,no unique place,,,,
 69,1.0,514.8,rrodnicki,manor,Cielęta,8.26,11.0,12.0,210.0,202.0,,,Woj. pomorskie,2,6698,,,,,,no unique place,,,,

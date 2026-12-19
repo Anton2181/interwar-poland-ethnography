@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 from scipy.spatial import cKDTree
 
-from audit_district_matches import ALIASES
+from municipal_points import INDEX_ALIASES as ALIASES
 from gmina_growth import key, voiv_key, unit_of
 from growth_holdout import ROOT, OUT, sample
 from identity_trial import FIELDS, GROUPS, checked_fit, leaders

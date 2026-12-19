@@ -6,7 +6,7 @@ import pandas as pd
 from rapidfuzz.distance import Levenshtein
 from scipy.spatial import cKDTree
 
-from audit_district_matches import ALIASES
+from municipal_points import INDEX_ALIASES as ALIASES
 from gmina_growth import key, unit_of, voiv_key
 from municipal_points import DATA, OUT
 

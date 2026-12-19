@@ -19,6 +19,19 @@ class MunicipalPoints(unittest.TestCase):
             points.modern.str.split(' (', regex=False).str[0].map(key)).all())
         self.assertEqual(points.loc[points.index_row.eq(13722), 'powiat'].item(), 'ROHATYŃSKI')
 
+    def test_district_variants(self):
+        from municipal_points import INDEX_ALIASES, key, voiv_key
+        from gmina_growth import unit_of
+        rows = pd.read_csv(OUT)
+        points = rows[rows.location_note.str.startswith('Unique name after matching', na=False)]
+        self.assertEqual((len(points), points.pop31.sum()), (88, 328435))
+        self.assertTrue(points.qid.is_unique)
+        self.assertFalse(points.qid.isin(rows.drop(points.index).qid).any())
+        for r in points.itertuples():
+            self.assertEqual(r.section, 'rural')
+            self.assertEqual(key(r.name), key(r.modern))
+            self.assertEqual(INDEX_ALIASES[voiv_key(r.voiv), r.unit], unit_of(r.powiat))
+
     def test_index(self):
         rows = locate()
         pd.testing.assert_frame_equal(rows.fillna(''), pd.read_csv(OUT).fillna(''), check_dtype=False)

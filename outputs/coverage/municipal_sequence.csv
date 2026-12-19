@@ -217,7 +217,7 @@ False,40262,pomorskie,Toruń,p-070,11,Chrapice,good,rural,96.0,12.0,True,False,T
 False,41409,poznanskie,Gostyń,p-037,83,Ostrowo,exact,manor,96.0,5.0,False,True,True,2654,2,23,Ostrowo,5.0,0,ŚREMSKI,gostynski,,,0.0,,2.52,,GOSTYŃSKI,11176
 False,41833,poznanskie,Kościan,p-053,48,Dalabuszki Nowe,exact,rural,96.0,14.0,True,True,True,3333,2,31,Dalabuszki Nowe,14.0,0,GOSTYŃSKI,koscianski,,,3.0,,4.9,,KOŚCIAŃSKI,47
 False,44686,poznanskie,Wągrowiec,p-132,43,Jęlęń,fuzzy,manor,96.0,5.0,True,False,True,6003,2,61,Jeleń,5.0,0,GNIEŹNIEŃSKI,wagrowiecki,Q30910653,41.49,0.0,3.0,3.51,4.1,WĄGROWIECKI,1743
-False,38978,pomorskie,Brodnica,p-016,6,Adamowo,exact,rural,94.0,16.0,False,True,True,6613,2,68,Adamowo,16.0,0,MŁAWSKI,brodnicki,,,0.0,,2.73,,BRODNICKI,11352
+False,38978,pomorskie,Brodnica,p-016,6,Adamowo,exact,rural,94.0,16.0,False,True,True,6613,2,68,Adamowo,16.0,0,MŁAWSKI,brodnicki,Q4680210,56.78,0.0,3.0,2.73,5.5,BRODNICKI,11352
 False,44135,poznanskie,Witkowo,p-136,40,Miroszka,fuzzy,manor,92.0,5.0,True,False,True,2495,2,21,Miroszka,5.0,0,ŚREDZKI,gnieznienski,Q2700419,40.69,0.0,4.0,3.32,3.64,GNIEŹNIEŃSKI,27051
 False,41662,poznanskie,Inowrocław,p-044,16,Rąbinek,fuzzy,manor,88.0,4.0,True,True,True,2835,2,25,Rąbinek,4.0,0,INOWROCŁAW (MIASTO),inowroclawski,,,5.0,,3.43,,INOWROCŁAWSKI,910
 False,42829,poznanskie,Oborniki,p-077,26,Chlebowo,fuzzy,manor,87.0,8.0,True,False,True,4517,2,44,Chlebowo,8.0,0,POZNAŃSKI,obornicki,Q597153,24.2,1.0,5.0,3.64,5.88,OBORNICKI,1398

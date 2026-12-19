@@ -21,7 +21,10 @@ def reconcile():
     records = records[records.kind.isin(['gmina','estate']) & records.bld.gt(0) &
                       records['pop'].gt(0)].copy()
     records['source'] = records.page+'/'+records.row.astype(str)
-    records['nk'] = records.name.fillna('').map(key)
+    labels = pd.read_csv(DATA.parents[1]/'config/unlocated_labels.csv')
+    records = records.merge(labels, on=keys, how='left', validate='1:1')
+    records['name'] = records.name.fillna(records.label_ocr)
+    records['nk'] = records.index_label.fillna(records.name).fillna('').map(key)
     records = records[records.nk.str.len().ge(4) & ~records.nk.isin(GENERIC)]
     index = pd.read_csv(OUT)
     index['vol'] = index.voiv.map(voiv_key)
@@ -51,7 +54,8 @@ def reconcile():
             if (vol,unit) not in lookup.index:
                 continue
             row = dict(vol=vol,powiat_1921=powiat,source='|'.join(part.source),
-                       labels=' + '.join(part.name),section=section,index_row=entry.index_row,
+                       labels=' + '.join(part.name),reviewed=part.index_label.notna().any(),
+                       section=section,index_row=entry.index_row,
                        district=lookup.loc[vol,unit],name=entry['name'],part=entry.part,
                        page=entry.page,pop21=pop,bld21=part.bld.sum(),pop31=entry.pop31)
             for prefix in ('rel_','nat_'):

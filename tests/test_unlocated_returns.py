@@ -9,6 +9,25 @@ OUT = ROOT / 'outputs/coverage'
 
 
 class Unlocated(unittest.TestCase):
+    def test_reviewed_labels(self):
+        rows = pd.read_csv(OUT/'unlocated_returns.csv')
+        aliases = pd.read_csv(ROOT/'config/unlocated_labels.csv')
+        singles = pd.read_csv(OUT/'dwelling_sequence.csv')
+        singles = singles[(singles.before_match | singles.after_match) & ~singles.collision]
+        pairs = pd.read_csv(OUT/'combined_index.csv')
+        for r in aliases.itertuples():
+            ref = f'{r.page}/{r.row}'
+            matches = rows[rows.reviewed & rows.vol.eq(r.vol) & rows.name.eq(r.index_label)]
+            self.assertEqual(len(matches), 1)
+            row = matches.iloc[0]
+            self.assertIn(ref, row.source.split('|'))
+            if '|' in row.source:
+                evidence = pairs[pairs.source.eq(row.source) & pairs.index_name.eq(r.index_label)]
+            else:
+                evidence = singles[singles.page.eq(r.page) & singles.row.eq(r.row)
+                                   & singles.name_index.eq(r.index_label)]
+            self.assertEqual(evidence.vol.tolist(), [r.vol])
+
     def test_return_links(self):
         rows = pd.read_csv(OUT/'unlocated_returns.csv').set_index('index_row', verify_integrity=True)
         index = pd.read_csv(OUT/'municipal_points.csv').set_index('index_row')
@@ -27,7 +46,7 @@ class Unlocated(unittest.TestCase):
                     self.assertNotIn((vol,ref), seen)
                     seen.add((vol,ref))
                 part = raw.loc[refs]
-                self.assertEqual(' + '.join(part.name), r.labels)
+                self.assertEqual(' + '.join(part.name.fillna(part.label_ocr)), r.labels)
                 self.assertEqual(part['pop'].sum(), r.pop21)
                 self.assertEqual(part.bld.sum(), r.bld21)
                 for prefix in ('rel_', 'nat_'):

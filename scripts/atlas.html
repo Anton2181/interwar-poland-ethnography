@@ -628,6 +628,7 @@ async function start(){
     add(box,'b',title+' · 1921');
     add(box,'p',r.counts[kind].map(([label,n])=>label+' '+fmt(n)).join(' · ')||'Breakdown unavailable');
    }
+   if(r.reviewed)add(box,'p','Reviewed spelling match. Population and residential building totals agree with the index. Original labels appear below.');
    const sources=r.source.split('|').map((ref,i)=>r.labels.split(' + ')[i]+' '+ref);
    add(box,'p','1921 · '+r.vol+' · '+r.powiat+' · page/row · '+sources.join(' + '));
    const point=municipalByRow.get(r.indexRow);

@@ -65,6 +65,7 @@ STEPS = [
     ('urban_source_sensitivity.py',),
     ('map_wilno.py',),
     ('municipal_points.py',),
+    ('settlement_municipal.py',),
     ('component_index.py',),
     ('municipal_sequence.py',),
     ('unlocated_returns.py',),

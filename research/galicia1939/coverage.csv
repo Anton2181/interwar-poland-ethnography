@@ -1401,7 +1401,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 24,68.0,LESKI,Myczków,rural,43,630,True,matched,1.0,29823.0,Myczków,exact,Q770302,,88.325
 24,69.0,LESKI,Myczkowce,rural,43,840,False,multiple mapped records,2.0,,,,Q505899,,
 24,70.0,LESKI,Nasiczne,rural,43,320,False,no matching district name,,,,,Q3098762,,
-24,71.0,LESKI,Nowosiółki,rural,43,760,False,over 2 km,1.0,29825.0,Nowosiółki,exact,Q7066867,,12840.467
+24,71.0,LESKI,Nowosiółki,rural,43,760,True,matched,1.0,29825.0,Nowosiółki,reviewed gazetteer,Q7066867,Q7066867,0.031
 24,72.0,LESKI,Orelec,rural,43,600,False,multiple mapped records,2.0,,,,Q7101518,,
 24,73.0,LESKI,Paniszczów,rural,43,1220,False,missing reference,2.0,,,,,,
 24,74.0,LESKI,Paszowa,rural,43,1410,False,multiple mapped records,2.0,,,,Q7143165,,

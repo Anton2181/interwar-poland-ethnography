@@ -1194,7 +1194,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 24,68.0,LESKI,Myczków,44,Myczków,Мичків,43,roman_cath_grouping_approx; latynnyky_polonization,single,Q770302,65.0,76.0,435.0,561.0,630,28.9655,12.2995,9.5238,68.254,20.6349
 24,69.0,LESKI,Myczkowce,44,Myczkowce,Мичківці,43,,village and estate,Q505899,107.0,136.0,676.0,752.0,840,11.2426,11.7021,41.6667,53.5714,0.0
 24,70.0,LESKI,Nasiczne,44,Nasiczne,Насічне,43,,index only,Q3098762,41.0,40.0,247.0,285.0,320,15.3846,12.2807,1.5625,93.75,1.5625
-24,71.0,LESKI,Nowosiółki,44,Nowosiółki,Новосілки,43,roman_cath_grouping_approx,index only,Q7066867,101.0,115.0,576.0,679.0,760,17.8819,11.9293,5.2632,72.3684,18.4211
+24,71.0,LESKI,Nowosiółki,44,Nowosiółki,Новосілки,43,roman_cath_grouping_approx,single,Q7066867,101.0,115.0,576.0,679.0,760,17.8819,11.9293,5.2632,72.3684,18.4211
 24,72.0,LESKI,Orelec,44,Orelec,Орелець,43,roman_cath_grouping_approx; latynnyky_polonization,village and estate,Q7101518,87.0,92.0,464.0,535.0,600,15.3017,12.1495,1.6667,56.6667,38.3333
 24,73.0,LESKI,Paniszczów,44,Paniszczów,Панищів,43,,index only,,117.0,145.0,890.0,1091.0,1220,22.5843,11.824,0.8197,90.9836,2.459
 24,74.0,LESKI,Paszowa,44,Paszowa,Пашова,43,roman_cath_grouping_approx,village and estate,Q7143165,199.0,207.0,1142.0,1265.0,1410,10.7706,11.4625,0.3546,92.9078,3.9007

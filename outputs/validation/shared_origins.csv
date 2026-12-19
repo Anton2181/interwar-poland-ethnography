@@ -3452,10 +3452,10 @@ first_record,level,vol,powiat_1921,label,pop21,records,literal,polish_max,best,m
 14041,district,krakowskie,Grybów,Grybów,715.0,14177,ukr,ukr,ukr,ukr,ukr,ukr,836.7,True,True
 14191,district,krakowskie,Jasło,Jasło,1206.0,14191,pl,pl,pl,pl,pl,pl,1379.7,False,False
 14191,district,lwowskie,Strzyżów,Strzyżów,197.0,31361,pl,pl,pl,pl,pl,pl,219.5,False,False
-14200,district,krakowskie,Jasło,Jasło,149.0,14200,pl,pl,pl,pl,pl,pl,163.4,False,False
-14200,district,lwowskie,Strzyżów,Strzyżów,486.0,31407,pl,pl,pl,pl,pl,pl,471.2,False,False
-14205,district,krakowskie,Jasło,Jasło,323.0,14205,pl,pl,pl,pl,pl,pl,355.0,False,False
-14205,district,lwowskie,Krosno,Krosno,473.0,29686,pl,pl,pl,pl,pl,pl,512.5,False,False
+14200,district,krakowskie,Jasło,Jasło,149.0,14200,pl,pl,pl,pl,pl,pl,166.4,False,False
+14200,district,lwowskie,Strzyżów,Strzyżów,486.0,31407,pl,pl,pl,pl,pl,pl,481.2,False,False
+14205,district,krakowskie,Jasło,Jasło,323.0,14205,pl,pl,pl,pl,pl,pl,361.7,False,False
+14205,district,lwowskie,Krosno,Krosno,473.0,29686,pl,pl,pl,pl,pl,pl,523.3,False,False
 14254,district,krakowskie,Jasło,Jasło,683.0,14254,pl,pl,pl,pl,pl,pl,760.2,False,False
 14254,district,lwowskie,Krosno,Krosno,849.0,29750,pl,pl,pl,pl,pl,pl,946.1,False,False
 14332,district,krakowskie,Kraków,Kraków,237.0,14332,pl,pl,pl,pl,pl,pl,259.9,False,False

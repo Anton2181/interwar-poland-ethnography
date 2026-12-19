@@ -94,7 +94,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
+ const {params,componentReview,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -623,6 +623,26 @@ async function start(){
   const box=detail.querySelector('[data-index-row="'+r.indexRow+'"]');
   box.open=true;box.scrollIntoView({block:'nearest'});
  }
+ function showComponent(parent,indexRow){
+  const r=componentReview[indexRow];
+  if(!r)return;
+  add(parent,'h3','1921 component review');
+  add(parent,'p',r.label+' · '+r.vol+' · '+r.page+' · row '+r.row);
+  add(parent,'p','The name, '+fmt(r.population)+' residents and '+fmt(r.buildings)+' residential buildings match the municipal index.');
+  if(r.offset!==null)add(parent,'p','Original gazetteer location match · '+r.quality+' · '+fmt(r.offset)+' m from the municipal marker.');
+  if(r.record){
+   add(parent,'p','Restored as a separate return after reconciling the Czarnków rural total.');
+   add(parent,'button','Open restored settlement').onclick=()=>{
+    const id=r.record-1, point=links[id];
+    basis.value='model';layer.value='points';layer.onchange();
+    cx=point.x;cy=point.y;z=.035;choose(point,id);
+   };
+  }else{
+   add(parent,'p',r.repeated?'Another entry already has these counts. Check for duplication.':
+    r.supported?'The printed subtotal leaves room for this entry. Its status as a separate return still needs verification.':
+    'The subtotal does not establish a separate population for this row.');
+  }
+ }
  function showPending(a){
   add(detail,'b',fmt(a.pendingPop)+' people in '+fmt(a.pending.length)+' index entries without markers');
   add(detail,'p','Provisional 1931 populations grouped by index district. These people may already appear in settlement estimates. Entries without a usable count are excluded from the population sum.');
@@ -632,6 +652,7 @@ async function start(){
    add(box,'summary',r.name+' · '+(r.pop31?fmt(r.pop31):'Count unavailable')).style.cursor='pointer';
    add(box,'p',r.section+' · '+r.status+' · index district '+r.unit);
    add(box,'small','Municipal index · part '+r.part+', page '+r.page+' · record '+r.indexRow);
+   showComponent(box,r.indexRow);
    const linked=returnByRow.get(r.indexRow);
    if(linked)add(box,'button','Read unplaced 1921 return').onclick=()=>{
     el('coverageMode').value='coverage';update();openReturn(linked.a,linked.r);
@@ -704,6 +725,7 @@ async function start(){
     add(detail,'p','Index district key · '+p.unit);
     add(detail,'p','Reference location · '+p.names.at(-1)+' · '+p.district+' · '+p.status);
     add(detail,'p','GUS municipal index · part '+p.part+', page '+p.page+' · ledger row '+p.indexRow+'. Provisional count for the entire unit.');
+    showComponent(detail,p.indexRow);
     const linked=returnByRow.get(p.indexRow);
     if(linked)add(detail,'button','Read unplaced 1921 return').onclick=()=>openReturn(linked.a,linked.r);
     if(p.bld31!=='')add(detail,'p',fmt(p.bld31)+' residential buildings in 1931');

@@ -400,10 +400,20 @@ def payload():
     register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
     params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
+    components = pd.read_csv(ROOT/'outputs/coverage/component_index.csv')
+    component_review = {}
+    for r in components.itertuples():
+        if r.index_row in component_review:
+            raise ValueError('Multiple component claims for one municipal entry')
+        component_review[r.index_row] = dict(
+            label=r.label_ocr, vol=r.vol, page=r.page, row=r.row, population=int(r.pop21),
+            buildings=int(r.bld21), repeated=r.same_count_elsewhere, supported=r.within_gap,
+            offset=round(r.offset_m) if pd.notna(r.offset_m) else None, quality=r.quality,
+            record=int(r.record) if pd.notna(r.record) else None)
     sources = settlement_sources(frame)
     provenance = {int(r.Index): [r.vol, r.page, int(r.row), r.method]
                   for r in sources.itertuples()}
-    return dict(params=params, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
+    return dict(params=params, componentReview=component_review, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
                 census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, outlines=outlines, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 

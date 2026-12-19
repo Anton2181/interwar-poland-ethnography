@@ -1,296 +1,296 @@
 priority,atlas_row,vol,powiat_1921,page,row,name,quality,section,pop21,bld,before,after,buildings,index_row,part,page_index,name_index,bld21,edits,powiat,target,reference,shift_km,current_agree,proposed_agree,current_fifth_km,proposed_fifth_km,indexed_district,boundary_m
-True,46757,tarnopolskie,Brzeżany,p-018,20,Połoczany,fuzzy,rural,858.0,141.0,True,False,True,14323,3,74,Potoczany,141.0,1,ZBOROWSKI,brzezanski,Q4374924,7.77,1.0,4.0,7.71,4.88,BRZEŻAŃSKI,3517
-True,47103,tarnopolskie,Kamionka Strumiłowa,p-024,37,Łapajówka,fuzzy,rural,432.0,67.0,True,False,True,14509,3,76,Łapajówka,67.0,0,ZŁOCZOWSKI,kamionecki,Q25444834,40.42,0.0,4.0,7.57,4.13,KAMIONECKI,6949
-True,41366,poznanskie,Gostyń,p-036,45,Wycisłowo,exact,rural,423.0,57.0,False,True,True,2608,2,23,Wycisłowo,57.0,0,KROTOSZYŃSKI,gostynski,places-poland:39711,11.06,0.0,4.0,5.55,4.0,GOSTYŃSKI,447
+True,46759,tarnopolskie,Brzeżany,p-018,20,Połoczany,fuzzy,rural,858.0,141.0,True,False,True,14323,3,74,Potoczany,141.0,1,ZBOROWSKI,brzezanski,Q4374924,7.77,1.0,4.0,7.71,4.88,BRZEŻAŃSKI,3517
+True,47105,tarnopolskie,Kamionka Strumiłowa,p-024,37,Łapajówka,fuzzy,rural,432.0,67.0,True,False,True,14509,3,76,Łapajówka,67.0,0,ZŁOCZOWSKI,kamionecki,Q25444834,40.42,0.0,4.0,7.57,4.13,KAMIONECKI,6949
+True,41368,poznanskie,Gostyń,p-036,45,Wycisłowo,exact,rural,423.0,57.0,False,True,True,2608,2,23,Wycisłowo,57.0,0,KROTOSZYŃSKI,gostynski,places-poland:39711,11.06,0.0,4.0,5.55,4.0,GOSTYŃSKI,447
 True,14332,krakowskie,Kraków,p-034,25,Dziekanowice,exact,rural,237.0,25.0,True,False,True,9844,3,23,Dziekanowice,25.0,0,MYŚLENICKI,krakowski,Q5319770,24.74,0.0,4.0,2.61,2.18,KRAKOWSKI,2025
 True,41110,poznanskie,Czarnków,p-030,7,Białężyn,fuzzy,rural,170.0,21.0,True,False,True,2232,2,19,Białężyn,21.0,0,SZAMOTULSKI,czarnkowski,Q4902938,28.78,0.0,4.0,4.7,4.76,CZARNKOWSKI,8708
-True,43913,poznanskie,Szubin,p-113,39,Miaskowo,fuzzy,rural,134.0,15.0,False,True,True,5347,2,53,Miaskowo,15.0,0,ŻNIŃSKI,szubinski,Q6827753,27.59,0.0,4.0,3.03,5.45,SZUBIŃSKI,2289
-True,44045,poznanskie,Witkowo,p-134,23,Głożyny,fuzzy,rural,107.0,13.0,True,False,True,2329,2,20,Głożyny,13.0,0,WĄGROWIECKI,gnieznienski,Q9284314,42.52,0.0,4.0,3.79,3.49,GNIEŹNIEŃSKI,1014
-True,45083,poznanskie,Środa,p-126,21,Szewce,fuzzy,rural,98.0,6.0,False,True,True,5543,2,56,Szewce,6.0,0,ŚREMSKI,sredzki,places-poland:35177,11.43,0.0,4.0,3.39,3.28,ŚREDZKI,7817
+True,43915,poznanskie,Szubin,p-113,39,Miaskowo,fuzzy,rural,134.0,15.0,False,True,True,5347,2,53,Miaskowo,15.0,0,ŻNIŃSKI,szubinski,Q6827753,27.59,0.0,4.0,3.03,5.45,SZUBIŃSKI,2289
+True,44047,poznanskie,Witkowo,p-134,23,Głożyny,fuzzy,rural,107.0,13.0,True,False,True,2329,2,20,Głożyny,13.0,0,WĄGROWIECKI,gnieznienski,Q9284314,42.52,0.0,4.0,3.79,3.49,GNIEŹNIEŃSKI,1014
+True,45085,poznanskie,Środa,p-126,21,Szewce,fuzzy,rural,98.0,6.0,False,True,True,5543,2,56,Szewce,6.0,0,ŚREMSKI,sredzki,places-poland:35177,11.43,0.0,4.0,3.39,3.28,ŚREDZKI,7817
 True,40738,pomorskie,Świecie,p-064,0,Rudki,fuzzy,rural,97.0,12.0,False,True,True,8089,2,85,Rudki,12.0,0,CHEŁMIŃSKI,swiecki,places-poland:30203,6.69,0.0,4.0,4.11,3.69,ŚWIECKI,5190
-False,46083,stanislawowskie,Stanisławów,p-029,57,Tyśmieniczany,good,rural,2361.0,447.0,True,False,True,13839,3,68,Tyśmieniczany,447.0,0,TŁUMACKI,stanislawowski,Q6690573,19.91,4.0,1.0,9.2,7.07,STANISŁAWOWSKI,1804
+False,46085,stanislawowskie,Stanisławów,p-029,57,Tyśmieniczany,good,rural,2361.0,447.0,True,False,True,13839,3,68,Tyśmieniczany,447.0,0,TŁUMACKI,stanislawowski,Q6690573,19.91,4.0,1.0,9.2,7.07,STANISŁAWOWSKI,1804
 False,30835,lwowskie,Rzeszów,p-052,56,Kraczkowa,exact,rural,2313.0,453.0,False,True,True,12620,3,53,Kraczkowa,453.0,0,ŁAŃCUCKI,rzeszowski,,,1.0,,4.9,,RZESZOWSKI,3061
 False,30961,lwowskie,Sambor,p-054,64,Wołoszcza,exact,rural,2128.0,392.0,True,False,True,12797,3,55,Wołoszcza,392.0,0,DROHOBYCKI,samborski,,,1.0,,6.63,,SAMBORSKI,3256
 False,30878,lwowskie,Rzeszów,p-053,26,Wysoka,exact,rural,1579.0,363.0,True,False,True,12674,3,54,Wysoka,363.0,0,ŁAŃCUCKI,rzeszowski,,,0.0,,4.2,,RZESZOWSKI,7779
-False,46729,tarnopolskie,Brzeżany,p-017,47,Horodyszcze,exact,rural,1441.0,172.0,False,True,True,14293,3,73,Horodyszcze,172.0,0,TARNOPOLSKI,brzezanski,,,1.0,,10.18,,BRZEŻAŃSKI,2518
-False,45646,stanislawowskie,Kosów,p-022,60,Rybno,exact,rural,1318.0,273.0,False,True,True,13591,3,65,Rybno,273.0,0,ŚNIATYŃSKI,kosowski,Q4401645,0.04,1.0,1.0,9.78,9.81,KOSOWSKI (KOSÓW HUCULSKI),27
+False,46731,tarnopolskie,Brzeżany,p-017,47,Horodyszcze,exact,rural,1441.0,172.0,False,True,True,14293,3,73,Horodyszcze,172.0,0,TARNOPOLSKI,brzezanski,,,1.0,,10.18,,BRZEŻAŃSKI,2518
+False,45648,stanislawowskie,Kosów,p-022,60,Rybno,exact,rural,1318.0,273.0,False,True,True,13591,3,65,Rybno,273.0,0,ŚNIATYŃSKI,kosowski,Q4401645,0.04,1.0,1.0,9.78,9.81,KOSOWSKI (KOSÓW HUCULSKI),27
 False,14367,krakowskie,Kraków,p-034,61,Prądnik Biały,exact,rural,1240.0,99.0,False,True,True,9923,3,23,Prudnik Biały,99.0,1,KRAKÓW (MIASTO),krakowski,,,4.0,,3.51,,KRAKOWSKI,208
-False,47707,tarnopolskie,Zaleszczyki,p-036,3,Milowce,exact,rural,1119.0,235.0,True,True,True,15011,3,82,Milówce,235.0,0,CZORTKOWSKI,zaleszczycki,,,2.0,,6.02,,ZALESZCZYCKI,2937
-False,47874,tarnopolskie,Zborów,p-039,22,Manajów.,exact,rural,1102.0,205.0,True,False,True,15137,3,83,Manajów,205.0,0,BRODZKI,zborowski,Q4280123,0.47,4.0,4.0,6.35,5.89,ZBOROWSKI,191
-False,47729,tarnopolskie,Zaleszczyki,p-036,28,Zaleszczyki Stare,good,rural,1086.0,190.0,True,False,True,15035,3,82,Zaleszczyki Stare,190.0,0,BUCZACKI,zaleszczycki,,,0.0,,8.76,,ZALESZCZYCKI,8388
-False,42726,poznanskie,Oborniki,p-074,61,Boruszyn,exact,rural,1062.0,177.0,True,True,True,4412,2,43,Boruszyn,177.0,0,CZARNKOWSKI,obornicki,,,5.0,,7.69,,OBORNICKI,2691
+False,47709,tarnopolskie,Zaleszczyki,p-036,3,Milowce,exact,rural,1119.0,235.0,True,True,True,15011,3,82,Milówce,235.0,0,CZORTKOWSKI,zaleszczycki,,,2.0,,6.02,,ZALESZCZYCKI,2937
+False,47876,tarnopolskie,Zborów,p-039,22,Manajów.,exact,rural,1102.0,205.0,True,False,True,15137,3,83,Manajów,205.0,0,BRODZKI,zborowski,Q4280123,0.47,4.0,4.0,6.35,5.89,ZBOROWSKI,191
+False,47731,tarnopolskie,Zaleszczyki,p-036,28,Zaleszczyki Stare,good,rural,1086.0,190.0,True,False,True,15035,3,82,Zaleszczyki Stare,190.0,0,BUCZACKI,zaleszczycki,,,0.0,,8.76,,ZALESZCZYCKI,8388
+False,42728,poznanskie,Oborniki,p-074,61,Boruszyn,exact,rural,1062.0,177.0,True,True,True,4412,2,43,Boruszyn,177.0,0,CZARNKOWSKI,obornicki,,,5.0,,7.69,,OBORNICKI,2691
 False,14752,krakowskie,Nowy Sącz,p-042,3,Zawada,exact,rural,1044.0,146.0,False,True,True,10470,3,29,Zawada,146.0,0,LIMANOWSKI,nowosadecki,,,1.0,,2.65,,NOWOSĄDECKI,1203
-False,46568,tarnopolskie,Borszczów,p-014,49,Nowosiółka,exact,rural,1016.0,264.0,True,False,True,14177,3,72,Nowosiółka,264.0,0,CZORTKOWSKI,borszczowski,,,0.0,,8.0,,BORSZCZOWSKI,4784
+False,46570,tarnopolskie,Borszczów,p-014,49,Nowosiółka,exact,rural,1016.0,264.0,True,False,True,14177,3,72,Nowosiółka,264.0,0,CZORTKOWSKI,borszczowski,,,0.0,,8.0,,BORSZCZOWSKI,4784
 False,15462,krakowskie,Żywiec,p-057,32,Międzybrodzie,exact,rural,986.0,148.0,True,False,True,10927,3,34,Międzybrodzie,148.0,0,BIALSKI (BIAŁA KRAKOWSKA),zywiecki,,,3.0,,7.19,,ŻYWIECKI,1634
 False,31322,lwowskie,Stary Sambor,p-061,4,Terszów,exact,rural,981.0,190.0,False,True,True,13191,3,60,Terszów,190.0,0,SAMBORSKI,turczanski,,,5.0,,6.02,,TURCZAŃSKI,141
 False,14176,krakowskie,Grybów,p-031,10,Stróże Wyżne,exact,rural,941.0,144.0,True,False,True,9633,3,20,Stróże Wyżne,144.0,0,NOWOSĄDECKI,gorlicki,,,5.0,,2.78,,GORLICKI,1360
-False,45389,stanislawowskie,Dolina,p-016,46,Niniów Dolny,good,rural,934.0,172.0,True,True,True,13323,3,61,Niniów Dolny,172.0,0,STRYJSKI,dolinski,,,0.0,,9.52,,DOLIŃSKI,4659
-False,42769,poznanskie,Oborniki,p-075,82,Młynkowo,exact,rural,909.0,129.0,True,False,True,4453,2,43,Młynkowo,129.0,0,CZARNKOWSKI,obornicki,,,2.0,,6.01,,OBORNICKI,3242
+False,45391,stanislawowskie,Dolina,p-016,46,Niniów Dolny,good,rural,934.0,172.0,True,True,True,13323,3,61,Niniów Dolny,172.0,0,STRYJSKI,dolinski,,,0.0,,9.52,,DOLIŃSKI,4659
+False,42771,poznanskie,Oborniki,p-075,82,Młynkowo,exact,rural,909.0,129.0,True,False,True,4453,2,43,Młynkowo,129.0,0,CZARNKOWSKI,obornicki,,,2.0,,6.01,,OBORNICKI,3242
 False,39825,pomorskie,Lubawa,p-048,13,Ciche,fuzzy,rural,876.0,125.0,True,False,True,7536,2,79,Ciche,125.0,0,BRODNICKI,lubawski,,,3.0,,6.06,,LUBAWSKI,904
 False,29750,lwowskie,Krosno,p-033,31,Wrocanka,exact,rural,849.0,173.0,True,True,False,11698,3,43,Wrocanka,178.0,0,JASIELSKI,krosnienski,Q8038571,14.35,0.0,5.0,2.53,3.08,KROŚNIEŃSKI,1788
-False,46032,stanislawowskie,Stanisławów,p-028,56,Chomiaków,exact,rural,836.0,176.0,False,True,True,13772,3,67,Chomiaków,176.0,0,TŁUMACKI,stanislawowski,,,3.0,,9.02,,STANISŁAWOWSKI,2995
+False,46034,stanislawowskie,Stanisławów,p-028,56,Chomiaków,exact,rural,836.0,176.0,False,True,True,13772,3,67,Chomiaków,176.0,0,TŁUMACKI,stanislawowski,,,3.0,,9.02,,STANISŁAWOWSKI,2995
 False,29697,lwowskie,Krosno,p-032,33,Iskrzynia,exact,rural,796.0,169.0,True,True,True,11620,3,42,I skrzynia,169.0,0,BRZOZOWSKI,krosnienski,Q1868619,1.43,2.0,3.0,5.09,4.88,KROŚNIEŃSKI,429
-False,45833,stanislawowskie,Rohatyn,p-025,11,Hanowce,exact,rural,760.0,146.0,False,True,True,13685,3,66,Hanowce,146.0,0,STANISŁAWOWSKI,rohatynski,Q4066762,0.48,1.0,1.0,4.98,4.8,ROHATYŃSKI,77
-False,46552,tarnopolskie,Borszczów,p-014,29,Kapuścińce,exact,rural,753.0,169.0,True,True,True,14160,3,72,Kapuścińce,169.0,0,CZORTKOWSKI,borszczowski,,,0.0,,5.35,,BORSZCZOWSKI,4820
-False,45366,stanislawowskie,Dolina,p-016,21,Huziejów Stary,fuzzy,rural,739.0,145.0,True,True,True,13299,3,61,Huziejów Stary,145.0,0,KAŁUSKI,dolinski,,,0.0,,4.28,,DOLIŃSKI,10054
+False,45835,stanislawowskie,Rohatyn,p-025,11,Hanowce,exact,rural,760.0,146.0,False,True,True,13685,3,66,Hanowce,146.0,0,STANISŁAWOWSKI,rohatynski,Q4066762,0.48,1.0,1.0,4.98,4.8,ROHATYŃSKI,77
+False,46554,tarnopolskie,Borszczów,p-014,29,Kapuścińce,exact,rural,753.0,169.0,True,True,True,14160,3,72,Kapuścińce,169.0,0,CZORTKOWSKI,borszczowski,,,0.0,,5.35,,BORSZCZOWSKI,4820
+False,45368,stanislawowskie,Dolina,p-016,21,Huziejów Stary,fuzzy,rural,739.0,145.0,True,True,True,13299,3,61,Huziejów Stary,145.0,0,KAŁUSKI,dolinski,,,0.0,,4.28,,DOLIŃSKI,10054
 False,30191,lwowskie,Mościska,p-041,58,Hołódówka,fuzzy,rural,706.0,118.0,False,True,True,12131,3,48,Hołodówka,118.0,0,RUDECKI,mosciski,,,0.0,,5.19,,MOŚCISKI,8917
 False,30821,lwowskie,Rzeszów,p-052,39,Cierpisz,exact,rural,699.0,136.0,True,False,True,12593,3,53,Cierpisz,136.0,0,ŁAŃCUCKI,rzeszowski,,,2.0,,4.99,,RZESZOWSKI,970
 False,31202,lwowskie,Sokai,p-058,69,Tyszyce,fuzzy,rural,640.0,100.0,True,False,True,13016,3,58,Tyszyce,100.0,0,KAMIONECKI,sokalski,,,2.0,,10.27,,SOKALSKI,602
-False,43407,poznanskie,Poznań,p-098,30,Pamiątkowo,exact,rural,638.0,76.0,True,False,True,4853,2,48,Pamiątkowo,76.0,0,OBORNICKI,poznanski,,,1.0,,3.45,,POZNAŃSKI,3541
-False,43145,poznanskie,Pleszew,p-091,14,Grudzielec,exact,rural,630.0,84.0,True,True,True,2910,2,26,Grudzielec,84.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,5.0,,3.92,,JAROCIŃSKI,634
-False,41851,poznanskie,Kościan,p-054,3,Kąty-Maciejewo,fuzzy,rural,621.0,99.0,True,True,True,3366,2,31,Kąty-Maciejewo,99.0,0,LESZCZYŃSKI,koscianski,,,5.0,,4.68,,KOŚCIAŃSKI,391
-False,45423,stanislawowskie,Dolina,p-017,12,Zadeęrewacz,exact,rural,610.0,121.0,True,False,True,13359,3,62,Zaderewacz,121.0,1,STRYJSKI,dolinski,,,3.0,,9.25,,DOLIŃSKI,2461
-False,46664,tarnopolskie,Brody,p-016,34,Komarówka,exact,rural,586.0,43.0,True,False,True,14237,3,73,Komarówka,43.0,0,KRZEMIENIECKI,brodzki,Q387134,32.09,0.0,2.0,7.34,7.43,BRODZKI,10778
+False,43409,poznanskie,Poznań,p-098,30,Pamiątkowo,exact,rural,638.0,76.0,True,False,True,4853,2,48,Pamiątkowo,76.0,0,OBORNICKI,poznanski,,,1.0,,3.45,,POZNAŃSKI,3541
+False,43147,poznanskie,Pleszew,p-091,14,Grudzielec,exact,rural,630.0,84.0,True,True,True,2910,2,26,Grudzielec,84.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,5.0,,3.92,,JAROCIŃSKI,634
+False,41853,poznanskie,Kościan,p-054,3,Kąty-Maciejewo,fuzzy,rural,621.0,99.0,True,True,True,3366,2,31,Kąty-Maciejewo,99.0,0,LESZCZYŃSKI,koscianski,,,5.0,,4.68,,KOŚCIAŃSKI,391
+False,45425,stanislawowskie,Dolina,p-017,12,Zadeęrewacz,exact,rural,610.0,121.0,True,False,True,13359,3,62,Zaderewacz,121.0,1,STRYJSKI,dolinski,,,3.0,,9.25,,DOLIŃSKI,2461
+False,46666,tarnopolskie,Brody,p-016,34,Komarówka,exact,rural,586.0,43.0,True,False,True,14237,3,73,Komarówka,43.0,0,KRZEMIENIECKI,brodzki,Q387134,32.09,0.0,2.0,7.34,7.43,BRODZKI,10778
 False,6136,cieszynskie,Bielsko,p-079,9,Bystra,exact,rural,582.0,60.0,True,False,True,8637,2,91,Bystra,60.0,0,BIALSKI (BIAŁA KRAKOWSKA),bielski,,,0.0,,3.61,,BIELSKI (BIELSKO),206
 False,14958,krakowskie,Pilzno,p-046,49,Gębiczyna,exact,rural,575.0,96.0,True,False,True,10608,3,31,Gębiczyna,96.0,0,JASIELSKI,ropczycki,,,5.0,,4.2,,ROPCZYCKI,1144
 False,29401,lwowskie,Jarosław,p-027,44,Nowa Grobla,exact,rural,550.0,97.0,False,True,True,11410,3,39,Nowa Grobla,97.0,0,LUBACZOWSKI,jaroslawski,,,3.0,,11.73,,JAROSŁAWSKI,2774
-False,43139,poznanskie,Pleszew,p-091,6,Droszew,exact,rural,496.0,46.0,True,False,True,2900,2,26,Droszew,46.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,1.0,,3.19,,JAROCIŃSKI,1895
-False,47655,tarnopolskie,Trembowla,p-034,63,Skomorosze,fuzzy,rural,475.0,89.0,False,True,True,14969,3,81,Skomorosze,89.0,0,TARNOPOLSKI,trembowelski,Q4422136,31.01,1.0,1.0,9.11,8.99,TREMBOWELSKI,836
-False,44746,poznanskie,Śmigiel,p-117,8,Dłużyna,exact,rural,465.0,81.0,True,False,True,3337,2,31,Dłużyna,81.0,0,LESZCZYŃSKI,koscianski,,,3.0,,4.39,,KOŚCIAŃSKI,549
-False,45390,stanislawowskie,Dolina,p-016,47,Niniów Górny,good,rural,463.0,83.0,True,True,True,13324,3,61,Niniów Górny,83.0,0,STRYJSKI,dolinski,,,0.0,,9.2,,DOLIŃSKI,9230
-False,47781,tarnopolskie,Zbaraż,p-037,46,Opryłowce,fuzzy,rural,462.0,77.0,False,True,True,15077,3,83,Opryłowce,77.0,0,KRZEMIENIECKI,zbaraski,Q4335468,36.12,0.0,2.0,5.42,10.1,ZBARASKI,11198
-False,43392,poznanskie,Poznań,p-098,8,Krzyszkowo,exact,rural,449.0,54.0,False,True,True,4825,2,47,Krzyszkowo,54.0,0,OBORNICKI,poznanski,,,4.0,,3.18,,POZNAŃSKI,469
-False,41596,poznanskie,Inowrocław,p-042,48,Wygoda,exact,rural,443.0,69.0,True,True,True,2771,2,24,Wygoda,69.0,0,TORUŃSKI,inowroclawski,,,3.0,,5.3,,INOWROCŁAWSKI,78
-False,46067,stanislawowskie,Stanisławów,p-029,39,Perlowce,exact,rural,443.0,70.0,True,True,True,13819,3,67,Perłowce,70.0,0,ROHATYŃSKI,stanislawowski,Q4351452,0.38,3.0,3.0,5.65,5.36,STANISŁAWOWSKI,109
-False,42041,poznanskie,Koźmin,p-058,65,Złmnawoda.,fuzzy,manor,433.0,16.0,True,False,True,3715,2,35,Zimnawoda,16.0,1,GOSTYŃSKI,krotoszynski,,,4.0,,4.53,,KROTOSZYŃSKI,1085
+False,43141,poznanskie,Pleszew,p-091,6,Droszew,exact,rural,496.0,46.0,True,False,True,2900,2,26,Droszew,46.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,1.0,,3.19,,JAROCIŃSKI,1895
+False,47657,tarnopolskie,Trembowla,p-034,63,Skomorosze,fuzzy,rural,475.0,89.0,False,True,True,14969,3,81,Skomorosze,89.0,0,TARNOPOLSKI,trembowelski,Q4422136,31.01,1.0,1.0,9.11,8.99,TREMBOWELSKI,836
+False,44748,poznanskie,Śmigiel,p-117,8,Dłużyna,exact,rural,465.0,81.0,True,False,True,3337,2,31,Dłużyna,81.0,0,LESZCZYŃSKI,koscianski,,,3.0,,4.39,,KOŚCIAŃSKI,549
+False,45392,stanislawowskie,Dolina,p-016,47,Niniów Górny,good,rural,463.0,83.0,True,True,True,13324,3,61,Niniów Górny,83.0,0,STRYJSKI,dolinski,,,0.0,,9.2,,DOLIŃSKI,9230
+False,47783,tarnopolskie,Zbaraż,p-037,46,Opryłowce,fuzzy,rural,462.0,77.0,False,True,True,15077,3,83,Opryłowce,77.0,0,KRZEMIENIECKI,zbaraski,Q4335468,36.12,0.0,2.0,5.42,10.1,ZBARASKI,11198
+False,43394,poznanskie,Poznań,p-098,8,Krzyszkowo,exact,rural,449.0,54.0,False,True,True,4825,2,47,Krzyszkowo,54.0,0,OBORNICKI,poznanski,,,4.0,,3.18,,POZNAŃSKI,469
+False,41598,poznanskie,Inowrocław,p-042,48,Wygoda,exact,rural,443.0,69.0,True,True,True,2771,2,24,Wygoda,69.0,0,TORUŃSKI,inowroclawski,,,3.0,,5.3,,INOWROCŁAWSKI,78
+False,46069,stanislawowskie,Stanisławów,p-029,39,Perlowce,exact,rural,443.0,70.0,True,True,True,13819,3,67,Perłowce,70.0,0,ROHATYŃSKI,stanislawowski,Q4351452,0.38,3.0,3.0,5.65,5.36,STANISŁAWOWSKI,109
+False,42043,poznanskie,Koźmin,p-058,65,Złmnawoda.,fuzzy,manor,433.0,16.0,True,False,True,3715,2,35,Zimnawoda,16.0,1,GOSTYŃSKI,krotoszynski,,,4.0,,4.53,,KROTOSZYŃSKI,1085
 False,41034,poznanskie,Chodzież,p-027,55,Lipa nad Notecią,fuzzy,rural,430.0,61.0,False,True,True,2153,2,18,Lipa nad Notecią,61.0,0,WYRZYSKI,chodzieski,,,0.0,,3.39,,CHODZIESKI,4043
 False,29986,lwowskie,Lwów,p-037,38,Falkenstein,exact,rural,423.0,88.0,True,False,True,11953,3,46,Ealkenstein,88.0,1,BÓBRECKI,lwowski,,,0.0,,7.59,,LWOWSKI,9392
-False,41998,poznanskie,Koźmin,p-057,49,Skoków,exact,rural,412.0,61.0,True,False,True,3649,2,34,Skoków,61.0,0,GOSTYŃSKI,krotoszynski,,,1.0,,3.56,,KROTOSZYŃSKI,6455
-False,42750,poznanskie,Oborniki,p-075,42,Jędrzejewo,exact,rural,400.0,51.0,True,False,True,4435,2,43,Jędrzejowo,51.0,1,CZARNKOWSKI,obornicki,,,1.0,,5.37,,OBORNICKI,4589
-False,42600,poznanskie,Mogilno,p-071,29,Twierdzin,good,manor,398.0,16.0,True,False,True,4200,2,40,Twierdzin,16.0,0,GNIEŹNIEŃSKI,mogilenski,,,0.0,,3.01,,MOGILEŃSKI,4701
+False,42000,poznanskie,Koźmin,p-057,49,Skoków,exact,rural,412.0,61.0,True,False,True,3649,2,34,Skoków,61.0,0,GOSTYŃSKI,krotoszynski,,,1.0,,3.56,,KROTOSZYŃSKI,6455
+False,42752,poznanskie,Oborniki,p-075,42,Jędrzejewo,exact,rural,400.0,51.0,True,False,True,4435,2,43,Jędrzejowo,51.0,1,CZARNKOWSKI,obornicki,,,1.0,,5.37,,OBORNICKI,4589
+False,42602,poznanskie,Mogilno,p-071,29,Twierdzin,good,manor,398.0,16.0,True,False,True,4200,2,40,Twierdzin,16.0,0,GNIEŹNIEŃSKI,mogilenski,,,0.0,,3.01,,MOGILEŃSKI,4701
 False,14127,krakowskie,Grybów,p-030,18,Lipniczka,exact,rural,386.0,63.0,True,False,True,10366,3,28,Lipniczka,63.0,0,GORLICKI,nowosadecki,,,5.0,,3.04,,NOWOSĄDECKI,463
-False,42759,poznanskie,Oborniki,p-075,65,Krosinek,exact,rural,365.0,50.0,True,True,True,4444,2,43,Krosinek,50.0,0,CZARNKOWSKI,obornicki,,,4.0,,6.5,,OBORNICKI,3094
+False,42761,poznanskie,Oborniki,p-075,65,Krosinek,exact,rural,365.0,50.0,True,True,True,4444,2,43,Krosinek,50.0,0,CZARNKOWSKI,obornicki,,,4.0,,6.5,,OBORNICKI,3094
 False,40699,pomorskie,Świecie,p-063,2,Łąski Piec,exact,rural,358.0,50.0,False,True,True,8046,2,84,Łąski Piec,50.0,0,TUCHOLSKI,swiecki,,,3.0,,5.35,,ŚWIECKI,369
 False,30467,lwowskie,Przemyśl,p-046,10,Skład Solny,exact,rural,356.0,67.0,False,True,True,12350,3,50,Skład Solny,67.0,0,JAROSŁAWSKI,przemyski,,,3.0,,4.5,,PRZEMYSKI,309
-False,44017,poznanskie,Szubin,p-116,12,Szczepice,fuzzy,manor,351.0,18.0,True,False,True,5449,2,54,Szczepice,18.0,0,INOWROCŁAWSKI,szubinski,,,0.0,,3.99,,SZUBIŃSKI,9411
-False,45414,stanislawowskie,Dolina,p-017,1,Taniawa,exact,rural,346.0,76.0,True,True,True,13349,3,62,Taniawa,76.0,0,STRYJSKI,dolinski,Q4451384,0.71,3.0,3.0,8.61,9.02,DOLIŃSKI,55
-False,42543,poznanskie,Mogilno,p-069,76,Strzyżewo Kościelne,exact,rural,345.0,43.0,False,True,True,4080,2,39,Strzyżewo Kościelne,43.0,0,GNIEŹNIEŃSKI,mogilenski,,,1.0,,3.44,,MOGILEŃSKI,4436
+False,44019,poznanskie,Szubin,p-116,12,Szczepice,fuzzy,manor,351.0,18.0,True,False,True,5449,2,54,Szczepice,18.0,0,INOWROCŁAWSKI,szubinski,,,0.0,,3.99,,SZUBIŃSKI,9411
+False,45416,stanislawowskie,Dolina,p-017,1,Taniawa,exact,rural,346.0,76.0,True,True,True,13349,3,62,Taniawa,76.0,0,STRYJSKI,dolinski,Q4451384,0.71,3.0,3.0,8.61,9.02,DOLIŃSKI,55
+False,42545,poznanskie,Mogilno,p-069,76,Strzyżewo Kościelne,exact,rural,345.0,43.0,False,True,True,4080,2,39,Strzyżewo Kościelne,43.0,0,GNIEŹNIEŃSKI,mogilenski,,,1.0,,3.44,,MOGILEŃSKI,4436
 False,14957,krakowskie,Pilzno,p-046,48,Dzwonowa,exact,rural,344.0,64.0,False,True,True,10607,3,31,Dzwonowa,64.0,0,JASIELSKI,ropczycki,,,5.0,,4.22,,ROPCZYCKI,2207
-False,44775,poznanskie,Śmigiel,p-117,47,Popowo Wonieskie,exact,rural,330.0,1.0,True,True,False,3410,2,32,Popowo Wonieskie,51.0,0,LESZCZYŃSKI,koscianski,,,4.0,,4.01,,KOŚCIAŃSKI,695
+False,44777,poznanskie,Śmigiel,p-117,47,Popowo Wonieskie,exact,rural,330.0,1.0,True,True,False,3410,2,32,Popowo Wonieskie,51.0,0,LESZCZYŃSKI,koscianski,,,4.0,,4.01,,KOŚCIAŃSKI,695
 False,29109,lwowskie,Dobromiil,p-022,28,Smolnica,fuzzy,rural,329.0,59.0,True,True,True,11193,3,37,Smolnica,59.0,0,PRZEMYSKI,dobromilski,,,1.0,,4.45,,DOBROMILSKI,1495
 False,30374,lwowskie,Przemyśl,p-044,51,Barycz,exact,rural,329.0,74.0,False,True,True,12257,3,49,Barycz,74.0,0,JAROSŁAWSKI,przemyski,,,4.0,,4.39,,PRZEMYSKI,159
-False,44123,poznanskie,Witkowo,p-136,19,Jaworowo,good,manor,324.0,20.0,False,True,True,2479,2,21,Jaworowo,20.0,0,WĄGROWIECKI,gnieznienski,Q6166172,42.15,0.0,3.0,2.71,3.07,GNIEŹNIEŃSKI,2238
+False,44125,poznanskie,Witkowo,p-136,19,Jaworowo,good,manor,324.0,20.0,False,True,True,2479,2,21,Jaworowo,20.0,0,WĄGROWIECKI,gnieznienski,Q6166172,42.15,0.0,3.0,2.71,3.07,GNIEŹNIEŃSKI,2238
 False,14205,krakowskie,Jasło,p-031,44,Hankówka,good,rural,323.0,54.0,False,True,True,9696,3,21,Hąnkówka,54.0,0,KROŚNIEŃSKI,jasielski,,,0.0,,3.03,,JASIELSKI,3769
 False,40725,pomorskie,Świecie,p-063,62,Ostrów Świecki,exact,rural,318.0,55.0,True,True,True,8074,2,85,Ostrów Świecki,55.0,0,CHEŁMIŃSKI,swiecki,,,0.0,,3.12,,ŚWIECKI,1918
 False,31100,lwowskie,Sanok,p-057,9,Wola Krecowska,good,rural,315.0,59.0,True,True,True,12912,3,56,Wola Krecowska,59.0,0,BRZOZOWSKI,sanocki,places-poland:39109,29.3,0.0,3.0,6.38,5.05,SANOCKI,9061
-False,42658,poznanskie,Nowy Tomyśl,p-072,55,Pachy,exact,rural,312.0,46.0,False,True,True,4293,2,41,Pąchy,46.0,0,MIĘDZYCHODZKI,nowotomyski,Q7264948,2.63,2.0,4.0,4.17,4.36,NOWOTOMYSKI,121
+False,42660,poznanskie,Nowy Tomyśl,p-072,55,Pachy,exact,rural,312.0,46.0,False,True,True,4293,2,41,Pąchy,46.0,0,MIĘDZYCHODZKI,nowotomyski,Q7264948,2.63,2.0,4.0,4.17,4.36,NOWOTOMYSKI,121
 False,31574,lwowskie,Żółkiew,p-064,41,Koszelów,good,rural,302.0,49.0,False,True,True,13232,3,60,Koszelów,49.0,0,LWOWSKI,zolkiewski,Q4236996,6.48,5.0,4.0,4.71,8.05,ŻÓŁKIEWSKI,670
 False,31042,lwowskie,Sanok,p-056,23,Mików,exact,rural,299.0,47.0,True,True,True,12854,3,56,Mików,47.0,0,LESKI,sanocki,Q1863891,3.1,3.0,4.0,6.31,4.86,SANOCKI,296
 False,39747,pomorskie,Kościerzyna,p-045,21,Nowy Cis,exact,rural,298.0,54.0,True,False,True,7442,2,78,Nowy Cis,54.0,0,STAROGARDZKI,koscierski,,,3.0,,4.46,,KOŚCIERSKI,287
-False,41622,poznanskie,Inowrocław,p-043,26,Jordanowo,good,manor,290.0,14.0,True,False,True,2797,2,25,Jordanowo,14.0,0,MOGILEŃSKI,inowroclawski,Q6277353,33.7,0.0,5.0,3.58,3.79,INOWROCŁAWSKI,8241
-False,42544,poznanskie,Mogilno,p-069,77,Strzyżewo Paczkowe,exact,rural,288.0,41.0,True,False,True,4081,2,39,Strzyżewo Paczkowe,41.0,0,GNIEŹNIEŃSKI,mogilenski,,,3.0,,3.64,,MOGILEŃSKI,874
-False,41970,poznanskie,Koźmin,p-056,67,Głoginin,exact,rural,287.0,42.0,True,False,True,3593,2,34,Głoginin,42.0,0,GOSTYŃSKI,krotoszynski,,,4.0,,3.92,,KROTOSZYŃSKI,605
-False,45117,poznanskie,Środa,p-127,7,Dębicz,good,manor,286.0,14.0,True,False,True,5577,2,56,Dębicz,14.0,0,ŚREMSKI,sredzki,Q5320909,11.59,2.0,5.0,4.02,3.08,ŚREDZKI,345
-False,41887,poznanskie,Kościan,p-054,51,Stankowo,exact,rural,282.0,47.0,True,True,True,3437,2,32,Stankowo,47.0,0,GOSTYŃSKI,koscianski,,,1.0,,4.4,,KOŚCIAŃSKI,151
-False,43637,poznanskie,Strzelno,p-104,31,Rzepowo.,fuzzy,rural,274.0,28.0,True,False,True,4062,2,39,Rzepowo,28.0,0,INOWROCŁAWSKI,mogilenski,places-poland:30806,12.74,2.0,5.0,5.78,3.89,MOGILEŃSKI,1435
+False,41624,poznanskie,Inowrocław,p-043,26,Jordanowo,good,manor,290.0,14.0,True,False,True,2797,2,25,Jordanowo,14.0,0,MOGILEŃSKI,inowroclawski,Q6277353,33.7,0.0,5.0,3.58,3.79,INOWROCŁAWSKI,8241
+False,42546,poznanskie,Mogilno,p-069,77,Strzyżewo Paczkowe,exact,rural,288.0,41.0,True,False,True,4081,2,39,Strzyżewo Paczkowe,41.0,0,GNIEŹNIEŃSKI,mogilenski,,,3.0,,3.64,,MOGILEŃSKI,874
+False,41972,poznanskie,Koźmin,p-056,67,Głoginin,exact,rural,287.0,42.0,True,False,True,3593,2,34,Głoginin,42.0,0,GOSTYŃSKI,krotoszynski,,,4.0,,3.92,,KROTOSZYŃSKI,605
+False,45119,poznanskie,Środa,p-127,7,Dębicz,good,manor,286.0,14.0,True,False,True,5577,2,56,Dębicz,14.0,0,ŚREMSKI,sredzki,Q5320909,11.59,2.0,5.0,4.02,3.08,ŚREDZKI,345
+False,41889,poznanskie,Kościan,p-054,51,Stankowo,exact,rural,282.0,47.0,True,True,True,3437,2,32,Stankowo,47.0,0,GOSTYŃSKI,koscianski,,,1.0,,4.4,,KOŚCIAŃSKI,151
+False,43639,poznanskie,Strzelno,p-104,31,Rzepowo.,fuzzy,rural,274.0,28.0,True,False,True,4062,2,39,Rzepowo,28.0,0,INOWROCŁAWSKI,mogilenski,places-poland:30806,12.74,2.0,5.0,5.78,3.89,MOGILEŃSKI,1435
 False,29060,lwowskie,Dobromiil,p-021,46,Katyna Szlachecka,fuzzy,rural,264.0,41.0,True,True,True,11141,3,37,Katyna Szlachecka,41.0,0,SANOCKI,dobromilski,,,1.0,,4.83,,DOBROMILSKI,2976
 False,14544,krakowskie,Mielec,p-037,62,Piechoty,good,rural,259.0,0.0,True,True,False,10145,3,26,Piechoty,54.0,0,TARNOBRZESKI,mielecki,places-poland:26018,2.44,4.0,5.0,4.13,3.66,MIELECKI,382
 False,40287,pomorskie,Toruń,p-070,82,Nieszawka,exact,rural,259.0,33.0,True,False,True,8343,2,88,Nieszawka,33.0,0,TORUŃ (MIASTO),torunski,,,4.0,,4.03,,TORUŃSKI,1547
 False,40885,poznanskie,Bydgoszcz,p-023,21,Lęgnowo,exact,rural,249.0,38.0,True,True,True,2005,2,16,Łęgnowo,38.0,0,BYDGOSZCZ (MIASTO),bydgoski,,,5.0,,6.28,,BYDGOSKI,170
-False,44176,poznanskie,Wolsztyn,p-137,39,Górsko,exact,rural,249.0,33.0,True,True,True,6070,2,61,Górsko,33.0,0,LESZCZYŃSKI,wolsztynski,places-poland:10596,3.99,1.0,2.0,4.9,4.9,WOLSZTYŃSKI,1755
-False,43935,poznanskie,Szubin,p-113,81,Rudy | ...,exact,rural,248.0,39.0,True,False,True,5371,2,54,Rudy,39.0,0,BYDGOSKI,szubinski,,,2.0,,3.43,,SZUBIŃSKI,1008
+False,44178,poznanskie,Wolsztyn,p-137,39,Górsko,exact,rural,249.0,33.0,True,True,True,6070,2,61,Górsko,33.0,0,LESZCZYŃSKI,wolsztynski,places-poland:10596,3.99,1.0,2.0,4.9,4.9,WOLSZTYŃSKI,1755
+False,43937,poznanskie,Szubin,p-113,81,Rudy | ...,exact,rural,248.0,39.0,True,False,True,5371,2,54,Rudy,39.0,0,BYDGOSKI,szubinski,,,2.0,,3.43,,SZUBIŃSKI,1008
 False,29046,lwowskie,Dobromiil,p-021,30,Falkenberg,exact,rural,247.0,43.0,True,False,True,11126,3,36,balkenberg,43.0,1,PRZEMYSKI,dobromilski,,,2.0,,5.11,,DOBROMILSKI,459
-False,45185,poznanskie,Żnin,p-148,7,Annowo,exact,rural,247.0,35.0,False,True,True,6481,2,67,Annowo,35.0,0,MOGILEŃSKI,zninski,Q4769627,0.55,4.0,4.0,3.37,3.64,ŻNIŃSKI,270
+False,45187,poznanskie,Żnin,p-148,7,Annowo,exact,rural,247.0,35.0,False,True,True,6481,2,67,Annowo,35.0,0,MOGILEŃSKI,zninski,Q4769627,0.55,4.0,4.0,3.37,3.64,ŻNIŃSKI,270
 False,40855,poznanskie,Bydgoszcz,p-022,32,Cierplewo,exact,rural,246.0,36.0,True,True,True,1973,2,16,Cierplewo ,36.0,0,ŚWIECKI,bydgoski,Q5119703,0.38,2.0,2.0,6.55,6.48,BYDGOSKI,251
-False,43042,poznanskie,Ostrów,p-082,20,Biernacice,exact,rural,245.0,31.0,True,True,True,4566,2,44,Biernacice,31.0,0,KALISKI,ostrowski,,,2.0,,3.03,,OSTROWSKI (OSTRÓW WIELKOPOLSKI),73
-False,44071,poznanskie,Witkowo,p-135,1,Miaty,exact,rural,245.0,16.0,True,False,True,2372,2,20,Miaty,16.0,0,MOGILEŃSKI,gnieznienski,,,1.0,,3.89,,GNIEŹNIEŃSKI,1266
+False,43044,poznanskie,Ostrów,p-082,20,Biernacice,exact,rural,245.0,31.0,True,True,True,4566,2,44,Biernacice,31.0,0,KALISKI,ostrowski,,,2.0,,3.03,,OSTROWSKI (OSTRÓW WIELKOPOLSKI),73
+False,44073,poznanskie,Witkowo,p-135,1,Miaty,exact,rural,245.0,16.0,True,False,True,2372,2,20,Miaty,16.0,0,MOGILEŃSKI,gnieznienski,,,1.0,,3.89,,GNIEŹNIEŃSKI,1266
 False,13838,krakowskie,Brzesko,p-024,33,Rostoka,exact,rural,243.0,40.0,False,True,True,9321,3,17,Rostoka,40.0,0,NOWOSĄDECKI,brzeski,,,3.0,,3.43,,BRZESKI (BRZESKO),700
-False,41707,poznanskie,Jarocin,p-045,14,Chromiec,good,rural,243.0,34.0,False,True,True,2889,2,26,Chromieć,34.0,0,ŚREDZKI,jarocinski,Q666440,17.66,0.0,2.0,3.22,3.04,JAROCIŃSKI,9519
-False,43147,poznanskie,Pleszew,p-091,16,Gutów,exact,rural,243.0,31.0,True,False,True,2912,2,26,Gutów,31.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,4.0,,4.69,,JAROCIŃSKI,2264
-False,44139,poznanskie,Witkowo,p-136,48,Pakszyn,good,manor,243.0,10.0,True,False,True,2504,2,21,Pakszyn,10.0,0,WRZESIŃSKI,gnieznienski,Q7126062,2.69,5.0,5.0,4.51,4.16,GNIEŹNIEŃSKI,190
+False,41709,poznanskie,Jarocin,p-045,14,Chromiec,good,rural,243.0,34.0,False,True,True,2889,2,26,Chromieć,34.0,0,ŚREDZKI,jarocinski,Q666440,17.66,0.0,2.0,3.22,3.04,JAROCIŃSKI,9519
+False,43149,poznanskie,Pleszew,p-091,16,Gutów,exact,rural,243.0,31.0,True,False,True,2912,2,26,Gutów,31.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,4.0,,4.69,,JAROCIŃSKI,2264
+False,44141,poznanskie,Witkowo,p-136,48,Pakszyn,good,manor,243.0,10.0,True,False,True,2504,2,21,Pakszyn,10.0,0,WRZESIŃSKI,gnieznienski,Q7126062,2.69,5.0,5.0,4.51,4.16,GNIEŹNIEŃSKI,190
 False,41041,poznanskie,Chodzież,p-027,62,Mirosław Nowy,fuzzy,rural,236.0,37.0,True,True,True,2160,2,18,Mirosław Nowy,37.0,0,WYRZYSKI,chodzieski,,,0.0,,6.09,,CHODZIESKI,3994
-False,42482,poznanskie,Mogilno,p-068,13,Dębowiec,exact,rural,232.0,31.0,True,False,True,3957,2,38,Dębowiec,31.0,0,GNIEŹNIEŃSKI,mogilenski,,,0.0,,4.74,,MOGILEŃSKI,5298
+False,42484,poznanskie,Mogilno,p-068,13,Dębowiec,exact,rural,232.0,31.0,True,False,True,3957,2,38,Dębowiec,31.0,0,GNIEŹNIEŃSKI,mogilenski,,,0.0,,4.74,,MOGILEŃSKI,5298
 False,39923,pomorskie,Lubawa,p-051,10,Katlewo,fuzzy,manor,231.0,15.0,True,False,True,7625,2,80,Katlewo,15.0,0,GRUDZIĄDZKI,lubawski,Q11737428,43.34,0.0,5.0,2.24,4.45,LUBAWSKI,6621
-False,42847,poznanskie,Oborniki,p-077,74,Młynkowo,exact,manor,229.0,12.0,True,True,True,4534,2,44,Młynkowo,12.0,0,CZARNKOWSKI,obornicki,,,2.0,,6.01,,OBORNICKI,3242
-False,44735,poznanskie,Śmigiel,p-116,66,Boguszyn,exact,rural,229.0,36.0,True,True,False,3318,2,31,Boguszyn,35.0,0,LESZCZYŃSKI,koscianski,,,1.0,,4.45,,KOŚCIAŃSKI,734
+False,42849,poznanskie,Oborniki,p-077,74,Młynkowo,exact,manor,229.0,12.0,True,True,True,4534,2,44,Młynkowo,12.0,0,CZARNKOWSKI,obornicki,,,2.0,,6.01,,OBORNICKI,3242
+False,44737,poznanskie,Śmigiel,p-116,66,Boguszyn,exact,rural,229.0,36.0,True,True,False,3318,2,31,Boguszyn,35.0,0,LESZCZYŃSKI,koscianski,,,1.0,,4.45,,KOŚCIAŃSKI,734
 False,31440,lwowskie,Tarnobrzeg,p-063,27,Koćmierzów,exact,rural,227.0,44.0,False,True,True,13064,3,58,Koćmierzów,44.0,0,SANDOMIERSKI,tarnobrzeski,,,1.0,,3.73,,TARNOBRZESKI,519
 False,13701,krakowskie,Bochnia,p-021,54,Kępanów,fuzzy,rural,225.0,426.0,True,True,False,9160,3,15,Kępanów,42.0,0,BRZESKI (BRZESKO),bochenski,Q5362944,34.12,0.0,3.0,2.91,2.8,BOCHEŃSKI,5082
-False,41996,poznanskie,Koźmin,p-057,47,Siedmiorogów,exact,rural,225.0,35.0,True,True,True,3647,2,34,Siedmiorogów,35.0,0,GOSTYŃSKI,krotoszynski,,,4.0,,5.19,,KROTOSZYŃSKI,900
+False,41998,poznanskie,Koźmin,p-057,47,Siedmiorogów,exact,rural,225.0,35.0,True,True,True,3647,2,34,Siedmiorogów,35.0,0,GOSTYŃSKI,krotoszynski,,,4.0,,5.19,,KROTOSZYŃSKI,900
 False,39186,pomorskie,Chełmno,p-022,36,Józetkowo,fuzzy,manor,224.0,13.0,True,False,True,6836,2,71,Józefkowo,13.0,1,TORUŃSKI,chelminski,Q6320815,31.0,0.0,3.0,5.01,4.14,CHEŁMIŃSKI,4202
 False,40824,pomorskie,Świecie,p-067,9,Skarszewy,exact,manor,223.0,12.0,True,False,True,8175,2,86,Skarszewy,12.0,0,GRUDZIĄDZKI,swiecki,,,0.0,,3.21,,ŚWIECKI,9244
 False,39118,pomorskie,Chełmno,p-020,56,Grzegórz,fuzzy,rural,222.0,32.0,True,True,True,6759,2,70,Grzegorz,32.0,0,TORUŃSKI,chelminski,,,2.0,,4.18,,CHEŁMIŃSKI,682
 False,14564,krakowskie,Mielec,p-038,20,Toporów,exact,rural,219.0,38.0,True,True,True,10165,3,26,Toporów,38.0,0,KOLBUSZOWSKI,mielecki,,,2.0,,5.56,,MIELECKI,1474
 False,40831,pomorskie,Świecie,p-067,40,Szewno,fuzzy,manor,218.0,15.0,True,False,True,8183,2,86,Szewno,15.0,0,BYDGOSKI,swiecki,,,0.0,,3.98,,ŚWIECKI,1812
-False,42785,poznanskie,Oborniki,p-076,27,Połajewko 0 *,exact,rural,218.0,33.0,True,False,True,4472,2,43,Połaiewko,33.0,1,CZARNKOWSKI,obornicki,,,5.0,,5.5,,OBORNICKI,231
+False,42787,poznanskie,Oborniki,p-076,27,Połajewko 0 *,exact,rural,218.0,33.0,True,False,True,4472,2,43,Połaiewko,33.0,1,CZARNKOWSKI,obornicki,,,5.0,,5.5,,OBORNICKI,231
 False,39541,pomorskie,Grudziądz,p-035,51,Kitnowo,fuzzy,manor,215.0,10.0,False,True,True,7196,2,75,Kitnowo,10.0,0,CHEŁMIŃSKI,grudziadzki,Q6418264,18.06,0.0,5.0,3.43,4.81,GRUDZIĄDZKI,6092
-False,41338,poznanskie,Gostyń,p-036,2,Oczkowice,exact,rural,213.0,34.0,True,True,True,2579,2,22,Oczkowice,34.0,0,RAWICKI,gostynski,,,2.0,,3.99,,GOSTYŃSKI,1285
-False,42488,poznanskie,Mogilno,p-068,31,Ganina,exact,rural,212.0,35.0,True,True,True,3966,2,38,Ganina,35.0,0,GNIEŹNIEŃSKI,mogilenski,,,2.0,,5.66,,MOGILEŃSKI,2774
+False,41340,poznanskie,Gostyń,p-036,2,Oczkowice,exact,rural,213.0,34.0,True,True,True,2579,2,22,Oczkowice,34.0,0,RAWICKI,gostynski,,,2.0,,3.99,,GOSTYŃSKI,1285
+False,42490,poznanskie,Mogilno,p-068,31,Ganina,exact,rural,212.0,35.0,True,True,True,3966,2,38,Ganina,35.0,0,GNIEŹNIEŃSKI,mogilenski,,,2.0,,5.66,,MOGILEŃSKI,2774
 False,40312,pomorskie,Toruń,p-071,46,Staw,exact,rural,211.0,15.0,False,True,True,8367,2,88,Staw,15.0,0,CHEŁMIŃSKI,torunski,,,1.0,,4.86,,TORUŃSKI,4781
-False,43980,poznanskie,Szubin,p-115,8,Chwaliszewo,fuzzy,manor,211.0,20.0,True,True,False,5411,2,54,Chwaliszewo,9.0,0,ŻNIŃSKI,szubinski,Q5118457,37.76,0.0,5.0,3.41,4.87,SZUBIŃSKI,11973
-False,44994,poznanskie,Śrem,p-123,50,X Pokrzywnica,fuzzy,manor,210.0,0.0,True,True,False,5815,2,58,Pokrzywnica,11.0,1,POZNAŃSKI,sremski,Q7208736,45.88,0.0,5.0,2.87,3.74,ŚREMSKI,4084
+False,43982,poznanskie,Szubin,p-115,8,Chwaliszewo,fuzzy,manor,211.0,20.0,True,True,False,5411,2,54,Chwaliszewo,9.0,0,ŻNIŃSKI,szubinski,Q5118457,37.76,0.0,5.0,3.41,4.87,SZUBIŃSKI,11973
+False,44996,poznanskie,Śrem,p-123,50,X Pokrzywnica,fuzzy,manor,210.0,0.0,True,True,False,5815,2,58,Pokrzywnica,11.0,1,POZNAŃSKI,sremski,Q7208736,45.88,0.0,5.0,2.87,3.74,ŚREMSKI,4084
 False,41009,poznanskie,Chodzież,p-027,9,Antoniny,exact,rural,207.0,41.0,True,True,True,2127,2,17,Antoniny,41.0,0,WYRZYSKI,chodzieski,Q4776372,1.17,3.0,5.0,3.72,3.23,CHODZIESKI,13
 False,40279,pomorskie,Toruń,p-070,58,Lianowo,good,rural,205.0,37.0,True,False,True,8335,2,88,Liznowo,37.0,1,CHEŁMIŃSKI,torunski,Q4261430,29.5,0.0,3.0,3.77,4.32,TORUŃSKI,4796
-False,44922,poznanskie,Śrem,p-121,35,Puszczykówko,exact,rural,203.0,30.0,True,False,True,4871,2,48,Puszczykówko,30.0,0,ŚREMSKI,poznanski,,,5.0,,3.59,,POZNAŃSKI,1592
-False,43306,poznanskie,Poznań,p-095,50,Rabowice,exact,rural,202.0,15.0,False,True,True,4872,2,48,Rabowice,15.0,0,ŚREDZKI,poznanski,Q7278811,0.69,3.0,3.0,3.63,3.32,POZNAŃSKI,129
+False,44924,poznanskie,Śrem,p-121,35,Puszczykówko,exact,rural,203.0,30.0,True,False,True,4871,2,48,Puszczykówko,30.0,0,ŚREMSKI,poznanski,,,5.0,,3.59,,POZNAŃSKI,1592
+False,43308,poznanskie,Poznań,p-095,50,Rabowice,exact,rural,202.0,15.0,False,True,True,4872,2,48,Rabowice,15.0,0,ŚREDZKI,poznanski,Q7278811,0.69,3.0,3.0,3.63,3.32,POZNAŃSKI,129
 False,14403,krakowskie,Kraków,p-035,30,Zesławice,good,rural,201.0,30.0,True,True,True,10004,3,24,Zesł rwice,30.0,1,MIECHOWSKI,krakowski,,,0.0,,2.37,,KRAKOWSKI,939
 False,39195,pomorskie,Chełmno,p-022,57,Niemczyk,fuzzy,manor,200.0,9.0,True,True,True,6849,2,71,Niemczyk,9.0,0,BYDGOSKI,chelminski,Q657557,39.34,0.0,4.0,4.31,3.84,CHEŁMIŃSKI,9516
 False,39751,pomorskie,Kościerzyna,p-045,43,Pałubinek,exact,rural,198.0,23.0,True,True,True,7449,2,78,Pałubinek,23.0,0,STAROGARDZKI,koscierski,,,4.0,,5.45,,KOŚCIERSKI,1279
 False,39173,pomorskie,Chełmno,p-021,64,Bartlewo,fuzzy,manor,196.0,12.0,True,False,True,6819,2,71,Bartlewo,12.0,0,WĄBRZESKI,chelminski,Q2054657,11.56,1.0,4.0,4.64,5.33,CHEŁMIŃSKI,2819
 False,39590,pomorskie,Kartuzy,p-038,7,Gostomko,exact,rural,196.0,21.0,True,False,True,7257,2,76,Gostomko,21.0,0,KOŚCIERSKI,kartuski,,,4.0,,8.61,,KARTUSKI,1685
 False,30389,lwowskie,Przemyśl,p-045,5,Chraplice,fuzzy,rural,195.0,27.0,True,True,True,12272,3,49,Chraplice,27.0,0,JAROSŁAWSKI,przemyski,,,0.0,,6.6,,PRZEMYSKI,5056
-False,41652,poznanskie,Inowrocław,p-044,4,Ośniszczewo,fuzzy,manor,194.0,0.0,True,True,False,2826,2,25,Ośniszczewo,9.0,0,NIESZAWSKI,inowroclawski,Q7116803,11.17,3.0,4.0,5.14,4.05,INOWROCŁAWSKI,1031
-False,42005,poznanskie,Koźmin,p-057,56,Trzecianów,exact,rural,194.0,27.0,True,False,True,3661,2,34,Trzecianów,27.0,0,GOSTYŃSKI,krotoszynski,,,2.0,,4.5,,KROTOSZYŃSKI,4847
-False,43146,poznanskie,Pleszew,p-091,15,Grudzielec Nowy,exact,rural,193.0,25.0,True,True,True,2911,2,26,Grudzielec Nowy,25.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,5.0,,3.65,,JAROCIŃSKI,1554
+False,41654,poznanskie,Inowrocław,p-044,4,Ośniszczewo,fuzzy,manor,194.0,0.0,True,True,False,2826,2,25,Ośniszczewo,9.0,0,NIESZAWSKI,inowroclawski,Q7116803,11.17,3.0,4.0,5.14,4.05,INOWROCŁAWSKI,1031
+False,42007,poznanskie,Koźmin,p-057,56,Trzecianów,exact,rural,194.0,27.0,True,False,True,3661,2,34,Trzecianów,27.0,0,GOSTYŃSKI,krotoszynski,,,2.0,,4.5,,KROTOSZYŃSKI,4847
+False,43148,poznanskie,Pleszew,p-091,15,Grudzielec Nowy,exact,rural,193.0,25.0,True,True,True,2911,2,26,Grudzielec Nowy,25.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,5.0,,3.65,,JAROCIŃSKI,1554
 False,39182,pomorskie,Chełmno,p-022,21,Goryń,fuzzy,manor,189.0,11.0,True,False,True,6831,2,71,Goryń,11.0,0,WĄBRZESKI,chelminski,Q5587007,16.13,0.0,3.0,3.51,3.27,CHEŁMIŃSKI,7348
-False,43213,poznanskie,Pleszew,p-092,56,Gutów,exact,manor,189.0,9.0,False,True,True,3044,2,27,Gutów,9.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,4.0,,4.69,,JAROCIŃSKI,2264
+False,43215,poznanskie,Pleszew,p-092,56,Gutów,exact,manor,189.0,9.0,False,True,True,3044,2,27,Gutów,9.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,4.0,,4.69,,JAROCIŃSKI,2264
 False,29095,lwowskie,Dobromiil,p-022,12,Paclaw,fuzzy,rural,188.0,35.0,True,True,True,11177,3,37,Pacław,35.0,0,PRZEMYSKI,dobromilski,,,2.0,,4.46,,DOBROMILSKI,1093
-False,43343,poznanskie,Poznań,p-096,46,Kowalskie,fuzzy,manor,188.0,9.0,False,True,True,4951,2,49,Kowalskie,9.0,0,ŚREMSKI,poznanski,Q6434993,29.93,0.0,5.0,4.03,2.45,POZNAŃSKI,8011
-False,44116,poznanskie,Witkowo,p-135,71,Czechowa,fuzzy,manor,188.0,10.0,True,True,True,2462,2,21,Czechowo,10.0,1,WRZESIŃSKI,gnieznienski,Q681799,31.11,0.0,5.0,5.25,4.62,GNIEŹNIEŃSKI,28424
+False,43345,poznanskie,Poznań,p-096,46,Kowalskie,fuzzy,manor,188.0,9.0,False,True,True,4951,2,49,Kowalskie,9.0,0,ŚREMSKI,poznanski,Q6434993,29.93,0.0,5.0,4.03,2.45,POZNAŃSKI,8011
+False,44118,poznanskie,Witkowo,p-135,71,Czechowa,fuzzy,manor,188.0,10.0,True,True,True,2462,2,21,Czechowo,10.0,1,WRZESIŃSKI,gnieznienski,Q681799,31.11,0.0,5.0,5.25,4.62,GNIEŹNIEŃSKI,28424
 False,39200,pomorskie,Chełmno,p-022,75,Pilewice,fuzzy,manor,185.0,0.0,True,True,False,6856,2,71,Pilewice,8.0,0,WĄBRZESKI,chelminski,Q7193902,22.29,0.0,5.0,3.56,3.27,CHEŁMIŃSKI,11406
-False,41619,poznanskie,Inowrocław,p-043,21,Góra,fuzzy,manor,185.0,11.0,True,True,False,2794,2,25,Góra,,0,MOGILEŃSKI,inowroclawski,,,2.0,,6.04,,INOWROCŁAWSKI,2594
-False,42853,poznanskie,Oborniki,p-078,19,Orłowo,good,manor,184.0,5.0,True,True,True,4541,2,44,Orłowo,5.0,0,WĄGROWIECKI,obornicki,,,2.0,,4.13,,OBORNICKI,886
-False,41564,poznanskie,Inowrocław,p-042,0,Ośniszczewko,exact,rural,183.0,18.0,True,False,True,2739,2,24,Ośniszczewko,18.0,0,NIESZAWSKI,inowroclawski,places-poland:25354,9.38,3.0,5.0,5.14,4.12,INOWROCŁAWSKI,1031
-False,43208,poznanskie,Pleszew,p-092,40,Gałazki Wielkie,exact,manor,180.0,8.0,True,True,True,3035,2,27,Gałązki Wielkie,8.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,2.0,,4.45,,JAROCIŃSKI,1049
+False,41621,poznanskie,Inowrocław,p-043,21,Góra,fuzzy,manor,185.0,11.0,True,True,False,2794,2,25,Góra,,0,MOGILEŃSKI,inowroclawski,,,2.0,,6.04,,INOWROCŁAWSKI,2594
+False,42855,poznanskie,Oborniki,p-078,19,Orłowo,good,manor,184.0,5.0,True,True,True,4541,2,44,Orłowo,5.0,0,WĄGROWIECKI,obornicki,,,2.0,,4.13,,OBORNICKI,886
+False,41566,poznanskie,Inowrocław,p-042,0,Ośniszczewko,exact,rural,183.0,18.0,True,False,True,2739,2,24,Ośniszczewko,18.0,0,NIESZAWSKI,inowroclawski,places-poland:25354,9.38,3.0,5.0,5.14,4.12,INOWROCŁAWSKI,1031
+False,43210,poznanskie,Pleszew,p-092,40,Gałazki Wielkie,exact,manor,180.0,8.0,True,True,True,3035,2,27,Gałązki Wielkie,8.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,2.0,,4.45,,JAROCIŃSKI,1049
 False,29364,lwowskie,Jarosław,p-027,6,Czerniawka,exact,rural,179.0,32.0,False,True,True,11372,3,39,Czerniawka,32.0,0,LUBACZOWSKI,jaroslawski,,,2.0,,9.97,,JAROSŁAWSKI,446
 False,39774,pomorskie,Kościerzyna,p-046,13,Szpon,exact,rural,178.0,22.0,True,False,True,7473,2,78,Szpon,22.0,0,KARTUSKI,koscierski,Q7664860,1.84,2.0,3.0,4.11,4.59,KOŚCIERSKI,1149
 False,40329,pomorskie,Toruń,p-071,81,Browina,good,manor,176.0,6.0,True,False,True,8381,2,88,Browina,6.0,0,WĄBRZESKI,torunski,Q4096666,16.09,1.0,5.0,4.23,3.97,TORUŃSKI,970
 False,39355,pomorskie,Działdowo,p-029,46,Nowawieś,exact,rural,170.0,31.0,True,False,True,7036,2,73,Nowawieś,31.0,0,BRODNICKI,dzialdowski,places-poland:23191,34.4,0.0,3.0,6.73,4.59,DZIAŁDOWSKI,4418
-False,43668,poznanskie,Strzelno,p-106,9,Janowice,exact,manor,170.0,7.0,True,False,True,4135,2,40,Janowice,7.0,0,NIESZAWSKI,mogilenski,Q11719984,31.91,0.0,4.0,2.52,5.04,MOGILEŃSKI,8119
+False,43670,poznanskie,Strzelno,p-106,9,Janowice,exact,manor,170.0,7.0,True,False,True,4135,2,40,Janowice,7.0,0,NIESZAWSKI,mogilenski,Q11719984,31.91,0.0,4.0,2.52,5.04,MOGILEŃSKI,8119
 False,40975,poznanskie,Bydgoszcz,p-025,81,Minikowo,exact,manor,169.0,2.0,True,True,False,2095,2,17,Minikowo,7.0,0,TUCHOLSKI,bydgoski,Q6865271,37.53,0.0,5.0,7.02,4.75,BYDGOSKI,2977
 False,15406,krakowskie,Wieliczka,p-055,69,Surówki.,good,rural,168.0,27.0,True,False,True,9962,3,24,Surówki,27.0,0,BOCHEŃSKI,krakowski,,,2.0,,1.78,,KRAKOWSKI,5
-False,41659,poznanskie,Inowrocław,p-044,13,Popowice.,fuzzy,manor,168.0,9.0,True,True,True,2832,2,25,Popowice,9.0,0,MOGILEŃSKI,inowroclawski,,,0.0,,3.69,,INOWROCŁAWSKI,5582
-False,45281,poznanskie,Żnin,p-150,67,Graboszewo,good,manor,167.0,8.0,True,False,True,6586,2,68,Graboszewo,8.0,0,MOGILEŃSKI,zninski,Q5590727,38.52,0.0,3.0,4.43,4.09,ŻNIŃSKI,1859
-False,44670,poznanskie,Wągrowiec,p-132,2,Bogdanowo,fuzzy,manor,166.0,9.0,True,True,True,5989,2,61,Bogdanowo,9.0,0,ŻNIŃSKI,wagrowiecki,Q4937521,22.37,0.0,3.0,3.48,4.39,WĄGROWIECKI,7570
-False,44672,poznanskie,Wągrowiec,p-132,4,Chociszewo,fuzzy,manor,165.0,10.0,True,True,True,5991,2,61,Cbociszewo,10.0,1,OBORNICKI,wagrowiecki,,,0.0,,3.87,,WĄGROWIECKI,3297
+False,41661,poznanskie,Inowrocław,p-044,13,Popowice.,fuzzy,manor,168.0,9.0,True,True,True,2832,2,25,Popowice,9.0,0,MOGILEŃSKI,inowroclawski,,,0.0,,3.69,,INOWROCŁAWSKI,5582
+False,45283,poznanskie,Żnin,p-150,67,Graboszewo,good,manor,167.0,8.0,True,False,True,6586,2,68,Graboszewo,8.0,0,MOGILEŃSKI,zninski,Q5590727,38.52,0.0,3.0,4.43,4.09,ŻNIŃSKI,1859
+False,44672,poznanskie,Wągrowiec,p-132,2,Bogdanowo,fuzzy,manor,166.0,9.0,True,True,True,5989,2,61,Bogdanowo,9.0,0,ŻNIŃSKI,wagrowiecki,Q4937521,22.37,0.0,3.0,3.48,4.39,WĄGROWIECKI,7570
+False,44674,poznanskie,Wągrowiec,p-132,4,Chociszewo,fuzzy,manor,165.0,10.0,True,True,True,5991,2,61,Cbociszewo,10.0,1,OBORNICKI,wagrowiecki,,,0.0,,3.87,,WĄGROWIECKI,3297
 False,40196,pomorskie,Sępolno,p-056,69,Skarpa,fuzzy,manor,164.0,10.0,True,True,True,7866,2,82,Skarpa,10.0,0,BYDGOSKI,sepolenski,Q255548,25.14,0.0,3.0,3.51,4.83,SĘPOLEŃSKI,11160
-False,41980,poznanskie,Koźmin,p-057,12,Leonów,exact,rural,163.0,25.0,True,False,True,3616,2,34,Leonów,25.0,0,GOSTYŃSKI,krotoszynski,,,5.0,,4.47,,KROTOSZYŃSKI,2281
-False,43181,poznanskie,Pleszew,p-091,71,Strzydzew,exact,rural,163.0,22.0,False,True,True,2978,2,27,Strzydzew,22.0,0,KROTOSZYŃSKI,jarocinski,places-poland:34238,10.99,0.0,3.0,2.76,3.7,JAROCIŃSKI,1353
-False,45107,poznanskie,Środa,p-126,64,Borzejewo,good,manor,161.0,5.0,True,True,True,5567,2,56,Borzejewo,5.0,0,ŚREMSKI,sredzki,Q4946922,19.23,1.0,5.0,2.74,3.49,ŚREDZKI,1942
-False,44671,poznanskie,Wągrowiec,p-132,3,Budziejewo I,fuzzy,manor,160.0,8.0,True,True,True,5990,2,61,Budziejewo,8.0,1,ŻNIŃSKI,wagrowiecki,Q4985293,14.0,0.0,5.0,4.6,3.91,WĄGROWIECKI,1431
+False,41982,poznanskie,Koźmin,p-057,12,Leonów,exact,rural,163.0,25.0,True,False,True,3616,2,34,Leonów,25.0,0,GOSTYŃSKI,krotoszynski,,,5.0,,4.47,,KROTOSZYŃSKI,2281
+False,43183,poznanskie,Pleszew,p-091,71,Strzydzew,exact,rural,163.0,22.0,False,True,True,2978,2,27,Strzydzew,22.0,0,KROTOSZYŃSKI,jarocinski,places-poland:34238,10.99,0.0,3.0,2.76,3.7,JAROCIŃSKI,1353
+False,45109,poznanskie,Środa,p-126,64,Borzejewo,good,manor,161.0,5.0,True,True,True,5567,2,56,Borzejewo,5.0,0,ŚREMSKI,sredzki,Q4946922,19.23,1.0,5.0,2.74,3.49,ŚREDZKI,1942
+False,44673,poznanskie,Wągrowiec,p-132,3,Budziejewo I,fuzzy,manor,160.0,8.0,True,True,True,5990,2,61,Budziejewo,8.0,1,ŻNIŃSKI,wagrowiecki,Q4985293,14.0,0.0,5.0,4.6,3.91,WĄGROWIECKI,1431
 False,40267,pomorskie,Toruń,p-070,25,Folgowo,exact,rural,159.0,17.0,False,True,True,8322,2,88,Folgowo,17.0,0,CHEŁMIŃSKI,torunski,,,1.0,,4.56,,TORUŃSKI,4149
-False,44196,poznanskie,Wolsztyn,p-138,11,Podgradowice,good,rural,158.0,24.0,False,True,True,6095,2,62,Podgradowice,24.0,0,KOŚCIAŃSKI,wolsztynski,,,2.0,,3.49,,WOLSZTYŃSKI,940
-False,41679,poznanskie,Inowrocław,p-044,41,Tupadły,exact,manor,156.0,8.0,False,True,True,2852,2,25,Tupadły,8.0,0,MOGILEŃSKI,inowroclawski,Q7853476,20.39,4.0,5.0,4.02,3.35,INOWROCŁAWSKI,2095
+False,44198,poznanskie,Wolsztyn,p-138,11,Podgradowice,good,rural,158.0,24.0,False,True,True,6095,2,62,Podgradowice,24.0,0,KOŚCIAŃSKI,wolsztynski,,,2.0,,3.49,,WOLSZTYŃSKI,940
+False,41681,poznanskie,Inowrocław,p-044,41,Tupadły,exact,manor,156.0,8.0,False,True,True,2852,2,25,Tupadły,8.0,0,MOGILEŃSKI,inowroclawski,Q7853476,20.39,4.0,5.0,4.02,3.35,INOWROCŁAWSKI,2095
 False,15320,krakowskie,Wieliczka,p-054,35,Hucisko,exact,rural,155.0,23.0,True,False,True,10215,3,26,Hucisko,23.0,0,KRAKOWSKI,myslenicki,,,4.0,,2.76,,MYŚLENICKI,597
 False,15333,krakowskie,Wieliczka,p-054,48,Niezdów,fuzzy,rural,154.0,29.0,False,True,True,10239,3,27,Niezdów,29.0,0,KRAKOWSKI,myslenicki,Q7032079,4.89,4.0,5.0,2.83,2.81,MYŚLENICKI,1012
-False,44554,poznanskie,Wągrowiec,p-129,33,Dobiejewo,good,rural,154.0,18.0,False,True,True,5861,2,59,Dobiejewo,18.0,0,SZUBIŃSKI,wagrowiecki,Q5286595,34.99,2.0,0.0,5.19,4.14,WĄGROWIECKI,1297
+False,44556,poznanskie,Wągrowiec,p-129,33,Dobiejewo,good,rural,154.0,18.0,False,True,True,5861,2,59,Dobiejewo,18.0,0,SZUBIŃSKI,wagrowiecki,Q5286595,34.99,2.0,0.0,5.19,4.14,WĄGROWIECKI,1297
 False,39258,pomorskie,Chojnice,p-025,3,Lendy,exact,rural,151.0,18.0,True,True,True,6914,2,72,Lendy,18.0,0,KOŚCIERSKI,chojnicki,,,4.0,,4.73,,CHOJNICKI,242
-False,44750,poznanskie,Śmigiel,p-117,12,Górka Duchowna,exact,rural,151.0,29.0,False,True,True,3349,2,31,Górka Duchowna,29.0,0,LESZCZYŃSKI,koscianski,,,2.0,,3.01,,KOŚCIAŃSKI,1224
-False,45130,poznanskie,Środa,p-127,41,Kopaszyce,fuzzy,manor,151.0,11.0,False,True,True,5591,2,56,Kopaszyce,11.0,0,POZNAŃSKI,sredzki,Q6431014,21.83,0.0,4.0,2.63,3.38,ŚREDZKI,2219
-False,41867,poznanskie,Kościan,p-054,29,Miąskoww,exact,rural,150.0,19.0,True,True,True,3391,2,31,Miąskowo,19.0,1,LESZCZYŃSKI,koscianski,,,4.0,,2.93,,KOŚCIAŃSKI,246
-False,44134,poznanskie,Witkowo,p-136,39,Mikołejewice,fuzzy,manor,150.0,5.0,False,True,True,2494,2,21,Mikołajewice,5.0,1,WRZESIŃSKI,gnieznienski,Q6850144,18.42,0.0,5.0,4.43,3.33,GNIEŹNIEŃSKI,9896
+False,44752,poznanskie,Śmigiel,p-117,12,Górka Duchowna,exact,rural,151.0,29.0,False,True,True,3349,2,31,Górka Duchowna,29.0,0,LESZCZYŃSKI,koscianski,,,2.0,,3.01,,KOŚCIAŃSKI,1224
+False,45132,poznanskie,Środa,p-127,41,Kopaszyce,fuzzy,manor,151.0,11.0,False,True,True,5591,2,56,Kopaszyce,11.0,0,POZNAŃSKI,sredzki,Q6431014,21.83,0.0,4.0,2.63,3.38,ŚREDZKI,2219
+False,41869,poznanskie,Kościan,p-054,29,Miąskoww,exact,rural,150.0,19.0,True,True,True,3391,2,31,Miąskowo,19.0,1,LESZCZYŃSKI,koscianski,,,4.0,,2.93,,KOŚCIAŃSKI,246
+False,44136,poznanskie,Witkowo,p-136,39,Mikołejewice,fuzzy,manor,150.0,5.0,False,True,True,2494,2,21,Mikołajewice,5.0,1,WRZESIŃSKI,gnieznienski,Q6850144,18.42,0.0,5.0,4.43,3.33,GNIEŹNIEŃSKI,9896
 False,14200,krakowskie,Jasło,p-031,39,Qasówka,good,rural,149.0,38.0,True,True,False,9684,3,21,Gąsówka,28.0,1,KROŚNIEŃSKI,jasielski,Q11703158,12.04,0.0,5.0,2.16,2.3,JASIELSKI,1530
-False,44362,poznanskie,Września,p-143,4,Żeniki,good,manor,149.0,10.0,True,True,True,6302,2,64,Żerniki,10.0,1,JAROCIŃSKI,wrzesinski,,,0.0,,3.68,,WRZESIŃSKI,8839
-False,45140,poznanskie,Środa,p-127,67,Nadzieiewo,fuzzy,manor,148.0,11.0,True,False,True,5603,2,56,Nadziejewo,11.0,1,WRZESIŃSKI,sredzki,Q11788963,14.27,2.0,5.0,4.85,4.02,ŚREDZKI,902
+False,44364,poznanskie,Września,p-143,4,Żeniki,good,manor,149.0,10.0,True,True,True,6302,2,64,Żerniki,10.0,1,JAROCIŃSKI,wrzesinski,,,0.0,,3.68,,WRZESIŃSKI,8839
+False,45142,poznanskie,Środa,p-127,67,Nadzieiewo,fuzzy,manor,148.0,11.0,True,False,True,5603,2,56,Nadziejewo,11.0,1,WRZESIŃSKI,sredzki,Q11788963,14.27,2.0,5.0,4.85,4.02,ŚREDZKI,902
 False,15260,krakowskie,Wadowice,p-053,27,Podchybie,good,rural,146.0,28.0,False,True,True,10849,3,33,Podchybie,28.0,0,MYŚLENICKI,wadowicki,places-poland:26711,1.13,2.0,3.0,3.12,2.56,WADOWICKI,150
 False,40961,poznanskie,Bydgoszcz,p-025,26,Augustowo,exact,manor,146.0,6.0,False,True,True,2083,2,17,Augustowo,6.0,0,SZUBIŃSKI,bydgoski,Q4821347,36.18,0.0,5.0,2.63,4.29,BYDGOSKI,10478
-False,43255,poznanskie,Poznań,p-094,18,Daszewice H,good,rural,146.0,16.0,True,False,True,4774,2,47,Daszewice,16.0,1,ŚREMSKI,poznanski,,,3.0,,3.39,,POZNAŃSKI,919
-False,42578,poznanskie,Mogilno,p-070,66,Ludkowo _,fuzzy,manor,145.0,11.0,True,False,True,4153,2,40,Ludkowo,11.0,0,GNIEŹNIEŃSKI,mogilenski,Q6698819,37.9,2.0,3.0,3.53,4.75,MOGILEŃSKI,2214
+False,43257,poznanskie,Poznań,p-094,18,Daszewice H,good,rural,146.0,16.0,True,False,True,4774,2,47,Daszewice,16.0,1,ŚREMSKI,poznanski,,,3.0,,3.39,,POZNAŃSKI,919
+False,42580,poznanskie,Mogilno,p-070,66,Ludkowo _,fuzzy,manor,145.0,11.0,True,False,True,4153,2,40,Ludkowo,11.0,0,GNIEŹNIEŃSKI,mogilenski,Q6698819,37.9,2.0,3.0,3.53,4.75,MOGILEŃSKI,2214
 False,14305,krakowskie,Kraków,p-033,57,Baczyn.,fuzzy,rural,144.0,23.0,False,True,True,9802,3,22,Baczyn,23.0,0,CHRZANOWSKI,krakowski,Q4840126,15.27,0.0,3.0,4.28,3.44,KRAKOWSKI,10792
 False,15334,krakowskie,Wieliczka,p-054,49,Nizowa,exact,rural,144.0,23.0,True,True,True,10240,3,27,Niżowa,23.0,0,KRAKOWSKI,myslenicki,,,4.0,,2.83,,MYŚLENICKI,1012
 False,40687,pomorskie,Świecie,p-062,67,Laski,exact,rural,143.0,26.0,True,True,True,8038,2,84,Laski,26.0,0,TUCHOLSKI,swiecki,,,2.0,,5.21,,ŚWIECKI,1405
-False,41888,poznanskie,Kościan,p-054,52,Stężyca,exact,rural,141.0,20.0,True,False,True,3438,2,32,Stężyca,20.0,0,GOSTYŃSKI,koscianski,,,2.0,,4.32,,KOŚCIAŃSKI,306
+False,41890,poznanskie,Kościan,p-054,52,Stężyca,exact,rural,141.0,20.0,True,False,True,3438,2,32,Stężyca,20.0,0,GOSTYŃSKI,koscianski,,,2.0,,4.32,,KOŚCIAŃSKI,306
 False,39677,pomorskie,Kartuzy,p-042,1,Częstkowo,exact,manor,140.0,14.0,True,False,True,7359,2,77,Cząstkowo,14.0,1,MORSKI,kartuski,,,0.0,,4.08,,KARTUSKI,8143
-False,42485,poznanskie,Mogilno,p-068,22,Dwietonie,fuzzy,rural,138.0,15.0,False,True,True,3961,2,38,Dwietonie,15.0,0,KONIŃSKI,mogilenski,,,1.0,,3.97,,MOGILEŃSKI,711
-False,41668,poznanskie,Inowrocław,p-044,24,Sławęcin,good,manor,133.0,8.0,True,True,True,2841,2,25,Sławęcin,8.0,0,MOGILEŃSKI,inowroclawski,Q9353305,22.79,0.0,5.0,3.27,5.5,INOWROCŁAWSKI,7856
-False,44347,poznanskie,Września,p-142,53,Radłowo,fuzzy,manor,133.0,10.0,True,False,True,6283,2,64,Radiowo,10.0,1,ŚREDZKI,wrzesinski,,,0.0,,3.75,,WRZESIŃSKI,7359
-False,42585,poznanskie,Mogilno,p-071,6,Płaczkowo,fuzzy,manor,131.0,7.0,False,True,True,4172,2,40,Płaczkowo,7.0,0,INOWROCŁAWSKI,mogilenski,Q7265057,31.92,1.0,5.0,4.76,3.88,MOGILEŃSKI,276
-False,43105,poznanskie,Ostrów,p-084,11,Młynów,fuzzy,manor,131.0,5.0,True,False,True,4715,2,46,Młynów,5.0,0,KĘPIŃSKI,ostrowski,Q6951105,36.12,0.0,5.0,3.71,3.46,OSTROWSKI (OSTRÓW WIELKOPOLSKI),4584
-False,43207,poznanskie,Pleszew,p-092,39,Gałazki Małe,exact,manor,131.0,5.0,False,True,True,3034,2,27,Gałązki Małe,5.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,1.0,,4.37,,JAROCIŃSKI,2584
+False,42487,poznanskie,Mogilno,p-068,22,Dwietonie,fuzzy,rural,138.0,15.0,False,True,True,3961,2,38,Dwietonie,15.0,0,KONIŃSKI,mogilenski,,,1.0,,3.97,,MOGILEŃSKI,711
+False,41670,poznanskie,Inowrocław,p-044,24,Sławęcin,good,manor,133.0,8.0,True,True,True,2841,2,25,Sławęcin,8.0,0,MOGILEŃSKI,inowroclawski,Q9353305,22.79,0.0,5.0,3.27,5.5,INOWROCŁAWSKI,7856
+False,44349,poznanskie,Września,p-142,53,Radłowo,fuzzy,manor,133.0,10.0,True,False,True,6283,2,64,Radiowo,10.0,1,ŚREDZKI,wrzesinski,,,0.0,,3.75,,WRZESIŃSKI,7359
+False,42587,poznanskie,Mogilno,p-071,6,Płaczkowo,fuzzy,manor,131.0,7.0,False,True,True,4172,2,40,Płaczkowo,7.0,0,INOWROCŁAWSKI,mogilenski,Q7265057,31.92,1.0,5.0,4.76,3.88,MOGILEŃSKI,276
+False,43107,poznanskie,Ostrów,p-084,11,Młynów,fuzzy,manor,131.0,5.0,True,False,True,4715,2,46,Młynów,5.0,0,KĘPIŃSKI,ostrowski,Q6951105,36.12,0.0,5.0,3.71,3.46,OSTROWSKI (OSTRÓW WIELKOPOLSKI),4584
+False,43209,poznanskie,Pleszew,p-092,39,Gałazki Małe,exact,manor,131.0,5.0,False,True,True,3034,2,27,Gałązki Małe,5.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,,,1.0,,4.37,,JAROCIŃSKI,2584
 False,41015,poznanskie,Chodzież,p-027,25,Byszewice,exact,rural,129.0,20.0,True,True,True,2133,2,17,Byszewice,20.0,0,WYRZYSKI,chodzieski,,,2.0,,5.48,,CHODZIESKI,196
-False,42943,poznanskie,Odolanów,p-081,38,Chwaliszew _,exact,manor,128.0,7.0,True,False,True,4691,2,46,Chwaliszew,7.0,0,KROTOSZYŃSKI,ostrowski,,,3.0,,7.91,,OSTROWSKI (OSTRÓW WIELKOPOLSKI),2372
+False,42945,poznanskie,Odolanów,p-081,38,Chwaliszew _,exact,manor,128.0,7.0,True,False,True,4691,2,46,Chwaliszew,7.0,0,KROTOSZYŃSKI,ostrowski,,,3.0,,7.91,,OSTROWSKI (OSTRÓW WIELKOPOLSKI),2372
 False,40772,pomorskie,Świecie,p-065,10,Zazdrość,exact,rural,124.0,18.0,True,True,True,8125,2,85,Zazdrość,18.0,0,TUCHOLSKI,swiecki,,,2.0,,5.73,,ŚWIECKI,1242
-False,44304,poznanskie,Września,p-141,34,Szczodrzejewo,fuzzy,rural,123.0,17.0,False,True,True,6230,2,63,Szczodrzejewo,17.0,0,JAROCIŃSKI,wrzesinski,Q7664401,3.14,0.0,2.0,2.99,4.64,WRZESIŃSKI,512
-False,41614,poznanskie,Inowrocław,p-043,10,Dziennice,fuzzy,manor,121.0,4.0,True,True,True,2789,2,25,Dziennice,4.0,0,NIESZAWSKI,inowroclawski,Q2519361,28.35,0.0,5.0,3.9,3.95,INOWROCŁAWSKI,8280
-False,44360,poznanskie,Września,p-143,0,Zberki,fuzzy,manor,121.0,5.0,False,True,True,6300,2,64,Zberki,5.0,0,JAROCIŃSKI,wrzesinski,,,0.0,,3.68,,WRZESIŃSKI,8839
+False,44306,poznanskie,Września,p-141,34,Szczodrzejewo,fuzzy,rural,123.0,17.0,False,True,True,6230,2,63,Szczodrzejewo,17.0,0,JAROCIŃSKI,wrzesinski,Q7664401,3.14,0.0,2.0,2.99,4.64,WRZESIŃSKI,512
+False,41616,poznanskie,Inowrocław,p-043,10,Dziennice,fuzzy,manor,121.0,4.0,True,True,True,2789,2,25,Dziennice,4.0,0,NIESZAWSKI,inowroclawski,Q2519361,28.35,0.0,5.0,3.9,3.95,INOWROCŁAWSKI,8280
+False,44362,poznanskie,Września,p-143,0,Zberki,fuzzy,manor,121.0,5.0,False,True,True,6300,2,64,Zberki,5.0,0,JAROCIŃSKI,wrzesinski,,,0.0,,3.68,,WRZESIŃSKI,8839
 False,40980,poznanskie,Bydgoszcz,p-025,86,Pauliny,good,manor,119.0,7.0,True,False,True,2099,2,17,Pauliny,7.0,0,SZUBIŃSKI,bydgoski,,,0.0,,3.83,,BYDGOSKI,8629
 False,39066,pomorskie,Brodnica,p-018,61,Czekanowo  -**,fuzzy,manor,118.0,8.0,True,False,True,6699,2,69,Czekanowo,8.0,0,DZIAŁDOWSKI,brodnicki,,,5.0,,6.24,,BRODNICKI,1868
 False,40827,pomorskie,Świecie,p-067,17,Stanisławie,fuzzy,manor,117.0,7.0,True,True,True,8178,2,86,Stanisławie,7.0,0,GRUDZIĄDZKI,swiecki,,,0.0,,2.83,,ŚWIECKI,6747
 False,40722,pomorskie,Świecie,p-063,57,Osiek,exact,rural,115.0,16.0,False,True,True,8071,2,85,Osiek,16.0,0,STAROGARDZKI,swiecki,,,1.0,,5.22,,ŚWIECKI,2116
-False,41606,poznanskie,Inowrocław,p-042,65,Buczkowo,fuzzy,manor,114.0,3.0,True,True,True,2781,2,24,Buczkowo,3.0,0,NIESZAWSKI,inowroclawski,Q4983712,20.65,1.0,5.0,4.43,3.8,INOWROCŁAWSKI,1571
-False,41504,poznanskie,Grodzisk,p-040,30,Wielkawieś,exact,manor,113.0,6.0,False,True,True,4393,2,43,Wielkawieś,6.0,0,KOŚCIAŃSKI,nowotomyski,Q9372875,29.63,0.0,4.0,4.34,4.24,NOWOTOMYSKI,7675
-False,44424,poznanskie,Wyrzysk,p-144,53,Miotkówko,fuzzy,rural,113.0,0.0,True,True,False,6368,2,65,Młotkówko,8.0,1,BYDGOSKI,wyrzyski,Q6951004,43.28,0.0,5.0,3.65,4.78,WYRZYSKI,5642
-False,44349,poznanskie,Września,p-142,55,Sierakowo,fuzzy,manor,112.0,8.0,True,True,True,6286,2,64,Sierakowo,8.0,0,GNIEŹNIEŃSKI,wrzesinski,Q7511214,31.15,0.0,4.0,4.2,4.41,WRZESIŃSKI,2523
+False,41608,poznanskie,Inowrocław,p-042,65,Buczkowo,fuzzy,manor,114.0,3.0,True,True,True,2781,2,24,Buczkowo,3.0,0,NIESZAWSKI,inowroclawski,Q4983712,20.65,1.0,5.0,4.43,3.8,INOWROCŁAWSKI,1571
+False,41506,poznanskie,Grodzisk,p-040,30,Wielkawieś,exact,manor,113.0,6.0,False,True,True,4393,2,43,Wielkawieś,6.0,0,KOŚCIAŃSKI,nowotomyski,Q9372875,29.63,0.0,4.0,4.34,4.24,NOWOTOMYSKI,7675
+False,44426,poznanskie,Wyrzysk,p-144,53,Miotkówko,fuzzy,rural,113.0,0.0,True,True,False,6368,2,65,Młotkówko,8.0,1,BYDGOSKI,wyrzyski,Q6951004,43.28,0.0,5.0,3.65,4.78,WYRZYSKI,5642
+False,44351,poznanskie,Września,p-142,55,Sierakowo,fuzzy,manor,112.0,8.0,True,True,True,6286,2,64,Sierakowo,8.0,0,GNIEŹNIEŃSKI,wrzesinski,Q7511214,31.15,0.0,4.0,4.2,4.41,WRZESIŃSKI,2523
 False,40552,pomorskie,Wąbrzeźno,p-077,3,Lądy,exact,rural,108.0,7.0,True,True,False,8549,2,90,Lądy,17.0,0,LIPNOWSKI,wabrzeski,,,0.0,,3.92,,WĄBRZESKI,5273
-False,44011,poznanskie,Szubin,p-115,82,Smogorzewo,fuzzy,manor,108.0,6.0,False,True,True,5443,2,54,Smogorzewo,6.0,0,MOGILEŃSKI,szubinski,,,0.0,,4.07,,SZUBIŃSKI,9823
-False,41803,poznanskie,Jarocin,p-048,12,Orpiszewek,fuzzy,manor,105.0,6.0,False,True,True,3073,2,28,Orpiszewek,6.0,0,KROTOSZYŃSKI,jarocinski,Q7104017,20.14,0.0,1.0,5.8,4.34,JAROCIŃSKI,11970
-False,43885,poznanskie,Szubin,p-112,39,Dobieszewiec,good,rural,104.0,1.0,True,True,False,5310,2,53,Dobieszewiec,11.0,0,MOGILEŃSKI,szubinski,,,0.0,,4.44,,SZUBIŃSKI,5701
+False,44013,poznanskie,Szubin,p-115,82,Smogorzewo,fuzzy,manor,108.0,6.0,False,True,True,5443,2,54,Smogorzewo,6.0,0,MOGILEŃSKI,szubinski,,,0.0,,4.07,,SZUBIŃSKI,9823
+False,41805,poznanskie,Jarocin,p-048,12,Orpiszewek,fuzzy,manor,105.0,6.0,False,True,True,3073,2,28,Orpiszewek,6.0,0,KROTOSZYŃSKI,jarocinski,Q7104017,20.14,0.0,1.0,5.8,4.34,JAROCIŃSKI,11970
+False,43887,poznanskie,Szubin,p-112,39,Dobieszewiec,good,rural,104.0,1.0,True,True,False,5310,2,53,Dobieszewiec,11.0,0,MOGILEŃSKI,szubinski,,,0.0,,4.44,,SZUBIŃSKI,5701
 False,40310,pomorskie,Toruń,p-071,42,Stanisławka,exact,rural,103.0,17.0,False,True,True,8365,2,88,Stanisławka,17.0,0,CHEŁMIŃSKI,torunski,,,2.0,,4.89,,TORUŃSKI,678
-False,41396,poznanskie,Gostyń,p-037,50,Kokoszki,fuzzy,manor,103.0,4.0,False,True,True,2641,2,23,Kokoszki,4.0,0,ŚREMSKI,gostynski,,,0.0,,4.54,,GOSTYŃSKI,9165
-False,43005,poznanskie,Ostrzeszów,p-087,5,Siedlec,exact,rural,103.0,12.0,False,True,True,3204,2,29,Siedlec,12.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),kepinski,,,3.0,,4.19,,KĘPIŃSKI,4892
+False,41398,poznanskie,Gostyń,p-037,50,Kokoszki,fuzzy,manor,103.0,4.0,False,True,True,2641,2,23,Kokoszki,4.0,0,ŚREMSKI,gostynski,,,0.0,,4.54,,GOSTYŃSKI,9165
+False,43007,poznanskie,Ostrzeszów,p-087,5,Siedlec,exact,rural,103.0,12.0,False,True,True,3204,2,29,Siedlec,12.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),kepinski,,,3.0,,4.19,,KĘPIŃSKI,4892
 False,40792,pomorskie,Świecie,p-065,68,Grabowo,exact,manor,101.0,7.0,True,True,True,8142,2,86,Grabowo,7.0,0,STAROGARDZKI,swiecki,Q5590805,68.36,0.0,4.0,3.79,3.07,ŚWIECKI,10685
-False,42227,poznanskie,Kępno,p-052,32,Nawrotów,fuzzy,manor,100.0,4.0,False,True,True,3270,2,30,Nawrotów,4.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),kepinski,,,0.0,,4.79,,KĘPIŃSKI,11974
+False,42229,poznanskie,Kępno,p-052,32,Nawrotów,fuzzy,manor,100.0,4.0,False,True,True,3270,2,30,Nawrotów,4.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),kepinski,,,0.0,,4.79,,KĘPIŃSKI,11974
 False,39068,pomorskie,Brodnica,p-018,65,Dzierzno _,exact,manor,99.0,7.0,True,True,False,6701,2,69,Dzierzno,6.0,0,RYPIŃSKI,brodnicki,,,1.0,,3.78,,BRODNICKI,2064
 False,40432,pomorskie,Tuchola,p-075,8,Bralewnica,fuzzy,manor,98.0,7.0,False,True,True,8500,2,90,Bralewnica,7.0,0,ŚWIECKI,tucholski,Q4956056,31.03,0.0,5.0,4.14,5.18,TUCHOLSKI,6282
-False,43214,poznanskie,Pleszew,p-092,57,Janków,exact,manor,97.0,0.0,True,True,False,3045,2,27,Janków,6.0,0,KALISKI,jarocinski,Q6155015,12.91,0.0,5.0,2.96,2.96,JAROCIŃSKI,2334
-False,45242,poznanskie,Żnin,p-149,56,Pniewv,fuzzy,rural,97.0,7.0,True,False,True,6539,2,67,Pniewy,7.0,1,MOGILEŃSKI,zninski,,,0.0,,3.7,,ŻNIŃSKI,4871
+False,43216,poznanskie,Pleszew,p-092,57,Janków,exact,manor,97.0,0.0,True,True,False,3045,2,27,Janków,6.0,0,KALISKI,jarocinski,Q6155015,12.91,0.0,5.0,2.96,2.96,JAROCIŃSKI,2334
+False,45244,poznanskie,Żnin,p-149,56,Pniewv,fuzzy,rural,97.0,7.0,True,False,True,6539,2,67,Pniewy,7.0,1,MOGILEŃSKI,zninski,,,0.0,,3.7,,ŻNIŃSKI,4871
 False,40262,pomorskie,Toruń,p-070,11,Chrapice,good,rural,96.0,12.0,True,False,True,8317,2,88,Chrapice,12.0,0,CHEŁMIŃSKI,torunski,,,2.0,,3.95,,TORUŃSKI,1972
-False,41409,poznanskie,Gostyń,p-037,83,Ostrowo,exact,manor,96.0,5.0,False,True,True,2654,2,23,Ostrowo,5.0,0,ŚREMSKI,gostynski,,,0.0,,2.52,,GOSTYŃSKI,11176
-False,41833,poznanskie,Kościan,p-053,48,Dalabuszki Nowe,exact,rural,96.0,14.0,True,True,True,3333,2,31,Dalabuszki Nowe,14.0,0,GOSTYŃSKI,koscianski,,,3.0,,4.9,,KOŚCIAŃSKI,47
-False,44686,poznanskie,Wągrowiec,p-132,43,Jęlęń,fuzzy,manor,96.0,5.0,True,False,True,6003,2,61,Jeleń,5.0,0,GNIEŹNIEŃSKI,wagrowiecki,Q30910653,41.49,0.0,3.0,3.51,4.1,WĄGROWIECKI,1743
+False,41411,poznanskie,Gostyń,p-037,83,Ostrowo,exact,manor,96.0,5.0,False,True,True,2654,2,23,Ostrowo,5.0,0,ŚREMSKI,gostynski,,,0.0,,2.52,,GOSTYŃSKI,11176
+False,41835,poznanskie,Kościan,p-053,48,Dalabuszki Nowe,exact,rural,96.0,14.0,True,True,True,3333,2,31,Dalabuszki Nowe,14.0,0,GOSTYŃSKI,koscianski,,,3.0,,4.9,,KOŚCIAŃSKI,47
+False,44688,poznanskie,Wągrowiec,p-132,43,Jęlęń,fuzzy,manor,96.0,5.0,True,False,True,6003,2,61,Jeleń,5.0,0,GNIEŹNIEŃSKI,wagrowiecki,Q30910653,41.49,0.0,3.0,3.51,4.1,WĄGROWIECKI,1743
 False,38978,pomorskie,Brodnica,p-016,6,Adamowo,exact,rural,94.0,16.0,False,True,True,6613,2,68,Adamowo,16.0,0,MŁAWSKI,brodnicki,Q4680210,56.78,0.0,3.0,2.73,5.5,BRODNICKI,11352
-False,44135,poznanskie,Witkowo,p-136,40,Miroszka,fuzzy,manor,92.0,5.0,True,False,True,2495,2,21,Miroszka,5.0,0,ŚREDZKI,gnieznienski,Q2700419,40.69,0.0,4.0,3.32,3.64,GNIEŹNIEŃSKI,27051
-False,41662,poznanskie,Inowrocław,p-044,16,Rąbinek,fuzzy,manor,88.0,4.0,True,True,True,2835,2,25,Rąbinek,4.0,0,INOWROCŁAW (MIASTO),inowroclawski,,,5.0,,3.43,,INOWROCŁAWSKI,910
-False,42829,poznanskie,Oborniki,p-077,26,Chlebowo,fuzzy,manor,87.0,8.0,True,False,True,4517,2,44,Chlebowo,8.0,0,POZNAŃSKI,obornicki,Q597153,24.2,1.0,5.0,3.64,5.88,OBORNICKI,1398
-False,45053,poznanskie,Środa,p-125,33,Marianowo,good,rural,86.0,0.0,True,True,False,5509,2,55,Marjanowo,11.0,1,GNIEŹNIEŃSKI,sredzki,,,0.0,,3.51,,ŚREDZKI,6214
+False,44137,poznanskie,Witkowo,p-136,40,Miroszka,fuzzy,manor,92.0,5.0,True,False,True,2495,2,21,Miroszka,5.0,0,ŚREDZKI,gnieznienski,Q2700419,40.69,0.0,4.0,3.32,3.64,GNIEŹNIEŃSKI,27051
+False,41664,poznanskie,Inowrocław,p-044,16,Rąbinek,fuzzy,manor,88.0,4.0,True,True,True,2835,2,25,Rąbinek,4.0,0,INOWROCŁAW (MIASTO),inowroclawski,,,5.0,,3.43,,INOWROCŁAWSKI,910
+False,42831,poznanskie,Oborniki,p-077,26,Chlebowo,fuzzy,manor,87.0,8.0,True,False,True,4517,2,44,Chlebowo,8.0,0,POZNAŃSKI,obornicki,Q597153,24.2,1.0,5.0,3.64,5.88,OBORNICKI,1398
+False,45055,poznanskie,Środa,p-125,33,Marianowo,good,rural,86.0,0.0,True,True,False,5509,2,55,Marjanowo,11.0,1,GNIEŹNIEŃSKI,sredzki,,,0.0,,3.51,,ŚREDZKI,6214
 False,40367,pomorskie,Toruń,p-073,32,Szerokie,good,manor,85.0,9.0,False,True,True,8422,2,89,Szerokie,9.0,0,NIESZAWSKI,torunski,,,0.0,,4.62,,TORUŃSKI,8848
-False,42388,poznanskie,Międzychód,p-065,0,Dąbrowa,exact,rural,84.0,10.0,True,True,True,3848,2,37,Dąbrowo,10.0,1,SZAMOTULSKI,miedzychodzki,,,0.0,,4.25,,MIĘDZYCHODZKI,5912
-False,43955,poznanskie,Szubin,p-114,39,Wałownica,exact,rural,84.0,21.0,False,True,True,5391,2,54,Wałownica,21.0,0,BYDGOSKI,szubinski,,,3.0,,4.81,,SZUBIŃSKI,619
+False,42390,poznanskie,Międzychód,p-065,0,Dąbrowa,exact,rural,84.0,10.0,True,True,True,3848,2,37,Dąbrowo,10.0,1,SZAMOTULSKI,miedzychodzki,,,0.0,,4.25,,MIĘDZYCHODZKI,5912
+False,43957,poznanskie,Szubin,p-114,39,Wałownica,exact,rural,84.0,21.0,False,True,True,5391,2,54,Wałownica,21.0,0,BYDGOSKI,szubinski,,,3.0,,4.81,,SZUBIŃSKI,619
 False,13642,krakowskie,Bochnia,p-020,53,Popędzyna,exact,rural,83.0,16.0,False,True,True,9208,3,15,Popędzyna,16.0,0,PIŃCZOWSKI,bochenski,Q7229860,0.78,3.0,3.0,3.25,3.9,BOCHEŃSKI,46
-False,41464,poznanskie,Grodzisk,p-039,23,Stociniec,fuzzy,rural,81.0,0.0,True,True,False,4312,2,42,Słociniec,12.0,1,POZNAŃSKI,nowotomyski,,,0.0,,2.89,,NOWOTOMYSKI,13897
-False,41339,poznanskie,Gostyń,p-036,3,Ostrowo,exact,rural,80.0,10.0,True,True,True,2580,2,22,Ostrowo,10.0,0,ŚREMSKI,gostynski,places-poland:25056,14.27,0.0,3.0,2.52,4.47,GOSTYŃSKI,11176
-False,42832,poznanskie,Oborniki,p-077,29,Cieśle,fuzzy,manor,79.0,4.0,True,True,True,4519,2,44,Cieśle,4.0,0,CHODZIESKI,obornicki,Q288734,28.79,0.0,2.0,6.04,4.3,OBORNICKI,11860
-False,42827,poznanskie,Oborniki,p-077,24,Boruszyn,exact,manor,77.0,6.0,True,False,True,4514,2,44,Boruszyn,6.0,0,CZARNKOWSKI,obornicki,,,5.0,,7.69,,OBORNICKI,2691
+False,41466,poznanskie,Grodzisk,p-039,23,Stociniec,fuzzy,rural,81.0,0.0,True,True,False,4312,2,42,Słociniec,12.0,1,POZNAŃSKI,nowotomyski,,,0.0,,2.89,,NOWOTOMYSKI,13897
+False,41341,poznanskie,Gostyń,p-036,3,Ostrowo,exact,rural,80.0,10.0,True,True,True,2580,2,22,Ostrowo,10.0,0,ŚREMSKI,gostynski,places-poland:25056,14.27,0.0,3.0,2.52,4.47,GOSTYŃSKI,11176
+False,42834,poznanskie,Oborniki,p-077,29,Cieśle,fuzzy,manor,79.0,4.0,True,True,True,4519,2,44,Cieśle,4.0,0,CHODZIESKI,obornicki,Q288734,28.79,0.0,2.0,6.04,4.3,OBORNICKI,11860
+False,42829,poznanskie,Oborniki,p-077,24,Boruszyn,exact,manor,77.0,6.0,True,False,True,4514,2,44,Boruszyn,6.0,0,CZARNKOWSKI,obornicki,,,5.0,,7.69,,OBORNICKI,2691
 False,39199,pomorskie,Chełmno,p-022,74,Pień,fuzzy,manor,74.0,7.0,False,True,True,6855,2,71,Pień,7.0,0,WĄBRZESKI,chelminski,Q7193144,47.45,0.0,3.0,3.25,3.77,CHEŁMIŃSKI,3312
-False,44542,poznanskie,Wągrowiec,p-129,9,Budziejewko,fuzzy,rural,73.0,0.0,True,True,False,5848,2,59,Budziejewko,9.0,0,OBORNICKI,wagrowiecki,Q4985291,17.57,1.0,5.0,3.24,3.97,WĄGROWIECKI,2297
-False,41628,poznanskie,Inowrocław,p-043,39,Kobelniki,fuzzy,manor,72.0,3.0,True,True,True,2802,2,25,Kobelniki,3.0,0,MOGILEŃSKI,inowroclawski,Q6424361,29.96,0.0,5.0,3.0,3.34,INOWROCŁAWSKI,5826
+False,44544,poznanskie,Wągrowiec,p-129,9,Budziejewko,fuzzy,rural,73.0,0.0,True,True,False,5848,2,59,Budziejewko,9.0,0,OBORNICKI,wagrowiecki,Q4985291,17.57,1.0,5.0,3.24,3.97,WĄGROWIECKI,2297
+False,41630,poznanskie,Inowrocław,p-043,39,Kobelniki,fuzzy,manor,72.0,3.0,True,True,True,2802,2,25,Kobelniki,3.0,0,MOGILEŃSKI,inowroclawski,Q6424361,29.96,0.0,5.0,3.0,3.34,INOWROCŁAWSKI,5826
 False,39807,pomorskie,Kościerzyna,p-047,29,Małary,exact,manor,71.0,5.0,False,True,True,7509,2,78,Malary,5.0,0,TCZEWSKI,koscierski,Q932063,17.83,0.0,5.0,5.16,5.49,KOŚCIERSKI,5793
-False,44790,poznanskie,Śmigiel,p-117,71,Suleiewo,exact,rural,71.0,15.0,False,True,True,3439,2,32,Sulejewo,15.0,1,LESZCZYŃSKI,koscianski,,,4.0,,3.15,,KOŚCIAŃSKI,532
-False,41321,poznanskie,Gostyń,p-035,54,Kokoszki,fuzzy,rural,70.0,13.0,True,True,True,2561,2,22,Kokoszki,13.0,0,ŚREMSKI,gostynski,,,0.0,,4.54,,GOSTYŃSKI,9165
-False,42597,poznanskie,Mogilno,p-071,26,Święte,good,manor,70.0,5.0,True,True,True,4195,2,40,Święte,5.0,0,KONIŃSKI,mogilenski,,,1.0,,3.97,,MOGILEŃSKI,711
+False,44792,poznanskie,Śmigiel,p-117,71,Suleiewo,exact,rural,71.0,15.0,False,True,True,3439,2,32,Sulejewo,15.0,1,LESZCZYŃSKI,koscianski,,,4.0,,3.15,,KOŚCIAŃSKI,532
+False,41323,poznanskie,Gostyń,p-035,54,Kokoszki,fuzzy,rural,70.0,13.0,True,True,True,2561,2,22,Kokoszki,13.0,0,ŚREMSKI,gostynski,,,0.0,,4.54,,GOSTYŃSKI,9165
+False,42599,poznanskie,Mogilno,p-071,26,Święte,good,manor,70.0,5.0,True,True,True,4195,2,40,Święte,5.0,0,KONIŃSKI,mogilenski,,,1.0,,3.97,,MOGILEŃSKI,711
 False,39192,pomorskie,Chełmno,p-022,52,Łvniec,fuzzy,manor,69.0,5.0,False,True,True,6845,2,71,Łyniec,5.0,1,WĄBRZESKI,chelminski,,,0.0,,3.56,,CHEŁMIŃSKI,11406
 False,39493,pomorskie,Grudziądz,p-034,11,Pieńki Królewskie,good,rural,69.0,12.0,False,True,True,7147,2,74,Pieńki Królewskie,12.0,0,LUBAWSKI,grudziadzki,Q7193166,45.49,0.0,1.0,4.98,2.68,GRUDZIĄDZKI,11302
 False,40795,pomorskie,Świecie,p-065,80,Jarzębieniec,fuzzy,manor,69.0,4.0,True,True,True,8146,2,86,Jarzębicniec,4.0,1,GRUDZIĄDZKI,swiecki,,,0.0,,3.65,,ŚWIECKI,11240
 False,41102,poznanskie,Chodzież,p-029,85,Wilanowiec,fuzzy,manor,69.0,5.0,False,True,True,2223,2,18,Wilanowiec,5.0,0,WĄGROWIECKI,chodzieski,,,0.0,,4.4,,CHODZIESKI,10464
-False,41633,poznanskie,Inowrocław,p-043,54,Kruśliwiec,fuzzy,manor,69.0,5.0,False,True,True,2807,2,25,Kruśliwiec,5.0,0,MOGILEŃSKI,inowroclawski,,,0.0,,4.75,,INOWROCŁAWSKI,1413
-False,41342,poznanskie,Gostyń,p-036,6,Pijanowice,fuzzy,rural,68.0,8.0,True,False,True,2583,2,22,Pi janowice,8.0,0,LESZCZYŃSKI,gostynski,,,0.0,,5.22,,GOSTYŃSKI,4608
-False,43592,poznanskie,Rawicz,p-103,19,Zawada,exact,manor,68.0,8.0,True,True,False,5122,2,51,Zawada,6.0,0,GOSTYŃSKI,rawicki,,,0.0,,4.92,,RAWICKI,4228
-False,44869,poznanskie,Śrem,p-120,33,Góra,exact,rural,67.0,9.0,True,True,True,5684,2,57,Góra,9.0,0,JAROCIŃSKI,sremski,,,0.0,,4.93,,ŚREMSKI,3222
+False,41635,poznanskie,Inowrocław,p-043,54,Kruśliwiec,fuzzy,manor,69.0,5.0,False,True,True,2807,2,25,Kruśliwiec,5.0,0,MOGILEŃSKI,inowroclawski,,,0.0,,4.75,,INOWROCŁAWSKI,1413
+False,41344,poznanskie,Gostyń,p-036,6,Pijanowice,fuzzy,rural,68.0,8.0,True,False,True,2583,2,22,Pi janowice,8.0,0,LESZCZYŃSKI,gostynski,,,0.0,,5.22,,GOSTYŃSKI,4608
+False,43594,poznanskie,Rawicz,p-103,19,Zawada,exact,manor,68.0,8.0,True,True,False,5122,2,51,Zawada,6.0,0,GOSTYŃSKI,rawicki,,,0.0,,4.92,,RAWICKI,4228
+False,44871,poznanskie,Śrem,p-120,33,Góra,exact,rural,67.0,9.0,True,True,True,5684,2,57,Góra,9.0,0,JAROCIŃSKI,sremski,,,0.0,,4.93,,ŚREMSKI,3222
 False,40703,pomorskie,Świecie,p-063,9,Małe Zajączkowo,fuzzy,rural,66.0,0.0,True,True,False,8050,2,84,Małe Zajączkuwo,7.0,1,TUCHOLSKI,swiecki,,,2.0,,4.26,,ŚWIECKI,4493
-False,44669,poznanskie,Wągrowiec,p-132,1,Bobrowniki,fuzzy,manor,66.0,4.0,False,True,True,5988,2,61,Bobrowniki,4.0,0,CHODZIESKI,wagrowiecki,Q3885094,25.73,0.0,5.0,3.22,4.33,WĄGROWIECKI,3775
-False,42586,poznanskie,Mogilno,p-071,7,Podgaj,good,manor,64.0,3.0,True,False,True,4173,2,40,Podgaj,3.0,0,ŻNIŃSKI,mogilenski,,,0.0,,4.88,,MOGILEŃSKI,7043
-False,43670,poznanskie,Strzelno,p-106,15,Jurkowo,fuzzy,manor,64.0,4.0,True,False,True,4137,2,40,Jurkowo,4.0,0,KONIŃSKI,mogilenski,,,2.0,,3.02,,MOGILEŃSKI,701
-False,44063,poznanskie,Witkowo,p-134,60,Lipki,fuzzy,rural,64.0,6.0,True,True,True,2362,2,20,Lipki,6.0,0,WRZESIŃSKI,gnieznienski,,,0.0,,2.83,,GNIEŹNIEŃSKI,20487
+False,44671,poznanskie,Wągrowiec,p-132,1,Bobrowniki,fuzzy,manor,66.0,4.0,False,True,True,5988,2,61,Bobrowniki,4.0,0,CHODZIESKI,wagrowiecki,Q3885094,25.73,0.0,5.0,3.22,4.33,WĄGROWIECKI,3775
+False,42588,poznanskie,Mogilno,p-071,7,Podgaj,good,manor,64.0,3.0,True,False,True,4173,2,40,Podgaj,3.0,0,ŻNIŃSKI,mogilenski,,,0.0,,4.88,,MOGILEŃSKI,7043
+False,43672,poznanskie,Strzelno,p-106,15,Jurkowo,fuzzy,manor,64.0,4.0,True,False,True,4137,2,40,Jurkowo,4.0,0,KONIŃSKI,mogilenski,,,2.0,,3.02,,MOGILEŃSKI,701
+False,44065,poznanskie,Witkowo,p-134,60,Lipki,fuzzy,rural,64.0,6.0,True,True,True,2362,2,20,Lipki,6.0,0,WRZESIŃSKI,gnieznienski,,,0.0,,2.83,,GNIEŹNIEŃSKI,20487
 False,39938,pomorskie,Lubawa,p-051,70,Ruda,exact,manor,62.0,5.0,True,False,True,7638,2,80,Ruda,5.0,0,BRODNICKI,lubawski,,,0.0,,6.33,,LUBAWSKI,9486
-False,43889,poznanskie,Szubin,p-112,46,Gadka,fuzzy,rural,62.0,8.0,True,True,True,5314,2,53,Gadka,8.0,0,BYDGOSKI,szubinski,,,0.0,,4.09,,SZUBIŃSKI,9211
-False,44089,poznanskie,Witkowo,p-135,24,Przyborówko,fuzzy,rural,61.0,7.0,True,True,True,2401,2,20,Przyborówko,7.0,0,POZNAŃSKI,gnieznienski,,,0.0,,2.82,,GNIEŹNIEŃSKI,1920
+False,43891,poznanskie,Szubin,p-112,46,Gadka,fuzzy,rural,62.0,8.0,True,True,True,5314,2,53,Gadka,8.0,0,BYDGOSKI,szubinski,,,0.0,,4.09,,SZUBIŃSKI,9211
+False,44091,poznanskie,Witkowo,p-135,24,Przyborówko,fuzzy,rural,61.0,7.0,True,True,True,2401,2,20,Przyborówko,7.0,0,POZNAŃSKI,gnieznienski,,,0.0,,2.82,,GNIEŹNIEŃSKI,1920
 False,40439,pomorskie,Tuchola,p-075,45,Lubierzyn,fuzzy,manor,60.0,3.0,False,True,True,8506,2,90,Lnbierzyn,3.0,1,ŚWIECKI,tucholski,,,0.0,,4.55,,TUCHOLSKI,7764
 False,40615,pomorskie,Wąbrzeźno,p-078,68,Owieczkowo,fuzzy,manor,60.0,4.0,True,True,True,8616,2,91,Owieczkowo,4.0,0,LIPNOWSKI,wabrzeski,,,0.0,,3.46,,WĄBRZESKI,11669
 False,38994,pomorskie,Brodnica,p-016,30,Frydrychowo,exact,rural,59.0,6.0,True,True,True,6627,2,68,Frydrychowo,6.0,0,WĄBRZESKI,brodnicki,,,0.0,,3.73,,BRODNICKI,8900
 False,39410,pomorskie,Gniew,p-031,14,Kramrowo,good,rural,59.0,5.0,True,False,True,8218,2,86,Kjamrowo,5.0,1,KOŚCIERSKI,tczewski,,,0.0,,3.35,,TCZEWSKI,5056
-False,41517,poznanskie,Inowrocław,p-040,60,Bronimierz Wielki,exact,rural,56.0,10.0,False,True,True,2684,2,23,Bronimierz Wielki,10.0,0,BYDGOSKI,inowroclawski,,,3.0,,3.96,,INOWROCŁAWSKI,441
-False,43300,poznanskie,Poznań,p-095,40,Pomarzanki,fuzzy,rural,56.0,4.0,False,True,True,4862,2,48,Pomarzanki,4.0,0,POZNAŃ (MIASTO),poznanski,,,4.0,,3.51,,POZNAŃSKI,2338
-False,44651,poznanskie,Wągrowiec,p-131,49,Srebrnagóra,exact,rural,56.0,8.0,True,True,True,5967,2,60,Srebrnagóra,8.0,0,ŻNIŃSKI,wagrowiecki,,,2.0,,3.16,,WĄGROWIECKI,1095
+False,41519,poznanskie,Inowrocław,p-040,60,Bronimierz Wielki,exact,rural,56.0,10.0,False,True,True,2684,2,23,Bronimierz Wielki,10.0,0,BYDGOSKI,inowroclawski,,,3.0,,3.96,,INOWROCŁAWSKI,441
+False,43302,poznanskie,Poznań,p-095,40,Pomarzanki,fuzzy,rural,56.0,4.0,False,True,True,4862,2,48,Pomarzanki,4.0,0,POZNAŃ (MIASTO),poznanski,,,4.0,,3.51,,POZNAŃSKI,2338
+False,44653,poznanskie,Wągrowiec,p-131,49,Srebrnagóra,exact,rural,56.0,8.0,True,True,True,5967,2,60,Srebrnagóra,8.0,0,ŻNIŃSKI,wagrowiecki,,,2.0,,3.16,,WĄGROWIECKI,1095
 False,39167,pomorskie,Chełmno,p-021,56,Wielka Kępa,fuzzy,rural,55.0,0.0,True,True,False,6813,2,71,Wielka Kępa,7.0,0,ŚWIECKI,chelminski,places-poland:37907,26.54,0.0,2.0,3.58,3.22,CHEŁMIŃSKI,3259
 False,40550,pomorskie,Wąbrzeźno,p-077,1,Kujawa,exact,rural,55.0,38.0,True,True,False,8547,2,90,Kujawa,8.0,0,BRODNICKI,wabrzeski,,,0.0,,5.25,,WĄBRZESKI,4129
-False,45068,poznanskie,Środa,p-125,60,Pierzchnica,good,rural,55.0,0.0,True,True,False,5524,2,55,Pierzchnica,7.0,0,ŚREMSKI,sredzki,places-poland:26137,16.39,1.0,5.0,4.0,3.37,ŚREDZKI,1462
+False,45070,poznanskie,Środa,p-125,60,Pierzchnica,good,rural,55.0,0.0,True,True,False,5524,2,55,Pierzchnica,7.0,0,ŚREMSKI,sredzki,places-poland:26137,16.39,1.0,5.0,4.0,3.37,ŚREDZKI,1462
 False,40974,poznanskie,Bydgoszcz,p-025,80,Miedzyń,exact,manor,54.0,4.0,True,True,True,2094,2,17,Miedzyn,4.0,0,BYDGOSZCZ (MIASTO),bydgoski,Q28676867,14.63,5.0,5.0,6.46,3.22,BYDGOSKI,438
-False,44538,poznanskie,Wągrowiec,p-129,1,Brzeskowo,good,rural,54.0,6.0,True,True,True,5844,2,59,Brzeskowo,6.0,0,WYRZYSKI,wagrowiecki,,,0.0,,3.53,,WĄGROWIECKI,8936
-False,45279,poznanskie,Żnin,p-150,55,Gołąbki,exact,manor,54.0,10.0,True,False,True,6584,2,68,Gołąbki,10.0,0,MOGILEŃSKI,zninski,Q5590385,5.57,3.0,4.0,4.02,4.31,ŻNIŃSKI,293
+False,44540,poznanskie,Wągrowiec,p-129,1,Brzeskowo,good,rural,54.0,6.0,True,True,True,5844,2,59,Brzeskowo,6.0,0,WYRZYSKI,wagrowiecki,,,0.0,,3.53,,WĄGROWIECKI,8936
+False,45281,poznanskie,Żnin,p-150,55,Gołąbki,exact,manor,54.0,10.0,True,False,True,6584,2,68,Gołąbki,10.0,0,MOGILEŃSKI,zninski,Q5590385,5.57,3.0,4.0,4.02,4.31,ŻNIŃSKI,293
 False,41090,poznanskie,Chodzież,p-029,40,Nowebudy,exact,manor,51.0,4.0,False,True,True,2211,2,18,Nowebudy,4.0,0,WĄGROWIECKI,chodzieski,,,0.0,,4.46,,CHODZIESKI,5204
-False,44539,poznanskie,Wągrowiec,p-129,2,Brzezinko,good,rural,51.0,8.0,True,True,True,5845,2,59,Brzezinko,8.0,0,OBORNICKI,wagrowiecki,,,1.0,,3.54,,WĄGROWIECKI,2415
-False,44546,poznanskie,Wągrowiec,p-129,15,Chociszewko,fuzzy,rural,50.0,8.0,False,True,True,5852,2,59,Cbociszewko,8.0,1,OBORNICKI,wagrowiecki,,,0.0,,4.99,,WĄGROWIECKI,7272
-False,44027,poznanskie,Szubin,p-116,49,Żdziersko,fuzzy,manor,49.0,2.0,False,True,True,5462,2,55,Zdziersko,2.0,0,ŻNIŃSKI,szubinski,,,1.0,,2.77,,SZUBIŃSKI,903
-False,44056,poznanskie,Witkowo,p-134,48,Jaworowo,good,rural,49.0,6.0,True,False,True,2345,2,20,Jaworowo,6.0,0,WĄGROWIECKI,gnieznienski,Q6166172,42.15,0.0,3.0,2.71,3.07,GNIEŹNIEŃSKI,2238
+False,44541,poznanskie,Wągrowiec,p-129,2,Brzezinko,good,rural,51.0,8.0,True,True,True,5845,2,59,Brzezinko,8.0,0,OBORNICKI,wagrowiecki,,,1.0,,3.54,,WĄGROWIECKI,2415
+False,44548,poznanskie,Wągrowiec,p-129,15,Chociszewko,fuzzy,rural,50.0,8.0,False,True,True,5852,2,59,Cbociszewko,8.0,1,OBORNICKI,wagrowiecki,,,0.0,,4.99,,WĄGROWIECKI,7272
+False,44029,poznanskie,Szubin,p-116,49,Żdziersko,fuzzy,manor,49.0,2.0,False,True,True,5462,2,55,Zdziersko,2.0,0,ŻNIŃSKI,szubinski,,,1.0,,2.77,,SZUBIŃSKI,903
+False,44058,poznanskie,Witkowo,p-134,48,Jaworowo,good,rural,49.0,6.0,True,False,True,2345,2,20,Jaworowo,6.0,0,WĄGROWIECKI,gnieznienski,Q6166172,42.15,0.0,3.0,2.71,3.07,GNIEŹNIEŃSKI,2238
 False,39035,pomorskie,Brodnica,p-017,75,Sosno Królewskie,good,rural,47.0,5.0,True,True,True,6671,2,69,Sosno Królewskie,5.0,0,GRUDZIĄDZKI,brodnicki,,,0.0,,3.13,,BRODNICKI,6871
 False,40327,pomorskie,Toruń,p-071,79,Borek,fuzzy,manor,47.0,3.0,False,True,True,8379,2,88,Borek,3.0,0,CHEŁMIŃSKI,torunski,Q4944879,11.88,0.0,4.0,3.27,4.77,TORUŃSKI,5647
 False,39135,pomorskie,Chełmno,p-021,8,Mała Kępa,fuzzy,rural,46.0,7.0,True,True,True,6777,2,70,Mata Kępa,7.0,1,ŚWIECKI,chelminski,,,0.0,,4.0,,CHEŁMIŃSKI,5771
-False,44237,poznanskie,Wolsztyn,p-139,11,Dąbrówka,exact,manor,45.0,3.0,False,True,True,6136,2,62,Dąbrówka,3.0,0,NOWOTOMYSKI,wolsztynski,,,0.0,,9.17,,WOLSZTYŃSKI,10887
-False,43931,poznanskie,Szubin,p-113,75,Połętowo,fuzzy,rural,44.0,5.0,False,True,True,5367,2,54,Połętowo,5.0,0,ŻNIŃSKI,szubinski,,,0.0,,3.25,,SZUBIŃSKI,7174
-False,44623,poznanskie,Wągrowiec,p-130,78,Pomarzanki,good,rural,41.0,4.0,False,True,True,5939,2,60,Pomarzanki,4.0,0,GNIEŹNIEŃSKI,wagrowiecki,Q7227221,1.82,2.0,3.0,3.76,2.88,WĄGROWIECKI,796
-False,43038,poznanskie,Ostrzeszów,p-088,52,Wielowieś,exact,manor,39.0,5.0,True,False,True,3304,2,30,Wielowieś,5.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),kepinski,,,0.0,,4.01,,KĘPIŃSKI,7031
-False,42335,poznanskie,Leszno,p-063,12,Bielawy,exact,manor,38.0,3.0,False,True,True,3797,2,36,Bielawy,3.0,0,KOŚCIAŃSKI,leszczynski,Q9171225,35.35,0.0,5.0,3.76,4.34,LESZCZYŃSKI,8667
-False,42834,poznanskie,Oborniki,p-077,35,Dołęga,fuzzy,manor,36.0,6.0,False,True,True,4521,2,44,Dołęga,6.0,0,POZNAŃSKI,obornicki,Q16541095,25.74,1.0,5.0,4.17,3.7,OBORNICKI,3014
-False,43558,poznanskie,Rawicz,p-102,1,Zawada,exact,rural,35.0,7.0,True,True,True,5075,2,50,Zawada,7.0,0,GOSTYŃSKI,rawicki,places-poland:41629,12.06,0.0,2.0,4.92,5.07,RAWICKI,4228
+False,44239,poznanskie,Wolsztyn,p-139,11,Dąbrówka,exact,manor,45.0,3.0,False,True,True,6136,2,62,Dąbrówka,3.0,0,NOWOTOMYSKI,wolsztynski,,,0.0,,9.17,,WOLSZTYŃSKI,10887
+False,43933,poznanskie,Szubin,p-113,75,Połętowo,fuzzy,rural,44.0,5.0,False,True,True,5367,2,54,Połętowo,5.0,0,ŻNIŃSKI,szubinski,,,0.0,,3.25,,SZUBIŃSKI,7174
+False,44625,poznanskie,Wągrowiec,p-130,78,Pomarzanki,good,rural,41.0,4.0,False,True,True,5939,2,60,Pomarzanki,4.0,0,GNIEŹNIEŃSKI,wagrowiecki,Q7227221,1.82,2.0,3.0,3.76,2.88,WĄGROWIECKI,796
+False,43040,poznanskie,Ostrzeszów,p-088,52,Wielowieś,exact,manor,39.0,5.0,True,False,True,3304,2,30,Wielowieś,5.0,0,OSTROWSKI (OSTRÓW WIELKOPOLSKI),kepinski,,,0.0,,4.01,,KĘPIŃSKI,7031
+False,42337,poznanskie,Leszno,p-063,12,Bielawy,exact,manor,38.0,3.0,False,True,True,3797,2,36,Bielawy,3.0,0,KOŚCIAŃSKI,leszczynski,Q9171225,35.35,0.0,5.0,3.76,4.34,LESZCZYŃSKI,8667
+False,42836,poznanskie,Oborniki,p-077,35,Dołęga,fuzzy,manor,36.0,6.0,False,True,True,4521,2,44,Dołęga,6.0,0,POZNAŃSKI,obornicki,Q16541095,25.74,1.0,5.0,4.17,3.7,OBORNICKI,3014
+False,43560,poznanskie,Rawicz,p-102,1,Zawada,exact,rural,35.0,7.0,True,True,True,5075,2,50,Zawada,7.0,0,GOSTYŃSKI,rawicki,places-poland:41629,12.06,0.0,2.0,4.92,5.07,RAWICKI,4228
 False,39391,pomorskie,Działdowo,p-030,51,Wesołowo,exact,manor,31.0,4.0,False,True,True,7098,2,74,W esołowo,4.0,0,LUBAWSKI,dzialdowski,,,0.0,,5.14,,DZIAŁDOWSKI,300
-False,41161,poznanskie,Czarnków,p-031,56,Maciejowo,fuzzy,manor,29.0,2.0,True,True,True,2289,2,19,Maciejowo,2.0,0,SZAMOTULSKI,czarnkowski,,,0.0,,3.82,,CZARNKOWSKI,9508
-False,43261,poznanskie,Poznań,p-094,30,Głębocko *,exact,rural,28.0,3.0,False,True,True,4789,2,47,Głębocko,3.0,0,OBORNICKI,poznanski,,,0.0,,3.47,,POZNAŃSKI,4707
-False,42838,poznanskie,Oborniki,p-077,44,Jaracz-Młyn,fuzzy,manor,27.0,3.0,True,True,True,4525,2,44,Jaracz Młyn,3.0,0,SZAMOTULSKI,obornicki,,,0.0,,4.0,,OBORNICKI,5915
-False,42860,poznanskie,Oborniki,p-078,43,Rożnowo-Młyn,fuzzy,manor,27.0,2.0,False,True,True,4548,2,44,Rożnowo-Młyn,2.0,0,POZNAŃSKI,obornicki,,,0.0,,3.78,,OBORNICKI,6403
-False,43168,poznanskie,Pleszew,p-091,54,Pawłów,good,rural,27.0,4.0,False,True,True,2956,2,26,Pawłów,4.0,0,KALISKI,jarocinski,,,1.0,,5.73,,JAROCIŃSKI,3656
-False,44309,poznanskie,Września,p-141,42,Zberki,fuzzy,rural,25.0,3.0,True,True,True,6235,2,63,Zberki,3.0,0,JAROCIŃSKI,wrzesinski,,,0.0,,3.68,,WRZESIŃSKI,8839
-False,43297,poznanskie,Poznań,p-095,37,Podarzewice,fuzzy,rural,23.0,3.0,False,True,True,4858,2,48,Podarzewice,3.0,0,ŚREMSKI,poznanski,,,3.0,,3.39,,POZNAŃSKI,919
-False,44529,poznanskie,Wyrzysk,p-147,77,Zawada,exact,manor,22.0,2.0,True,False,True,6475,2,67,Zawada,2.0,0,BYDGOSKI,wyrzyski,,,0.0,,2.65,,WYRZYSKI,4149
-False,43320,poznanskie,Poznań,p-095,74,Sypniewo,fuzzy,rural,21.0,3.0,True,False,True,4898,2,48,Sypniewo,3.0,0,ŚREMSKI,poznanski,,,1.0,,4.73,,POZNAŃSKI,1614
-False,41162,poznanskie,Czarnków,p-031,57,Marunówko,fuzzy,manor,18.0,3.0,True,True,True,2290,2,19,Marunówko,3.0,0,OBORNICKI,czarnkowski,Q11770833,19.29,3.0,2.0,6.92,4.98,CZARNKOWSKI,153
-False,43299,poznanskie,Poznań,p-095,39,Podgłębokie,fuzzy,rural,12.0,2.0,True,False,True,4860,2,48,Podgłębokie,2.0,0,GNIEŹNIEŃSKI,poznanski,,,2.0,,3.76,,POZNAŃSKI,2887
+False,41163,poznanskie,Czarnków,p-031,56,Maciejowo,fuzzy,manor,29.0,2.0,True,True,True,2289,2,19,Maciejowo,2.0,0,SZAMOTULSKI,czarnkowski,,,0.0,,3.82,,CZARNKOWSKI,9508
+False,43263,poznanskie,Poznań,p-094,30,Głębocko *,exact,rural,28.0,3.0,False,True,True,4789,2,47,Głębocko,3.0,0,OBORNICKI,poznanski,,,0.0,,3.47,,POZNAŃSKI,4707
+False,42840,poznanskie,Oborniki,p-077,44,Jaracz-Młyn,fuzzy,manor,27.0,3.0,True,True,True,4525,2,44,Jaracz Młyn,3.0,0,SZAMOTULSKI,obornicki,,,0.0,,4.0,,OBORNICKI,5915
+False,42862,poznanskie,Oborniki,p-078,43,Rożnowo-Młyn,fuzzy,manor,27.0,2.0,False,True,True,4548,2,44,Rożnowo-Młyn,2.0,0,POZNAŃSKI,obornicki,,,0.0,,3.78,,OBORNICKI,6403
+False,43170,poznanskie,Pleszew,p-091,54,Pawłów,good,rural,27.0,4.0,False,True,True,2956,2,26,Pawłów,4.0,0,KALISKI,jarocinski,,,1.0,,5.73,,JAROCIŃSKI,3656
+False,44311,poznanskie,Września,p-141,42,Zberki,fuzzy,rural,25.0,3.0,True,True,True,6235,2,63,Zberki,3.0,0,JAROCIŃSKI,wrzesinski,,,0.0,,3.68,,WRZESIŃSKI,8839
+False,43299,poznanskie,Poznań,p-095,37,Podarzewice,fuzzy,rural,23.0,3.0,False,True,True,4858,2,48,Podarzewice,3.0,0,ŚREMSKI,poznanski,,,3.0,,3.39,,POZNAŃSKI,919
+False,44531,poznanskie,Wyrzysk,p-147,77,Zawada,exact,manor,22.0,2.0,True,False,True,6475,2,67,Zawada,2.0,0,BYDGOSKI,wyrzyski,,,0.0,,2.65,,WYRZYSKI,4149
+False,43322,poznanskie,Poznań,p-095,74,Sypniewo,fuzzy,rural,21.0,3.0,True,False,True,4898,2,48,Sypniewo,3.0,0,ŚREMSKI,poznanski,,,1.0,,4.73,,POZNAŃSKI,1614
+False,41164,poznanskie,Czarnków,p-031,57,Marunówko,fuzzy,manor,18.0,3.0,True,True,True,2290,2,19,Marunówko,3.0,0,OBORNICKI,czarnkowski,Q11770833,19.29,3.0,2.0,6.88,4.98,CZARNKOWSKI,153
+False,43301,poznanskie,Poznań,p-095,39,Podgłębokie,fuzzy,rural,12.0,2.0,True,False,True,4860,2,48,Podgłębokie,2.0,0,GNIEŹNIEŃSKI,poznanski,,,2.0,,3.76,,POZNAŃSKI,2887
 False,40787,pomorskie,Świecie,p-065,55,Dzikowo,fuzzy,manor,6.0,1.0,False,True,True,8138,2,85,Dzikowo,1.0,0,CHEŁMIŃSKI,swiecki,,,0.0,,3.41,,ŚWIECKI,8763

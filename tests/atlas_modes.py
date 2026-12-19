@@ -44,12 +44,17 @@ with sync_playwright() as pw:
     assert p.locator('#pieKey > div').count() == 10
     p.locator('#choices input').first.uncheck()
     assert 'Unchecked' in p.inner_text('#pieKey')
-    p.fill('#query','Romanowo Górne')
+    p.fill('#query','poznanskie/p-030/72')
+    assert '0 results' in p.inner_text('#results')
+    for row, name in [(71,'Romanowo Dolne'), (79,'Sokołowo'), (80,'Stajkowo')]:
+        p.fill('#query',f'poznanskie/p-030/{row}')
+        assert name in p.inner_text('#results')
+    p.fill('#query','poznanskie/p-062/2')
     p.locator('#results button').first.click()
-    assert '3,001 reconstructed here' in p.inner_text('#detail')
-    assert 'lists 736' in p.inner_text('#detail')
+    assert '1,127 reconstructed here' in p.inner_text('#detail')
+    assert 'lists 1,119' in p.inner_text('#detail')
     p.fill('#query','derived_gmina_total')
-    assert '57 results' in p.inner_text('#results')
+    assert '56 results' in p.inner_text('#results')
     p.fill('#query','bialostockie/p-032/31')
     assert 'Trzcianne' in p.inner_text('#results')
     p.locator('#results button').first.click()
@@ -171,6 +176,12 @@ with sync_playwright() as pw:
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
     assert '12,599 of 15,264' in p.inner_text('#status')
+    p.fill('#query','Romanowo Dolne')
+    p.locator('#results button').first.click()
+    assert '910 residents and 143 residential buildings' in p.inner_text('#detail')
+    p.get_by_text('Open restored settlement').click()
+    assert 'poznanskie/p-030/71' in p.inner_text('#detail')
+    p.select_option('#layer','municipal')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
@@ -267,7 +278,7 @@ with sync_playwright() as pw:
     p.select_option('#coverageMode','nonproxy')
     assert '0.00% · Settlements excluding proxies' in p.inner_text('#detail')
     p.select_option('#coverageMode','pendingPop')
-    for search, row, expected in [('Ludwipol',1853,'38,011'), ('13109',13109,'missing section'),
+    for search, row, expected in [('6728',6728,'1921 component review'), ('Ludwipol',1853,'38,011'), ('13109',13109,'missing section'),
                                   ('12447',12447,'10,549')]:
         p.fill('#query',search)
         p.locator('#results button').first.click()
@@ -321,7 +332,7 @@ with sync_playwright() as pw:
     p.check('#balances')
     p.uncheck('#comparePlurality')
     p.select_option('#basis','growth')
-    assert '949 records' in p.inner_text('#status')
+    assert '948 records' in p.inner_text('#status')
     p.fill('#query','Lipnik')
     p.locator('#results button').first.click()
     for expected in ('Nearby median','11,209','11,802','Δ people','46 other municipalities','5.60%','5.75%','lower error on 3, higher on 5','-0.26 to 0.38'):

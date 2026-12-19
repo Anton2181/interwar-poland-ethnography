@@ -3,6 +3,7 @@
 [Vilna language evidence](research/wilno/README.md) · [Kubijovyč’s Galicia estimates (noncommercial)](research/galicia1939/README.md)
 
 [Source register and Central Lithuania](docs/SOURCE_REGISTER.md) · [Wilno reference map](outputs/maps/wilno_reference.png)
+[Testing rural population growth](docs/gmin1931.md#predicting-rural-growth-with-withheld-census-counts) · [Prediction error map](outputs/maps/growth_holdout.png)
 
 [Project status, coverage reports and rebuild instructions](docs/PROJECT.md)
 [Download the GIS package](outputs/interwar_poland.gpkg) · [Layer guide](docs/PROJECT.md#gis-package)

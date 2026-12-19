@@ -3,7 +3,8 @@ import pandas as pd
 
 from combined_index import VOLUMES
 from dwelling_sequence import DATA, OUT
-from gmina_growth import key
+from gmina_growth import key, load_index
+from match_settlement_index import dwelling_leads
 
 
 def audit(leads):
@@ -53,6 +54,12 @@ def audit(leads):
 
 
 if __name__ == '__main__':
-    rows = audit(pd.read_csv(OUT/'dwelling_sequence.csv'))
+    pending = audit(pd.read_csv(OUT/'dwelling_sequence.csv'))
+    fixes = pd.read_csv(DATA.parents[1]/'config/reviewed_gazetteer.csv')
+    reviewed = fixes[fixes.evidence.str.startswith('Estate neighbour check.')].copy()
+    reviewed['kind'] = 'gmina'
+    reviewed['label_ocr'] = reviewed.source_name
+    recovered = audit(dwelling_leads(reviewed, load_index()))
+    rows = pd.concat([recovered.assign(status='mapped'), pending.assign(status='pending')])
     rows.to_csv(OUT/'estate_neighbours.csv',index=False)
     print(len(rows), 'adjacent matches including estates')

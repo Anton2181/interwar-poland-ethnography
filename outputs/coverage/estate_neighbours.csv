@@ -1,29 +1,29 @@
-vol,powiat,page,row,candidate,unit,collision,side,neighbour,index_page,village,estate,village_pop,estate_pop,index_pop,village_bld,estate_bld,index_bld
-lwowskie,Przemyśl,p-044,48,Babice nad Sanem (m-ko),przemyski,False,after,Bachórzec,49,p-044/49,p-046/41,1098.0,86.0,1184.0,207.0,10.0,217.0
-lwowskie,Sambor,p-054,21,Łąka Rusfykalna,samborski,False,before,Łanowice,55,p-054/20,p-055/13,1021.0,11.0,1032.0,180.0,2.0,182.0
-lwowskie,Mościska,p-042,38,Sułkowszczyzna,mosciski,False,before,Sud ko wice,48,p-042/37,p-043/22,809.0,31.0,840.0,130.0,2.0,132.0
-lwowskie,Mościska,p-042,38,Sułkowszczyzna,mosciski,False,after,Szeszerowice,48,p-042/39,p-043/23,441.0,5.0,446.0,76.0,1.0,77.0
-lwowskie,Rudki,p-051,21,Porzecze,rudecki,False,before,Pohorce,52,p-051/20,p-051/69,1949.0,4.0,1953.0,379.0,1.0,380.0
-lwowskie,Sokai,p-057,55,Cebłów /,sokalski,False,after,Chłopiatyn,57,p-057/56,p-059/23,406.0,28.0,434.0,79.0,2.0,81.0
-lwowskie,Lwów,p-038,60,Weinbergen,lwowski,False,before,Tołszczów,46,p-038/59,p-040/17,807.0,11.0,818.0,140.0,2.0,142.0
-lwowskie,Bóbrka,p-017,19,Wołczatycze,bobrecki,False,before,Wodniki,35,p-017/18,p-018/7,839.0,24.0,863.0,154.0,4.0,158.0
-lwowskie,Gródek Jagielloński,p-025,4,Białogóra (Weissenberg),grodecki,True,before,Bartatów,38,p-025/3,p-026/2,799.0,28.0,827.0,126.0,3.0,129.0
-lwowskie,Lwów,p-037,37,Einsiedel,lwowski,False,before,Dublany,46,p-037/36,p-039/24,1076.0,196.0,1272.0,201.0,20.0,221.0
-lwowskie,Lwów,p-038,39,Reichenbach,lwowski,False,after,Remenów,46,p-038/40,p-040/1,1255.0,91.0,1346.0,257.0,12.0,269.0
-lwowskie,Gródek Jagielloński,p-025,45,Schönthal,grodecki,False,after,Stawczany,39,p-025/46,p-026/29,1943.0,56.0,1999.0,355.0,6.0,361.0
-lwowskie,Lwów,p-037,24,Chrusno Nowe,lwowski,False,after,Chrusno Stare,46,p-037/25,p-039/17,877.0,42.0,919.0,147.0,4.0,151.0
-lwowskie,Gródek Jagielloński,p-025,16,Ebenau,grodecki,False,before,Drozdowice,38,p-025/15,p-026/11,991.0,15.0,1006.0,188.0,3.0,191.0
-lwowskie,Jaworów,p-030,16,Pyszówka,jaworowski,False,before,Przyłbice,41,p-030/15,p-030/66,1421.0,79.0,1500.0,243.0,6.0,249.0
-lwowskie,Dobromiil,p-022,25,Rudawka pod Nanowa,dobromilski,False,before,Rudawka ad Bircza,37,p-022/24,p-022/61,787.0,53.0,840.0,137.0,4.0,141.0
-lwowskie,Gródek Jagielloński,p-025,54,Walddorf,grodecki,False,after,Wereszyca,39,p-025/55,p-026/34,636.0,20.0,656.0,117.0,4.0,121.0
-lwowskie,Dobromiil,p-022,19,Prinzenthal,dobromilski,False,after,Przedzielnica,37,p-022/20,p-022/60,818.0,28.0,846.0,152.0,3.0,155.0
-stanislawowskie,Stryj,p-030,26,Kawczy Kąt,stryjski,False,after,Kawsko,68,p-030/27,p-031/5,1346.0,26.0,1372.0,227.0,3.0,230.0
-stanislawowskie,Śniatyn,p-031,49,Kułaczyn,sniatynski,False,before,Krasnostawce,69,p-031/48,p-032/20,1370.0,22.0,1392.0,309.0,4.0,313.0
-tarnopolskie,Podhajce,p-026,3,Szczepanów,podhajecki,False,after,Szumlany,77,p-026/4,p-026/49,1828.0,42.0,1870.0,268.0,5.0,273.0
-tarnopolskie,Tarnopol,p-033,2,Proniatyn,tarnopolski,False,before,Pokropiwna,81,p-033/1,p-034/6,1100.0,44.0,1144.0,182.0,5.0,187.0
-tarnopolskie,Tarnopol,p-032,55,Ludwikówka,tarnopolski,False,before,Kutkowce,81,p-032/54,p-033/62,976.0,16.0,992.0,177.0,2.0,179.0
-tarnopolskie,Brody,p-016,19,Folwarki Male,brodzki,False,before,Dytkowce,73,p-016/18,p-017/8,710.0,149.0,859.0,129.0,11.0,140.0
-tarnopolskie,Borszczów,p-014,5,Babińce ad Dźwinogród,borszczowski,False,after,Babińce ad Krzywcze,72,p-014/6,p-015/15,1414.0,14.0,1428.0,341.0,4.0,345.0
-tarnopolskie,Zbaraż,p-037,41,Netřeba,zbaraski,False,before,Medyn,83,p-037/40,p-038/20,1123.0,35.0,1158.0,186.0,3.0,189.0
-tarnopolskie,Tarnopol,p-033,5,Rusianówka,tarnopolski,False,before,Romanówka,81,p-033/4,p-034/8,1026.0,11.0,1037.0,193.0,1.0,194.0
-tarnopolskie,Borszczów,p-014,73,Trójca,borszczowski,False,before,Tarnawka,72,p-014/72,p-015/62,564.0,3.0,567.0,90.0,1.0,91.0
+vol,powiat,page,row,candidate,unit,collision,side,neighbour,index_page,village,estate,village_pop,estate_pop,index_pop,village_bld,estate_bld,index_bld,status
+lwowskie,Sokai,p-057,55,Cebłów /,sokalski,False,after,Chłopiatyn,57,p-057/56,p-059/23,406.0,28.0,434.0,79.0,2.0,81.0,mapped
+lwowskie,Bóbrka,p-017,19,Wołczatycze,bobrecki,False,before,Wodniki,35,p-017/18,p-018/7,839.0,24.0,863.0,154.0,4.0,158.0,mapped
+lwowskie,Przemyśl,p-044,48,Babice nad Sanem (m-ko),przemyski,False,after,Bachórzec,49,p-044/49,p-046/41,1098.0,86.0,1184.0,207.0,10.0,217.0,pending
+lwowskie,Sambor,p-054,21,Łąka Rusfykalna,samborski,False,before,Łanowice,55,p-054/20,p-055/13,1021.0,11.0,1032.0,180.0,2.0,182.0,pending
+lwowskie,Mościska,p-042,38,Sułkowszczyzna,mosciski,False,before,Sud ko wice,48,p-042/37,p-043/22,809.0,31.0,840.0,130.0,2.0,132.0,pending
+lwowskie,Mościska,p-042,38,Sułkowszczyzna,mosciski,False,after,Szeszerowice,48,p-042/39,p-043/23,441.0,5.0,446.0,76.0,1.0,77.0,pending
+lwowskie,Rudki,p-051,21,Porzecze,rudecki,False,before,Pohorce,52,p-051/20,p-051/69,1949.0,4.0,1953.0,379.0,1.0,380.0,pending
+lwowskie,Lwów,p-038,60,Weinbergen,lwowski,False,before,Tołszczów,46,p-038/59,p-040/17,807.0,11.0,818.0,140.0,2.0,142.0,pending
+lwowskie,Gródek Jagielloński,p-025,4,Białogóra (Weissenberg),grodecki,True,before,Bartatów,38,p-025/3,p-026/2,799.0,28.0,827.0,126.0,3.0,129.0,pending
+lwowskie,Lwów,p-037,37,Einsiedel,lwowski,False,before,Dublany,46,p-037/36,p-039/24,1076.0,196.0,1272.0,201.0,20.0,221.0,pending
+lwowskie,Lwów,p-038,39,Reichenbach,lwowski,False,after,Remenów,46,p-038/40,p-040/1,1255.0,91.0,1346.0,257.0,12.0,269.0,pending
+lwowskie,Gródek Jagielloński,p-025,45,Schönthal,grodecki,False,after,Stawczany,39,p-025/46,p-026/29,1943.0,56.0,1999.0,355.0,6.0,361.0,pending
+lwowskie,Lwów,p-037,24,Chrusno Nowe,lwowski,False,after,Chrusno Stare,46,p-037/25,p-039/17,877.0,42.0,919.0,147.0,4.0,151.0,pending
+lwowskie,Gródek Jagielloński,p-025,16,Ebenau,grodecki,False,before,Drozdowice,38,p-025/15,p-026/11,991.0,15.0,1006.0,188.0,3.0,191.0,pending
+lwowskie,Jaworów,p-030,16,Pyszówka,jaworowski,False,before,Przyłbice,41,p-030/15,p-030/66,1421.0,79.0,1500.0,243.0,6.0,249.0,pending
+lwowskie,Dobromiil,p-022,25,Rudawka pod Nanowa,dobromilski,False,before,Rudawka ad Bircza,37,p-022/24,p-022/61,787.0,53.0,840.0,137.0,4.0,141.0,pending
+lwowskie,Gródek Jagielloński,p-025,54,Walddorf,grodecki,False,after,Wereszyca,39,p-025/55,p-026/34,636.0,20.0,656.0,117.0,4.0,121.0,pending
+lwowskie,Dobromiil,p-022,19,Prinzenthal,dobromilski,False,after,Przedzielnica,37,p-022/20,p-022/60,818.0,28.0,846.0,152.0,3.0,155.0,pending
+stanislawowskie,Stryj,p-030,26,Kawczy Kąt,stryjski,False,after,Kawsko,68,p-030/27,p-031/5,1346.0,26.0,1372.0,227.0,3.0,230.0,pending
+stanislawowskie,Śniatyn,p-031,49,Kułaczyn,sniatynski,False,before,Krasnostawce,69,p-031/48,p-032/20,1370.0,22.0,1392.0,309.0,4.0,313.0,pending
+tarnopolskie,Podhajce,p-026,3,Szczepanów,podhajecki,False,after,Szumlany,77,p-026/4,p-026/49,1828.0,42.0,1870.0,268.0,5.0,273.0,pending
+tarnopolskie,Tarnopol,p-033,2,Proniatyn,tarnopolski,False,before,Pokropiwna,81,p-033/1,p-034/6,1100.0,44.0,1144.0,182.0,5.0,187.0,pending
+tarnopolskie,Tarnopol,p-032,55,Ludwikówka,tarnopolski,False,before,Kutkowce,81,p-032/54,p-033/62,976.0,16.0,992.0,177.0,2.0,179.0,pending
+tarnopolskie,Brody,p-016,19,Folwarki Male,brodzki,False,before,Dytkowce,73,p-016/18,p-017/8,710.0,149.0,859.0,129.0,11.0,140.0,pending
+tarnopolskie,Borszczów,p-014,5,Babińce ad Dźwinogród,borszczowski,False,after,Babińce ad Krzywcze,72,p-014/6,p-015/15,1414.0,14.0,1428.0,341.0,4.0,345.0,pending
+tarnopolskie,Zbaraż,p-037,41,Netřeba,zbaraski,False,before,Medyn,83,p-037/40,p-038/20,1123.0,35.0,1158.0,186.0,3.0,189.0,pending
+tarnopolskie,Tarnopol,p-033,5,Rusianówka,tarnopolski,False,before,Romanówka,81,p-033/4,p-034/8,1026.0,11.0,1037.0,193.0,1.0,194.0,pending
+tarnopolskie,Borszczów,p-014,73,Trójca,borszczowski,False,before,Tarnawka,72,p-014/72,p-015/62,564.0,3.0,567.0,90.0,1.0,91.0,pending

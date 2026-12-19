@@ -25,7 +25,10 @@ def figures():
         raise ValueError('Plurality comparison does not match settlement export')
     origins = pd.read_csv(ROOT/'outputs/validation/shared_origins.csv').drop_duplicates('first_record')
     varies = comparison.status.eq('varies')
+    margins = pd.read_csv(OUT/'settlement_margins.csv')
+    balanced = margins[['religion','nationality']].eq('balanced').all(axis=1)
     numbers = {
+        'both_balanced': balanced.sum(),
         'district_labels': origins.level.eq('district').sum(),
         'municipal_labels': origins.level.eq('municipality').sum(),
         'origin_best': origins.best_differs.sum(),

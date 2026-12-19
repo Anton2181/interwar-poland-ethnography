@@ -44,6 +44,11 @@ with sync_playwright() as pw:
     assert p.locator('#pieKey > div').count() == 10
     p.locator('#choices input').first.uncheck()
     assert 'Unchecked' in p.inner_text('#pieKey')
+    for source, place in [('p-057/55','Cebłów'), ('p-017/19','Wołczatycze')]:
+        p.fill('#query','lwowskie/'+source)
+        p.locator('#results button').first.click()
+        assert place in p.inner_text('#detail')
+        assert 'Estate neighbour check' in p.inner_text('#detail')
     p.fill('#query','bialostockie/p-018/22')
     p.locator('#results button').first.click()
     assert 'Religion · 1,548 · rescaled' in p.inner_text('#detail')
@@ -59,6 +64,7 @@ with sync_playwright() as pw:
     p.fill('#query','poznanskie/p-062/2')
     p.locator('#results button').first.click()
     assert '1,127 reconstructed here' in p.inner_text('#detail')
+    assert 'p-062/69, p-062/72' in p.inner_text('#detail')
     assert 'lists 1,119' in p.inner_text('#detail')
     p.fill('#query','derived_gmina_total')
     assert '56 results' in p.inner_text('#results')

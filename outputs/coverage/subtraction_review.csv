@@ -5,10 +5,10 @@ lodzkie,Łask,Lutomiersk,p-056,71,W tem I bud,4690.0,546.0,page_subtotal,outside
 kieleckie,Końskie,Radoszyce,p-061,16,Radoszyce,3344.0,413.0,standard,mapped,9039,3903.0,520.0,1,p-061/13
 poznanskie,Czarnków,II. Gminy,p-030,72,Romanowo Górne,3001.0,1050.0,pooled_residual,outside,,23044.0,3123.0,3,p-030/17|p-030/21|p-030/59
 kieleckie,Opatów,Ćmielów,p-091,69,Gmielów,2501.0,228.0,standard,mapped,10073,6794.0,827.0,0,
-lwowskie,Gródek Jagielloński,I. Miasta,p-024,54,I. Gródek Jagielloński,1808.0,302.0,standard,mapped,29237,12299.0,1984.0,0,
+lwowskie,Gródek Jagielloński,I. Miasta,p-024,54,I. Gródek Jagielloński,1808.0,302.0,standard,mapped,29238,12299.0,1984.0,0,
 bialostockie,Białystok,Trzcianne,p-032,31,Trzcianne,1441.0,,standard,mapped,826,7783.0,2221.0,4,p-032/6|p-032/10|p-032/18|p-032/29
-poznanskie,Leszno,II. Gminy,p-062,2,Kąkolewo,1127.0,5170.0,standard,mapped,42300,23462.0,8812.0,2,p-062/69|p-062/72
-nowogrodzkie,Nieśwież,Kleck,p-052,50,Babajewicze,940.0,249.0,standard,mapped,33646,8459.0,1475.0,2,p-052/66|p-053/15
+poznanskie,Leszno,II. Gminy,p-062,2,Kąkolewo,1127.0,5170.0,standard,mapped,42302,23462.0,8812.0,2,p-062/69|p-062/72
+nowogrodzkie,Nieśwież,Kleck,p-052,50,Babajewicze,940.0,249.0,standard,mapped,33648,8459.0,1475.0,2,p-052/66|p-053/15
 lodzkie,Wieluń,Czastary,p-136,47,Parcice,587.0,89.0,standard,mapped,20591,4775.0,758.0,2,p-136/36|p-136/53
 bialostockie,Białowieża,Masiewo,p-023,65,Cichowola,435.0,81.0,no_margin,outside,,5237.0,863.0,2,p-024/0|p-024/25
 kieleckie,Stopnica,Tuczępy,p-147,51,Grzymała,424.0,164.0,standard,mapped,13183,5881.0,989.0,0,
@@ -24,23 +24,23 @@ lodzkie,Turek,Niewiesz,p-130,23,Łeśnik,196.0,80.0,standard,mapped,20241,4399.0
 kieleckie,Kozienice,Kozienice,p-066,69,Cudów,189.0,35.0,standard,mapped,8334,4617.0,668.0,7,p-067/6|p-067/13|p-067/16|p-067/17|p-067/20|p-067/22|p-067/23
 kieleckie,Opatów,Ożarów,p-097,53,Tominy,170.0,26.0,standard,mapped,10397,6122.0,747.0,1,p-097/52
 bialostockie,Suwałki,Zaboryszki,p-103,66,Ko Dilemamtde,160.0,20.0,standard,pending,,2604.0,357.0,0,
-warszawskie,Płock,Lelice,p-121,22,Bonisław,139.0,15.0,standard,mapped,54056,2424.0,213.0,1,p-121/31
+warszawskie,Płock,Lelice,p-121,22,Bonisław,139.0,15.0,standard,mapped,54058,2424.0,213.0,1,p-121/31
 lodzkie,Konin,Gm Stare Miasto,p-050,40,Stare Miasto,134.0,,standard,mapped,16867,7796.0,1088.0,1,p-050/35
 bialostockie,Wysokie Mazowieckie,Poświętne,p-127,32,Kamieńskie Ocioski,114.0,,standard,mapped,5564,10033.0,1325.0,3,p-127/17|p-127/34|p-127/53
 kieleckie,Radom,Orońsk,p-124,6,Wysocko,111.0,26.0,standard,mapped,11881,5504.0,865.0,0,
 lodzkie,Turek,Goszczanów,p-126,55,Janówek,111.0,81.0,standard,mapped,20043,4919.0,656.0,1,p-126/49
-warszawskie,Lipno,Chalin,p-069,12,Głowina,107.0,18.0,standard,mapped,50860,4829.0,522.0,0,
-warszawskie,Łowicz,Jeziorko,p-080,40,Konstantynów,99.0,,standard,mapped,58424,11068.0,2105.0,2,p-080/47|p-080/56
+warszawskie,Lipno,Chalin,p-069,12,Głowina,107.0,18.0,standard,mapped,50862,4829.0,522.0,0,
+warszawskie,Łowicz,Jeziorko,p-080,40,Konstantynów,99.0,,standard,mapped,58426,11068.0,2105.0,2,p-080/47|p-080/56
 lodzkie,Sieradz,Charłupia Mała,p-108,42,Łosieniec,90.0,,standard,mapped,19056,3997.0,609.0,0,
 kieleckie,Opoczno,Owczary,p-105,66,Obdzierz _,69.0,9.0,standard,mapped,10854,1869.0,286.0,1,p-105/69
 lodzkie,Turek,Pęcherzew,p-131,25,,47.0,,standard,pending,,4358.0,569.0,1,p-131/24
-tarnopolskie,Zaleszczyki,III. Obszary dworskie,p-036,42,Gródek,38.0,,standard,mapped,47765,549.0,61.0,24,p-036/33|p-036/34|p-036/35|p-036/39|p-036/40|p-036/43|p-036/44|p-036/45|p-036/46|p-036/47|p-036/50|p-036/54|p-036/55|p-036/56|p-036/57|p-036/58|p-036/60|p-036/61|p-036/63|p-036/67|p-036/68|p-036/69|p-036/71|p-037/0
+tarnopolskie,Zaleszczyki,III. Obszary dworskie,p-036,42,Gródek,38.0,,standard,mapped,47767,549.0,61.0,24,p-036/33|p-036/34|p-036/35|p-036/39|p-036/40|p-036/43|p-036/44|p-036/45|p-036/46|p-036/47|p-036/50|p-036/54|p-036/55|p-036/56|p-036/57|p-036/58|p-036/60|p-036/61|p-036/63|p-036/67|p-036/68|p-036/69|p-036/71|p-037/0
 lodzkie,Sieradz,Kionowa,p-111,55,Tomaniki,36.0,33.0,standard,mapped,19200,7730.0,1103.0,2,p-111/22|p-111/31
 kieleckie,Pińczów,Filipowice,p-114,6,Książnice Małe,34.0,14.0,standard,mapped,11288,8056.0,1061.0,4,p-114/10|p-114/17|p-114/23|p-114/33
-warszawskie,Płock,Majki,p-122,53,Młodzieszynok,23.0,10.0,standard,mapped,54136,3877.0,358.0,0,
-nowogrodzkie,Lida,Tarnowo,p-043,4,Bobowce,21.0,177.0,standard,mapped,33092,5376.0,936.0,2,p-043/44|p-043/48
-poleskie,Sarny,Lubikowicze,p-073,9,Lubikowicze,20.0,312.0,standard,mapped,38514,12185.0,2006.0,4,p-072/66|p-073/2|p-073/7|p-073/29
-warszawskie,Lipno,Ligowo,p-072,23,Malanówko,19.0,8.0,standard,mapped,51026,3909.0,508.0,1,p-072/32
+warszawskie,Płock,Majki,p-122,53,Młodzieszynok,23.0,10.0,standard,mapped,54138,3877.0,358.0,0,
+nowogrodzkie,Lida,Tarnowo,p-043,4,Bobowce,21.0,177.0,standard,mapped,33094,5376.0,936.0,2,p-043/44|p-043/48
+poleskie,Sarny,Lubikowicze,p-073,9,Lubikowicze,20.0,312.0,standard,mapped,38516,12185.0,2006.0,4,p-072/66|p-073/2|p-073/7|p-073/29
+warszawskie,Lipno,Ligowo,p-072,23,Malanówko,19.0,8.0,standard,mapped,51028,3909.0,508.0,1,p-072/32
 lodzkie,Wieluń,Chotynin,p-136,15,Koziołek,17.0,,standard,mapped,20568,4694.0,686.0,4,p-136/10|p-136/17|p-136/22|p-136/28
 lodzkie,Sieradz,Męka,p-113,56,Stawiszcze,15.0,,standard,mapped,19312,4842.0,790.0,2,p-113/44|p-113/47
 kieleckie,Pińczów,Pińczów,p-116,66,Podmiejski Folwark,14.0,73.0,sex_mismatch,outside,,3794.0,545.0,1,p-117/9
@@ -65,20 +65,20 @@ lodzkie,Piotrków,Kleszczów,p-084,61,Wolica,11.0,91.0,standard,mapped,17811,564
 lodzkie,Piotrków,Óm. Wadiew,p-092,5,Zalepa,11.0,52.0,standard,mapped,18195,6581.0,905.0,0,
 lubelskie,Węgrów,Miedzna,p-132,1,Samotnia,11.0,,standard,pending,,5514.0,734.0,2,p-131/55|p-132/10
 nowogrodzkie,Wołożyn,Bakszty,p-094,38,Osigiry Nowe,11.0,48.0,standard,pending,,4655.0,620.0,0,
-warszawskie,Sierpc,Stawiszyn,p-182,49,Sławęcin,11.0,17.0,standard,mapped,56440,3051.0,332.0,0,
+warszawskie,Sierpc,Stawiszyn,p-182,49,Sławęcin,11.0,17.0,standard,mapped,56442,3051.0,332.0,0,
 warszawskie,Sochaczew,Łazy,p-192,49,Wysoki Grunt,11.0,2.0,standard,pending,,3873.0,476.0,1,p-192/31
 warszawskie,Włocławek,Chodecz,p-208,28,Jagielszczyzna,11.0,15.0,standard,pending,,5451.0,556.0,3,p-208/10|p-208/51|p-208/52
-wilenskie,Dzisna,Miory,p-072,21,Robowo,11.0,27.0,standard,mapped,61512,5078.0,902.0,0,
+wilenskie,Dzisna,Miory,p-072,21,Robowo,11.0,27.0,standard,mapped,61514,5078.0,902.0,0,
 lodzkie,Wieluń,Konopnica,p-139,39,Niekandów,9.0,,standard,pending,,4926.0,846.0,3,p-139/32|p-139/40|p-139/45
 poleskie,Prużana,Sielec,p-067,32,Slepetycki l3ór,9.0,486.0,standard,pending,,3292.0,985.0,4,p-067/9|p-067/11|p-067/14|p-067/16
 warszawskie,Mińsk Mazowiecki,Siennica,p-097,38,Pogorzel Środkowa,9.0,10.0,standard,pending,,6716.0,840.0,2,p-096/73|p-097/9
-warszawskie,Mława,Ratowo,p-101,43,Mączki,9.0,,standard,mapped,52239,5164.0,638.0,4,p-101/34|p-101/49|p-101/53|p-101/60
+warszawskie,Mława,Ratowo,p-101,43,Mączki,9.0,,standard,mapped,52241,5164.0,638.0,4,p-101/34|p-101/49|p-101/53|p-101/60
 kieleckie,Radom,Wolanów,p-129,63,Góźdź _,8.0,12.0,standard,mapped,12216,6783.0,953.0,1,p-129/53
 bialostockie,Białystok,Czarna Wieś,p-026,30,Majdan,7.0,1.0,standard,pending,,2691.0,471.0,1,p-026/21
 bialostockie,Łomża,Bożejewo,p-064,20,Wiźniea,7.0,1.0,standard,mapped,5787,5148.0,737.0,0,
 kieleckie,Sandomierz,Wilczyce,p-139,65,Wysiadłów,7.0,153.0,standard,mapped,12795,6587.0,965.0,0,
 lodzkie,Łęczyca,Piątek,p-068,1,Stanisławów.,6.0,48.0,standard,mapped,22385,11345.0,1206.0,4,p-067/16|p-067/38|p-067/68|p-068/12
-nowogrodzkie,Słonim,Żyrowice,p-084,32,Ostrów .  ...,5.0,,standard,mapped,35501,3108.0,1991.0,0,
+nowogrodzkie,Słonim,Żyrowice,p-084,32,Ostrów .  ...,5.0,,standard,mapped,35503,3108.0,1991.0,0,
 lubelskie,Zamość,Łabunie,p-142,58,Łabuńki,4.0,69.0,standard,mapped,28082,6242.0,904.0,0,
 kieleckie,Sandomierz,Łoniów,p-136,8,EEKEEKEKEEENNMA,3.0,0.0,standard,pending,,6335.0,930.0,0,
 bialostockie,Białystok,Obrubniki,p-031,56,D_Rnnt,0.0,20.0,nonpositive,outside,,6188.0,950.0,1,p-031/22

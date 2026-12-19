@@ -145,7 +145,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 3,82.0,BÓBRECKI,Olchowiec,35,Olchowiec,Вільховець,8,,single,Q4334246,93.0,112.0,569.0,527.0,580,-7.3814,10.0569,0.0,87.931,8.6207
 3,83.0,BÓBRECKI,Wodniki,35,Wodniki,Водники,8,roman_cath_grouping_approx; latynnyky_polonization,village and estate,Q4110656,158.0,147.0,863.0,822.0,900,-4.7509,9.4891,3.3333,80.0,12.2222
 3,85.0,BÓBRECKI,Wołowe,35,Wołowe,Волове,8,,village and estate,Q4123647,99.0,131.0,583.0,669.0,730,14.7513,9.1181,73.9726,26.0274,0.0
-3,86.0,BÓBRECKI,Wołczatycze,35,Wołczatycze,Вовчатичі,8,roman_cath_grouping_approx; latynnyky_polonization,index only,Q4113899,109.0,164.0,653.0,902.0,990,38.1317,9.7561,12.1212,54.5455,31.3131
+3,86.0,BÓBRECKI,Wołczatycze,35,Wołczatycze,Вовчатичі,8,roman_cath_grouping_approx; latynnyky_polonization,single,Q4113899,109.0,164.0,653.0,902.0,990,38.1317,9.7561,12.1212,54.5455,31.3131
 3,87.0,BÓBRECKI,Wybranówka,35,Wybranówka,Вибранівка,8,roman_cath_grouping_approx,village and estate,Q4128709,140.0,199.0,921.0,998.0,1100,8.3605,10.2204,5.4545,47.2727,35.4545
 3,89.0,BÓBRECKI,Zaleśce,35,Zaleśce,Залісці,8,,village and estate,Q4185188,84.0,92.0,507.0,563.0,620,11.0454,10.1243,1.6129,95.1613,2.4194
 3,90.0,BÓBRECKI,Dźwinogród,35,Dżwinogród,Звенигород,8,,index only,,357.0,404.0,2052.0,2133.0,2340,3.9474,9.7046,0.4274,93.5897,1.7094
@@ -2326,7 +2326,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 43,8.0,SOKALSKI,Boratyn,57,Boratyn,Боратин,80,,single,Q4094976,246.0,276.0,1394.0,1491.0,1800,6.9584,20.7243,12.7778,76.1111,10.0
 43,9.0,SOKALSKI,Budynin,57,Budynin,Будинин,80,,village and estate,Q2277156,134.0,136.0,810.0,829.0,880,2.3457,6.152,0.0,88.6364,6.8182
 43,10.0,SOKALSKI,Byszów,57,Byszów,Бишів,80,,village and estate,Q4101342,175.0,151.0,960.0,921.0,980,-4.0625,6.4061,0.5102,72.449,25.0
-43,11.0,SOKALSKI,Cebłów /,57,Cebłów,Цеблів,80,,index only,Q4503622,148.0,146.0,902.0,882.0,940,-2.2173,6.576,0.5319,97.8723,1.5957
+43,11.0,SOKALSKI,Cebłów /,57,Cebłów,Цеблів,80,,single,Q4503622,148.0,146.0,902.0,882.0,940,-2.2173,6.576,0.5319,97.8723,1.5957
 43,12.0,SOKALSKI,Chłopiatyn,57,Chłopiatyn,Хлопʼятин,80,,village and estate,Q2183224,81.0,84.0,434.0,461.0,490,6.2212,6.2907,1.0204,90.8163,5.102
 43,13.0,SOKALSKI,Chorobrów,57,Chorobrów,Хоробрів,80,,index only,Q4500018,154.0,190.0,936.0,946.0,1010,1.0684,6.7653,2.4752,81.1881,13.8614
 43,14.0,SOKALSKI,Dobraczyn . *,57,Dobraczyn,Добрачин,80,,single,Q4163932,214.0,243.0,1079.0,1291.0,1380,19.6478,6.8939,0.7246,89.8551,9.058

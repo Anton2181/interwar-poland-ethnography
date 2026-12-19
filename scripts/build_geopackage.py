@@ -134,6 +134,8 @@ def tables():
         'area_estimates': OUT / 'validation/area_estimates.csv',
         'seat_allocations': OUT / 'coverage/seat_allocations.csv',
         'geocoding_queue': OUT / 'coverage/geocoding_queue.csv',
+        'estate_neighbours': OUT / 'coverage/estate_neighbours.csv',
+        'subtraction_review': OUT / 'coverage/subtraction_review.csv',
         'ocr_review': OUT / 'coverage/ocr_review.csv',
         'district_review': OUT / 'coverage/district_review.csv',
         'wikidata_coordinates': ROOT / 'config/wikidata_coordinates.csv',

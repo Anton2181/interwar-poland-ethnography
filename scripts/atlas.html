@@ -94,7 +94,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,margins,componentReview,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
+ const {params,gaps,margins,componentReview,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -867,6 +867,7 @@ async function start(){
     if(method==='unverified')add(detail,'p','The original transcription is marked unverified. Check the source before using individual counts.');
     if(method==='derived_gmina_total')add(detail,'p','The 1921 counts are reconstructed by subtracting other entries from the municipal total. Errors elsewhere in the transcription can affect this record.');
    }
+   if(gaps[id])add(detail,'p','Missing population counts in the same source group · '+gaps[id].join(', ')+'. Some rows may be headings or continuations. Check the original page before assigning the entire remainder to this place.');
    const restoredPoint=restoredByRecord.get(id+1);
    if(restoredPoint){
     add(detail,'p','Restored 1921 return · previously classified as part of another entry.');

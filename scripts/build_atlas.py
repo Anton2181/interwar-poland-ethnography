@@ -418,7 +418,15 @@ def payload():
                               r.nationality, int(r.nationality_sum), int(r.unstated_redistributed)]
                for r in sources.itertuples() if r.religion != 'balanced'
                or r.nationality != 'balanced' or r.unstated_redistributed}
-    return dict(params=params, margins=margins, componentReview=component_review, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
+    subtraction = pd.read_csv(ROOT/'outputs/coverage/subtraction_review.csv')
+    gaps = {}
+    for r in subtraction[subtraction.status.eq('mapped')].itertuples():
+        i = int(r.record)-1
+        if provenance[i] != [r.vol, r.page, r.row, 'derived_gmina_total']:
+            raise ValueError(f'Stale subtraction review for record {r.record}')
+        if r.missing_rows:
+            gaps[i] = r.missing_key.split('|')
+    return dict(params=params, gaps=gaps, margins=margins, componentReview=component_review, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
                 census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, outlines=outlines, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 

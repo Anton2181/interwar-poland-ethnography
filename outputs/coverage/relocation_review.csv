@@ -30,7 +30,6 @@ poznanskie,Oborniki,p-074,61,1062.0,II. Gminy,rural,11. Boruszyn,177.0,obornicki
 tarnopolskie,Brzeżany,p-018,32,1059.0,II. Gminy,rural,57. Słobódka,202.0,brzezanski,Słobódka,3,74,1166.0,Słobódka,good,46767,TARNOPOLSKI,brzezanski,near_boundary,1.37,True,,,,,,,,,
 lwowskie,Lwów,p-038,51,1054.0,II. Gminy,rural,100. Sknilów,183.0,sokalski,Nowy Dwór,3,57,1187.0,Sknilów,exact,30058,LWOWSKI,sokalski,check_location,54.93,False,,,,,,,,,
 krakowskie,Nowy Sącz,p-042,3,1044.0,II. Gminy,rural,81. Zawada,146.0,nowosadecki,Zawada,3,29,1413.0,Zawada,exact,14752,LIMANOWSKI,nowosadecki,near_boundary,1.2,True,,,,,,,,,
-poznanskie,Szubin,p-114,2,1042.0,II. Gminy,rural,80. Siiory,201.0,szubinski,Sipiory,2,54,1043.0,Siiory,good,43940,BYDGOSZCZ (MIASTO),szubinski,check_location,8.93,False,Q7525793,Sipiory,53.07196,17.51238,30.39,2582.0,2582.0,3853.8,5.0
 tarnopolskie,Borszczów,p-014,49,1016.0,II. Gminy,rural,42. Nowosiółka,264.0,borszczowski,Nowosiółka,3,72,1126.0,Nowosiółka,exact,46568,CZORTKOWSKI,borszczowski,check_location,4.78,True,,,,,,,,,
 krakowskie,Grybów,p-030,24,1012.0,II. Gminy,rural,22. Stróżna,167.0,gorlicki,Stróżna,3,20,1106.0,Stróżna,good,14133,TARNOWSKI,gorlicki,near_boundary,2.68,True,Q7626037,Stróżna,49.6969,20.9872,9.63,2622.2,2622.2,3681.6,4.0
 lwowskie,Cieszanów,p-020,9,1009.0,II. Gminy,rural,42. Niemstów,181.0,turczanski,Mszaniec,3,60,1293.0,Niemstów,exact,28966,LUBACZOWSKI,turczanski,check_location,93.07,False,Q4309211,Mszaniec,49.336944444,22.772222222,104.93,0.0,2533.2,5879.1,0.0
@@ -67,7 +66,6 @@ krakowskie,Grybów,p-030,7,748.0,II. Gminy,rural,6. Brzana Górna,131.0,nowosade
 stanislawowskie,Dolina,p-016,21,739.0,II. Gminy,rural,21. Huziejów Stary,145.0,dolinski,Huziejów Stary,3,61,880.0,Huziejów Stary,fuzzy,45366,KAŁUSKI,dolinski,check_location,10.05,True,,,,,,,,,
 krakowskie,Grybów,p-030,19,730.0,II. Gminy,rural,17. Ostrusza,136.0,gorlicki,Ostrusza,3,20,778.0,Ostrusza,exact,14128,TARNOWSKI,gorlicki,near_boundary,0.51,True,,,,,,,,,
 krakowskie,Tarnów,p-050,46,727.0,II. Gminy,rural,_.. Szczepanowska.,139.0,tarnowski,Dąbrówką Szczepanowska,3,32,916.0,Szczepanowska.,fuzzy,15149,BRZESKI (BRZESKO),tarnowski,check_location,7.84,False,Q5320854,Dąbrówka Szczepanowska,49.91666667,20.86666667,18.1,2420.1,2420.1,4410.7,3.0
-tarnopolskie,Czortków,p-022,9,723.0,II. Gminy,rural,34. Szwajkowce,127.0,czortkowski,Szwajkowce,3,75,752.0,Szwajkowce,fuzzy,46977,KOPYCZYNIECKI,czortkowski,check_location,11.45,True,Q4521605,Szwajkowce,49.020833333,25.934166666,13.12,2242.7,3082.8,6145.2,3.0
 lwowskie,Rudki,p-050,57,707.0,II. Gminy,rural,24. Katarynice,134.0,rudecki,Katarynkę,3,52,770.0,Katarynice,fuzzy,30732,SAMBORSKI,rudecki,near_boundary,1.9,False,,,,,,,,,
 lwowskie,Rzeszów,p-052,39,699.0,II. Gminy,rural,15. Cierpisz,136.0,rzeszowski,Cierpisz,3,53,761.0,Cierpisz,exact,30821,ŁAŃCUCKI,rzeszowski,near_boundary,0.97,True,,,,,,,,,
 poznanskie,Ostrów,p-083,39,696.0,II. Gminy,rural,53. Zamość,80.0,ostrowski,Zamość,2,46,689.0,Zamość,exact,43087,KALISKI,ostrowski,near_boundary,0.29,True,Q8065935,Zamość,51.55,18.15,1.15,1154.6,1154.6,2932.5,3.0
@@ -86,7 +84,6 @@ krakowskie,Wieliczka,p-055,34,600.0,II. Gminy,rural,"20, Klasno",47.0,krakowski,
 poznanskie,Poznań,p-099,45,600.0,III. Obszary dworskie,manor,18. Pamiątkowo,36.0,poznanski,Pamiątkowo,2,49,521.0,Pamiątkowo,exact,43458,OBORNICKI,poznanski,check_location,3.54,True,,,,,,,,,
 poznanskie,Pleszew,p-091,69,598.0,II. Gminy,rural,58. Sobótka,90.0,jarocinski,Sobótka,2,27,525.0,Sobótka,exact,43179,OSTROWSKI (OSTRÓW WIELKOPOLSKI),jarocinski,near_boundary,0.58,True,,,,,,,,,
 krakowskie,Nowy Sącz,p-041,61,595.0,II. Gminy,rural,65. Świdnik,91.0,nowosadecki,Świdnik,3,29,608.0,Świdnik,exact,14736,LIMANOWSKI,nowosadecki,near_boundary,1.83,True,Q8082071,Świdnik,49.7167,20.6,14.05,3.3,3.3,3238.3,5.0
-stanislawowskie,Stanisławów,p-029,67,594.0,II. Gminy,rural,69. Wysoczanka,114.0,stanislawowski,Wysoczanka,3,68,738.0,Wysoczanka,fuzzy,46092,PODHAJECKI,stanislawowski,near_boundary,2.97,True,Q4129594,Wysoczanka,49.025833333,24.588611111,33.29,2875.6,2875.6,5695.5,4.0
 tarnopolskie,Brody,p-016,34,586.0,II. Gminy,rural,27. Komarówka,43.0,brodzki,Komarówka,3,73,420.0,Komarówka,exact,46664,KRZEMIENIECKI,brodzki,check_location,10.78,True,Q387134,Komarówka,50.273055555,25.180833333,32.09,5189.3,5189.3,7426.1,2.0
 stanislawowskie,Kałusz,p-019,33,584.0,II. Gminy,rural,30. Majdan,119.0,nodwornianski,Majdan,3,65,852.0,Majdan,exact,45550,STANISŁAWOWSKI,nadwornianski,check_location,27.33,True,,,,,,,,,
 cieszynskie,Bielsko,p-079,9,582.0,II. Gminy,rural,4. Bystra,60.0,bielski,Bystra,2,91,955.0,Bystra,exact,6136,BIALSKI (BIAŁA KRAKOWSKA),bielski,near_boundary,0.21,True,,,,,,,,,
@@ -113,7 +110,6 @@ tarnopolskie,Trembowla,p-034,63,475.0,II. Gminy,rural,31. Skomorosze,89.0,trembo
 poznanskie,Śmigiel,p-117,8,465.0,II. Gminy,rural,16. Dłużyna,81.0,koscianski,Dłużyna,2,31,433.0,Dłużyna,exact,44746,LESZCZYŃSKI,koscianski,near_boundary,0.55,True,,,,,,,,,
 stanislawowskie,Dolina,p-016,47,463.0,II. Gminy,rural,47. Niniów Górny,83.0,dolinski,Niniów Górny,3,61,526.0,Niniów Górny,good,45390,STRYJSKI,dolinski,check_location,9.23,True,,,,,,,,,
 tarnopolskie,Zbaraż,p-037,46,462.0,II. Gminy,rural,37. Opryłowce,77.0,zbaraski,Opryłowce,3,83,484.0,Opryłowce,fuzzy,47781,KRZEMIENIECKI,zbaraski,check_location,11.2,True,Q4335468,Opryłowce,49.700194444,25.663222222,36.12,1077.7,3181.3,8376.0,3.0
-tarnopolskie,Tarnopol,p-033,16,459.0,II. Gminy,rural,77. Worobijówka,88.0,tarnopolski,Worobijówka,3,81,508.0,Worobijówka,fuzzy,47589,ZBOROWSKI,tarnopolski,check_location,9.65,True,Q4125089,Worobijówka,49.640701852,25.451349153,16.81,2147.2,2147.2,4834.3,4.0
 poznanskie,Poznań,p-098,8,449.0,II. Gminy,rural,29. Krzyszkowo,54.0,poznanski,Krzyszkowo,2,47,384.0,Krzyszkowo,exact,43392,OBORNICKI,poznanski,near_boundary,0.47,True,,,,,,,,,
 lwowskie,Brzozów,p-018,38,446.0,II. Gminy,rural,18. Hroszówka,79.0,sanocki,Morochów,3,56,529.0,Hroszówka,exact,28748,BRZOZOWSKI,sanocki,check_location,4.12,False,Q2003241,Morochów,49.46411,22.18311,26.99,0.0,0.0,3894.2,0.0
 stanislawowskie,Stanisławów,p-029,39,443.0,II. Gminy,rural,43. Perlowce,70.0,stanislawowski,Perłowce,3,67,486.0,Perlowce,exact,46067,ROHATYŃSKI,stanislawowski,near_boundary,0.11,True,Q4351452,Perłowce,49.171666666,24.606388888,0.38,384.2,384.2,5097.8,3.0
@@ -148,7 +144,6 @@ stanislawowskie,Dolina,p-017,1,346.0,II. Gminy,rural,73. Taniawa,76.0,dolinski,T
 poznanskie,Mogilno,p-069,76,345.0,II. Gminy,rural,85. Strzyżewo Kościelne,43.0,mogilenski,Strzyżewo Kościelne,2,39,328.0,Strzyżewo Kościelne,exact,42543,GNIEŹNIEŃSKI,mogilenski,check_location,4.44,True,,,,,,,,,
 poznanskie,Poznań,p-100,27,343.0,III. Obszary dworskie,manor,42. Żydowo,19.0,poznanski,Zydowo,2,49,347.0,Żydowo,exact,43476,OBORNICKI,poznanski,check_location,3.1,True,,,,,,,,,
 lwowskie,Cieszanów,p-020,15,336.0,II. Gminy,rural,13. Ostrowice,57.0,leski,Chmiel,3,43,533.0,Ostrowice,good,28972,LUBACZOWSKI,leski,check_location,79.27,False,Q2620290,Chmiel,49.21667,22.6,110.73,0.1,0.1,5624.7,0.0
-poznanskie,Szubin,p-113,30,334.0,II. Gminy,rural,45. Ludwikowo,65.0,szubinski,Ludwikowo,2,53,406.0,Ludwikowo,exact,43908,BYDGOSZCZ (MIASTO),szubinski,check_location,11.69,True,Q6699478,Ludwikowo,53.0833,17.4167,38.62,1460.3,1460.3,4332.1,4.0
 poznanskie,Śrem,p-124,31,334.0,III. Obszary dworskie,manor,65. Żęrniki (,17.0,sremski,Żerniki,2,59,311.0,Żęrniki,fuzzy,45008,KOŚCIAŃSKI,sremski,near_boundary,2.99,True,Q8083286,Żerniki,52.3333,17.05,26.71,2222.9,2222.9,3467.9,3.0
 lwowskie,Dobromiil,p-022,28,329.0,II. Gminy,rural,77. Smolnica,59.0,dobromilski,Smolnica,3,37,297.0,Smolnica,fuzzy,29109,PRZEMYSKI,dobromilski,near_boundary,1.49,True,,,,,,,,,
 lwowskie,Przemyśl,p-044,51,329.0,II. Gminy,rural,5. Barycz,74.0,przemyski,Barycz,3,49,376.0,Barycz,exact,30374,JAROSŁAWSKI,przemyski,near_boundary,0.16,True,,,,,,,,,

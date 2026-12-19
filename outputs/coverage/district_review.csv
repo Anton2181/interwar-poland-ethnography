@@ -116,7 +116,6 @@ near_boundary,2.74,krakowskie,Grybów,Brzana Górna,748.0,rural,exact,GORLICKI,g
 check_location,4.6,poznanskie,Oborniki,Krosin .,739.0,rural,exact,CZARNKOWSKI,czarnkowski,obornicki,2,43,42758
 check_location,10.05,stanislawowskie,Dolina,Huziejów Stary,739.0,rural,fuzzy,KAŁUSKI,kaluski,dolinski,3,61,45366
 near_boundary,0.51,krakowskie,Grybów,Ostrusza,730.0,rural,exact,TARNOWSKI,tarnowski,gorlicki,3,20,14128
-check_location,11.45,tarnopolskie,Czortków,Szwajkowce,723.0,rural,fuzzy,KOPYCZYNIECKI,kopyczyniecki,czortkowski,3,75,46977
 check_location,8.92,lwowskie,Mościska,Hołódówka,706.0,rural,fuzzy,RUDECKI,rudecki,mosciski,3,48,30191
 label_variant,0.0,pomorskie,Brodnica,Jastrzębie,706.0,rural,exact,BRODNICKI,brodnicki,rrodnicki,2,69,39005
 near_boundary,0.97,lwowskie,Rzeszów,Cierpisz,699.0,rural,exact,ŁAŃCUCKI,lancucki,rzeszowski,3,53,30821
@@ -142,7 +141,6 @@ check_location,3.54,poznanskie,Poznań,Pamiątkowo,600.0,manor,exact,OBORNICKI,o
 near_boundary,0.58,poznanskie,Pleszew,Sobótka,598.0,rural,exact,OSTROWSKI (OSTRÓW WIELKOPOLSKI),ostrowski,jarocinski,2,27,43179
 check_location,9.75,tarnopolskie,Buczacz,Wierzbiatyn,596.0,rural,fuzzy,PODHAJECKI,podhajecki,buczacki,3,75,46891
 near_boundary,1.83,krakowskie,Nowy Sącz,Świdnik,595.0,rural,exact,LIMANOWSKI,limanowski,nowosadecki,3,29,14736
-near_boundary,2.97,stanislawowskie,Stanisławów,Wysoczanka,594.0,rural,fuzzy,PODHAJECKI,podhajecki,stanislawowski,3,68,46092
 label_variant,0.0,pomorskie,Brodnica,Brudzawy,586.0,rural,exact,BRODNICKI,brodnicki,rrodnicki,2,68,38983
 check_location,10.78,tarnopolskie,Brody,Komarówka,586.0,rural,exact,KRZEMIENIECKI,krzemieniecki,brodzki,3,73,46664
 check_location,27.33,stanislawowskie,Kałusz,Majdan,584.0,rural,exact,STANISŁAWOWSKI,stanislawowski,nodwornianski,3,65,45550
@@ -175,7 +173,6 @@ label_variant,0.0,pomorskie,Brodnica,Bobrowo,471.0,rural,exact,BRODNICKI,brodnic
 near_boundary,0.55,poznanskie,Śmigiel,Dłużyna,465.0,rural,exact,LESZCZYŃSKI,leszczynski,koscianski,2,31,44746
 check_location,9.23,stanislawowskie,Dolina,Niniów Górny,463.0,rural,good,STRYJSKI,stryjski,dolinski,3,61,45390
 check_location,11.2,tarnopolskie,Zbaraż,Opryłowce,462.0,rural,fuzzy,KRZEMIENIECKI,krzemieniecki,zbaraski,3,83,47781
-check_location,9.65,tarnopolskie,Tarnopol,Worobijówka,459.0,rural,fuzzy,ZBOROWSKI,zborowski,tarnopolski,3,81,47589
 label_variant,0.0,pomorskie,Brodnica,Zembrze,449.0,rural,exact,BRODNICKI,brodnicki,rrodnicki,2,69,39060
 near_boundary,0.47,poznanskie,Poznań,Krzyszkowo,449.0,rural,exact,OBORNICKI,obornicki,poznanski,2,47,43392
 near_boundary,1.7,poznanskie,Witkowo,Mierzewo,449.0,manor,exact,WRZESIŃSKI,wrzesinski,gnieznienski,2,21,44133
@@ -222,7 +219,6 @@ check_location,3.1,poznanskie,Poznań,Żydowo,343.0,manor,exact,OBORNICKI,oborni
 near_boundary,0.17,poznanskie,Szamotuły,Popowo,342.0,rural,exact,OBORNICKI,obornicki,szamotulski,2,52,43771
 label_variant,0.0,pomorskie,Brodnica,Jajkowo,341.0,rural,exact,BRODNICKI,brodnicki,rrodnicki,2,69,39002
 near_boundary,1.21,krakowskie,Pilzno,Zagórze,335.0,rural,exact,JASIELSKI,jasielski,ropczycki,3,31,14983
-check_location,11.69,poznanskie,Szubin,Ludwikowo,334.0,rural,exact,BYDGOSZCZ (MIASTO),bydgoszcz m,szubinski,2,53,43908
 near_boundary,2.99,poznanskie,Śrem,Żęrniki,334.0,manor,fuzzy,KOŚCIAŃSKI,koscianski,sremski,2,59,45008
 near_boundary,0.7,poznanskie,Śmigiel,Popowo Wonieskie,330.0,rural,exact,LESZCZYŃSKI,leszczynski,koscianski,2,32,44775
 near_boundary,1.49,lwowskie,Dobromiil,Smolnica,329.0,rural,fuzzy,PRZEMYSKI,przemyski,dobromilski,3,37,29109
@@ -363,7 +359,6 @@ near_boundary,0.49,poznanskie,Pleszew,Czarnuszka,178.0,manor,exact,KROTOSZYŃSKI
 near_boundary,0.97,pomorskie,Toruń,Browina,176.0,manor,good,WĄBRZESKI,wabrzeski,torunski,2,88,40329
 near_boundary,1.21,poznanskie,Strzelno,Kościeszki,176.0,manor,fuzzy,ŻNIŃSKI,zninski,mogilenski,2,40,43673
 label_variant,0.0,pomorskie,Brodnica,Sobiesierznie,175.0,rural,exact,BRODNICKI,brodnicki,rrodnicki,2,69,39034
-check_location,6.62,lwowskie,Sokai,Bendiuchy,174.0,rural,exact,ŻÓŁKIEWSKI,zolkiewski,sokalski,3,57,31131
 near_boundary,1.55,poznanskie,Szubin,Jarużyn,172.0,manor,fuzzy,ŻNIŃSKI,zninski,szubinski,2,54,43986
 label_variant,0.0,pomorskie,Brodnica,Płowężek *,171.0,manor,good,BRODNICKI,brodnicki,rrodnicki,2,69,39082
 check_location,4.42,pomorskie,Działdowo,Nowawieś,170.0,rural,exact,BRODNICKI,brodnicki,dzialdowski,2,73,39355
@@ -470,7 +465,6 @@ check_location,4.89,poznanskie,Ostrzeszów,Siedlec,103.0,rural,exact,OSTROWSKI (
 near_boundary,0.41,pomorskie,Wejherowo,Witomino,102.0,manor,exact,GDYNIA (MIASTO),gdynia m,morski,2,82,40527
 check_location,10.68,pomorskie,Świecie,Grabowo,101.0,manor,exact,STAROGARDZKI,starogardzki,swiecki,2,86,40792
 check_location,11.97,poznanskie,Kępno,Nawrotów,100.0,manor,fuzzy,OSTROWSKI (OSTRÓW WIELKOPOLSKI),ostrowski,kepinski,2,30,42227
-check_location,4.59,poznanskie,Międzychód,Kubowo,100.0,rural,fuzzy,SZAMOTULSKI,szamotulski,miedzychodzki,2,37,42403
 near_boundary,2.06,pomorskie,Brodnica,Dzierzno _,99.0,manor,exact,RYPIŃSKI,rypinski,rrodnicki,2,69,39068
 check_location,6.28,pomorskie,Tuchola,Bralewnica,98.0,manor,fuzzy,ŚWIECKI,swiecki,tucholski,2,90,40432
 check_location,7.82,poznanskie,Środa,Szewce,98.0,rural,fuzzy,ŚREMSKI,sremski,sredzki,2,56,45083
@@ -499,7 +493,6 @@ check_location,5.53,poznanskie,Mogilno,Palędzie Kościelne,82.0,manor,fuzzy,INO
 check_location,11.18,poznanskie,Gostyń,Ostrowo,80.0,rural,exact,ŚREMSKI,sremski,gostynski,2,22,41339
 check_location,3.97,pomorskie,Tuchola,Wierzchucin,79.0,manor,fuzzy,ŚWIECKI,swiecki,tucholski,2,90,40447
 near_boundary,2.63,poznanskie,Mogilno,Młecze —_,79.0,manor,fuzzy,INOWROCŁAWSKI,inowroclawski,mogilenski,2,40,42582
-near_boundary,1.4,poznanskie,Oborniki,Gorzewko,79.0,rural,fuzzy,GNIEŹNIEŃSKI,gnieznienski,obornicki,2,43,42740
 check_location,11.86,poznanskie,Oborniki,Cieśle,79.0,manor,fuzzy,CHODZIESKI,chodzieski,obornicki,2,44,42832
 near_boundary,2.69,poznanskie,Oborniki,Boruszyn,77.0,manor,exact,CZARNKOWSKI,czarnkowski,obornicki,2,44,42827
 check_location,4.6,poznanskie,Kościan,Górka,76.0,rural,exact,ŚREMSKI,sremski,koscianski,2,31,41842
@@ -526,7 +519,6 @@ check_location,3.78,poznanskie,Wągrowiec,Bobrowniki,66.0,manor,fuzzy,CHODZIESKI
 check_location,9.05,poznanskie,Strzelno,Witkowo,65.0,manor,exact,GNIEŹNIEŃSKI,gnieznienski,mogilenski,2,40,43705
 near_boundary,2.62,poznanskie,Szubin,Wilkowo,65.0,manor,good,ŻNIŃSKI,zninski,szubinski,2,55,44022
 check_location,7.04,poznanskie,Mogilno,Podgaj,64.0,manor,good,ŻNIŃSKI,zninski,mogilenski,2,40,42586
-near_boundary,2.33,poznanskie,Pleszew,Janków,64.0,rural,exact,KALISKI,kaliski,jarocinski,2,26,43148
 near_boundary,0.7,poznanskie,Strzelno,Jurkowo,64.0,manor,fuzzy,KONIŃSKI,koninski,mogilenski,2,40,43670
 check_location,20.49,poznanskie,Witkowo,Lipki,64.0,rural,fuzzy,WRZESIŃSKI,wrzesinski,gnieznienski,2,20,44063
 check_location,9.49,pomorskie,Lubawa,Ruda,62.0,manor,exact,BRODNICKI,brodnicki,lubawski,2,80,39938
@@ -547,7 +539,6 @@ near_boundary,1.92,poznanskie,Witkowo,Mystki,53.0,rural,exact,ŚREDZKI,sredzki,w
 check_location,5.2,poznanskie,Chodzież,Nowebudy,51.0,manor,exact,WĄGROWIECKI,wagrowiecki,chodzieski,2,18,41090
 near_boundary,1.87,poznanskie,Poznań,Węglewko,51.0,rural,fuzzy,SZAMOTULSKI,szamotulski,poznanski,2,48,43323
 near_boundary,2.41,poznanskie,Wągrowiec,Brzezinko,51.0,rural,good,OBORNICKI,obornicki,wagrowiecki,2,59,44539
-near_boundary,2.96,poznanskie,Szamotuły,Witkowice,50.0,rural,fuzzy,POZNAŃSKI,poznanski,szamotulski,2,52,43796
 near_boundary,0.52,pomorskie,Świecie,Cisiny,49.0,rural,exact,ŚWIECKI,swiecki,tucholski,2,89,40652
 near_boundary,0.9,poznanskie,Szubin,Żdziersko,49.0,manor,fuzzy,ŻNIŃSKI,zninski,szubinski,2,55,44027
 near_boundary,2.24,poznanskie,Witkowo,Jaworowo,49.0,rural,good,WĄGROWIECKI,wagrowiecki,gnieznienski,2,20,44056
@@ -556,7 +547,6 @@ check_location,5.65,pomorskie,Toruń,Borek,47.0,manor,fuzzy,CHEŁMIŃSKI,chelmin
 check_location,10.89,poznanskie,Wolsztyn,Dąbrówka,45.0,manor,exact,NOWOTOMYSKI,nowotomyski,wolsztynski,2,62,44237
 check_location,7.17,poznanskie,Szubin,Połętowo,44.0,rural,fuzzy,ŻNIŃSKI,zninski,szubinski,2,54,43931
 near_boundary,0.8,poznanskie,Wągrowiec,Pomarzanki,41.0,rural,good,GNIEŹNIEŃSKI,gnieznienski,wagrowiecki,2,60,44623
-check_location,3.93,poznanskie,Oborniki,Nieszawka,40.0,rural,fuzzy,GNIEŹNIEŃSKI,gnieznienski,obornicki,2,43,42773
 check_location,7.03,poznanskie,Ostrzeszów,Wielowieś,39.0,manor,exact,OSTROWSKI (OSTRÓW WIELKOPOLSKI),ostrowski,kepinski,2,30,43038
 check_location,8.67,poznanskie,Leszno,Bielawy,38.0,manor,exact,KOŚCIAŃSKI,koscianski,leszczynski,2,36,42335
 check_location,8.79,poznanskie,Szubin,Ostatkowo,38.0,rural,fuzzy,ŻNIŃSKI,zninski,szubinski,2,54,43924
@@ -573,7 +563,6 @@ check_location,4.71,poznanskie,Poznań,Głębocko *,28.0,rural,exact,OBORNICKI,o
 check_location,5.92,poznanskie,Oborniki,Jaracz-Młyn,27.0,manor,fuzzy,SZAMOTULSKI,szamotulski,obornicki,2,44,42838
 check_location,6.4,poznanskie,Oborniki,Rożnowo-Młyn,27.0,manor,fuzzy,POZNAŃSKI,poznanski,obornicki,2,44,42860
 check_location,3.66,poznanskie,Pleszew,Pawłów,27.0,rural,good,KALISKI,kaliski,jarocinski,2,26,43168
-check_location,10.21,poznanskie,Szubin,Michalinka,25.0,rural,fuzzy,BYDGOSKI,bydgoski,szubinski,2,53,43914
 check_location,8.84,poznanskie,Września,Zberki,25.0,rural,fuzzy,JAROCIŃSKI,jarocinski,wrzesinski,2,63,44309
 near_boundary,0.92,poznanskie,Poznań,Podarzewice,23.0,rural,fuzzy,ŚREMSKI,sremski,poznanski,2,48,43297
 check_location,4.15,poznanskie,Wyrzysk,Zawada,22.0,manor,exact,BYDGOSKI,bydgoski,wyrzyski,2,67,44529

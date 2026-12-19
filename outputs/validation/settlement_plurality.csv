@@ -11645,7 +11645,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4873836.1,3235575.4,1,16011,same,0,0,pl,pl,pl,pl,pl,pl
 4873482.0,3231280.1,1,16012,same,0,0,pl,pl,pl,pl,pl,pl
 4860261.7,3233303.0,3,16013,same,0,0,pl,pl,pl,pl,pl,pl
-4869644.9,3229737.5,7,16014,same,0,0,pl,pl,pl,pl,pl,pl
+4869644.9,3229737.5,6,16014,same,0,0,pl,pl,pl,pl,pl,pl
 4873900.0,3233413.1,4,16016,same,0,0,pl,pl,pl,pl,pl,pl
 4868298.6,3233036.8,1,16019,same,0,0,pl,pl,pl,pl,pl,pl
 4871101.9,3232873.2,1,16020,same,0,0,pl,pl,pl,pl,pl,pl
@@ -20987,7 +20987,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5327429.6,3138867.9,1,31128,varies,1,0,pl,pl,jew,jew,jew,jew
 5310394.9,3125069.2,1,31129,varies,1,0,pl,pl,jew,jew,jew,jew
 5332778.3,3151586.4,2,31130,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
-5329973.0,3108157.1,1,31131,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
+5327874.2,3127733.9,1,31131,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5315188.6,3129815.2,1,31132,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5337549.9,3143909.3,2,31133,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5319592.6,3138979.2,2,31134,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
@@ -28100,7 +28100,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4821514.8,3293220.8,2,41187,same,0,0,pl,pl,pl,pl,pl,pl
 4824302.9,3290424.1,2,41188,same,0,0,pl,pl,pl,pl,pl,pl
 4827124.0,3305801.8,1,41189,same,0,0,pl,pl,pl,pl,pl,pl
-4811963.7,3296277.0,3,41190,same,0,0,pl,pl,pl,pl,pl,pl
+4811963.7,3296277.0,2,41190,same,0,0,pl,pl,pl,pl,pl,pl
 4819257.3,3317579.0,5,41191,same,0,0,pl,pl,pl,pl,pl,pl
 4836563.3,3300970.0,2,41192,same,0,0,pl,pl,pl,pl,pl,pl
 4821267.9,3289793.7,1,41193,same,0,0,pl,pl,pl,pl,pl,pl
@@ -28110,7 +28110,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4825155.5,3298903.5,1,41197,same,0,0,pl,pl,pl,pl,pl,pl
 4844772.7,3297920.9,1,41198,same,0,0,pl,pl,pl,pl,pl,pl
 4817008.9,3305585.2,1,41199,same,0,0,pl,pl,pl,pl,pl,pl
-4808776.8,3297884.9,2,41200,same,0,0,pl,pl,pl,pl,pl,pl
+4808776.8,3297884.9,1,41200,same,0,0,pl,pl,pl,pl,pl,pl
 4826787.1,3307047.8,1,41201,same,0,0,de,de,de,de,de,de
 4812526.6,3300087.3,1,41202,same,0,0,pl,pl,pl,pl,pl,pl
 4823464.0,3297430.0,1,41203,same,0,0,pl,pl,pl,pl,pl,pl
@@ -28157,7 +28157,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4811239.3,3297664.0,1,41245,same,0,0,de,de,de,de,de,de
 4815787.8,3299557.1,1,41246,same,0,0,pl,pl,pl,pl,pl,pl
 4821862.6,3309694.6,1,41247,same,0,0,pl,pl,pl,pl,pl,pl
-4821266.3,3297994.4,1,41248,same,0,0,pl,pl,pl,pl,pl,pl
+4821266.3,3297994.4,1,41248,varies,1,0,de,de,pl,pl,pl,pl
 4838815.3,3299435.9,1,41249,same,0,0,pl,pl,pl,pl,pl,pl
 4814025.7,3298730.3,1,41250,same,0,0,pl,pl,pl,pl,pl,pl
 4822109.2,3306618.9,1,41251,same,0,0,de,de,de,de,de,de
@@ -28187,7 +28187,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4813474.3,3209845.2,1,41290,same,0,0,pl,pl,pl,pl,pl,pl
 4796548.6,3209564.6,2,41291,same,0,0,pl,pl,pl,pl,pl,pl
 4806399.1,3215754.0,2,41292,same,0,0,pl,pl,pl,pl,pl,pl
-4807628.8,3216614.2,3,41293,same,0,0,pl,pl,pl,pl,pl,pl
+4807628.8,3216614.2,2,41293,same,0,0,pl,pl,pl,pl,pl,pl
 4801795.0,3219171.3,1,41294,same,0,0,pl,pl,pl,pl,pl,pl
 4801108.1,3212517.9,1,41295,same,0,0,pl,pl,pl,pl,pl,pl
 4801027.7,3208682.6,1,41296,same,0,0,pl,pl,pl,pl,pl,pl
@@ -28992,7 +28992,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4718967.8,3298737.6,1,42400,same,0,0,de,de,de,de,de,de
 4728736.2,3298492.6,2,42401,same,0,0,pl,pl,pl,pl,pl,pl
 4728399.6,3281794.1,1,42402,same,0,0,pl,pl,pl,pl,pl,pl
-4743421.7,3307170.4,2,42403,same,0,0,pl,pl,pl,pl,pl,pl
+4734542.5,3284843.9,1,42403,same,0,0,pl,pl,pl,pl,pl,pl
 4731578.9,3292572.7,2,42404,same,0,0,pl,pl,pl,pl,pl,pl
 4733211.6,3289018.0,2,42405,same,0,0,pl,pl,pl,pl,pl,pl
 4726653.5,3279344.1,2,42406,same,0,0,pl,pl,pl,pl,pl,pl
@@ -29252,6 +29252,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4790436.1,3315124.1,1,42737,same,0,0,pl,pl,pl,pl,pl,pl
 4798873.4,3298587.7,2,42738,same,0,0,pl,pl,pl,pl,pl,pl
 4801904.6,3297240.5,1,42739,same,0,0,pl,pl,pl,pl,pl,pl
+4783138.6,3317846.7,1,42740,same,0,0,pl,pl,pl,pl,pl,pl
 4785442.1,3321837.9,3,42741,same,0,1,pl,pl,pl,pl,pl,pl
 4789744.4,3318935.1,2,42742,same,0,0,pl,pl,pl,pl,pl,pl
 4784585.1,3323576.9,1,42744,same,0,0,de,de,de,de,de,de
@@ -29283,6 +29284,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4792780.4,3298443.7,1,42770,same,0,0,de,de,de,de,de,de
 4778253.4,3296242.8,2,42771,same,0,0,pl,pl,pl,pl,pl,pl
 4793288.1,3308749.2,1,42772,same,0,0,de,de,de,de,de,de
+4793782.8,3306095.2,1,42773,same,0,0,pl,pl,pl,pl,pl,pl
 4777348.0,3307490.6,1,42774,same,0,0,de,de,de,de,de,de
 4782255.0,3298456.3,2,42775,same,0,0,pl,pl,pl,pl,pl,pl
 4770285.0,3301233.4,1,42776,same,0,0,pl,pl,pl,pl,pl,pl
@@ -29546,6 +29548,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4858579.0,3211180.6,1,43142,same,0,0,pl,pl,pl,pl,pl,pl
 4858112.4,3215075.2,2,43145,same,0,0,pl,pl,pl,pl,pl,pl
 4855800.9,3213549.4,1,43146,same,0,0,pl,pl,pl,pl,pl,pl
+4859914.7,3221256.9,1,43148,same,0,0,pl,pl,pl,pl,pl,pl
 4868561.5,3223163.7,2,43149,same,0,0,pl,pl,pl,pl,pl,pl
 4861923.8,3223427.3,1,43150,same,0,0,pl,pl,pl,pl,pl,pl
 4848359.1,3219213.1,1,43151,same,0,0,pl,pl,pl,pl,pl,pl
@@ -29757,7 +29760,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4781715.2,3262184.0,2,43429,same,0,0,pl,pl,pl,pl,pl,pl
 4786592.1,3295421.3,1,43430,same,0,0,pl,pl,pl,pl,pl,pl
 4782049.8,3266807.0,1,43431,same,0,0,pl,pl,pl,pl,pl,pl
-4771971.8,3274703.6,3,43432,same,0,0,pl,pl,pl,pl,pl,pl
+4771971.8,3274703.6,2,43432,same,0,0,pl,pl,pl,pl,pl,pl
 4787501.6,3267646.8,2,43433,same,0,0,pl,pl,pl,pl,pl,pl
 4778024.7,3261019.5,1,43434,same,0,0,pl,pl,pl,pl,pl,pl
 4781358.5,3277424.7,1,43435,same,0,0,pl,pl,pl,pl,pl,pl
@@ -29977,6 +29980,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4759697.2,3293115.8,2,43747,same,0,0,pl,pl,pl,pl,pl,pl
 4743832.6,3287107.0,1,43748,same,0,0,pl,pl,pl,pl,pl,pl
 4753308.3,3287049.6,2,43749,same,0,0,pl,pl,pl,pl,pl,pl
+4743421.7,3307170.4,1,43750,same,0,0,pl,pl,pl,pl,pl,pl
 4761488.7,3279674.7,2,43751,same,0,0,pl,pl,pl,pl,pl,pl
 4758583.5,3281263.4,2,43752,same,0,0,pl,pl,pl,pl,pl,pl
 4751916.2,3278944.9,2,43753,same,0,0,pl,pl,pl,pl,pl,pl
@@ -30014,6 +30018,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4763226.7,3275981.6,1,43793,same,0,0,pl,pl,pl,pl,pl,pl
 4758171.3,3282734.7,1,43794,same,0,0,pl,pl,pl,pl,pl,pl
 4762737.7,3274123.4,1,43795,same,0,0,pl,pl,pl,pl,pl,pl
+4763816.7,3285464.9,1,43796,same,0,0,pl,pl,pl,pl,pl,pl
 4747184.9,3302343.4,2,43797,same,0,0,pl,pl,pl,pl,pl,pl
 4750441.6,3293161.1,2,43798,same,0,0,pl,pl,pl,pl,pl,pl
 4756485.9,3275267.2,1,43799,same,0,0,pl,pl,pl,pl,pl,pl
@@ -30051,7 +30056,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4847493.7,3352755.6,1,43873,same,0,0,de,de,de,de,de,de
 4851722.0,3346526.1,1,43874,same,0,0,pl,pl,pl,pl,pl,pl
 4846263.5,3355267.2,1,43876,same,0,0,pl,pl,pl,pl,pl,pl
-4837074.7,3359500.8,1,43877,same,0,0,de,de,de,de,de,de
+4837074.7,3359500.8,1,43877,same,0,0,pl,pl,pl,pl,pl,pl
 4805320.0,3341690.0,2,43878,same,0,0,pl,pl,pl,pl,pl,pl
 4842448.8,3341905.3,1,43879,same,0,0,pl,pl,pl,pl,pl,pl
 4833893.3,3341924.8,1,43880,same,0,0,de,de,de,de,de,de
@@ -30078,12 +30083,12 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4838962.9,3345716.5,1,43903,same,0,0,pl,pl,pl,pl,pl,pl
 4855819.3,3333700.1,2,43904,same,0,0,pl,pl,pl,pl,pl,pl
 4813762.4,3352167.7,1,43907,same,0,0,pl,pl,pl,pl,pl,pl
-4853910.8,3367310.7,1,43908,same,0,0,de,de,de,de,de,de
+4817009.4,3355906.3,1,43908,same,0,0,de,de,de,de,de,de
 4820082.1,3348446.7,2,43909,same,0,1,de,de,de,de,de,de
 4852496.7,3334207.2,2,43911,same,0,0,de,de,de,de,de,de
 4858494.4,3338698.6,2,43912,same,0,0,pl,pl,pl,pl,pl,pl
 4842208.6,3335656.8,2,43913,same,0,0,pl,pl,pl,pl,pl,pl
-4834208.2,3371073.8,1,43914,same,0,0,pl,pl,pl,pl,pl,pl
+4822265.0,3356234.6,1,43914,same,0,0,pl,pl,pl,pl,pl,pl
 4812016.8,3353811.5,1,43915,same,0,0,pl,pl,pl,pl,pl,pl
 4848409.8,3335549.9,2,43916,same,0,0,pl,pl,pl,pl,pl,pl
 4833937.7,3356008.0,1,43917,same,0,0,pl,pl,pl,pl,pl,pl
@@ -30105,7 +30110,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4853146.8,3349647.4,1,43937,same,0,0,pl,pl,pl,pl,pl,pl
 4859180.2,3335004.7,1,43938,same,0,0,pl,pl,pl,pl,pl,pl
 4837082.8,3356697.9,1,43939,same,0,0,de,de,de,de,de,de
-4852584.5,3364178.9,1,43940,same,0,0,pl,pl,pl,pl,pl,pl
+4823513.4,3355308.4,1,43940,same,0,0,de,de,de,de,de,de
 4844356.7,3353524.4,1,43941,same,0,0,de,de,de,de,de,de
 4832024.8,3351874.3,1,43942,same,0,0,pl,pl,pl,pl,pl,pl
 4831392.1,3351187.0,1,43943,same,0,0,de,de,de,de,de,de
@@ -30750,6 +30755,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4806273.6,3255956.3,1,44838,same,0,0,de,de,de,de,de,de
 4792925.2,3241961.8,2,44841,same,0,0,pl,pl,pl,pl,pl,pl
 4800692.8,3236641.9,1,44842,same,0,0,pl,pl,pl,pl,pl,pl
+4803769.0,3238942.2,1,44843,same,0,0,pl,pl,pl,pl,pl,pl
 4784101.8,3254790.1,1,44844,same,0,0,pl,pl,pl,pl,pl,pl
 4799347.0,3263796.7,1,44845,same,0,0,pl,pl,pl,pl,pl,pl
 4791955.1,3248012.4,2,44846,same,0,0,pl,pl,pl,pl,pl,pl
@@ -31648,7 +31654,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5390072.9,2988066.0,1,46076,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5390586.9,2999003.0,1,46077,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5375818.7,3002009.5,1,46078,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
-5385571.7,2997881.3,1,46079,varies,1,0,ukr,ukr,pl,ukr,pl,pl
+5385571.7,2997881.3,1,46079,varies,1,0,ukr,pl,pl,ukr,pl,pl
 5379079.8,2993874.7,1,46080,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5400256.5,2995280.2,1,46081,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5390522.0,2998770.1,1,46082,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
@@ -31660,7 +31666,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5383778.3,2989094.1,1,46089,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5395030.4,2993274.6,1,46090,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5393422.2,2978621.1,1,46091,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
-5407769.6,3003321.1,3,46092,same,0,1,pl,pl,pl,pl,pl,pl
+5380200.7,2984662.5,1,46092,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5389125.9,2961311.0,1,46093,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5387789.1,2974461.2,1,46094,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5387049.8,2996854.1,1,46095,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32196,7 +32202,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5436651.5,2996827.0,2,46900,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5436363.4,3015646.9,1,46904,same,0,0,pl,pl,pl,pl,pl,pl
 5432782.5,2992606.0,1,46907,same,0,0,pl,pl,pl,pl,pl,pl
-5466718.7,3001868.2,2,46942,varies,0,2,pl,pl,jew,jew,jew,jew
+5466718.7,3001868.2,2,46942,varies,0,2,jew,pl,jew,jew,jew,jew
 5464975.2,2992858.7,1,46943,same,0,0,pl,pl,pl,pl,pl,pl
 5462058.3,2985027.4,1,46944,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5452646.2,2990938.4,1,46945,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32228,7 +32234,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5477141.2,3000316.1,2,46973,varies,1,1,pl,pl,ukr,ukr,ukr,ukr
 5475926.1,2999263.8,1,46975,varies,1,0,pl,pl,pl,ukr,pl,pl
 5462440.0,2993983.7,1,46976,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
-5484801.7,3014424.0,3,46977,varies,0,3,pl,pl,ukr,ukr,ukr,ukr
+5476320.4,3004419.4,1,46977,same,0,0,pl,pl,pl,pl,pl,pl
 5465125.6,2984879.3,1,46978,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5470837.0,2997414.8,1,46979,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5471139.3,2989417.2,1,46980,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32236,10 +32242,10 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5472540.7,2988431.0,1,46982,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5475770.8,2995627.6,1,46983,same,0,0,pl,pl,pl,pl,pl,pl
 5455874.3,3011991.9,1,46984,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
-5472789.2,3013026.4,2,46985,varies,1,2,pl,pl,pl,ukr,pl,pl
+5472789.2,3013026.4,2,46985,varies,1,1,pl,pl,pl,ukr,pl,pl
 5494309.6,2998868.6,2,46986,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5478985.7,3020544.7,2,46987,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
-5470753.7,3025241.6,2,46988,same,1,1,pl,pl,pl,pl,pl,pl
+5470753.7,3025241.6,2,46988,same,0,0,pl,pl,pl,pl,pl,pl
 5488462.3,3014124.7,2,46989,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5490421.7,3036610.1,2,46990,varies,1,2,ukr,pl,ukr,ukr,ukr,ukr
 5481735.4,3000412.1,2,46991,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32262,11 +32268,11 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5480325.4,3020069.2,2,47010,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5481594.3,3019265.4,1,47011,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5493216.9,3016777.2,1,47012,same,0,0,pl,pl,pl,pl,pl,pl
-5470665.1,3008790.1,2,47013,varies,0,2,ukr,pl,ukr,ukr,ukr,ukr
+5470665.1,3008790.1,2,47013,varies,1,1,ukr,pl,ukr,ukr,ukr,ukr
 5470398.5,3030105.0,2,47014,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5483924.8,3026992.2,2,47015,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5486251.3,3021939.2,2,47018,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
-5493029.8,3007192.3,2,47019,varies,1,1,pl,pl,pl,ukr,pl,pl
+5493029.8,3007192.3,2,47019,same,1,1,pl,pl,pl,pl,pl,pl
 5497296.7,3000844.7,2,47020,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5492168.5,3010444.1,3,47021,varies,2,2,ukr,pl,pl,ukr,pl,pl
 5467474.5,3017827.8,1,47024,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32275,6 +32281,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5489787.7,3022186.0,1,47027,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5463481.4,3012370.8,2,47028,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5474732.2,3021581.6,2,47029,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
+5484801.7,3014424.0,2,47030,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5490936.6,3004609.8,1,47031,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5472062.8,3031189.1,1,47032,varies,1,0,pl,pl,ukr,ukr,ukr,ukr
 5496541.0,3004831.4,2,47033,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32363,7 +32370,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5427268.6,3018376.9,2,47177,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5405947.6,3019854.9,2,47178,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5405786.6,3014561.7,2,47179,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
-5409627.9,3006153.7,1,47180,same,0,0,pl,pl,pl,pl,pl,pl
+5409627.9,3006153.7,1,47180,varies,1,0,pl,pl,pl,ukr,pl,pl
 5422291.4,3014935.2,2,47181,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5442477.4,3043482.7,3,47182,same,0,0,pl,pl,pl,pl,pl,pl
 5410468.5,3022871.5,2,47183,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
@@ -32385,12 +32392,13 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5395492.2,3016772.1,2,47199,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5417976.2,3006777.0,2,47200,same,0,0,pl,pl,pl,pl,pl,pl
 5410291.0,3028059.1,2,47201,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
+5407769.6,3003321.1,2,47202,same,0,0,pl,pl,pl,pl,pl,pl
 5410584.7,3016920.5,2,47203,same,0,0,pl,pl,pl,pl,pl,pl
 5418343.0,3032198.5,2,47204,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5431457.0,3018714.0,2,47206,same,0,0,pl,pl,pl,pl,pl,pl
 5404163.5,3021827.4,1,47208,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5431549.7,3017130.3,2,47210,varies,1,1,pl,pl,ukr,ukr,ukr,ukr
-5410658.9,3008287.2,1,47211,varies,1,0,pl,pl,pl,ukr,pl,pl
+5410658.9,3008287.2,1,47211,varies,1,0,pl,pl,ukr,ukr,ukr,ukr
 5410427.5,3004053.3,2,47212,same,0,0,pl,pl,pl,pl,pl,pl
 5407739.7,3011032.4,1,47213,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5431070.5,3024960.3,2,47214,same,0,0,pl,pl,pl,pl,pl,pl
@@ -32593,8 +32601,8 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5450452.8,3054282.4,1,47542,varies,1,0,pl,pl,pl,ukr,pl,pl
 5452709.9,3047812.9,1,47543,same,0,0,pl,pl,pl,pl,pl,pl
 5428634.2,3067851.8,2,47544,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
-5433668.7,3063594.0,2,47545,varies,1,1,pl,pl,ukr,ukr,ukr,ukr
-5433324.3,3071712.6,2,47547,varies,1,2,pl,pl,ukr,ukr,ukr,ukr
+5433668.7,3063594.0,2,47545,varies,1,2,pl,pl,pl,ukr,pl,pl
+5433324.3,3071712.6,2,47547,varies,0,2,pl,pl,ukr,ukr,ukr,ukr
 5434462.2,3066640.9,1,47548,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5432348.5,3067262.5,1,47549,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5427605.7,3071029.0,3,47550,varies,2,2,pl,pl,ukr,ukr,ukr,ukr
@@ -32613,7 +32621,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5442066.4,3045667.5,2,47565,varies,1,1,pl,pl,ukr,ukr,ukr,ukr
 5429902.3,3068825.3,1,47566,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5426275.9,3077763.7,2,47567,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
-5443256.3,3045861.4,1,47568,varies,1,0,pl,pl,pl,ukr,pl,pl
+5443256.3,3045861.4,1,47568,same,0,0,pl,pl,pl,pl,pl,pl
 5436780.9,3041824.6,2,47569,varies,1,1,ukr,pl,ukr,ukr,ukr,ukr
 5421380.7,3073298.8,2,47570,varies,0,2,pl,pl,pl,ukr,pl,pl
 5426434.6,3073634.8,4,47571,varies,0,4,pl,pl,ukr,ukr,ukr,ukr
@@ -32632,7 +32640,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5453589.7,3040392.5,2,47586,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5444129.5,3061666.0,1,47587,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5451089.4,3051214.7,1,47588,same,0,0,pl,pl,pl,pl,pl,pl
-5410948.0,3064303.5,2,47589,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
+5427753.7,3064610.3,1,47589,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
 5430615.7,3052463.2,1,47590,same,0,0,pl,pl,pl,pl,pl,pl
 5439929.5,3058787.2,1,47591,same,0,0,pl,pl,pl,pl,pl,pl
 5450067.8,3047259.5,1,47593,same,0,0,pl,pl,pl,pl,pl,pl
@@ -32827,6 +32835,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 5396987.1,3065055.1,2,47888,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5415391.0,3086771.6,2,47889,same,1,1,ukr,ukr,ukr,ukr,ukr,ukr
 5409568.9,3064113.6,1,47890,same,0,0,ukr,ukr,ukr,ukr,ukr,ukr
+5410948.0,3064303.5,1,47891,varies,1,0,ukr,ukr,jew,ukr,jew,jew
 5402928.6,3062516.9,2,47892,same,0,1,ukr,ukr,ukr,ukr,ukr,ukr
 5413210.1,3083888.6,1,47893,same,0,0,pl,pl,pl,pl,pl,pl
 5420395.8,3077849.1,1,47894,same,0,0,pl,pl,pl,pl,pl,pl

@@ -433,7 +433,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 7,38.0,CZORTKOWSKI,Szmańkowce,rural,16,1180,True,matched,1.0,46974.0,Szmańkowce,exact,Q4525602,,346.747
 7,39.0,CZORTKOWSKI,Szmańkowczyki,rural,17,810,True,matched,1.0,46975.0,Szmańkowczyki,exact,Q4525604,,272.715
 7,40.0,CZORTKOWSKI,Szulhanówka,rural,17,1360,True,matched,1.0,46976.0,Szulhanówka,exact,Q4527534,,344.841
-7,41.0,CZORTKOWSKI,Szwajkowce,rural,17,800,False,no matching district name,,,,,Q4521605,,
+7,41.0,CZORTKOWSKI,Szwajkowce,rural,17,800,True,matched,1.0,46977.0,Szwajkowce,reviewed gazetteer,Q4521605,Q4521605,0.042
 7,42.0,CZORTKOWSKI,Tarnawka,rural,17,660,False,no matching district name,,,,,Q4452056,,
 7,43.0,CZORTKOWSKI,Uhryń,rural,17,1870,True,matched,1.0,46979.0,Uhryń,exact,Q4469172,,27.042
 7,44.0,CZORTKOWSKI,Ułaszkowce,rural,17,2400,True,matched,1.0,46980.0,"Ułaszkowce, m-ko",exact,Q4470921,,225.907
@@ -2732,7 +2732,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 43,1.0,SOKALSKI,Sokal,town,80,12950,True,matched,1.0,31128.0,"Sokal, m:to",exact,Q1000927,,998.774
 43,2.0,SOKALSKI,Bełz,town,80,5200,True,matched,1.0,31129.0,Bełz,exact,Q156565,,628.754
 43,3.0,SOKALSKI,Baranie Peretoki,rural,80,810,False,no matching district name,,,,,Q4351008,,
-43,4.0,SOKALSKI,Bendiuchy,rural,80,230,False,no matching district name,,,,,Q4083726,,
+43,4.0,SOKALSKI,Bendiuchy,rural,80,230,True,matched,1.0,31131.0,Bendiuchy,reviewed gazetteer,Q4083726,Q4083726,0.061
 43,5.0,SOKALSKI,Bezejów,rural,80,440,True,matched,1.0,31132.0,Bezejów,Wikidata village,Q9169844,Q9169844,0.024
 43,6.0,SOKALSKI,Bobiatyn,rural,80,1210,False,multiple mapped records,2.0,,,,Q4088947,,
 43,7.0,SOKALSKI,Bojanice,rural,80,500,True,matched,1.0,31134.0,Bojanice,fuzzy,Q4095462,,164.754
@@ -2921,7 +2921,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 44,87.0,STANISŁAWOWSKI,Wołczków,rural,84,1260,False,missing reference,,,,,,,
 44,88.0,STANISŁAWOWSKI,Wołczyniec,rural,84,3400,True,matched,1.0,46091.0,Wołczyniec,good,Q4124260,,410.931
 44,89.0,STANISŁAWOWSKI,Wiktorów,rural,85,2970,True,matched,1.0,46089.0,Wiktorów,exact,Q4111071,,582.485
-44,90.0,STANISŁAWOWSKI,Wysoczanka,rural,85,820,False,no matching district name,,,,,Q4129594,,
+44,90.0,STANISŁAWOWSKI,Wysoczanka,rural,85,820,True,matched,1.0,46092.0,Wysoczanka,reviewed gazetteer,Q4129594,Q4129594,0.057
 44,91.0,STANISŁAWOWSKI,Zabereże,rural,85,1130,False,no matching district name,,,,,Q7272388,,
 44,92.0,STANISŁAWOWSKI,Zagwódż,rural,85,2390,False,missing reference,,,,,,,
 44,93.0,STANISŁAWOWSKI,Załukwa,rural,85,2350,False,missing reference,,,,,,,
@@ -3170,7 +3170,7 @@ povit_id,hromada_id,powiat,hromada_pl,hromada_type,page,pop_total,matched,reason
 47,81.0,TARNOPOLSKI,Toustoług,rural,91,1130,True,matched,1.0,47588.0,Toustoług,good,Q4459982,,246.343
 47,82.0,TARNOPOLSKI,Wesełówka,rural,91,420,False,missing reference,,,,,,,
 47,83.0,TARNOPOLSKI,Wola Mazowiecka,rural,91,1060,False,missing reference,,,,,,,
-47,84.0,TARNOPOLSKI,Worobijówka,rural,91,540,False,no matching district name,,,,,Q4125089,,
+47,84.0,TARNOPOLSKI,Worobijówka,rural,91,540,True,matched,1.0,47589.0,Worobijówka,reviewed gazetteer,Q4125089,Q4125089,0.051
 47,85.0,TARNOPOLSKI,Wysypowce,rural,92,640,False,missing reference,,,,,,,
 47,86.0,TARNOPOLSKI,Zabojki,rural,92,1670,True,matched,1.0,47590.0,Zabojki,exact,Q4182500,,199.753
 47,87.0,TARNOPOLSKI,Zarudzie,rural,92,490,False,missing reference,2.0,,,,,,

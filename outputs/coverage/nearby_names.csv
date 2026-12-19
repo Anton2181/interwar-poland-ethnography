@@ -433,7 +433,7 @@ record,vol,powiat_1921,gmina,name,pop21,quality,anchor_record,anchor_vol,anchor_
 52023,warszawskie,Mińsk Mazowiecki,Siennica,Wiatraki,32.0,fuzzy,23981,lubelskie,Garwolin,Wola Rębkowska I,Trąbki,91.0,exact,0.0,True
 51929,warszawskie,Mińsk Mazowiecki,Mińsk,Wyględówka,32.0,good,27596,lubelskie,Węgrów,Ossówno,Wyględówek,136.0,exact,0.0,True
 421,bialostockie,Białowieża,Suchopol,Mała Część,32.0,fuzzy,36331,poleskie,Brześć,Dmitrowicze,Sieliszcze Male,38.0,exact,0.0,True
-19663,lodzkie,Słupca,Gm Środziec,Janów,32.0,good,43148,poznanskie,Pleszew,II. Gminy,Janków,64.0,exact,0.0,True
+19663,lodzkie,Słupca,Gm Środziec,Janów,32.0,good,43214,poznanskie,Pleszew,III. Obszary dworskie,Janków,97.0,exact,0.0,True
 19613,lodzkie,Słupca,Ciążeń,Rokosz,32.0,fuzzy,44091,poznanskie,Witkowo,II. Gminy,Rakowo,130.0,exact,0.0,True
 17494,lodzkie,Koło,Sompolno,Lasek,32.0,fuzzy,52501,warszawskie,Nieszawa,"UI, DOBUSZYCĘ",Łysek,99.0,exact,0.0,True
 17122,lodzkie,Koło,Drzewce,Banachów,32.0,fuzzy,58062,warszawskie,Włocławek,Pyszkowo,Boniewo,189.0,exact,0.0,True

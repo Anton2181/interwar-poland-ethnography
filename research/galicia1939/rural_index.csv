@@ -373,7 +373,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 7,38.0,CZORTKOWSKI,Szmańkowce,75,Szmańkowce,Шманьківці,16,roman_cath_grouping_approx,single,Q4525602,255.0,235.0,1127.0,1112.0,1180,-1.331,6.1151,1.6949,59.322,37.2881
 7,39.0,CZORTKOWSKI,Szmańkowczyki,75,Szmańkowczyki,Шманьківчики,17,,single,Q4525604,133.0,169.0,710.0,760.0,810,7.0423,6.5789,3.0864,71.6049,23.4568
 7,40.0,CZORTKOWSKI,Szulhanówka,75,Szulhanówka,Шульганівка,17,,single,Q4527534,214.0,252.0,997.0,1275.0,1360,27.8837,6.6667,1.4706,90.4412,6.6176
-7,41.0,CZORTKOWSKI,Szwajkowce,75,Szwajkowce,Швайківці,17,,index only,Q4521605,127.0,128.0,723.0,752.0,800,4.0111,6.383,2.5,68.75,26.25
+7,41.0,CZORTKOWSKI,Szwajkowce,75,Szwajkowce,Швайківці,17,,single,Q4521605,127.0,128.0,723.0,752.0,800,4.0111,6.383,2.5,68.75,26.25
 7,44.0,CZORTKOWSKI,Ułaszkowce (m-ko),75,Ułaszkowce,Улашківці,17,,single,Q4470921,388.0,515.0,2037.0,2251.0,2400,10.5056,6.6193,1.6667,80.8333,11.6667
 7,46.0,CZORTKOWSKI,Zalesie,75,Zalesie,Залісся,17,latynnyky_polonization,single,Q4185299,384.0,475.0,2012.0,2231.0,2500,10.8847,12.0574,5.6,62.4,30.8
 7,48.0,CZORTKOWSKI,Zwiniacz,75,Zwiniacz,Звиняч,17,,single,Q4189648,402.0,476.0,2056.0,2210.0,2360,7.4903,6.7873,0.8475,92.7966,5.0847
@@ -2319,7 +2319,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 42,38.0,ŚNIATYŃSKI,Zawale,70,Zawale,Завальля,79,,index only,,435.0,439.0,1699.0,1613.0,1680,-5.0618,4.1538,0.5952,97.619,0.5952
 42,39.0,ŚNIATYŃSKI,Zebranówka,70,Zebranówka,Зібранівка,79,,single,Q4191730,204.0,160.0,961.0,664.0,690,-30.9053,3.9157,1.4493,95.6522,1.4493
 43,3.0,SOKALSKI,Baranie Peretoki,57,Baranie Peretoki,Барані Перетоки,80,,index only,Q4351008,135.0,132.0,748.0,759.0,810,1.4706,6.7194,0.0,90.1235,9.8765
-43,4.0,SOKALSKI,Bendiuchy,57,Bendiuchy,Бендюга,80,,index only,Q4083726,31.0,40.0,174.0,216.0,230,24.1379,6.4815,6.5217,91.3043,2.1739
+43,4.0,SOKALSKI,Bendiuchy,57,Bendiuchy,Бендюга,80,,single,Q4083726,31.0,40.0,174.0,216.0,230,24.1379,6.4815,6.5217,91.3043,2.1739
 43,5.0,SOKALSKI,Bezejów,57,Bezejów,Безеїв,80,,single,Q9169844,68.0,77.0,403.0,414.0,440,2.7295,6.2802,6.8182,77.2727,13.6364
 43,6.0,SOKALSKI,Bobiatyn,57,Bobiatyn,Бобʼятин,80,roman_cath_grouping_approx,village and estate,Q4088947,201.0,212.0,1190.0,1130.0,1210,-5.042,7.0796,2.4793,70.2479,21.4876
 43,7.0,SOKALSKI,Bojanice,57,Bojanice,Бояничі,80,roman_cath_grouping_approx; latynnyky_polonization,single,Q4095462,79.0,80.0,458.0,468.0,500,2.1834,6.8376,4.0,76.0,18.0
@@ -2476,7 +2476,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 44,87.0,STANISŁAWOWSKI,Wołczków,68,Wołczków,Вовчків,84,,index only,,227.0,251.0,1106.0,1154.0,1260,4.34,9.1854,92.0635,7.1429,0.0
 44,88.0,STANISŁAWOWSKI,Wołczyniec,68,Wołczyniec,Вовчинець,84,,single,Q4124260,295.0,510.0,1779.0,2994.0,3400,68.2968,13.5605,27.0588,64.1176,7.6471
 44,89.0,STANISŁAWOWSKI,Wiktorów,68,Wiktorów,Викторів,85,,single,Q4111071,388.0,491.0,2294.0,2782.0,2970,21.2729,6.7577,0.6734,95.6229,1.3468
-44,90.0,STANISŁAWOWSKI,Wysoczanka,68,Wysoczanka,Височанка,85,,index only,Q4129594,114.0,141.0,594.0,738.0,820,24.2424,11.1111,5.4878,90.8537,3.6585
+44,90.0,STANISŁAWOWSKI,Wysoczanka,68,Wysoczanka,Височанка,85,,single,Q4129594,114.0,141.0,594.0,738.0,820,24.2424,11.1111,5.4878,90.8537,3.6585
 45,3.0,STRYJSKI,Annaberg,68,Annaberg,Аннаберґ,85,,index only,,42.0,55.0,237.0,283.0,300,19.4093,6.0071,6.6667,3.3333,0.0
 45,6.0,STRYJSKI,Bereźnica,68,Bereżnica,Бережниця,85,roman_cath_grouping_approx,village and estate,Q4084329,102.0,119.0,597.0,719.0,770,20.4355,7.0932,2.5974,94.8052,1.2987
 45,7.0,STRYJSKI,Bratkowce,68,Bratkowce,Братківці,85,,village and estate,Q586795,293.0,385.0,1858.0,2423.0,2610,30.409,7.7177,24.1379,65.9004,4.5977
@@ -2672,7 +2672,7 @@ povit_id,hromada_id,powiat,name,index_page,hromada_pl,hromada_ua,page,marks,comp
 47,79.0,TARNOPOLSKI,Stupki,81,Stupki,Ступки,91,,village and estate,Q4444715,161.0,171.0,825.0,778.0,820,-5.697,5.3985,1.8293,63.4146,32.3171
 47,80.0,TARNOPOLSKI,Szlachcińce,81,Szlachcińce,Шляхтинці,91,,single,Q4525549,122.0,162.0,766.0,833.0,880,8.7467,5.6423,1.1364,92.0455,6.8182
 47,81.0,TARNOPOLSKI,Toustoług,81,Toustoług,Товстолуг,91,,single,Q4459982,222.0,237.0,1125.0,1074.0,1130,-4.5333,5.2142,2.6549,70.7965,26.5487
-47,84.0,TARNOPOLSKI,Worobijówka,81,Worobijówka,Воробіївка,91,,index only,Q4125089,88.0,111.0,459.0,508.0,540,10.6754,6.2992,0.0,96.2963,3.7037
+47,84.0,TARNOPOLSKI,Worobijówka,81,Worobijówka,Воробіївка,91,,single,Q4125089,88.0,111.0,459.0,508.0,540,10.6754,6.2992,0.0,96.2963,3.7037
 47,86.0,TARNOPOLSKI,Zabojki,81,Zabojki,Забойки,92,,single,Q4182500,284.0,312.0,1547.0,1587.0,1670,2.5856,5.23,70.6587,28.1437,0.0
 47,87.0,TARNOPOLSKI,Zarudzie,81,Zarudzie,Заруддя,92,,index only,,24.0,90.0,410.0,457.0,490,11.4634,7.221,0.0,79.5918,19.3878
 47,88.0,TARNOPOLSKI,Zastawie,81,Zastawie,Заставя,92,,single,Q4188249,148.0,166.0,790.0,778.0,820,-1.519,5.3985,2.439,58.5366,39.0244

@@ -553,6 +553,7 @@ async function start(){
     if(p.marks)add(detail,'p','Footnote '+p.marks+' · '+(p.district==='WILEJSKI'&&p.marks==='a'&&['Q2680292','Q4122736'].includes(p.qid)?'Only part of this territory was counted in 1921.':'Check the source before comparing years.'));
     const url=p.qid?'https://www.wikidata.org/wiki/'+p.qid:p.status==='GeoNames'?'https://www.geonames.org/'+p.reference.split(':')[1]:'https://github.com/rkarwacki/atlasnazw/tree/6619fdea2d3314d309a1cca5a926ac1add31c4fe';
     const link=add(detail,'a','Approximate location · '+p.reference);link.href=url;link.target='_blank';link.rel='noopener';
+    if(p.locationNote)add(detail,'p','Location note · '+p.locationNote);
     if(!p.qid)add(detail,'p',(p.status==='GeoNames'?'GeoNames':'GUGiK PRNG via Atlas Nazw Miejscowości')+' · CC BY 4.0');
     for(const r of filteredMunicipal)if(r!==p&&r.x===p.x&&r.y===p.y)
      add(detail,'button','Same point · '+r.names[0]+' · '+units[r.kind][0]).onclick=()=>choose(r);

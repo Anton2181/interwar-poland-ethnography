@@ -159,7 +159,7 @@ with sync_playwright() as pw:
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
-    assert '10,670 of 15,264' in p.inner_text('#status')
+    assert '10,840 of 15,264' in p.inner_text('#status')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
@@ -171,6 +171,10 @@ with sync_playwright() as pw:
         p.locator('#results button').first.click()
         assert label in p.inner_text('#detail')
         assert 'CC BY 4.0' in p.inner_text('#detail')
+    p.fill('#query','geonames:623259')
+    p.locator('#results button').first.click()
+    assert 'five villages Polyany' in p.inner_text('#detail')
+    assert '16,308' in p.inner_text('#detail')
     p.fill('#query','Q104740')
     p.locator('#results button').first.click()
     for expected in ('radomski','RADOM (MIASTO)','78,073'):

@@ -22,6 +22,11 @@ class MunicipalPoints(unittest.TestCase):
         self.assertTrue(mapped[towns].equals(rows.pop31[towns].gt(0)))
         self.assertTrue(rows.loc[mapped & rows.qid.isna(),'status'].isin(['PRNG','GeoNames']).all())
         self.assertEqual(len(points[points.section.eq('city')]), 19)
+        seats = points[points.section.eq('rural') & points.status.eq('GeoNames')]
+        self.assertEqual((len(seats),seats.pop31.sum()), (170,578680))
+        self.assertTrue(seats.reference.str.fullmatch(r'geonames:[0-9]+').all())
+        self.assertIn('uncertain', seats.loc[seats.reference.eq('geonames:623259'),'location_note'].item())
+        self.assertTrue(rows.loc[rows.name.eq('Hajduki Wielkie'),'reference'].isna().all())
         w = points[points.unit.eq('wilejski')]
         self.assertEqual((len(w),w.pop31.sum()), (13,130927))
         self.assertEqual(w.loc[w.name.eq('Wojstom'),'marks'].item(), 'a')

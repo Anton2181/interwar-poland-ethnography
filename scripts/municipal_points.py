@@ -1,5 +1,6 @@
 """Locate provisional 1931 municipal returns without imputing village populations."""
 from pathlib import Path
+import geopandas as gpd
 import pandas as pd
 from pyproj import Transformer
 from gmina_growth import key, voiv_key, GENERIC
@@ -10,6 +11,30 @@ OUT = ROOT/'outputs/coverage/municipal_points.csv'
 # Printed/OCR variants and homonyms in Wilejski. Check the index section and label.
 REVIEW = {'Ilja':'Q5213666','Kołowiczc':'Q16702114','Kurzenlec':'Q13029781',
           'Budsław':'Q2993992','Wojstom':'Q4122736'}
+
+
+def add_seats(points):
+    """Reuse regional reference points only within the indexed district."""
+    seats = pd.concat([pd.read_csv(ROOT/f'config/gmina_seats_{region}.csv').assign(voiv=voiv)
+                       for region,voiv in [('silesia','Woj. śląskie'),('wilno','Woj. wileńskie')]])
+    seats = seats[seats.section.eq('rural')]
+    keys = ['voiv','unit','section','name']
+    missing = points[points.reference.isna() & points.pop31.gt(0)]
+    candidates = missing.drop_duplicates(keys,keep=False)[keys+['index_row']].merge(
+        seats,on=keys,validate='1:1')
+    districts = gpd.read_file(DATA/'powiats_1934.gpkg').to_crs(4326)
+    geo = gpd.GeoDataFrame(candidates,geometry=gpd.points_from_xy(
+        candidates.lon,candidates.lat),crs=4326)
+    matches = gpd.sjoin(geo,districts[['powiat','geometry']],predicate='within')
+    matches = matches.drop_duplicates('index_row',keep=False)
+    points['location_note'] = ''
+    for seat in matches[matches.powiat.map(key).eq(matches.unit)].itertuples():
+        i = seat.index_row-1
+        points.loc[i,['reference','modern','lat','lon','powiat']] = [
+            f'geonames:{seat.geonameid}',seat.geonames_name,seat.lat,seat.lon,seat.powiat]
+        points.loc[i,'status'] = 'GeoNames'
+        if pd.notna(seat.note):
+            points.loc[i,'location_note'] = seat.note.replace('manual: nan','Manual placement')
 
 
 def locate():
@@ -74,6 +99,7 @@ def locate():
         points.loc[i,['reference','modern','lat','lon','powiat']] = [
             place.reference,place.modern,place.lat,place.lon,place.powiat]
         points.loc[i,'status'] = 'GeoNames' if place.reference.startswith('geonames:') else 'PRNG'
+    add_seats(points)
     points['x'],points['y'] = Transformer.from_crs(4326,3035,always_xy=True).transform(points.lon,points.lat)
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 

@@ -140,7 +140,7 @@ def tables():
             pd.read_csv(f) for f in sorted((DATA / f'tabl{number}').glob('*.csv'))])
     yield 'group_codes', pd.DataFrame({'code': GROUPS, 'label': [GROUP_NAMES[g] for g in GROUPS]})
     yield 'source_notes', pd.DataFrame([
-        ('municipal_points', 'Provisional GUS aggregates on 1932 boundaries. Approximate locations from Wikidata via Geomelon (CC0), GeoNames and PRNG via Atlas Nazw Miejscowości (CC BY 4.0). Do not add to settlement estimates.'),
+        ('municipal_points', 'Provisional GUS aggregates on 1932 boundaries. Approximate locations from mapped 1921 gazetteer rows, Wikidata via Geomelon (CC0), GeoNames and PRNG via Atlas Nazw Miejscowości (CC BY 4.0). Do not add to settlement estimates.'),
         ('wilno_municipalities', 'GUS municipal index part 1, printed populations. GeoNames seats (CC BY 4.0). Overlaps settlement estimates.'),
         ('wilno_reference', 'Modern Wikidata places via Geomelon 1.0.0, CC0. No historical population inferred.'),
         ('wilno_1921_review', 'GUS 1921 gazetteer locations inside four 1934 district polygons. Border assignments unverified. Do not add to estimates.'),

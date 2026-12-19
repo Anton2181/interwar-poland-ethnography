@@ -68,7 +68,41 @@ def apply_offsets(points):
             f'Previous Wikidata match {link.qid} was {link.distance_m/1000:.1f} km from this point.')
 
 
-def locate(include_register=True):
+def gazetteer_links(points):
+    """Compare the municipal index with independent mapped 1921 counts."""
+    fields = ['name','kind','powiat','voiv','quality','pop21','x','y']
+    records = pd.read_csv(DATA/'localities_1931_downscaled.csv',usecols=fields)
+    records['atlas_row'] = records.index+1
+    d = records[records.kind.isin(['gmina','estate']) & records.pop21.gt(0)].copy()
+    d['section'] = d.kind.map({'gmina':'rural','estate':'manor'})
+    d['unit_key'] = d.powiat.str.split(' (',regex=False).str[0].map(key)
+    d['vk'] = d.voiv.map(voiv_key)
+    d['nk'] = d.name.fillna('').map(key)
+    keys = ['unit_key','vk','section','nk','pop21']
+    d = d.drop_duplicates(keys,keep=False)
+    d = d[d.quality.eq('exact') & d.nk.str.len().ge(4) & ~d.nk.isin(GENERIC)]
+    eligible = points[points.pop31.gt(0) & points.pop21.gt(0) & points.marks.isna()
+                      & ~points.duplicates]
+    pairs = eligible.merge(d[keys+['atlas_row','name','powiat','x','y']],on=keys,
+                           suffixes=('_index',''),validate='1:1')
+    return pairs
+
+
+def add_gazetteer(points, pairs):
+    new = pairs[pairs.status.eq('no unique place')].copy()
+    new.index = new.index_row-1
+    new['lon'],new['lat'] = Transformer.from_crs(3035,4326,always_xy=True).transform(new.x,new.y)
+    new['reference'] = 'settlement:'+new.atlas_row.astype(str)
+    new['modern'] = new.name
+    cols = ['reference','modern','powiat','lat','lon','x','y']
+    points.loc[new.index,cols] = new[cols]
+    points.loc[new.index,'status'] = '1921 gazetteer'
+    points.loc[new.index,'location_note'] = (
+        'Mapped 1921 record with matching name, unit type, district, province and population. '
+        'The municipal boundary may have changed.')
+
+
+def locate(include_register=True, audit=False):
     index = pd.concat([pd.read_csv(DATA/f'gmin1931/gminy_cz{i}.csv').assign(part=i)
                        for i in (1,2,3)],ignore_index=True)
     index.rename(columns={'y':'source_y'},inplace=True)
@@ -135,10 +169,19 @@ def locate(include_register=True):
         add_register(points)
         apply_offsets(points)
     points['x'],points['y'] = Transformer.from_crs(4326,3035,always_xy=True).transform(points.lon,points.lat)
+    if include_register:
+        pairs = gazetteer_links(points)
+        if audit:
+            checks = pairs[pairs.reference.notna()].copy()
+            checks['distance_m'] = ((checks.x-checks.x_index)**2+(checks.y-checks.y_index)**2).pow(.5).round()
+            checks[['index_row','name_index','section','reference','atlas_row','name','pop21','distance_m']].sort_values(
+                ['distance_m','index_row'],ascending=[False,True]).to_csv(
+                ROOT/'outputs/validation/municipal_gazetteer.csv',index=False)
+        add_gazetteer(points,pairs)
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 
 
 if __name__ == '__main__':
-    rows = locate()
+    rows = locate(audit=True)
     rows.to_csv(OUT,index=False)
     print(rows.groupby('status').pop31.agg(['size','sum']))

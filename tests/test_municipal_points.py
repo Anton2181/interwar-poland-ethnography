@@ -14,14 +14,23 @@ class MunicipalPoints(unittest.TestCase):
         self.assertTrue(rows.index_row.is_unique)
         self.assertEqual(rows.pop31.sum(), 31942151)
         mapped = rows.reference.notna()
-        self.assertTrue(mapped.equals(rows.status.isin(['unique name','reviewed','PRNG','GeoNames'])))
+        self.assertTrue(mapped.equals(rows.status.isin(['unique name','reviewed','PRNG','GeoNames','1921 gazetteer'])))
         self.assertTrue(rows.loc[mapped,['x','y','section','page','powiat']].notna().all().all())
         self.assertTrue(rows.loc[~mapped,['x','y']].isna().all().all())
         points = rows[mapped]
         towns = rows.section.eq('towns')
         self.assertTrue(mapped[towns].equals(rows.pop31[towns].gt(0)))
-        self.assertTrue(rows.loc[mapped & rows.qid.isna(),'status'].isin(['PRNG','GeoNames']).all())
+        self.assertTrue(rows.loc[mapped & rows.qid.isna(),'status'].isin(['PRNG','GeoNames','1921 gazetteer']).all())
         self.assertEqual(len(points[points.section.eq('city')]), 19)
+        linked = points[points.status.eq('1921 gazetteer')]
+        self.assertTrue(linked.reference.is_unique)
+        self.assertEqual((len(linked),linked.pop31.sum()), (958,613136))
+        ids = linked.reference.str.removeprefix('settlement:').astype(int)-1
+        source = pd.read_csv(OUT.parents[2]/'data/processed/localities_1931_downscaled.csv',
+                             usecols=['pop21','x','y','powiat','kind']).iloc[ids]
+        for col in ['pop21','x','y','powiat']:
+            self.assertEqual(source[col].tolist(),linked[col].tolist())
+        self.assertEqual(source.kind.map({'estate':'manor','gmina':'rural'}).tolist(),linked.section.tolist())
         register = points[points.section.eq('rural') & points.status.eq('PRNG')]
         self.assertEqual((len(register),register.pop31.sum()), (660,774765))
         self.assertTrue(register.reference.is_unique)

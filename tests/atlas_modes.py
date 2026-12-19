@@ -159,7 +159,7 @@ with sync_playwright() as pw:
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
-    assert '11,490 of 15,264' in p.inner_text('#status')
+    assert '12,448 of 15,264' in p.inner_text('#status')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
@@ -183,6 +183,13 @@ with sync_playwright() as pw:
     p.locator('#results button').first.click()
     assert '67 m from the mapped 1921 namesake' in p.inner_text('#detail')
     assert 'Q6429651' in p.inner_text('#detail')
+    p.fill('#query','settlement:14368')
+    p.locator('#results button').first.click()
+    assert '6,335' in p.inner_text('#detail')
+    p.get_by_text('Open settlement record #14368',exact=True).click()
+    assert p.input_value('#layer') == 'points'
+    assert 'Prądnik Czerwony' in p.inner_text('#detail')
+    p.select_option('#layer','municipal')
     p.fill('#query','Q104740')
     p.locator('#results button').first.click()
     for expected in ('radomski','RADOM (MIASTO)','78,073'):

@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="municipal">Municipal populations · 1931</option><option value="wilno">Central Lithuania · place index</option></select></label>
-<label hidden>Unit type<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option></select></label>
+<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <label hidden>Coverage measure<select id="coverageMode">
@@ -235,6 +235,25 @@ async function start(){
  let cx,cy,z,w,h,selected=null,record=null,offset,request=0;
  const municipalMode=()=>layer.value==='municipal',kindFilter=el('municipalKind');
  const units={rural:['Rural municipality','#147775'],manor:['Manor district','#844d91'],towns:['Town','#c04e11'],city:['City','#192441']};
+ const comparing=()=>municipalMode()&&['priority','district','within'].includes(kindFilter.value);
+ function focusPair(p){
+  const q=links[p.audit.id];
+  cx=(p.x+q.x)/2;cy=(p.y+q.y)/2;
+  z=Math.min(.09,.75*w/(1+Math.abs(p.x-q.x)),.75*h/(1+Math.abs(p.y-q.y)));
+  choose(p)
+ }
+ function drawPair(p){
+  const q=links[p.audit.id],x=(p.x-cx)*z+w/2,y=(p.y-cy)*z+h/2;
+  const u=(q.x-cx)*z+w/2,v=(q.y-cy)*z+h/2;
+  ctx.lineWidth=p===selected?3:1.3;ctx.strokeStyle=p===selected?'#172842':'#7b7971';
+  ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,v);ctx.stroke();
+  ctx.fillStyle='#b64114';ctx.fillRect(u-4,v-4,8,8);
+  ctx.fillStyle='#076b67';ctx.beginPath();ctx.arc(x,y,5,0,2*Math.PI);ctx.fill();
+  if(p===selected){
+   ctx.strokeStyle='#172842';ctx.lineWidth=2;
+   for(const [a,b] of [[x,y],[u,v]]){ctx.beginPath();ctx.arc(a,b,10,0,2*Math.PI);ctx.stroke()}
+  }
+ }
  let filteredMunicipal=municipal;
  const referenceRows=()=>municipalMode()?filteredMunicipal:references;
  const referenceMode=()=>layer.value==='wilno'||municipalMode(),region=new Set(references.map(r=>r.district));
@@ -253,6 +272,11 @@ async function start(){
     ctx.fillStyle='#f6f1df';ctx.fill(a.path,'evenodd');ctx.strokeStyle='#768e91';ctx.lineWidth=1/z;ctx.stroke(a.path)
    }
    ctx.restore();
+   if(comparing()){
+    for(const p of filteredMunicipal)if(p!==selected)drawPair(p);
+    if(selected)drawPair(selected);
+    return
+   }
    for(const p of referenceRows()){
     const x=(p.x-cx)*z+w/2,y=(p.y-cy)*z+h/2;
     if(municipalMode()){
@@ -455,6 +479,17 @@ async function start(){
    if(enabled.length<n)swatch(add(key,'div',''),remainder,'Unchecked');
   }
   if(municipalMode()){
+   if(comparing()){
+    const mode=kindFilter.value;
+    filteredMunicipal=municipal.filter(p=>mode==='priority'?p.audit?.priority:p.audit?.kind===mode);
+    el('key').textContent='Compare locations';
+    const note=el('note');note.replaceChildren();
+    add(note,'div','■ Settlement record').style.color='#b64114';
+    add(note,'div','● Municipal reference').style.color='#076b67';
+    add(note,'p','Lines connect possible matches. They do not show migration.');
+    el('status').textContent=fmt(filteredMunicipal.length)+' pairs · Select either endpoint';
+    render();return;
+   }
    filteredMunicipal=municipal.filter(p=>kindFilter.value==='all'||p.kind===kindFilter.value);
    el('key').textContent='Provisional counts · 1932 boundaries';
    const note=el('note');note.replaceChildren();
@@ -543,6 +578,22 @@ async function start(){
   if(referenceMode()){
    const p=selected;detail.replaceChildren();add(detail,'h2',p.names[0]);
    if(municipalMode()){
+    if(comparing()){
+     const a=p.audit,q=links[a.id],km=Math.hypot(q.x-p.x,q.y-p.y)/1000;
+     add(detail,'b',(a.priority?'Priority review · ':'')+km.toFixed(2)+' km apart');
+     add(detail,'p','■ '+meta[a.id][0]+' · '+meta[a.id][1]+' · '+meta[a.id][3]).style.color='#b64114';
+     add(detail,'p','● '+p.names.at(-1)+' · '+p.district).style.color='#076b67';
+     add(detail,'p','Both records give '+fmt(p.pop21)+' residents in 1921. The location remains uncertain.');
+     if(a.kind==='district'){
+      add(detail,'p',a.origin+' · '+a.volume+' '+a.page+', row '+a.row);
+      add(detail,'p','Matching adjacent populations · '+(a.before&&a.after?'both':a.before?'preceding':'following')+'. Dwelling counts '+(a.buildings?'agree.':'unconfirmed.'));
+      add(detail,'p','Nearby records from the same 1921 district · '+a.current+'/5 at the settlement and '+a.proposed+'/5 at the municipal point.');
+     }
+     add(detail,'button','Fit both locations').onclick=()=>focusPair(p);
+     add(detail,'button','Open settlement record #'+(a.id+1)).onclick=()=>{
+      basis.value='model';layer.value='points';layer.onchange();cx=q.x;cy=q.y;z=.035;choose(q,a.id)
+     };
+    }
     add(detail,'b',units[p.kind][0]+' · '+fmt(p.pop31)+' residents in 1931');
     add(detail,'p','Index district key · '+p.unit);
     add(detail,'p','Reference location · '+p.names.at(-1)+' · '+p.district+' · '+p.status);
@@ -840,7 +891,10 @@ async function start(){
   el('status').textContent=(places?fmt(meta.length)+' records · '+fmt(points.length)+' locations':areas.length+' districts')+'. Drag to pan or scroll to zoom.';
   if(municipalMode()){
    el('find').textContent='Find a unit or district';query.placeholder='Try Wojstom or Wilejski';
-   detail.textContent='Select a point for the published municipal population and source page. These totals overlap settlement estimates and carry no ethnic breakdown.';
+   if(comparing()){
+    query.placeholder='Search either name or district';
+    detail.textContent='Choose either endpoint to compare the two sources. District boundaries changed between censuses. These pairs are leads for review.';
+   }else detail.textContent='Select a point for the published municipal population and source page. These totals overlap settlement estimates and carry no ethnic breakdown.';
   }else if(referenceMode()){
    el('find').textContent='Find a place or district';query.placeholder='Try Vilnius, Wilno or Troki';
    el('status').textContent=fmt(references.filter(r=>r.qid).length)+' modern places · '+references.filter(r=>r.pop21).length+' historical leads · '+references.filter(r=>r.pop31).length+' municipal seats';
@@ -854,13 +908,13 @@ async function start(){
   results.replaceChildren();const q=norm(query.value.trim());if(!q)return;
   if(layer.value!=='points'){
    if(referenceMode()){
-    const found=referenceRows().filter(r=>norm([...r.names,r.district,r.unit||'',r.reference||r.qid||'',r.origin||'',r.candidate||''].join(' ')).includes(q));
+    const found=referenceRows().filter(r=>norm([...r.names,...(comparing()?[meta[r.audit.id][0],meta[r.audit.id][1],r.audit.origin||'']:[]),r.district,r.unit||'',r.reference||r.qid||'',r.origin||'',r.candidate||''].join(' ')).includes(q));
     found.sort((a,b)=>Number(b.names.some(n=>norm(n)===q))-Number(a.names.some(n=>norm(n)===q)));
     add(results,'small',fmt(found.length)+' records');
     if(municipalMode()&&found.length>100)add(results,'small','Showing 100 · refine your search');
     for(const r of municipalMode()?found.slice(0,100):found){
      const btn=add(results,'button',r.names[0]+' · '+(municipalMode()?units[r.kind][0]:r.qid||(r.pop31?'1931 · '+r.kind:'1921'))+' · '+r.district);
-     btn.onclick=()=>{cx=r.x;cy=r.y;z=.035;choose(r);query.value='';results.replaceChildren()};
+     btn.onclick=()=>{if(comparing())focusPair(r);else{cx=r.x;cy=r.y;z=.035;choose(r)}query.value='';results.replaceChildren()};
     }
     return;
    }
@@ -905,6 +959,14 @@ async function start(){
    ctx.restore();if(a)choose(a);return;
   }
   let best=14,hit;
+  if(comparing()){
+   for(const p of filteredMunicipal)for(const q of [p,links[p.audit.id]]){
+    const dist=Math.hypot((q.x-cx)*z+w/2-e.offsetX,(q.y-cy)*z+h/2-e.offsetY);
+    if(dist<=best){best=dist;hit=p}
+   }
+   if(hit)focusPair(hit);
+   return
+  }
   for(const p of referenceMode()?referenceRows():points){if(suppressed(p))continue;const dist=Math.hypot((p.x-cx)*z+w/2-e.offsetX,(p.y-cy)*z+h/2-e.offsetY);if(dist<=best){best=dist;hit=p}}
   if(hit)choose(hit);
  };

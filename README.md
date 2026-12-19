@@ -14,6 +14,7 @@ Use **Plurality** on either the settlement or district map for a single
 colour per leading group. **Municipal populations · 1931** shows the
 [provisional census returns](docs/gmin1931.md#municipal-populations-map)
 separately. Search by municipality, district or Wikidata identifier.
+Use **Municipal view** to [compare disputed locations](docs/gmin1931.md#comparing-pairs-in-the-offline-atlas) and open the linked settlement records.
 
 
 Goal: a detailed ethnographic map of the Second Polish Republic around 1931,

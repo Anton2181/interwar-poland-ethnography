@@ -200,6 +200,24 @@ with sync_playwright() as pw:
     before = p.inner_text('#detail')
     p.locator('#detail button').filter(has_text='Same point').click()
     assert p.inner_text('#detail') != before
+    p.select_option('#municipalKind','priority')
+    assert '9 pairs' in p.inner_text('#status')
+    p.fill('#query','Połoczany')
+    p.locator('#results button').first.click()
+    for expected in ('Priority review','Potoczany','7.77 km','1/5','4/5','Dwelling counts agree'):
+        assert expected in p.inner_text('#detail'),p.inner_text('#detail')
+    p.get_by_text('Fit both locations',exact=True).click()
+    p.select_option('#municipalKind','district')
+    assert '109 pairs' in p.inner_text('#status')
+    p.select_option('#municipalKind','within')
+    assert '12 pairs' in p.inner_text('#status')
+    p.fill('#query','Q9387489')
+    p.locator('#results button').first.click()
+    assert '47.97 km' in p.inner_text('#detail')
+    p.get_by_text('Open settlement record #40771',exact=True).click()
+    assert p.input_value('#layer') == 'points'
+    assert 'Zawada' in p.inner_text('#detail')
+    p.select_option('#layer','municipal')
     p.select_option('#municipalKind','towns')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 1

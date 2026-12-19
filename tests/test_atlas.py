@@ -26,6 +26,21 @@ class Atlas(unittest.TestCase):
         coords = [(i, x, -y) for x, y, ids in data['positions'] for i in ids]
         np.testing.assert_array_equal(sorted(coords), frame[['x', 'y']].reset_index().values)
 
+        pairs = {p['indexRow']:p for p in data['municipal'] if 'audit' in p}
+        district = pd.read_csv(ROOT/'outputs/coverage/municipal_sequence.csv').dropna(subset=['reference'])
+        within = pd.read_csv(ROOT/'outputs/validation/municipal_gazetteer.csv').query('distance_m > 5000')
+        self.assertEqual(len(pairs),len(district)+len(within))
+        for kind, table in [('district',district),('within',within)]:
+            for r in table.itertuples():
+                point = pairs[r.index_row]
+                audit = point['audit']
+                self.assertEqual((audit['kind'],audit['id']), (kind,r.atlas_row-1))
+                row = frame.iloc[audit['id']]
+                distance = np.hypot(point['x']-row.x,point['y']+row.y)
+                expected = r.shift_km*1000 if kind=='district' else r.distance_m
+                self.assertAlmostEqual(distance,expected,delta=6)
+                self.assertEqual(audit['priority'],getattr(r,'priority',False))
+
         for kind, columns in {
             'nationality': ['nat_pl','nat_rus','nat_bel','nat_tut','nat_jew','nat_de','nat_oth','nat_unk'],
             'religion': ['rel_rc','rel_gc','rel_orth','rel_jew','rel_ev','rel_ochr','rel_onchr','rel_unk'],

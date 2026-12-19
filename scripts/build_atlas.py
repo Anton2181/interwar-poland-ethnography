@@ -159,6 +159,27 @@ def district_census(areas):
     return sources
 
 
+def attach_location_reviews(municipal, frame):
+    """Join review evidence without changing either source's coordinates."""
+    lookup = {p['indexRow']:p for p in municipal}
+    sequence = pd.read_csv(ROOT/'outputs/coverage/municipal_sequence.csv').dropna(subset=['reference'])
+    distances = pd.read_csv(ROOT/'outputs/validation/municipal_gazetteer.csv')
+    for kind, rows in [('district',sequence),('within',distances[distances.distance_m.gt(5000)])]:
+        for r in rows.itertuples():
+            p = lookup[r.index_row]
+            source = frame.iloc[r.atlas_row-1]
+            if ('audit' in p or p['reference']!=r.reference or source['name']!=r.name
+                    or source.pop21!=r.pop21 or p['pop21']!=r.pop21):
+                raise ValueError(f'Check location review for index row {r.index_row}')
+            audit = dict(kind=kind, id=r.atlas_row-1, priority=False)
+            if kind=='district':
+                audit.update(priority=r.priority, current=int(r.current_agree),
+                             proposed=int(r.proposed_agree), before=r.before,
+                             after=r.after, buildings=r.buildings, origin=r.powiat_1921,
+                             volume=r.vol, page=r.page, row=r.row)
+            p['audit'] = audit
+
+
 def payload():
     frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
@@ -240,6 +261,7 @@ def payload():
                       pop21=r.pop21, bld31=r.bld31, area=r.area, marks=r.marks,
                       page=int(r.page), part=r.part, status=r.status, indexRow=r.index_row)
                  for r in located.itertuples()]
+    attach_location_reviews(municipal,frame)
     references = []
     for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):
         refs = pd.read_csv(ROOT / 'outputs/coverage' / (layer + '.csv')).fillna('')

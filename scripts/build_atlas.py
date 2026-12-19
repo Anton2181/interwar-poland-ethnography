@@ -369,6 +369,14 @@ def payload():
             raise ValueError(f'Stale municipal match for {r.index_row}')
         p.update(censusRecord=r.record, censusBuildings=int(r.bld21), censusOffset=r.offset_m,
                  censusGap=r.gap31, growthInput=r.growth_input)
+    collisions = pd.read_csv(ROOT/'config/growth_collisions.csv')
+    for index_row, claims in collisions.groupby('index_row'):
+        marker = by_row[index_row]
+        winner, = claims[claims.linked].itertuples()
+        marker['recoveredGrowth'] = winner.decision == 'use'
+        marker['competing'] = [dict(name=r.name, population=int(r.pop),
+                                    key=f'{r.vol}/{r.page}/{r.row}')
+                               for r in claims[~claims.linked].itertuples()]
     outlines = attach_location_reviews(municipal,frame)
     references = []
     for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):

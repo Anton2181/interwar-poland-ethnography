@@ -102,7 +102,7 @@ In `estate_pairs.csv`, `pop21` is the combined count and `pop21_estate` is the e
 | Village and estate pairs | 10.05 | 10.94 | 1.20 |
 | Expanded | 9.42 | 10.03 | 1.13 |
 
-Values are mean absolute outside gaps in percentage points as defined above. The wider sample shows slightly larger differences. Minority maximum still has smaller mean gaps for Polish (5.71) and Ukrainian (6.28). Results describe the matched communities only. Run `python scripts/galicia_coverage.py` after the six-scenario comparison. These derived outputs retain the same CC BY-NC 4.0 terms.
+Values are mean absolute outside gaps in percentage points as defined above. The wider sample shows slightly larger differences. Minority maximum still has smaller mean gaps for Polish (5.71) and Ukrainian (6.29). Results describe the matched communities only. Run `python scripts/galicia_coverage.py` after the six-scenario comparison. These derived outputs retain the same CC BY-NC 4.0 terms.
 
 ## Whole-town comparisons including Lwów
 

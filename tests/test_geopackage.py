@@ -18,6 +18,11 @@ class Package(unittest.TestCase):
             expected = pd.read_csv(FILE.parent/'coverage'/f'{layer}.csv')
             pd.testing.assert_frame_equal(actual.convert_dtypes(), expected.convert_dtypes())
 
+    def test_growth_collisions(self):
+        claims = gpd.read_file(FILE,layer='growth_collisions',ignore_geometry=True)
+        source = pd.read_csv(FILE.parents[1]/'config/growth_collisions.csv')
+        pd.testing.assert_frame_equal(claims.convert_dtypes(),source.convert_dtypes())
+
     def test_ordered_villages(self):
         fixes = gpd.read_file(FILE,layer='ordered_villages',ignore_geometry=True)
         points = gpd.read_file(FILE,layer='settlements',columns=['quality','qid','name'],ignore_geometry=True)

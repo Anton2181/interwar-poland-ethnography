@@ -30244,7 +30244,7 @@ x,y,records,first_record,status,varying_records,different_leader_records,literal
 4847314.2,3292147.9,1,44110,same,0,0,pl,pl,pl,pl,pl,pl
 4838243.7,3286433.1,1,44112,same,0,0,pl,pl,pl,pl,pl,pl
 4859220.0,3287503.4,1,44114,same,0,0,pl,pl,pl,pl,pl,pl
-4849418.5,3282834.7,1,44116,same,0,0,de,de,de,de,de,de
+4849418.5,3282834.7,1,44116,varies,1,0,de,de,pl,pl,pl,pl
 4852496.7,3284227.3,1,44117,same,0,0,pl,pl,pl,pl,pl,pl
 4853826.8,3290373.8,3,44118,same,0,0,pl,pl,pl,pl,pl,pl
 4864088.4,3290942.7,1,44119,same,0,0,pl,pl,pl,pl,pl,pl

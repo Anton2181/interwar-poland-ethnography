@@ -72,7 +72,7 @@ The 15 districts with comparison returns all have the proxy. Mean absolute error
 | Languages | Original | Polish share only | Population and Polish | With religious proxy |
 |---|---:|---:|---:|---:|
 | Yiddish and Hebrew | 2.306 | 2.627 | 2.474 | 0.197 |
-| German | 1.040 | 0.097 | 0.095 | 0.091 |
+| German | 1.039 | 0.097 | 0.095 | 0.091 |
 | Ukrainian and Ruthenian | 0.740 | 0.542 | 0.516 | 0.146 |
 
 In Kobryń the original mapped urban population was 14,283 against 10,006 published. Correcting population and Polish gave 24.89% Yiddish and Hebrew. The proxy gave 55.93% against 56.04% published. The same sample informed the design, and the district fit already uses urban inputs. These are internal consistency checks. Individual town estimates remain unverified.

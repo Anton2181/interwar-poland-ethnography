@@ -135,6 +135,7 @@ def tables():
         'seat_allocations': OUT / 'coverage/seat_allocations.csv',
         'geocoding_queue': OUT / 'coverage/geocoding_queue.csv',
         'estate_neighbours': OUT / 'coverage/estate_neighbours.csv',
+        'growth_collisions': ROOT / 'config/growth_collisions.csv',
         'settlement_municipal': OUT / 'coverage/settlement_municipal.csv',
         'subtraction_review': OUT / 'coverage/subtraction_review.csv',
         'ocr_review': OUT / 'coverage/ocr_review.csv',

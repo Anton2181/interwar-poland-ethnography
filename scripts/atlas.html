@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="municipal">Municipal populations · 1931</option><option value="wilno">Central Lithuania · place index</option></select></label>
-<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><option value="matched">Linked 1921 settlements</option><option value="largeGap">1931 difference · 100+ people</option><option value="noGrowth">No local growth rate</option><option value="restored">Restored 1921 returns</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
+<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><option value="matched">Linked 1921 settlements</option><option value="largeGap">1931 difference · 100+ people</option><option value="recoveredGrowth">Recovered local growth rates</option><option value="noGrowth">No local growth rate</option><option value="restored">Restored 1921 returns</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <label hidden>Coverage measure<select id="coverageMode">
@@ -238,7 +238,7 @@ async function start(){
  let cx,cy,z,w,h,selected=null,record=null,offset,request=0;
  const municipalMode=()=>layer.value==='municipal',kindFilter=el('municipalKind');
  const units={rural:['Rural municipality','#147775'],manor:['Manor district','#844d91'],towns:['Town','#c04e11'],city:['City','#192441']};
- const gapMode=()=>['largeGap','noGrowth'].includes(kindFilter.value);
+ const gapMode=()=>['largeGap','noGrowth','recoveredGrowth'].includes(kindFilter.value);
  const gapColor=gap=>gap>0?'#ab480e':gap<0?'#185ca0':'#666';
  const outlineMode=()=>municipalMode()&&kindFilter.value==='outline';
  const byDistrict=new Map(areas.map(a=>[a.name,a]));
@@ -539,15 +539,15 @@ async function start(){
     render();return;
    }
    if(gapMode()){
-    const large=kindFilter.value==='largeGap';
-    filteredMunicipal=municipal.filter(p=>p.censusRecord&&(large?Math.abs(p.censusGap)>=100:p.growthInput==='none'));
+    const large=kindFilter.value==='largeGap',recovered=kindFilter.value==='recoveredGrowth';
+    filteredMunicipal=municipal.filter(p=>p.censusRecord&&(recovered?p.recoveredGrowth:large?Math.abs(p.censusGap)>=100:p.growthInput==='none'));
     el('key').textContent='1931 settlement estimate minus municipal count';
     const note=el('note');note.replaceChildren();
     for(const [sign,label] of [[1,'Above'],[-1,'Below'],[0,'Equal to']]){
      const count=filteredMunicipal.filter(p=>Math.sign(p.censusGap)===sign).length;
      if(count)add(note,'div','● '+label+' municipal count · '+fmt(count)).style.color=gapColor(sign);
     }
-    add(note,'p',large?'Only differences of at least 100 residents are shown.':'The model did not use a local growth rate for these settlements.');
+    add(note,'p',recovered?'Exact population and building counts resolved competing name matches. Select a marker to review the records.':large?'Only differences of at least 100 residents are shown.':'The model did not use a local growth rate for these settlements.');
     add(note,'p','Larger dots show larger differences. Units may cover different territory. Municipal growth can already inform the estimate.');
     el('status').textContent=fmt(filteredMunicipal.length)+' linked returns · Select a marker to compare counts';
     render();return;
@@ -649,6 +649,11 @@ async function start(){
   const gap=p.censusGap;
   add(detail,'p','Difference · '+(gap>0?'+':'')+gap.toLocaleString('en-US')+' people ('+(100*gap/p.pop31).toFixed(1)+'% of the municipal count).');
   add(detail,'p',p.growthInput==='consistent'?'The model used a municipal growth rate consistent with this index entry. District rescaling can change the final total. This comparison is not an independent test.':p.growthInput==='none'?'The model used no local growth rate here. District growth by group informed the settlement total.':'The growth input differs from this index entry.');
+  if(p.competing){
+   add(detail,'b',p.recoveredGrowth?'Recovered local growth rate':'Unresolved municipal match');
+   add(detail,'p',p.recoveredGrowth?'The linked return accounts for the indexed 1921 population and buildings. The model excluded weaker name matches from this rate.':'The combined weighted population exceeds the index check. The model leaves the competing returns without this rate.');
+   for(const r of p.competing)add(detail,'small','Competing return · '+r.name+' · '+fmt(r.population)+' people · '+r.key);
+  }
   add(detail,'p','1921 link · '+fmt(p.pop21)+' residents and '+fmt(p.censusBuildings)+' residential buildings in both sources. Markers are '+fmt(Math.round(p.censusOffset))+' m apart and may share a modern reference.');
  }
  const restoredByRecord=new Map(municipal.filter(p=>componentReview[p.indexRow]?.record)

@@ -41,7 +41,7 @@ In 30 districts the full-district plurality stays the same while at least one of
 
 ### Comparing settlement pluralities
 
-On **Settlement points**, select **1931 · Model scenarios → Plurality → Compare pluralities across scenarios**. The map adds the counts at each coordinate before ranking groups. With city remainders included, the leader changes among the five estimates at <!--coverage:varying_points-->4,812<!--/--> positions, including <!--coverage:varying_shared-->1,788<!--/--> shared positions. At another <!--coverage:baseline_only-->67<!--/--> positions only the census baseline differs, shown in orange.
+On **Settlement points**, select **1931 · Model scenarios → Plurality → Compare pluralities across scenarios**. The map adds the counts at each coordinate before ranking groups. With city remainders included, the leader changes among the five estimates at <!--coverage:varying_points-->4,813<!--/--> positions, including <!--coverage:varying_shared-->1,788<!--/--> shared positions. At another <!--coverage:baseline_only-->67<!--/--> positions only the census baseline differs, shown in orange.
 
 At <!--coverage:varying_combined_only-->181<!--/--> shared positions the combined leader changes even though the leader of every individual record stays the same. The relative sizes of the leads can shift enough to change their combined result. At <!--coverage:varying_hidden-->1,168<!--/--> positions the combined leader stays the same while at least one underlying record changes leaders. Use **Records at this point** to compare the underlying entries. The map always shows the combined result. Shared coordinates can reflect approximate geocoding, so a shared marker alone cannot establish that the records describe the same settlement.
 
@@ -104,7 +104,7 @@ independent evidence. The source audit below lists records that failed the check
 
 The [1931 comparison](../outputs/coverage/districts.csv) uses the exported
 rounded counts. The <!--coverage:settlements-->65,910<!--/--> settlement records, <!--coverage:seats-->364<!--/--> gmina seats, <!--coverage:cities-->4<!--/-->
-whole-city points and <!--coverage:balances-->15<!--/--> city remainders together represent <!--coverage:mapped-->30,259,080<!--/--> people across <!--coverage:districts-->261<!--/--> powiats.
+whole-city points and <!--coverage:balances-->15<!--/--> city remainders together represent <!--coverage:mapped-->30,259,081<!--/--> people across <!--coverage:districts-->261<!--/--> powiats.
 The model estimates <!--coverage:total-->31,915,795<!--/--> nationally. The difference includes deliberate
 coverage adjustments and rounding. It cannot be equated to the 1921 queue.
 Small negative differences are possible because each exported group is rounded.
@@ -712,27 +712,49 @@ model's population weights.
 ### Reviewing differences in 1931 population
 
 In **Municipal populations · 1931**, select **1931 difference · 100+ people**.
-The atlas shows 91 linked returns. Orange marks the 42 settlements whose
+The atlas shows 88 linked returns. Orange marks the 40 settlements whose
 central estimate exceeds the provisional municipal count. Blue marks
-the 49 below it. Larger dots indicate a larger absolute difference.
+the 48 below it. Larger dots indicate a larger absolute difference.
 The threshold of 100 residents is a browsing aid. Settlement and
 municipal boundaries can differ.
 
-Select **No local growth rate** to see all 59 linked settlements
-without a local rate in the fit, including 11 from the first view.
-For example, Krościenko Wyżne has an estimated 2,765.6 people versus
-2,652 in the index. The model uses district growth by group where a
+Select **No local growth rate** to see all 30 linked settlements
+without a local rate in the fit, including six from the first view.
+For example, Zaląsowa has an estimated 2,630.5 people versus
+2,485 in the index. The model uses district growth by group where a
 local rate is unavailable. District totals and the decision about
 which returns can be matched still influence this comparison.
 
-For the other 5,293 links, the model's municipal name and growth rate
+The [competing matches](../config/growth_collisions.csv) explain why
+59 exact census links initially lacked growth rates. Multiple records
+claimed each municipal entry. Together their weighted population exceeded
+160% of the index figure. The model weights each row by the ratio of
+eligible to located population in its original district for this check.
+
+Choose **Recovered local growth rates** for the 29 cases where a verified
+unit name, population and residential building count identify the entire
+1921 municipal return. The other claims were partial or approximate
+name matches. Only the exact row receives the rate. For example, the
+index lists Krościenko Wyżne with 2,464 residents and 498 residential
+buildings. Krościenko Niżne has its own 2,490 residents. It no longer
+prevents the Wyżne growth rate from entering the fit.
+
+The 29 decisions cover 12,104 residents in 19 districts in 1921.
+Compared with commit `f789126`, the absolute difference from the index
+fell for 24 of those rows and rose for five. Summed absolute differences
+fell from 1,244.7 to 574.4 people. For Wyżne the estimate rose from
+2,765.6 to 2,796.6, further from the index total of 2,652. The remaining
+30 cases include repeated names, possible duplicate village rows and
+cross-district claims. They remain open for source review.
+
+For the other 5,322 links, the model's municipal name and growth rate
 agree with the index at the precision of the settlement export. The
 model uses full precision during fitting. It applies growth relative
 to the district's other matched units, limits extreme ratios and
 rescales the result to preserve the district allocation. The municipal
 total can therefore differ from the final estimate even when it supplied
 the growth rate. In Bialski (Biała Krakowska), Brzeszcze and Brzezinka
-are both 15.88% above their respective index totals. This common
+are both 15.72% above their respective index totals. This common
 difference illustrates why the comparisons cannot measure independent
 prediction accuracy.
 
@@ -1174,10 +1196,11 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains seven spatial layers and 43 attribute tables.
+The file contains seven spatial layers and 44 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|
+| growth_collisions | Competing claims for 59 growth rates | Join on `index_row`. The `decision` column applies to the growth rate only. |
 | settlement_municipal | Rural settlements and manors linked to index markers | Join `record` to settlements and `index_row` to the municipal index. Compare marker positions using `offset_m`. |
 | subtraction_review | 174 entries calculated by subtraction | Join mapped entries by `record`. The atlas lists other rows without population counts in the same source group. |
 | estate_neighbours | Village and estate sums for adjacent entries | Use `vol`, `page` and `row` to find the candidate. The totals describe its neighbour. |

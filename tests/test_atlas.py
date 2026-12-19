@@ -85,6 +85,15 @@ class Atlas(unittest.TestCase):
         linked = {p['indexRow']: (p['censusRecord'],p['censusBuildings'],p['censusOffset'])
                   for p in data['municipal'] if 'censusRecord' in p}
         self.assertEqual(linked, {r.index_row:(r.record,r.bld21,r.offset_m) for r in pairs.itertuples()})
+        claims = pd.read_csv(ROOT/'config/growth_collisions.csv')
+        marked = {p['indexRow']:p for p in data['municipal'] if 'competing' in p}
+        self.assertEqual(set(marked),set(claims.index_row))
+        for index_row, rows in claims.groupby('index_row'):
+            point = marked[index_row]
+            self.assertEqual(point['recoveredGrowth'], bool(rows.decision.eq('use').any()))
+            self.assertEqual(point['competing'], [
+                dict(name=r.name,population=r.pop,key=f'{r.vol}/{r.page}/{r.row}')
+                for r in rows[~rows.linked].itertuples()])
         missing = ledger[ledger.reference.isna()].set_index('index_row')
         pending = [r for a in areas for r in a['pending']]
         self.assertCountEqual([r['indexRow'] for r in pending], missing.index)

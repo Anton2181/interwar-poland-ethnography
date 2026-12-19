@@ -150,6 +150,39 @@ def apply_combined(loc, q, out):
             out.loc[ids, :] = [*target, r.pop21, r.pop31, 'combined index']
 
 
+def resolve_collisions(loc, out):
+    """Retain a reviewed exact municipal return when weaker claims fail together."""
+    if not {'vol','page','row','bld','verified'} <= set(loc):
+        return
+    ledger = pd.read_csv(os.path.join(ROOT, 'config', 'growth_collisions.csv'))
+    by_target = out.groupby(['part','unit','section','gmina']).groups
+    for _, group in ledger.groupby('index_row'):
+        if group.decision.eq('review').all():
+            continue
+        winner, = group[group.decision.eq('use')].itertuples()
+        target = (winner.part,winner.unit,winner.section,winner.index_name)
+        ids = by_target.get(target, [])
+        if not len(ids):
+            continue
+        sources = {(loc.at[i,'vol'],loc.at[i,'page'],loc.at[i,'row']):i for i in ids}
+        if set(sources) != set(zip(group.vol,group.page,group.row)) or len(ids) != len(group):
+            raise ValueError(f'Check competing returns for {target}')
+        for r in group.itertuples():
+            i = sources[r.vol,r.page,r.row]
+            if (loc.at[i,'pop'] != r.pop or loc.at[i,'name'] != r.name
+                    or out.at[i,'g21'] != r.pop21 or out.at[i,'g31'] != r.pop31
+                    or out.at[i,'how'] != r.match+'; 1921 differs: not used'):
+                raise ValueError(f'Changed municipal claim for {target}')
+            if r.decision == 'use':
+                if (r.match != 'unit' or not loc.at[i,'verified'] or r.pop != r.pop21
+                        or loc.at[i,'bld'] != r.bld21 or not RATIO_OK[0] <= loc.at[i,'weight'] <= RATIO_OK[1]):
+                    raise ValueError(f'Check exact 1921 return for {target}')
+                out.at[i,'ratio21'] = loc.at[i,'weight']
+                out.at[i,'how'] = 'reviewed exact return'
+            elif r.decision != 'exclude' or not r.match.startswith(('unit, loose','unit, contained')):
+                raise ValueError(f'Check weaker claim for {target}')
+
+
 def match(loc):
     """loc: localities with columns vol, gmina, name, kind, pop, weight,
     powiat34, voiv34.  Returns a frame on loc's index: part, unit, section,
@@ -220,6 +253,7 @@ def match(loc):
     out.loc[m, 'ratio21'] = ratio
     bad = m & ~out.ratio21.between(*RATIO_OK)
     out.loc[bad, 'how'] = out.loc[bad, 'how'] + '; 1921 differs: not used'
+    resolve_collisions(loc, out)
     return out
 
 

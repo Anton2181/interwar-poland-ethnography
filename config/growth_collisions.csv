@@ -1,0 +1,125 @@
+index_row,part,unit,section,index_name,pop21,bld21,pop31,vol,page,row,name,pop,match,linked,decision
+8689,2,cieszynski,rural,Kiczyce,561.0,80.0,629.0,cieszynskie,p-081,3,Kiczyce,561.0,unit,True,review
+8689,2,cieszynski,rural,Kiczyce,561.0,80.0,629.0,kieleckie,p-019,14,Mijazów,1029.0,"voivodeship, loose (80)",False,review
+9080,3,bialski,rural,Kobiernice,1370.0,209.0,1764.0,krakowskie,p-019,50,Kobiernice,1370.0,unit,True,use
+9080,3,bialski,rural,Kobiernice,1370.0,209.0,1764.0,krakowskie,p-019,54,Kobiernickie,963.0,"unit, loose (91)",False,exclude
+9121,3,bochenski,rural,Bogucice,750.0,151.0,724.0,krakowskie,p-020,11,Bogucice,750.0,unit,True,review
+9121,3,bochenski,rural,Bogucice,750.0,151.0,724.0,krakowskie,p-055,17,Bogucice,749.0,unit,False,review
+9387,3,chrzanowski,rural,Gromiec,918.0,167.0,1086.0,krakowskie,p-025,5,Gromiec,918.0,unit,True,use
+9387,3,chrzanowski,rural,Gromiec,918.0,167.0,1086.0,krakowskie,p-025,62,Groiec,1108.0,"unit, loose (92)",False,exclude
+9412,3,chrzanowski,rural,Piła Kościelecka,237.0,44.0,271.0,krakowskie,p-025,10,Kościelec,1061.0,"unit, contained",False,exclude
+9412,3,chrzanowski,rural,Piła Kościelecka,237.0,44.0,271.0,krakowskie,p-025,22,Piła Kościęlecka,237.0,unit,True,use
+9536,3,dabrowski,rural,Żelichów,513.0,91.0,545.0,krakowskie,p-028,13,Wola Żelichowska,595.0,"unit, contained",False,exclude
+9536,3,dabrowski,rural,Żelichów,513.0,91.0,545.0,krakowskie,p-028,18,Żelichów,513.0,unit,True,use
+9763,3,jasielski,rural,Sławęcin,264.0,50.0,300.0,krakowskie,p-032,18,Sławęcin,247.0,unit,False,review
+9763,3,jasielski,rural,Sławęcin,264.0,50.0,300.0,krakowskie,p-032,23,Sławęcin,264.0,unit,True,review
+9785,3,jasielski,rural,Wrocanka,683.0,136.0,722.0,krakowskie,p-032,39,Wrocanka,683.0,unit,True,review
+9785,3,jasielski,rural,Wrocanka,683.0,136.0,722.0,lwowskie,p-033,31,Wrocanka,849.0,unit,False,review
+10078,3,limanowski,rural,Świdnik,240.0,31.0,249.0,krakowskie,p-036,29,Świdnik,240.0,unit,True,review
+10078,3,limanowski,rural,Świdnik,240.0,31.0,249.0,krakowskie,p-041,61,Świdnik,595.0,unit,False,review
+10573,3,nowotarski,rural,Tylka,234.0,40.0,259.0,krakowskie,p-044,11,Tylka,234.0,unit,True,review
+10573,3,nowotarski,rural,Tylka,234.0,40.0,259.0,krakowskie,p-044,13,"Tylka, wieś",155.0,"unit, contained",False,review
+10538,3,nowotarski,rural,Murzasichle,645.0,135.0,745.0,krakowskie,p-044,54,Murzasichle  _,645.0,unit,True,review
+10538,3,nowotarski,rural,Murzasichle,645.0,135.0,745.0,krakowskie,p-044,57,"Murzasichle, wieś",501.0,"unit, contained",False,review
+10779,3,tarnowski,rural,Zalasowa,2259.0,443.0,2485.0,krakowskie,p-052,38,Zaląsowa,2259.0,unit,True,review
+10779,3,tarnowski,rural,Zalasowa,2259.0,443.0,2485.0,krakowskie,p-052,42,"Zalasowa, wieś",1495.0,"unit, contained",False,review
+10829,3,wadowicki,rural,Kopytówka,301.0,46.0,294.0,krakowskie,p-053,11,Kopytówka,396.0,unit,False,review
+10829,3,wadowicki,rural,Kopytówka,301.0,46.0,294.0,krakowskie,p-053,18,Kopytówka,301.0,unit,True,review
+10899,3,zywiecki,rural,Bierna,517.0,87.0,708.0,krakowskie,p-057,2,Bierna,517.0,unit,True,review
+10899,3,zywiecki,rural,Bierna,517.0,87.0,708.0,krakowskie,p-057,3,"Bierna, wieś",433.0,"unit, contained",False,review
+11124,3,dobromilski,rural,Brzuska,1229.0,209.0,1352.0,lwowskie,p-021,28,Brzuska,1229.0,unit,True,use
+11124,3,dobromilski,rural,Brzuska,1229.0,209.0,1352.0,lwowskie,p-021,37,Hula Brzuska,828.0,"unit, contained",False,exclude
+11175,3,dobromilski,rural,Nowosiółki Dydyńskie,320.0,61.0,292.0,lwowskie,p-022,10,Nowosiółki Dydyńskie,320.0,unit,True,use
+11175,3,dobromilski,rural,Nowosiółki Dydyńskie,320.0,61.0,292.0,lwowskie,p-045,65,Nowosiółki,1356.0,"unit, contained",False,exclude
+11175,3,dobromilski,rural,Nowosiółki Dydyńskie,320.0,61.0,292.0,lwowskie,p-047,10,Nowosiółki,14.0,"unit, contained",False,exclude
+11458,3,jaroslawski,rural,Zabłotce,463.0,75.0,447.0,lwowskie,p-028,17,Zabłotce,463.0,unit,True,review
+11458,3,jaroslawski,rural,Zabłotce,463.0,75.0,447.0,lwowskie,p-046,36,Zabłotce,248.0,unit,False,review
+11458,3,jaroslawski,rural,Zabłotce,463.0,75.0,447.0,lwowskie,p-047,34,Zabłotce,44.0,unit,False,review
+11637,3,krosnienski,rural,Krościenko Wyżne,2464.0,498.0,2652.0,lwowskie,p-032,48,Krościenko Niżne,2490.0,"unit, loose (87)",False,exclude
+11637,3,krosnienski,rural,Krościenko Wyżne,2464.0,498.0,2652.0,lwowskie,p-032,49,Krościenko Wyżne,2464.0,unit,True,use
+11732,3,leski,rural,Czaszyn,1127.0,201.0,1307.0,lwowskie,p-034,11,Czaszyn,1127.0,unit,True,review
+11732,3,leski,rural,Czaszyn,1127.0,201.0,1307.0,lwowskie,p-034,13,"Czaszyn, wieś",895.0,"unit, contained",False,review
+12961,3,sokalski,rural,Komarów,751.0,130.0,777.0,lubelskie,p-124,33,Halinów,45.0,unit,False,review
+12961,3,sokalski,rural,Komarów,751.0,130.0,777.0,lwowskie,p-058,15,Komarów,751.0,unit,True,review
+12961,3,sokalski,rural,Komarów,751.0,130.0,777.0,lwowskie,p-059,3,Wolica Komarowit,843.0,"unit, contained",False,review
+12090,3,lancucki,rural,Pogwizdów,732.0,158.0,787.0,lwowskie,p-053,0,Pogwizdów,543.0,unit,False,review
+12090,3,lancucki,rural,Pogwizdów,732.0,158.0,787.0,lwowskie,p-041,6,Pogwizdów,732.0,unit,True,review
+12109,3,lancucki,rural,Wysoka,1840.0,374.0,1942.0,lwowskie,p-053,26,Wysoka,1579.0,unit,False,review
+12109,3,lancucki,rural,Wysoka,1840.0,374.0,1942.0,lwowskie,p-041,28,Wysoka,1840.0,unit,True,review
+7214,2,grudziadzki,manor,RogoźnoZamek,466.0,38.0,472.0,pomorskie,p-036,16,Rogoźno Zamek,466.0,unit,True,review
+7214,2,grudziadzki,manor,RogoźnoZamek,466.0,38.0,472.0,pomorskie,p-036,18,"Rogoźno Zamek, folw.",389.0,"unit, contained",False,review
+7285,2,kartuski,rural,Mojusz,214.0,21.0,218.0,pomorskie,p-039,16,Mojusz,214.0,unit,True,use
+7285,2,kartuski,rural,Mojusz,214.0,21.0,218.0,pomorskie,p-039,17,Mojuszewska Huta,178.0,"unit, contained",False,exclude
+7588,2,lubawski,rural,Roźental,1269.0,154.0,1137.0,pomorskie,p-049,80,Rożental,1269.0,unit,True,review
+7588,2,lubawski,rural,Roźental,1269.0,154.0,1137.0,pomorskie,p-049,88,Rożental. wieś,1006.0,"unit, contained",False,review
+8348,2,torunski,rural,Papowo Toruńskie,739.0,75.0,760.0,pomorskie,p-071,12,Papowo Toruńskie,739.0,unit,True,review
+8348,2,torunski,rural,Papowo Toruńskie,739.0,75.0,760.0,pomorskie,p-071,16,"Papowo Toruńskie, wieść",489.0,"unit, contained",False,review
+8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,pomorskie,p-071,35,Skłudzewo,339.0,unit,True,review
+8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,pomorskie,p-071,37,"Skłudzewo, wieś",339.0,"unit, contained",False,review
+8362,2,torunski,rural,Skłudzewo,339.0,49.0,359.0,warszawskie,p-115,48,Lisianki,22.0,"unit, loose (88)",False,review
+8532,2,wabrzeski,rural,Chełmoniec,217.0,32.0,255.0,pomorskie,p-076,37,Chełmonie,324.0,"unit, contained",False,exclude
+8532,2,wabrzeski,rural,Chełmoniec,217.0,32.0,255.0,pomorskie,p-076,38,Chełmoniec,217.0,unit,True,use
+2014,2,bydgoski,rural,Mąkowarsko,999.0,95.0,1076.0,poznanskie,p-023,39,Mąkowarsko,999.0,unit,True,review
+2014,2,bydgoski,rural,Mąkowarsko,999.0,95.0,1076.0,poznanskie,p-023,41,"Mąkowarsko, wieś",999.0,"unit, contained",False,review
+2080,2,bydgoski,rural,Zławieś,92.0,20.0,91.0,pomorskie,p-071,68,Zławieś,223.0,unit,False,review
+2080,2,bydgoski,rural,Zławieś,92.0,20.0,91.0,poznanskie,p-025,20,Zławieś,92.0,unit,True,review
+2261,2,czarnkowski,rural,Miłkowo,455.0,57.0,393.0,poznanskie,p-030,62,Milkowo,455.0,unit,True,use
+2261,2,czarnkowski,rural,Miłkowo,455.0,57.0,393.0,poznanskie,p-075,82,Młynkowo,909.0,"unit, loose (80)",False,exclude
+2303,2,gnieznienski,rural,Baranowo,117.0,18.0,123.0,poznanskie,p-032,8,Baranowo,117.0,unit,True,use
+2303,2,gnieznienski,rural,Baranowo,117.0,18.0,123.0,poznanskie,p-125,33,Marianowo,86.0,"unit, loose (82)",False,exclude
+2455,2,gnieznienski,manor,Braciszewo,117.0,6.0,77.0,poznanskie,p-034,13,Braciszewo,117.0,unit,True,use
+2455,2,gnieznienski,manor,Braciszewo,117.0,6.0,77.0,poznanskie,p-141,58,Broniszewo,426.0,"unit, loose (80)",False,exclude
+4350,2,nowotomyski,rural,Żegowo,221.0,24.0,187.0,poznanskie,p-039,51,Żegowo,221.0,unit,True,review
+4350,2,nowotomyski,rural,Żegowo,221.0,24.0,187.0,poznanskie,p-039,54,"Zegowo,wieś",183.0,"unit, contained",False,review
+2819,2,inowroclawski,manor,Niszczewice,286.0,14.0,282.0,poznanskie,p-043,75,Niszczewice,286.0,unit,True,use
+2819,2,inowroclawski,manor,Niszczewice,286.0,14.0,282.0,poznanskie,p-116,12,Szczepice,351.0,"unit, loose (80)",False,exclude
+2878,2,jarocinski,rural,Boguszynek,387.0,68.0,379.0,poznanskie,p-045,5,Boguszyn,299.0,"unit, contained",False,exclude
+2878,2,jarocinski,rural,Boguszynek,387.0,68.0,379.0,poznanskie,p-045,8,Boguszynek,387.0,unit,True,use
+2982,2,jarocinski,rural,Suchorzewko,140.0,18.0,109.0,poznanskie,p-046,36,Suchorzew,162.0,"unit, contained",False,exclude
+2982,2,jarocinski,rural,Suchorzewko,140.0,18.0,109.0,poznanskie,p-046,37,Suchorzewko,140.0,unit,True,use
+3551,2,koscianski,manor,Wieszkowo,64.0,4.0,55.0,poznanskie,p-056,26,Wieśzkowo,64.0,unit,True,use
+3551,2,koscianski,manor,Wieszkowo,64.0,4.0,55.0,poznanskie,p-118,77,Nietąszkowo,263.0,"unit, loose (80)",False,exclude
+4123,2,mogilenski,manor,Dobieszewice,307.0,15.0,299.0,poznanskie,p-043,3,Dobiesławice,335.0,"unit, loose (83)",False,exclude
+4123,2,mogilenski,manor,Dobieszewice,307.0,15.0,299.0,poznanskie,p-070,51,Dobieszewice,307.0,unit,True,use
+4217,2,nowotomyski,rural,Albertowsko,596.0,124.0,556.0,poznanskie,p-071,51,Albertowsko,596.0,unit,True,review
+4217,2,nowotomyski,rural,Albertowsko,596.0,124.0,556.0,poznanskie,p-071,52,"Albertowsko, wieś",557.0,"unit, contained",False,review
+4474,2,obornicki,rural,Popowo,188.0,24.0,162.0,poznanskie,p-076,33,Popowo,188.0,unit,True,review
+4474,2,obornicki,rural,Popowo,188.0,24.0,162.0,poznanskie,p-108,54,Popowo,342.0,unit,False,review
+4482,2,obornicki,rural,Sierakówko,498.0,68.0,492.0,poznanskie,p-076,50,Sierakówko (.,498.0,unit,True,review
+4482,2,obornicki,rural,Sierakówko,498.0,68.0,492.0,poznanskie,p-076,53,"Sierakówko, wieś",498.0,"unit, contained",False,review
+3117,2,kepinski,rural,Bukownica,1261.0,168.0,1225.0,poznanskie,p-085,6,"Bukownica „,.",1261.0,unit,True,review
+3117,2,kepinski,rural,Bukownica,1261.0,168.0,1225.0,poznanskie,p-085,8,"Bukownica, wieś",1261.0,"unit, contained",False,review
+4760,2,poznanski,rural,Bociniec,111.0,18.0,131.0,poznanskie,p-039,23,Stociniec,81.0,"unit, loose (82)",False,exclude
+4760,2,poznanski,rural,Bociniec,111.0,18.0,131.0,poznanskie,p-093,65,Bociniec,111.0,unit,True,use
+4954,2,poznanski,manor,Lusówko,316.0,15.0,253.0,poznanskie,p-039,85,Lasówko _,70.0,"unit, loose (86)",False,exclude
+4954,2,poznanski,manor,Lusówko,316.0,15.0,253.0,poznanskie,p-099,27,Lusowo,248.0,"unit, loose (92)",False,exclude
+4954,2,poznanski,manor,Lusówko,316.0,15.0,253.0,poznanskie,p-099,30,Lusówko,316.0,unit,True,use
+3940,2,mogilenski,rural,Bielsko,393.0,52.0,406.0,poznanskie,p-103,32,Bielsko,393.0,unit,True,use
+3940,2,mogilenski,rural,Bielsko,393.0,52.0,406.0,poznanskie,p-104,23,Podbielsko,254.0,"unit, contained",False,exclude
+2315,2,gnieznienski,rural,Czerniejewo,164.0,12.0,115.0,poznanskie,p-134,13,Czerniejewo,164.0,unit,True,use
+2315,2,gnieznienski,rural,Czerniejewo,164.0,12.0,115.0,poznanskie,p-135,39,Czerniejewskie,168.0,"unit, loose (80)",False,exclude
+2390,2,gnieznienski,rural,Ostrowite Prymasowskie,303.0,35.0,294.0,lodzkie,p-123,64,Tomaszewo,207.0,"unit, contained",False,review
+2390,2,gnieznienski,rural,Ostrowite Prymasowskie,303.0,35.0,294.0,poznanskie,p-135,16,Ostrowite Prymasowskie,303.0,unit,True,review
+2408,2,gnieznienski,rural,Ruchocin,445.0,45.0,435.0,poznanskie,p-135,27,Ruchocin,445.0,unit,True,use
+2408,2,gnieznienski,rural,Ruchocin,445.0,45.0,435.0,poznanskie,p-135,28,Ruchocinek,453.0,"unit, contained",False,exclude
+2439,2,gnieznienski,rural,Wierzbiczany,241.0,40.0,247.0,poznanskie,p-134,69,Wierzbiczany,310.0,unit,False,review
+2439,2,gnieznienski,rural,Wierzbiczany,241.0,40.0,247.0,poznanskie,p-135,48,Wierzbiczany,241.0,unit,True,review
+6163,2,wrzesinski,rural,Biechówko,33.0,5.0,29.0,poznanskie,p-140,10,Biechowo,463.0,"unit, loose (94)",False,exclude
+6163,2,wrzesinski,rural,Biechówko,33.0,5.0,29.0,poznanskie,p-140,15,Biechówko,33.0,unit,True,use
+6194,2,wrzesinski,rural,Lipie,84.0,10.0,76.0,poznanskie,p-134,60,Lipki,64.0,"unit, loose (80)",False,exclude
+6194,2,wrzesinski,rural,Lipie,84.0,10.0,76.0,poznanskie,p-140,61,Lipie,84.0,unit,True,use
+6221,2,wrzesinski,rural,Sokolniki,344.0,44.0,332.0,poznanskie,p-141,20,Sokolniki,344.0,unit,True,use
+6221,2,wrzesinski,rural,Sokolniki,344.0,44.0,332.0,poznanskie,p-141,21,Sokolniki-Kolonia,380.0,"unit, contained",False,exclude
+6397,2,wyrzyski,rural,Tonin,255.0,40.0,257.0,poznanskie,p-027,9,Antoniny,207.0,"unit, contained",False,exclude
+6397,2,wyrzyski,rural,Tonin,255.0,40.0,257.0,poznanskie,p-145,28,Tonin,255.0,unit,True,use
+5850,2,wagrowiecki,rural,Buszewo,100.0,12.0,86.0,poznanskie,p-112,16,Buszkowo —_.,475.0,"unit, loose (80)",False,exclude
+5850,2,wagrowiecki,rural,Buszewo,100.0,12.0,86.0,poznanskie,p-129,11,Buszewo,100.0,unit,True,use
+5674,2,sremski,rural,Dębiec,159.0,20.0,155.0,poznanskie,p-097,44,Dębiec,1386.0,voivodeship,False,review
+5674,2,sremski,rural,Dębiec,159.0,20.0,155.0,poznanskie,p-120,20,Dębiec,159.0,unit,True,review
+5685,2,sremski,rural,Górka,101.0,15.0,87.0,poznanskie,p-053,61,Górka,76.0,unit,False,review
+5685,2,sremski,rural,Górka,101.0,15.0,87.0,poznanskie,p-120,34,Górka,101.0,unit,True,review
+5773,2,sremski,manor,Baranowo,44.0,5.0,48.0,poznanskie,p-122,11,Baranowo,44.0,unit,True,use
+5773,2,sremski,manor,Baranowo,44.0,5.0,48.0,poznanskie,p-126,56,Bagrowo,129.0,"unit, loose (80)",False,exclude
+13457,3,kaluski,rural,Słoboda Niebyłowska,460.0,97.0,509.0,stanislawowskie,p-019,38,Niebyłów,1995.0,"unit, contained",False,exclude
+13457,3,kaluski,rural,Słoboda Niebyłowska,460.0,97.0,509.0,stanislawowskie,p-019,54,Słoboda Niebyłowska,460.0,unit,True,use
+13457,3,kaluski,rural,Słoboda Niebyłowska,460.0,97.0,509.0,stanislawowskie,p-020,29,Niebyłów,5.0,"unit, contained",False,exclude

@@ -177,3 +177,51 @@ The table reports mean absolute gaps outside the 1939 classification range in pe
 | District and size | 3,655,024 | 8.97 | 5.42 | 9.67 | 6.08 |
 
 The minority maximum scenario stays closer to the later Polish and Ukrainian shares under all three rules. Reweighting assumes that paired communities represent the others within each group. It cannot remove differences in ethnic composition within groups, correct historical boundary changes or establish the true 1931 shares.
+
+## Do nearby growth rates predict other rural communities?
+
+[Predictions](growth_predictions.csv) · [Errors by starting population](growth_scores.csv) · [Rounding and district growth](growth_regularity.csv)
+
+The [rural growth experiment](../../docs/gmin1931.md#predicting-rural-growth-with-withheld-census-counts)
+uses the same 2,512 communities in 52 districts in both periods here. Of
+3,168 rural index links, 2,526 have a Wikidata location. Another 14 lack
+five training communities outside their 10 km square. Each forecast uses
+starting population times a growth ratio from other squares in the same
+district. The later run uses reported 1931 population as its starting point.
+It does not extrapolate the 1921–31 trend. Both runs use contemporaneous
+neighbours and include marked communities in the training data.
+
+| Starting population | 1921–31 district | 1921–31 combined | 1931–39 district | 1931–39 combined |
+|---|---:|---:|---:|---:|
+| Under 500 | 7.85% | 7.81% | 1.65% | 1.53% |
+| 500–999 | 7.22% | 7.03% | 0.84% | 0.71% |
+| 1,000–1,999 | 6.68% | 6.45% | 1.08% | 0.91% |
+| 2,000 or more | 6.22% | 5.85% | 1.38% | 1.20% |
+| All | 6.79% | 6.55% | 1.14% | 0.98% |
+
+Errors are summed absolute differences divided by summed reported population.
+District uses the ratio of aggregate counts. Combined averages that ratio
+with the median ratio of the five nearest training communities. Size bands
+are reassigned at the start of each period. Unmarked scores evaluate the
+same fits on the 1,815 communities without a transcription mark.
+
+### Why the later errors are smaller
+
+The 1939 estimates are unusually regular. Of 2,512 totals, 2,511 are
+multiples of ten, against 252 for 1931. Using only the district median
+growth ratio reproduces 1,979 of the later totals within five people
+(78.8%), against 159 (6.3%) in the earlier test. Median absolute differences
+are 2.87 and 46.84 people respectively. The regularity table also reports
+the summed excess absolute difference beyond five people per community
+as a percentage of the total (`above_five_pct`).
+
+These patterns are consistent with rounded projections from common growth
+rates. They cannot establish how the author compiled each figure. The
+1939 estimates may depend on the 1931 census, so the low errors cannot
+independently validate settlement populations or ethnic shares. These
+rural communities can include multiple places. The comparison leaves the
+main estimates unchanged.
+
+Rebuild with `python scripts/galicia_growth.py` after regenerating
+`rural_index.csv`. The output tables retain the CC BY-NC 4.0 restriction
+and the Kubijovyč and kavryn attribution above.

@@ -9,10 +9,10 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from gmina_growth import voiv_key, unit_of
+from gmina_growth import voiv_key, unit_of, key
 from model_v0 import GROUP_NAMES, GROUPS
 from scenario_ranges import ALL
-from build_geopackage import districts, register_details
+from build_geopackage import districts, register_details, settlement_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/processed'
@@ -255,6 +255,26 @@ def attach_unlocated(areas):
             indexRow=int(r['index_row']), section=r['section'], counts=counts))
 
 
+def residual_comparisons(frame, sources, index):
+    """Show comparable rural returns alongside reconstructed municipal counts."""
+    rural = index[index.section.eq('rural') & index.pop21.gt(0) & index.marks.isna()].copy()
+    rural['vk'] = rural.voiv.map(voiv_key)
+    rural['nk'] = rural.name.fillna('').map(key)
+    keys = ['vk','unit','nk']
+    lookup = rural.drop_duplicates(keys, keep=False).set_index(keys)
+    checks = {}
+    for i in sources.index[sources.method.eq('derived_gmina_total')]:
+        row = frame.loc[i]
+        if row.kind != 'gmina':
+            continue
+        k = (row.vol, unit_of(row.powiat), key(row['name']))
+        if k in lookup.index:
+            ref = lookup.loc[k]
+            checks[int(i)] = [int(row.pop21), int(ref.pop21), int(ref.part),
+                              int(ref.page), int(ref.index_row)]
+    return checks
+
+
 def payload():
     frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
@@ -380,7 +400,11 @@ def payload():
     register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
     params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
-    return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, outlines=outlines, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    sources = settlement_sources(frame)
+    provenance = {int(r.Index): [r.vol, r.page, int(r.row), r.method]
+                  for r in sources.itertuples()}
+    return dict(params=params, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
+                census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, outlines=outlines, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 
 

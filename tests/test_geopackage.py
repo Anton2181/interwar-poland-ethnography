@@ -31,6 +31,11 @@ class Package(unittest.TestCase):
         rows = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
         self.assertEqual(points.crs.to_epsg(), CRS)
         np.testing.assert_array_equal(points.record, rows.index + 1)
+        ledger = pd.read_csv(DATA.parents[1]/'outputs/coverage/settlement_sources.csv')
+        source = points[points.point_type.eq('settlement')]
+        for c in ('page','row','method'):
+            np.testing.assert_array_equal(source['source_'+c], ledger[c])
+        np.testing.assert_array_equal(source.record, ledger.record)
         np.testing.assert_array_equal(points.geometry.x, rows.x)
         np.testing.assert_array_equal(points.geometry.y, rows.y)
         for sc in ALL + ['low', 'high']:

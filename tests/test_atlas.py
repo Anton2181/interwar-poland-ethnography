@@ -76,6 +76,9 @@ class Atlas(unittest.TestCase):
         methods = pd.read_csv(ROOT / 'outputs/validation/district_margins.csv').set_index('powiat')
         estimates = pd.read_csv(ROOT / 'data/processed/model_v2_identity.csv')
         wide = estimates.pivot(index='powiat', columns='group', values=data['scenarios'])
+        ledger = pd.read_csv(ROOT/'outputs/coverage/settlement_sources.csv')
+        self.assertEqual(data['provenance'], {
+            str(r.record-1): [r.vol, r.page, r.row, r.method] for r in ledger.itertuples()})
         areas = data['areas']
         ledger = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
         missing = ledger[ledger.reference.isna()].set_index('index_row')

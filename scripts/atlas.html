@@ -94,7 +94,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
+ const {params,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -189,6 +189,7 @@ async function start(){
  const aliases=reviewed.map((r,i)=>r?.[0]||registerOCR[register[i]?.[0]]?.[0]||'');
  const alternate=aliases.map(norm);
  const names=meta.map(r=>norm(r[0]).replace(/^(miasto|m-to) +/,'')),districts=meta.map(r=>norm(r[1]));
+ const sourceKeys=meta.map((_,i)=>provenance[i]?.slice(0,3).join('/')||'');
  const registerKeys=meta.map((_,i)=>register[i]?.[0]||'');
  const locationKeys=meta.map(r=>norm(r[3]||'')),itemKeys=meta.map(r=>norm(r[6]||''));
  const links=[],colors=['#cddad7','#91bfb4','#419888','#116e68','#064252'];
@@ -813,17 +814,27 @@ async function start(){
    const button=add(detail,'button','View district · '+district.coverage.toFixed(2)+'% covered');
    button.onclick=()=>{layer.value='areas';layer.onchange();choose(district);cx=district.x;cy=district.y;z=Math.min(z,.004)};
    if(quality==='city remainder')add(detail,'p','Citywide estimate left after subtracting mapped localities. This marker is placed inside the city for display. It does not locate a neighbourhood or individual residents.');
+   if(provenance[id]){
+    const [volume,page,row,method]=provenance[id];
+    add(detail,'p','1921 gazetteer · '+volume+' · '+page+' · row '+row);
+    add(detail,'small','Search key · '+sourceKeys[id]);
+    if(method==='unverified')add(detail,'p','The original transcription is marked unverified. Check the source before using individual counts.');
+    if(method==='derived_gmina_total')add(detail,'p','The 1921 counts are reconstructed by subtracting other entries from the municipal total. Errors elsewhere in the transcription can affect this record.');
+   }
+   if(residuals[id]){
+    const [derived,published,part,page,entry]=residuals[id];
+    add(detail,'p','1921 population check · '+fmt(derived)+' reconstructed here. The same-name rural unit lists '+fmt(published)+' in the municipal index (part '+part+', page '+page+', record '+entry+'). Boundaries or transcription errors may affect this comparison.');
+   }
    if(reviewed[id]){
-    const [alias,page,row,evidence]=reviewed[id];
-    add(detail,'p',(alias?alias+' · ':'')+'1921 · '+page+' · row '+row);
+    const [alias,,,evidence]=reviewed[id];
+    if(alias)add(detail,'p',alias);
     add(detail,'p',evidence);
     if(quality==='shared place proxy')add(detail,'p','Approximate position using a shared modern place name. Historical settlement boundaries are uncertain.');
    }
    if(register[id]){
-    const [ref,type,modern,volume,page,row]=register[id];
+    const [ref,type,modern]=register[id];
     const part=ref.startsWith('places-poland-parts:');
     const label={city:'city',village:'village',osada:'settlement',przysiolek:'hamlet'}[type];
-    add(detail,'p','1921 · '+volume+' · '+page+' · row '+row);
     add(detail,'p','PRNG 2026 · '+modern+' · '+(part?'part of a ':'')+label+' · '+ref);
     if(registerOCR[ref]){
      const [,labelOCR,edits,agree]=registerOCR[ref];
@@ -1074,7 +1085,7 @@ async function start(){
    return;
   }
   const hits=[[],[],[],[]];
-  names.forEach((s,i)=>{if(!counts[i]||suppressed(links[i]))return;const rank=s===q||alternate[i]===q||registerKeys[i]===q?0:s.startsWith(q)||alternate[i].startsWith(q)?1:s.includes(q)||alternate[i].includes(q)?2:(districts[i].includes(q)||locationKeys[i]===q||itemKeys[i]===q)?3:-1;if(rank>=0)hits[rank].push(i)});
+  names.forEach((s,i)=>{if(!counts[i]||suppressed(links[i]))return;const rank=s===q||alternate[i]===q||registerKeys[i]===q||sourceKeys[i]===q?0:s.startsWith(q)||alternate[i].startsWith(q)?1:s.includes(q)||alternate[i].includes(q)?2:(districts[i].includes(q)||locationKeys[i]===q||itemKeys[i]===q||provenance[i]?.[3]===q)?3:-1;if(rank>=0)hits[rank].push(i)});
   const list=hits.flatMap(bucket=>bucket.sort((a,b)=>links[b].total-links[a].total));
   add(results,'small',fmt(list.length)+' results');
   function page(start){

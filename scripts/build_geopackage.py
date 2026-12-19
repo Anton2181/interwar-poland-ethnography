@@ -37,9 +37,23 @@ def register_details(frame):
             for r in joined.to_dict('records')}
 
 
+def settlement_sources(frame):
+    """Align the census transcription with the one-based settlement record IDs."""
+    sources = pd.read_csv(OUT/'coverage/settlement_sources.csv').set_index('record', verify_integrity=True)
+    sources.index -= 1
+    expected = frame.index[~frame.quality.isin(['gmina seat', 'city centre', 'city remainder'])]
+    if not sources.index.equals(expected) or not frame.loc[expected, 'vol'].eq(sources.vol).all():
+        raise ValueError('Settlement source ledger is out of sync')
+    return sources
+
+
 def settlements():
     rows = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     register = register_details(rows)
+    sources = settlement_sources(rows)
+    rows['source_page'] = sources.page
+    rows['source_row'] = sources.row.astype('Int64')
+    rows['source_method'] = sources.method
     rows['prng_record'] = rows.index.map({i:entry[0] for i,entry in register.items()})
     rows.insert(0, 'record', rows.index + 1)
     rows.insert(1, 'point_type', rows.quality.where(

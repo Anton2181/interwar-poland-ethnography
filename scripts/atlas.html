@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="municipal">Municipal populations · 1931</option><option value="wilno">Central Lithuania · place index</option></select></label>
-<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
+<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><option value="restored">Restored 1921 returns</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <label hidden>Coverage measure<select id="coverageMode">
@@ -531,12 +531,15 @@ async function start(){
     el('status').textContent=fmt(filteredMunicipal.length)+' pairs · Select either endpoint';
     render();return;
    }
-   filteredMunicipal=municipal.filter(p=>kindFilter.value==='all'||p.kind===kindFilter.value);
+   const restored=kindFilter.value==='restored';
+   filteredMunicipal=municipal.filter(p=>restored?componentReview[p.indexRow]?.record:
+     kindFilter.value==='all'||p.kind===kindFilter.value);
    el('key').textContent='Provisional counts · 1932 boundaries';
    const note=el('note');note.replaceChildren();
    for(const [kind,[label,color]] of Object.entries(units)){
-    if(kindFilter.value==='all'||kindFilter.value===kind)add(note,'div','● '+label).style.color=color;
+    if(kindFilter.value==='all'||kindFilter.value===kind||(restored&&filteredMunicipal.some(p=>p.kind===kind)))add(note,'div','● '+label).style.color=color;
    }
+   if(restored)add(note,'p','Municipal markers for entries recovered from the 1921 transcription. Select a marker to open its settlement record.');
    add(note,'p','Larger dots indicate more residents, with a size cap. Locations are approximate and may overlap.');
    el('status').textContent=fmt(filteredMunicipal.length)+' shown · '+fmt(municipal.length)+' of '+fmt(indexSize)+' index rows located';
    render();return;
@@ -616,6 +619,8 @@ async function start(){
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
  const municipalByRow=new Map(municipal.map(p=>[p.indexRow,p]));
+ const restoredByRecord=new Map(municipal.filter(p=>componentReview[p.indexRow]?.record)
+  .map(p=>[componentReview[p.indexRow].record,p]));
  const returnByRow=new Map(areas.flatMap(a=>(a.unlocated||[]).map(r=>[r.indexRow,{a,r}])));
  function openReturn(a,r){
   if(layer.value!=='coverage'){layer.value='coverage';layer.onchange()}
@@ -631,7 +636,7 @@ async function start(){
   add(parent,'p','The name, '+fmt(r.population)+' residents and '+fmt(r.buildings)+' residential buildings match the municipal index.');
   if(r.offset!==null)add(parent,'p','Original gazetteer location match · '+r.quality+' · '+fmt(r.offset)+' m from the municipal marker.');
   if(r.record){
-   add(parent,'p','Restored as a separate return after reconciling the Czarnków rural total.');
+   add(parent,'p',r.supported?'Restored as a separate numbered return after checking the printed subtotal and both census breakdowns.':'Restored as a separate return after reconciling the Czarnków rural total.');
    add(parent,'button','Open restored settlement').onclick=()=>{
     const id=r.record-1, point=links[id];
     basis.value='model';layer.value='points';layer.onchange();
@@ -842,6 +847,14 @@ async function start(){
     add(detail,'small','Search key · '+sourceKeys[id]);
     if(method==='unverified')add(detail,'p','The original transcription is marked unverified. Check the source before using individual counts.');
     if(method==='derived_gmina_total')add(detail,'p','The 1921 counts are reconstructed by subtracting other entries from the municipal total. Errors elsewhere in the transcription can affect this record.');
+   }
+   const restoredPoint=restoredByRecord.get(id+1);
+   if(restoredPoint){
+    add(detail,'p','Restored 1921 return · previously classified as part of another entry.');
+    add(detail,'button','View municipal evidence').onclick=()=>{
+     kindFilter.value='restored';layer.value='municipal';layer.onchange();
+     cx=restoredPoint.x;cy=restoredPoint.y;z=.035;choose(restoredPoint);
+    };
    }
    if(residuals[id]){
     const [derived,published,part,page,entry]=residuals[id];

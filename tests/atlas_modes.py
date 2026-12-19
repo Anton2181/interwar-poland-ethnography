@@ -181,7 +181,15 @@ with sync_playwright() as pw:
     assert '910 residents and 143 residential buildings' in p.inner_text('#detail')
     p.get_by_text('Open restored settlement').click()
     assert 'poznanskie/p-030/71' in p.inner_text('#detail')
+    p.get_by_text('View municipal evidence').click()
+    assert '29 shown' in p.inner_text('#status')
+    p.fill('#query','Rynkówka')
+    p.locator('#results button').first.click()
+    assert '1,099 residents and 120 residential buildings' in p.inner_text('#detail')
+    p.get_by_text('Open restored settlement').click()
+    assert 'pomorskie/p-031/48' in p.inner_text('#detail')
     p.select_option('#layer','municipal')
+    p.select_option('#municipalKind','all')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
@@ -223,7 +231,7 @@ with sync_playwright() as pw:
     p.locator('#detail button').filter(has_text='Same point').click()
     assert p.inner_text('#detail') != before
     p.select_option('#municipalKind','priority')
-    assert '9 pairs' in p.inner_text('#status')
+    assert '10 pairs' in p.inner_text('#status')
     p.fill('#query','Połoczany')
     p.locator('#results button').first.click()
     for expected in ('Priority review','Potoczany','7.77 km','1/5','4/5','Dwelling counts agree'):
@@ -246,7 +254,8 @@ with sync_playwright() as pw:
     p.fill('#query','Q9387489')
     p.locator('#results button').first.click()
     assert '47.97 km' in p.inner_text('#detail')
-    p.get_by_text('Open settlement record #40771',exact=True).click()
+    p.locator('#detail button').filter(has_text='Open settlement record #').click()
+    assert 'pomorskie/p-065/9' in p.inner_text('#detail')
     assert p.input_value('#layer') == 'points'
     assert 'Zawada' in p.inner_text('#detail')
     p.select_option('#layer','municipal')

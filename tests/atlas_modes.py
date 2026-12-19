@@ -290,7 +290,7 @@ with sync_playwright() as pw:
     assert '939 records' in p.inner_text('#status')
     p.fill('#query','Lipnik')
     p.locator('#results button').first.click()
-    for expected in ('Nearby median','11,209','11,802','Δ people','46 other municipalities','5.60%','5.75%'):
+    for expected in ('Nearby median','11,209','11,802','Δ people','46 other municipalities','5.60%','5.75%','lower error on 3, higher on 5','-0.26 to 0.38'):
         assert expected in p.inner_text('#detail'),p.inner_text('#detail')
     assert p.locator('#growthNote').is_visible()
     p.select_option('#basis','trial')

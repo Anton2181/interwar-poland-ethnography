@@ -15,11 +15,14 @@ def allocate(train, test):
     return result.assign(pop31=test.pop31,held_out=len(test),squares=test.block.nunique())
 
 
-def evaluate(refs):
+def evaluate(refs, east=0, north=0, slope=2):
+    ix = ((refs.x-east)//10000).astype(int)
+    iy = ((refs.y-north)//10000).astype(int)
+    refs = refs.assign(block=ix.astype(str)+'_'+iy.astype(str),fold=(ix+slope*iy)%5)
     parts = []
     for _,district in refs.groupby(['vk','unit']):
         # Assign intact squares to five folds independently of the census returns.
-        folds = ((district.x//10000 + 2*(district.y//10000)) % 5).astype(int)
+        folds = district.fold
         for fold,test in district.groupby(folds):
             train = district[folds.ne(fold) & ~district.nk.isin(test.nk)]
             if len(test)>=2 and len(train)>=5:

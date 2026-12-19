@@ -67,6 +67,8 @@ STEPS = [
     ('growth_holdout.py',),
     ('growth_trial.py',),
     ('growth_balance.py',),
+    ('growth_stability.py',),
+    ('map_growth_stability.py',),
     ('map_growth_holdout.py',),
     ('build_atlas.py',),
     ('build_geopackage.py',),

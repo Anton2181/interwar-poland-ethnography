@@ -75,16 +75,21 @@ def census_payload(frame):
         rows[i] = values
         factors[int(i)] = [r.pooled,r.local,r.fifth_km,r.training,r.baseline,r.trial]
     scores = pd.read_csv(ROOT/'outputs/validation/growth_balance.csv').set_index(['vk','unit'])
+    stability = pd.read_csv(ROOT/'outputs/validation/growth_stability.csv').set_index(['vk','unit'])
     evidence = {}
+    robustness = {}
     for district,region in frame.iloc[ids][['powiat','voiv']].drop_duplicates().itertuples(index=False):
         key = voiv_key(region),unit_of(district)
+        if key in stability.index:
+            s = stability.loc[key]
+            robustness[district] = [int(s.records),int(s.grids),int(s.better),int(s.worse),s.low_pp,s.high_pp]
         if key in scores.index:
             score = scores.loc[key]
             evidence[district] = [int(score.records),int(score.folds),
                                   100*score.uniform_error/score.population,
                                   100*score.spatial_error/score.population]
     result['growth'] = dict(rows=rows,labels=[GROUP_NAMES[g] for g in GROUPS],
-                            factors=factors,evidence=evidence)
+                            factors=factors,evidence=evidence,robustness=robustness)
     return result
 
 

@@ -171,7 +171,7 @@ def load_localities(audit=None, *, neighbours=True, building_matches=True, prng=
         checks.corroborate(d, *evidence)
         if audit is not None:
             audit.append(d[['vol', 'powiat', 'gmina', 'name', 'page', 'row', 'pop', 'm', 'k',
-                            'religion_sum', 'nationality_sum', 'quality', 'check']].copy())
+                            'religion_sum', 'nationality_sum', 'quality', 'check', 'method', 'bld']].copy())
         d = d[d.check.isin(['standard', 'no_margin', 'index_supported'])].copy()
         apply_coordinates(d, fixes[fixes.vol == vol])
         apply_coordinates(d, corrections[corrections.vol == vol])

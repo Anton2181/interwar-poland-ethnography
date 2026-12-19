@@ -12,10 +12,36 @@ DATA = ROOT / 'data/processed'
 OUT = ROOT / 'outputs/coverage'
 
 
+def residuals(records, pending):
+    """Report subtraction results alongside other gaps in the same source group."""
+    key = ['vol', 'page', 'row']
+    group = ['vol', 'powiat', 'gmina']
+    rows = records[records.check.isin(['standard', 'no_margin', 'index_supported', 'missing_population'])].copy()
+    rows['missing'] = rows.check.eq('missing_population')
+    rows['missing_key'] = (rows.page + '/' + rows.row.astype(str)).where(rows.missing)
+    totals = rows.groupby(group, dropna=False).agg(
+        group_pop=('pop', 'sum'), group_buildings=('bld', 'sum'),
+        missing_rows=('missing', 'sum'))
+    gaps = rows[rows.missing].groupby(group, dropna=False).missing_key.agg('|'.join)
+    sources = pd.read_csv(OUT/'settlement_sources.csv')
+    derived = records[records.method.eq('derived_gmina_total')].copy()
+    derived = derived.join(totals.join(gaps), on=group)
+    derived = derived.merge(sources[key+['record']], on=key, how='left', validate='1:1')
+    derived = derived.merge(pending[key], on=key, how='left', indicator=True, validate='1:1')
+    derived['status'] = np.select([derived.record.notna(), derived._merge.eq('both')],
+                                  ['mapped', 'pending'], default='outside')
+    derived['record'] = derived.record.astype('Int64')
+    return derived[group + ['page','row','name','pop','bld','check','status','record',
+                            'group_pop','group_buildings','missing_rows','missing_key']
+                   ].sort_values('pop', ascending=False, kind='stable')
+
+
 def gazetteer():
     audit = []
     rows = pd.concat(load_localities(audit)[0], ignore_index=True)
     records = pd.concat(audit, ignore_index=True)
+    details = records
+    records = records.drop(columns=["method", "bld"])
     counts = pd.crosstab(records.vol, records.check)
     counts.to_csv(OUT / 'source_checks.csv')
     records[records.check == 'index_supported'].to_csv(OUT / 'index_supported.csv', index=False)
@@ -30,6 +56,7 @@ def gazetteer():
                                   'dist_gmina_km']].copy()
     pending.sort_values('pop', ascending=False, kind='stable', inplace=True)
     pending.to_csv(OUT / 'geocoding_queue.csv', index=False)
+    residuals(details, pending).to_csv(OUT/'subtraction_review.csv', index=False)
     rows['located'] = located
     rows['pending_pop'] = rows['pop'].where(~located, 0)
     by_vol = rows.groupby('vol').agg(eligible=('pop', 'size'), located=('located', 'sum'),

@@ -9,6 +9,25 @@ DATA = ROOT/'data/processed'
 
 
 class SettlementSources(unittest.TestCase):
+    def test_subtraction_review(self):
+        folder = ROOT/'outputs/coverage'
+        review = pd.read_csv(folder/'subtraction_review.csv')
+        sources = pd.read_csv(folder/'settlement_sources.csv')
+        mapped = review[review.status.eq('mapped')]
+        self.assertEqual(set(mapped.record), set(sources.loc[
+            sources.method.eq('derived_gmina_total'), 'record']))
+        self.assertFalse(review.duplicated(['vol','page','row']).any())
+        self.assertTrue(review.missing_key.str.split('|', regex=False).str.len()
+                        .fillna(0).eq(review.missing_rows).all())
+        brany = review[review.gmina.eq('Brany')].iloc[0]
+        self.assertEqual((brany.status, brany.missing_key), ('pending', 'p-027/24'))
+        index = pd.read_csv(folder/'municipal_points.csv')
+        ref = index[index.unit.eq('horochowski') & index.name.eq('Brany')]
+        self.assertEqual((brany.group_pop, brany.group_buildings),
+                         (ref.pop21.item(), ref.bld21.item()))
+        self.assertTrue(review.loc[review.check.isin(['unsupported_residual',
+                        'pooled_residual','page_subtotal']), 'status'].eq('outside').all())
+
     def test_margin_decisions(self):
         points = pd.read_csv(DATA/'localities_1931_downscaled.csv', low_memory=False)
         audit = pd.read_csv(ROOT/'outputs/coverage/settlement_margins.csv')

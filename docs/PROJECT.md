@@ -634,6 +634,24 @@ can pass the model checks even if the full transcription is uncertain.
 Kąkolewo gives 1,127 residents by subtraction versus 1,119 in the
 municipal index (part 2, page 35). The atlas shows both figures.
 
+The [subtraction review](../outputs/coverage/subtraction_review.csv)
+covers all 174 rows marked `derived_gmina_total`. Of these, 56 are mapped,
+20 await coordinates and 98 fall outside both sets. For 37 mapped rows
+covering 10,153 residents, at least one other row in the same source
+group has no population count. Check the page and row references in
+`missing_key` before using a residual as a village count. Some blank rows
+may be continuations or headings. A group uses volume, district and
+municipality label, so a heading like *II. Gminy* can cover many places.
+The group sums include eligible population rows (even with no usable
+breakdown) and omit missing values. Building counts can be incomplete.
+
+For example, the Brany group in Horochów matches the municipal index
+(part 1, page 53) at 13,035 residents and 2,125 buildings. But 4,872
+residents and 839 buildings were assigned by subtraction to the clipped
+label *Wegier* on page 27, row 5. Row 24 on that page lacks counts.
+The agreement supports the group total while the split remains
+uncertain. Row 5 remains in the queue without a marker.
+
 ### Which census counts enter the model
 
 The [input ledger](../outputs/coverage/settlement_margins.csv) records the

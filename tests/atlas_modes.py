@@ -232,6 +232,11 @@ with sync_playwright() as pw:
     p.select_option('#municipalKind','city')
     assert '19 shown' in p.inner_text('#status')
     p.select_option('#layer','coverage')
+    p.fill('#query','Kamionka Woloska')
+    p.locator('#results button').first.click()
+    entry = p.inner_text('#detail details[open][data-index-row="12447"]')
+    for term in ('9,379','10,549','Greek Catholic 9,018','Polish 1,852','p-048/47','p-049/53'):
+        assert term in entry, entry
     assert not p.locator('#municipalKind').is_visible()
     p.fill('#query','Wilno (miasto)')
     p.locator('#results button').first.click()

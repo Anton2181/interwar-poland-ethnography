@@ -64,6 +64,7 @@ STEPS = [
     ('map_wilno.py',),
     ('municipal_points.py',),
     ('municipal_sequence.py',),
+    ('unlocated_returns.py',),
     ('growth_holdout.py',),
     ('growth_trial.py',),
     ('growth_balance.py',),

@@ -129,6 +129,7 @@ def tables():
         'repeated_rows': ROOT / 'config/repeated_rows.csv',
         'sequence_coordinates': ROOT / 'config/sequence_coordinates.csv',
         'town_row_review': OUT / 'coverage/town_row_review.csv',
+        'unlocated_returns': OUT / 'coverage/unlocated_returns.csv',
     }.items():
         yield layer, pd.read_csv(path, low_memory=False)
     index = pd.read_csv(OUT/'coverage/municipal_points.csv')
@@ -140,6 +141,7 @@ def tables():
             pd.read_csv(f) for f in sorted((DATA / f'tabl{number}').glob('*.csv'))])
     yield 'group_codes', pd.DataFrame({'code': GROUPS, 'label': [GROUP_NAMES[g] for g in GROUPS]})
     yield 'source_notes', pd.DataFrame([
+        ('unlocated_returns', '1921 GUS returns linked by name, unit type, population and residential buildings to the provisional municipal index. Join by index_row. Do not add to estimates.'),
         ('municipal_points', 'Provisional GUS aggregates on 1932 boundaries. Approximate locations from mapped 1921 gazetteer rows, Wikidata via Geomelon (CC0), GeoNames and PRNG via Atlas Nazw Miejscowości (CC BY 4.0). Do not add to settlement estimates.'),
         ('wilno_municipalities', 'GUS municipal index part 1, printed populations. GeoNames seats (CC BY 4.0). Overlaps settlement estimates.'),
         ('wilno_reference', 'Modern Wikidata places via Geomelon 1.0.0, CC0. No historical population inferred.'),

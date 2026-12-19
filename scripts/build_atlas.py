@@ -222,6 +222,20 @@ def attach_location_reviews(municipal, frame):
     return outlines
 
 
+def attach_unlocated(areas):
+    by_name = {a['name']: a for a in areas}
+    rows = pd.read_csv(ROOT/'outputs/coverage/unlocated_returns.csv')
+    for r in rows.to_dict('records'):
+        counts = {kind: [[label, int(r[col])] for col, label in fields.items()
+                         if pd.notna(r.get(col)) and r[col] > 0]
+                  for kind, fields in CENSUS.items()}
+        by_name[r['district']].setdefault('unlocated', []).append(dict(
+            name=r['name'], labels=r['labels'], source=r['source'], vol=r['vol'],
+            powiat=r['powiat_1921'], pop21=int(r['pop21']), bld21=int(r['bld21']),
+            pop31=int(r['pop31']), part=int(r['part']), page=int(r['page']),
+            indexRow=int(r['index_row']), section=r['section'], counts=counts))
+
+
 def payload():
     frame = pd.read_csv(DATA / 'localities_1931_downscaled.csv', low_memory=False)
     cols = [f'{s}_{g}' for s in ALL for g in GROUPS]
@@ -296,6 +310,7 @@ def payload():
         raise ValueError(f'Unmatched Table 12 districts {list(table12)}')
     if checks:
         raise ValueError(f'Unmatched validation districts {list(checks)}')
+    attach_unlocated(areas)
     index = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
     located = index.dropna(subset=['reference']).sort_values('pop31').fillna('')
     municipal = [dict(names=list(dict.fromkeys([r.name,r.modern])), x=round(r.x), y=-round(r.y),

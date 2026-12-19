@@ -607,6 +607,24 @@ async function start(){
   if(selected)show();render();
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+ function showUnlocated(a){
+  if(!a.unlocated?.length)return;
+  add(detail,'h3','Unplaced 1921 returns');
+  add(detail,'p','These records lack settlement points. The municipal index links them to this district. Their populations may already be included in district estimates. Do not add them to the coverage gap.');
+  for(const r of a.unlocated){
+   const box=add(detail,'details','');
+   box.dataset.indexRow=r.indexRow;
+   add(box,'summary',r.name+' · '+fmt(r.pop21)+' residents in 1921').style.cursor='pointer';
+   add(box,'p',fmt(r.bld21)+' residential buildings · '+fmt(r.pop31)+' residents in 1931 (provisional)');
+   for(const [kind,title] of [['nationality','Declared nationality'],['religion','Religion']]){
+    add(box,'b',title+' · 1921');
+    add(box,'p',r.counts[kind].map(([label,n])=>label+' '+fmt(n)).join(' · ')||'Breakdown unavailable');
+   }
+   const sources=r.source.split('|').map((ref,i)=>r.labels.split(' + ')[i]+' '+ref);
+   add(box,'p','1921 · '+r.vol+' · '+r.powiat+' · page/row · '+sources.join(' + '));
+   add(box,'small','Municipal index · '+r.section+' · part '+r.part+', page '+r.page+' · record '+r.indexRow);
+  }
+ }
  function show(){
   if(referenceMode()){
    const p=selected;detail.replaceChildren();add(detail,'h2',p.names[0]);
@@ -743,6 +761,7 @@ async function start(){
     add(detail,'p','The gap uses all mapped points. Excluding labelled proxies still leaves uncertain coordinates and shared locations.');
     const view=add(detail,'button','Explore district estimates');
     view.onclick=()=>{const area=selected;layer.value='areas';layer.onchange();choose(area)};
+    showUnlocated(a);
     return;
    }
   }else if(record!==null||ids.length===1){
@@ -960,6 +979,9 @@ async function start(){
   canvas.setAttribute('aria-label',layer.selectedOptions[0].textContent+'. Search by name for keyboard access.');
   el('find').textContent=places?'Find a settlement or district':'Find a district or region';
   query.placeholder=places?'Try Łódź or Lwow':'Try Suwalski';
+  if(layer.value==='coverage'){
+   el('find').textContent='Find a district or unplaced return';query.placeholder='Try Kamionka Wołoska';
+  }
   el('status').textContent=(places?fmt(meta.length)+' records · '+fmt(points.length)+' locations':areas.length+' districts')+'. Drag to pan or scroll to zoom.';
   if(municipalMode()){
    el('find').textContent='Find a unit or district';query.placeholder='Try Wojstom or Wilejski';
@@ -992,7 +1014,17 @@ async function start(){
    }
    const found=areas.filter(a=>norm(a.name+' '+a.region).includes(q))
     .sort((a,b)=>Number(norm(b.name)===q)-Number(norm(a.name)===q));
-   add(results,'small',found.length+' districts');
+   const returns=layer.value==='coverage'?areas.flatMap(a=>(a.unlocated||[])
+    .filter(r=>norm(r.name+' '+r.labels).includes(q)).map(r=>({a,r}))):[];
+   add(results,'small',found.length+' districts'+(returns.length?' · '+returns.length+' unplaced returns':''));
+   for(const {a,r} of returns){
+    const btn=add(results,'button',r.name+' · Unplaced 1921 · '+a.name);
+    btn.onclick=()=>{
+     cx=a.x;cy=a.y;z=.004;choose(a);query.value='';results.replaceChildren();
+     const box=detail.querySelector('[data-index-row="'+r.indexRow+'"]');
+     box.open=true;box.scrollIntoView({block:'nearest'});
+    };
+   }
    for(const a of found){
     const btn=add(results,'button',a.name+' · '+a.region);
     btn.onclick=()=>{cx=a.x;cy=a.y;z=.004;choose(a);query.value='';results.replaceChildren()};

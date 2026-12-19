@@ -77,6 +77,14 @@ class Atlas(unittest.TestCase):
         estimates = pd.read_csv(ROOT / 'data/processed/model_v2_identity.csv')
         wide = estimates.pivot(index='powiat', columns='group', values=data['scenarios'])
         areas = data['areas']
+        returns = pd.read_csv(ROOT/'outputs/coverage/unlocated_returns.csv').set_index('index_row')
+        exported = [(a['name'], r) for a in areas for r in a.get('unlocated', [])]
+        self.assertCountEqual([r['indexRow'] for _, r in exported], returns.index)
+        for district, r in exported:
+            src = returns.loc[r['indexRow']]
+            self.assertEqual(district, src.district)
+            for kind in ('religion', 'nationality'):
+                self.assertEqual(sum(n for _, n in r['counts'][kind]), src.pop21)
         base = pd.read_csv(ROOT/'data/processed/powiat_base_1931.csv').query('pop31 > 0').set_index('powiat')
         for prefix, keys in [('lang31', 'pl ukr rus bel ru de yi he oth'),
                              ('rel31', 'rc gc orth ev jew ochr oth')]:

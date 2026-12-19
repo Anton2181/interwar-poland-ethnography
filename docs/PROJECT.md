@@ -926,7 +926,7 @@ village. No automatic relocation follows from the distance screen.
 
 Open [interwar_poland.gpkg](../outputs/interwar_poland.gpkg) in QGIS.
 All spatial layers use ETRS89 / LAEA Europe (EPSG:3035) in metres.
-The file contains seven spatial layers and 39 attribute tables.
+The file contains seven spatial layers and 40 attribute tables.
 
 | Layer | Contents | How to use it |
 |---|---|---|

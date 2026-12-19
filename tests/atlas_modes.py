@@ -159,7 +159,7 @@ with sync_playwright() as pw:
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
-    assert '12,511 of 15,264' in p.inner_text('#status')
+    assert '12,599 of 15,264' in p.inner_text('#status')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
@@ -208,9 +208,12 @@ with sync_playwright() as pw:
         assert expected in p.inner_text('#detail'),p.inner_text('#detail')
     p.get_by_text('Fit both locations',exact=True).click()
     p.select_option('#municipalKind','district')
-    assert '109 pairs' in p.inner_text('#status')
+    assert '110 pairs' in p.inner_text('#status')
+    p.fill('#query','Adamowo')
+    p.locator('#results button').filter(has_text='BRODNICKI').first.click()
+    assert '56.78 km' in p.inner_text('#detail')
     p.select_option('#municipalKind','outline')
-    assert '186 records · 103 within 3 km' in p.inner_text('#status')
+    assert '185 records · 103 within 3 km' in p.inner_text('#status')
     p.fill('#query','Kraczkowa')
     p.locator('#results button').first.click()
     for expected in ('3.06 km','ŁAŃCUCKI','RZESZOWSKI','2,313','12620'):
@@ -307,7 +310,7 @@ with sync_playwright() as pw:
     p.check('#balances')
     p.uncheck('#comparePlurality')
     p.select_option('#basis','growth')
-    assert '941 records' in p.inner_text('#status')
+    assert '949 records' in p.inner_text('#status')
     p.fill('#query','Lipnik')
     p.locator('#results button').first.click()
     for expected in ('Nearby median','11,209','11,802','Δ people','46 other municipalities','5.60%','5.75%','lower error on 3, higher on 5','-0.26 to 0.38'):

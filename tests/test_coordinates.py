@@ -138,6 +138,23 @@ class ReviewedCoordinates(unittest.TestCase):
             self.assertEqual(fix.unit, ALIASES.get((r.vol, r.unit), r.unit))
             self.assertIn(f'{int(r.bld)} dwellings and population in index part {r.part} page {r.page_index}', fix.evidence)
 
+    def test_krasne_sequence(self):
+        raw = pd.read_csv(ROOT/'data/processed/skorowidz1921/lwowskie_geocoded.csv',low_memory=False)
+        rows = raw[raw.page.eq('p-052') & raw.row.between(56,58) & raw.powiat.eq('Rzeszów')]
+        index = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
+        entries = index[index.index_row.between(12620,12622)]
+        self.assertEqual(rows['pop'].tolist(),entries.pop21.tolist())
+        self.assertEqual(rows.name.tolist(),['Kraczkowa','Krasna','Lecka'])
+        self.assertEqual(entries.name.tolist(),['Kraczkowa','Krasne','Łęcka'])
+        self.assertEqual((rows.bld.iloc[1],entries.bld21.iloc[1]),(3,311))
+        places = pd.read_csv(ROOT/'data/processed/localities_1931_downscaled.csv',
+                             usecols=['qid','powiat','name','pop21'])
+        places = places.set_index('qid')
+        for qid, name, district, pop in [('Q6436225','Krasne','RZESZOWSKI',1547),
+                                         ('Q5191986','Krasna','KROŚNIEŃSKI',1403)]:
+            p = places.loc[qid]
+            self.assertEqual((p['name'],p.powiat,p.pop21),(name,district,pop))
+
     def test_municipal_offsets(self):
         fixes = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
         selected = fixes[fixes.evidence.str.startswith('Municipal offset review.')]

@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="municipal">Municipal populations · 1931</option><option value="wilno">Central Lithuania · place index</option></select></label>
-<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
+<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <label hidden>Coverage measure<select id="coverageMode">
@@ -92,7 +92,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,indexSize,register,registerOCR,review}=await new Response(stream).json();
+ const {params,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -235,9 +235,17 @@ async function start(){
  let cx,cy,z,w,h,selected=null,record=null,offset,request=0;
  const municipalMode=()=>layer.value==='municipal',kindFilter=el('municipalKind');
  const units={rural:['Rural municipality','#147775'],manor:['Manor district','#844d91'],towns:['Town','#c04e11'],city:['City','#192441']};
- const comparing=()=>municipalMode()&&['priority','district','within'].includes(kindFilter.value);
+ const outlineMode=()=>municipalMode()&&kindFilter.value==='outline';
+ const byDistrict=new Map(areas.map(a=>[a.name,a]));
+ const comparing=()=>municipalMode()&&['priority','district','within','outline'].includes(kindFilter.value);
  function focusPair(p){
   const q=links[p.audit.id];
+  if(outlineMode()){
+   const vertices=byDistrict.get(p.district).rings.flat();
+   const xs=vertices.map(v=>v[0]),ys=vertices.map(v=>v[1]);
+   const l=Math.min(q.x,...xs),r=Math.max(q.x,...xs),t=Math.min(q.y,...ys),b=Math.max(q.y,...ys);
+   cx=(l+r)/2;cy=(t+b)/2;z=.8*Math.min(w/(r-l),h/(b-t));choose(p);return
+  }
   cx=(p.x+q.x)/2;cy=(p.y+q.y)/2;
   z=Math.min(.09,.75*w/(1+Math.abs(p.x-q.x)),.75*h/(1+Math.abs(p.y-q.y)));
   choose(p)
@@ -271,7 +279,20 @@ async function start(){
    for(const a of areas)if(municipalMode()||region.has(a.name)){
     ctx.fillStyle='#f6f1df';ctx.fill(a.path,'evenodd');ctx.strokeStyle='#768e91';ctx.lineWidth=1/z;ctx.stroke(a.path)
    }
+   if(outlineMode()&&selected){
+    const path=byDistrict.get(selected.district).path;
+    ctx.fillStyle='#b8ded5';ctx.fill(path,'evenodd');
+    ctx.strokeStyle='#076b67';ctx.lineWidth=2/z;ctx.stroke(path)
+   }
    ctx.restore();
+   if(outlineMode()){
+    for(const p of filteredMunicipal){
+     const q=links[p.audit.id],u=(q.x-cx)*z+w/2,v=(q.y-cy)*z+h/2;
+     ctx.fillStyle='#b64114';ctx.fillRect(u-4,v-4,8,8);
+     if(p===selected){ctx.strokeStyle='#172842';ctx.lineWidth=2;ctx.strokeRect(u-8,v-8,16,16)}
+    }
+    return
+   }
    if(comparing()){
     for(const p of filteredMunicipal)if(p!==selected)drawPair(p);
     if(selected)drawPair(selected);
@@ -481,6 +502,16 @@ async function start(){
   if(municipalMode()){
    if(comparing()){
     const mode=kindFilter.value;
+    if(outlineMode()){
+     filteredMunicipal=outlines;
+     el('key').textContent='District boundary checks';
+     const note=el('note');note.replaceChildren();
+     add(note,'div','■ Settlement record').style.color='#b64114';
+     add(note,'div','▨ Indexed district · 1934 outline').style.color='#076b67';
+     add(note,'p','Select a point to highlight its indexed district. No municipal location is assigned.');
+     el('status').textContent=fmt(outlines.length)+' records · '+outlines.filter(p=>p.audit.metres<=3000).length+' within 3 km of the district';
+     render();return
+    }
     filteredMunicipal=municipal.filter(p=>mode==='priority'?p.audit?.priority:p.audit?.kind===mode);
     el('key').textContent='Compare locations';
     const note=el('note');note.replaceChildren();
@@ -578,6 +609,21 @@ async function start(){
   if(referenceMode()){
    const p=selected;detail.replaceChildren();add(detail,'h2',p.names[0]);
    if(municipalMode()){
+    if(outlineMode()){
+     const a=p.audit,q=links[a.id];
+     add(detail,'b',(a.metres/1000).toFixed(2)+' km from the indexed district');
+     add(detail,'p','■ '+meta[a.id][0]+' · '+meta[a.id][1]).style.color='#b64114';
+     add(detail,'p','Indexed district · '+p.district).style.color='#076b67';
+     add(detail,'p','1921 · '+a.origin+' · '+a.volume+' '+a.page+', row '+a.row);
+     add(detail,'p','GUS municipal index · part '+p.part+', page '+p.page+' · ledger row '+p.indexRow);
+     add(detail,'p','Both sources give '+fmt(p.pop21)+' residents in 1921. Dwelling counts '+(a.buildings?'agree.':'unconfirmed.'));
+     add(detail,'p','Distance to the nearest edge of the 1934 district. Earlier boundaries may differ. The municipal seat is unresolved.');
+     add(detail,'button','Fit point and district').onclick=()=>focusPair(p);
+     add(detail,'button','Open settlement record #'+(a.id+1)).onclick=()=>{
+      basis.value='model';layer.value='points';layer.onchange();cx=q.x;cy=q.y;z=.035;choose(q,a.id)
+     };
+     return
+    }
     if(comparing()){
      const a=p.audit,q=links[a.id],km=Math.hypot(q.x-p.x,q.y-p.y)/1000;
      add(detail,'b',(a.priority?'Priority review · ':'')+km.toFixed(2)+' km apart');
@@ -893,7 +939,7 @@ async function start(){
    el('find').textContent='Find a unit or district';query.placeholder='Try Wojstom or Wilejski';
    if(comparing()){
     query.placeholder='Search either name or district';
-    detail.textContent='Choose either endpoint to compare the two sources. District boundaries changed between censuses. These pairs are leads for review.';
+    detail.textContent=outlineMode()?'Search for a place or select a settlement to compare its position with the district listed in the municipal index.':'Choose either endpoint to compare the two sources. District boundaries changed between censuses. These pairs are leads for review.';
    }else detail.textContent='Select a point for the published municipal population and source page. These totals overlap settlement estimates and carry no ethnic breakdown.';
   }else if(referenceMode()){
    el('find').textContent='Find a place or district';query.placeholder='Try Vilnius, Wilno or Troki';
@@ -960,7 +1006,7 @@ async function start(){
   }
   let best=14,hit;
   if(comparing()){
-   for(const p of filteredMunicipal)for(const q of [p,links[p.audit.id]]){
+   for(const p of filteredMunicipal)for(const q of outlineMode()?[links[p.audit.id]]:[p,links[p.audit.id]]){
     const dist=Math.hypot((q.x-cx)*z+w/2-e.offsetX,(q.y-cy)*z+h/2-e.offsetY);
     if(dist<=best){best=dist;hit=p}
    }

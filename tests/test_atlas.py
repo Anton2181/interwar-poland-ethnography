@@ -27,7 +27,19 @@ class Atlas(unittest.TestCase):
         np.testing.assert_array_equal(sorted(coords), frame[['x', 'y']].reset_index().values)
 
         pairs = {p['indexRow']:p for p in data['municipal'] if 'audit' in p}
-        district = pd.read_csv(ROOT/'outputs/coverage/municipal_sequence.csv').dropna(subset=['reference'])
+        sequence = pd.read_csv(ROOT/'outputs/coverage/municipal_sequence.csv')
+        district = sequence.dropna(subset=['reference'])
+        outlines = {p['indexRow']:p for p in data['outlines']}
+        names = {a['name'] for a in data['areas']}
+        self.assertEqual(len(outlines),len(sequence)-len(district))
+        for r in sequence[sequence.reference.isna()].itertuples():
+            p = outlines[r.index_row]
+            self.assertIn(p['district'],names)
+            self.assertEqual(p['district'],r.indexed_district)
+            self.assertEqual(p['audit']['metres'],r.boundary_m)
+            self.assertEqual(p['audit']['id'],r.atlas_row-1)
+            self.assertNotIn('x',p)
+            self.assertNotIn('y',p)
         within = pd.read_csv(ROOT/'outputs/validation/municipal_gazetteer.csv').query('distance_m > 5000')
         self.assertEqual(len(pairs),len(district)+len(within))
         for kind, table in [('district',district),('within',within)]:

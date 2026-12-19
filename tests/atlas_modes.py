@@ -209,6 +209,13 @@ with sync_playwright() as pw:
     p.get_by_text('Fit both locations',exact=True).click()
     p.select_option('#municipalKind','district')
     assert '109 pairs' in p.inner_text('#status')
+    p.select_option('#municipalKind','outline')
+    assert '186 records · 103 within 3 km' in p.inner_text('#status')
+    p.fill('#query','Kraczkowa')
+    p.locator('#results button').first.click()
+    for expected in ('3.06 km','ŁAŃCUCKI','RZESZOWSKI','2,313','12620'):
+        assert expected in p.inner_text('#detail'),p.inner_text('#detail')
+    p.get_by_text('Fit point and district',exact=True).click()
     p.select_option('#municipalKind','within')
     assert '12 pairs' in p.inner_text('#status')
     p.fill('#query','Q9387489')

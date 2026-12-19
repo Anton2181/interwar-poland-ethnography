@@ -162,7 +162,18 @@ def district_census(areas):
 def attach_location_reviews(municipal, frame):
     """Join review evidence without changing either source's coordinates."""
     lookup = {p['indexRow']:p for p in municipal}
-    sequence = pd.read_csv(ROOT/'outputs/coverage/municipal_sequence.csv').dropna(subset=['reference'])
+    sequence = pd.read_csv(ROOT/'outputs/coverage/municipal_sequence.csv')
+    outlines = []
+    for r in sequence[sequence.reference.isna()].itertuples():
+        source = frame.iloc[r.atlas_row-1]
+        if source['name']!=r.name or source.pop21!=r.pop21 or r.index_row in lookup:
+            raise ValueError(f'Stale boundary review for {r.index_row}')
+        outlines.append(dict(names=[r.name_index,r.name], district=r.indexed_district,
+            kind=r.section, pop21=r.pop21, part=r.part, page=r.page_index, indexRow=r.index_row,
+            audit=dict(id=r.atlas_row-1, origin=r.powiat_1921, volume=r.vol, page=r.page,
+                       row=r.row, metres=r.boundary_m, buildings=r.buildings,
+                       before=r.before, after=r.after)))
+    sequence = sequence.dropna(subset=['reference'])
     distances = pd.read_csv(ROOT/'outputs/validation/municipal_gazetteer.csv')
     for kind, rows in [('district',sequence),('within',distances[distances.distance_m.gt(5000)])]:
         for r in rows.itertuples():
@@ -178,6 +189,7 @@ def attach_location_reviews(municipal, frame):
                              after=r.after, buildings=r.buildings, origin=r.powiat_1921,
                              volume=r.vol, page=r.page, row=r.row)
             p['audit'] = audit
+    return outlines
 
 
 def payload():
@@ -261,7 +273,7 @@ def payload():
                       pop21=r.pop21, bld31=r.bld31, area=r.area, marks=r.marks,
                       page=int(r.page), part=r.part, status=r.status, indexRow=r.index_row)
                  for r in located.itertuples()]
-    attach_location_reviews(municipal,frame)
+    outlines = attach_location_reviews(municipal,frame)
     references = []
     for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):
         refs = pd.read_csv(ROOT / 'outputs/coverage' / (layer + '.csv')).fillna('')
@@ -303,7 +315,7 @@ def payload():
     register_ocr = {r.record:[r.source_name,r.label_ocr,int(r.edits),int(r.agree)]
                     for r in pd.read_csv(ROOT/'config/register_ocr.csv').fillna('').itertuples()}
     params = yaml.safe_load((ROOT/'config/scenarios.yaml').read_text())['params']
-    return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
+    return dict(params=params, census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, outlines=outlines, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 
 

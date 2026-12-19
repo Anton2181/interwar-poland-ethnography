@@ -1,5 +1,7 @@
 # Interwar Poland ethnographic map: reconstruction from biased censuses
 
+[Building counts and population estimates](docs/gmin1931.md#building-counts-across-the-municipal-index) · [Provincial error map](outputs/maps/index_growth.png)
+
 [Search unplaced 1921 returns by district](docs/gmin1931.md#unplaced-1921-returns) · [Download crosswalk](outputs/coverage/unlocated_returns.csv)
 
 [Vilna language evidence](research/wilno/README.md) · [Kubijovyč’s Galicia estimates (noncommercial)](research/galicia1939/README.md)

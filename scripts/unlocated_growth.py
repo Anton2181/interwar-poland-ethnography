@@ -8,14 +8,19 @@ COUNTS = ['pop21', 'pop31', 'bld21', 'bld31']
 METHODS = ['unchanged', 'pooled', 'buildings', 'blend']
 
 
-def predict(index, withheld):
+def eligible_rows(index):
     eligible = index.section.isin(['rural', 'manor']) & index.marks.isna()
     eligible &= index[COUNTS].gt(0).all(axis=1)
+    return index.loc[eligible].copy()
+
+
+def predict(index, withheld):
+    index = eligible_rows(index)
     held = index.index_row.isin(withheld)
-    train = index[eligible & ~held].groupby(KEYS)
+    train = index[~held].groupby(KEYS)
     totals = train[COUNTS].sum().add_prefix('train_')
     totals['training'] = train.size()
-    test = index.loc[eligible & held, ['index_row', 'name', *KEYS, *COUNTS]]
+    test = index.loc[held, ['index_row', 'name', *KEYS, *COUNTS]]
     rows = test.join(totals, on=KEYS, validate='m:1')
     if len(rows) != len(withheld) or not rows.training.ge(5).all():
         raise ValueError('Check eligibility and training support for unplaced returns')

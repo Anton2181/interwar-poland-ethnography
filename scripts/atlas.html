@@ -801,6 +801,14 @@ async function start(){
     add(detail,'p',meta[id][0]+' · Best estimate '+fmt(baseline)+' → trial '+fmt(trial)+' residents.');
     add(detail,'p','District growth '+(100*(pooled-1)).toFixed(1)+'% across '+training+' units. Nearby median '+(100*(local-1)).toFixed(1)+'% within '+km.toFixed(1)+' km.');
    }
+   for(const district of new Set(selectedIds.map(id=>meta[id][1]))){
+    const evidence=census.growth.evidence[district];if(!evidence)continue;
+    const [units,folds,uniform,spatial]=evidence;
+    add(detail,'h3','Growth check · '+district);
+    add(detail,'p',fmt(units)+' other municipalities with known counts · '+folds+' geographic test sets.');
+    add(detail,'p','Absolute population error · uniform growth '+uniform.toFixed(2)+'% · nearby growth '+spatial.toFixed(2)+'%.');
+    add(detail,'p','Both methods split the same known total. This checks population allocation only. The trial records themselves lack usable growth rates.');
+   }
    add(detail,'p','The trial rescales predicted populations within each district and refits the group counts. These are experimental estimates.');
   }
   if(source==='identity'||source==='growth'){

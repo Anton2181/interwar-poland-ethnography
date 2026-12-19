@@ -9,6 +9,7 @@ import numpy as np
 import pandas as pd
 import yaml
 
+from gmina_growth import voiv_key, unit_of
 from model_v0 import GROUP_NAMES, GROUPS
 from scenario_ranges import ALL
 from build_geopackage import districts, register_details
@@ -73,7 +74,17 @@ def census_payload(frame):
                            growth.itertuples()):
         rows[i] = values
         factors[int(i)] = [r.pooled,r.local,r.fifth_km,r.training,r.baseline,r.trial]
-    result['growth'] = dict(rows=rows,labels=[GROUP_NAMES[g] for g in GROUPS],factors=factors)
+    scores = pd.read_csv(ROOT/'outputs/validation/growth_balance.csv').set_index(['vk','unit'])
+    evidence = {}
+    for district,region in frame.iloc[ids][['powiat','voiv']].drop_duplicates().itertuples(index=False):
+        key = voiv_key(region),unit_of(district)
+        if key in scores.index:
+            score = scores.loc[key]
+            evidence[district] = [int(score.records),int(score.folds),
+                                  100*score.uniform_error/score.population,
+                                  100*score.spatial_error/score.population]
+    result['growth'] = dict(rows=rows,labels=[GROUP_NAMES[g] for g in GROUPS],
+                            factors=factors,evidence=evidence)
     return result
 
 

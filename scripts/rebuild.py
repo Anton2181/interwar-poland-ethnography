@@ -65,6 +65,7 @@ STEPS = [
     ('municipal_points.py',),
     ('municipal_sequence.py',),
     ('unlocated_returns.py',),
+    ('unlocated_growth.py',),
     ('growth_holdout.py',),
     ('growth_trial.py',),
     ('growth_balance.py',),

@@ -60,6 +60,20 @@ def census_payload(frame):
     for i, values in zip(ids, np.rint(identity[GROUPS].to_numpy()*10).astype(int).tolist()):
         rows[i] = values
     result['identity'] = dict(rows=rows,labels=[GROUP_NAMES[g] for g in GROUPS])
+    growth = pd.read_csv(ROOT/'outputs/validation/growth_trial_points.csv')
+    ids = growth.record.to_numpy()-1
+    if (not growth.record.is_unique or ids.min()<0 or ids.max()>=len(frame)
+            or not np.array_equal(frame.powiat.iloc[ids],growth.powiat)
+            or not np.array_equal(frame.pop21.iloc[ids],growth.pop21)
+            or frame.growth_gmina.iloc[ids].notna().any()):
+        raise ValueError('Growth trial record mismatch')
+    rows = [None]*len(frame)
+    factors = {}
+    for i, values,r in zip(ids,np.rint(growth[GROUPS].to_numpy()*10).astype(int).tolist(),
+                           growth.itertuples()):
+        rows[i] = values
+        factors[int(i)] = [r.pooled,r.local,r.fifth_km,r.training,r.baseline,r.trial]
+    result['growth'] = dict(rows=rows,labels=[GROUP_NAMES[g] for g in GROUPS],factors=factors)
     return result
 
 

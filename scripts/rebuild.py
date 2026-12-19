@@ -65,6 +65,7 @@ STEPS = [
     ('municipal_points.py',),
     ('municipal_sequence.py',),
     ('growth_holdout.py',),
+    ('growth_trial.py',),
     ('map_growth_holdout.py',),
     ('build_atlas.py',),
     ('build_geopackage.py',),

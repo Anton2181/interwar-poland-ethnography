@@ -4,6 +4,7 @@
 
 [Source register and Central Lithuania](docs/SOURCE_REGISTER.md) · [Wilno reference map](outputs/maps/wilno_reference.png)
 [Testing rural population growth](docs/gmin1931.md#predicting-rural-growth-with-withheld-census-counts) · [Prediction error map](outputs/maps/growth_holdout.png)
+[Experimental rural growth layer](docs/gmin1931.md#rural-growth-trial-in-the-atlas)
 
 [Project status, coverage reports and rebuild instructions](docs/PROJECT.md)
 [Download the GIS package](outputs/interwar_poland.gpkg) · [Layer guide](docs/PROJECT.md#gis-package)

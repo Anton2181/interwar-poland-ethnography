@@ -13,7 +13,7 @@ from build_geopackage import ALL, CRS, DATA, FILE, GROUPS, WARSAW
 
 class Package(unittest.TestCase):
     def test_source_audits(self):
-        for layer in ['estate_neighbours','subtraction_review']:
+        for layer in ['estate_neighbours','subtraction_review','settlement_municipal']:
             actual = gpd.read_file(FILE, layer=layer, ignore_geometry=True)
             expected = pd.read_csv(FILE.parent/'coverage'/f'{layer}.csv')
             pd.testing.assert_frame_equal(actual.convert_dtypes(), expected.convert_dtypes())

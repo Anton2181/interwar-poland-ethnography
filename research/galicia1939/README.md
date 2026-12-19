@@ -73,14 +73,14 @@ For each named group the lower share excludes Latynnyky. The upper share include
 
 | Scenario | Polish mean absolute outside gap | Ukrainian | Jewish |
 |---|---:|---:|---:|
-| Census baseline | 14.49 | 13.63 | 2.01 |
+| Census baseline | 14.48 | 13.62 | 2.01 |
 | Polish maximum | 15.84 | 15.22 | 2.21 |
 | Central | 9.08 | 9.53 | 1.10 |
-| Minority maximum | 5.55 | 6.01 | 1.08 |
+| Minority maximum | 5.56 | 6.01 | 1.08 |
 | Low Ukrainian split | 9.08 | 9.53 | 1.10 |
 | High Ukrainian split | 9.08 | 9.53 | 1.10 |
 
-All units are percentage points with equal weight per matched community. The CSV also reports the absolute gap at each endpoint, mean signed outside gap, mean of district averages and a mean weighted by 1939 population. The central scenario's signed gaps are +8.49 for Polish and −9.00 for Ukrainian. On the stricter sample its mean absolute gaps are 8.61 and 9.09, versus 5.27 and 5.76 for minority maximum. These comparisons describe agreement with one later account. They cannot determine which scenario best represents 1931.
+All units are percentage points with equal weight per matched community. The CSV also reports the absolute gap at each endpoint, mean signed outside gap, mean of district averages and a mean weighted by 1939 population. The central scenario's signed gaps are +8.49 for Polish and −9.00 for Ukrainian. On the stricter sample its mean absolute gaps are 8.61 and 9.09, versus 5.27 and 5.77 for minority maximum. These comparisons describe agreement with one later account. They cannot determine which scenario best represents 1931.
 
 Run `python scripts/galicia_scenarios.py` after updating the source crosswalk or the settlement model. All derived files stay in this noncommercial research directory.
 
@@ -172,7 +172,7 @@ The table reports mean absolute gaps outside the 1939 classification range in pe
 
 | Weight | Population represented | Central Polish | Minority maximum Polish | Central Ukrainian | Minority maximum Ukrainian |
 |---|---:|---:|---:|---:|---:|
-| Paired population | 2,435,397 | 9.25 | 5.67 | 9.89 | 6.28 |
+| Paired population | 2,435,397 | 9.25 | 5.68 | 9.89 | 6.28 |
 | District population | 3,659,588 | 8.93 | 5.42 | 9.61 | 6.06 |
 | District and size | 3,655,024 | 8.97 | 5.42 | 9.67 | 6.08 |
 

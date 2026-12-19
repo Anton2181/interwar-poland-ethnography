@@ -49,6 +49,17 @@ with sync_playwright() as pw:
         p.locator('#results button').first.click()
         assert place in p.inner_text('#detail')
         assert 'Estate neighbour check' in p.inner_text('#detail')
+    for source, place, ledger in [('lwowskie/p-057/30','Zawoje',12931),
+                                  ('poznanskie/p-144/21','Kosowo',6353),
+                                  ('poznanskie/p-101/65','Szymonki',5064)]:
+        p.fill('#query',source)
+        p.locator('#results button').first.click()
+        p.get_by_text('View linked municipality', exact=True).click()
+        assert p.locator('#municipalKind').input_value() == 'matched'
+        assert f'ledger row {ledger}' in p.inner_text('#detail')
+        assert '1931 comparison' in p.inner_text('#detail')
+        p.get_by_text('View linked settlement', exact=True).click()
+        assert source in p.inner_text('#detail') and place in p.inner_text('#detail')
     p.fill('#query','bialostockie/p-018/22')
     p.locator('#results button').first.click()
     assert 'Religion · 1,548 · rescaled' in p.inner_text('#detail')
@@ -188,6 +199,7 @@ with sync_playwright() as pw:
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
+    p.select_option('#municipalKind','all')
     assert '12,599 of 15,264' in p.inner_text('#status')
     p.fill('#query','Q6729955')
     p.locator('#results button').first.click()

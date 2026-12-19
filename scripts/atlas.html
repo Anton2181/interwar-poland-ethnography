@@ -33,7 +33,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <strong id="year">Interwar Poland · 1931</strong><h1>Settlement atlas</h1>
 <p id="status">Loading local data…</p>
 <label>Map layer<select id="layer"><option value="points">Settlement points</option><option value="areas">District estimates</option><option value="validation">Urban language errors</option><option value="coverage">District coverage</option><option value="municipal">Municipal populations · 1931</option><option value="wilno">Central Lithuania · place index</option></select></label>
-<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><option value="restored">Restored 1921 returns</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
+<label hidden>Municipal view<select id="municipalKind"><option value="all">All units</option><option value="city">Cities</option><option value="towns">Towns</option><option value="rural">Rural municipalities</option><option value="manor">Manor districts</option><option value="matched">Linked 1921 settlements</option><option value="restored">Restored 1921 returns</option><optgroup label="Compare locations"><option value="priority">Priority district checks</option><option value="district">All mapped district checks</option><option value="outline">District outline · no municipal point</option><option value="within">Within district · over 5 km</option></optgroup></select></label>
 <label><span id="find">Find a settlement or district</span><input id="query" type="search" placeholder="Try Łódź or Lwow" autocomplete="off"></label>
 <div id="results"></div>
 <label hidden>Coverage measure<select id="coverageMode">
@@ -531,14 +531,15 @@ async function start(){
     el('status').textContent=fmt(filteredMunicipal.length)+' pairs · Select either endpoint';
     render();return;
    }
-   const restored=kindFilter.value==='restored';
-   filteredMunicipal=municipal.filter(p=>restored?componentReview[p.indexRow]?.record:
+   const restored=kindFilter.value==='restored',matched=kindFilter.value==='matched';
+   filteredMunicipal=municipal.filter(p=>matched?p.censusRecord:restored?componentReview[p.indexRow]?.record:
      kindFilter.value==='all'||p.kind===kindFilter.value);
    el('key').textContent='Provisional counts · 1932 boundaries';
    const note=el('note');note.replaceChildren();
    for(const [kind,[label,color]] of Object.entries(units)){
-    if(kindFilter.value==='all'||kindFilter.value===kind||(restored&&filteredMunicipal.some(p=>p.kind===kind)))add(note,'div','● '+label).style.color=color;
+    if(kindFilter.value==='all'||kindFilter.value===kind||((restored||matched)&&filteredMunicipal.some(p=>p.kind===kind)))add(note,'div','● '+label).style.color=color;
    }
+   if(matched)add(note,'p','The settlement and municipal index agree on name, district, unit type, 1921 population and residential buildings. Select a marker to open the settlement.');
    if(restored)add(note,'p','Municipal markers for entries recovered from the 1921 transcription. Select a marker to open its settlement record.');
    add(note,'p','Larger dots indicate more residents, with a size cap. Locations are approximate and may overlap.');
    el('status').textContent=fmt(filteredMunicipal.length)+' shown · '+fmt(municipal.length)+' of '+fmt(indexSize)+' index rows located';
@@ -619,6 +620,13 @@ async function start(){
  }
  function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
  const municipalByRow=new Map(municipal.map(p=>[p.indexRow,p]));
+ const matchedByRecord=new Map(municipal.filter(p=>p.censusRecord).map(p=>[p.censusRecord,p]));
+ function explainMatch(p){
+  const n=modelGroups.length, start=scenarios.indexOf('best')*n;
+  const estimate=modelCounts[p.censusRecord-1].slice(start,start+n).reduce((a,b)=>a+b,0)/10;
+  add(detail,'p','1931 comparison · '+fmt(estimate)+' estimated for the settlement · '+fmt(p.pop31)+' listed for the municipality. These populations overlap.');
+  add(detail,'p','1921 link · '+fmt(p.pop21)+' residents and '+fmt(p.censusBuildings)+' residential buildings in both sources. Markers are '+fmt(Math.round(p.censusOffset))+' m apart and may share a modern reference.');
+ }
  const restoredByRecord=new Map(municipal.filter(p=>componentReview[p.indexRow]?.record)
   .map(p=>[componentReview[p.indexRow].record,p]));
  const returnByRow=new Map(areas.flatMap(a=>(a.unlocated||[]).map(r=>[r.indexRow,{a,r}])));
@@ -756,6 +764,14 @@ async function start(){
     if(p.area!=='')add(detail,'p',p.area+' km²');
     if(p.pop21!=='')add(detail,'p','1921 index figure · '+fmt(p.pop21));
     if(p.marks)add(detail,'p','Footnote '+p.marks+' · '+(p.district==='WILEJSKI'&&p.marks==='a'&&['Q2680292','Q4122736'].includes(p.qid)?'Only part of this territory was counted in 1921.':'Check the source before comparing years.'));
+    if(p.censusRecord){
+     explainMatch(p);
+     add(detail,'button','View linked settlement').onclick=()=>{
+      const id=p.censusRecord-1, point=links[id];
+      basis.value='model';layer.value='points';layer.onchange();
+      cx=point.x;cy=point.y;z=.035;choose(point,id);
+     };
+    }
     if(p.reference.startsWith('settlement:')){
      const id=Number(p.reference.split(':')[1])-1;
      add(detail,'button','Open settlement record #'+(id+1)).onclick=()=>{
@@ -869,6 +885,14 @@ async function start(){
     if(method==='derived_gmina_total')add(detail,'p','The 1921 counts are reconstructed by subtracting other entries from the municipal total. Errors elsewhere in the transcription can affect this record.');
    }
    if(gaps[id])add(detail,'p','Missing population counts in the same source group · '+gaps[id].join(', ')+'. Some rows may be headings or continuations. Check the original page before assigning the entire remainder to this place.');
+   const matchedPoint=matchedByRecord.get(id+1);
+   if(matchedPoint){
+    explainMatch(matchedPoint);
+    add(detail,'button','View linked municipality').onclick=()=>{
+     kindFilter.value='matched';layer.value='municipal';layer.onchange();
+     cx=matchedPoint.x;cy=matchedPoint.y;z=.035;choose(matchedPoint);
+    };
+   }
    const restoredPoint=restoredByRecord.get(id+1);
    if(restoredPoint){
     add(detail,'p','Restored 1921 return · previously classified as part of another entry.');

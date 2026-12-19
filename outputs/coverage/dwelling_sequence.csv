@@ -133,7 +133,6 @@ krakowskie,Tarnów,p-050,53,311.0,II. Gminy,rural,KEEEEEEEKEENEMA,56.0,1,limanow
 krakowskie,Dąbrowa,p-026,57,308.0,II. Gminy,rural,. . - Dalastowska,52.0,1,dabrowski,Laskówka Dalastowska,3,18,306.0,1.0,False,,,449.0,9.0,422.0,85.0,449.0,95.0,False,False
 pomorskie,Grudziądz,p-036,19,307.0,III. Obszary dworskie,manor,44. Rządz 0 pa...,25.0,1,grudziadzki,Rządz,2,75,538.0,1.0,False,389.0,36.0,54.0,1.0,466.0,38.0,89.0,14.0,False,False
 poznanskie,Wyrzysk,p-144,39,307.0,II. Gminy,rural,50. Kunowo tna.,46.0,1,wyrzyski,K udowo,2,65,273.0,1.0,False,512.0,88.0,161.0,0.0,569.0,72.0,90.0,15.0,False,False
-poznanskie,Wyrzysk,p-144,21,306.0,II. Gminy,rural,"45. Kosowo pod, Nakłem,",21.0,1,wyrzyski,Kosowo,2,65,388.0,1.0,False,236.0,29.0,198.0,18.0,236.0,29.0,153.0,19.0,True,False
 tarnopolskie,Zbaraż,p-037,41,305.0,II. Gminy,rural,32. Nelreba,52.0,1,zbaraski,Netřeba,3,83,265.0,1.0,False,1123.0,186.0,727.0,1534.0,1158.0,189.0,738.0,155.0,False,False
 tarnopolskie,Tarnopol,p-033,5,303.0,II. Gminy,rural,606. Rusianówka,54.0,1,tarnopolski,Rusianówka,3,81,317.0,1.0,False,1026.0,193.0,501.0,90.0,1037.0,194.0,501.0,90.0,False,True
 pomorskie,Grudziądz,p-035,26,301.0,III. Obszary dworskie,manor,11. Fijewo pod Radzynem,17.0,1,grudziadzki,Fijewo,2,75,268.0,1.0,False,7.0,1.0,257.0,4.0,283.0,19.0,136.0,7.0,False,False
@@ -148,7 +147,6 @@ poznanskie,Pleszew,p-091,34,274.0,II. Gminy,rural,33. Kowalewiec,28.0,1,mogilens
 poznanskie,Rawicz,p-102,45,274.0,III. Obszary dworskie,manor,io Paszczvn,18.0,1,rawicki,Łaszczyn,2,50,231.0,1.0,False,28.0,3.0,,,28.0,3.0,100.0,4.0,True,False
 krakowskie,Ropczyce,p-049,59,271.0,II. Gminy,rural,49. Zdziary (Żdżary),58.0,1,ropczycki,Zdziary (Źdżary),3,31,315.0,1.0,False,2772.0,539.0,,,911.0,185.0,1035.0,207.0,False,False
 lwowskie,Cieszanów,p-019,44,271.0,II. Gminy,rural,16. Freileld,53.0,1,lubaczowski,Frpífpld,3,45,220.0,1.0,False,16.0,24.0,774.0,0.0,146.0,26.0,779.0,148.0,False,False
-lwowskie,Sanok,p-057,30,271.0,II. Gminy,rural,128. Zawoje iC Aożtońtkindkidnóśia,47.0,1,sanocki,Zawoje,3,57,275.0,1.0,False,943.0,168.0,342.0,64.0,943.0,168.0,342.0,64.0,True,True
 poznanskie,Inowrocław,p-041,34,270.0,II. Gminy,rural,0 Kujawskie -,50.0,1,inowroclawski,Januszkowo Kujawskie,2,24,288.0,1.0,False,,,115.0,24.0,627.0,38.0,115.0,24.0,False,True
 krakowskie,Nowy Sącz,p-042,57,269.0,II. Gminy,rural,38. Rostoka Ryterska,44.0,1,nowosadecki,Rostoka Ryterska,3,29,309.0,1.0,False,285.0,43.0,1135.0,178.0,137.0,24.0,388.0,77.0,False,False
 pomorskie,Starogard,p-057,16,265.0,II. Gminy,rural,9sCzane,33.0,1,starogardzki,Czarne,2,83,251.0,1.0,False,539.0,68.0,213.0,9.0,578.0,109.0,463.0,40.0,False,False
@@ -364,7 +362,6 @@ pomorskie,Świecie,p-061,53,99.0,II. Gminy,rural,17 Bzówko,15.0,1,swiecki,Bzów
 pomorskie,Chojnice,p-026,76,96.0,III. Obszary dworskie,manor,- 1. Bachorz,10.0,1,chojnicki,Bachorze,2,72,271.0,1.0,False,,,35.0,4.0,,,116.0,7.0,False,False
 poznanskie,Mogilno,p-069,48,95.0,II. Gminy,rural,70. Powiadacze,12.0,1,mogilenski,Powladacze,2,39,69.0,1.0,False,208.0,25.0,511.0,70.0,208.0,25.0,511.0,70.0,True,True
 poznanskie,Inowrocław,p-042,66,93.0,III. Obszary dworskie,manor,7. Cierpiszewo,17.0,1,inowroclawski,Ci erpiszewo,2,24,98.0,1.0,False,114.0,3.0,2.0,0.0,114.0,3.0,212.0,10.0,True,False
-poznanskie,Rawicz,p-101,65,92.0,II. Gminy,rural,64. $zymonki,19.0,1,rawicki,Szymonki,2,50,91.0,1.0,False,538.0,99.0,272.0,89.0,538.0,99.0,474.0,67.0,True,False
 poznanskie,Mogilno,p-070,40,91.0,III. Obszary dworskie,manor,I Baba -,5.0,1,gnieznienski,Charbin,2,21,60.0,3.0,True,,,340.0,15.0,265.0,12.0,100.0,5.0,False,False
 poznanskie,Mogilno,p-070,40,91.0,III. Obszary dworskie,manor,I Baba -,5.0,1,mogilenski,Baba,2,39,68.0,3.0,True,,,340.0,15.0,,,427.0,18.0,False,False
 poznanskie,Mogilno,p-070,40,91.0,III. Obszary dworskie,manor,I Baba -,5.0,1,wolsztynski,Zakrzewo,2,62,82.0,3.0,True,,,340.0,15.0,327.0,20.0,,,False,False

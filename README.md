@@ -1,5 +1,7 @@
 # Interwar Poland ethnographic map: reconstruction from biased censuses
 
+[Compare a settlement with its municipality](docs/PROJECT.md#comparing-a-settlement-with-its-municipality)
+
 [Trace a settlement to its census row](docs/PROJECT.md#tracing-settlement-counts)
 
 [Which census counts enter the model](docs/PROJECT.md#which-census-counts-enter-the-model)

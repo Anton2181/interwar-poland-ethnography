@@ -81,6 +81,10 @@ class Atlas(unittest.TestCase):
             str(r.record-1): [r.vol, r.page, r.row, r.method] for r in ledger.itertuples()})
         areas = data['areas']
         ledger = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
+        pairs = pd.read_csv(ROOT/'outputs/coverage/settlement_municipal.csv')
+        linked = {p['indexRow']: (p['censusRecord'],p['censusBuildings'],p['censusOffset'])
+                  for p in data['municipal'] if 'censusRecord' in p}
+        self.assertEqual(linked, {r.index_row:(r.record,r.bld21,r.offset_m) for r in pairs.itertuples()})
         missing = ledger[ledger.reference.isna()].set_index('index_row')
         pending = [r for a in areas for r in a['pending']]
         self.assertCountEqual([r['indexRow'] for r in pending], missing.index)

@@ -359,6 +359,15 @@ def payload():
                       pop21=r.pop21, bld31=r.bld31, area=r.area, marks=r.marks,
                       page=int(r.page), part=r.part, status=r.status, indexRow=r.index_row)
                  for r in located.itertuples()]
+    matches = pd.read_csv(ROOT/'outputs/coverage/settlement_municipal.csv')
+    by_row = {p['indexRow']: p for p in municipal}
+    for r in matches.itertuples():
+        p = by_row[r.index_row]
+        point = frame.iloc[r.record-1]
+        if (p['pop21'] != r.pop21 or point.pop21 != r.pop21 or point['name'] != r.name
+                or p['names'][0] != r.name_index or 'censusRecord' in p):
+            raise ValueError(f'Stale municipal match for {r.index_row}')
+        p.update(censusRecord=r.record, censusBuildings=int(r.bld21), censusOffset=r.offset_m)
     outlines = attach_location_reviews(municipal,frame)
     references = []
     for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):

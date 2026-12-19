@@ -44,6 +44,13 @@ with sync_playwright() as pw:
     assert p.locator('#pieKey > div').count() == 10
     p.locator('#choices input').first.uncheck()
     assert 'Unchecked' in p.inner_text('#pieKey')
+    p.fill('#query','bialostockie/p-018/22')
+    p.locator('#results button').first.click()
+    assert 'Religion · 1,548 · rescaled' in p.inner_text('#detail')
+    assert 'Declared nationality · 1,057 · excluded' in p.inner_text('#detail')
+    p.fill('#query','bialostockie/p-016/4')
+    p.locator('#results button').first.click()
+    assert '17 unstated nationality responses' in p.inner_text('#detail')
     p.fill('#query','poznanskie/p-030/72')
     assert '0 results' in p.inner_text('#results')
     for row, name in [(71,'Romanowo Dolne'), (79,'Sokołowo'), (80,'Stajkowo')]:
@@ -176,6 +183,9 @@ with sync_playwright() as pw:
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
     assert '12,599 of 15,264' in p.inner_text('#status')
+    p.fill('#query','Q6729955')
+    p.locator('#results button').first.click()
+    assert 'sex 245 · religion 114 · declared nationality 114' in p.inner_text('#detail')
     p.fill('#query','Romanowo Dolne')
     p.locator('#results button').first.click()
     assert '910 residents and 143 residential buildings' in p.inner_text('#detail')

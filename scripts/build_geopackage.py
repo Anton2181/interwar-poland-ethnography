@@ -44,7 +44,11 @@ def settlement_sources(frame):
     expected = frame.index[~frame.quality.isin(['gmina seat', 'city centre', 'city remainder'])]
     if not sources.index.equals(expected) or not frame.loc[expected, 'vol'].eq(sources.vol).all():
         raise ValueError('Settlement source ledger is out of sync')
-    return sources
+    margins = pd.read_csv(OUT/'coverage/settlement_margins.csv').set_index('record', verify_integrity=True)
+    margins.index -= 1
+    if not margins[sources.columns].equals(sources) or not margins.pop21.eq(frame.loc[expected,'pop21']).all():
+        raise ValueError('Settlement margin ledger is out of sync')
+    return margins
 
 
 def settlements():
@@ -54,6 +58,9 @@ def settlements():
     rows['source_page'] = sources.page
     rows['source_row'] = sources.row.astype('Int64')
     rows['source_method'] = sources.method
+    rows['religion_fit'] = sources.religion
+    rows['nationality_fit'] = sources.nationality
+    rows['unstated_redistributed'] = sources.unstated_redistributed.astype('Int64')
     rows['prng_record'] = rows.index.map({i:entry[0] for i,entry in register.items()})
     rows.insert(0, 'record', rows.index + 1)
     rows.insert(1, 'point_type', rows.quality.where(

@@ -33,6 +33,10 @@ def screen():
                            on=MATCH, suffixes=('','_index'), validate='m:1')
         if hits.empty:
             continue
+        hits['sex_sum'] = hits.m + hits.k
+        hits['religion_sum'] = hits.filter(regex='^rel_').sum(axis=1, min_count=1)
+        hits['nationality_sum'] = hits.filter(regex='^nat_').sum(axis=1, min_count=1)
+        hits['balanced'] = hits[['sex_sum','religion_sum','nationality_sum']].eq(hits.pop21,axis=0).all(axis=1)
         hits['offset_m'] = ((hits.x-hits.x_index)**2+(hits.y-hits.y_index)**2).pow(.5).round(1)
         totals = pd.read_csv(path.with_name(volume+'_gminas.csv'))
         totals = totals.drop_duplicates(GROUP, keep=False)
@@ -53,6 +57,7 @@ def screen():
                       how='left',validate='1:1')
     cols = ['vol',*GROUP,'page','row','label_ocr','section','name_index','unit','part',
             'page_index','index_row','pop21','bld21','pop31','numbered','same_count_elsewhere',
+            'sex_sum','religion_sum','nationality_sum','balanced',
             'printed_pop','sum_pop','n_derived','gap','candidate_sum','within_gap','quality','verified','status','offset_m','record']
     return rows[cols].sort_values(['vol','page','row'])
 

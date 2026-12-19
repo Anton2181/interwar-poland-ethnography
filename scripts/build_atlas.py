@@ -407,13 +407,18 @@ def payload():
             raise ValueError('Multiple component claims for one municipal entry')
         component_review[r.index_row] = dict(
             label=r.label_ocr, vol=r.vol, page=r.page, row=r.row, population=int(r.pop21),
+            totals=[int(r.sex_sum), int(r.religion_sum), int(r.nationality_sum)],
             buildings=int(r.bld21), repeated=r.same_count_elsewhere, supported=r.within_gap,
             offset=round(r.offset_m) if pd.notna(r.offset_m) else None, quality=r.quality,
             record=int(r.record) if pd.notna(r.record) else None)
     sources = settlement_sources(frame)
     provenance = {int(r.Index): [r.vol, r.page, int(r.row), r.method]
                   for r in sources.itertuples()}
-    return dict(params=params, componentReview=component_review, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
+    margins = {int(r.Index): [int(r.pop21), r.religion, int(r.religion_sum),
+                              r.nationality, int(r.nationality_sum), int(r.unstated_redistributed)]
+               for r in sources.itertuples() if r.religion != 'balanced'
+               or r.nationality != 'balanced' or r.unstated_redistributed}
+    return dict(params=params, margins=margins, componentReview=component_review, provenance=provenance, residuals=residual_comparisons(frame, sources, index),
                 census={**census_payload(frame), **district_census(areas)}, registerOCR=register_ocr, review=details, register=register_details(frame), references=references, municipal=municipal, outlines=outlines, indexSize=len(index), areas=areas, groups=[GROUP_NAMES[g] for g in GROUPS], scenarios=ALL,
                 meta=meta, counts=counts, shared=shared, positions=positions, paths=paths)
 

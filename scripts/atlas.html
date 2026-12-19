@@ -94,7 +94,7 @@ const el=id=>document.getElementById(id);
 async function start(){
  const bytes=Uint8Array.from(atob('__PAYLOAD__'),c=>c.charCodeAt(0));
  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
- const {params,componentReview,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
+ const {params,margins,componentReview,provenance,residuals,groups:modelGroups,census,scenarios,meta,counts:modelCounts,shared,positions,paths,areas,references,municipal,outlines,indexSize,register,registerOCR,review}=await new Response(stream).json();
  const canvas=el('map'),ctx=canvas.getContext('2d'),query=el('query'),results=el('results'),detail=el('detail');
  const basis=el('basis'),saved=new Map();
  let source='model',groups=modelGroups,counts=modelCounts,n=groups.length;
@@ -628,12 +628,30 @@ async function start(){
   const box=detail.querySelector('[data-index-row="'+r.indexRow+'"]');
   box.open=true;box.scrollIntoView({block:'nearest'});
  }
+ function showMargins(id){
+  const values=margins[id];
+  if(!values){
+   add(detail,'p','1921 model inputs · Religion and declared nationality both sum to the recorded population.');
+   return;
+  }
+  const [pop,rel,relTotal,nat,natTotal,unstated]=values;
+  add(detail,'b','1921 model inputs · '+fmt(pop)+' residents');
+  for(const [label,status,total] of [['Religion',rel,relTotal],['Declared nationality',nat,natTotal]]){
+   const action={balanced:'used at the recorded total',rescaled:'rescaled to the population',unused:'excluded from the local fit'}[status];
+   add(detail,'div',label+' · '+fmt(total)+' · '+action);
+  }
+  if(unstated)add(detail,'p',fmt(unstated)+' unstated nationality responses were distributed in proportion to stated responses.');
+ }
  function showComponent(parent,indexRow){
   const r=componentReview[indexRow];
   if(!r)return;
   add(parent,'h3','1921 component review');
   add(parent,'p',r.label+' · '+r.vol+' · '+r.page+' · row '+r.row);
   add(parent,'p','The name, '+fmt(r.population)+' residents and '+fmt(r.buildings)+' residential buildings match the municipal index.');
+  if(r.totals.some(n=>n!==r.population)){
+   const [sex,rel,nat]=r.totals;
+   add(parent,'p','Transcribed totals disagree · sex '+fmt(sex)+' · religion '+fmt(rel)+' · declared nationality '+fmt(nat)+'.');
+  }
   if(r.offset!==null)add(parent,'p','Original gazetteer location match · '+r.quality+' · '+fmt(r.offset)+' m from the municipal marker.');
   if(r.record){
    add(parent,'p',r.supported?'Restored as a separate numbered return after checking the printed subtotal and both census breakdowns.':'Restored as a separate return after reconciling the Czarnków rural total.');
@@ -845,6 +863,7 @@ async function start(){
     const [volume,page,row,method]=provenance[id];
     add(detail,'p','1921 gazetteer · '+volume+' · '+page+' · row '+row);
     add(detail,'small','Search key · '+sourceKeys[id]);
+    showMargins(id);
     if(method==='unverified')add(detail,'p','The original transcription is marked unverified. Check the source before using individual counts.');
     if(method==='derived_gmina_total')add(detail,'p','The 1921 counts are reconstructed by subtracting other entries from the municipal total. Errors elsewhere in the transcription can affect this record.');
    }

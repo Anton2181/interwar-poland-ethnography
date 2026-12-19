@@ -2,6 +2,8 @@
 
 [Trace a settlement to its census row](docs/PROJECT.md#tracing-settlement-counts)
 
+[Which census counts enter the model](docs/PROJECT.md#which-census-counts-enter-the-model)
+
 [Find 1931 municipal entries without markers](docs/gmin1931.md#municipal-entries-without-markers)
 
 [Building counts and population estimates](docs/gmin1931.md#building-counts-across-the-municipal-index) · [Provincial error map](outputs/maps/index_growth.png)

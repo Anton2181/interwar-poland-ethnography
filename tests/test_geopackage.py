@@ -36,6 +36,10 @@ class Package(unittest.TestCase):
         for c in ('page','row','method'):
             np.testing.assert_array_equal(source['source_'+c], ledger[c])
         np.testing.assert_array_equal(source.record, ledger.record)
+        margins = pd.read_csv(DATA.parents[1]/'outputs/coverage/settlement_margins.csv')
+        for field in ('religion','nationality'):
+            np.testing.assert_array_equal(source[field+'_fit'], margins[field])
+        np.testing.assert_array_equal(source.unstated_redistributed, margins.unstated_redistributed)
         np.testing.assert_array_equal(points.geometry.x, rows.x)
         np.testing.assert_array_equal(points.geometry.y, rows.y)
         for sc in ALL + ['low', 'high']:

@@ -634,6 +634,38 @@ can pass the model checks even if the full transcription is uncertain.
 Kąkolewo gives 1,127 residents by subtraction versus 1,119 in the
 municipal index (part 2, page 35). The atlas shows both figures.
 
+### Which census counts enter the model
+
+The [input ledger](../outputs/coverage/settlement_margins.csv) records the
+decision for each breakdown of the 1921 population. In the atlas, search
+for `bialostockie/p-018/22`. Its religion counts total 1,548 for 1,558
+residents. The model scales those counts to 1,558 and leaves out the
+nationality counts, which total only 1,057.
+
+The local fit starts with the district's 1931 language and religion
+distribution. It repeatedly adjusts rows and columns to match the usable
+1921 settlement counts. A missing constraint leaves the corresponding
+distribution dependent on district patterns and the other breakdown.
+
+* **Balanced** means the counts sum to the population.
+* **Rescaled** means the discrepancy passes the usual 1% tolerance.
+  The fit preserves the proportions. Rows admitted through the special
+  municipal index check require exact agreement.
+* **Unused** means the breakdown does not constrain the fit. Nationality
+  also requires at least one stated response.
+
+The population check includes unstated nationalities. When the fit uses
+nationality it allocates those responses in proportion to stated ones
+(1,112 people across 102 settlements). The atlas requires exact agreement
+to display a raw breakdown even when the fit can use rescaled counts.
+
+Of 65,905 mapped settlements, 65,591 balance on both breakdowns. Another
+seven use both with some rescaling. The remaining 307 cover 133,341
+residents, with 277 using religion alone and 30 using nationality alone.
+The GeoPackage fields are `religion_fit`, `nationality_fit` and
+`unstated_redistributed`. These checks measure internal consistency.
+They cannot establish how residents identified in 1931.
+
 ### Municipal totals and component rows
 
 In Czarnków the 3,001 residents assigned to Romanowo Górne by subtraction

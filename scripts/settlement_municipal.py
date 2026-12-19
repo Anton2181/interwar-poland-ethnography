@@ -4,11 +4,15 @@ import pandas as pd
 
 from gmina_growth import key
 from municipal_points import DATA, OUT
+from model_v0 import GROUPS
 
 
 def links():
     cols = ['vol','name','kind','powiat','pop21','x','y']
-    frame = pd.read_csv(DATA/'localities_1931_downscaled.csv', usecols=cols)
+    estimates = ['best_'+g for g in GROUPS]
+    frame = pd.read_csv(DATA/'localities_1931_downscaled.csv',
+                        usecols=cols+estimates+['gmina_1932','growth_gmina'])
+    frame['estimate31'] = frame[estimates].sum(axis=1).round(1)
     frame['record'] = frame.index+1
     frame = frame[frame.kind.isin(['gmina','estate']) & frame.name.notna()].copy()
     frame['section'] = frame.kind.map({'gmina':'rural','estate':'manor'})
@@ -32,8 +36,16 @@ def links():
     pairs['offset_m'] = np.hypot(pairs.x-pairs.x_index,pairs.y-pairs.y_index)
     pairs = pairs[pairs.offset_m.le(2500)].copy()
     pairs['offset_m'] = pairs.offset_m.round(1)
+    pairs['gap31'] = (pairs.estimate31-pairs.pop31).round(1)
+    pairs['gap_pct'] = (100*pairs.gap31/pairs.pop31).round(2)
+    # Published growth ratios are rounded to one decimal in the settlement export.
+    consistent = pairs.gmina_1932.eq(pairs.name_index) & pairs.growth_gmina.eq(
+        (pairs.pop31/pairs.pop21).round(1))
+    pairs['growth_input'] = np.select(
+        [pairs.growth_gmina.isna(), consistent], ['none','consistent'], default='other')
     return pairs[['record','vol','page','row','name','powiat','section','pop21','bld21',
-                  'index_row','part','page_index','name_index','pop31','offset_m']].sort_values('record')
+                  'index_row','part','page_index','name_index','pop31','offset_m',
+                  'estimate31','gap31','gap_pct','growth_input']].sort_values('record')
 
 
 if __name__ == '__main__':

@@ -709,6 +709,40 @@ A short distance alone cannot confirm a historical location. The
 crosswalk adds navigation and source comparisons without changing the
 model's population weights.
 
+### Reviewing differences in 1931 population
+
+In **Municipal populations · 1931**, select **1931 difference · 100+ people**.
+The atlas shows 91 linked returns. Orange marks the 42 settlements whose
+central estimate exceeds the provisional municipal count. Blue marks
+the 49 below it. Larger dots indicate a larger absolute difference.
+The threshold of 100 residents is a browsing aid. Settlement and
+municipal boundaries can differ.
+
+Select **No local growth rate** to see all 59 linked settlements
+without a local rate in the fit, including 11 from the first view.
+For example, Krościenko Wyżne has an estimated 2,765.6 people versus
+2,652 in the index. The model uses district growth by group where a
+local rate is unavailable. District totals and the decision about
+which returns can be matched still influence this comparison.
+
+For the other 5,293 links, the model's municipal name and growth rate
+agree with the index at the precision of the settlement export. The
+model uses full precision during fitting. It applies growth relative
+to the district's other matched units, limits extreme ratios and
+rescales the result to preserve the district allocation. The municipal
+total can therefore differ from the final estimate even when it supplied
+the growth rate. In Bialski (Biała Krakowska), Brzeszcze and Brzezinka
+are both 15.88% above their respective index totals. This common
+difference illustrates why the comparisons cannot measure independent
+prediction accuracy.
+
+The CSV and GeoPackage table `settlement_municipal` include `estimate31`
+(the sum of ten exported central estimates), `gap31` (estimate less
+municipal count) and `gap_pct` (difference as a percentage of the
+municipal count). The field `growth_input` records `none` for a missing
+rate and `consistent` for the same name and ratio rounded to one decimal.
+Any remaining rate is flagged as `other`.
+
 ### From municipal returns to settlement points
 
 Three rural entries previously listed only in district coverage now

@@ -28,6 +28,16 @@ class MunicipalRecoveries(unittest.TestCase):
         for col in ['pop21','powiat']:
             self.assertTrue(source[col].eq(target[col]).all())
         self.assertTrue(target.bld21.eq(links.bld21).all())
+        from model_v0 import GROUPS
+        estimate = source[['best_'+g for g in GROUPS]].sum(axis=1).round(1)
+        self.assertTrue(estimate.eq(links.estimate31).all())
+        self.assertTrue((estimate-target.pop31).round(1).eq(links.gap31).all())
+        self.assertTrue((100*links.gap31/target.pop31).round(2).eq(links.gap_pct).all())
+        self.assertTrue(source.growth_gmina.isna().eq(links.growth_input.eq('none')).all())
+        used = links.growth_input.eq('consistent')
+        self.assertTrue(source.loc[used,'gmina_1932'].eq(target.loc[used,'name']).all())
+        self.assertTrue(source.loc[used,'growth_gmina'].eq(
+            (target.pop31/target.pop21).round(1)[used]).all())
         self.assertTrue(source['name'].map(key).eq(target['name'].map(key)).all())
         distance = ((source.x-target.x)**2 + (source.y-target.y)**2)**.5
         self.assertTrue(distance.le(2500).all())

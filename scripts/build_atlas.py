@@ -367,7 +367,8 @@ def payload():
         if (p['pop21'] != r.pop21 or point.pop21 != r.pop21 or point['name'] != r.name
                 or p['names'][0] != r.name_index or 'censusRecord' in p):
             raise ValueError(f'Stale municipal match for {r.index_row}')
-        p.update(censusRecord=r.record, censusBuildings=int(r.bld21), censusOffset=r.offset_m)
+        p.update(censusRecord=r.record, censusBuildings=int(r.bld21), censusOffset=r.offset_m,
+                 censusGap=r.gap31, growthInput=r.growth_input)
     outlines = attach_location_reviews(municipal,frame)
     references = []
     for layer in ('wilno_reference', 'wilno_1921_review', 'wilno_municipalities'):

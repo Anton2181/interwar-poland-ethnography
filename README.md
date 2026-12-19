@@ -1,5 +1,7 @@
 # Interwar Poland ethnographic map: reconstruction from biased censuses
 
+[Find 1931 municipal entries without markers](docs/gmin1931.md#municipal-entries-without-markers)
+
 [Building counts and population estimates](docs/gmin1931.md#building-counts-across-the-municipal-index) · [Provincial error map](outputs/maps/index_growth.png)
 
 [Search unplaced 1921 returns by district](docs/gmin1931.md#unplaced-1921-returns) · [Download crosswalk](outputs/coverage/unlocated_returns.csv)

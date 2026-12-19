@@ -41,6 +41,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:right;
 <option value="local">Settlement records · %</option>
 <option value="nonproxy">Settlements excluding proxies · %</option>
 <option value="gap">People without a mapped point</option>
+<option value="pendingPop">1931 index · population without municipal markers</option>
 </select></label>
 <div id="validationOptions" hidden>
 <label>Urban mother tongue<select id="checkGroup">
@@ -452,7 +453,13 @@ async function start(){
   const coverage=layer.value==="coverage";
   const measure=el('coverageMode');
   measure.parentElement.hidden=!coverage;
-  const gap=coverage&&measure.value==='gap';
+  if(coverage){
+   const index=measure.value==='pendingPop';
+   el('find').textContent=index?'Find a district, index name or record number':'Find a district or unplaced return';
+   query.placeholder=index?'Try Ludwipol or 1853':'Try Kamionka Wołoska';
+  }
+  const pending=coverage&&measure.value==='pendingPop';
+  const gap=pending||(coverage&&measure.value==='gap');
   const district=layer.value==='areas',activeBasis=district?areaBasis:basis;
   switchSource(thematic()?activeBasis.value:'model');
   basis.parentElement.hidden=district;areaBasis.parentElement.hidden=!district;
@@ -571,7 +578,7 @@ async function start(){
   el('ticks').replaceChildren();
   if(gap)for(const t of ['0','1k','5k','10k','20k','+'])add(el('ticks'),'span',t);
   else for(const t of coverage?[0,70,85,95,99,100]:[0,20,40,60,80,100])add(el('ticks'),'span',t+'%');
-  el('note').textContent=coverage?'Best estimate · unequal intervals':layer.value==='points'?(size.value==='equal'?'Equal-size dots':'Size reflects population'):'District population share';
+  el('note').textContent=pending?'Provisional municipal populations · unequal intervals':coverage?'Best estimate · unequal intervals':layer.value==='points'?(size.value==='equal'?'Equal-size dots':'Size reflects population'):'District population share';
   if(district&&pies)el('note').textContent=size.value==='equal'?'Equal-size symbols':'Size reflects population';
   if(plurality())el('note').textContent='Largest share, even below 50%';
   el('key').textContent=plurality()?'Plurality':pies?'Population shares':coverage?measure.selectedOptions[0].textContent:groups[group.value]+' · share';
@@ -614,6 +621,21 @@ async function start(){
   cx=a.x;cy=a.y;z=.004;choose(a);query.value='';results.replaceChildren();
   const box=detail.querySelector('[data-index-row="'+r.indexRow+'"]');
   box.open=true;box.scrollIntoView({block:'nearest'});
+ }
+ function showPending(a){
+  add(detail,'b',fmt(a.pendingPop)+' people in '+fmt(a.pending.length)+' index entries without markers');
+  add(detail,'p','Provisional 1931 populations grouped by index district. These people may already appear in settlement estimates. Entries without a usable count are excluded from the population sum.');
+  for(const r of a.pending){
+   const box=add(detail,'details','');
+   box.dataset.pending=r.indexRow;
+   add(box,'summary',r.name+' · '+(r.pop31?fmt(r.pop31):'Count unavailable')).style.cursor='pointer';
+   add(box,'p',r.section+' · '+r.status+' · index district '+r.unit);
+   add(box,'small','Municipal index · part '+r.part+', page '+r.page+' · record '+r.indexRow);
+   const linked=returnByRow.get(r.indexRow);
+   if(linked)add(box,'button','Read unplaced 1921 return').onclick=()=>{
+    el('coverageMode').value='coverage';update();openReturn(linked.a,linked.r);
+   };
+  }
  }
  function showUnlocated(a){
   if(!a.unlocated?.length)return;
@@ -773,6 +795,7 @@ async function start(){
    }
    if(layer.value==='coverage'){
     const a=selected;
+    if(el('coverageMode').value==='pendingPop'){showPending(a);return}
     add(detail,'b',el('coverageMode').value==='gap'?fmt(a.gap)+' people without a mapped point':
         a[el('coverageMode').value].toFixed(2)+'% · '+el('coverageMode').selectedOptions[0].textContent.split(' · ')[0]);
     add(detail,'p',fmt(a.settlementPop)+' people in settlement records, including '+fmt(a.proxyPop)+' at proxy locations.');
@@ -998,9 +1021,6 @@ async function start(){
   canvas.setAttribute('aria-label',layer.selectedOptions[0].textContent+'. Search by name for keyboard access.');
   el('find').textContent=places?'Find a settlement or district':'Find a district or region';
   query.placeholder=places?'Try Łódź or Lwow':'Try Suwalski';
-  if(layer.value==='coverage'){
-   el('find').textContent='Find a district or unplaced return';query.placeholder='Try Kamionka Wołoska';
-  }
   el('status').textContent=(places?fmt(meta.length)+' records · '+fmt(points.length)+' locations':areas.length+' districts')+'. Drag to pan or scroll to zoom.';
   if(municipalMode()){
    el('find').textContent='Find a unit or district';query.placeholder='Try Wojstom or Wilejski';
@@ -1033,13 +1053,18 @@ async function start(){
    }
    const found=areas.filter(a=>norm(a.name+' '+a.region).includes(q))
     .sort((a,b)=>Number(norm(b.name)===q)-Number(norm(a.name)===q));
-   const returns=layer.value==='coverage'?areas.flatMap(a=>(a.unlocated||[])
-    .filter(r=>norm(r.name+' '+r.labels).includes(q)).map(r=>({a,r}))):[];
-   add(results,'small',found.length+' districts'+(returns.length?' · '+returns.length+' unplaced returns':''));
+   const pending=el('coverageMode').value==='pendingPop';
+   const returns=layer.value==='coverage'?areas.flatMap(a=>(pending?a.pending:a.unlocated||[])
+    .filter(r=>norm(r.name+' '+(r.labels||'')).includes(q)||String(r.indexRow)===q)
+    .map(r=>({a,r}))):[];
+   add(results,'small',found.length+' districts'+(returns.length?' · '+returns.length+(pending?' index entries':' unplaced returns'):''));
    for(const {a,r} of returns){
-    const btn=add(results,'button',r.name+' · Unplaced 1921 · '+a.name);
+    const btn=add(results,'button',r.name+(pending?' · Index 1931 · ':' · Unplaced 1921 · ')+a.name);
     btn.onclick=()=>{
-     openReturn(a,r);
+     if(!pending){openReturn(a,r);return}
+     cx=a.x;cy=a.y;z=.004;choose(a);query.value='';results.replaceChildren();
+     const box=detail.querySelector('[data-pending="'+r.indexRow+'"]');
+     box.open=true;box.scrollIntoView({block:'nearest'});
     };
    }
    for(const a of found){
@@ -1098,7 +1123,8 @@ async function start(){
   query.oninput();update();
  };
  checkGroup.onchange=()=>{configureChecks();update()};
- el("coverageMode").onchange=changeToggle.onchange=modelScope.onchange=scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
+ el("coverageMode").onchange=()=>{query.value='';results.replaceChildren();update()};
+ changeToggle.onchange=modelScope.onchange=scope.onchange=checkMethod.onchange=areaBasis.onchange=basis.onchange=mode.onchange=size.onchange=scenario.onchange=group.onchange=update;update();resize();window.addEventListener('resize',resize);
 }
 start().catch(e=>el('status').textContent='Unable to load the atlas. Use a current browser. '+e.message);
 </script></html>

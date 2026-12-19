@@ -252,6 +252,14 @@ with sync_playwright() as pw:
     assert '0.00% · Settlement records' in p.inner_text('#detail')
     p.select_option('#coverageMode','nonproxy')
     assert '0.00% · Settlements excluding proxies' in p.inner_text('#detail')
+    p.select_option('#coverageMode','pendingPop')
+    for search, row, expected in [('Ludwipol',1853,'38,011'), ('13109',13109,'missing section'),
+                                  ('12447',12447,'10,549')]:
+        p.fill('#query',search)
+        p.locator('#results button').first.click()
+        assert expected in p.inner_text(f'#detail details[open][data-pending="{row}"]')
+    p.locator('details[open] button',has_text='Read unplaced 1921 return').click()
+    assert '9,379' in p.inner_text('#detail details[open][data-index-row="12447"]')
     p.select_option('#coverageMode','gap')
     p.fill('#query','Łucki')
     p.locator('#results button').first.click()

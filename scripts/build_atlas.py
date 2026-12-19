@@ -222,6 +222,29 @@ def attach_location_reviews(municipal, frame):
     return outlines
 
 
+def attach_pending(areas, index):
+    """Group unresolved provisional units by index district, without adding points."""
+    from audit_district_matches import ALIASES
+    aliases = {**ALIASES, ('wilenskie','molodecki'): 'molodeczanski',
+               ('poleskie','kosowski'): 'iwacewicki',
+               ('nowogrodzkie','szczuczynski#2'): 'szczuczynski',
+               ('warszawskie','przasnyski'): 'przasnycki'}
+    districts = {}
+    for area in areas:
+        k = (voiv_key(area['region']), unit_of(area['name']))
+        districts.setdefault(k, []).append(area)
+        area.update(pending=[], pendingPop=0)
+    missing = index[index.reference.isna()].sort_values('pop31', ascending=False)
+    for r in missing.itertuples():
+        vk = voiv_key(r.voiv)
+        area, = districts[vk, aliases.get((vk, r.unit), r.unit)]
+        count = int(r.pop31) if pd.notna(r.pop31) and r.pop31 > 0 else None
+        area['pendingPop'] += count or 0
+        area['pending'].append(dict(name=r.name, indexRow=r.index_row, pop31=count,
+                                    part=r.part, page=r.page, status=r.status, unit=r.unit,
+                                    section=r.section if pd.notna(r.section) else 'unknown'))
+
+
 def attach_unlocated(areas):
     by_name = {a['name']: a for a in areas}
     rows = pd.read_csv(ROOT/'outputs/coverage/unlocated_returns.csv')
@@ -312,6 +335,7 @@ def payload():
         raise ValueError(f'Unmatched validation districts {list(checks)}')
     attach_unlocated(areas)
     index = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
+    attach_pending(areas, index)
     located = index.dropna(subset=['reference']).sort_values('pop31').fillna('')
     municipal = [dict(names=list(dict.fromkeys([r.name,r.modern])), x=round(r.x), y=-round(r.y),
                       unit=r.unit, district=r.powiat, reference=r.reference, locationNote=r.location_note, qid=r.qid, kind=r.section, pop31=int(r.pop31),

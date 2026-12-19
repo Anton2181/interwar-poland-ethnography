@@ -77,6 +77,16 @@ class Atlas(unittest.TestCase):
         estimates = pd.read_csv(ROOT / 'data/processed/model_v2_identity.csv')
         wide = estimates.pivot(index='powiat', columns='group', values=data['scenarios'])
         areas = data['areas']
+        ledger = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv')
+        missing = ledger[ledger.reference.isna()].set_index('index_row')
+        pending = [r for a in areas for r in a['pending']]
+        self.assertCountEqual([r['indexRow'] for r in pending], missing.index)
+        for a in areas:
+            self.assertEqual(a['pendingPop'], sum(r['pop31'] or 0 for r in a['pending']))
+        self.assertEqual(sum(a['pendingPop'] for a in areas), missing.pop31.sum())
+        for r in pending:
+            self.assertEqual(r['status'], missing.at[r['indexRow'], 'status'])
+            self.assertEqual(r['name'], missing.at[r['indexRow'], 'name'])
         returns = pd.read_csv(ROOT/'outputs/coverage/unlocated_returns.csv').set_index('index_row')
         exported = [(a['name'], r) for a in areas for r in a.get('unlocated', [])]
         self.assertCountEqual([r['indexRow'] for _, r in exported], returns.index)

@@ -23,6 +23,22 @@ class PopulationEvidence(unittest.TestCase):
         checks.corroborate(row, index, self.districts)
         return row.iloc[0]
 
+    def test_czarnkow_residual(self):
+        rows = pd.read_csv(checks.DATA/'skorowidz1921/poznanskie_geocoded.csv', low_memory=False)
+        checks.reviewed_components(rows, 'poznanskie')
+        checks.classify(rows, rows.filter(regex='^rel_').columns, .01)
+        group = rows.powiat.eq('Czarnków') & rows.gmina.eq('II. Gminy')
+        total = rows.loc[group & rows.part_of.isna(), 'pop'].sum()
+        self.assertEqual(total, 24172)
+        with self.assertRaises(ValueError):
+            checks.reviewed_subtotals(rows.copy(), 'poznanskie', self.index.iloc[:0])
+        extra = checks.reviewed_subtotals(rows, 'poznanskie', self.index)
+        self.assertEqual(extra, {'Czarnków': 1128})
+        page = rows[group & rows.page.eq('p-030')].set_index('row')
+        self.assertEqual(page.at[72,'check'], 'pooled_residual')
+        self.assertTrue(page.loc[[71,79,80],'check'].eq('standard').all())
+        self.assertEqual(rows.loc[group & rows.check.eq('standard'), 'pop'].sum()+1128,total)
+
     def test_halinin_residual(self):
         rows = pd.read_csv(checks.DATA/'skorowidz1921/warszawskie_geocoded.csv', low_memory=False)
         checks.classify(rows, rows.filter(regex='^rel_').columns, .01)

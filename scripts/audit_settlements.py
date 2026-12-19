@@ -19,7 +19,7 @@ def gazetteer():
     counts = pd.crosstab(records.vol, records.check)
     counts.to_csv(OUT / 'source_checks.csv')
     records[records.check == 'index_supported'].to_csv(OUT / 'index_supported.csv', index=False)
-    records[records.check.isin(['page_subtotal','municipal_total','probable_municipal_total','unsupported_residual'])].to_csv(
+    records[records.check.isin(['page_subtotal','municipal_total','probable_municipal_total','unsupported_residual','pooled_residual'])].to_csv(
         OUT / 'excluded_totals.csv',index=False)
     rejected = records[records.check.isin(['missing_population', 'sex_mismatch', 'no_margin'])]
     rejected.sort_values(['vol', 'page', 'row']).to_csv(OUT / 'ocr_review.csv', index=False)

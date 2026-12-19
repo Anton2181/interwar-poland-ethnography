@@ -623,22 +623,38 @@ centres and city remainders have no individual gazetteer row.
 The atlas shows the source key when an individual record is selected.
 In **Settlement points**, search for `bialostockie/p-032/31` to locate
 a specific row or `derived_gmina_total` to find counts calculated by subtraction.
-For example, Trzcianne (Białostockie p-032, row 31) is one of 57 mapped
+For example, Trzcianne (Białostockie p-032, row 31) is one of 56 mapped
 records whose counts were calculated by subtraction. Together these
-records represent 18,921 people in 1921. The method `derived_gmina_total`
+records represent 15,920 people in 1921. The method `derived_gmina_total`
 subtracts the other rows from a municipal total when one entry is unread.
 A balancing total alone cannot rule out a transcription error elsewhere.
 The atlas also flags 306 source rows marked `unverified`. A usable margin
 can pass the model checks even if the full transcription is uncertain.
 
-Two reconstructed rural municipalities have comparable index names.
-Romanowo Górne gives 3,001 residents by subtraction versus 736 in part 2,
-page 19. Kąkolewo gives 1,127 versus 1,119 in part 2, page 35. The atlas
-shows both figures. These records require further source checks. The index
-does not supply the local nationality and religion breakdowns needed to
-replace the derived figures.
+Kąkolewo gives 1,127 residents by subtraction versus 1,119 in the
+municipal index (part 2, page 35). The atlas shows both figures.
 
 ### Municipal totals and component rows
+
+In Czarnków the 3,001 residents assigned to Romanowo Górne by subtraction
+match six rural entries together in the municipal index (part 2, page 19).
+Five numbered rows on Poznań page 30 had been classified as components
+of other places. Three have separate balanced counts that agree exactly
+with the index in both population and residential buildings.
+
+| Gazetteer row | Municipality | 1921 residents in index | Buildings in index | Treatment |
+|---|---|---:|---:|---|
+| 64 | Miłkówka | 87 | 13 | Unread, retained in district total |
+| 65 | Nowina | 305 | 38 | Transcription gives 310, retained in district total |
+| 71 | Romanowo Dolne | 910 | 143 | Restored |
+| 72 | Romanowo Górne | 736 | 125 | Pooled residual, retained in district total |
+| 79 | Sokołowo | 465 | 74 | Restored |
+| 80 | Stajkowo | 498 | 58 | Restored |
+
+The three restored records account for 1,873 residents. Keeping the remaining
+1,128 in the denominator preserves the rural total of 24,172. The individual
+religion and nationality counts for those 1,128 people remain uncertain.
+The municipal layer retains the published populations separately.
 
 The [excluded totals](../outputs/coverage/excluded_totals.csv) remain
 traceable to the original page and row.
@@ -700,7 +716,7 @@ villages remain unresolved.
 ## 1921 source audit
 
 The [volume counts](../outputs/coverage/source_checks.csv) cover 96,239
-records. Components (7,515) are excluded to avoid counting the parent
+records. Components (7,512) are excluded to avoid counting the parent
 twice. Another 1,188 have zero or negative population. The
 [transcription review list](../outputs/coverage/ocr_review.csv) contains
 7,436 missing populations, 1,620 inconsistent sex totals and 351 rows

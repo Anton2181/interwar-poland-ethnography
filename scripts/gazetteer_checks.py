@@ -115,6 +115,28 @@ def align_janow_towns(d, index):
 
 def reviewed_subtotals(d, volume, index):
     """Return missing population to retain in county denominators, by county."""
+    if volume == 'poznanskie':
+        page = d[d.powiat.eq('Czarnków') & d.gmina.eq('II. Gminy') & d.page.eq('p-030')]
+        names = ['Miłkówka', 'Nowina', 'Romanowo Dolne', 'Romanowo Górne', 'Sokołowo', 'Stajkowo']
+        ref = index[index.vk.eq(volume) & index.section.eq('rural') &
+                    index.unit.eq('czarnkowski') & index.name.isin(names)].set_index('name')
+        restored = page[page.row.isin([71,79,80])]
+        pooled = page[page.row.eq(72)]
+        if (len(ref) != 6 or not ref.index.is_unique or set(ref.index) != set(names)
+                or ref.loc[names,'pop21'].tolist() != [87,305,910,736,465,498]
+                or restored.name.tolist() != ['Romanowo Dolne','Sokołowo','Stajkowo']
+                or not restored.check.eq('component').all()
+                or not restored.ok_rel.all() or not restored.ok_nat.all()
+                or not restored['pop'].eq(restored.m+restored.k).all()
+                or restored[['pop','bld']].values.tolist() != ref.loc[restored.name,['pop21','bld21']].values.tolist()
+                or len(pooled) != 1 or pooled.method.item() != 'derived_gmina_total'
+                or pooled.name.item() != 'Romanowo Górne' or pooled['pop'].item() != ref.pop21.sum()
+                or page[page.row.isin([64,65])].check.tolist() != ['component','component']):
+            raise ValueError('Recheck Czarnków rural returns against index part 2 page 19')
+        d.loc[restored.index,'part_of'] = np.nan
+        d.loc[restored.index,'check'] = 'standard'
+        d.loc[pooled.index,'check'] = 'pooled_residual'
+        return {'Czarnków': pooled['pop'].item() - restored['pop'].sum()}
     if volume == 'warszawskie':
         group = d[d.powiat.eq('Ciechanów') & d.gmina.eq('Ojrzeń') & d.part_of.isna()]
         row = group[group.page.eq('p-032') & group.row.eq(21)]

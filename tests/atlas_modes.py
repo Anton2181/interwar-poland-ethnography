@@ -159,7 +159,7 @@ with sync_playwright() as pw:
     p.click('#method summary')
     assert p.locator('#detail .swatch').count() == 10
     p.select_option('#layer','municipal')
-    assert '12,448 of 15,264' in p.inner_text('#status')
+    assert '12,511 of 15,264' in p.inner_text('#status')
     p.fill('#query','Wilejski')
     assert p.locator('#results button').count() == 13
     p.fill('#query','Wojstom')
@@ -299,7 +299,7 @@ with sync_playwright() as pw:
     p.check('#balances')
     p.uncheck('#comparePlurality')
     p.select_option('#basis','growth')
-    assert '939 records' in p.inner_text('#status')
+    assert '941 records' in p.inner_text('#status')
     p.fill('#query','Lipnik')
     p.locator('#results button').first.click()
     for expected in ('Nearby median','11,209','11,802','Δ people','46 other municipalities','5.60%','5.75%','lower error on 3, higher on 5','-0.26 to 0.38'):

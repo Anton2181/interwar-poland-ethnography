@@ -138,6 +138,22 @@ class ReviewedCoordinates(unittest.TestCase):
             self.assertEqual(fix.unit, ALIASES.get((r.vol, r.unit), r.unit))
             self.assertIn(f'{int(r.bld)} dwellings and population in index part {r.part} page {r.page_index}', fix.evidence)
 
+    def test_municipal_offsets(self):
+        fixes = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
+        selected = fixes[fixes.evidence.str.startswith('Municipal offset review.')]
+        self.assertEqual((len(selected),selected['pop'].sum()), (7,3867))
+        index = pd.read_csv(ROOT/'outputs/coverage/municipal_points.csv').set_index('index_row')
+        for vol, group in selected.groupby('vol'):
+            original = pd.read_csv(ROOT/f'data/processed/skorowidz1921/{vol}_geocoded.csv',
+                                   low_memory=False).set_index(['page','row'])
+            for fix in group.itertuples():
+                raw = original.loc[(fix.page,fix.row)]
+                entry = index.loc[int(fix.evidence.split('Index row ')[1].split()[0])]
+                self.assertEqual((raw['pop'],raw.bld,key(raw['name'])),
+                                 (entry.pop21,entry.bld21,key(entry['name'])))
+                self.assertEqual((fix.qid,fix.lat,fix.lon),(entry.qid,entry.lat,entry.lon))
+                self.assertGreater((raw.x-entry.x)**2+(raw.y-entry.y)**2,5000**2)
+
     def test_district_relocations(self):
         fixes = pd.read_csv(ROOT/'config/reviewed_gazetteer.csv')
         fixes = fixes[fixes.evidence.str.startswith('District relocation from ')]

@@ -649,6 +649,14 @@ def main():
            [c for sc in scen + ['low', 'high'] for c in [f'{sc}_{g}' for g in M.GROUPS]]
     out = loc[keep].rename(columns={'powiat': 'powiat_1921', 'pop': 'pop21', 'powiat34': 'powiat', 'voiv34': 'voiv'})
     od = os.path.join(ROOT, 'data', 'processed')
+    # Persist the original row identity before dropping transcription metadata.
+    sources = loc[['vol','page','row','method']].copy()
+    sources.insert(0, 'record', np.arange(1, len(loc)+1))
+    sources = sources[sources.page.notna() & sources.row.notna()].copy()
+    sources['row'] = sources.row.astype(int)
+    if sources.duplicated(['vol','page','row']).any():
+        raise ValueError('Repeated census source in settlement export')
+    sources.to_csv(os.path.join(ROOT, 'outputs', 'coverage', 'settlement_sources.csv'), index=False)
     out.round(1).to_csv(os.path.join(od, 'localities_1931_downscaled.csv'), index=False)
     diag.round(3).to_csv(os.path.join(od, 'localities_1931_powiats.csv'), index=False)
     print(f'{len(out):,} localities in {out.powiat.nunique()} powiats; 1921 people {out.pop21.sum():,.0f}; '

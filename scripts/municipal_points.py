@@ -54,6 +54,20 @@ def add_register(points):
         points.loc[i,'location_note'] = 'Unique register name in the district. Historical seat unverified.'
 
 
+def apply_offsets(points):
+    for link in pd.read_csv(ROOT/'config/municipal_offsets.csv').itertuples():
+        i = link.index_row-1
+        row = points.loc[i]
+        if (row.status!='unique name' or row.qid!=link.qid or row['name']!=link.name
+                or row.powiat!=link.district or row.nk!=key(link.modern)):
+            raise ValueError(f'Check offset for {link.name}')
+        points.loc[i,['reference','modern','lat','lon','status','qid']] = [
+            link.record,link.modern,link.lat,link.lon,'PRNG',None]
+        points.loc[i,'location_note'] = (
+            f'Register point {int(link.gazetteer_m)} m from the mapped 1921 namesake. '
+            f'Previous Wikidata match {link.qid} was {link.distance_m/1000:.1f} km from this point.')
+
+
 def locate(include_register=True):
     index = pd.concat([pd.read_csv(DATA/f'gmin1931/gminy_cz{i}.csv').assign(part=i)
                        for i in (1,2,3)],ignore_index=True)
@@ -119,6 +133,7 @@ def locate(include_register=True):
     add_seats(points)
     if include_register:
         add_register(points)
+        apply_offsets(points)
     points['x'],points['y'] = Transformer.from_crs(4326,3035,always_xy=True).transform(points.lon,points.lat)
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 

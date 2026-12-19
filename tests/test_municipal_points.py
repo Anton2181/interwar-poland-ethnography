@@ -23,11 +23,16 @@ class MunicipalPoints(unittest.TestCase):
         self.assertTrue(rows.loc[mapped & rows.qid.isna(),'status'].isin(['PRNG','GeoNames']).all())
         self.assertEqual(len(points[points.section.eq('city')]), 19)
         register = points[points.section.eq('rural') & points.status.eq('PRNG')]
-        self.assertEqual((len(register),register.pop31.sum()), (650,748171))
+        self.assertEqual((len(register),register.pop31.sum()), (660,774765))
         self.assertTrue(register.reference.is_unique)
         checks = pd.read_csv(OUT.parent.parent/'validation/municipal_prng.csv')
         self.assertTrue(checks.index_row.is_unique)
-        self.assertFalse(checks.index_row.isin(register.index_row).any())
+        corrected = checks[checks.index_row.isin(register.index_row)]
+        self.assertEqual(len(corrected),10)
+        self.assertTrue(corrected.distance_m.gt(5000).all())
+        self.assertEqual(corrected.set_index('index_row').record.to_dict(),
+                         register.set_index('index_row').loc[corrected.index_row,'reference'].to_dict())
+        checks = checks[~checks.index_row.isin(register.index_row)]
         self.assertEqual(checks.set_index('index_row').qid.to_dict(),
                          points.set_index('index_row').loc[checks.index_row,'qid'].to_dict())
         seats = points[points.section.eq('rural') & points.status.eq('GeoNames')]

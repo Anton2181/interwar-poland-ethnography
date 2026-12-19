@@ -243,4 +243,25 @@ Ten pairs differ by more than 5 km, including Łętownia in Myślenicki and
 Konopnica in Lubelski. The file sorts the largest discrepancies first.
 Both sources can select the same wrong namesake. Agreement measures
 consistency between modern sources and cannot establish historical accuracy.
-The check leaves existing coordinates and model estimates unchanged.
+The comparison preserves the original identifiers for review.
+
+### Reviewing distances over 5 km
+
+The [reviewed offsets](../config/municipal_offsets.csv) move ten municipal
+markers representing 26,594 residents in the provisional 1931 index. Each
+PRNG point lies within 1 km of a mapped 1921 namesake classified as an exact
+match in the same district. Its original Wikidata candidate lies more than
+5 km from that namesake. Eight cases also have a single same-name record
+matching the index's 1921 population.
+
+For Konopnica and Nieborów the index covers several settlements. All exact
+same-name records in each district share one location. Excluding those names,
+four of the five nearest distinct exact locations in each district have the
+expected 1921 municipality at the register point. At the Wikidata point the
+counts are zero for Konopnica and two for Nieborów.
+
+The register regeneration script checks these ten approved rows against the
+current settlement export. The normal rebuild uses the reviewed links.
+The municipal map gives the previous identifier and distance in the location
+note. The settlement map and population model are unchanged. Agreement with
+a mapped namesake does not verify the historical seat.

@@ -179,6 +179,10 @@ with sync_playwright() as pw:
     p.locator('#results button').first.click()
     assert 'five villages Polyany' in p.inner_text('#detail')
     assert '16,308' in p.inner_text('#detail')
+    p.fill('#query','places-poland:15316')
+    p.locator('#results button').first.click()
+    assert '67 m from the mapped 1921 namesake' in p.inner_text('#detail')
+    assert 'Q6429651' in p.inner_text('#detail')
     p.fill('#query','Q104740')
     p.locator('#results button').first.click()
     for expected in ('radomski','RADOM (MIASTO)','78,073'):

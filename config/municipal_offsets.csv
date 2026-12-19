@@ -1,0 +1,11 @@
+index_row,name,district,qid,record,modern,lat,lon,distance_m,gazetteer_m,near_register,near_wikidata
+108,Nieborów,ŁOWICKI,Q1002994,places-poland:22510,Nieborów,52.06882,20.0696,7878.0,991.0,4.0,2.0
+1133,Konopnica,LUBELSKI,Q6429651,places-poland:15316,Konopnica,51.22785,22.45979,11739.0,67.0,4.0,0.0
+3865,Lewice,MIĘDZYCHODZKI,Q11755406,places-poland:18511,Lewice,52.47366,15.97793,7540.0,48.0,,
+4818,Komorniki,POZNAŃSKI,Q985063,places-poland:15134,Komorniki,52.3358,16.80782,10642.0,375.0,,
+7149,Plesewo,GRUDZIĄDZKI,Q11819690,places-poland:26562,Plesewo,53.51996,19.15688,9409.0,184.0,,
+9066,Bulowice,BIALSKI (BIAŁA KRAKOWSKA),Q2326321,places-poland:3661,Bulowice,49.87759,19.27688,5296.0,859.0,,
+10235,Łętownia,MYŚLENICKI,Q8081382,places-poland:43567,Łętownia,49.69738,19.87112,14857.0,8.0,,
+10737,Łękawica,TARNOWSKI,Q8081345,places-poland:43533,Łękawica,49.96664,21.04977,10833.0,500.0,,
+11211,Žohatyn,DOBROMILSKI,Q8083346,places-poland:44445,Żohatyn,49.72803,22.34182,10266.0,389.0,,
+11716,Bereźnica Niżna,LESKI,Q11687741,places-poland:954,Bereżnica Niżna,49.41459,22.41095,7757.0,475.0,,

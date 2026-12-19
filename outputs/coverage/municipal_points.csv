@@ -106,7 +106,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 27,1.0,302.2,lowicki,rural,Kompina,78.1,1092.0,1335.0,7351.0,7594.0,,,Woj. warszawskie,1,105,Q3102131,Kompina,ŁOWICKI,52.13424,20.07085,unique name,Q3102131,,5008038.6,3272540.1
 27,1.0,311.0,lowicki,rural,Lubianków,100.9,850.0,1036.0,6182.0,6636.0,,,Woj. warszawskie,1,106,Q6695204,Lubianków,ŁOWICKI,51.95,19.78333333,unique name,Q6695204,,4991314.4,3249520.3
 27,1.0,320.2,lowicki,rural,Łyszkowice,154.8,1733.0,1867.0,11480.0,12079.0,,,Woj. warszawskie,1,107,Q2261533,Łyszkowice,ŁOWICKI,51.9833,19.9167,unique name,Q2261533,,4999883.5,3254432.6
-27,1.0,329.3,lowicki,rural,Nieborów,88.1,783.0,887.0,5295.0,5606.0,,,Woj. warszawskie,1,108,Q1002994,Nieborów,ŁOWICKI,52.13333333,20.11666667,unique name,Q1002994,,5011155.0,3272873.7
+27,1.0,329.3,lowicki,rural,Nieborów,88.1,783.0,887.0,5295.0,5606.0,,,Woj. warszawskie,1,108,,Nieborów,ŁOWICKI,52.06882,20.0696,PRNG,places-poland:22510,Register point 991 m from the mapped 1921 namesake. Previous Wikidata match Q1002994 was 7.9 km from this point.,5008960.0,3265308.1
 27,1.0,370.8,makowski,towns,Maków Mazow,7.1,440.0,504.0,6198.0,6645.0,,,Woj. warszawskie,1,109,Q983871,Maków Mazowiecki,MAKOWSKI (MAKÓW MAZOWIECKI),52.866666666,21.1,reviewed,Q983871,,5065185.2,3363443.8
 27,1.0,380.2,makowski,towns,Różan,11.8,356.0,591.0,3285.0,4268.0,,,Woj. warszawskie,1,110,Q995141,Różan,MAKOWSKI (MAKÓW MAZOWIECKI),52.882777777,21.385555555,unique name,Q995141,,5083867.9,3368184.2
 27,1.0,416.2,makowski,rural,Karniewo,129.7,659.0,788.0,6145.0,6709.0,,,Woj. warszawskie,1,111,Q2753205,Karniewo,MAKOWSKI (MAKÓW MAZOWIECKI),52.8333,20.9833,unique name,Q2753205,,5057994.7,3358576.4
@@ -1131,7 +1131,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 41,0.0,686.6,lubelski,rural,Chodel,83.3,769.0,998.0,6210.0,7363.0,,,Woj. lubelskie,1,1130,Q2264237,Chodel,LUBELSKI,51.11177,22.13269,unique name,Q2264237,,5166150.7,3181559.0
 41,0.0,696.7,lubelski,rural,Jastków,117.2,1017.0,1292.0,8356.0,9536.0,,,Woj. lubelskie,1,1131,Q2419970,Jastków,LUBELSKI,51.30411,22.43546,unique name,Q2419970,,5183393.4,3206247.9
 41,0.0,705.8,lubelski,rural,Jaszczów,115.9,924.0,1295.0,8819.0,10421.0,,,Woj. lubelskie,1,1132,Q2456369,Jaszczów,LUBELSKI,51.2167,22.9333,unique name,Q2456369,,5219216.9,3202657.3
-41,0.0,715.0,lubelski,rural,Konopnica,105.0,1261.0,1690.0,9811.0,11831.0,,,Woj. lubelskie,1,1133,Q6429651,Konopnica,LUBELSKI,51.22666667,22.29138889,unique name,Q6429651,,5174951.8,3196040.0
+41,0.0,715.0,lubelski,rural,Konopnica,105.0,1261.0,1690.0,9811.0,11831.0,,,Woj. lubelskie,1,1133,,Konopnica,LUBELSKI,51.22785,22.45979,PRNG,places-poland:15316,Register point 67 m from the mapped 1921 namesake. Previous Wikidata match Q6429651 was 11.7 km from this point.,5186498.6,3198155.4
 41,0.0,724.3,lubelski,rural,Krzczonów,114.6,1179.0,1498.0,7662.0,8627.0,,,Woj. lubelskie,1,1134,Q615427,Krzczonów,LUBELSKI,51.006111,22.711944,unique name,Q615427,,5208066.5,3176822.5
 41,0.0,733.4,lubelski,rural,Mełgiew,130.9,1034.0,1480.0,8417.0,10329.0,,,Woj. lubelskie,1,1135,Q2856331,Mełgiew,LUBELSKI,51.2167,22.7833,unique name,Q2856331,,5208923.5,3200820.1
 41,0.0,742.3,lubelski,rural,Niedrzwica,116.6,1192.0,1531.0,8433.0,9898.0,,,Woj. lubelskie,1,1136,,,,,,no unique place,,,,
@@ -3863,7 +3863,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 37,0.0,478.8,miedzychodzki,rural,Kubowo,2.4,13.0,13.0,100.0,88.0,,,Woj. poznańskie,2,3862,Q6441309,Kubowo,MIĘDZYCHODZKI,52.5167,16.1,unique name,Q6441309,,4734542.5,3284843.9
 37,0.0,487.0,miedzychodzki,rural,Kurnatowice,2.18,19.0,18.0,141.0,136.0,,,Woj. poznańskie,2,3863,Q6446206,Kurnatowice,MIĘDZYCHODZKI,52.5881,16.06601,unique name,Q6446206,,4731578.9,3292572.7
 37,0.0,495.4,miedzychodzki,rural,Kwilcz,6.26,58.0,61.0,576.0,637.0,,,Woj. poznańskie,2,3864,Q1005252,Kwilcz,MIĘDZYCHODZKI,52.553611,16.084722,unique name,Q1005252,,4733164.5,3288852.2
-37,0.0,503.6,miedzychodzki,rural,Lewice,4.28,27.0,27.0,202.0,217.0,,,Woj. poznańskie,2,3865,Q11755406,Lewice,MIĘDZYCHODZKI,52.531944444,15.921388888,unique name,Q11755406,,4722326.5,3285534.7
+37,0.0,503.6,miedzychodzki,rural,Lewice,4.28,27.0,27.0,202.0,217.0,,,Woj. poznańskie,2,3865,,Lewice,MIĘDZYCHODZKI,52.47366,15.97793,PRNG,places-poland:18511,Register point 48 m from the mapped 1921 namesake. Previous Wikidata match Q11755406 was 7.5 km from this point.,4726683.8,3279381.3
 37,0.0,512.0,miedzychodzki,rural,Lubosz,3.87,25.0,29.0,301.0,310.0,,,Woj. poznańskie,2,3866,Q6695573,Lubosz,MIĘDZYCHODZKI,52.53036,16.18428,unique name,Q6695573,,4740110.5,3286841.8
 37,0.0,520.3,miedzychodzki,rural,Lutom,4.09,39.0,47.0,420.0,386.0,,,Woj. poznańskie,2,3867,Q6705845,Lutom,MIĘDZYCHODZKI,52.62603,16.14192,unique name,Q6705845,,4736344.6,3297211.8
 37,0.0,528.7,miedzychodzki,rural,Łutomek,3.26,19.0,24.0,172.0,179.0,,,Woj. poznańskie,2,3868,Q3317917,Lutomek,MIĘDZYCHODZKI,52.6,16.15,unique name,Q3317917,,4737135.6,3294370.4
@@ -4816,7 +4816,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 47,1.0,519.4,poznanski,rural,Kocanowo,5.17,29.0,30.0,262.0,302.0,,,Woj. poznańskie,2,4815,,,,,,no unique place,,,,
 47,1.0,527.6,poznanski,rural,Kokoszyn,3.71,26.0,26.0,164.0,202.0,,,Woj. poznańskie,2,4816,,,,,,no unique place,,,,
 47,1.0,536.4,poznanski,rural,Kołata,8.38,33.0,39.0,411.0,407.0,,,Woj. poznańskie,2,4817,Q6435515,Kołata,POZNAŃSKI,52.5,17.1833,unique name,Q6435515,,4807912.1,3289699.1
-47,1.0,544.6,poznanski,rural,Komorniki,10.98,94.0,102.0,840.0,872.0,,,Woj. poznańskie,2,4818,Q985063,Komorniki,POZNAŃSKI,52.26667,16.7,unique name,Q985063,,4777660.8,3260701.9
+47,1.0,544.6,poznanski,rural,Komorniki,10.98,94.0,102.0,840.0,872.0,,,Woj. poznańskie,2,4818,,Komorniki,POZNAŃSKI,52.3358,16.80782,PRNG,places-poland:15134,Register point 375 m from the mapped 1921 namesake. Previous Wikidata match Q985063 was 10.6 km from this point.,4784263.9,3269047.4
 47,1.0,553.0,poznanski,rural,Konarzewo,6.5,74.0,84.0,625.0,598.0,,,Woj. poznańskie,2,4819,Q2540403,Konarzewo,POZNAŃSKI,52.33333,16.71667,unique name,Q2540403,,4778107.3,3268197.1
 47,1.0,561.2,poznanski,rural,Kotowo,2.46,51.0,84.0,544.0,635.0,,,Woj. poznańskie,2,4820,,,,,,no unique place,,,,
 47,1.0,569.8,poznanski,rural,Koziegłowy,8.87,24.0,38.0,219.0,327.0,,,Woj. poznańskie,2,4821,,Koziegłowy,POZNAŃSKI,52.44635,16.99016,PRNG,places-poland:16041,Unique register name in the district. Historical seat unverified.,4795443.3,3282476.8
@@ -7147,7 +7147,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 74,1.0,497.8,grudziadzki,rural,Piaski,10.4,34.0,65.0,358.0,461.0,,,Woj. pomorskie,2,7146,,Piaski,GRUDZIĄDZKI,53.41897,18.78551,PRNG,places-poland:25968,Unique register name in the district. Historical seat unverified.,4903514.1,3403241.1
 74,1.0,514.6,grudziadzki,rural,Pieńki Królewskie,1.23,12.0,11.0,69.0,99.0,,,Woj. pomorskie,2,7147,Q7193166,Pieńki Królewskie,GRUDZIĄDZKI,53.41666667,18.7,unique name,Q7193166,,4897907.2,3402302.3
 74,1.0,523.0,grudziadzki,rural,Plami ta *,5.78,32.0,34.0,337.0,375.0,,,Woj. pomorskie,2,7148,,,,,,no unique place,,,,
-74,1.0,531.2,grudziadzki,rural,Plesewo,5.71,59.0,59.0,344.0,349.0,,,Woj. pomorskie,2,7149,Q11819690,Plesewo,GRUDZIĄDZKI,53.53333333,19.01666667,unique name,Q11819690,,4917152.2,3417765.3
+74,1.0,531.2,grudziadzki,rural,Plesewo,5.71,59.0,59.0,344.0,349.0,,,Woj. pomorskie,2,7149,,Plesewo,GRUDZIĄDZKI,53.51996,19.15688,PRNG,places-poland:26562,Register point 184 m from the mapped 1921 namesake. Previous Wikidata match Q11819690 was 9.4 km from this point.,4926555.7,3417450.3
 74,1.0,539.3,grudziadzki,rural,Polskie Łopatki,4.11,33.0,35.0,192.0,214.0,,,Woj. pomorskie,2,7150,,,,,,no unique place,,,,
 74,1.0,548.0,grudziadzki,rural,Radzyn-Wieś,5.68,59.0,59.0,381.0,442.0,,,Woj. pomorskie,2,7151,,Radzyń-Wieś,GRUDZIĄDZKI,53.3515,18.90319,PRNG,places-poland:29186,Unique register name in the district. Historical seat unverified.,4912201.5,3396734.0
 74,1.0,556.1,grudziadzki,rural,Rogoźno,15.14,128.0,164.0,975.0,1013.0,,,Woj. pomorskie,2,7152,Q984807,Rogóźno,GRUDZIĄDZKI,53.53555556,18.92805556,unique name,Q984807,,4911297.4,3417285.2
@@ -9064,7 +9064,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 14,0.0,456.0,bialski,rural,Brzezinka,8.61,309.0,380.0,2920.0,3636.0,,,Woj. krakowskie,3,9063,Q995437,Brzezinka,BIALSKI (BIAŁA KRAKOWSKA),50.04237,19.1902,unique name,Q995437,,4977409.3,3033411.4
 14,0.0,464.2,bialski,rural,Buczkowice,6.54,349.0,464.0,2333.0,2928.0,,,Woj. krakowskie,3,9064,Q2723435,Buczkowice,BIALSKI (BIAŁA KRAKOWSKA),49.72858,19.06908,unique name,Q2723435,,4973056.9,2997655.8
 14,0.0,472.8,bialski,rural,Bujaków,6.5,163.0,186.0,1169.0,1389.0,,,Woj. krakowskie,3,9065,Q3958231,Bujaków,BIALSKI (BIAŁA KRAKOWSKA),49.85,19.18333333,unique name,Q3958231,,4979560.1,3012093.6
-14,0.0,481.0,bialski,rural,Bulowice,19.08,393.0,439.0,2463.0,2903.0,,,Woj. krakowskie,3,9066,Q2326321,Bulowice,BIALSKI (BIAŁA KRAKOWSKA),49.83333333,19.25,unique name,Q2326321,,4984541.8,3010853.0
+14,0.0,481.0,bialski,rural,Bulowice,19.08,393.0,439.0,2463.0,2903.0,,,Woj. krakowskie,3,9066,,Bulowice,BIALSKI (BIAŁA KRAKOWSKA),49.87759,19.27688,PRNG,places-poland:3661,Register point 859 m from the mapped 1921 namesake. Previous Wikidata match Q2326321 was 5.3 km from this point.,4985845.7,3015986.0
 14,0.0,489.2,bialski,rural,Bystra,8.47,151.0,229.0,1152.0,1570.0,,,Woj. krakowskie,3,9067,Q640109,Bystra,BIALSKI (BIAŁA KRAKOWSKA),49.759444444,19.059722222,unique name,Q640109,,4971971.3,3000983.5
 14,0.0,497.3,bialski,rural,Czaniec,17.27,437.0,455.0,2483.0,2972.0,,,Woj. krakowskie,3,9068,Q664930,Czaniec,BIALSKI (BIAŁA KRAKOWSKA),49.85027778,19.25277778,unique name,Q664930,,4984506.0,3012750.2
 14,0.0,505.5,bialski,rural,Dankowice,11.39,191.0,209.0,1423.0,1621.0,,,Woj. krakowskie,3,9069,Q3873002,Dankowice,BIALSKI (BIAŁA KRAKOWSKA),49.92972222,19.11027778,unique name,Q3873002,,4973268.2,3020250.2
@@ -10233,7 +10233,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 26,1.0,664.1,myslenicki,rural,Lipnik,17.59,215.0,216.0,1136.0,1251.0,,,Woj. krakowskie,3,10232,Q6556606,Lipnik,MYŚLENICKI,49.78333333,20.06666667,unique name,Q6556606,,5043468.7,3013048.6
 26,1.0,672.5,myslenicki,rural,Lubień,27.79,350.0,388.0,1969.0,2100.0,,,Woj. krakowskie,3,10233,Q738069,Lubień,MYŚLENICKI,49.716388888,19.976944444,unique name,Q738069,,5038070.5,3004780.4
 26,1.0,680.7,myslenicki,rural,Łęki >,4.25,83.0,87.0,420.0,491.0,,,Woj. krakowskie,3,10234,,,,,,no unique place,,,,
-26,1.0,688.8,myslenicki,rural,Łętownia,15.06,353.0,378.0,1797.0,1977.0,,,Woj. krakowskie,3,10235,Q8081382,Łętownia,MYŚLENICKI,49.8308,19.8703,unique name,Q8081382,,5028776.3,3016372.5
+26,1.0,688.8,myslenicki,rural,Łętownia,15.06,353.0,378.0,1797.0,1977.0,,,Woj. krakowskie,3,10235,,Łętownia,MYŚLENICKI,49.69738,19.87112,PRNG,places-poland:43567,Register point 8 m from the mapped 1921 namesake. Previous Wikidata match Q8081382 was 14.9 km from this point.,5030797.1,3001653.2
 27,0.0,297.4,myslenicki,rural,Łyczanka,2.42,62.0,52.0,338.0,329.0,,,Woj. krakowskie,3,10236,Q8081070,Łyczanka,MYŚLENICKI,49.92028,19.98207,unique name,Q8081070,,5035401.9,3027332.9
 27,0.0,305.5,myslenicki,rural,Mierzeń,2.85,49.0,54.0,260.0,298.0,,,Woj. krakowskie,3,10237,Q6843878,Mierzeń,MYŚLENICKI,49.8667,20.2,unique name,Q6843878,,5051699.5,3023568.3
 27,0.0,313.9,myslenicki,rural,Naprawa,13.75,221.0,260.0,1108.0,1251.0,,,Woj. krakowskie,3,10238,Q6965126,Naprawa,MYŚLENICKI,49.663333333,19.876944444,unique name,Q6965126,,5031713.7,2997951.5
@@ -10735,7 +10735,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 32,1.0,363.1,tarnowski,rural,Lubaszowa,3.46,83.0,88.0,463.0,497.0,,,Woj. krakowskie,3,10734,Q2186193,Lubaszowa,TARNOWSKI,49.85946,21.03727,unique name,Q2186193,,5111296.2,3031456.0
 32,1.0,371.3,tarnowski,rural,Lubinka,4.84,74.0,84.0,395.0,490.0,,,Woj. krakowskie,3,10735,Q11763070,Lubinka,TARNOWSKI,49.9,20.9,unique name,Q11763070,,5100892.3,3034452.7
 32,1.0,379.5,tarnowski,rural,Łęg ad Partyń,13.89,259.0,281.0,1368.0,1507.0,,,Woj. krakowskie,3,10736,,,,,,no unique place,,,,
-32,1.0,386.7,tarnowski,rural,Łękawica,15.71,293.0,311.0,1528.0,1532.0,,,Woj. krakowskie,3,10737,Q8081345,Łękawica,TARNOWSKI,49.86944444,21.05472222,unique name,Q8081345,,5112370.4,3032744.3
+32,1.0,386.7,tarnowski,rural,Łękawica,15.71,293.0,311.0,1528.0,1532.0,,,Woj. krakowskie,3,10737,,Łękawica,TARNOWSKI,49.96664,21.04977,PRNG,places-poland:43533,Register point 500 m from the mapped 1921 namesake. Previous Wikidata match Q8081345 was 10.8 km from this point.,5110416.7,3043399.4
 32,1.0,396.0,tarnowski,rural,Łękawka,6.22,102.0,106.0,537.0,586.0,,,Woj. krakowskie,3,10738,Q9395203,Łękawka,TARNOWSKI,49.9433,21.0306,unique name,Q9395203,,5109443.4,3040621.5
 32,1.0,404.2,tarnowski,rural,Łowczów,4.24,69.0,86.0,414.0,488.0,,,Woj. krakowskie,3,10739,Q8080791,Łowczów,TARNOWSKI,49.9167,21.0,unique name,Q8080791,,5107711.7,3037361.8
 32,1.0,412.4,tarnowski,rural,Łowczówek,5.68,74.0,100.0,487.0,620.0,,,Woj. krakowskie,3,10740,Q5830582,Łowczówek,TARNOWSKI,49.91667,20.98333,unique name,Q5830582,,5106530.2,3037179.6
@@ -11209,7 +11209,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 37,1.0,541.0,dobromilski,rural,Wola Korzeniecka,6.95,109.0,122.0,599.0,672.0,,,Woj. lwowskie,3,11208,,Wola Korzeniecka,DOBROMILSKI,49.6788,22.50028,PRNG,places-poland:39101,Unique register name in the district. Historical seat unverified.,5218311.2,3028417.7
 37,1.0,548.4,dobromilski,rural,Wolica,4.7,33.0,37.0,239.0,279.0,,,Woj. lwowskie,3,11209,,,,,,no unique place,,,,
 37,1.0,557.1,dobromilski,rural,Wołcza Dolna,10.4,167.0,191.0,907.0,1045.0,,,Woj. lwowskie,3,11210,Q4319265,Wołcza Dolna,DOBROMILSKI,49.571388888,22.900833333,unique name,Q4319265,,5248786.5,3021605.4
-37,1.0,564.3,dobromilski,rural,Žohatyn,13.39,189.0,203.0,1013.0,1064.0,,,Woj. lwowskie,3,11211,Q8083346,Żohatyn,DOBROMILSKI,49.6833,22.4667,unique name,Q8083346,,5215844.1,3028501.7
+37,1.0,564.3,dobromilski,rural,Žohatyn,13.39,189.0,203.0,1013.0,1064.0,,,Woj. lwowskie,3,11211,,Żohatyn,DOBROMILSKI,49.72803,22.34182,PRNG,places-poland:44445,Register point 389 m from the mapped 1921 namesake. Previous Wikidata match Q8083346 was 10.3 km from this point.,5206157.3,3031901.5
 37,1.0,609.6,drohobycki,towns,Drohobycz,27.67,2955.0,2735.0,26736.0,32622.0,,,Woj. lwowskie,3,11212,Q158821,Drohobycz,DROHOBYCKI,49.35,23.5,unique name,Q158821,,5295759.7,3005084.0
 37,1.0,618.0,drohobycki,towns,Borysław (wieś),72.52,3356.0,4228.0,35761.0,41683.0,,,Woj. lwowskie,3,11213,Q157525,Borysław,DROHOBYCKI,49.288055555,23.426666666,reviewed,Q157525,,5291764.3,2997318.3
 37,1.0,646.6,drohobycki,rural,Bilcze,58.81,403.0,444.0,1607.0,2359.0,,,Woj. lwowskie,3,11214,,,,,,no unique place,,,,
@@ -11714,7 +11714,7 @@ page,half,source_y,unit,section,name,area,bld21,bld31,pop21,pop31,marks,fix,voiv
 43,0.0,655.7,leski,rural,Berehy Dolne,15.17,164.0,191.0,1030.0,1322.0,,,Woj. lwowskie,3,11713,,,,,,no unique place,,,,
 43,0.0,663.9,leski,rural,Berehy Górne,31.05,100.0,110.0,527.0,707.0,,,Woj. lwowskie,3,11714,,,,,,no unique place,,,,
 43,0.0,672.0,leski,rural,Bereska,12.03,139.0,144.0,808.0,969.0,,,Woj. lwowskie,3,11715,,,,,,no unique place,,,,
-43,0.0,680.2,leski,rural,Bereźnica Niżna,4.61,37.0,38.0,221.0,243.0,,,Woj. lwowskie,3,11716,Q11687741,Bereżnica Niżna,LESKI,49.3531,22.3611,unique name,Q11687741,,5214406.5,2990925.7
+43,0.0,680.2,leski,rural,Bereźnica Niżna,4.61,37.0,38.0,221.0,243.0,,,Woj. lwowskie,3,11716,,Bereżnica Niżna,LESKI,49.41459,22.41095,PRNG,places-poland:954,Register point 475 m from the mapped 1921 namesake. Previous Wikidata match Q11687741 was 7.8 km from this point.,5216838.8,2998291.4
 43,0.0,688.1,leski,rural,Bereźnica Wyżna,8.18,76.0,90.0,493.0,568.0,,pop31 nan->568 (scan); ,Woj. lwowskie,3,11717,Q600290,Bereżnica Wyżna,LESKI,49.34984,22.3601,unique name,Q600290,,5214394.7,2990555.2
 43,0.0,704.7,leski,rural,Bezmichowa Dolina,5.18,97.0,98.0,501.0,620.0,,,Woj. lwowskie,3,11718,,,,,,no unique place,,,,
 43,0.0,721.2,leski,rural,Bezmichowa Górna,8.43,98.0,100.0,579.0,659.0,,,Woj. lwowskie,3,11719,,,,,,no unique place,,,,

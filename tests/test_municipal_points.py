@@ -22,6 +22,14 @@ class MunicipalPoints(unittest.TestCase):
         self.assertTrue(mapped[towns].equals(rows.pop31[towns].gt(0)))
         self.assertTrue(rows.loc[mapped & rows.qid.isna(),'status'].isin(['PRNG','GeoNames']).all())
         self.assertEqual(len(points[points.section.eq('city')]), 19)
+        register = points[points.section.eq('rural') & points.status.eq('PRNG')]
+        self.assertEqual((len(register),register.pop31.sum()), (650,748171))
+        self.assertTrue(register.reference.is_unique)
+        checks = pd.read_csv(OUT.parent.parent/'validation/municipal_prng.csv')
+        self.assertTrue(checks.index_row.is_unique)
+        self.assertFalse(checks.index_row.isin(register.index_row).any())
+        self.assertEqual(checks.set_index('index_row').qid.to_dict(),
+                         points.set_index('index_row').loc[checks.index_row,'qid'].to_dict())
         seats = points[points.section.eq('rural') & points.status.eq('GeoNames')]
         self.assertEqual((len(seats),seats.pop31.sum()), (170,578680))
         self.assertTrue(seats.reference.str.fullmatch(r'geonames:[0-9]+').all())

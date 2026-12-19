@@ -37,7 +37,24 @@ def add_seats(points):
             points.loc[i,'location_note'] = seat.note.replace('manual: nan','Manual placement')
 
 
-def locate():
+def add_register(points):
+    links = pd.read_csv(ROOT/'config/municipal_prng.csv')
+    if links.record.duplicated().any() or links.index_row.duplicated().any():
+        raise ValueError('Duplicate rural register claim')
+    for link in links.itertuples():
+        i = link.index_row-1
+        row = points.loc[i]
+        if (row.section != 'rural' or row.status != 'no unique place'
+                or row.unit != link.unit or row['name'] != link.name
+                or key(link.modern) != row.nk or len(row.nk)<5
+                or key(link.district.split(' (')[0]) != link.unit):
+            raise ValueError(f'Check rural register link {link.index_row}')
+        points.loc[i,['reference','modern','lat','lon','powiat','status']] = [
+            link.record,link.modern,link.lat,link.lon,link.district,'PRNG']
+        points.loc[i,'location_note'] = 'Unique register name in the district. Historical seat unverified.'
+
+
+def locate(include_register=True):
     index = pd.concat([pd.read_csv(DATA/f'gmin1931/gminy_cz{i}.csv').assign(part=i)
                        for i in (1,2,3)],ignore_index=True)
     index.rename(columns={'y':'source_y'},inplace=True)
@@ -100,6 +117,8 @@ def locate():
             place.reference,place.modern,place.lat,place.lon,place.powiat]
         points.loc[i,'status'] = 'GeoNames' if place.reference.startswith('geonames:') else 'PRNG'
     add_seats(points)
+    if include_register:
+        add_register(points)
     points['x'],points['y'] = Transformer.from_crs(4326,3035,always_xy=True).transform(points.lon,points.lat)
     return points.drop(columns=['duplicates','unit_key','nk','vk']).round({'x':1,'y':1})
 

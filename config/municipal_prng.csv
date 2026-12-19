@@ -1,0 +1,651 @@
+index_row,unit,name,record,modern,lat,lon,district
+63,grojecki,Rykały,places-poland:30633,Rykały,51.69351,20.81635,GRÓJECKI
+64,grojecki,Wągrodno,places-poland:40463,Wągrodno,51.95783,21.02702,GRÓJECKI
+69,kutnowski,Dąbrowice,places-poland:7488,Dąbrowice,52.31543,19.08473,KUTNOWSKI
+78,kutnowski,Sójki,places-poland:35511,Sójki,52.28078,19.39352,KUTNOWSKI
+92,lipnowski,Nowogród,places-poland:23651,Nowogród,53.0606,19.03536,LIPNOWSKI
+142,mlawski,Mława,places-poland:22138,Mława,53.11228,20.38373,MŁAWSKI
+152,mlawski,Zieluń,places-poland:42226,Zieluń,53.17794,19.85709,MŁAWSKI
+167,nieszawski,Ruszkowo,places-poland:30425,Ruszkowo,52.42594,18.42665,NIESZAWSKI
+169,nieszawski,Służewo,places-poland:35860,Służewo,52.85619,18.64554,NIESZAWSKI
+219,pultuski,Kozłowo,places-poland:16108,Kozłowo,52.76372,20.9576,PUŁTUSKI
+249,rawski,Inowłódz,places-poland:11451,Inowłódz,51.52573,20.22321,RAWSKI (RAWA MAZOWIECKA)
+263,rypinski,Okalewo,places-poland:24240,Okalewo,53.05786,19.6101,RYPIŃSKI
+265,rypinski,Płonne,places-poland:28811,Płonne,53.12292,19.16969,RYPIŃSKI
+266,rypinski,Pręczki,places-poland:28411,Pręczki,53.017,19.41888,RYPIŃSKI
+269,rypinski,Sokołowo,places-poland:32599,Sokołowo,53.08788,19.09968,RYPIŃSKI
+350,wloclawski,Dobiegniewo,places-poland:6200,Dobiegniewo,52.61606,19.31697,WŁOCŁAWSKI
+357,wloclawski,Przedecz,places-poland:27967,Przedecz,52.33388,18.89895,WŁOCŁAWSKI
+396,kaliski,Pamięcin,places-poland:25475,Pamięcin,51.82963,18.05411,KALISKI
+400,kaliski,Zbiersk,places-poland:41866,Zbiersk,51.95497,18.11595,KALISKI
+401,kaliski,Zborów,places-poland:41895,Zborów,51.84849,18.19927,KALISKI
+441,koninski,Oleśnica,places-poland:24375,Oleśnica,52.16726,17.92303,KONIŃSKI
+445,koninski,Rzgów,places-poland:30836,Rzgów,52.15346,18.05027,KONIŃSKI
+471,laski,Wodzierady,places-poland:38820,Wodzierady,51.71802,19.15124,ŁASKI
+478,leczycki,Dalików,places-poland:6016,Dalików,51.88266,19.10192,ŁĘCZYCKI
+480,leczycki,Grabów,places-poland:9687,Grabów,52.1278,19.01316,ŁĘCZYCKI
+483,leczycki,Piaskowice,places-poland:25985,Piaskowice,51.94629,19.22521,ŁĘCZYCKI
+488,leczycki,Tkaczew,places-poland:36190,Tkaczew,52.00698,19.19831,ŁĘCZYCKI
+518,piotrkowski,Bujny Szlacheckie,places-poland:3550,Bujny Szlacheckie,51.46638,19.28408,PIOTRKOWSKI
+549,radomszczanski,Koniecpol,places-poland:15259,Koniecpol,50.7729,19.67702,RADOMSZCZAŃSKI
+585,sieradzki,Zadzim,places-poland:40915,Zadzim,51.7759,18.84993,SIERADZKI
+608,turecki,Wola Świniecka,places-poland:39342,Wola Świniecka,52.02654,18.95818,TURECKI
+631,wielunski,Siemkowice,places-poland:31641,Siemkowice,51.2033,18.90144,WIELUŃSKI
+633,wielunski,Skrzynki,places-poland:32180,Skrzynki,51.47718,18.14809,WIELUŃSKI
+635,wielunski,Sokolniki,places-poland:32566,Sokolniki,51.30761,18.34154,WIELUŃSKI
+654,czestochowski,Kamienica Polska,places-poland:13447,Kamienica Polska,50.67951,19.14825,CZĘSTOCHOWSKI
+672,czestochowski,Złoty Potok,places-poland:42569,Złoty Potok,50.7061,19.43707,CZĘSTOCHOWSKI
+685,ilzecki,Pawłowice,places-poland:25746,Pawłowice,51.0712,21.74657,IŁŻECKI
+693,ilzecki,Tarczek,places-poland:35927,Tarczek,50.94267,21.00925,IŁŻECKI
+706,jedrzejowski,Sobków,places-poland:32479,Sobków,50.69906,20.45489,JĘDRZEJOWSKI
+707,jedrzejowski,Węgleszyn,places-poland:40524,Węgleszyn,50.75248,20.16714,JĘDRZEJOWSKI
+717,kielecki,Dyminy,places-poland:6958,Dyminy,50.8098,20.65189,KIELECKI
+724,kielecki,Piekoszów,places-poland:26073,Piekoszów,50.88167,20.46595,KIELECKI
+725,kielecki,Samson ów,places-poland:31207,Samsonów,50.99128,20.61569,KIELECKI
+729,kielecki,Szczecno,places-poland:34944,Szczecno,50.73188,20.76787,KIELECKI
+750,konecki,Skotniki,places-poland:32091,Skotniki,51.20152,19.93458,KONECKI
+770,kozienicki,Suskowola,places-poland:34666,Suskowola,51.45911,21.47812,KOZIENICKI
+788,miechowski,Luborzyca,places-poland:19341,Luborzyca,50.13689,20.10799,MIECHOWSKI
+804,olkuski,Cianowice,places-poland:4967,Cianowice,50.19957,19.87287,OLKUSKI
+858,opoczynski,Skrzyńsko,places-poland:32200,Skrzyńsko,51.37494,20.64915,OPOCZYŃSKI
+910,radomski,Wolanów,places-poland:39362,Wolanów,51.37926,20.97644,RADOMSKI
+912,radomski,Zalesice,places-poland:41235,Zalesice,51.26107,21.1322,RADOMSKI
+948,stopnicki,Radzanów,places-poland:29116,Radzanów,50.42697,20.7528,STOPNICKI
+950,stopnicki,Szaniec,places-poland:34863,Szaniec,50.51909,20.68734,STOPNICKI
+969,wloszczowski,Rokitno,places-poland:29734,Rokitno,50.5836,19.78083,WŁOSZCZOWSKI
+970,wloszczowski,Secemin,places-poland:31329,Secemin,50.76815,19.83725,WŁOSZCZOWSKI
+971,wloszczowski,Słupia,places-poland:35822,Słupia,50.60452,19.96738,WŁOSZCZOWSKI
+985,zawiercianski,Rudnik Wielki,places-poland:30244,Rudnik Wielki,50.66222,19.09244,ZAWIERCIAŃSKI
+987,zawiercianski,Włodowice,places-poland:40671,Włodowice,50.55216,19.45035,ZAWIERCIAŃSKI
+1003,bialski,Piszczac,places-poland:26447,Piszczac,51.981,23.37601,BIALSKI (BIAŁA PODLASKA)
+1004,bialski,Rokitno,places-poland:29727,Rokitno,52.12159,23.29107,BIALSKI (BIAŁA PODLASKA)
+1031,chelmski,Olchowiec,places-poland:24331,Olchowiec,51.24407,23.2777,CHEŁMSKI
+1037,chelmski,Świerże,places-poland:43917,Świerże,51.21683,23.73564,CHEŁMSKI
+1038,chelmski,Turka,places-poland:36830,Turka,51.13545,23.79801,CHEŁMSKI
+1050,garwolinski,Osieck,places-poland:24783,Osieck,51.96648,21.42159,GARWOLIŃSKI
+1061,garwolinski,Wola Rębkowska,places-poland:39244,Wola Rębkowska,51.90514,21.55584,GARWOLIŃSKI
+1070,hrubieszowski,Kryłów,places-poland:16816,Kryłów,50.68473,24.05411,HRUBIESZOWSKI
+1122,lubartowski,Samoklęski,places-poland:31188,Samoklęski,51.45579,22.42099,LUBARTOWSKI
+1233,sokolowski,Repki,places-poland:29495,Repki,52.38512,22.39046,SOKOŁOWSKI
+1247,tomaszowski,Rachanie,places-poland:28880,Rachanie,50.53878,23.54509,TOMASZOWSKI
+1264,wegrowski,Stoczek,places-poland:33877,Stoczek,52.54384,21.90055,WĘGROWSKI
+1265,wegrowski,Wyszków,places-poland:40049,Wyszków,52.30585,22.00554,WĘGROWSKI
+1333,bialostocki,Zawyki,places-poland:41787,Zawyki,52.91977,23.01096,BIAŁOSTOCKI
+1357,bielski,Radziwiłłówka,places-poland:29171,Radziwiłłówka,52.37157,23.0368,BIELSKI (BIELSK PODLASKI)
+1363,bielski,Wyszki,places-poland:40043,Wyszki,52.84125,22.98183,BIELSKI (BIELSK PODLASKI)
+1452,sokolski,Nowy Dwór,places-poland:23771,Nowy Dwór,53.63252,23.5427,SOKÓLSKI
+1454,sokolski,Sidra,places-poland:31436,Sidra,53.55263,23.44962,SOKÓLSKI
+1459,sokolski,Zalesie,places-poland:41242,Zalesie,53.55539,23.54541,SOKÓLSKI
+1492,szczuczynski,Wąsosz,places-poland:40483,Wąsosz,53.52079,22.31772,SZCZUCZYŃSKI (WOJ. BIAŁOSTOCKIE)
+1508,wolkowyski,Tarnopol,places-poland:35994,Tarnopol,52.90649,23.77661,WOŁKOWYSKI
+1984,bydgoski,Glinki ,places-poland:8794,Glinki,53.383,18.00772,BYDGOSKI
+2026,bydgoski,Okolę,places-poland:24252,Okole,53.28956,17.95239,BYDGOSKI
+2042,bydgoski,Przyłubie,places-poland:28358,Przyłubie,53.0562,18.31189,BYDGOSKI
+2044,bydgoski,Samociążek,places-poland:31185,Samociążek,53.27955,17.96813,BYDGOSKI
+2045,bydgoski,Samsieczno,places-poland:31204,Samsieczno,53.21918,17.71209,BYDGOSKI
+2053,bydgoski,Starydwór,places-poland:33513,Stary Dwór,53.30511,17.92298,BYDGOSKI
+2057,bydgoski,Ślesin,places-poland:43648,Ślesin,53.16495,17.70312,BYDGOSKI
+2058,bydgoski,Tryszczyn,places-poland:36483,Tryszczyn,53.22663,17.92373,BYDGOSKI
+2062,bydgoski,Ugoda,places-poland:37163,Ugoda,53.19438,17.7595,BYDGOSKI
+2066,bydgoski,Więzowno,places-poland:38745,Więzowno,53.30514,17.88467,BYDGOSKI
+2070,bydgoski,Włóki,places-poland:40718,Włóki,53.24906,18.19668,BYDGOSKI
+2073,bydgoski,Wudzynek,places-poland:39684,Wudzynek,53.32354,18.10416,BYDGOSKI
+2074,bydgoski,Wypaleniska,places-poland:39888,Wypaleniska,53.0618,18.14826,BYDGOSKI
+2080,bydgoski,Zławieś,places-poland:42500,Zła Wieś,53.23909,18.23506,BYDGOSKI
+2134,chodzieski,Byszki,places-poland:3815,Byszki,53.08751,16.76421,CHODZIESKI
+2156,chodzieski,Lipiny,places-poland:18834,Lipiny,52.9722,17.177,CHODZIESKI
+2166,chodzieski,Nowawieś Wyszyńska,places-poland:23249,Nowa Wieś Wyszyńska,52.86791,16.88629,CHODZIESKI
+2169,chodzieski,Podanin,places-poland:26682,Podanin,52.95242,16.94378,CHODZIESKI
+2171,chodzieski,Popielno,places-poland:27373,Popielno,52.83858,16.99746,CHODZIESKI
+2172,chodzieski,Prawomyśl,places-poland:27768,Prawomyśl,53.08172,16.94608,CHODZIESKI
+2174,chodzieski,Raczyn,places-poland:28928,Raczyn,53.03749,17.03978,CHODZIESKI
+2181,chodzieski,Sokołowo-Budzyńskie,places-poland:32604,Sokołowo Budzyńskie,52.84479,16.94054,CHODZIESKI
+2183,chodzieski,Stróżewo,places-poland:34287,Stróżewo,52.93181,16.90699,CHODZIESKI
+2184,chodzieski,Strzelczyki,places-poland:34185,Strzelczyki,53.03213,17.03551,CHODZIESKI
+2185,chodzieski,Strzelęcin,places-poland:34202,Strzelęcin,53.01781,16.94486,CHODZIESKI
+2188,chodzieski,Swoboda,places-poland:34739,Swoboda,53.04341,17.25007,CHODZIESKI
+2189,chodzieski,Sypniewo,places-poland:34804,Sypniewo,52.93678,17.07617,CHODZIESKI
+2191,chodzieski,Szamoty,places-poland:34859,Szamoty,53.03785,17.14994,CHODZIESKI
+2195,chodzieski,Wymysław,places-poland:39842,Wymysław,53.02106,16.98327,CHODZIESKI
+2196,chodzieski,Wyszynki,places-poland:40077,Wyszynki,52.88358,16.81425,CHODZIESKI
+2236,czarnkowski,Ciszkowo,places-poland:5259,Ciszkowo,52.87506,16.44779,CZARNKOWSKI
+2264,czarnkowski,Osuch,places-poland:25199,Osuch,52.92177,16.58071,CZARNKOWSKI
+2277,czarnkowski,Wrzeszczyna,places-poland:39587,Wrzeszczyna,52.87703,16.23907,CZARNKOWSKI
+2301,gnieznienski,Anastazewo,places-poland:217,Anastazewo,52.45821,18.03531,GNIEŹNIEŃSKI
+2389,gnieznienski,Osiniec,places-poland:24869,Osiniec,52.51207,17.63898,GNIEŹNIEŃSKI
+2394,gnieznienski,Piaski,places-poland:25945,Piaski,52.48522,17.76505,GNIEŹNIEŃSKI
+2397,gnieznienski,Polanowo,places-poland:27154,Polanowo,52.39625,17.92943,GNIEŹNIEŃSKI
+2580,gostynski,Ostrowo,places-poland:25056,Ostrowo,51.91756,17.03487,GOSTYŃSKI
+2593,gostynski,Sarbinowo,places-poland:31258,Sarbinowo,51.72535,16.89004,GOSTYŃSKI
+2596,gostynski,Sikorzyn,places-poland:31816,Sikorzyn,51.83325,16.97814,GOSTYŃSKI
+2598,gostynski,Smogorzewo,places-poland:32310,Smogorzewo,51.91247,17.08679,GOSTYŃSKI
+2606,gostynski,Smiłowo,places-poland:43719,Śmiłowo,51.7758,16.81584,GOSTYŃSKI
+2607,gostynski,Wilkonice,places-poland:38409,Wilkonice,51.7229,17.09562,GOSTYŃSKI
+2608,gostynski,Wycisłowo,places-poland:39711,Wycisłowo,51.93235,17.17055,GOSTYŃSKI
+2610,gostynski,Zalesie,places-poland:41281,Zalesie,51.88681,17.16849,GOSTYŃSKI
+2614,gostynski,Żytowiecko,places-poland:44614,Żytowiecko,51.8063,16.93314,GOSTYŃSKI
+2695,inowroclawski,Dziewa,places-poland:7162,Dziewa,52.73073,18.45432,INOWROCŁAWSKI
+2703,inowroclawski,Jacewo,places-poland:11647,Jacewo,52.79769,18.29799,INOWROCŁAWSKI
+2739,inowroclawski,Ośniszczewko,places-poland:25354,Ośniszczewko,52.81734,18.50702,INOWROCŁAWSKI
+2741,inowroclawski,Perkowo,places-poland:25851,Perkowo,52.89437,18.46643,INOWROCŁAWSKI
+2761,inowroclawski,Szadłowice,places-poland:34835,Szadłowice,52.84542,18.33495,INOWROCŁAWSKI
+2763,inowroclawski,Szpital,places-poland:35294,Szpital,52.82222,18.44815,INOWROCŁAWSKI
+2766,inowroclawski,Tuczno,places-poland:36774,Tuczno,52.8606,18.1378,INOWROCŁAWSKI
+2768,inowroclawski,Wielowieś,places-poland:37998,Wielowieś,52.88373,18.37526,INOWROCŁAWSKI
+2772,inowroclawski,Zajezierze,places-poland:41065,Zajezierze,52.9166,18.44109,INOWROCŁAWSKI
+2878,jarocinski,Boguszynek,places-poland:1912,Boguszynek,52.07638,17.31328,JAROCIŃSKI
+2887,jarocinski,Cerek wica Nowa,places-poland:4169,Cerekwica Nowa,51.92533,17.32807,JAROCIŃSKI
+2959,jarocinski,Popówek,places-poland:27431,Popówek,51.82338,18.00058,JAROCIŃSKI
+2961,jarocinski,Prusinów,places-poland:27869,Prusinów,52.03602,17.69912,JAROCIŃSKI
+2962,jarocinski,Prusy,places-poland:27884,Prusy,51.91867,17.55079,JAROCIŃSKI
+2966,jarocinski,Raszewy,places-poland:29312,Raszewy,52.08292,17.60151,JAROCIŃSKI
+2968,jarocinski,Rokutów,places-poland:29750,Rokutów,51.92289,17.92326,JAROCIŃSKI
+2972,jarocinski,Sierszew,places-poland:31767,Sierszew,51.99608,17.70155,JAROCIŃSKI
+2978,jarocinski,Strzydzew,places-poland:34238,Strzydzew,51.95862,17.71275,JAROCIŃSKI
+2982,jarocinski,Suchorzewko,places-poland:34475,Suchorzewko,51.89512,17.37696,JAROCIŃSKI
+2987,jarocinski,Tursko,places-poland:36873,Tursko,51.87819,17.9343,JAROCIŃSKI
+2993,jarocinski,Witaszyce,places-poland:38602,Witaszyce,51.94111,17.55875,JAROCIŃSKI
+2996,jarocinski,Wola Duchowna,places-poland:39039,Wola Duchowna,51.93863,17.76021,JAROCIŃSKI
+2998,jarocinski,Wolica Kozia,places-poland:39399,Wolica Kozia,52.08731,17.45009,JAROCIŃSKI
+3010,jarocinski,Żerniki,places-poland:44392,Żerniki,52.06746,17.6673,JAROCIŃSKI
+3194,kepinski,Przedborów,places-poland:27963,Przedborów,51.49725,18.00558,KĘPIŃSKI
+3197,kepinski,Raków,places-poland:29275,Raków,51.18913,18.09631,KĘPIŃSKI
+3199,kepinski,Rogaszyce,places-poland:29586,Rogaszyce,51.38664,17.95289,KĘPIŃSKI
+3200,kepinski,Rojów,places-poland:29703,Rojów,51.41397,17.89219,KĘPIŃSKI
+3203,kepinski,Sadogóra,places-poland:31083,Sadogóra,51.13492,17.90543,KĘPIŃSKI
+3206,kepinski,Siemianice,places-poland:31607,Siemianice,51.17961,18.14319,KĘPIŃSKI
+3207,kepinski,Skarydzew,places-poland:31957,Skarydzew,51.43054,18.16855,KĘPIŃSKI
+3216,kepinski,Szklarka Myślniewska,places-poland:35204,Szklarka Myślniewska,51.43857,17.83209,KĘPIŃSKI
+3219,kepinski,Teklinów,places-poland:36098,Teklinów,51.32478,18.1209,KĘPIŃSKI
+3221,kepinski,Tonią,places-poland:36300,Tonia,51.39374,18.19228,KĘPIŃSKI
+3222,kepinski,Torzeniec,places-poland:36365,Torzeniec,51.386,18.10144,KĘPIŃSKI
+3223,kepinski,Trebaczów,places-poland:36737,Trębaczów,51.21571,17.80261,KĘPIŃSKI
+3224,kepinski,Trzcinica,places-poland:36533,Trzcinica,51.16942,18.00795,KĘPIŃSKI
+3225,kepinski,Trzebień *,places-poland:36602,Trzebień,51.23216,18.12133,KĘPIŃSKI
+3226,kepinski,Turkowy,places-poland:36835,Turkowy,51.28127,17.83347,KĘPIŃSKI
+3229,kepinski,Wodziczna,places-poland:38818,Wodziczna,51.14693,18.02809,KĘPIŃSKI
+3230,kepinski,Wyszanów,places-poland:40036,Wyszanów,51.35694,18.16194,KĘPIŃSKI
+3231,kepinski,Zajączki,places-poland:41076,Zajączki,51.45401,17.96933,KĘPIŃSKI
+3339,koscianski,Drożdżyce,places-poland:6672,Drożdżyce,52.18418,16.60585,KOŚCIAŃSKI
+3389,koscianski,Machcin,places-poland:19586,Machcin,51.96222,16.43745,KOŚCIAŃSKI
+3421,koscianski,Rąbin,places-poland:30987,Rąbiń,52.04428,16.87131,KOŚCIAŃSKI
+3450,koscianski,Widziszewo,places-poland:37835,Widziszewo,52.03845,16.60346,KOŚCIAŃSKI
+3458,koscianski,Wydorowo,places-poland:39731,Wydorowo,51.97145,16.54093,KOŚCIAŃSKI
+3460,koscianski,Wyskoć,places-poland:39938,Wyskoć,52.04986,16.78373,KOŚCIAŃSKI
+3461,koscianski,Zadory,places-poland:40905,Zadory,52.1772,16.66357,KOŚCIAŃSKI
+3464,koscianski,Zielęcin,places-poland:42231,Zielęcin,52.17227,16.38329,KOŚCIAŃSKI
+3468,koscianski,Żegrówko,places-poland:44281,Żegrówko,52.04416,16.4646,KOŚCIAŃSKI
+3585,krotoszynski,Długołęka,places-poland:7946,Długołęka,51.69258,17.21414,KROTOSZYŃSKI
+3632,krotoszynski,Osusz,places-poland:25205,Osusz,51.70027,17.39946,KROTOSZYŃSKI
+3638,krotoszynski,Rojew,places-poland:29695,Rojew,51.71356,17.32705,KROTOSZYŃSKI
+3650,krotoszynski,Smoszew,places-poland:32386,Smoszew,51.67107,17.49595,KROTOSZYŃSKI
+3663,krotoszynski,Unisław,places-poland:37300,Unisław,51.77145,17.36887,KROTOSZYŃSKI
+3664,krotoszynski,Walerianów,places-poland:37469,Walerianów,51.85451,17.30861,KROTOSZYŃSKI
+3667,krotoszynski,Wolenice,places-poland:39368,Wolenice,51.76365,17.4405,KROTOSZYŃSKI
+3670,krotoszynski,Wyrębin,places-poland:39921,Wyrębin,51.86491,17.36306,KROTOSZYŃSKI
+3671,krotoszynski,Wziąchów,places-poland:40113,Wziąchów,51.79142,17.27831,KROTOSZYŃSKI
+3763,leszczynski,Nowawieś,places-poland:23148,Nowa Wieś,51.83739,16.68315,LESZCZYŃSKI
+3764,leszczynski,Ogrody,places-poland:24212,Ogrody,51.83836,16.47647,LESZCZYŃSKI
+3765,leszczynski,Oporowo,places-poland:24617,Oporowo,51.81689,16.85014,LESZCZYŃSKI
+3766,leszczynski,Oporówko,places-poland:24622,Oporówko,51.8175,16.82744,LESZCZYŃSKI
+3771,leszczynski,Przybin,places-poland:28125,Przybiń,51.80885,16.72937,LESZCZYŃSKI
+3774,leszczynski,Rojęczyn,places-poland:29704,Rojęczyn,51.73797,16.70383,LESZCZYŃSKI
+3778,leszczynski,Swierczyna,places-poland:43863,Świerczyna,51.91871,16.75649,LESZCZYŃSKI
+3782,leszczynski,Tworzanice,places-poland:36978,Tworzanice,51.81514,16.70595,LESZCZYŃSKI
+3785,leszczynski,Wilkowice,places-poland:38420,Wilkowice,51.88629,16.53654,LESZCZYŃSKI
+3789,leszczynski,Wolkowo,places-poland:39414,Wolkowo,51.92442,16.64123,LESZCZYŃSKI
+3790,leszczynski,Wyciążkowo,places-poland:39712,Wyciążkowo,51.90336,16.62364,LESZCZYŃSKI
+3793,leszczynski,Zbarzewo,places-poland:41854,Zbarzewo,51.87545,16.37424,LESZCZYŃSKI
+3888,miedzychodzki,Skrzydlewo,places-poland:32154,Skrzydlewo,52.55554,15.9259,MIĘDZYCHODZKI
+3895,miedzychodzki,Tuczępy,places-poland:36778,Tuczępy,52.53127,16.00166,MIĘDZYCHODZKI
+3900,miedzychodzki,Zatom Stary,places-poland:41612,Zatom Stary,52.63297,15.96921,MIĘDZYCHODZKI
+3941,mogilenski,Bieślin,places-poland:1514,Bieślin,52.52256,17.84437,MOGILEŃSKI
+3987,mogilenski,Kicko,places-poland:14187,Kicko,52.60897,18.39743,MOGILEŃSKI
+4030,mogilenski,Orpikowo,places-poland:24671,Orpikowo,52.58373,18.39288,MOGILEŃSKI
+4039,mogilenski,Papros,places-poland:25512,Papros,52.70957,18.48083,MOGILEŃSKI
+4045,mogilenski,Piecki,places-poland:26023,Piecki,52.67919,18.40299,MOGILEŃSKI
+4056,mogilenski,Rękawczynek,places-poland:31036,Rękawczynek,52.52982,18.00303,MOGILEŃSKI
+4062,mogilenski,Rzepowo,places-poland:30806,Rzepowo,52.64882,18.32466,MOGILEŃSKI
+4076,mogilenski,Sokolniki,places-poland:32567,Sokolniki,52.64665,18.26558,MOGILEŃSKI
+4079,mogilenski,Strzelce,places-poland:34168,Strzelce,52.67655,18.10147,MOGILEŃSKI
+4085,mogilenski,Szerzawy,places-poland:35165,Szerzawy,52.68433,17.91566,MOGILEŃSKI
+4093,mogilenski,Witowice,places-poland:38667,Witowice,52.58666,18.42413,MOGILEŃSKI
+4100,mogilenski,Wróble,places-poland:39627,Wróble,52.69366,18.39562,MOGILEŃSKI
+4101,mogilenski,Wszedzień,places-poland:39670,Wszedzień,52.70122,17.95335,MOGILEŃSKI
+4108,mogilenski,Zbytowo,places-poland:41939,Zbytowo,52.59982,18.09119,MOGILEŃSKI
+4239,nowotomyski,Dąbrowa Nowa,places-poland:7433,Dąbrowa Nowa,52.33618,16.31582,NOWOTOMYSKI
+4301,nowotomyski,Ptaszkowo,places-poland:28494,Ptaszkowo,52.2259,16.43827,NOWOTOMYSKI
+4311,nowotomyski,Słocin,places-poland:35692,Słocin,52.25624,16.35191,NOWOTOMYSKI
+4314,nowotomyski,Staryfolwark,places-poland:33520,Stary Folwark,52.37619,15.92189,NOWOTOMYSKI
+4324,nowotomyski,Śliwno,places-poland:43673,Śliwno,52.4096,16.3794,NOWOTOMYSKI
+4327,nowotomyski,Troszczyn,places-poland:36435,Troszczyn,52.28201,16.4211,NOWOTOMYSKI
+4341,nowotomyski,Wysoczka,places-poland:39952,Wysoczka,52.37893,16.53316,NOWOTOMYSKI
+4345,nowotomyski,Zawada,places-poland:41652,Zawada,52.41964,15.97874,NOWOTOMYSKI
+4346,nowotomyski,Zdrój,places-poland:41982,Zdrój,52.22308,16.33278,NOWOTOMYSKI
+4350,nowotomyski,Żegowo,places-poland:44279,Żegowo,52.37912,16.53755,NOWOTOMYSKI
+4408,obornicki,Boduszewo,places-poland:1777,Boduszewo,52.57505,17.05295,OBORNICKI
+4425,obornicki,Głęboczek,places-poland:10919,Głęboczek,52.57281,17.10592,OBORNICKI
+4431,obornicki,Huciska,places-poland:11217,Huciska,52.55207,17.08067,OBORNICKI
+4447,obornicki,Ludomicko,places-poland:19419,Ludomicko,52.75304,16.753,OBORNICKI
+4448,obornicki,Ludomy,places-poland:19421,Ludomy,52.75609,16.8195,OBORNICKI
+4459,obornicki,Nowakowo,places-poland:23294,Nowakowo,52.60994,16.70274,OBORNICKI
+4462,obornicki,Osowo Nowe,places-poland:24955,Osowo Nowe,52.62994,16.64161,OBORNICKI
+4469,obornicki,Pławno,places-poland:28757,Pławno,52.52902,17.07174,OBORNICKI
+4480,obornicki,Rożnowice,places-poland:30060,Rożnowice,52.7008,16.87089,OBORNICKI
+4481,obornicki,Rożnowo,places-poland:30061,Rożnowo,52.67941,16.86904,OBORNICKI
+4485,obornicki,Słomowo,places-poland:35725,Słomowo,52.68597,16.95245,OBORNICKI
+4487,obornicki,Starczanowo,places-poland:33182,Starczanowo,52.60934,16.95371,OBORNICKI
+4489,obornicki,Stobnica,places-poland:33856,Stobnica,52.70497,16.60782,OBORNICKI
+4490,obornicki,Stobnicko,places-poland:33859,Stobnicko,52.71582,16.56285,OBORNICKI
+4491,obornicki,Studzieniec,places-poland:34341,Studzieniec,52.69915,17.02552,OBORNICKI
+4493,obornicki,Szczytno,places-poland:35105,Szczytno,52.68587,16.92836,OBORNICKI
+4495,obornicki,Tarnowo,places-poland:36013,Tarnowo,52.81667,16.98088,OBORNICKI
+4496,obornicki,Tarnówko,places-poland:36046,Tarnówko,52.77506,16.59512,OBORNICKI
+4497,obornicki,Tłukawy,places-poland:37114,Tłukawy,52.83555,16.84574,OBORNICKI
+4499,obornicki,Uchorowo,places-poland:37139,Uchorowo,52.63684,16.94596,OBORNICKI
+4501,obornicki,Uścikowo,places-poland:37396,Uścikowo,52.64309,16.75695,OBORNICKI
+4503,obornicki,Wiardunki,places-poland:37776,Wiardunki,52.77258,16.8797,OBORNICKI
+4505,obornicki,Wojnówko,places-poland:38945,Wojnówko,52.63674,17.07262,OBORNICKI
+4507,obornicki,Zawady,places-poland:41691,Zawady,52.82139,16.86058,OBORNICKI
+4509,obornicki,Zielonka,places-poland:42207,Zielonka,52.55509,17.11157,OBORNICKI
+4512,obornicki,zukowo,places-poland:44485,Żukowo,52.61615,16.72322,OBORNICKI
+4610,ostrowski,Kąty Śląskie,places-poland:17882,Kąty Śląskie,51.40797,17.68952,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4613,ostrowski,Konradów,places-poland:15335,Konradów,51.44448,17.55291,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4640,ostrowski,Przygodziczki,places-poland:28217,Przygodziczki,51.55176,17.92189,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4644,ostrowski,Raduchów,places-poland:29074,Raduchów,51.57946,18.16081,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4653,ostrowski,Słaborowice,places-poland:35609,Słaborowice,51.72009,17.85201,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4665,ostrowski,Świeca,places-poland:43829,Świeca,51.537,17.69849,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4669,ostrowski,Topola Wielka,places-poland:36324,Topola Wielka,51.59665,17.76053,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4676,ostrowski,Wtórek,places-poland:39681,Wtórek,51.63825,17.88715,OSTROWSKI (OSTRÓW WIELKOPOLSKI)
+4781,poznanski,Dymaczewo Nowe,places-poland:6953,Dymaczewo Nowe,52.22922,16.75547,POZNAŃSKI
+4782,poznanski,Dymaczewo Stare,places-poland:6954,Dymaczewo Stare,52.23,16.77628,POZNAŃSKI
+4821,poznanski,Koziegłowy,places-poland:16041,Koziegłowy,52.44635,16.99016,POZNAŃSKI
+4848,poznanski,Nowagórka,places-poland:23008,Nowa Górka,52.44443,17.30475,POZNAŃSKI
+4863,poznanski,Potasze,places-poland:27585,Potasze,52.52254,17.01894,POZNAŃSKI
+4864,poznanski,Promienko,places-poland:27799,Promienko,52.46018,17.21238,POZNAŃSKI
+4874,poznanski,Rogierówko,places-poland:29603,Rogierówko,52.47775,16.75259,POZNAŃSKI
+4875,poznanski,Rosnówko,places-poland:29831,Rosnówko,52.30134,16.76529,POZNAŃSKI
+4887,poznanski,Srocko Małe,places-poland:32851,Srocko Małe,52.24302,16.66264,POZNAŃSKI
+4888,poznanski,Staragórka,places-poland:33031,Stara Górka,52.4409,17.25992,POZNAŃSKI
+4890,poznanski,Starzyny,places-poland:33685,Starzyny,52.49264,16.7534,POZNAŃSKI
+4891,poznanski,Stęszewice,places-poland:34390,Stęszewice,52.54501,17.19318,POZNAŃSKI
+4892,poznanski,Stęszewko,places-poland:34391,Stęszewko,52.52726,17.17729,POZNAŃSKI
+4902,poznanski,Trzcielin,places-poland:36530,Trzcielin,52.32209,16.67986,POZNAŃSKI
+4903,poznanski,Trzebaw,places-poland:36562,Trzebaw,52.27638,16.76009,POZNAŃSKI
+4906,poznanski,Uzarzewo,places-poland:37373,Uzarzewo,52.45237,17.12445,POZNAŃSKI
+4910,poznanski,Węglewo,places-poland:40530,Węglewo,52.51473,17.30633,POZNAŃSKI
+4915,poznanski,Wójtostwo,places-poland:40133,Wójtostwo,52.46012,17.2715,POZNAŃSKI
+4927,poznanski,Złotniczki,places-poland:42533,Złotniczki,52.49793,17.24448,POZNAŃSKI
+5007,rawicki,Białykał,places-poland:1230,Białykał,51.55318,17.05553,RAWICKI
+5024,rawicki,Jeziora,places-poland:12752,Jeziora,51.58228,17.19054,RAWICKI
+5038,rawicki,Ostoje,places-poland:24990,Ostoje,51.57048,17.13171,RAWICKI
+5042,rawicki,Pawłowo,places-poland:25758,Pawłowo,51.6658,17.21056,RAWICKI
+5055,rawicki,Słupia Kapitułna,places-poland:35831,Słupia Kapitulna,51.60638,16.96547,RAWICKI
+5060,rawicki,Sworowo,places-poland:34756,Sworowo,51.5816,17.01958,RAWICKI
+5063,rawicki,Szymanowo,places-poland:35435,Szymanowo,51.60546,16.89178,RAWICKI
+5064,rawicki,Szymonki,places-poland:35471,Szymonki,51.63689,17.17051,RAWICKI
+5066,rawicki,Tarchalin,places-poland:35923,Tarchalin,51.72315,16.75673,RAWICKI
+5069,rawicki,Waszkowo,places-poland:37636,Waszkowo,51.7547,16.77126,RAWICKI
+5071,rawicki,Wydawy,places-poland:39727,Wydawy,51.56022,16.94594,RAWICKI
+5073,rawicki,Zakrzewo,places-poland:41155,Zakrzewo,51.67169,16.89431,RAWICKI
+5075,rawicki,Zawada,places-poland:41629,Zawada,51.75131,16.79186,RAWICKI
+5177,szamotulski,Nojewo,places-poland:22948,Nojewo,52.60535,16.31171,SZAMOTULSKI
+5180,szamotulski,Obelźanki,places-poland:24002,Obelzanki,52.738,16.40138,SZAMOTULSKI
+5182,szamotulski,Orliczko,places-poland:24655,Orliczko,52.61265,16.33445,SZAMOTULSKI
+5183,szamotulski,Ostrolesie,places-poland:25000,Ostrolesie,52.58788,16.51162,SZAMOTULSKI
+5185,szamotulski,Pakawie,places-poland:25431,Pakawie,52.6854,16.23803,SZAMOTULSKI
+5193,szamotulski,Popowo,places-poland:27403,Popowo,52.71516,16.32392,SZAMOTULSKI
+5195,szamotulski,Psarce,places-poland:28423,Psarce,52.55489,16.26615,SZAMOTULSKI
+5196,szamotulski,Psarki,places-poland:28425,Psarki,52.55504,16.31958,SZAMOTULSKI
+5200,szamotulski,Rzecin,places-poland:30718,Rzecin,52.76841,16.29741,SZAMOTULSKI
+5203,szamotulski,Sędzinko,places-poland:35568,Sędzinko,52.39959,16.46378,SZAMOTULSKI
+5206,szamotulski,Słopanowo,places-poland:35748,Słopanowo,52.6838,16.53256,SZAMOTULSKI
+5210,szamotulski,Turowo,places-poland:36862,Turowo,52.45934,16.30477,SZAMOTULSKI
+5212,szamotulski,Twardowo,places-poland:36956,Twardowo,52.65334,16.5855,SZAMOTULSKI
+5214,szamotulski,Wielonek,places-poland:37981,Wielonek,52.62347,16.42235,SZAMOTULSKI
+5220,szamotulski,Wróblewo,places-poland:39638,Wróblewo,52.66575,16.30885,SZAMOTULSKI
+5221,szamotulski,Zajączkowo,places-poland:41088,Zajączkowo,52.5788,16.34311,SZAMOTULSKI
+5223,szamotulski,Zamorze,places-poland:41400,Zamorze,52.49805,16.20898,SZAMOTULSKI
+5225,szamotulski,Zielonagóra,places-poland:42188,Zielonagóra,52.71277,16.52217,SZAMOTULSKI
+5301,szubinski,Białebłota,places-poland:1101,Białe Błota,52.80546,17.96645,SZUBIŃSKI
+5357,szubinski,Obórznia,places-poland:24092,Obórznia,52.97042,17.94003,SZUBIŃSKI
+5361,szubinski,Ostatkowo,places-poland:24985,Ostatkowo,52.93411,17.82931,SZUBIŃSKI
+5365,szubinski,Paulina,places-poland:25700,Paulina,53.09338,17.49382,SZUBIŃSKI
+5366,szubinski,Piotrowo,places-poland:26373,Piotrowo,53.07763,17.44526,SZUBIŃSKI
+5389,szubinski,Szkocja,places-poland:35224,Szkocja,53.05027,17.79045,SZUBIŃSKI
+5393,szubinski,Weronika,places-poland:37734,Weronika,53.08099,17.45868,SZUBIŃSKI
+5396,szubinski,Władysławowo,places-poland:40612,Władysławowo,53.02749,17.88422,SZUBIŃSKI
+5400,szubinski,Zabłocie,places-poland:40844,Zabłocie,53.03106,17.55375,SZUBIŃSKI
+5402,szubinski,Zalesie,places-poland:41285,Zalesie,52.98935,17.59863,SZUBIŃSKI
+5403,szubinski,Załachowo,places-poland:41795,Załachowo,52.93495,17.90001,SZUBIŃSKI
+5522,sredzki,Orzeszkowo,places-poland:24716,Orzeszkowo,52.28879,17.38178,ŚREDZKI
+5523,sredzki,Petkowo,places-poland:28721,Pętkowo,52.21079,17.25568,ŚREDZKI
+5524,sredzki,Pierzchnica,places-poland:26137,Pierzchnica,52.20555,17.35923,ŚREDZKI
+5528,sredzki,Pławce,places-poland:28747,Pławce,52.30541,17.27431,ŚREDZKI
+5532,sredzki,Siedlec,places-poland:31477,Siedlec,52.38153,17.29553,ŚREDZKI
+5533,sredzki,Siedleczek,places-poland:31485,Siedleczek,52.39343,17.33189,ŚREDZKI
+5534,sredzki,Siekierki Małe,places-poland:31561,Siekierki Małe,52.38533,17.14812,ŚREDZKI
+5542,sredzki,Sulęcinek,places-poland:34618,Sulęcinek,52.13685,17.30917,ŚREDZKI
+5543,sredzki,Szewce,places-poland:35177,Szewce,52.35969,17.09378,ŚREDZKI
+5546,sredzki,Śródka,places-poland:43775,Śródka,52.30034,17.12338,ŚREDZKI
+5547,sredzki,Tadeuszewo,places-poland:35888,Tadeuszewo,52.24287,17.36599,ŚREDZKI
+5548,sredzki,Tanibórz,places-poland:35910,Tanibórz,52.34766,17.13404,ŚREDZKI
+5549,sredzki,Targowagórka,places-poland:35941,Targowa Górka,52.305,17.44389,ŚREDZKI
+5551,sredzki,Trzebisławki,places-poland:36616,Trzebisławki,52.24797,17.13806,ŚREDZKI
+5554,sredzki,Węgierskie,places-poland:40521,Węgierskie,52.32648,17.25346,ŚREDZKI
+5556,sredzki,Witowo,places-poland:38673,Witowo,52.11919,17.41412,ŚREDZKI
+5559,sredzki,Zielniczki,places-poland:42168,Zielniczki,52.26429,17.2532,ŚREDZKI
+5725,sremski,Nowinki,places-poland:23599,Nowinki,52.19802,16.82457,ŚREMSKI
+5728,sremski,Ostrowieczno,places-poland:25024,Ostrowieczno,51.97893,17.11359,ŚREMSKI
+5731,sremski,Pełczyn,places-poland:25889,Pełczyn,52.05411,17.01591,ŚREMSKI
+5732,sremski,Pierzchno,places-poland:26140,Pierzchno,52.27055,17.14525,ŚREMSKI
+5735,sremski,Pucołowo,places-poland:28515,Pucołowo,52.11258,16.90912,ŚREMSKI
+5737,sremski,Radoszkowo,places-poland:29054,Radoszkowo,52.03907,17.26676,ŚREMSKI
+5746,sremski,Skrzynki,places-poland:32173,Skrzynki,52.26944,17.06209,ŚREMSKI
+5752,sremski,Sulejewo,places-poland:34544,Sulejewo,52.15169,16.89443,ŚREMSKI
+5760,sremski,Tworzymirki,places-poland:36982,Tworzymirki,51.95012,17.02473,ŚREMSKI
+5767,sremski,Zawory,places-poland:41784,Zawory,52.07483,17.16686,ŚREMSKI
+5858,wagrowiecki,Dąbkowice,places-poland:7303,Dąbkowice,52.87533,17.07752,WĄGROWIECKI
+5867,wagrowiecki,Gruntowice,places-poland:9992,Gruntowice,52.7972,17.427,WĄGROWIECKI
+5869,wagrowiecki,Grzybowo,places-poland:10106,Grzybowo,52.70503,17.11003,WĄGROWIECKI
+5902,wagrowiecki,Łopienno,places-poland:43015,Łopienno,52.70591,17.47398,WĄGROWIECKI
+5928,wagrowiecki,Pawłowo Skockie,places-poland:25768,Pawłowo Skockie,52.59611,17.20236,WĄGROWIECKI
+5938,wagrowiecki,Pokrzywnica,places-poland:27125,Pokrzywnica,52.78946,17.13942,WĄGROWIECKI
+5942,wagrowiecki,Potulin,places-poland:27630,Potulin,52.98644,17.29069,WĄGROWIECKI
+5944,wagrowiecki,Pruśce,places-poland:27914,Pruśce,52.76843,17.08161,WĄGROWIECKI
+5945,wagrowiecki,Przysieczyn,places-poland:28276,Przysieczyn,52.75146,17.18277,WĄGROWIECKI
+5947,wagrowiecki,Raczkowo,places-poland:28922,Raczkowo,52.66209,17.26752,WĄGROWIECKI
+5949,wagrowiecki,Redgoszcz,places-poland:29408,Redgoszcz,52.80309,17.32758,WĄGROWIECKI
+5952,wagrowiecki,Roszkówko,places-poland:29911,Roszkówko,52.69778,17.1679,WĄGROWIECKI
+5956,wagrowiecki,Rudniczyn,places-poland:30224,Rudniczyn,52.8031,17.10516,WĄGROWIECKI
+5958,wagrowiecki,Runowskie,places-poland:30356,Runowskie,52.79554,17.08735,WĄGROWIECKI
+5970,wagrowiecki,Szczodrochowo,places-poland:35027,Szczodrochowo,52.63878,17.16457,WĄGROWIECKI
+6070,wolsztynski,Górsko,places-poland:10596,Górsko,51.93853,16.2592,WOLSZTYŃSKI
+6098,wolsztynski,Radomierz,places-poland:29005,Radomierz,51.98056,16.28038,WOLSZTYŃSKI
+6105,wolsztynski,Solec,places-poland:32659,Solec,52.02825,16.15945,WOLSZTYŃSKI
+6112,wolsztynski,Terespól,places-poland:36174,Terespol,52.07326,16.28179,WOLSZTYŃSKI
+6126,wolsztynski,Wola Dąbrowiecka,places-poland:39045,Wola Dąbrowiecka,52.16956,16.1575,WOLSZTYŃSKI
+6128,wolsztynski,Wroniawy,places-poland:39542,Wroniawy,52.05781,16.15441,WOLSZTYŃSKI
+6205,wrzesinski,Orzechowo,places-poland:24692,Orzechowo,52.1261,17.47692,WRZESIŃSKI
+6206,wrzesinski,Ostrowo Kościelne,places-poland:25060,Ostrowo Kościelne,52.34897,17.8385,WRZESIŃSKI
+6211,wrzesinski,Pospólno,places-poland:27557,Pospólno,52.32527,17.81825,WRZESIŃSKI
+6217,wrzesinski,Skarboszewo,places-poland:31942,Skarboszewo,52.2755,17.80374,WRZESIŃSKI
+6219,wrzesinski,Słomowo,places-poland:35726,Słomowo,52.35308,17.54479,WRZESIŃSKI
+6220,wrzesinski,Sobiesiernie,places-poland:32456,Sobiesiernie,52.37845,17.60328,WRZESIŃSKI
+6226,wrzesinski,Stanisławowo,places-poland:32920,Stanisławowo,52.37471,17.68006,WRZESIŃSKI
+6337,wyrzyski,Gliszcz,places-poland:8823,Gliszcz,53.22754,17.7371,WYRZYSKI
+6359,wyrzyski,Krukówko,places-poland:16684,Krukówko,53.22117,17.60118,WYRZYSKI
+6373,wyrzyski,Osiek nad Notecią,places-poland:24842,Osiek nad Notecią,53.11901,17.289,WYRZYSKI
+6374,wyrzyski,Ostrowiec,places-poland:25189,Ostrówiec,53.10128,17.44088,WYRZYSKI
+6375,wyrzyski,Ostrowo,places-poland:25051,Ostrowo,53.23685,17.64959,WYRZYSKI
+6383,wyrzyski,Radzicz,places-poland:29123,Radzicz,53.19495,17.38908,WYRZYSKI
+6387,wyrzyski,Rudna,places-poland:30210,Rudna,53.19907,17.02087,WYRZYSKI
+6397,wyrzyski,Tonin,places-poland:36302,Tonin,53.3434,17.64619,WYRZYSKI
+6399,wyrzyski,Topola,places-poland:36319,Topola,53.28424,17.35839,WYRZYSKI
+6405,wyrzyski,Wiele,places-poland:37870,Wiele,53.27664,17.55936,WYRZYSKI
+6407,wyrzyski,Witrogoszcz,places-poland:38681,Witrogoszcz,53.30718,17.30553,WYRZYSKI
+6410,wyrzyski,Wyrza,places-poland:39908,Wyrza,53.21715,17.53742,WYRZYSKI
+6499,zninski,Drewno,places-poland:6602,Drewno,52.71618,17.82215,ŻNIŃSKI
+6547,zninski,Rydlewo,places-poland:30601,Rydlewo,52.83285,17.73416,ŻNIŃSKI
+6552,zninski,Sielec,places-poland:31587,Sielec,52.8602,17.55516,ŻNIŃSKI
+6553,zninski,Skarbienice,places-poland:31930,Skarbienice,52.81736,17.71403,ŻNIŃSKI
+6554,zninski,Skórki,places-poland:32236,Skórki,52.75797,17.59193,ŻNIŃSKI
+6556,zninski,Słębowo,places-poland:35865,Słębowo,52.85367,17.6049,ŻNIŃSKI
+6559,zninski,Szkółki,places-poland:35236,Szkółki,52.74721,17.61345,ŻNIŃSKI
+6567,zninski,Wilczkowo,places-poland:38352,Wilczkowo,52.87387,17.72932,ŻNIŃSKI
+6750,chelminski,Dorposz Chełmiński,places-poland:6538,Dorposz Chełmiński,53.4176,18.57969,CHEŁMIŃSKI
+6787,chelminski,Płąchawy,places-poland:28860,Płąchawy,53.35133,18.74218,CHEŁMIŃSKI
+6799,chelminski,Starogród,places-poland:33443,Starogród,53.31007,18.37579,CHEŁMIŃSKI
+6812,chelminski,Wieldządz,places-poland:37869,Wieldządz,53.32378,18.80382,CHEŁMIŃSKI
+6813,chelminski,Wielka Kępa,places-poland:37907,Wielka Kępa,53.1647,18.21,CHEŁMIŃSKI
+6814,chelminski,Wielkie Czyste,places-poland:37952,Wielkie Czyste,53.28972,18.50292,CHEŁMIŃSKI
+6816,chelminski,Zakrzewo,places-poland:41151,Zakrzewo,53.31933,18.47548,CHEŁMIŃSKI
+6908,chojnicki,Konarzyny,places-poland:15237,Konarzyny,53.82281,17.37706,CHOJNICKI
+6934,chojnicki,Nowe Ostrowite,places-poland:23471,Nowe Ostrowite,53.62558,17.6234,CHOJNICKI
+6935,chojnicki,Nowydwór,places-poland:23755,Nowy Dwór,53.62904,17.55118,CHOJNICKI
+6937,chojnicki,Ogorzeliny,places-poland:24191,Ogorzeliny,53.60284,17.55536,CHOJNICKI
+6941,chojnicki,Osusznica,places-poland:25206,Osusznica,53.97074,17.39826,CHOJNICKI
+6943,chojnicki,Prądzonka,places-poland:28408,Prądzonka,54.03174,17.54506,CHOJNICKI
+6945,chojnicki,Rolbik,places-poland:29753,Rolbik,53.92936,17.57949,CHOJNICKI
+6948,chojnicki,Skoszewo,places-poland:32082,Skoszewo,54.02754,17.62254,CHOJNICKI
+6950,chojnicki,Sternowo,places-poland:33846,Sternowo,53.69883,17.71392,CHOJNICKI
+6952,chojnicki,Wdzydze Tucholskie,places-poland:37708,Wdzydze Tucholskie,53.97433,17.92827,CHOJNICKI
+6954,chojnicki,Windorp,places-poland:38508,Windorp,53.99109,17.64112,CHOJNICKI
+6955,chojnicki,Wojsk,places-poland:38947,Wojsk,54.05619,17.43549,CHOJNICKI
+6957,chojnicki,Zalesie,places-poland:41265,Zalesie,53.92087,17.72585,CHOJNICKI
+6958,chojnicki,Zapceń,places-poland:41455,Zapceń,53.99194,17.47611,CHOJNICKI
+6959,chojnicki,Zapędowo,places-poland:41475,Zapędowo,53.70214,17.85239,CHOJNICKI
+6960,chojnicki,Zielona Chocina,places-poland:42181,Zielona Chocina,53.89357,17.4045,CHOJNICKI
+7006,dzialdowski,Dźwięrznia,places-poland:7983,Dźwierznia,53.18237,20.37252,DZIAŁDOWSKI
+7036,dzialdowski,Nowawieś,places-poland:23191,Nowa Wieś,53.38772,20.00234,DZIAŁDOWSKI
+7072,dzialdowski,Żabiny,places-poland:44121,Żabiny,53.34277,19.98892,DZIAŁDOWSKI
+7126,grudziadzki,Lisiekąty,places-poland:19027,Lisie Kąty,53.53013,18.82934,GRUDZIĄDZKI
+7136,grudziadzki,Nowa wieś,places-poland:23151,Nowa Wieś,53.51258,18.78069,GRUDZIĄDZKI
+7146,grudziadzki,Piaski,places-poland:25968,Piaski,53.41897,18.78551,GRUDZIĄDZKI
+7151,grudziadzki,Radzyn-Wieś,places-poland:29186,Radzyń-Wieś,53.3515,18.90319,GRUDZIĄDZKI
+7153,grudziadzki,Roźental,places-poland:29948,Rozental,53.38318,18.91972,GRUDZIĄDZKI
+7236,kartuski,Bącka Huta,places-poland:3873,Bącka Huta,54.37004,17.97491,KARTUSKI
+7295,kartuski,Nowe Czaple,places-poland:23339,Nowe Czaple,54.25117,18.06184,KARTUSKI
+7297,kartuski,Paczewo,places-poland:25401,Paczewo,54.36419,17.92344,KARTUSKI
+7298,kartuski,Pałubice,places-poland:25811,Pałubice,54.37388,17.86488,KARTUSKI
+7301,kartuski,Pierszczewo,places-poland:26118,Pierszczewo,54.22737,18.04858,KARTUSKI
+7304,kartuski,Połęczyno,places-poland:27712,Połęczyno,54.19865,18.21152,KARTUSKI
+7307,kartuski,Prokowo,places-poland:27798,Prokowo,54.35771,18.16647,KARTUSKI
+7314,kartuski,Ręboszewo,places-poland:31016,Ręboszewo,54.29009,18.12296,KARTUSKI
+7317,kartuski,Sianowska Huta,places-poland:31411,Sianowska Huta,54.39076,18.13806,KARTUSKI
+7332,kartuski,Sucha,places-poland:34403,Sucha,54.24298,17.73016,KARTUSKI
+7342,kartuski,Tuchlino,places-poland:36758,Tuchlino,54.31292,17.8578,KARTUSKI
+7343,kartuski,Warzno,places-poland:37609,Warzno,54.4383,18.34423,KARTUSKI
+7447,koscierski,Olpuch,places-poland:24402,Olpuch,54.00911,18.03007,KOŚCIERSKI
+7450,koscierski,Piechowice,places-poland:26019,Piechowice,54.01659,17.81083,KOŚCIERSKI
+7456,koscierski,Pogódki,places-poland:27085,Pogódki,54.02582,18.32023,KOŚCIERSKI
+7458,koscierski,Raduń,places-poland:29085,Raduń,53.97203,17.76458,KOŚCIERSKI
+7471,koscierski,Szczodrowo,places-poland:35030,Szczodrowo,54.10139,18.36453,KOŚCIERSKI
+7477,koscierski,Śluza,places-poland:43681,Śluza,54.07299,17.6795,KOŚCIERSKI
+7478,koscierski,Trzebuń,places-poland:36635,Trzebuń,54.01177,17.70447,KOŚCIERSKI
+7479,koscierski,Tuszkowy,places-poland:36928,Tuszkowy,54.07282,17.72836,KOŚCIERSKI
+7481,koscierski,Wdzydze,places-poland:37707,Wdzydze,54.01268,17.93355,KOŚCIERSKI
+7488,koscierski,Wysin,places-poland:39932,Wysin,54.09952,18.2859,KOŚCIERSKI
+7561,lubawski,Lubstynek,places-poland:19380,Lubstynek,53.52542,19.8753,LUBAWSKI
+7581,lubawski,Osowiec,places-poland:24945,Osowiec,53.47124,19.69497,LUBAWSKI
+7584,lubawski,Pomierki,places-poland:27282,Pomierki,53.5898,19.79665,LUBAWSKI
+7591,lubawski,Sampława,places-poland:31203,Sampława,53.49738,19.6712,LUBAWSKI
+7596,lubawski,Szwarcenowo,places-poland:35369,Szwarcenowo,53.54435,19.40632,LUBAWSKI
+7600,lubawski,Tomaszewo,places-poland:36249,Tomaszewo,53.40121,19.45801,LUBAWSKI
+7604,lubawski,Wałdyki,places-poland:37671,Wałdyki,53.54767,19.83584,LUBAWSKI
+7609,lubawski,Zajączkowo,places-poland:41087,Zajączkowo,53.44862,19.69658,LUBAWSKI
+7654,morski,Chałupy,places-poland:4257,Chałupy,54.75864,18.51064,MORSKI
+7673,morski,Jastarnia,places-poland:12374,Jastarnia,54.6991,18.67282,MORSKI
+7708,morski,Osłonino,places-poland:25241,Osłonino,54.66784,18.45882,MORSKI
+7714,morski,Połchowo,places-poland:27688,Połchowo,54.64883,18.37668,MORSKI
+7723,morski,Sławutowo,places-poland:35672,Sławutowo,54.67146,18.34022,MORSKI
+7724,morski,Smażyno,places-poland:32302,Smażyno,54.48416,18.10934,MORSKI
+7726,morski,Sobieńczyce,places-poland:32473,Sobieńczyce,54.74777,18.12511,MORSKI
+7727,morski,Sopieszyno,places-poland:32689,Sopieszyno,54.54734,18.22661,MORSKI
+7729,morski,Starzyński Dwór,places-poland:33686,Starzyński Dwór,54.76135,18.29548,MORSKI
+7735,morski,Świecino,places-poland:43842,Świecino,54.73604,18.17356,MORSKI
+7834,sepolenski,Przepałkowo,places-poland:28024,Przepałkowo,53.42895,17.65903,SĘPOLEŃSKI
+7842,sepolenski,Sypniewo,places-poland:34803,Sypniewo,53.37058,17.32498,SĘPOLEŃSKI
+7845,sepolenski,Wałdowo,places-poland:37668,Wałdowo,53.47542,17.68696,SĘPOLEŃSKI
+7854,sepolenski,Włościbórz,places-poland:40710,Włościbórz,53.477,17.63258,SĘPOLEŃSKI
+7911,starogardzki,Osieczna,places-poland:24796,Osieczna,53.77127,18.20232,STAROGARDZKI
+7918,starogardzki,Radogoszcz,places-poland:28988,Radogoszcz,53.70646,18.44817,STAROGARDZKI
+7919,starogardzki,Rynkówka,places-poland:30664,Rynkówka,53.69846,18.60935,STAROGARDZKI
+7923,starogardzki,Smolniki,places-poland:32370,Smolniki,53.76674,18.41895,STAROGARDZKI
+7926,starogardzki,Suchobrzeźnica,places-poland:34448,Suchobrzeźnica,53.71344,18.32376,STAROGARDZKI
+7927,starogardzki,Sumin,places-poland:34624,Sumin,53.91936,18.44949,STAROGARDZKI
+7933,starogardzki,Wielbrandowo,places-poland:37868,Wielbrandowo,53.81621,18.57148,STAROGARDZKI
+7934,starogardzki,Wielki Bukowiec,places-poland:37933,Wielki Bukowiec,53.82069,18.46919,STAROGARDZKI
+7937,starogardzki,Wycinki,places-poland:39707,Wycinki,53.70773,18.49746,STAROGARDZKI
+7940,starogardzki,Zdrojno,places-poland:41984,Zdrójno,53.75043,18.26188,STAROGARDZKI
+7942,starogardzki,Zimne Zdroje,places-poland:42263,Zimne Zdroje,53.82249,18.1582,STAROGARDZKI
+8060,swiecki,Milewko,places-poland:21044,Milewko,53.68262,18.69012,ŚWIECKI
+8072,swiecki,Osiny,places-poland:24879,Osiny,53.64894,18.61346,ŚWIECKI
+8079,swiecki,Plewno,places-poland:26577,Plewno,53.44376,18.29074,ŚWIECKI
+8089,swiecki,Rudki,places-poland:30203,Rudki,53.28474,18.28756,ŚWIECKI
+8096,swiecki,Stary Jasiniec,places-poland:33549,Stary Jasiniec,53.31996,18.02954,ŚWIECKI
+8097,swiecki,Sucha,places-poland:34408,Sucha,53.41332,18.00919,ŚWIECKI
+8098,swiecki,Sulnówko,places-poland:34610,Sulnówko,53.43077,18.42197,ŚWIECKI
+8107,swiecki,Tuszyny,places-poland:36935,Tuszyny,53.41269,18.14731,ŚWIECKI
+8108,swiecki,Twarda Góra,places-poland:36949,Twarda Góra,53.67772,18.67174,ŚWIECKI
+8109,swiecki,Udzierz,places-poland:37159,Udzierz,53.67581,18.55816,ŚWIECKI
+8114,swiecki,Wiąskie Piaski,places-poland:38714,Wiąskie Piaski,53.43697,18.5918,ŚWIECKI
+8119,swiecki,Wierzchy,places-poland:38192,Wierzchy,53.60313,18.24608,ŚWIECKI
+8127,swiecki,Zdrojewo,places-poland:41976,Zdrojewo,53.62979,18.6797,ŚWIECKI
+8240,tczewski,Olsze,places-poland:24442,Olsze,53.86207,18.61991,TCZEWSKI
+8241,tczewski,Opalenie,places-poland:24564,Opalenie,53.74272,18.82308,TCZEWSKI
+8244,tczewski,Pomyje,places-poland:27306,Pomyje,53.90722,18.74861,TCZEWSKI
+8245,tczewski,Rajkowy,places-poland:29216,Rajkowy,53.96417,18.71083,TCZEWSKI
+8251,tczewski,Rudno,places-poland:30270,Rudno,53.9335,18.75908,TCZEWSKI
+8253,tczewski,Rzężecin,places-poland:30835,Rzeżęcin,53.83361,18.6625,TCZEWSKI
+8256,tczewski,Subkowy,places-poland:34402,Subkowy,54.00239,18.76893,TCZEWSKI
+8325,torunski,Grabie,places-poland:9524,Grabie,52.85173,18.57058,TORUŃSKI
+8349,torunski,Pędzewo,places-poland:28692,Pędzewo,53.0779,18.35631,TORUŃSKI
+8364,torunski,Smolno,places-poland:32373,Smolno,53.06001,18.40557,TORUŃSKI
+8366,torunski,Stary Toruń,places-poland:33638,Stary Toruń,53.02676,18.47775,TORUŃSKI
+8370,torunski,Toporzysko,places-poland:36341,Toporzysko,53.09947,18.2922,TORUŃSKI
+8461,tucholski,Ludwichowo,places-poland:19425,Ludwichowo,53.61868,18.16289,TUCHOLSKI
+8468,tucholski,Nowa Tuchola,places-poland:23090,Nowa Tuchola,53.57714,17.84366,TUCHOLSKI
+8473,tucholski,Ostrowo,places-poland:25059,Ostrowo,53.55126,18.05077,TUCHOLSKI
+8474,tucholski,Pamiętowo,places-poland:25479,Pamiętowo,53.51291,17.66976,TUCHOLSKI
+8476,tucholski,Płazowo,places-poland:28767,Płazowo,53.53193,17.9447,TUCHOLSKI
+8477,tucholski,Pruszcz,places-poland:27893,Pruszcz,53.44902,17.82721,TUCHOLSKI
+8478,tucholski,Przymuszewo,places-poland:28256,Przymuszewo,53.54941,17.65437,TUCHOLSKI
+8480,tucholski,Raciąż,places-poland:28908,Raciąż,53.66544,17.78915,TUCHOLSKI
+8482,tucholski,Rzepiczna,places-poland:30775,Rzepiczna,53.71695,18.01066,TUCHOLSKI
+8486,tucholski,Suchom,places-poland:34471,Suchom,53.55896,18.14345,TUCHOLSKI
+8491,tucholski,Wielką Klonia,places-poland:37905,Wielka Klonia,53.48025,17.74635,TUCHOLSKI
+8492,tucholski,Wielkie Budziska,places-poland:37949,Wielkie Budziska,53.60857,18.07789,TUCHOLSKI
+8493,tucholski,Wielkie Gacno,places-poland:37954,Wielkie Gacno,53.63297,18.10546,TUCHOLSKI
+8496,tucholski,Zdroje,places-poland:41973,Zdroje,53.59615,18.17092,TUCHOLSKI
+8551,wabrzeski,Lipnica,places-poland:18887,Lipnica,53.18854,19.04316,WĄBRZESKI
+8556,wabrzeski,Łobdowo,places-poland:42906,Łobdowo,53.21764,19.11638,WĄBRZESKI
+8562,wabrzeski,Mokrylas,places-poland:21577,Mokrylas,53.16759,19.11446,WĄBRZESKI
+8565,wabrzeski,Nowawieś Królewska,places-poland:23214,Nowa Wieś Królewska,53.32157,18.83918,WĄBRZESKI
+8568,wabrzeski,Orzechowo,places-poland:24687,Orzechowo,53.19882,18.82,WĄBRZESKI
+8572,wabrzeski,Ostrowo,places-poland:25058,Ostrowo,53.27326,18.76589,WĄBRZESKI
+8573,wabrzeski,Pieńki,places-poland:26207,Pieńki,53.32839,18.86718,WĄBRZESKI
+8576,wabrzeski,Pływaczewo,places-poland:28855,Pływaczewo,53.20122,18.91627,WĄBRZESKI
+8582,wabrzeski,Skępsk,places-poland:32258,Skępsk,53.11662,18.9885,WĄBRZESKI
+8583,wabrzeski,Sokoligóra,places-poland:32557,Sokoligóra,53.16871,19.0291,WĄBRZESKI
+8584,wabrzeski,Srebrniki,places-poland:32845,Srebrniki,53.17211,18.83232,WĄBRZESKI
+8586,wabrzeski,Szczerosługi,places-poland:35019,Szczerosługi,53.33208,18.87474,WĄBRZESKI
+8587,wabrzeski,Trzciano,places-poland:36524,Trzciano,53.2528,18.82676,WĄBRZESKI
+8590,wabrzeski,Wielkie Pułkowo,places-poland:37957,Wielkie Pułkowo,53.19912,19.07381,WĄBRZESKI
+8595,wabrzeski,Zieleń,places-poland:42157,Zieleń,53.20988,18.94519,WĄBRZESKI
+9091,bialski,Nowa Wieś,places-poland:23203,Nowa Wieś,49.90677,19.21652,BIALSKI (BIAŁA KRAKOWSKA)
+9095,bialski,Polanka Wielka,places-poland:27149,Polanka Wielka,49.98557,19.32646,BIALSKI (BIAŁA KRAKOWSKA)
+9108,bialski,Witkowice,places-poland:38610,Witkowice,49.91358,19.27514,BIALSKI (BIAŁA KRAKOWSKA)
+9135,bochenski,Chronów,places-poland:4697,Chronów,49.90048,20.5381,BOCHEŃSKI
+9205,bochenski,Podłęże,places-poland:27018,Podłęże,50.01364,20.16409,BOCHEŃSKI
+9217,bochenski,Sobolów,places-poland:32501,Sobolów,49.90839,20.33908,BOCHEŃSKI
+9232,bochenski,Wieniec,places-poland:38016,Wieniec,49.91137,20.29151,BOCHEŃSKI
+9297,brzeski,Łukanowice,places-poland:43195,Łukanowice,49.96306,20.86444,BRZESKI (BRZESKO)
+9313,brzeski,Połom Mały,places-poland:27694,Połom Mały,49.7928,20.61046,BRZESKI (BRZESKO)
+9346,brzeski,Wola Radłowska,places-poland:39222,Wola Radłowska,50.09545,20.81797,BRZESKI (BRZESKO)
+9431,chrzanowski,Wola Filipowska,places-poland:39050,Wola Filipowska,50.13185,19.58936,CHRZANOWSKI
+9434,chrzanowski,Zalas,places-poland:41221,Zalas,50.08027,19.62173,CHRZANOWSKI
+9475,dabrowski,Lipiny,places-poland:18835,Lipiny,50.11777,21.05629,DĄBROWSKI
+9506,dabrowski,Sieradza,places-poland:31698,Sieradza,50.13445,20.93001,DĄBROWSKI
+9522,dabrowski,Wietrzychowice,places-poland:38233,Wietrzychowice,50.19104,20.76308,DĄBROWSKI
+9570,gorlicki,Jankowa,places-poland:11922,Jankowa,49.69965,20.91152,GORLICKI
+9664,jasielski,brzezówka,places-poland:3006,Brzezówka,49.73496,21.60623,JASIELSKI
+9669,jasielski,Chrząstówka,places-poland:4819,Chrząstówka,49.76788,21.62193,JASIELSKI
+9724,jasielski,Łubienko,places-poland:43119,Łubienko,49.65317,21.56587,JASIELSKI
+9725,jasielski,Lubno Opace,places-poland:43144,Łubno-Opace,49.67038,21.57635,JASIELSKI
+9726,jasielski,Lubno Szlachec kie,places-poland:43143,Łubno Szlacheckie,49.66919,21.56308,JASIELSKI
+9749,jasielski,Pusta Wola,places-poland:28542,Pusta Wola,49.7334,21.35534,JASIELSKI
+9773,jasielski,Świerzowa Ruska,places-poland:43914,Świerzowa Ruska,49.54689,21.41062,JASIELSKI
+9865,krakowski,Karniów,places-poland:13798,Karniów,50.13308,20.17079,KRAKOWSKI
+10048,limanowski,Owieczka,places-poland:25300,Owieczka,49.59147,20.53814,LIMANOWSKI
+10068,limanowski,Słopnice,places-poland:35750,Słopnice,49.6836,20.34256,LIMANOWSKI
+10145,mielecki,Piechoty,places-poland:26018,Piechoty,50.40502,21.53312,MIELECKI
+10149,mielecki,Podborze,places-poland:26703,Podborze,50.2386,21.32593,MIELECKI
+10166,mielecki,Trzciana,places-poland:36496,Trzciana,50.30144,21.34268,MIELECKI
+10196,myslenicki,Biertowice,places-poland:1460,Biertowice,49.8718,19.79208,MYŚLENICKI
+10204,myslenicki,Byszyce,places-poland:3817,Byszyce,49.92346,20.0125,MYŚLENICKI
+10231,myslenicki,Liplas,places-poland:18875,Liplas,49.93143,20.21034,MYŚLENICKI
+10254,myslenicki,Sidzina,places-poland:31437,Sidzina,49.60409,19.72275,MYŚLENICKI
+10256,myslenicki,Sieraków,places-poland:31727,Sieraków,49.90569,20.07814,MYŚLENICKI
+10261,myslenicki,Spytkowice,places-poland:32818,Spytkowice,49.57733,19.82399,MYŚLENICKI
+10269,myslenicki,Toporzysko,places-poland:36340,Toporzysko,49.62301,19.79588,MYŚLENICKI
+10368,nowosadecki,Łabowiec,places-poland:42597,Łabowiec,49.50596,20.84404,NOWOSĄDECKI
+10403,nowosadecki,Olszana,places-poland:24413,Olszana,49.56688,20.52224,NOWOSĄDECKI
+10418,nowosadecki,Przysietnica,places-poland:28286,Przysietnica,49.51119,20.61703,NOWOSĄDECKI
+10441,nowosadecki,Szczereź,places-poland:35016,Szczereż,49.56612,20.49211,NOWOSĄDECKI
+10468,nowosadecki,Zagorzyn,places-poland:40964,Zagorzyn,49.57711,20.41143,NOWOSĄDECKI
+10542,nowotarski,Obidowa,places-poland:24004,Obidowa,49.54232,20.00819,NOWOTARSKI
+10551,nowotarski,Podwilk,places-poland:26980,Podwilk,49.54375,19.73102,NOWOTARSKI
+10557,nowotarski,Ratułów,places-poland:29355,Ratułów,49.36826,19.89722,NOWOTARSKI
+10566,nowotarski,Stare Bystre,places-poland:33220,Stare Bystre,49.42123,19.90903,NOWOTARSKI
+10573,nowotarski,Tylka,places-poland:37020,Tylka,49.43357,20.38839,NOWOTARSKI
+10575,nowotarski,Waksmund,places-poland:37444,Waksmund,49.48187,20.07844,NOWOTARSKI
+10576,nowotarski,Witów,places-poland:38700,Witów,49.32575,19.82434,NOWOTARSKI
+10610,ropczycki,Głobikowa,places-poland:10776,Głobikowa,49.96362,21.44753,ROPCZYCKI
+10623,ropczycki,Jaworze Górne,places-poland:12512,Jaworze Górne,49.93276,21.34784,ROPCZYCKI
+10849,wadowicki,Podchybie,places-poland:26711,Podchybie,49.89128,19.77319,WADOWICKI
+10850,wadowicki,Podolany,places-poland:26900,Podolany,49.89898,19.74958,WADOWICKI
+10881,wadowicki,Wielkie Drogi,places-poland:37953,Wielkie Drogi,49.96137,19.69973,WADOWICKI
+10957,zywiecki,Świnna,places-poland:43970,Świnna,49.66576,19.25736,ŻYWIECKI
+11100,brzozowski,Stara Wieś,places-poland:33139,Stara Wieś,49.72331,22.00831,BRZOZOWSKI
+11121,dobromilski,Borownica,places-poland:2289,Borownica,49.70627,22.31527,DOBROMILSKI
+11208,dobromilski,Wola Korzeniecka,places-poland:39101,Wola Korzeniecka,49.6788,22.50028,DOBROMILSKI
+11385,jaroslawski,Jodłówka,places-poland:12873,Jodłówka,49.89841,22.47011,JAROSŁAWSKI
+11421,jaroslawski,Radawa,places-poland:28952,Radawa,50.13252,22.76858,JAROSŁAWSKI
+11452,jaroslawski,Wola Buchow ska,places-poland:39012,Wola Buchowska,50.10951,22.60849,JAROSŁAWSKI
+11579,kolbuszowski,Trzeboś,places-poland:36627,Trzeboś,50.21138,22.1461,KOLBUSZOWSKI
+11580,kolbuszowski,Trzebuska,places-poland:36633,Trzebuska,50.20295,22.07034,KOLBUSZOWSKI
+11589,kolbuszowski,Wólka Sokołowska,places-poland:40356,Wólka Sokołowska,50.25354,22.16275,KOLBUSZOWSKI
+11595,krosnienski,Bajdy,places-poland:588,Bajdy,49.76516,21.68228,KROŚNIEŃSKI
+11625,krosnienski,Jaszczurowa,places-poland:12439,Jaszczurowa,49.90378,21.56883,KROŚNIEŃSKI
+11658,krosnienski,Olchowiec,places-poland:24330,Olchowiec,49.47276,21.60359,KROŚNIEŃSKI
+11674,krosnienski,Rzepnik,places-poland:30802,Rzepnik,49.78771,21.73193,KROŚNIEŃSKI
+11675,krosnienski,Smereczńe,places-poland:32304,Smereczne,49.46886,21.6483,KROŚNIEŃSKI
+11678,krosnienski,Sulistrowa,places-poland:34575,Sulistrowa,49.60906,21.62394,KROŚNIEŃSKI
+11693,krosnienski,Wilsznia,places-poland:38480,Wilsznia,49.46313,21.63383,KROŚNIEŃSKI
+11782,leski,Paniszczów,places-poland:25489,Paniszczów,49.33149,22.55155,LESKI
+11794,leski,Radziejowa,places-poland:29133,Radziejowa,49.29315,22.33626,LESKI
+11795,leski,Rajskie,places-poland:29219,Rajskie,49.29707,22.47599,LESKI
+11798,leski,Rosochate,places-poland:29844,Rosochate,49.27419,22.6057,LESKI
+11799,leski,Rosolin,places-poland:29853,Rosolin,49.31396,22.58856,LESKI
+11805,leski,Serednica,places-poland:31360,Serednica,49.48345,22.52419,LESKI
+11806,leski,Serednie Małe,places-poland:31361,Serednie Małe,49.28143,22.5511,LESKI
+11820,leski,Studenne,places-poland:34306,Studenne,49.28191,22.44689,LESKI
+11821,leski,Stuposiany,places-poland:34355,Stuposiany,49.18968,22.68266,LESKI
+11823,leski,Szczerbanówka,places-poland:35009,Szczerbanówka,49.21848,22.22302,LESKI
+11828,leski,Teleśnica Sanna,places-poland:36103,Teleśnica Sanna,49.35588,22.50961,LESKI
+11831,leski,Tyskowa,places-poland:37068,Tyskowa,49.28867,22.35141,LESKI
+11838,leski,Wola Górzańska,places-poland:39070,Wola Górzańska,49.31197,22.36929,LESKI
+11844,leski,Wydrne,places-poland:39735,Wydrne,49.30397,22.54303,LESKI
+11850,leski,Zawój,places-poland:41789,Zawój,49.25621,22.4397,LESKI
+11852,leski,Zubeńsko,places-poland:42369,Zubeńsko,49.23128,22.09573,LESKI
+11854,leski,Żerdenka,places-poland:44370,Żerdenka,49.38952,22.31778,LESKI
+12171,mosciski,Starzawa,places-poland:33672,Starzawa,49.88177,23.02751,MOŚCISKI
+12235,nizanski,Przyszów,places-poland:28312,Przyszów,50.49123,21.99628,NIŻAŃSKI
+12313,przemyski,Łuczyce,places-poland:43160,Łuczyce,49.7498,22.82798,PRZEMYSKI
+12325,przemyski,Olszany,places-poland:24439,Olszany,49.74395,22.63705,PRZEMYSKI
+12380,przeworski,Białoboki,places-poland:1144,Białoboki,50.0304,22.38204,PRZEWORSKI
+12421,przeworski,Wólka Malkowa,places-poland:40283,Wólka Małkowa,50.13833,22.53937,PRZEWORSKI
+12491,rawski,Werchrata,places-poland:37721,Werchrata,50.25659,23.47211,RAWSKI (RAWA RUSKA)
+12604,rzeszowski,Grzegorzówka,places-poland:10073,Grzegorzówka,49.93359,22.19886,RZESZOWSKI
+12607,rzeszowski,Gwoźnica Górna,places-poland:10410,Gwoźnica Górna,49.82769,21.99935,RZESZOWSKI
+12608,rzeszowski,Hadle Szklarskie,places-poland:10945,Hadle Szklarskie,49.90899,22.29035,RZESZOWSKI
+12811,sanocki,Bzianka,places-poland:3841,Bzianka,49.63203,21.91927,SANOCKI
+12875,sanocki,Polany Surowiczne,places-poland:27161,Polany Surowiczne,49.45101,21.88048,SANOCKI
+12878,sanocki,Posada Jaćmierska,places-poland:27536,Posada Jaćmierska,49.61194,22.0231,SANOCKI
+12883,sanocki,Przybyszów,places-poland:28169,Przybyszów,49.42061,22.05385,SANOCKI
+12889,sanocki,Rudawka Jaśliska,places-poland:30173,Rudawka Jaśliska,49.38068,21.89823,SANOCKI
+12912,sanocki,Wola Krecowska,places-poland:39109,Wola Krecowska,49.61309,22.34082,SANOCKI
+12929,sanocki,Zawadka Morochowska,places-poland:41675,Zawadka Morochowska,49.46909,22.14463,SANOCKI
+12930,sanocki,Zawadka Rymanowska,places-poland:41677,Zawadka Rymanowska,49.50568,21.7251,SANOCKI
+12931,sanocki,Zawoje,places-poland:41780,Zawoje,49.4879,21.90124,SANOCKI
+13047,tarnobrzeski,Dąbrowa Rzeczycka,places-poland:7437,Dąbrowa Rzeczycka,50.65466,22.03678,TARNOBRZESKI
+13050,tarnobrzeski,Domacyny,places-poland:6451,Domacyny,50.47299,21.48388,TARNOBRZESKI
+13052,tarnobrzeski,Dymitrów Duży,places-poland:6959,Dymitrów Duży,50.47974,21.52064,TARNOBRZESKI
+13061,tarnobrzeski,Jeziorko,places-poland:12814,Jeziórko,50.55087,21.79533,TARNOBRZESKI
+13079,tarnobrzeski,Pilchów,places-poland:26264,Pilchów,50.61747,22.02319,TARNOBRZESKI
+13083,tarnobrzeski,Rzeczyca Długa,places-poland:30746,Rzeczyca Długa,50.63958,22.0679,TARNOBRZESKI
+13090,tarnobrzeski,Sokolniki,places-poland:32575,Sokolniki,50.64168,21.80778,TARNOBRZESKI
+13091,tarnobrzeski,Stale,places-poland:32884,Stale,50.56045,21.7454,TARNOBRZESKI
+13189,turczanski,Tarnawa Niżna,places-poland:35972,Tarnawa Niżna,49.12494,22.79177,TURCZAŃSKI
+13190,turczanski,Tarnawa Wyżna,places-poland:35974,Tarnawa Wyżna,49.10931,22.83748,TURCZAŃSKI

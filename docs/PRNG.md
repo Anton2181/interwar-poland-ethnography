@@ -219,3 +219,28 @@ The [register checks](../config/relocation_register.csv) cover 23 corrections to
 For each of these 23 places a same-name register point in the indexed district is within 500 m of the Wikidata point. The register supports the modern location. It cannot confirm historical estate boundaries. Okoniny is a rural municipality. The other 22 records use the same-name village as an estate proxy.
 
 The table preserves the pre-correction distances. Join it to the [reviewed gazetteer](../config/reviewed_gazetteer.csv) by volume, page, row and Wikidata ID. The register coordinates `x` and `y` use EPSG:3035. The `distance` column gives metres from the register point to the adopted Wikidata coordinate. The register identifier `record_pr` follows the snapshot convention above. The old point’s distance from the indexed polygon is `boundary_km`, and the displacement to the adopted point is `shift_km`.
+
+## Rural municipal locations
+
+The [municipal crosswalk](../config/municipal_prng.csv) provides 650 additional
+points for provisional municipal populations totalling 748,171 people.
+To regenerate it, run `python scripts/municipal_prng.py DIRECTORY` with
+both pinned JavaScript files in DIRECTORY. The standard rebuild reads the
+checked-in crosswalk.
+
+The screen selects populated rural rows lacking a unique Wikidata match
+after applying the regional seat lists. It requires a normalized name of at
+least five characters, unique among these and all other populated rural rows
+in the province and district. A single modern register entry must match
+within the same 1934 district and province. Named parts count as competing
+matches, but only standalone villages and cities qualify as candidates.
+These points indicate namesakes. The administrative seat could be elsewhere.
+
+The [distance check](../outputs/validation/municipal_prng.csv) applies the
+same screen to 5,615 existing unique Wikidata matches, without using their
+coordinates to select the register point. The median separation is 409 m.
+Ten pairs differ by more than 5 km, including Łętownia in Myślenicki and
+Konopnica in Lubelski. The file sorts the largest discrepancies first.
+Both sources can select the same wrong namesake. Agreement measures
+consistency between modern sources and cannot establish historical accuracy.
+The check leaves existing coordinates and model estimates unchanged.

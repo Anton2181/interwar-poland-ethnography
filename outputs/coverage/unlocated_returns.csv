@@ -1,166 +1,195 @@
-vol,powiat_1921,source,labels,reviewed,section,index_row,district,name,part,page,pop21,bld21,pop31,rel_rc,rel_gc,rel_ev,rel_ochr,rel_jew,rel_onchr,rel_unk,nat_pl,nat_rus,nat_de,nat_jew,nat_oth,nat_unk
-lwowskie,Rawa Ruska,p-048/47|p-049/53,Kamionka Wołoska + Kamionka Wołoska,False,rural,12447,RAWSKI (RAWA RUSKA),Kamionka Wołoska,3,51,9379.0,1718.0,10549.0,138.0,9018.0,3.0,7.0,213.0,0.0,0.0,1852.0,7417.0,0.0,109.0,1.0,0.0
-tarnopolskie,Buczacz,p-019/65|p-020/69,Nagórzan + Nagórzanka,True,rural,14387,BUCZACKI,Nagórzanka,3,74,3011.0,530.0,3541.0,1347.0,1427.0,0.0,0.0,237.0,0.0,0.0,1755.0,1254.0,0.0,2.0,0.0,0.0
-stanislawowskie,Dolina,p-016/10|p-017/16,Czołhany + Czołhany,False,rural,13289,DOLIŃSKI,Czołhany,3,61,1892.0,364.0,2267.0,29.0,1730.0,0.0,0.0,133.0,0.0,0.0,83.0,1719.0,0.0,90.0,0.0,0.0
-tarnopolskie,Borszczów,p-015/4|p-015/67,Wołkowce ad Borszczów + Wołkowce ad Borszczów,False,rural,14200,BORSZCZOWSKI,Wołkowce ad Borszczów,3,72,1588.0,372.0,1931.0,598.0,952.0,0.0,0.0,38.0,0.0,0.0,659.0,899.0,1.0,29.0,0.0,0.0
-tarnopolskie,Borszczów,p-014/6|p-015/15,Babińce ad Krzywcze + I. Babińce ad Krzywcze,False,rural,14138,BORSZCZOWSKI,Babińce ad Krzywcze,3,72,1428.0,345.0,1582.0,38.0,1347.0,0.0,0.0,41.0,2.0,0.0,101.0,1327.0,0.0,0.0,0.0,0.0
-tarnopolskie,Złoczów,p-041/40|p-042/34,Wicyń + Wicyń,False,rural,15250,ZŁOCZOWSKI,Wicyń,3,85,1338.0,239.0,1523.0,1301.0,9.0,0.0,0.0,28.0,0.0,0.0,1312.0,7.0,0.0,19.0,0.0,0.0
-lwowskie,Jaworów,p-029/61,Kurniki,False,rural,11491,JAWOROWSKI,Kurniki,3,40,1267.0,229.0,1554.0,9.0,1239.0,0.0,0.0,19.0,0.0,0.0,14.0,1239.0,0.0,14.0,0.0,0.0
-lwowskie,Drohobycz,p-023/24,Kolpi,True,rural,11230,DROHOBYCKI,Kołpiec,3,38,1259.0,224.0,1381.0,60.0,1140.0,30.0,0.0,29.0,0.0,0.0,110.0,1109.0,12.0,28.0,0.0,0.0
-krakowskie,Brzesko,p-022/42,Brzezowiec-Słotwina,False,rural,9262,BRZESKI (BRZESKO),Brzezowiec Słotwina,3,16,1255.0,206.0,1632.0,1192.0,7.0,4.0,0.0,52.0,0.0,0.0,1253.0,0.0,2.0,0.0,0.0,0.0
-stanislawowskie,Stanisławów,p-029/65,Wołczków,False,rural,13847,STANISŁAWOWSKI,Wołczków,3,68,1106.0,227.0,1154.0,1006.0,90.0,0.0,0.0,10.0,0.0,0.0,1077.0,29.0,0.0,0.0,0.0,0.0
-stanislawowskie,Stanisławów,p-029/36,Pa cykó,True,rural,13816,STANISŁAWOWSKI,Pacyków,3,67,1052.0,218.0,1403.0,78.0,966.0,1.0,0.0,7.0,0.0,0.0,72.0,970.0,4.0,5.0,1.0,0.0
-lwowskie,Jaworów,p-030/6|p-030/61,Mużytowice Narodowe + Mużyłowice Narodowe,True,rural,11499,JAWOROWSKI,Mtiżyłowice Narodowe,3,40,1006.0,163.0,1194.0,75.0,920.0,0.0,0.0,11.0,0.0,0.0,14.0,918.0,63.0,11.0,0.0,0.0
-stanislawowskie,Skole,p-027/29|p-028/11,Korczyn Rustykalny + Korczyn Rustykalny,False,rural,13891,STRYJSKI,Korczyn Rustykalny,3,68,1004.0,189.0,1186.0,40.0,944.0,0.0,0.0,20.0,0.0,0.0,82.0,912.0,0.0,10.0,0.0,0.0
-stanislawowskie,Rohatyn,p-026/3|p-027/3,Zagórze Knihynickie + Zagórze Knihynickie,False,rural,13754,ROHATYŃSKI,Zagórze Knihynickie,3,66,1001.0,175.0,1404.0,156.0,803.0,1.0,0.0,41.0,0.0,0.0,179.0,790.0,0.0,32.0,0.0,0.0
-tarnopolskie,Podhajce,p-025/38,Chatki,False,rural,14606,PODHAJECKI,Chatki,3,77,944.0,160.0,1029.0,418.0,509.0,0.0,0.0,17.0,0.0,0.0,443.0,492.0,0.0,9.0,0.0,0.0
-lwowskie,Mościska,p-042/38,Sułkowszczyzna,False,rural,12175,MOŚCISKI,Sułkowszczyzna,3,48,942.0,164.0,1119.0,847.0,36.0,0.0,0.0,59.0,0.0,0.0,880.0,3.0,0.0,59.0,0.0,0.0
-stanislawowskie,Stanisławów,p-029/29,Marjampol Miasto m-ko,False,rural,13808,STANISŁAWOWSKI,Marjampol Miasto (m-ko),3,67,940.0,155.0,1002.0,415.0,284.0,0.0,0.0,241.0,0.0,0.0,608.0,216.0,0.0,116.0,0.0,0.0
-krakowskie,Nowy Targ,p-043/17,Międzyczerwone,False,rural,10535,NOWOTARSKI,Między czerwone,3,30,935.0,219.0,1046.0,934.0,0.0,0.0,0.0,1.0,0.0,0.0,935.0,0.0,0.0,0.0,0.0,0.0
-lwowskie,Lwów,p-037/25|p-039/17,Chrusno Stare + Chrusno Stare,False,rural,11940,LWOWSKI,Chrusno Stare,3,46,919.0,151.0,919.0,124.0,780.0,8.0,0.0,7.0,0.0,0.0,294.0,621.0,4.0,0.0,0.0,0.0
-lwowskie,Sambor,p-054/5,Hordynia Rustykalna,False,rural,12722,SAMBORSKI,Hordynia Rustykalna,3,54,849.0,184.0,878.0,52.0,765.0,0.0,0.0,32.0,0.0,0.0,52.0,769.0,0.0,28.0,0.0,0.0
-stanislawowskie,Śniatyn,p-031/39|p-032/13,Chlebyczyn Polny + Chlebyczyn Polny,False,rural,13962,ŚNIATYŃSKI,Chlebyczyn Polny,3,69,847.0,186.0,876.0,74.0,725.0,1.0,0.0,47.0,0.0,0.0,99.0,719.0,0.0,29.0,0.0,0.0
-tarnopolskie,Trembowla,p-034/33|p-035/6,Brykula Nowa + Brykula Nowa,False,rural,14942,TREMBOWELSKI,Brykula Nowa,3,81,808.0,144.0,833.0,68.0,733.0,0.0,0.0,7.0,0.0,0.0,112.0,692.0,0.0,4.0,0.0,0.0
-tarnopolskie,Podhajce,p-026/3,Szczepanów,False,rural,14642,PODHAJECKI,Szczepanów,3,77,800.0,135.0,950.0,213.0,563.0,1.0,0.0,23.0,0.0,0.0,218.0,559.0,0.0,23.0,0.0,0.0
-tarnopolskie,Tarnopol,p-033/2,G3. Proniatyn,True,rural,14918,TARNOPOLSKI,Proniatyn,3,81,798.0,139.0,1028.0,13.0,783.0,0.0,0.0,2.0,0.0,0.0,53.0,745.0,0.0,0.0,0.0,0.0
-lwowskie,Drohobycz,p-023/15|p-024/22,Dołhc Medenickie + Dołhe Medenickie,True,rural,11222,DROHOBYCKI,Dołhe Medenickie,3,37,795.0,159.0,942.0,39.0,745.0,3.0,0.0,8.0,0.0,0.0,88.0,707.0,0.0,0.0,0.0,0.0
-lwowskie,Dobromiil,p-021/36,16. liujsko,True,rural,11131,DOBROMILSKI,Hujsko,3,36,788.0,136.0,844.0,9.0,765.0,0.0,0.0,14.0,0.0,0.0,17.0,765.0,0.0,6.0,0.0,0.0
-tarnopolskie,Buczacz,p-019/52|p-020/59,Korościatyn + Korościatyn,False,rural,14374,BUCZACKI,Korościatyn,3,74,782.0,141.0,920.0,764.0,10.0,0.0,2.0,6.0,0.0,0.0,780.0,2.0,0.0,0.0,0.0,0.0
-lwowskie,Sambor,p-054/36,Ozimina,False,rural,12755,SAMBORSKI,Ozimina,3,55,770.0,156.0,813.0,46.0,712.0,0.0,0.0,12.0,0.0,0.0,60.0,710.0,0.0,0.0,0.0,0.0
-tarnopolskie,Zbaraż,p-037/35,Kurniki Iwanczańskie,False,rural,15065,ZBARASKI,Kurniki Iwanczańskie,3,83,734.0,122.0,794.0,406.0,306.0,0.0,0.0,22.0,0.0,0.0,556.0,178.0,0.0,0.0,0.0,0.0
-tarnopolskie,Brody,p-016/20,Folwarki Wielkie.,False,rural,14223,BRODZKI,Folwarki Wielkie,3,73,727.0,126.0,1132.0,98.0,625.0,0.0,0.0,4.0,0.0,0.0,115.0,612.0,0.0,0.0,0.0,0.0
-stanislawowskie,Stryj,p-030/26,Kawczy Kat,False,rural,13885,STRYJSKI,Kawczy Kąt,3,68,718.0,129.0,813.0,5.0,707.0,0.0,0.0,6.0,0.0,0.0,12.0,706.0,0.0,0.0,0.0,0.0
-stanislawowskie,Tłumacz,p-033/38,Słobódka ad Odaje,False,rural,14050,TŁUMACKI,Słobódka ad Odaje,3,70,708.0,130.0,787.0,241.0,458.0,0.0,0.0,9.0,0.0,0.0,261.0,447.0,0.0,0.0,0.0,0.0
-krakowskie,Myślenice,p-040/0,Zawada-Szembek,False,rural,10283,MYŚLENICKI,Zawada Szembek,3,27,703.0,118.0,795.0,703.0,0.0,0.0,0.0,0.0,0.0,0.0,703.0,0.0,0.0,0.0,0.0,0.0
-tarnopolskie,Tarnopol,p-032/55,Ludwikówka,False,rural,14900,TARNOPOLSKI,Ludwikówka,3,81,683.0,140.0,851.0,209.0,474.0,0.0,0.0,0.0,0.0,0.0,219.0,464.0,0.0,0.0,0.0,0.0
-stanislawowskie,Kosów,p-022/37,Fereskul,False,rural,13569,KOSOWSKI (KOSÓW HUCULSKI),Fereskul,3,64,680.0,152.0,707.0,3.0,659.0,0.0,0.0,18.0,0.0,0.0,10.0,660.0,0.0,10.0,0.0,0.0
-pomorskie,Puck,p-053/62,Wielkawieś,False,rural,7741,MORSKI,Wielka Wieś,2,81,641.0,71.0,727.0,637.0,,3.0,1.0,0.0,0.0,0.0,640.0,,0.0,,1.0,0.0
-lwowskie,Sambor,p-054/17,Kulczyce Rustykalne,True,rural,12734,SAMBORSKI,Kulczyce Rnstykalne,3,55,638.0,126.0,662.0,151.0,436.0,0.0,1.0,50.0,0.0,0.0,165.0,421.0,1.0,50.0,1.0,0.0
-krakowskie,Nowy Sącz,p-042/63,Świerkla,False,rural,10443,NOWOSĄDECKI,Świerkla,3,29,614.0,109.0,635.0,583.0,0.0,24.0,0.0,7.0,0.0,0.0,583.0,0.0,24.0,7.0,0.0,0.0
-tarnopolskie,Buczacz,p-020/35,Zalesie,True,rural,14427,BUCZACKI,Zalesie-Koropieckie,3,75,610.0,90.0,696.0,294.0,316.0,0.0,0.0,0.0,0.0,0.0,295.0,315.0,0.0,0.0,0.0,0.0
-tarnopolskie,Buczacz,p-019/45,Huta Stara,False,rural,14369,BUCZACKI,Huta Stara,3,74,607.0,132.0,727.0,602.0,5.0,0.0,0.0,0.0,0.0,0.0,607.0,0.0,0.0,0.0,0.0,0.0
-stanislawowskie,Stanisławów,p-028/57,Chorostków Polski,False,rural,13773,STANISŁAWOWSKI,Chorostków Polski,3,67,603.0,129.0,771.0,478.0,123.0,0.0,0.0,2.0,0.0,0.0,536.0,67.0,0.0,0.0,0.0,0.0
-lwowskie,Lwów,p-037/56|p-039/36,Kaltwasser + Kallwasser,True,rural,11970,LWOWSKI,Kaltwasser,3,46,581.0,85.0,712.0,427.0,60.0,64.0,0.0,30.0,0.0,0.0,508.0,33.0,40.0,0.0,0.0,0.0
-lwowskie,Lisko,p-035/23|p-036/51,Śmiolnik ad Lutówiska + Smolnik ad Lutowiska,True,rural,11811,LESKI,Smolnik ad Lutowiska,3,44,580.0,87.0,713.0,64.0,433.0,4.0,0.0,79.0,0.0,0.0,572.0,4.0,4.0,0.0,0.0,0.0
-stanislawowskie,Skole,p-027/17,Felizienthal,False,rural,13871,STRYJSKI,Felizienthal,3,68,563.0,98.0,676.0,520.0,13.0,0.0,0.0,30.0,0.0,0.0,2.0,12.0,519.0,30.0,0.0,0.0
-pomorskie,Chojnice,p-025/58,Nowa Cerkiew-Królewska,False,rural,6932,CHOJNICKI,Nowa CerkiewKrólewska,2,72,560.0,95.0,581.0,533.0,,27.0,0.0,0.0,0.0,0.0,272.0,,288.0,,0.0,0.0
-tarnopolskie,Brody,p-016/19,Folwarki Male,False,rural,14222,BRODZKI,Folwarki Male,3,73,534.0,114.0,875.0,119.0,404.0,0.0,0.0,11.0,0.0,0.0,133.0,393.0,1.0,7.0,0.0,0.0
-pomorskie,Wąbrzeźno,p-076/58,Golub-Zamek A,True,rural,8541,WĄBRZESKI,Golub Zamek,2,90,513.0,77.0,474.0,79.0,,433.0,0.0,1.0,0.0,0.0,93.0,,420.0,,0.0,0.0
-lwowskie,Nisko,p-044/7,Nowy Kamien (Steinau,False,rural,12232,NIŻAŃSKI,Nowy Kamień (Steinau),3,49,509.0,84.0,501.0,466.0,1.0,38.0,0.0,4.0,0.0,0.0,509.0,0.0,0.0,0.0,0.0,0.0
-stanislawowskie,Kałusz,p-019/5,Babin Zarzeczny,False,rural,13411,KAŁUSKI,Babin Zarzeczny,3,62,494.0,89.0,570.0,2.0,488.0,0.0,0.0,4.0,0.0,0.0,2.0,488.0,0.0,4.0,0.0,0.0
-stanislawowskie,Śniatyn,p-031/49,Kułaczyn,False,rural,13971,ŚNIATYŃSKI,Kułaczyn,3,69,487.0,105.0,514.0,16.0,453.0,0.0,0.0,18.0,0.0,0.0,39.0,448.0,0.0,0.0,0.0,0.0
-lwowskie,Gródek Jagielloński,p-025/4,Białogóra (Weissenberg,False,rural,11292,GRÓDECKI,Białogóra (Weissenberg),3,38,484.0,88.0,664.0,425.0,43.0,0.0,0.0,16.0,0.0,0.0,475.0,0.0,9.0,0.0,0.0,0.0
-lwowskie,Mościska,p-042/32,Słomianka,False,rural,12169,MOŚCISKI,Słomianka,3,48,480.0,88.0,520.0,471.0,5.0,0.0,0.0,4.0,0.0,0.0,480.0,0.0,0.0,0.0,0.0,0.0
-lwowskie,Rzeszów,p-052/47,Hucisko ad Przewrołne,True,rural,12610,RZESZOWSKI,Hucisko ad Przewrotne,3,53,478.0,95.0,472.0,474.0,0.0,0.0,0.0,4.0,0.0,0.0,474.0,0.0,0.0,4.0,0.0,0.0
-krakowskie,Dąbrowa,p-027/23,Tonie (Tonia,False,rural,9519,DĄBROWSKI,Tonie (Tonią],3,19,460.0,93.0,459.0,450.0,0.0,0.0,0.0,10.0,0.0,0.0,458.0,0.0,0.0,0.0,2.0,0.0
-poznanskie,Krotoszyn,p-060/35,Dobrzyca Zamek,False,manor,3681,KROTOSZYŃSKI,DobrzycaZamek,2,35,447.0,22.0,485.0,427.0,,20.0,0.0,0.0,0.0,0.0,429.0,,18.0,,0.0,0.0
-lwowskie,Sambor,p-054/63,BA. Wolica Polska,True,rural,12796,SAMBORSKI,Wplica Polska,3,55,435.0,72.0,435.0,325.0,97.0,0.0,0.0,13.0,0.0,0.0,332.0,98.0,0.0,5.0,0.0,0.0
-stanislawowskie,Rohatyn,p-025/47|p-026/55,Podbórze + Podburze,True,rural,13722,ROHATYŃSKI,Podbórze,3,66,434.0,60.0,461.0,100.0,312.0,0.0,0.0,22.0,0.0,0.0,126.0,301.0,0.0,7.0,0.0,0.0
-stanislawowskie,Dolina,p-016/45,Niagryn_,False,rural,13322,DOLIŃSKI,Niagryn,3,61,426.0,86.0,563.0,165.0,261.0,0.0,0.0,0.0,0.0,0.0,129.0,260.0,7.0,0.0,30.0,0.0
-lwowskie,Rudki,p-050/32,Blozew Dolna,False,rural,12503,RUDECKI,Błozew Dolna,3,52,425.0,76.0,522.0,0.0,425.0,0.0,0.0,0.0,0.0,0.0,0.0,425.0,0.0,0.0,0.0,0.0
-pomorskie,Chojnice,p-028/44,Twarożnica,False,manor,6987,CHOJNICKI,Twarożnica,2,72,414.0,53.0,424.0,412.0,,2.0,0.0,0.0,0.0,0.0,414.0,,0.0,,0.0,0.0
-lwowskie,Żółkiew,p-065/19|p-066/4,Udnów + Udnów,False,rural,13268,ŻÓŁKIEWSKI,Udnów,3,61,409.0,68.0,490.0,146.0,257.0,6.0,0.0,0.0,0.0,0.0,300.0,109.0,0.0,0.0,0.0,0.0
-tarnopolskie,Borszczów,p-015/13|p-016/3,Zwiahel + Zwiahel,False,rural,14208,BORSZCZOWSKI,Zwiahel,3,72,396.0,66.0,414.0,75.0,292.0,0.0,0.0,29.0,0.0,0.0,106.0,290.0,0.0,0.0,0.0,0.0
-poznanskie,Wągrowiec,p-130/62,Panigródz Stąry,False,rural,5927,WĄGROWIECKI,Panigródz Stary,2,60,385.0,45.0,412.0,380.0,,5.0,0.0,0.0,0.0,0.0,380.0,,5.0,,0.0,0.0
-pomorskie,Kościerzyna,p-045/65,Podleś,False,rural,7455,KOŚCIERSKI,Podleś,2,78,385.0,55.0,433.0,123.0,,262.0,0.0,0.0,0.0,0.0,123.0,,262.0,,0.0,0.0
-krakowskie,Nowy Sącz,p-041/23,Lęki ad Kąty,False,rural,10372,NOWOSĄDECKI,Łęki ad Kąty,3,28,377.0,63.0,393.0,371.0,0.0,0.0,0.0,6.0,0.0,0.0,377.0,0.0,0.0,0.0,0.0,0.0
-lwowskie,Kolbuszowa,p-031/53,Ranischau,True,rural,11573,KOLBUSZOWSKI,Raniscbau,3,41,369.0,65.0,403.0,261.0,0.0,60.0,0.0,48.0,0.0,0.0,312.0,0.0,57.0,0.0,0.0,0.0
-pomorskie,Gniew,p-032/49,Smętowo,False,manor,7968,STAROGARDZKI,Smętowo,2,84,365.0,29.0,451.0,351.0,,14.0,0.0,0.0,0.0,0.0,353.0,,12.0,,0.0,0.0
-tarnopolskie,Kamionka Strumiłowa,p-024/50|p-025/15,Podzamcze + Podzamcze,False,rural,14520,KAMIONECKI,Podzamcze,3,76,364.0,44.0,491.0,228.0,83.0,1.0,0.0,52.0,0.0,0.0,326.0,38.0,0.0,0.0,0.0,0.0
-poznanskie,Leszno,p-063/65,Osieczna Zamek,False,manor,3821,LESZCZYŃSKI,Osieczna Zamek,2,36,360.0,20.0,401.0,310.0,,50.0,0.0,0.0,0.0,0.0,305.0,,55.0,,0.0,0.0
-tarnopolskie,Borszczów,p-014/5,Babińce ad Dźwinogród,False,rural,14137,BORSZCZOWSKI,Babińce ad Dźwinogród,3,72,360.0,82.0,416.0,98.0,243.0,0.0,0.0,19.0,0.0,0.0,102.0,239.0,0.0,19.0,0.0,0.0
-pomorskie,Brodnica,p-017/47,Nowydwór pod Lidzbarkiem,False,rural,7037,DZIAŁDOWSKI,Nowydwór pod Lidzbarkiem,2,73,334.0,58.0,395.0,316.0,,18.0,0.0,0.0,0.0,0.0,334.0,,0.0,,0.0,0.0
-poznanskie,Strzelno,p-106/29,Kruszwica-Grodztwo,False,manor,4146,MOGILEŃSKI,KruszwicaGrodztwo,2,40,330.0,13.0,278.0,299.0,,30.0,1.0,0.0,0.0,0.0,299.0,,30.0,,1.0,0.0
-tarnopolskie,Kamionka Strumiłowa,p-024/29,Krzywulanka,False,rural,14503,KAMIONECKI,Krzywulanka,3,76,323.0,43.0,430.0,141.0,77.0,30.0,0.0,75.0,0.0,0.0,184.0,68.0,30.0,41.0,0.0,0.0
-tarnopolskie,Tarnopol,p-033/5,Rusianówka,False,rural,14921,TARNOPOLSKI,Rusianówka,3,81,303.0,54.0,317.0,66.0,237.0,0.0,0.0,0.0,0.0,0.0,85.0,218.0,0.0,0.0,0.0,0.0
-poznanskie,Pleszew,p-091/50,Nowawieś,False,rural,2950,JAROCIŃSKI,Nowawieś,2,26,298.0,31.0,267.0,255.0,,43.0,0.0,0.0,0.0,0.0,261.0,,37.0,,0.0,0.0
-pomorskie,Działdowo,p-029/62,Pryoma,False,rural,7043,DZIAŁDOWSKI,Pryoma,2,73,296.0,40.0,301.0,79.0,,217.0,0.0,0.0,0.0,0.0,95.0,,201.0,,0.0,0.0
-tarnopolskie,Buczacz,p-020/18,Sawałuski,False,rural,14410,BUCZACKI,Sawałuski,3,75,294.0,57.0,284.0,63.0,231.0,0.0,0.0,0.0,0.0,0.0,65.0,229.0,0.0,0.0,0.0,0.0
-krakowskie,Ropczyce,p-049/59,Zdziary (Żdżary,False,rural,10686,ROPCZYCKI,Zdziary (Źdżary),3,31,271.0,58.0,315.0,271.0,0.0,0.0,0.0,0.0,0.0,0.0,271.0,0.0,0.0,0.0,0.0,0.0
-krakowskie,Nowy Sącz,p-042/57,Rostoka Ryterska,False,rural,10425,NOWOSĄDECKI,Rostoka Ryterska,3,29,269.0,44.0,309.0,257.0,0.0,0.0,0.0,12.0,0.0,0.0,269.0,0.0,0.0,0.0,0.0,0.0
-krakowskie,Jasło,p-033/15,Siedliska ad Żmigród,False,rural,9755,JASIELSKI,Siedliska ad Żmigród,3,22,259.0,53.0,256.0,259.0,0.0,0.0,0.0,0.0,0.0,0.0,259.0,0.0,0.0,0.0,0.0,0.0
-tarnopolskie,Brzeżany,p-017/56|p-018/60,Krasnopuszcza + Krasnopuszcza,False,rural,14302,BRZEŻAŃSKI,Krasnopuszcza,3,73,252.0,45.0,290.0,3.0,249.0,0.0,0.0,0.0,0.0,0.0,3.0,249.0,0.0,0.0,0.0,0.0
-poznanskie,Strzelno,p-106/61,Ostrowo nad Gopłem,False,manor,4166,MOGILEŃSKI,Ostrowo nad Gopłem,2,40,248.0,18.0,251.0,248.0,,0.0,0.0,0.0,0.0,0.0,248.0,,0.0,,0.0,0.0
-krakowskie,Grybów,p-030/33,Berdechów ad Bugaj,False,rural,9544,GORLICKI,Berdechów ad Bugaj,3,19,247.0,43.0,285.0,243.0,0.0,0.0,0.0,4.0,0.0,0.0,247.0,0.0,0.0,0.0,0.0,0.0
-lwowskie,Jaworów,p-030/1,Moosberg,False,rural,11496,JAWOROWSKI,Moosberg,3,40,247.0,36.0,220.0,107.0,70.0,58.0,1.0,11.0,0.0,0.0,114.0,63.0,59.0,11.0,0.0,0.0
-tarnopolskie,Borszczów,p-014/73,Trójca,False,rural,14194,BORSZCZOWSKI,Trójca,3,72,241.0,54.0,264.0,161.0,72.0,0.0,6.0,2.0,0.0,0.0,185.0,56.0,0.0,0.0,0.0,0.0
-pomorskie,Tczew,p-069/30,Nowydwór,False,manor,8290,TCZEWSKI,Nowydwór,2,87,238.0,11.0,203.0,238.0,,0.0,0.0,0.0,0.0,0.0,238.0,,0.0,,0.0,0.0
-stanislawowskie,Skole,p-027/15,Annaberg,False,rural,13855,STRYJSKI,Annaberg,3,68,237.0,42.0,283.0,213.0,8.0,0.0,0.0,16.0,0.0,0.0,19.0,7.0,211.0,0.0,0.0,0.0
-lwowskie,Lwów,p-038/39,Reichenbach,False,rural,12013,LWOWSKI,Reichenbach,3,46,231.0,37.0,232.0,19.0,70.0,129.0,6.0,7.0,0.0,0.0,19.0,70.0,135.0,7.0,0.0,0.0
-pomorskie,Chełmno,p-023/45,[64 zygląd,False,manor,6872,CHEŁMIŃSKI,Żygląd,2,71,229.0,9.0,162.0,217.0,,12.0,0.0,0.0,0.0,0.0,219.0,,10.0,,0.0,0.0
-pomorskie,Świecie,p-066/24,Mieliwo,False,manor,8156,ŚWIECKI,Mieliwo,2,86,228.0,22.0,268.0,167.0,,61.0,0.0,0.0,0.0,0.0,199.0,,29.0,,0.0,0.0
-pomorskie,Chełmno,p-022/0,Bocień,False,manor,6822,CHEŁMIŃSKI,Bocień,2,71,219.0,13.0,226.0,218.0,,1.0,0.0,0.0,0.0,0.0,213.0,,6.0,,0.0,0.0
-pomorskie,Brodnica,p-019/21,Mileszewy,False,manor,6715,BRODNICKI,Mileszewy,2,69,209.0,10.0,193.0,196.0,,13.0,0.0,0.0,0.0,0.0,195.0,,14.0,,0.0,0.0
-lwowskie,Gródek Jagielloński,p-025/45,Schónthał,False,rural,11332,GRÓDECKI,Schönthal,3,39,209.0,32.0,211.0,20.0,70.0,110.0,0.0,9.0,0.0,0.0,209.0,0.0,0.0,0.0,0.0,0.0
-poznanskie,Szamotuły,p-110/29,Konin pod Pniewami,False,manor,5255,SZAMOTULSKI,Konin pod Pniewami,2,52,193.0,12.0,229.0,174.0,,19.0,0.0,0.0,0.0,0.0,173.0,,20.0,,0.0,0.0
-lwowskie,Bóbrka,p-016/29|p-017/44,Ernsdorf + Ernsdorf,False,rural,10990,BÓBRECKI,Ernsdorf,3,35,192.0,18.0,149.0,140.0,47.0,0.0,0.0,5.0,0.0,0.0,135.0,45.0,12.0,0.0,0.0,0.0
-lwowskie,Lisko,p-034/40,Krywe ad Cisna,False,rural,11757,LESKI,Krywe ad Cisną,3,43,191.0,36.0,258.0,8.0,183.0,0.0,0.0,0.0,0.0,0.0,8.0,183.0,0.0,0.0,0.0,0.0
-pomorskie,Sępolno,p-056/22,"Wysoka, ||.",False,rural,7855,SĘPOLEŃSKI,Wysoka,2,82,188.0,23.0,197.0,16.0,,172.0,0.0,0.0,0.0,0.0,18.0,,170.0,,0.0,0.0
-pomorskie,Tuchola,p-075/51,Radzimin,False,manor,8510,TUCHOLSKI,Radzimin,2,90,188.0,10.0,150.0,118.0,,70.0,0.0,0.0,0.0,0.0,66.0,,122.0,,0.0,0.0
-poznanskie,Witkowo,p-136/15,Grzybowo-Rabieżyce,False,manor,6261,WRZESIŃSKI,Grzybowo Rabieźyce,2,64,187.0,12.0,164.0,187.0,,0.0,0.0,0.0,0.0,0.0,187.0,,0.0,,0.0,0.0
-pomorskie,Starogard,p-060/70,Starogard - Stadnina,False,manor,7972,STAROGARDZKI,Starogard-Stadnina,2,84,183.0,13.0,235.0,183.0,,0.0,0.0,0.0,0.0,0.0,183.0,,0.0,,0.0,0.0
-poznanskie,Odolanów,p-081/31,Baby _,False,manor,4683,OSTROWSKI (OSTRÓW WIELKOPOLSKI),Baby,2,46,180.0,10.0,187.0,179.0,,1.0,0.0,0.0,0.0,0.0,179.0,,1.0,,0.0,0.0
-poznanskie,Inowrocław,p-044/60,Wójtostwo,False,manor,2861,INOWROCŁAWSKI,Wójtostwo,2,25,179.0,9.0,133.0,153.0,,25.0,1.0,0.0,0.0,0.0,159.0,,20.0,,0.0,0.0
-pomorskie,Grudziądz,p-035/40,Hansfeld,False,manor,7193,GRUDZIĄDZKI,Hansfeld,2,75,178.0,9.0,125.0,157.0,,21.0,0.0,0.0,0.0,0.0,157.0,,21.0,,0.0,0.0
-lwowskie,Gródek Jagielloński,p-025/16,Ebenau,False,rural,11304,GRÓDECKI,Ebenau,3,38,174.0,28.0,158.0,153.0,17.0,0.0,0.0,4.0,0.0,0.0,84.0,17.0,73.0,0.0,0.0,0.0
-pomorskie,Brodnica,p-018/51,Buczek,False,manor,6697,BRODNICKI,Buczek,2,69,169.0,10.0,147.0,133.0,,36.0,0.0,0.0,0.0,0.0,133.0,,36.0,,0.0,0.0
-pomorskie,Brodnica,p-019/35,Piecewo,False,manor,6720,BRODNICKI,Piecewo,2,69,166.0,11.0,160.0,162.0,,4.0,0.0,0.0,0.0,0.0,163.0,,3.0,,0.0,0.0
-pomorskie,Tuchola,p-075/56,Świt,False,manor,8512,TUCHOLSKI,Świt,2,90,166.0,25.0,171.0,148.0,,18.0,0.0,0.0,0.0,0.0,146.0,,20.0,,0.0,0.0
-poznanskie,Ostrów,p-083/70,Kocięba-Ludwików,False,manor,4704,OSTROWSKI (OSTRÓW WIELKOPOLSKI),Kocięba Ludwików,2,46,164.0,7.0,142.0,164.0,,0.0,0.0,0.0,0.0,0.0,164.0,,0.0,,0.0,0.0
-lwowskie,Dobromiil,p-022/25,Rudawka pod Nanową,False,rural,11190,DOBROMILSKI,Rudawka pod Nanowa,3,37,164.0,29.0,207.0,4.0,145.0,0.0,0.0,15.0,0.0,0.0,4.0,145.0,0.0,15.0,0.0,0.0
-tarnopolskie,Trembowla,p-034/54,Nowy Tyczyn,False,rural,14960,TREMBOWELSKI,Nowy Tyczyn,3,81,155.0,21.0,196.0,151.0,4.0,0.0,0.0,0.0,0.0,0.0,155.0,0.0,0.0,0.0,0.0,0.0
-poznanskie,Wągrowiec,p-133/22,Redgoszcz,False,manor,6025,WĄGROWIECKI,Redgoszcz,2,61,150.0,7.0,139.0,150.0,,0.0,0.0,0.0,0.0,0.0,150.0,,0.0,,0.0,0.0
-lwowskie,Bóbrka,p-016/68,Rehfeld,False,rural,11030,BÓBRECKI,Rehfeld,3,35,147.0,23.0,129.0,115.0,24.0,0.0,0.0,8.0,0.0,0.0,126.0,21.0,0.0,0.0,0.0,0.0
-poznanskie,Środa,p-127/47,Lubrze,False,manor,5595,ŚREDZKI,Lubrze,2,56,143.0,8.0,131.0,135.0,,8.0,0.0,0.0,0.0,0.0,135.0,,8.0,,0.0,0.0
-tarnopolskie,Podhajce,p-025/49,Kamienna Góra,False,rural,14617,PODHAJECKI,Kamienna Góra,3,77,142.0,31.0,148.0,34.0,108.0,0.0,0.0,0.0,0.0,0.0,34.0,108.0,0.0,0.0,0.0,0.0
-poznanskie,Międzychód,p-067/71,Sieraków-Stadnina,False,manor,3928,MIĘDZYCHODZKI,Sieraków Stadnina,2,37,140.0,10.0,158.0,140.0,,0.0,0.0,0.0,0.0,0.0,140.0,,0.0,,0.0,0.0
-lwowskie,Gródek Jagielloński,p-025/54,Walddorf,False,rural,11341,GRÓDECKI,Walddorf,3,39,136.0,22.0,140.0,46.0,43.0,0.0,31.0,16.0,0.0,0.0,62.0,74.0,0.0,0.0,0.0,0.0
-pomorskie,Wąbrzeźno,p-078/37,Konsta ncjewo,False,manor,8607,WĄBRZESKI,Kónstancjewo,2,91,135.0,17.0,118.0,62.0,,73.0,0.0,0.0,0.0,0.0,82.0,,53.0,,0.0,0.0
-pomorskie,Brodnica,p-019/33,Opalenica,False,manor,6719,BRODNICKI,Opalenica,2,69,125.0,4.0,72.0,125.0,,0.0,0.0,0.0,0.0,0.0,125.0,,0.0,,0.0,0.0
-poznanskie,Poznań,p-096/47,Kruszewnia,False,manor,4952,POZNAŃSKI,Kruszewnia,2,49,121.0,6.0,125.0,121.0,,0.0,0.0,0.0,0.0,0.0,121.0,,0.0,,0.0,0.0
-poznanskie,Szubin,p-113/46,Nadkanale,False,rural,5352,SZUBIŃSKI,Nadkanale,2,53,119.0,20.0,123.0,35.0,,84.0,0.0,0.0,0.0,0.0,41.0,,78.0,,0.0,0.0
-poznanskie,Kościan,p-056/12,Sepnó I,False,manor,3537,KOŚCIAŃSKI,Sepno I,2,33,114.0,6.0,134.0,114.0,,0.0,0.0,0.0,0.0,0.0,114.0,,0.0,,0.0,0.0
-krakowskie,Nowy Sącz,p-041/2,Gaj (Hutweide,False,rural,10329,NOWOSĄDECKI,Gaj (Hutweide),3,28,109.0,16.0,108.0,82.0,0.0,18.0,0.0,9.0,0.0,0.0,96.0,0.0,13.0,0.0,0.0,0.0
-poznanskie,Odolanów,p-082/7,Zalesie,False,manor,4747,OSTROWSKI (OSTRÓW WIELKOPOLSKI),Zalesie,2,46,107.0,3.0,106.0,100.0,,7.0,0.0,0.0,0.0,0.0,107.0,,0.0,,0.0,0.0
-stanislawowskie,Dolina,p-017/2,Teresówka,False,rural,13350,DOLIŃSKI,Teresówka,3,62,103.0,19.0,162.0,100.0,3.0,0.0,0.0,0.0,0.0,0.0,13.0,8.0,81.0,0.0,1.0,0.0
-pomorskie,Puck,p-054/10,Koźlinki-Szarydwór,False,manor,7769,MORSKI,Koźlinki Szarydwór,2,81,101.0,7.0,49.0,31.0,,70.0,0.0,0.0,0.0,0.0,28.0,,73.0,,0.0,0.0
-pomorskie,Świecie,p-061/53,Bzówko,False,rural,7997,ŚWIECKI,Bzówko,2,84,99.0,15.0,92.0,45.0,,54.0,0.0,0.0,0.0,0.0,45.0,,54.0,,0.0,0.0
-poznanskie,Inowrocław,p-042/66,Cierpiszewo,False,manor,2782,INOWROCŁAWSKI,Ci erpiszewo,2,24,93.0,17.0,98.0,60.0,,33.0,0.0,0.0,0.0,0.0,60.0,,33.0,,0.0,0.0
-lwowskie,Gródek Jagielloński,p-025/35,Neuhof,False,rural,11323,GRÓDECKI,Neuhof,3,39,90.0,14.0,119.0,17.0,26.0,32.0,15.0,0.0,0.0,0.0,18.0,25.0,47.0,0.0,0.0,0.0
-poznanskie,Śrem,p-121/59,Szczodrochowo,False,rural,5753,ŚREMSKI,Szczodrochowo,2,58,88.0,12.0,72.0,88.0,,0.0,0.0,0.0,0.0,0.0,88.0,,0.0,,0.0,0.0
-poznanskie,Pleszew,p-093/29,Turowy,False,manor,3093,JAROCIŃSKI,Turowy,2,28,85.0,7.0,62.0,85.0,,0.0,0.0,0.0,0.0,0.0,85.0,,0.0,,0.0,0.0
-pomorskie,Starogard,p-060/71,Starylas,False,manor,7973,STAROGARDZKI,Starylas,2,84,80.0,9.0,78.0,78.0,,0.0,2.0,0.0,0.0,0.0,75.0,,5.0,,0.0,0.0
-pomorskie,Tczew,p-069/42,Ropuchy,False,manor,8293,TCZEWSKI,Ropuchy,2,87,80.0,4.0,82.0,80.0,,0.0,0.0,0.0,0.0,0.0,80.0,,0.0,,0.0,0.0
-pomorskie,Chojnice,p-027/89,Nowa Cerkiew-Szlachecka,False,manor,6981,CHOJNICKI,Nowa CerkiewSzlachecka,2,72,79.0,4.0,93.0,65.0,,14.0,0.0,0.0,0.0,0.0,52.0,,27.0,,0.0,0.0
-pomorskie,Wąbrzeźno,p-079/19,Zawada,False,manor,8631,WĄBRZESKI,Zawada,2,91,74.0,5.0,59.0,68.0,,6.0,0.0,0.0,0.0,0.0,68.0,,6.0,,0.0,0.0
-pomorskie,Wejherowo,p-083/14,Nowydwór,False,manor,7780,MORSKI,Nowydwór,2,81,71.0,5.0,67.0,68.0,,3.0,0.0,0.0,0.0,0.0,71.0,,0.0,,0.0,0.0
-poznanskie,Poznań,p-096/71,Rybitwy,False,manor,4974,POZNAŃSKI,Rybitwy,2,49,69.0,4.0,65.0,44.0,,25.0,0.0,0.0,0.0,0.0,53.0,,16.0,,0.0,0.0
-pomorskie,Grudziądz,p-036/15,Ramutki _,False,manor,7213,GRUDZIĄDZKI,Ramutki,2,75,68.0,3.0,28.0,68.0,,0.0,0.0,0.0,0.0,0.0,66.0,,2.0,,0.0,0.0
-pomorskie,Brodnica,p-019/23,Mszano Leśnictwo,False,manor,6716,BRODNICKI,MszanoLeśnictwo,2,69,67.0,7.0,79.0,65.0,,2.0,0.0,0.0,0.0,0.0,66.0,,1.0,,0.0,0.0
-pomorskie,Starogard,p-060/5,Jawornik,False,manor,7951,STAROGARDZKI,Jawornik,2,83,57.0,8.0,65.0,53.0,,4.0,0.0,0.0,0.0,0.0,53.0,,4.0,,0.0,0.0
-poznanskie,Szubin,p-113/45,Mycielewo,False,rural,5351,SZUBIŃSKI,Mycielewo,2,53,56.0,6.0,46.0,56.0,,0.0,0.0,0.0,0.0,0.0,56.0,,0.0,,0.0,0.0
-pomorskie,Świecie,p-064/19,Suchom,False,rural,8486,TUCHOLSKI,Suchom,2,89,56.0,7.0,46.0,56.0,,0.0,0.0,0.0,0.0,0.0,56.0,,0.0,,0.0,0.0
-poznanskie,Międzychód,p-066/11,Śrem-Wieś,False,rural,3892,MIĘDZYCHODZKI,Śrem-Wieś,2,37,54.0,10.0,62.0,23.0,,31.0,0.0,0.0,0.0,0.0,23.0,,31.0,,0.0,0.0
-poznanskie,Oborniki,p-077/12,Władyszyn,False,rural,4504,OBORNICKI,Władyszyn,2,44,54.0,6.0,52.0,26.0,,28.0,0.0,0.0,0.0,0.0,27.0,,27.0,,0.0,0.0
-poznanskie,Wyrzysk,p-146/48,Józefinin,False,manor,6441,WYRZYSKI,Józefinin,2,66,53.0,4.0,58.0,53.0,,0.0,0.0,0.0,0.0,0.0,53.0,,0.0,,0.0,0.0
-poznanskie,Śrem,p-124/0,Szczodrochowo,False,manor,5823,ŚREMSKI,Szczodrochowo,2,59,52.0,8.0,56.0,51.0,,0.0,1.0,0.0,0.0,0.0,52.0,,0.0,,0.0,0.0
-pomorskie,Grudziądz,p-036/45,Szynwałd-Plebanka,False,manor,7223,GRUDZIĄDZKI,Szynwałd-Plebanka,2,75,52.0,5.0,54.0,51.0,,1.0,0.0,0.0,0.0,0.0,52.0,,0.0,,0.0,0.0
-poznanskie,Poznań,p-095/60,Staragórka,False,rural,4888,POZNAŃSKI,Staragórka,2,48,51.0,5.0,43.0,51.0,,0.0,0.0,0.0,0.0,0.0,51.0,,0.0,,0.0,0.0
-pomorskie,Gniew,p-031/25,Małe Pólko,False,rural,8229,TCZEWSKI,Małe Pólko,2,86,47.0,6.0,53.0,39.0,,8.0,0.0,0.0,0.0,0.0,39.0,,8.0,,0.0,0.0
-pomorskie,Wąbrzeźno,p-078/34,Hamer,False,manor,8604,WĄBRZESKI,Hamer,2,91,47.0,5.0,163.0,42.0,,5.0,0.0,0.0,0.0,0.0,47.0,,0.0,,0.0,0.0
-lwowskie,Dobromiil,p-022/19,Prinzenthał,False,rural,11184,DOBROMILSKI,Prinzenthal,3,37,41.0,8.0,60.0,0.0,5.0,36.0,0.0,0.0,0.0,0.0,0.0,5.0,36.0,0.0,0.0,0.0
-poznanskie,Wyrzysk,p-146/72,Łobżonka,False,manor,6450,WYRZYSKI,Łobżonka,2,66,40.0,3.0,60.0,13.0,,23.0,4.0,0.0,0.0,0.0,18.0,,22.0,,0.0,0.0
-poznanskie,Wągrowiec,p-131/35,Runówko,False,rural,5959,WĄGROWIECKI,Runówko,2,60,37.0,4.0,31.0,30.0,,7.0,0.0,0.0,0.0,0.0,37.0,,0.0,,0.0,0.0
-pomorskie,Chojnice,p-027/84,Nieżórawa,False,manor,6980,CHOJNICKI,Nieżórawa,2,72,36.0,7.0,38.0,28.0,,8.0,0.0,0.0,0.0,0.0,36.0,,0.0,,0.0,0.0
-poznanskie,Rawicz,p-103/12,Wielkibór,False,manor,5119,RAWICKI,Wielkibór,2,51,34.0,6.0,31.0,34.0,,0.0,0.0,0.0,0.0,0.0,34.0,,0.0,,0.0,0.0
-poznanskie,Kępno,p-052/42,Olszowa Podmiejska,False,manor,3275,KĘPIŃSKI,Olszowa Pod* miejska,2,30,33.0,2.0,47.0,33.0,,0.0,0.0,0.0,0.0,0.0,33.0,,0.0,,0.0,0.0
-pomorskie,Wąbrzeźno,p-076/36,Buczek,False,rural,8530,WĄBRZESKI,Buczek,2,90,33.0,4.0,31.0,0.0,,33.0,0.0,0.0,0.0,0.0,0.0,,33.0,,0.0,0.0
-pomorskie,Grudziądz,p-036/76,Zielona Góra,False,manor,7233,GRUDZIĄDZKI,Zielona Góra,2,75,32.0,3.0,39.0,32.0,,0.0,0.0,0.0,0.0,0.0,32.0,,0.0,,0.0,0.0
-pomorskie,Kartuzy,p-043/16,Zdroje,False,manor,7385,KARTUSKI,Zdroje,2,77,31.0,3.0,37.0,31.0,,0.0,0.0,0.0,0.0,0.0,25.0,,6.0,,0.0,0.0
-pomorskie,Wąbrzeźno,p-078/66,Nowymłyn,False,manor,8614,WĄBRZESKI,Nowymłyn,2,91,30.0,3.0,27.0,11.0,,19.0,0.0,0.0,0.0,0.0,11.0,,19.0,,0.0,0.0
-pomorskie,Toruń,p-072/14,Elsneroda,False,manor,8386,TORUŃSKI,Elsneroda,2,88,21.0,4.0,67.0,17.0,,4.0,0.0,0.0,0.0,0.0,21.0,,0.0,,0.0,0.0
-pomorskie,Brodnica,p-018/77,Kantyla,False,manor,6708,BRODNICKI,Kantyła,2,69,14.0,2.0,20.0,8.0,,6.0,0.0,0.0,0.0,0.0,8.0,,6.0,,0.0,0.0
-poznanskie,Wyrzysk,p-147/26,Runowskimłyn,False,manor,6460,WYRZYSKI,Runowski Młyn,2,66,13.0,3.0,8.0,0.0,,13.0,0.0,0.0,0.0,0.0,0.0,,13.0,,0.0,0.0
-poznanskie,Szubin,p-116/29,Ustronie,False,manor,5455,SZUBIŃSKI,Ustronie,2,54,10.0,1.0,9.0,9.0,,1.0,0.0,0.0,0.0,0.0,10.0,,0.0,,0.0,0.0
-pomorskie,Świecie,p-065/79,Huta,False,manor,8145,ŚWIECKI,Huta,2,86,8.0,1.0,11.0,0.0,,8.0,0.0,0.0,0.0,0.0,0.0,,8.0,,0.0,0.0
-pomorskie,Kościerzyna,p-047/57,Ryła,False,manor,7520,KOŚCIERSKI,Ryła,2,78,5.0,1.0,8.0,5.0,,0.0,0.0,0.0,0.0,0.0,5.0,,0.0,,0.0,0.0
+vol,powiat_1921,source,labels,reviewed,section,index_row,district,name,part,page,pop21,bld21,pop31,rel_rc,rel_gc,rel_ev,rel_ochr,rel_jew,rel_onchr,rel_unk,nat_pl,nat_rus,nat_de,nat_jew,nat_oth,nat_unk,sequence
+lwowskie,Rawa Ruska,p-048/47|p-049/53,Kamionka Wołoska + Kamionka Wołoska,False,rural,12447,RAWSKI (RAWA RUSKA),Kamionka Wołoska,3,51,9379.0,1718.0,10549.0,138.0,9018.0,3.0,7.0,213.0,0.0,0.0,1852.0,7417.0,0.0,109.0,1.0,0.0,
+tarnopolskie,Buczacz,p-019/65|p-020/69,Nagórzan + Nagórzanka,True,rural,14387,BUCZACKI,Nagórzanka,3,74,3011.0,530.0,3541.0,1347.0,1427.0,0.0,0.0,237.0,0.0,0.0,1755.0,1254.0,0.0,2.0,0.0,0.0,
+stanislawowskie,Dolina,p-016/10|p-017/16,Czołhany + Czołhany,False,rural,13289,DOLIŃSKI,Czołhany,3,61,1892.0,364.0,2267.0,29.0,1730.0,0.0,0.0,133.0,0.0,0.0,83.0,1719.0,0.0,90.0,0.0,0.0,
+tarnopolskie,Borszczów,p-015/4|p-015/67,Wołkowce ad Borszczów + Wołkowce ad Borszczów,False,rural,14200,BORSZCZOWSKI,Wołkowce ad Borszczów,3,72,1588.0,372.0,1931.0,598.0,952.0,0.0,0.0,38.0,0.0,0.0,659.0,899.0,1.0,29.0,0.0,0.0,
+tarnopolskie,Borszczów,p-014/6|p-015/15,Babińce ad Krzywcze + I. Babińce ad Krzywcze,False,rural,14138,BORSZCZOWSKI,Babińce ad Krzywcze,3,72,1428.0,345.0,1582.0,38.0,1347.0,0.0,0.0,41.0,2.0,0.0,101.0,1327.0,0.0,0.0,0.0,0.0,
+tarnopolskie,Złoczów,p-041/40|p-042/34,Wicyń + Wicyń,False,rural,15250,ZŁOCZOWSKI,Wicyń,3,85,1338.0,239.0,1523.0,1301.0,9.0,0.0,0.0,28.0,0.0,0.0,1312.0,7.0,0.0,19.0,0.0,0.0,
+lwowskie,Jaworów,p-029/61,Kurniki,False,rural,11491,JAWOROWSKI,Kurniki,3,40,1267.0,229.0,1554.0,9.0,1239.0,0.0,0.0,19.0,0.0,0.0,14.0,1239.0,0.0,14.0,0.0,0.0,The row after this entry matches in both books (733 people and 141 residential buildings).
+lwowskie,Drohobycz,p-023/24,Kolpi,True,rural,11230,DROHOBYCKI,Kołpiec,3,38,1259.0,224.0,1381.0,60.0,1140.0,30.0,0.0,29.0,0.0,0.0,110.0,1109.0,12.0,28.0,0.0,0.0,"The row before this entry matches in both books (2,079 people and 393 residential buildings)."
+krakowskie,Brzesko,p-022/42,Brzezowiec-Słotwina,False,rural,9262,BRZESKI (BRZESKO),Brzezowiec Słotwina,3,16,1255.0,206.0,1632.0,1192.0,7.0,4.0,0.0,52.0,0.0,0.0,1253.0,0.0,2.0,0.0,0.0,0.0,
+stanislawowskie,Stanisławów,p-029/65,Wołczków,False,rural,13847,STANISŁAWOWSKI,Wołczków,3,68,1106.0,227.0,1154.0,1006.0,90.0,0.0,0.0,10.0,0.0,0.0,1077.0,29.0,0.0,0.0,0.0,0.0,"The row after this entry matches in both books (1,779 people and 295 residential buildings)."
+lwowskie,Przemyśl,p-044/48,"Babice nad Sanem, mko",True,rural,12254,PRZEMYSKI,Babice nad Sanem (m-ko),3,49,1105.0,194.0,1116.0,718.0,348.0,0.0,0.0,39.0,0.0,0.0,964.0,137.0,0.0,4.0,0.0,0.0,"The row after this entry matches after combining Bachórzec (p-044/49) with its estate (p-046/41), giving 1,184 people and 217 residential buildings."
+stanislawowskie,Stanisławów,p-029/36,Pa cykó,True,rural,13816,STANISŁAWOWSKI,Pacyków,3,67,1052.0,218.0,1403.0,78.0,966.0,1.0,0.0,7.0,0.0,0.0,72.0,970.0,4.0,5.0,1.0,0.0,"The row before this entry matches in both books (686 people and 110 residential buildings). The row after this entry matches in both books (1,022 people and 160 residential buildings)."
+lwowskie,Jaworów,p-030/6|p-030/61,Mużytowice Narodowe + Mużyłowice Narodowe,True,rural,11499,JAWOROWSKI,Mtiżyłowice Narodowe,3,40,1006.0,163.0,1194.0,75.0,920.0,0.0,0.0,11.0,0.0,0.0,14.0,918.0,63.0,11.0,0.0,0.0,
+stanislawowskie,Skole,p-027/29|p-028/11,Korczyn Rustykalny + Korczyn Rustykalny,False,rural,13891,STRYJSKI,Korczyn Rustykalny,3,68,1004.0,189.0,1186.0,40.0,944.0,0.0,0.0,20.0,0.0,0.0,82.0,912.0,0.0,10.0,0.0,0.0,
+stanislawowskie,Rohatyn,p-026/3|p-027/3,Zagórze Knihynickie + Zagórze Knihynickie,False,rural,13754,ROHATYŃSKI,Zagórze Knihynickie,3,66,1001.0,175.0,1404.0,156.0,803.0,1.0,0.0,41.0,0.0,0.0,179.0,790.0,0.0,32.0,0.0,0.0,
+lwowskie,Sambor,p-054/21,Łąka Rustykalna,True,rural,12741,SAMBORSKI,Łąka Rusfykalna,3,55,999.0,193.0,936.0,21.0,828.0,0.0,0.0,150.0,0.0,0.0,432.0,423.0,0.0,144.0,0.0,0.0,"The row before this entry matches after combining Łanowice (p-054/20) with its estate (p-055/13), giving 1,032 people and 182 residential buildings."
+tarnopolskie,Podhajce,p-025/38,Chatki,False,rural,14606,PODHAJECKI,Chatki,3,77,944.0,160.0,1029.0,418.0,509.0,0.0,0.0,17.0,0.0,0.0,443.0,492.0,0.0,9.0,0.0,0.0,"The row after this entry matches in both books (1,292 people and 221 residential buildings)."
+lwowskie,Mościska,p-042/38,Sułkowszczyzna,False,rural,12175,MOŚCISKI,Sułkowszczyzna,3,48,942.0,164.0,1119.0,847.0,36.0,0.0,0.0,59.0,0.0,0.0,880.0,3.0,0.0,59.0,0.0,0.0,"The row before this entry matches after combining Sud ko wice (p-042/37) with its estate (p-043/22), giving 840 people and 132 residential buildings. The row after this entry matches after combining Szeszerowice (p-042/39) with its estate (p-043/23), giving 446 people and 77 residential buildings."
+stanislawowskie,Stanisławów,p-029/29,Marjampol Miasto m-ko,False,rural,13808,STANISŁAWOWSKI,Marjampol Miasto (m-ko),3,67,940.0,155.0,1002.0,415.0,284.0,0.0,0.0,241.0,0.0,0.0,608.0,216.0,0.0,116.0,0.0,0.0,The row after this entry matches in both books (887 people and 195 residential buildings).
+krakowskie,Nowy Targ,p-043/17,Międzyczerwone,False,rural,10535,NOWOTARSKI,Między czerwone,3,30,935.0,219.0,1046.0,934.0,0.0,0.0,0.0,1.0,0.0,0.0,935.0,0.0,0.0,0.0,0.0,0.0,
+lwowskie,Rudki,p-051/21,J2. porzecze,True,rural,12553,RUDECKI,Porzecze,3,52,932.0,181.0,1111.0,117.0,811.0,0.0,0.0,0.0,0.0,4.0,103.0,829.0,0.0,0.0,0.0,0.0,"The row before this entry matches after combining Pohorce (p-051/20) with its estate (p-051/69), giving 1,953 people and 380 residential buildings."
+lwowskie,Lwów,p-037/25|p-039/17,Chrusno Stare + Chrusno Stare,False,rural,11940,LWOWSKI,Chrusno Stare,3,46,919.0,151.0,919.0,124.0,780.0,8.0,0.0,7.0,0.0,0.0,294.0,621.0,4.0,0.0,0.0,0.0,
+lwowskie,Sambor,p-054/5,Hordynia Rustykalna,False,rural,12722,SAMBORSKI,Hordynia Rustykalna,3,54,849.0,184.0,878.0,52.0,765.0,0.0,0.0,32.0,0.0,0.0,52.0,769.0,0.0,28.0,0.0,0.0,
+stanislawowskie,Śniatyn,p-031/39|p-032/13,Chlebyczyn Polny + Chlebyczyn Polny,False,rural,13962,ŚNIATYŃSKI,Chlebyczyn Polny,3,69,847.0,186.0,876.0,74.0,725.0,1.0,0.0,47.0,0.0,0.0,99.0,719.0,0.0,29.0,0.0,0.0,
+tarnopolskie,Trembowla,p-034/33|p-035/6,Brykula Nowa + Brykula Nowa,False,rural,14942,TREMBOWELSKI,Brykula Nowa,3,81,808.0,144.0,833.0,68.0,733.0,0.0,0.0,7.0,0.0,0.0,112.0,692.0,0.0,4.0,0.0,0.0,
+tarnopolskie,Podhajce,p-026/3,Szczepanów,False,rural,14642,PODHAJECKI,Szczepanów,3,77,800.0,135.0,950.0,213.0,563.0,1.0,0.0,23.0,0.0,0.0,218.0,559.0,0.0,23.0,0.0,0.0,"The row before this entry matches in both books (1,259 people and 209 residential buildings). The row after this entry matches after combining Szumlany (p-026/4) with its estate (p-026/49), giving 1,870 people and 273 residential buildings."
+tarnopolskie,Tarnopol,p-033/2,G3. Proniatyn,True,rural,14918,TARNOPOLSKI,Proniatyn,3,81,798.0,139.0,1028.0,13.0,783.0,0.0,0.0,2.0,0.0,0.0,53.0,745.0,0.0,0.0,0.0,0.0,"The row after this entry matches in both books (890 people and 163 residential buildings). The row before this entry matches after combining Pokropiwna (p-033/1) with its estate (p-034/6), giving 1,144 people and 187 residential buildings."
+lwowskie,Drohobycz,p-023/15|p-024/22,Dołhc Medenickie + Dołhe Medenickie,True,rural,11222,DROHOBYCKI,Dołhe Medenickie,3,37,795.0,159.0,942.0,39.0,745.0,3.0,0.0,8.0,0.0,0.0,88.0,707.0,0.0,0.0,0.0,0.0,
+lwowskie,Dobromiil,p-021/36,16. liujsko,True,rural,11131,DOBROMILSKI,Hujsko,3,36,788.0,136.0,844.0,9.0,765.0,0.0,0.0,14.0,0.0,0.0,17.0,765.0,0.0,6.0,0.0,0.0,The row after this entry matches in both books (828 people and 144 residential buildings).
+tarnopolskie,Buczacz,p-019/52|p-020/59,Korościatyn + Korościatyn,False,rural,14374,BUCZACKI,Korościatyn,3,74,782.0,141.0,920.0,764.0,10.0,0.0,2.0,6.0,0.0,0.0,780.0,2.0,0.0,0.0,0.0,0.0,
+lwowskie,Sambor,p-054/36,Ozimina,False,rural,12755,SAMBORSKI,Ozimina,3,55,770.0,156.0,813.0,46.0,712.0,0.0,0.0,12.0,0.0,0.0,60.0,710.0,0.0,0.0,0.0,0.0,
+tarnopolskie,Zbaraż,p-037/35,Kurniki Iwanczańskie,False,rural,15065,ZBARASKI,Kurniki Iwanczańskie,3,83,734.0,122.0,794.0,406.0,306.0,0.0,0.0,22.0,0.0,0.0,556.0,178.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (1,416 people and 286 residential buildings)."
+tarnopolskie,Brody,p-016/20,Folwarki Wielkie.,False,rural,14223,BRODZKI,Folwarki Wielkie,3,73,727.0,126.0,1132.0,98.0,625.0,0.0,0.0,4.0,0.0,0.0,115.0,612.0,0.0,0.0,0.0,0.0,The row before this entry matches in both books (534 people and 114 residential buildings). The row after this entry matches in both books (876 people and 123 residential buildings).
+lwowskie,Lwów,p-038/60,We in berge,True,rural,12034,LWOWSKI,Weinbergen,3,46,718.0,124.0,1102.0,23.0,0.0,680.0,0.0,15.0,0.0,0.0,425.0,84.0,205.0,4.0,0.0,0.0,"The row before this entry matches after combining Tołszczów (p-038/59) with its estate (p-040/17), giving 818 people and 142 residential buildings."
+stanislawowskie,Stryj,p-030/26,Kawczy Kat,False,rural,13885,STRYJSKI,Kawczy Kąt,3,68,718.0,129.0,813.0,5.0,707.0,0.0,0.0,6.0,0.0,0.0,12.0,706.0,0.0,0.0,0.0,0.0,"The row after this entry matches after combining Kawsko (p-030/27) with its estate (p-031/5), giving 1,372 people and 230 residential buildings."
+stanislawowskie,Tłumacz,p-033/38,Słobódka ad Odaje,False,rural,14050,TŁUMACKI,Słobódka ad Odaje,3,70,708.0,130.0,787.0,241.0,458.0,0.0,0.0,9.0,0.0,0.0,261.0,447.0,0.0,0.0,0.0,0.0,
+krakowskie,Myślenice,p-040/0,Zawada-Szembek,False,rural,10283,MYŚLENICKI,Zawada Szembek,3,27,703.0,118.0,795.0,703.0,0.0,0.0,0.0,0.0,0.0,0.0,703.0,0.0,0.0,0.0,0.0,0.0,The row before this entry matches in both books (441 people and 71 residential buildings). The row after this entry matches in both books (324 people and 59 residential buildings).
+tarnopolskie,Tarnopol,p-032/55,Ludwikówka,False,rural,14900,TARNOPOLSKI,Ludwikówka,3,81,683.0,140.0,851.0,209.0,474.0,0.0,0.0,0.0,0.0,0.0,219.0,464.0,0.0,0.0,0.0,0.0,"The row before this entry matches after combining Kutkowce (p-032/54) with its estate (p-033/62), giving 992 people and 179 residential buildings."
+stanislawowskie,Kosów,p-022/37,Fereskul,False,rural,13569,KOSOWSKI (KOSÓW HUCULSKI),Fereskul,3,64,680.0,152.0,707.0,3.0,659.0,0.0,0.0,18.0,0.0,0.0,10.0,660.0,0.0,10.0,0.0,0.0,"The row after this entry matches in both books (1,726 people and 353 residential buildings)."
+pomorskie,Puck,p-053/62,Wielkawieś,False,rural,7741,MORSKI,Wielka Wieś,2,81,641.0,71.0,727.0,637.0,,3.0,1.0,0.0,0.0,0.0,640.0,,0.0,,1.0,0.0,
+lwowskie,Sambor,p-054/17,Kulczyce Rustykalne,True,rural,12734,SAMBORSKI,Kulczyce Rnstykalne,3,55,638.0,126.0,662.0,151.0,436.0,0.0,1.0,50.0,0.0,0.0,165.0,421.0,1.0,50.0,1.0,0.0,The row before this entry matches in both books (569 people and 105 residential buildings).
+krakowskie,Nowy Sącz,p-042/63,Świerkla,False,rural,10443,NOWOSĄDECKI,Świerkla,3,29,614.0,109.0,635.0,583.0,0.0,24.0,0.0,7.0,0.0,0.0,583.0,0.0,24.0,7.0,0.0,0.0,
+tarnopolskie,Buczacz,p-020/35,Zalesie,True,rural,14427,BUCZACKI,Zalesie-Koropieckie,3,75,610.0,90.0,696.0,294.0,316.0,0.0,0.0,0.0,0.0,0.0,295.0,315.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (1,451 people and 257 residential buildings)."
+tarnopolskie,Buczacz,p-019/45,Huta Stara,False,rural,14369,BUCZACKI,Huta Stara,3,74,607.0,132.0,727.0,602.0,5.0,0.0,0.0,0.0,0.0,0.0,607.0,0.0,0.0,0.0,0.0,0.0,
+stanislawowskie,Stanisławów,p-028/57,Chorostków Polski,False,rural,13773,STANISŁAWOWSKI,Chorostków Polski,3,67,603.0,129.0,771.0,478.0,123.0,0.0,0.0,2.0,0.0,0.0,536.0,67.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (836 people and 176 residential buildings). The row after this entry matches in both books (1,079 people and 212 residential buildings)."
+lwowskie,Lwów,p-037/56|p-039/36,Kaltwasser + Kallwasser,True,rural,11970,LWOWSKI,Kaltwasser,3,46,581.0,85.0,712.0,427.0,60.0,64.0,0.0,30.0,0.0,0.0,508.0,33.0,40.0,0.0,0.0,0.0,
+lwowskie,Lisko,p-035/23|p-036/51,Śmiolnik ad Lutówiska + Smolnik ad Lutowiska,True,rural,11811,LESKI,Smolnik ad Lutowiska,3,44,580.0,87.0,713.0,64.0,433.0,4.0,0.0,79.0,0.0,0.0,572.0,4.0,4.0,0.0,0.0,0.0,
+stanislawowskie,Skole,p-027/17,Felizienthal,False,rural,13871,STRYJSKI,Felizienthal,3,68,563.0,98.0,676.0,520.0,13.0,0.0,0.0,30.0,0.0,0.0,2.0,12.0,519.0,30.0,0.0,0.0,
+pomorskie,Chojnice,p-025/58,Nowa Cerkiew-Królewska,False,rural,6932,CHOJNICKI,Nowa CerkiewKrólewska,2,72,560.0,95.0,581.0,533.0,,27.0,0.0,0.0,0.0,0.0,272.0,,288.0,,0.0,0.0,The row before this entry matches in both books (156 people and 26 residential buildings).
+tarnopolskie,Brody,p-016/19,Folwarki Male,False,rural,14222,BRODZKI,Folwarki Male,3,73,534.0,114.0,875.0,119.0,404.0,0.0,0.0,11.0,0.0,0.0,133.0,393.0,1.0,7.0,0.0,0.0,"The row after this entry matches in both books (727 people and 126 residential buildings). The row before this entry matches after combining Dytkowce (p-016/18) with its estate (p-017/8), giving 859 people and 140 residential buildings."
+pomorskie,Wąbrzeźno,p-076/58,Golub-Zamek A,True,rural,8541,WĄBRZESKI,Golub Zamek,2,90,513.0,77.0,474.0,79.0,,433.0,0.0,1.0,0.0,0.0,93.0,,420.0,,0.0,0.0,The row before this entry matches in both books (114 people and 13 residential buildings).
+lwowskie,Nisko,p-044/7,Nowy Kamien (Steinau,False,rural,12232,NIŻAŃSKI,Nowy Kamień (Steinau),3,49,509.0,84.0,501.0,466.0,1.0,38.0,0.0,4.0,0.0,0.0,509.0,0.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (871 people and 149 residential buildings). The row after this entry matches in both books (1,582 people and 311 residential buildings)."
+stanislawowskie,Kałusz,p-019/5,Babin Zarzeczny,False,rural,13411,KAŁUSKI,Babin Zarzeczny,3,62,494.0,89.0,570.0,2.0,488.0,0.0,0.0,4.0,0.0,0.0,2.0,488.0,0.0,4.0,0.0,0.0,
+stanislawowskie,Śniatyn,p-031/49,Kułaczyn,False,rural,13971,ŚNIATYŃSKI,Kułaczyn,3,69,487.0,105.0,514.0,16.0,453.0,0.0,0.0,18.0,0.0,0.0,39.0,448.0,0.0,0.0,0.0,0.0,"The row before this entry matches after combining Krasnostawce (p-031/48) with its estate (p-032/20), giving 1,392 people and 313 residential buildings."
+lwowskie,Gródek Jagielloński,p-025/4,Białogóra (Weissenberg,False,rural,11292,GRÓDECKI,Białogóra (Weissenberg),3,38,484.0,88.0,664.0,425.0,43.0,0.0,0.0,16.0,0.0,0.0,475.0,0.0,9.0,0.0,0.0,0.0,
+lwowskie,Mościska,p-042/32,Słomianka,False,rural,12169,MOŚCISKI,Słomianka,3,48,480.0,88.0,520.0,471.0,5.0,0.0,0.0,4.0,0.0,0.0,480.0,0.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (201 people and 35 residential buildings). The row after this entry matches in both books (2,011 people and 342 residential buildings)."
+lwowskie,Rzeszów,p-052/47,Hucisko ad Przewrołne,True,rural,12610,RZESZOWSKI,Hucisko ad Przewrotne,3,53,478.0,95.0,472.0,474.0,0.0,0.0,0.0,4.0,0.0,0.0,474.0,0.0,0.0,4.0,0.0,0.0,"The row after this entry matches in both books (2,797 people and 587 residential buildings)."
+krakowskie,Dąbrowa,p-027/23,Tonie (Tonia,False,rural,9519,DĄBROWSKI,Tonie (Tonią],3,19,460.0,93.0,459.0,450.0,0.0,0.0,0.0,10.0,0.0,0.0,458.0,0.0,0.0,0.0,2.0,0.0,
+poznanskie,Krotoszyn,p-060/35,Dobrzyca Zamek,False,manor,3681,KROTOSZYŃSKI,DobrzycaZamek,2,35,447.0,22.0,485.0,427.0,,20.0,0.0,0.0,0.0,0.0,429.0,,18.0,,0.0,0.0,
+lwowskie,Sambor,p-054/63,BA. Wolica Polska,True,rural,12796,SAMBORSKI,Wplica Polska,3,55,435.0,72.0,435.0,325.0,97.0,0.0,0.0,13.0,0.0,0.0,332.0,98.0,0.0,5.0,0.0,0.0,"The row after this entry matches in both books (2,128 people and 392 residential buildings)."
+stanislawowskie,Rohatyn,p-025/47|p-026/55,Podbórze + Podburze,True,rural,13722,ROHATYŃSKI,Podbórze,3,66,434.0,60.0,461.0,100.0,312.0,0.0,0.0,22.0,0.0,0.0,126.0,301.0,0.0,7.0,0.0,0.0,
+stanislawowskie,Dolina,p-016/45,Niagryn_,False,rural,13322,DOLIŃSKI,Niagryn,3,61,426.0,86.0,563.0,165.0,261.0,0.0,0.0,0.0,0.0,0.0,129.0,260.0,7.0,0.0,30.0,0.0,The row after this entry matches in both books (934 people and 172 residential buildings).
+lwowskie,Rudki,p-050/32,Blozew Dolna,False,rural,12503,RUDECKI,Błozew Dolna,3,52,425.0,76.0,522.0,0.0,425.0,0.0,0.0,0.0,0.0,0.0,0.0,425.0,0.0,0.0,0.0,0.0,
+pomorskie,Chojnice,p-028/44,Twarożnica,False,manor,6987,CHOJNICKI,Twarożnica,2,72,414.0,53.0,424.0,412.0,,2.0,0.0,0.0,0.0,0.0,414.0,,0.0,,0.0,0.0,
+lwowskie,Żółkiew,p-065/19|p-066/4,Udnów + Udnów,False,rural,13268,ŻÓŁKIEWSKI,Udnów,3,61,409.0,68.0,490.0,146.0,257.0,6.0,0.0,0.0,0.0,0.0,300.0,109.0,0.0,0.0,0.0,0.0,
+tarnopolskie,Borszczów,p-015/13|p-016/3,Zwiahel + Zwiahel,False,rural,14208,BORSZCZOWSKI,Zwiahel,3,72,396.0,66.0,414.0,75.0,292.0,0.0,0.0,29.0,0.0,0.0,106.0,290.0,0.0,0.0,0.0,0.0,
+poznanskie,Wągrowiec,p-130/62,Panigródz Stąry,False,rural,5927,WĄGROWIECKI,Panigródz Stary,2,60,385.0,45.0,412.0,380.0,,5.0,0.0,0.0,0.0,0.0,380.0,,5.0,,0.0,0.0,The row before this entry matches in both books (132 people and 18 residential buildings).
+pomorskie,Kościerzyna,p-045/65,Podleś,False,rural,7455,KOŚCIERSKI,Podleś,2,78,385.0,55.0,433.0,123.0,,262.0,0.0,0.0,0.0,0.0,123.0,,262.0,,0.0,0.0,
+krakowskie,Nowy Sącz,p-041/23,Lęki ad Kąty,False,rural,10372,NOWOSĄDECKI,Łęki ad Kąty,3,28,377.0,63.0,393.0,371.0,0.0,0.0,0.0,6.0,0.0,0.0,377.0,0.0,0.0,0.0,0.0,0.0,
+lwowskie,Kolbuszowa,p-031/53,Ranischau,True,rural,11573,KOLBUSZOWSKI,Raniscbau,3,41,369.0,65.0,403.0,261.0,0.0,60.0,0.0,48.0,0.0,0.0,312.0,0.0,57.0,0.0,0.0,0.0,"The row before this entry matches in both books (1,461 people and 289 residential buildings)."
+pomorskie,Gniew,p-032/49,Smętowo,False,manor,7968,STAROGARDZKI,Smętowo,2,84,365.0,29.0,451.0,351.0,,14.0,0.0,0.0,0.0,0.0,353.0,,12.0,,0.0,0.0,
+tarnopolskie,Kamionka Strumiłowa,p-024/50|p-025/15,Podzamcze + Podzamcze,False,rural,14520,KAMIONECKI,Podzamcze,3,76,364.0,44.0,491.0,228.0,83.0,1.0,0.0,52.0,0.0,0.0,326.0,38.0,0.0,0.0,0.0,0.0,
+poznanskie,Leszno,p-063/65,Osieczna Zamek,False,manor,3821,LESZCZYŃSKI,Osieczna Zamek,2,36,360.0,20.0,401.0,310.0,,50.0,0.0,0.0,0.0,0.0,305.0,,55.0,,0.0,0.0,
+tarnopolskie,Borszczów,p-014/5,Babińce ad Dźwinogród,False,rural,14137,BORSZCZOWSKI,Babińce ad Dźwinogród,3,72,360.0,82.0,416.0,98.0,243.0,0.0,0.0,19.0,0.0,0.0,102.0,239.0,0.0,19.0,0.0,0.0,"The row after this entry matches after combining Babińce ad Krzywcze (p-014/6) with its estate (p-015/15), giving 1,428 people and 345 residential buildings."
+lwowskie,Sokai,p-058/42,Piecz ygó,True,rural,12987,SOKALSKI,Rieczygóry,3,57,341.0,61.0,465.0,184.0,157.0,0.0,0.0,0.0,0.0,0.0,185.0,156.0,0.0,0.0,0.0,0.0,The row before this entry matches in both books (725 people and 127 residential buildings).
+pomorskie,Brodnica,p-017/47,Nowydwór pod Lidzbarkiem,False,rural,7037,DZIAŁDOWSKI,Nowydwór pod Lidzbarkiem,2,73,334.0,58.0,395.0,316.0,,18.0,0.0,0.0,0.0,0.0,334.0,,0.0,,0.0,0.0,
+poznanskie,Strzelno,p-106/29,Kruszwica-Grodztwo,False,manor,4146,MOGILEŃSKI,KruszwicaGrodztwo,2,40,330.0,13.0,278.0,299.0,,30.0,1.0,0.0,0.0,0.0,299.0,,30.0,,1.0,0.0,The row before this entry matches in both books (305 people and 15 residential buildings).
+tarnopolskie,Kamionka Strumiłowa,p-024/29,Krzywulanka,False,rural,14503,KAMIONECKI,Krzywulanka,3,76,323.0,43.0,430.0,141.0,77.0,30.0,0.0,75.0,0.0,0.0,184.0,68.0,30.0,41.0,0.0,0.0,The row after this entry matches in both books (563 people and 75 residential buildings).
+lwowskie,Lwów,p-037/37,Elnsiedel,True,rural,11952,LWOWSKI,Einsiedel,3,46,321.0,56.0,295.0,71.0,128.0,119.0,0.0,3.0,0.0,0.0,73.0,126.0,119.0,3.0,0.0,0.0,"The row after this entry matches in both books (423 people and 88 residential buildings). The row before this entry matches after combining Dublany (p-037/36) with its estate (p-039/24), giving 1,272 people and 221 residential buildings."
+poznanskie,Wyrzysk,p-144/21,"Kosowo pod, Nakłem",True,rural,6353,WYRZYSKI,Kosowo,2,65,306.0,21.0,388.0,233.0,,73.0,0.0,0.0,0.0,0.0,249.0,,57.0,,0.0,0.0,The row before this entry matches in both books (236 people and 29 residential buildings).
+tarnopolskie,Zbaraż,p-037/41,Nelreba,True,rural,15071,ZBARASKI,Netřeba,3,83,305.0,52.0,265.0,303.0,2.0,0.0,0.0,0.0,0.0,0.0,305.0,0.0,0.0,0.0,0.0,0.0,"The row before this entry matches after combining Medyn (p-037/40) with its estate (p-038/20), giving 1,158 people and 189 residential buildings."
+tarnopolskie,Tarnopol,p-033/5,Rusianówka,False,rural,14921,TARNOPOLSKI,Rusianówka,3,81,303.0,54.0,317.0,66.0,237.0,0.0,0.0,0.0,0.0,0.0,85.0,218.0,0.0,0.0,0.0,0.0,"The row after this entry matches in both books (501 people and 90 residential buildings). The row before this entry matches after combining Romanówka (p-033/4) with its estate (p-034/8), giving 1,037 people and 194 residential buildings."
+poznanskie,Pleszew,p-091/50,Nowawieś,False,rural,2950,JAROCIŃSKI,Nowawieś,2,26,298.0,31.0,267.0,255.0,,43.0,0.0,0.0,0.0,0.0,261.0,,37.0,,0.0,0.0,
+pomorskie,Działdowo,p-029/62,Pryoma,False,rural,7043,DZIAŁDOWSKI,Pryoma,2,73,296.0,40.0,301.0,79.0,,217.0,0.0,0.0,0.0,0.0,95.0,,201.0,,0.0,0.0,The row before this entry matches in both books (142 people and 18 residential buildings).
+tarnopolskie,Buczacz,p-020/18,Sawałuski,False,rural,14410,BUCZACKI,Sawałuski,3,75,294.0,57.0,284.0,63.0,231.0,0.0,0.0,0.0,0.0,0.0,65.0,229.0,0.0,0.0,0.0,0.0,
+krakowskie,Ropczyce,p-049/59,Zdziary (Żdżary,False,rural,10686,ROPCZYCKI,Zdziary (Źdżary),3,31,271.0,58.0,315.0,271.0,0.0,0.0,0.0,0.0,0.0,0.0,271.0,0.0,0.0,0.0,0.0,0.0,
+lwowskie,Sanok,p-057/30,Zawoje iC Aożtońtkindkidnóśia,True,rural,12931,SANOCKI,Zawoje,3,57,271.0,47.0,275.0,0.0,271.0,0.0,0.0,0.0,0.0,0.0,271.0,0.0,0.0,0.0,0.0,0.0,The row before this entry matches in both books (943 people and 168 residential buildings). The row after this entry matches in both books (342 people and 64 residential buildings).
+krakowskie,Nowy Sącz,p-042/57,Rostoka Ryterska,False,rural,10425,NOWOSĄDECKI,Rostoka Ryterska,3,29,269.0,44.0,309.0,257.0,0.0,0.0,0.0,12.0,0.0,0.0,269.0,0.0,0.0,0.0,0.0,0.0,
+krakowskie,Jasło,p-033/15,Siedliska ad Żmigród,False,rural,9755,JASIELSKI,Siedliska ad Żmigród,3,22,259.0,53.0,256.0,259.0,0.0,0.0,0.0,0.0,0.0,0.0,259.0,0.0,0.0,0.0,0.0,0.0,
+pomorskie,Grudziądz,p-035/35,Grudziądz Forteca R,True,manor,7191,GRUDZIĄDZKI,Grudziądz Forteca,2,75,252.0,18.0,599.0,239.0,,11.0,2.0,0.0,0.0,0.0,238.0,,12.0,,2.0,0.0,The row after this entry matches in both books (372 people and 20 residential buildings).
+tarnopolskie,Brzeżany,p-017/56|p-018/60,Krasnopuszcza + Krasnopuszcza,False,rural,14302,BRZEŻAŃSKI,Krasnopuszcza,3,73,252.0,45.0,290.0,3.0,249.0,0.0,0.0,0.0,0.0,0.0,3.0,249.0,0.0,0.0,0.0,0.0,
+poznanskie,Szamotuły,p-108/62,Roszczkhi,True,rural,5198,SZAMOTULSKI,Roszczki,2,52,251.0,24.0,215.0,246.0,,5.0,0.0,0.0,0.0,0.0,246.0,,5.0,,0.0,0.0,The row before this entry matches in both books (157 people and 31 residential buildings). The row after this entry matches in both books (142 people and 20 residential buildings).
+poznanskie,Strzelno,p-106/61,Ostrowo nad Gopłem,False,manor,4166,MOGILEŃSKI,Ostrowo nad Gopłem,2,40,248.0,18.0,251.0,248.0,,0.0,0.0,0.0,0.0,0.0,248.0,,0.0,,0.0,0.0,The row after this entry matches in both books (149 people and 9 residential buildings).
+krakowskie,Grybów,p-030/33,Berdechów ad Bugaj,False,rural,9544,GORLICKI,Berdechów ad Bugaj,3,19,247.0,43.0,285.0,243.0,0.0,0.0,0.0,4.0,0.0,0.0,247.0,0.0,0.0,0.0,0.0,0.0,
+lwowskie,Jaworów,p-030/1,Moosberg,False,rural,11496,JAWOROWSKI,Moosberg,3,40,247.0,36.0,220.0,107.0,70.0,58.0,1.0,11.0,0.0,0.0,114.0,63.0,59.0,11.0,0.0,0.0,
+tarnopolskie,Borszczów,p-014/73,Trójca,False,rural,14194,BORSZCZOWSKI,Trójca,3,72,241.0,54.0,264.0,161.0,72.0,0.0,6.0,2.0,0.0,0.0,185.0,56.0,0.0,0.0,0.0,0.0,"The row after this entry matches in both books (381 people and 86 residential buildings). The row before this entry matches after combining Tarnawka (p-014/72) with its estate (p-015/62), giving 567 people and 91 residential buildings."
+pomorskie,Tczew,p-069/30,Nowydwór,False,manor,8290,TCZEWSKI,Nowydwór,2,87,238.0,11.0,203.0,238.0,,0.0,0.0,0.0,0.0,0.0,238.0,,0.0,,0.0,0.0,
+stanislawowskie,Skole,p-027/15,Annaberg,False,rural,13855,STRYJSKI,Annaberg,3,68,237.0,42.0,283.0,213.0,8.0,0.0,0.0,16.0,0.0,0.0,19.0,7.0,211.0,0.0,0.0,0.0,
+poznanskie,Śrem,p-122/9,Żabno-Kolonia,True,rural,5772,ŚREMSKI,Żabno-Kolonja,2,58,235.0,32.0,304.0,78.0,,157.0,0.0,0.0,0.0,0.0,79.0,,156.0,,0.0,0.0,The row before this entry matches in both books (233 people and 35 residential buildings).
+lwowskie,Lwów,p-038/39,Reichenbach,False,rural,12013,LWOWSKI,Reichenbach,3,46,231.0,37.0,232.0,19.0,70.0,129.0,6.0,7.0,0.0,0.0,19.0,70.0,135.0,7.0,0.0,0.0,"The row before this entry matches in both books (676 people and 113 residential buildings). The row after this entry matches after combining Remenów (p-038/40) with its estate (p-040/1), giving 1,346 people and 269 residential buildings."
+pomorskie,Chełmno,p-023/45,[64 zygląd,False,manor,6872,CHEŁMIŃSKI,Żygląd,2,71,229.0,9.0,162.0,217.0,,12.0,0.0,0.0,0.0,0.0,219.0,,10.0,,0.0,0.0,The row before this entry matches in both books (80 people and 6 residential buildings).
+pomorskie,Świecie,p-066/24,Mieliwo,False,manor,8156,ŚWIECKI,Mieliwo,2,86,228.0,22.0,268.0,167.0,,61.0,0.0,0.0,0.0,0.0,199.0,,29.0,,0.0,0.0,
+pomorskie,Chełmno,p-022/0,Bocień,False,manor,6822,CHEŁMIŃSKI,Bocień,2,71,219.0,13.0,226.0,218.0,,1.0,0.0,0.0,0.0,0.0,213.0,,6.0,,0.0,0.0,
+pomorskie,Wejherowo,p-081/77,"Zbychowo, wieś J",True,rural,7744,MORSKI,Zbycbowo,2,81,216.0,25.0,239.0,216.0,,0.0,0.0,0.0,0.0,0.0,215.0,,1.0,,0.0,0.0,The row after this entry matches in both books (294 people and 35 residential buildings).
+poznanskie,Oborniki,p-076/19,Piła o,True,rural,4467,OBORNICKI,Piła,2,43,209.0,26.0,188.0,179.0,,30.0,0.0,0.0,0.0,0.0,179.0,,30.0,,0.0,0.0,The row before this entry matches in both books (274 people and 37 residential buildings).
+pomorskie,Brodnica,p-019/21,Mileszewy,False,manor,6715,BRODNICKI,Mileszewy,2,69,209.0,10.0,193.0,196.0,,13.0,0.0,0.0,0.0,0.0,195.0,,14.0,,0.0,0.0,
+lwowskie,Gródek Jagielloński,p-025/45,Schónthał,False,rural,11332,GRÓDECKI,Schönthal,3,39,209.0,32.0,211.0,20.0,70.0,110.0,0.0,9.0,0.0,0.0,209.0,0.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (870 people and 149 residential buildings). The row after this entry matches after combining Stawczany (p-025/46) with its estate (p-026/29), giving 1,999 people and 361 residential buildings."
+krakowskie,Mielec,p-037/44,Józefów (Josefsdorf,True,rural,10127,MIELECKI,Józefów,3,25,207.0,40.0,199.0,207.0,0.0,0.0,0.0,0.0,0.0,0.0,202.0,0.0,5.0,0.0,0.0,0.0,The row after this entry matches in both books (626 people and 111 residential buildings).
+pomorskie,Chełmno,p-023/17,Storlus,True,manor,6861,CHEŁMIŃSKI,Storluz,2,71,201.0,9.0,165.0,191.0,,10.0,0.0,0.0,0.0,0.0,196.0,,5.0,,0.0,0.0,The row after this entry matches in both books (146 people and 6 residential buildings).
+poznanskie,Szamotuły,p-110/29,Konin pod Pniewami,False,manor,5255,SZAMOTULSKI,Konin pod Pniewami,2,52,193.0,12.0,229.0,174.0,,19.0,0.0,0.0,0.0,0.0,173.0,,20.0,,0.0,0.0,
+lwowskie,Bóbrka,p-016/29|p-017/44,Ernsdorf + Ernsdorf,False,rural,10990,BÓBRECKI,Ernsdorf,3,35,192.0,18.0,149.0,140.0,47.0,0.0,0.0,5.0,0.0,0.0,135.0,45.0,12.0,0.0,0.0,0.0,
+lwowskie,Lisko,p-034/40,Krywe ad Cisna,False,rural,11757,LESKI,Krywe ad Cisną,3,43,191.0,36.0,258.0,8.0,183.0,0.0,0.0,0.0,0.0,0.0,8.0,183.0,0.0,0.0,0.0,0.0,The row before this entry matches in both books (201 people and 35 residential buildings).
+pomorskie,Sępolno,p-056/22,"Wysoka, ||.",False,rural,7855,SĘPOLEŃSKI,Wysoka,2,82,188.0,23.0,197.0,16.0,,172.0,0.0,0.0,0.0,0.0,18.0,,170.0,,0.0,0.0,The row before this entry matches in both books (612 people and 89 residential buildings).
+pomorskie,Tuchola,p-075/51,Radzimin,False,manor,8510,TUCHOLSKI,Radzimin,2,90,188.0,10.0,150.0,118.0,,70.0,0.0,0.0,0.0,0.0,66.0,,122.0,,0.0,0.0,The row after this entry matches in both books (99 people and 7 residential buildings).
+poznanskie,Witkowo,p-136/15,Grzybowo-Rabieżyce,False,manor,6261,WRZESIŃSKI,Grzybowo Rabieźyce,2,64,187.0,12.0,164.0,187.0,,0.0,0.0,0.0,0.0,0.0,187.0,,0.0,,0.0,0.0,
+pomorskie,Starogard,p-060/70,Starogard - Stadnina,False,manor,7972,STAROGARDZKI,Starogard-Stadnina,2,84,183.0,13.0,235.0,183.0,,0.0,0.0,0.0,0.0,0.0,183.0,,0.0,,0.0,0.0,The row after this entry matches in both books (80 people and 9 residential buildings).
+poznanskie,Odolanów,p-081/31,Baby _,False,manor,4683,OSTROWSKI (OSTRÓW WIELKOPOLSKI),Baby,2,46,180.0,10.0,187.0,179.0,,1.0,0.0,0.0,0.0,0.0,179.0,,1.0,,0.0,0.0,
+poznanskie,Inowrocław,p-044/60,Wójtostwo,False,manor,2861,INOWROCŁAWSKI,Wójtostwo,2,25,179.0,9.0,133.0,153.0,,25.0,1.0,0.0,0.0,0.0,159.0,,20.0,,0.0,0.0,
+pomorskie,Grudziądz,p-035/40,Hansfeld,False,manor,7193,GRUDZIĄDZKI,Hansfeld,2,75,178.0,9.0,125.0,157.0,,21.0,0.0,0.0,0.0,0.0,157.0,,21.0,,0.0,0.0,The row after this entry matches in both books (247 people and 47 residential buildings).
+lwowskie,Gródek Jagielloński,p-025/6,Brundorf,True,rural,11294,GRÓDECKI,Brunndorf,3,38,176.0,30.0,168.0,151.0,25.0,0.0,0.0,0.0,0.0,0.0,102.0,6.0,68.0,0.0,0.0,0.0,The row after this entry matches in both books (168 people and 25 residential buildings).
+lwowskie,Lwów,p-037/24,Ii. Chrusno Nowe,True,rural,11939,LWOWSKI,Chrusno Nowe,3,46,175.0,25.0,134.0,12.0,30.0,126.0,0.0,7.0,0.0,0.0,13.0,29.0,126.0,7.0,0.0,0.0,"The row before this entry matches in both books (611 people and 124 residential buildings). The row after this entry matches after combining Chrusno Stare (p-037/25) with its estate (p-039/17), giving 919 people and 151 residential buildings."
+lwowskie,Gródek Jagielloński,p-025/16,Ebenau,False,rural,11304,GRÓDECKI,Ebenau,3,38,174.0,28.0,158.0,153.0,17.0,0.0,0.0,4.0,0.0,0.0,84.0,17.0,73.0,0.0,0.0,0.0,"The row after this entry matches in both books (654 people and 128 residential buildings). The row before this entry matches after combining Drozdowice (p-025/15) with its estate (p-026/11), giving 1,006 people and 191 residential buildings."
+pomorskie,Brodnica,p-018/51,Buczek,False,manor,6697,BRODNICKI,Buczek,2,69,169.0,10.0,147.0,133.0,,36.0,0.0,0.0,0.0,0.0,133.0,,36.0,,0.0,0.0,
+pomorskie,Brodnica,p-019/35,Piecewo,False,manor,6720,BRODNICKI,Piecewo,2,69,166.0,11.0,160.0,162.0,,4.0,0.0,0.0,0.0,0.0,163.0,,3.0,,0.0,0.0,
+pomorskie,Tuchola,p-075/56,Świt,False,manor,8512,TUCHOLSKI,Świt,2,90,166.0,25.0,171.0,148.0,,18.0,0.0,0.0,0.0,0.0,146.0,,20.0,,0.0,0.0,
+poznanskie,Ostrów,p-083/70,Kocięba-Ludwików,False,manor,4704,OSTROWSKI (OSTRÓW WIELKOPOLSKI),Kocięba Ludwików,2,46,164.0,7.0,142.0,164.0,,0.0,0.0,0.0,0.0,0.0,164.0,,0.0,,0.0,0.0,
+lwowskie,Dobromiil,p-022/25,Rudawka pod Nanową,False,rural,11190,DOBROMILSKI,Rudawka pod Nanowa,3,37,164.0,29.0,207.0,4.0,145.0,0.0,0.0,15.0,0.0,0.0,4.0,145.0,0.0,15.0,0.0,0.0,"The row before this entry matches after combining Rudawka ad Bircza (p-022/24) with its estate (p-022/61), giving 840 people and 141 residential buildings."
+pomorskie,Toruń,p-070/3,Bogusławki,True,rural,8312,TORUŃSKI,Bogutławki,2,87,158.0,24.0,160.0,158.0,,0.0,0.0,0.0,0.0,0.0,158.0,,0.0,,0.0,0.0,The row after this entry matches in both books (834 people and 116 residential buildings).
+tarnopolskie,Trembowla,p-034/54,Nowy Tyczyn,False,rural,14960,TREMBOWELSKI,Nowy Tyczyn,3,81,155.0,21.0,196.0,151.0,4.0,0.0,0.0,0.0,0.0,0.0,155.0,0.0,0.0,0.0,0.0,0.0,The row before this entry matches in both books (662 people and 93 residential buildings). The row after this entry matches in both books (761 people and 138 residential buildings).
+poznanskie,Wągrowiec,p-133/22,Redgoszcz,False,manor,6025,WĄGROWIECKI,Redgoszcz,2,61,150.0,7.0,139.0,150.0,,0.0,0.0,0.0,0.0,0.0,150.0,,0.0,,0.0,0.0,
+lwowskie,Bóbrka,p-016/68,Rehfeld,False,rural,11030,BÓBRECKI,Rehfeld,3,35,147.0,23.0,129.0,115.0,24.0,0.0,0.0,8.0,0.0,0.0,126.0,21.0,0.0,0.0,0.0,0.0,The row after this entry matches in both books (654 people and 115 residential buildings).
+pomorskie,Chełmno,p-023/18,Szerokopaś,True,manor,6862,CHEŁMIŃSKI,Szerokopai,2,71,146.0,6.0,148.0,135.0,,11.0,0.0,0.0,0.0,0.0,141.0,,5.0,,0.0,0.0,The row before this entry matches in both books (201 people and 9 residential buildings).
+poznanskie,Środa,p-127/47,Lubrze,False,manor,5595,ŚREDZKI,Lubrze,2,56,143.0,8.0,131.0,135.0,,8.0,0.0,0.0,0.0,0.0,135.0,,8.0,,0.0,0.0,
+tarnopolskie,Podhajce,p-025/49,Kamienna Góra,False,rural,14617,PODHAJECKI,Kamienna Góra,3,77,142.0,31.0,148.0,34.0,108.0,0.0,0.0,0.0,0.0,0.0,34.0,108.0,0.0,0.0,0.0,0.0,The row after this entry matches in both books (875 people and 162 residential buildings).
+poznanskie,Międzychód,p-067/71,Sieraków-Stadnina,False,manor,3928,MIĘDZYCHODZKI,Sieraków Stadnina,2,37,140.0,10.0,158.0,140.0,,0.0,0.0,0.0,0.0,0.0,140.0,,0.0,,0.0,0.0,The row after this entry matches in both books (186 people and 10 residential buildings).
+lwowskie,Gródek Jagielloński,p-025/54,Walddorf,False,rural,11341,GRÓDECKI,Walddorf,3,39,136.0,22.0,140.0,46.0,43.0,0.0,31.0,16.0,0.0,0.0,62.0,74.0,0.0,0.0,0.0,0.0,"The row after this entry matches after combining Wereszyca (p-025/55) with its estate (p-026/34), giving 656 people and 121 residential buildings."
+pomorskie,Wąbrzeźno,p-078/37,Konsta ncjewo,False,manor,8607,WĄBRZESKI,Kónstancjewo,2,91,135.0,17.0,118.0,62.0,,73.0,0.0,0.0,0.0,0.0,82.0,,53.0,,0.0,0.0,The row before this entry matches in both books (32 people and 5 residential buildings).
+pomorskie,Brodnica,p-018/76,Jaguszewice,True,manor,6707,BRODNICKI,Jagaszewice,2,69,129.0,11.0,125.0,129.0,,0.0,0.0,0.0,0.0,0.0,129.0,,0.0,,0.0,0.0,The row before this entry matches in both books (289 people and 17 residential buildings). The row after this entry matches in both books (14 people and 2 residential buildings).
+pomorskie,Brodnica,p-019/33,Opalenica,False,manor,6719,BRODNICKI,Opalenica,2,69,125.0,4.0,72.0,125.0,,0.0,0.0,0.0,0.0,0.0,125.0,,0.0,,0.0,0.0,The row before this entry matches in both books (203 people and 10 residential buildings).
+poznanskie,Poznań,p-096/47,Kruszewnia,False,manor,4952,POZNAŃSKI,Kruszewnia,2,49,121.0,6.0,125.0,121.0,,0.0,0.0,0.0,0.0,0.0,121.0,,0.0,,0.0,0.0,
+poznanskie,Szubin,p-113/46,Nadkanale,False,rural,5352,SZUBIŃSKI,Nadkanale,2,53,119.0,20.0,123.0,35.0,,84.0,0.0,0.0,0.0,0.0,41.0,,78.0,,0.0,0.0,The row before this entry matches in both books (56 people and 6 residential buildings).
+pomorskie,Kartuzy,p-043/1,Tuchomko,True,manor,7380,KARTUSKI,Tuchomek,2,77,115.0,10.0,134.0,100.0,,15.0,0.0,0.0,0.0,0.0,100.0,,15.0,,0.0,0.0,The row before this entry matches in both books (98 people and 7 residential buildings).
+poznanskie,Kościan,p-056/12,Sepnó I,False,manor,3537,KOŚCIAŃSKI,Sepno I,2,33,114.0,6.0,134.0,114.0,,0.0,0.0,0.0,0.0,0.0,114.0,,0.0,,0.0,0.0,
+krakowskie,Nowy Sącz,p-041/2,Gaj (Hutweide,False,rural,10329,NOWOSĄDECKI,Gaj (Hutweide),3,28,109.0,16.0,108.0,82.0,0.0,18.0,0.0,9.0,0.0,0.0,96.0,0.0,13.0,0.0,0.0,0.0,The row after this entry matches in both books (562 people and 90 residential buildings).
+poznanskie,Odolanów,p-082/7,Zalesie,False,manor,4747,OSTROWSKI (OSTRÓW WIELKOPOLSKI),Zalesie,2,46,107.0,3.0,106.0,100.0,,7.0,0.0,0.0,0.0,0.0,107.0,,0.0,,0.0,0.0,The row after this entry matches in both books (123 people and 7 residential buildings).
+pomorskie,Tuchola,p-075/10,Brzuchowo,True,manor,8502,TUCHOLSKI,Brzuchowe,2,90,104.0,8.0,98.0,101.0,,3.0,0.0,0.0,0.0,0.0,83.0,,21.0,,0.0,0.0,The row before this entry matches in both books (117 people and 16 residential buildings).
+stanislawowskie,Dolina,p-017/2,Teresówka,False,rural,13350,DOLIŃSKI,Teresówka,3,62,103.0,19.0,162.0,100.0,3.0,0.0,0.0,0.0,0.0,0.0,13.0,8.0,81.0,0.0,1.0,0.0,The row before this entry matches in both books (346 people and 76 residential buildings). The row after this entry matches in both books (740 people and 144 residential buildings).
+pomorskie,Puck,p-054/10,Koźlinki-Szarydwór,False,manor,7769,MORSKI,Koźlinki Szarydwór,2,81,101.0,7.0,49.0,31.0,,70.0,0.0,0.0,0.0,0.0,28.0,,73.0,,0.0,0.0,
+tarnopolskie,Zaleszczyki,p-036/20,Teklów,True,rural,15027,ZALESZCZYCKI,Teklówka,3,82,100.0,16.0,113.0,62.0,38.0,0.0,0.0,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0,0.0,"The row before this entry matches in both books (553 people and 70 residential buildings). The row after this entry matches in both books (2,629 people and 382 residential buildings)."
+pomorskie,Świecie,p-061/53,Bzówko,False,rural,7997,ŚWIECKI,Bzówko,2,84,99.0,15.0,92.0,45.0,,54.0,0.0,0.0,0.0,0.0,45.0,,54.0,,0.0,0.0,
+poznanskie,Mogilno,p-069/48,Powiadacze,True,rural,4050,MOGILEŃSKI,Powladacze,2,39,95.0,12.0,69.0,56.0,,39.0,0.0,0.0,0.0,0.0,53.0,,42.0,,0.0,0.0,The row before this entry matches in both books (208 people and 25 residential buildings). The row after this entry matches in both books (511 people and 70 residential buildings).
+poznanskie,Inowrocław,p-042/66,Cierpiszewo,False,manor,2782,INOWROCŁAWSKI,Ci erpiszewo,2,24,93.0,17.0,98.0,60.0,,33.0,0.0,0.0,0.0,0.0,60.0,,33.0,,0.0,0.0,The row before this entry matches in both books (114 people and 3 residential buildings).
+poznanskie,Rawicz,p-101/65,64. $zymonki,True,rural,5064,RAWICKI,Szymonki,2,50,92.0,19.0,91.0,92.0,,0.0,0.0,0.0,0.0,0.0,92.0,,0.0,,0.0,0.0,The row before this entry matches in both books (538 people and 99 residential buildings).
+lwowskie,Gródek Jagielloński,p-025/35,Neuhof,False,rural,11323,GRÓDECKI,Neuhof,3,39,90.0,14.0,119.0,17.0,26.0,32.0,15.0,0.0,0.0,0.0,18.0,25.0,47.0,0.0,0.0,0.0,"The row before this entry matches in both books (1,697 people and 253 residential buildings)."
+poznanskie,Śrem,p-121/59,Szczodrochowo,False,rural,5753,ŚREMSKI,Szczodrochowo,2,58,88.0,12.0,72.0,88.0,,0.0,0.0,0.0,0.0,0.0,88.0,,0.0,,0.0,0.0,The row before this entry matches in both books (166 people and 20 residential buildings). The row after this entry matches in both books (99 people and 13 residential buildings).
+poznanskie,Pleszew,p-093/29,Turowy,False,manor,3093,JAROCIŃSKI,Turowy,2,28,85.0,7.0,62.0,85.0,,0.0,0.0,0.0,0.0,0.0,85.0,,0.0,,0.0,0.0,
+pomorskie,Starogard,p-060/71,Starylas,False,manor,7973,STAROGARDZKI,Starylas,2,84,80.0,9.0,78.0,78.0,,0.0,2.0,0.0,0.0,0.0,75.0,,5.0,,0.0,0.0,The row before this entry matches in both books (183 people and 13 residential buildings).
+pomorskie,Tczew,p-069/42,Ropuchy,False,manor,8293,TCZEWSKI,Ropuchy,2,87,80.0,4.0,82.0,80.0,,0.0,0.0,0.0,0.0,0.0,80.0,,0.0,,0.0,0.0,The row after this entry matches in both books (136 people and 10 residential buildings).
+pomorskie,Chojnice,p-027/89,Nowa Cerkiew-Szlachecka,False,manor,6981,CHOJNICKI,Nowa CerkiewSzlachecka,2,72,79.0,4.0,93.0,65.0,,14.0,0.0,0.0,0.0,0.0,52.0,,27.0,,0.0,0.0,
+pomorskie,Wąbrzeźno,p-079/19,Zawada,False,manor,8631,WĄBRZESKI,Zawada,2,91,74.0,5.0,59.0,68.0,,6.0,0.0,0.0,0.0,0.0,68.0,,6.0,,0.0,0.0,The row before this entry matches in both books (381 people and 21 residential buildings).
+pomorskie,Wejherowo,p-083/14,Nowydwór,False,manor,7780,MORSKI,Nowydwór,2,81,71.0,5.0,67.0,68.0,,3.0,0.0,0.0,0.0,0.0,71.0,,0.0,,0.0,0.0,
+poznanskie,Poznań,p-096/71,Rybitwy,False,manor,4974,POZNAŃSKI,Rybitwy,2,49,69.0,4.0,65.0,44.0,,25.0,0.0,0.0,0.0,0.0,53.0,,16.0,,0.0,0.0,
+pomorskie,Grudziądz,p-036/15,Ramutki _,False,manor,7213,GRUDZIĄDZKI,Ramutki,2,75,68.0,3.0,28.0,68.0,,0.0,0.0,0.0,0.0,0.0,66.0,,2.0,,0.0,0.0,The row before this entry matches in both books (168 people and 19 residential buildings). The row after this entry matches in both books (466 people and 38 residential buildings).
+pomorskie,Brodnica,p-019/23,Mszano Leśnictwo,False,manor,6716,BRODNICKI,MszanoLeśnictwo,2,69,67.0,7.0,79.0,65.0,,2.0,0.0,0.0,0.0,0.0,66.0,,1.0,,0.0,0.0,
+poznanskie,Witkowo,p-134/59,Leśniewko,True,rural,2361,GNIEŹNIEŃSKI,Leániewko,2,20,57.0,9.0,48.0,57.0,,0.0,0.0,0.0,0.0,0.0,57.0,,0.0,,0.0,0.0,The row after this entry matches in both books (64 people and 6 residential buildings).
+pomorskie,Starogard,p-060/5,Jawornik,False,manor,7951,STAROGARDZKI,Jawornik,2,83,57.0,8.0,65.0,53.0,,4.0,0.0,0.0,0.0,0.0,53.0,,4.0,,0.0,0.0,
+poznanskie,Szubin,p-113/45,Mycielewo,False,rural,5351,SZUBIŃSKI,Mycielewo,2,53,56.0,6.0,46.0,56.0,,0.0,0.0,0.0,0.0,0.0,56.0,,0.0,,0.0,0.0,
+pomorskie,Świecie,p-064/19,Suchom,False,rural,8486,TUCHOLSKI,Suchom,2,89,56.0,7.0,46.0,56.0,,0.0,0.0,0.0,0.0,0.0,56.0,,0.0,,0.0,0.0,
+poznanskie,Międzychód,p-066/11,Śrem-Wieś,False,rural,3892,MIĘDZYCHODZKI,Śrem-Wieś,2,37,54.0,10.0,62.0,23.0,,31.0,0.0,0.0,0.0,0.0,23.0,,31.0,,0.0,0.0,The row after this entry matches in both books (433 people and 64 residential buildings).
+poznanskie,Oborniki,p-077/12,Władyszyn,False,rural,4504,OBORNICKI,Władyszyn,2,44,54.0,6.0,52.0,26.0,,28.0,0.0,0.0,0.0,0.0,27.0,,27.0,,0.0,0.0,
+poznanskie,Wyrzysk,p-146/48,Józefinin,False,manor,6441,WYRZYSKI,Józefinin,2,66,53.0,4.0,58.0,53.0,,0.0,0.0,0.0,0.0,0.0,53.0,,0.0,,0.0,0.0,
+poznanskie,Śrem,p-124/0,Szczodrochowo,False,manor,5823,ŚREMSKI,Szczodrochowo,2,59,52.0,8.0,56.0,51.0,,0.0,1.0,0.0,0.0,0.0,52.0,,0.0,,0.0,0.0,
+pomorskie,Grudziądz,p-036/45,Szynwałd-Plebanka,False,manor,7223,GRUDZIĄDZKI,Szynwałd-Plebanka,2,75,52.0,5.0,54.0,51.0,,1.0,0.0,0.0,0.0,0.0,52.0,,0.0,,0.0,0.0,
+pomorskie,Świecie,p-063/13,Mały Konopat Niemiecki,True,rural,8054,ŚWIECKI,Mały Konopat,2,85,52.0,10.0,45.0,15.0,,37.0,0.0,0.0,0.0,0.0,15.0,,37.0,,0.0,0.0,The row before this entry matches in both books (263 people and 50 residential buildings).
+poznanskie,Poznań,p-095/60,Staragórka,False,rural,4888,POZNAŃSKI,Staragórka,2,48,51.0,5.0,43.0,51.0,,0.0,0.0,0.0,0.0,0.0,51.0,,0.0,,0.0,0.0,
+poznanskie,Szubin,p-115/52,Mechnacz,True,manor,5428,SZUBIŃSKI,Mecbnacz,2,54,47.0,4.0,57.0,37.0,,10.0,0.0,0.0,0.0,0.0,40.0,,7.0,,0.0,0.0,The row before this entry matches in both books (94 people and 4 residential buildings). The row after this entry matches in both books (133 people and 5 residential buildings).
+pomorskie,Gniew,p-031/25,Małe Pólko,False,rural,8229,TCZEWSKI,Małe Pólko,2,86,47.0,6.0,53.0,39.0,,8.0,0.0,0.0,0.0,0.0,39.0,,8.0,,0.0,0.0,The row before this entry matches in both books (96 people and 7 residential buildings). The row after this entry matches in both books (300 people and 26 residential buildings).
+pomorskie,Wąbrzeźno,p-078/34,Hamer,False,manor,8604,WĄBRZESKI,Hamer,2,91,47.0,5.0,163.0,42.0,,5.0,0.0,0.0,0.0,0.0,47.0,,0.0,,0.0,0.0,The row before this entry matches in both books (83 people and 4 residential buildings). The row after this entry matches in both books (55 people and 5 residential buildings).
+lwowskie,Dobromiil,p-022/19,Prinzenthał,False,rural,11184,DOBROMILSKI,Prinzenthal,3,37,41.0,8.0,60.0,0.0,5.0,36.0,0.0,0.0,0.0,0.0,0.0,5.0,36.0,0.0,0.0,0.0,"The row before this entry matches in both books (602 people and 98 residential buildings). The row after this entry matches after combining Przedzielnica (p-022/20) with its estate (p-022/60), giving 846 people and 155 residential buildings."
+poznanskie,Wyrzysk,p-146/72,Łobżonka,False,manor,6450,WYRZYSKI,Łobżonka,2,66,40.0,3.0,60.0,13.0,,23.0,4.0,0.0,0.0,0.0,18.0,,22.0,,0.0,0.0,The row before this entry matches in both books (116 people and 4 residential buildings).
+poznanskie,Wągrowiec,p-131/35,Runówko,False,rural,5959,WĄGROWIECKI,Runówko,2,60,37.0,4.0,31.0,30.0,,7.0,0.0,0.0,0.0,0.0,37.0,,0.0,,0.0,0.0,The row before this entry matches in both books (83 people and 11 residential buildings).
+pomorskie,Chojnice,p-027/84,Nieżórawa,False,manor,6980,CHOJNICKI,Nieżórawa,2,72,36.0,7.0,38.0,28.0,,8.0,0.0,0.0,0.0,0.0,36.0,,0.0,,0.0,0.0,
+poznanskie,Rawicz,p-103/12,Wielkibór,False,manor,5119,RAWICKI,Wielkibór,2,51,34.0,6.0,31.0,34.0,,0.0,0.0,0.0,0.0,0.0,34.0,,0.0,,0.0,0.0,The row before this entry matches in both books (128 people and 7 residential buildings).
+poznanskie,Kępno,p-052/42,Olszowa Podmiejska,False,manor,3275,KĘPIŃSKI,Olszowa Pod* miejska,2,30,33.0,2.0,47.0,33.0,,0.0,0.0,0.0,0.0,0.0,33.0,,0.0,,0.0,0.0,The row before this entry matches in both books (72 people and 4 residential buildings).
+pomorskie,Wąbrzeźno,p-076/36,Buczek,False,rural,8530,WĄBRZESKI,Buczek,2,90,33.0,4.0,31.0,0.0,,33.0,0.0,0.0,0.0,0.0,0.0,,33.0,,0.0,0.0,
+pomorskie,Grudziądz,p-036/76,Zielona Góra,False,manor,7233,GRUDZIĄDZKI,Zielona Góra,2,75,32.0,3.0,39.0,32.0,,0.0,0.0,0.0,0.0,0.0,32.0,,0.0,,0.0,0.0,
+pomorskie,Kartuzy,p-043/16,Zdroje,False,manor,7385,KARTUSKI,Zdroje,2,77,31.0,3.0,37.0,31.0,,0.0,0.0,0.0,0.0,0.0,25.0,,6.0,,0.0,0.0,The row after this entry matches in both books (137 people and 16 residential buildings).
+pomorskie,Wąbrzeźno,p-078/66,Nowymłyn,False,manor,8614,WĄBRZESKI,Nowymłyn,2,91,30.0,3.0,27.0,11.0,,19.0,0.0,0.0,0.0,0.0,11.0,,19.0,,0.0,0.0,The row before this entry matches in both books (158 people and 9 residential buildings). The row after this entry matches in both books (213 people and 12 residential buildings).
+pomorskie,Toruń,p-072/14,Elsneroda,False,manor,8386,TORUŃSKI,Elsneroda,2,88,21.0,4.0,67.0,17.0,,4.0,0.0,0.0,0.0,0.0,21.0,,0.0,,0.0,0.0,
+pomorskie,Brodnica,p-018/77,Kantyla,False,manor,6708,BRODNICKI,Kantyła,2,69,14.0,2.0,20.0,8.0,,6.0,0.0,0.0,0.0,0.0,8.0,,6.0,,0.0,0.0,
+poznanskie,Wyrzysk,p-147/26,Runowskimłyn,False,manor,6460,WYRZYSKI,Runowski Młyn,2,66,13.0,3.0,8.0,0.0,,13.0,0.0,0.0,0.0,0.0,0.0,,13.0,,0.0,0.0,
+poznanskie,Szubin,p-116/29,Ustronie,False,manor,5455,SZUBIŃSKI,Ustronie,2,54,10.0,1.0,9.0,9.0,,1.0,0.0,0.0,0.0,0.0,10.0,,0.0,,0.0,0.0,
+pomorskie,Świecie,p-065/79,Huta,False,manor,8145,ŚWIECKI,Huta,2,86,8.0,1.0,11.0,0.0,,8.0,0.0,0.0,0.0,0.0,0.0,,8.0,,0.0,0.0,
+pomorskie,Kościerzyna,p-047/57,Ryła,False,manor,7520,KOŚCIERSKI,Ryła,2,78,5.0,1.0,8.0,5.0,,0.0,0.0,0.0,0.0,0.0,5.0,,0.0,,0.0,0.0,

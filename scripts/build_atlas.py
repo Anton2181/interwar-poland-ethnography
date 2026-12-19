@@ -249,6 +249,7 @@ def attach_unlocated(areas):
                          if pd.notna(r.get(col)) and r[col] > 0]
                   for kind, fields in CENSUS.items()}
         by_name[r['district']].setdefault('unlocated', []).append(dict(
+            sequence=r['sequence'] if pd.notna(r['sequence']) else '',
             name=r['name'], reviewed=r['reviewed'], labels=r['labels'], source=r['source'], vol=r['vol'],
             powiat=r['powiat_1921'], pop21=int(r['pop21']), bld21=int(r['bld21']),
             pop31=int(r['pop31']), part=int(r['part']), page=int(r['page']),

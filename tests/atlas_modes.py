@@ -282,6 +282,11 @@ with sync_playwright() as pw:
     p.select_option('#municipalKind','city')
     assert '19 shown' in p.inner_text('#status')
     p.select_option('#layer','coverage')
+    p.fill('#query','Babice nad Sanem')
+    p.locator('#results button').first.click()
+    entry = p.inner_text('#detail details[open][data-index-row="12254"]')
+    for term in ('1,105 residents', 'Bachórzec', 'p-046/41', '1,184 people'):
+        assert term in entry, entry
     p.fill('#query','Kamionka Woloska')
     p.locator('#results button').first.click()
     entry = p.inner_text('#detail details[open][data-index-row="12447"]')

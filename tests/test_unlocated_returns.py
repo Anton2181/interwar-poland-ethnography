@@ -15,6 +15,8 @@ class Unlocated(unittest.TestCase):
         singles = pd.read_csv(OUT/'dwelling_sequence.csv')
         singles = singles[(singles.before_match | singles.after_match) & ~singles.collision]
         pairs = pd.read_csv(OUT/'combined_index.csv')
+        estates = pd.read_csv(OUT/'estate_neighbours.csv')
+        estates = estates[~estates.collision & estates.status.eq('pending')]
         for r in aliases.itertuples():
             ref = f'{r.page}/{r.row}'
             matches = rows[rows.reviewed & rows.vol.eq(r.vol) & rows.name.eq(r.index_label)]
@@ -26,7 +28,10 @@ class Unlocated(unittest.TestCase):
             else:
                 evidence = singles[singles.page.eq(r.page) & singles.row.eq(r.row)
                                    & singles.name_index.eq(r.index_label)]
-            self.assertEqual(evidence.vol.tolist(), [r.vol])
+                if evidence.empty:
+                    evidence = estates[estates.page.eq(r.page) & estates.row.eq(r.row)
+                                       & estates.candidate.eq(r.index_label)]
+            self.assertEqual(evidence.vol.unique().tolist(), [r.vol])
 
     def test_return_links(self):
         rows = pd.read_csv(OUT/'unlocated_returns.csv').set_index('index_row', verify_integrity=True)

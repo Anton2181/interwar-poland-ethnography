@@ -96,6 +96,7 @@ class Atlas(unittest.TestCase):
         for district, r in exported:
             src = returns.loc[r['indexRow']]
             self.assertEqual(district, src.district)
+            self.assertEqual(r['sequence'], src.sequence if pd.notna(src.sequence) else '')
             for kind in ('religion', 'nationality'):
                 self.assertEqual(sum(n for _, n in r['counts'][kind]), src.pop21)
         base = pd.read_csv(ROOT/'data/processed/powiat_base_1931.csv').query('pop31 > 0').set_index('powiat')

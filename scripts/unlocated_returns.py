@@ -10,6 +10,29 @@ from municipal_points import DATA, OUT
 VOLS = (*VOLUMES,'poznanskie','pomorskie')
 
 
+def sequence_evidence(folder):
+    """Keep the adjoining rows separate from the population of each return."""
+    notes = {}
+    singles = pd.read_csv(folder/'dwelling_sequence.csv')
+    for r in singles[~singles.collision].itertuples():
+        ref = (r.vol, f'{r.page}/{r.row}', r.name_index)
+        for side in ['before','after']:
+            if getattr(r, side+'_match'):
+                people = int(getattr(r, side+'_pop_source'))
+                buildings = int(getattr(r, side+'_bld_source'))
+                notes.setdefault(ref, []).append(
+                    f'The row {side} this entry matches in both books '
+                    f'({people:,} people and {buildings:,} residential buildings).')
+    estates = pd.read_csv(folder/'estate_neighbours.csv')
+    for r in estates[~estates.collision & estates.status.eq('pending')].itertuples():
+        ref = (r.vol, f'{r.page}/{r.row}', r.candidate)
+        notes.setdefault(ref, []).append(
+            f'The row {r.side} this entry matches after combining {r.neighbour} '
+            f'({r.village}) with its estate ({r.estate}), giving '
+            f'{int(r.index_pop):,} people and {int(r.index_bld):,} residential buildings.')
+    return notes
+
+
 def reconcile():
     folder = OUT.parent
     queue = pd.read_csv(folder/'geocoding_queue.csv')
@@ -68,6 +91,13 @@ def reconcile():
     claims = result.assign(source=result.source.str.split('|')).explode('source')
     ambiguous = claims[claims.duplicated(['vol','source'],keep=False)].index
     result = result[~result.index.isin(ambiguous) & ~result.index_row.duplicated(False)]
+    evidence = sequence_evidence(folder)
+    result = result.copy()
+    result['sequence'] = [' '.join(evidence.get((r.vol, r.source, r.name), []))
+                          for r in result.itertuples()]
+    unsupported = result.reviewed & ~result.source.str.contains('|', regex=False) & result.sequence.eq('')
+    if unsupported.any():
+        raise ValueError(f'Check adjoining rows for {result.loc[unsupported, "source"].tolist()}')
     return result.sort_values(['pop21','index_row'],ascending=[False,True])
 
 

@@ -1,0 +1,14 @@
+priority,atlas_row,vol,powiat_1921,page,row,name,quality,section,pop21,bld,before,after,buildings,index_row,part,page_index,name_index,bld21,edits,powiat,target,reference,shift_km,current_agree,proposed_agree,current_fifth_km,proposed_fifth_km
+True,43940,poznanskie,Szubin,p-114,2,Siiory,good,rural,1042.0,201.0,True,False,True,5376,2,54,Sipiory,201.0,1,BYDGOSZCZ (MIASTO),szubinski,Q7525793,30.39,0.0,5.0,6.47,4.58
+True,46977,tarnopolskie,Czortków,p-022,9,Szwajkowce,fuzzy,rural,723.0,127.0,True,True,True,14470,3,75,Szwajkowce,127.0,0,KOPYCZYNIECKI,czortkowski,Q4521605,13.12,0.0,5.0,9.38,8.9
+True,46092,stanislawowskie,Stanisławów,p-029,67,Wysoczanka,fuzzy,rural,594.0,114.0,True,True,True,13849,3,68,Wysoczanka,114.0,0,PODHAJECKI,stanislawowski,Q4129594,33.29,1.0,5.0,7.09,6.02
+True,47589,tarnopolskie,Tarnopol,p-033,16,Worobijówka,fuzzy,rural,459.0,88.0,False,True,True,14933,3,81,Worobijówka,88.0,0,ZBOROWSKI,tarnopolski,Q4125089,16.81,0.0,5.0,6.68,6.74
+True,43908,poznanskie,Szubin,p-113,30,Ludwikowo,exact,rural,334.0,65.0,True,True,True,5341,2,53,Ludwikowo,65.0,0,BYDGOSZCZ (MIASTO),szubinski,Q6699478,38.62,0.0,4.0,5.62,4.83
+True,31131,lwowskie,Sokai,p-057,48,Bendiuchy,exact,rural,174.0,31.0,False,True,True,12936,3,57,Bendiuchy,31.0,0,ŻÓŁKIEWSKI,sokalski,Q4083726,19.69,0.0,5.0,8.19,6.08
+True,44843,poznanskie,Śrem,p-119,68,Borzowo,exact,rural,108.0,15.0,True,True,True,5657,2,57,Borgowo,15.0,1,GOSTYŃSKI,sremski,Q4945083,22.66,0.0,5.0,4.01,2.92
+True,42403,poznanskie,Międzychód,p-065,30,Kubowo,fuzzy,rural,100.0,13.0,False,True,True,3862,2,37,Kubowo,13.0,0,SZAMOTULSKI,miedzychodzki,Q6441309,24.03,0.0,5.0,4.69,5.3
+True,42740,poznanskie,Oborniki,p-075,23,Gorzewko,fuzzy,rural,79.0,11.0,True,True,True,4426,2,43,Gorzewko,11.0,0,GNIEŹNIEŃSKI,obornicki,Q5587039,32.49,1.0,5.0,3.1,3.58
+True,43148,poznanskie,Pleszew,p-091,19,Janków,exact,rural,64.0,8.0,False,True,True,2913,2,26,Janków,8.0,0,KALISKI,jarocinski,Q6155015,12.91,0.0,5.0,2.96,2.96
+True,43796,poznanskie,Szamotuły,p-109,16,Witkowice,fuzzy,rural,50.0,7.0,True,True,True,5219,2,52,Witkowice,7.0,0,POZNAŃSKI,szamotulski,Q9375567,13.5,0.0,5.0,4.9,3.93
+True,42773,poznanskie,Oborniki,p-076,6,Nieszawka,fuzzy,rural,40.0,6.0,True,False,True,4457,2,43,Nieszawka,6.0,0,GNIEŹNIEŃSKI,obornicki,Q16582185,20.66,0.0,5.0,3.57,4.3
+True,43914,poznanskie,Szubin,p-113,40,Michalinka,fuzzy,rural,25.0,4.0,True,True,True,5348,2,53,Michalinka,4.0,0,BYDGOSKI,szubinski,Q48845580,19.05,0.0,5.0,4.98,3.51

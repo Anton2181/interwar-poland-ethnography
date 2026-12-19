@@ -656,6 +656,36 @@ The three restored records account for 1,873 residents. Keeping the remaining
 religion and nationality counts for those 1,128 people remain uncertain.
 The municipal layer retains the published populations separately.
 
+### Checking possible component errors
+
+The [component review](../outputs/coverage/component_index.csv) compares
+rows originally attached to a parent with the provisional municipal index.
+[The screen](../scripts/component_index.py) finds 66 rows matching a unique
+unmarked entry by province, unit type, normalized name, positive population
+and residential building count. The ledger preserves source and index
+page references. A settlement record number means a row is already mapped.
+
+For each historical district and section, `gap` is the printed population
+less the transcription sum. When the subtotal is unique and verified,
+there are no calculated residuals and the combined candidate population
+fits the gap, `within_gap` is true. This is a screening condition. Other
+omissions or OCR errors could explain the same gap. The three restored
+Czarnków records have their own reconciliation because the pooled residual
+already filled the gap.
+
+Of the remaining rows, 44 have a numbered label, fit this screen and lack
+a main entry with the same population and building count. These are review
+leads only. Of those, 27 have a verified transcription, an exact gazetteer
+name match and a municipal marker within 2.5 km. The two fuzzy matches
+with both locations available are more than 16 km apart. The distance
+column measures straight-line separation in EPSG:3035. Similar locations
+can still share the same underlying source.
+
+The municipal map shows the audit for located units. The
+**District coverage** view for entries without municipal markers shows
+the others. Search for **Romanowo Dolne** under **Municipal populations**
+and select **Open restored settlement** to inspect a resolved example.
+
 The [excluded totals](../outputs/coverage/excluded_totals.csv) remain
 traceable to the original page and row.
 
